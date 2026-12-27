@@ -16,10 +16,20 @@
   ],
   "voice_done": [],
   "rendering": [],
-  "ready": [
-   1
-  ],
-  "posted": {},
+  "ready": [],
+  "posted": {
+   "1": {
+    "at": "2026-12-28T05:03+05:30",
+    "shorts": [
+     {
+      "at": "2026-12-28T06:03+05:30",
+      "yt": "NEzsqcLcBjQ",
+      "reel": "6b31a067ff2c8162da9a4397"
+     }
+    ],
+    "yt": "xa2xOyZSiog"
+   }
+  },
   "failed": []
  },
  "wallet": {
