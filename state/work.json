@@ -1,0 +1,7 @@
+{
+ "fintech": {"voice_running": [1], "voice_done": [], "rendering": [], "ready": [], "posted": {}},
+ "gtc": {"voice_running": [], "voice_done": [], "rendering": [], "ready": [], "posted": {}},
+ "wallet": {"voice_running": [], "voice_done": [], "rendering": [], "ready": [], "posted": {}},
+ "vazhi": {"voice_running": [], "voice_done": [], "rendering": [], "ready": [], "posted": {}},
+ "nattu": {"voice_running": [], "voice_done": [], "rendering": [], "ready": [], "posted": {}}
+}

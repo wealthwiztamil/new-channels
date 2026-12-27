@@ -1,0 +1,22 @@
+name: Daily status
+on:
+  schedule:
+    - cron: "17 14 * * *"   # 19:47 IST; waits until 20:00, so a late start on GitHub's side does not show
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  send:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - name: Wait for 8 PM
+        if: github.event_name == 'schedule'
+        run: |
+          s=$(( $(date -u -d 'today 14:30' +%s) - $(date +%s) )); if [ $s -gt 0 ]; then sleep $s; fi
+      - uses: actions/checkout@v5
+      - run: python3 tools/status.py send
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+          OLD_REPO_READ_TOKEN: ${{ secrets.OLD_REPO_READ_TOKEN }}
