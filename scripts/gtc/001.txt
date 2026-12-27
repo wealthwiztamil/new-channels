@@ -7,7 +7,7 @@ Night 11 o'clock. நீங்க தூங்கிட்டீங்க. உ�
 காலைல நீங்க பார்க்கும்போது, அவர் வேற கடைல வாங்கிட்டார். || By Morning: Customer Gone || warn
 அந்த message-க்கு, நீங்க தூங்கும்போதே பதில் சொல்லி, order-ஐயும் எழுதி வச்சா எப்படி இருக்கும்? || Reply + Order, while You Sleep || flow
 அதை பண்றது தான் AI Agent! || AI Agent || big
-Welcome to Galaxy Tech Corner! || Galaxy Tech Corner || big
+This is Jeeva, welcome to Galaxy Tech Corner! || Galaxy Tech Corner || big
 இன்னைக்கு நாம 5 things பார்க்கப் போறோம். || Today: 5 Things || big
 (gap)
 Number 1, chatbot-க்கும் AI agent-க்கும் என்ன difference? || Chatbot vs AI Agent || list:1

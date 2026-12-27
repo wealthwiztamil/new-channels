@@ -3,12 +3,13 @@
 # short: 1-5,31-38
 # src: method lesson, no outside figures; the times are a sample day plan
 [Hook | shop shutter half open, phone showing an empty search result]
-ஒரு customer உங்க கடை பேரை Google-ல search பண்றார். || Customer Searches Your Shop || big
+ஒரு website பண்ண அவ்வளவு செலவாகுமா? Coding தெரியணுமா? || A Website: Costly? Hard? || big
+ஒரு customer உங்க கடை பேரை Google-ல search பண்றார். || Customer Searches Your Shop || 
 ஒண்ணுமே வரல. ஆனா பக்கத்து கடை வருது. || Nothing Found! || warn
 அவர் யார் கிட்ட போவார்? || Who Gets the Customer? || 
 இன்னைக்கு காலைல ஆரம்பிச்சா, சாயங்காலம் உங்க website live! || Morning Start → Evening Live || flow
 Coding தெரியணுமா? வேண்டாம். || No Coding || tick
-Welcome to Galaxy Tech Corner! || Galaxy Tech Corner || big
+This is Jeeva, welcome to Galaxy Tech Corner! || Galaxy Tech Corner || big
 இன்னைக்கு நாம 5 things பார்க்கப் போறோம். || Today: 5 Things || big
 (gap)
 Number 1, website-க்கு முன்னாடி என்ன ready பண்ணணும்? || Get Ready || list:1

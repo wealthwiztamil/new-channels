@@ -1,0 +1,115 @@
+# title: Bill, Quotation ஒரே Click-ல! Google Sheet போதும் | Tamil
+# desc: Google Sheet-ல free-ஆ bill மற்றும் quotation: price list, தானா total, GST calculation, PDF, bill number. உங்க business-க்கு முழு billing system வேணும்னா galaxytechcorner.com
+# short: 1-6,33-40
+# src: method lesson in Google Sheets; https://support.google.com/docs/answer/3093318 (VLOOKUP); prices and the 18% rate are examples
+[Hook | bill book, calculator and a pen on a shop counter]
+ஒரு bill போட உங்களுக்கு எவ்வளவு நேரம் ஆகுது? || How Long for One Bill? || big
+ஒரு customer நிக்கிறார். நீங்க calculator-ல total போடுறீங்க. || Customer is Waiting || 
+திரும்ப ஒரு தடவை போடுறீங்க. வேற number வருது! || Second Time, Different Total! || warn
+ஒரு digit தப்பானா, நஷ்டம் உங்களுக்கு. || One Wrong Digit = Loss || warn
+இன்னைக்கு, item பேரை மட்டும் select பண்ணா, bill தானா ready ஆகுற மாதிரி பண்ணப் போறோம். || Pick the Item, Bill is Ready || flow
+Software வாங்க வேண்டாம். Google Sheet போதும். || Free: Google Sheets || tick
+This is Jeeva, welcome to Galaxy Tech Corner! || Galaxy Tech Corner || big
+இன்னைக்கு நாம 5 steps பார்க்கப் போறோம். || Today: 5 Steps || big
+(gap)
+Step 1, price list. || Price List || list:1
+(gap)
+Step 2, bill design. || Bill Design || list:2
+(gap)
+Step 3, price தானா வர வைக்கிறது. || Automatic Price || list:3
+(gap)
+Step 4, total and GST. || Total + GST || list:4
+(gap)
+Step 5, PDF and WhatsApp. || PDF + WhatsApp || list:5
+(gap)
+[1 Price list | notebook page with a neat two column list]
+Step 1. ஒரு புது Google Sheet open பண்ணுங்க. || Open a New Google Sheet || big
+கீழ ஒரு tab இருக்கும். அதுக்கு "Items"-னு பேர் வைங்க. || Tab Name: Items || 
+First column-ல item பேர். Second column-ல price. || Item | Price || compare
+ஒரு cake shop example எடுத்துக்கலாம். || Example: Cake Shop || 
+Chocolate cake, 650 rupees. Vanilla cake, 550 rupees. Candle, 50 rupees. || Chocolate ₹650, Vanilla ₹550, Candle ₹50 || list
+இது தான் உங்க கடையோட மூளை. Price மாறினா, இங்க மட்டும் மாத்தணும். || Change the Price Only Here || tick
+[2 Design | blank printed invoice on a wooden desk]
+Step 2. இன்னொரு tab open பண்ணுங்க. பேர், "Bill". || Tab Name: Bill || big
+மேல உங்க shop name, address, phone number. || Shop Name, Address, Phone || tick
+அதுக்கு கீழ customer name, date, bill number. || Customer, Date, Bill Number || tick
+Bill number ரொம்ப முக்கியம். ஒவ்வொரு bill-க்கும் வேற number இருக்கணும். || Every Bill: a New Number || warn
+அப்புறம் 4 columns. Item, quantity, price, amount. || Item, Quantity, Price, Amount || list
+[3 Formula | laptop showing an empty grid beside a cup of tea]
+Step 3. இது தான் magic. || The Magic Step || big
+Item column-ல type பண்ண வேண்டாம். ஒரு list-ல இருந்து select பண்ணலாம். || Select, Don't Type || tick
+அந்த cells-ஐ select பண்ணிட்டு, Data menu, Data validation, Dropdown from a range. Items tab-ல இருக்கிற பேர்களை காட்டுங்க. || Data → Data Validation → Dropdown || flow
+இப்போ price தானா வரணும். அதுக்கு ஒரு formula. பேர், VLOOKUP. || Formula: VLOOKUP || big
+பயப்படாதீங்க. இது ஒரு telephone directory மாதிரி. || Like a Phone Directory || compare
+பேரை கொடுத்தா, number-ஐ தேடி கொடுக்கும். இங்க item-ஐ கொடுத்தா, price-ஐ தேடி கொடுக்கும். || Item → Price || flow
+Formula எழுத தெரியலயா? AI கிட்ட கேளுங்க. || Ask AI for the Formula || tick
+"Items tab-ல A column-ல பேர், B column-ல price இருக்கு. Bill tab-ல A10-ல இருக்கிற item-ஓட price வேணும்"-னு சொல்லுங்க. || Tell it Your Columns || 
+வர்ற formula-வை copy பண்ணி paste பண்ணுங்க. ஒரு item-ஐ select பண்ணி check பண்ணுங்க. || Copy → Paste → Check || flow
+[4 Total | calculator and a notepad on a wooden table]
+Step 4. Total. Quantity into price, amount. || Quantity × Price = Amount || big
+2 chocolate cakes. 650 into 2, 1,300 rupees. || 650 × 2 = ₹1,300 || calc:650*2=1300
+4 candles. 50 into 4, 200 rupees. || 50 × 4 = ₹200 || calc:50*4=200
+Total, 1,500 rupees. || 1,300 + 200 = ₹1,500 || calc:1300+200=1500
+GST இருந்தா? Example-க்கு 18%-னு வச்சுப்போம். 1,500 into 0.18, 270 rupees. || GST 18%: ₹270 || calc:1500*0.18=270
+மொத்தம் 1,770 rupees. இதெல்லாம் sheet தானா போடும்! || Total: ₹1,770 || calc:1500+270=1770
+உங்க product-க்கு எவ்வளவு GST, bill-ல என்னென்ன இருக்கணும்னு, உங்க accountant கிட்ட ஒரு தடவை கேட்டுக்கோங்க. || Ask Your Accountant || warn
+GST registration இல்லனா, bill-ல GST போடக்கூடாது. || No GST Registration? No GST on Bill || warn
+[5 Send | phone and a printed page side by side]
+Step 5. அனுப்புறது. || Send it || big
+File, Download, PDF. அவ்வளவு தான். || File → Download → PDF || flow
+அந்த PDF-ஐ WhatsApp-ல அனுப்புங்க. Paper செலவு இல்ல. || WhatsApp the PDF || tick
+Sheet-ஐ அப்படியே share பண்ணாதீங்க. மத்த customers-ஓட விவரமும் தெரிஞ்சிடும். || Never Share the Sheet || warn
+[Quotation | two printed pages, one with a dotted border]
+Quotation வேணுமா? புதுசா பண்ண வேண்டாம். || Need a Quotation? || big
+Bill tab-ஐ right click பண்ணி, duplicate பண்ணுங்க. "Bill"-ங்கிற வார்த்தையை "Quotation"-னு மாத்துங்க. || Duplicate → Rename || flow
+ஒரு line மட்டும் சேருங்க. "இந்த price 15 days வரைக்கும் செல்லும்." || "Valid for 15 Days" || tick
+இது இல்லனா, 6 months கழிச்சு வந்து அதே price கேப்பாங்க! || Without it: Old Price Forever || warn
+[Record | neat stack of files with a label]
+இன்னொரு tab. பேர், "History". || Tab Name: History || big
+ஒவ்வொரு bill-க்கும் ஒரு line. Date, bill number, customer, amount, paid-ஆ இல்லயா. || One Line per Bill || list
+Month end-ல, எவ்வளவு sales, யார் இன்னும் பணம் தரல, ஒரே பார்வையில தெரியும். || Sales + Pending at a Glance || tick
+[Phone | hand holding a phone beside a cash box]
+Laptop இல்லயா? பிரச்சனை இல்ல. || No Laptop? || big
+Google Sheets-க்கு phone app இருக்கு. அதே sheet, phone-லயும் open ஆகும். || Same Sheet on Your Phone || tick
+முதல் தடவை setup மட்டும் laptop-ல பண்ணுங்க. அது easy. || Set Up Once on a Laptop || tick
+அப்புறம் கடையில phone-லயே item select பண்ணி, bill அனுப்பலாம். || Phone → Select → Send || flow
+[Protect | small padlock on a closed ledger book]
+இப்போ safety. இதை நிறைய பேர் மறந்துடுவாங்க. || Safety || warn
+ஒரு staff தெரியாம price list-ஐ மாத்திட்டா என்ன ஆகும்? அன்னைக்கு எல்லா bill-ம் தப்பு! || One Wrong Price, Every Bill Wrong || warn
+அதனால Items tab-ஐ lock பண்ணுங்க. Data menu, Protect sheets and ranges. || Data → Protect Sheets and Ranges || flow
+யார் மாத்தலாம்னு நீங்க மட்டும் முடிவு பண்ணலாம். || Only You can Edit || tick
+இன்னொண்ணு. தப்பா ஏதாவது delete ஆயிட்டா, File, Version history. பழைய நிலைக்கு திரும்ப போகலாம். || File → Version History || flow
+நம்ம notebook கிழிஞ்சா திரும்ப வராது. இது வரும்! || Torn Notebook vs Google Sheet || compare
+[Story | cake shop counter with a phone and a boxed cake]
+மீனாவோட cake shop-ல எப்படி போகுதுன்னு பார்க்கலாம். || Meena's Cake Shop || big
+Customer 2 chocolate cakes, 4 candles கேக்குறார். || 2 Cakes, 4 Candles || 
+மீனா item-ஐ select பண்றாங்க. Quantity type பண்றாங்க. || Select, Type Quantity || flow
+1,770 rupees. உடனே வருது. Calculator எடுக்கவே இல்ல. || ₹1,770. No Calculator || tick
+PDF, WhatsApp. Customer கடையை விட்டு போறதுக்கு முன்னாடி bill அவர் phone-ல! || Bill on His Phone || tick
+ஒரு bill-க்கு 3 minutes மிச்சம்னு வச்சுப்போம். ஒரு நாளைக்கு 20 bills, 60 minutes. || 3 × 20 = 60 Minutes a Day || calc:3*20=60
+[Mistakes | three crossed notes on a cork board]
+3 mistakes பண்ணாதீங்க. || 3 Mistakes || warn
+(gap)
+Mistake 1. பழைய bill மேலயே புது bill எழுதுறது. PDF எடுத்துட்டு தான் அடுத்தது. || Save the PDF First || list:1
+(gap)
+Mistake 2. Same bill number 2 customers-க்கு போடுறது. || Same Bill Number Twice || list:2
+(gap)
+Mistake 3. Formula இருக்கிற cell-ல number-ஐ type பண்றது. Formula அழிஞ்சிடும். || Typing over a Formula || list:3
+(gap)
+[Limits | small bridge ending before a wide river]
+இதோட எல்லை எங்க? || The Limits || warn
+ஒரு நாளைக்கு 10, 20 bills-னா இது super. || 10-20 Bills a Day: Perfect || tick
+Billing counter-ல நிறைய கூட்டம், barcode, stock குறையணும், 2 staff ஒரே நேரத்துல bill போடணும்னா, sheet போதாது. || Barcode, Stock, Many Staff: Needs Software || compare
+அப்போ ஒரு billing software, இல்ல CRM தேவை. || Next Level: Billing Software, CRM || flow
+[Ready made | shelf with stacked empty bill books]
+முதல்ல இருந்து design பண்ண நேரம் இல்லயா? || No Time to Design? || big
+Google Sheets open பண்ணும்போதே Template gallery இருக்கும். அதுல Invoice-னு ஒண்ணு இருக்கு. || Template Gallery → Invoice || flow
+அதை open பண்ணி, உங்க shop name-ஐ மாத்துங்க. பாதி வேலை முடிஞ்சது. || Change the Name, Half Done || tick
+இல்லனா AI கிட்ட சொல்லுங்க. "எனக்கு cake shop bill format வேணும், table மாதிரி கொடு." || Or Ask AI for a Table || tick
+அது கொடுக்கிற table-ஐ copy பண்ணி sheet-ல paste பண்ணலாம். || Copy → Paste in the Sheet || flow
+ஆனா price-ஐயும் total-ஐயும் நீங்களே ஒரு தடவை check பண்ணுங்க. பணம் விஷயத்துல AI-ஐ நம்பி விடாதீங்க. || Money: Always Check Yourself || warn
+[Summary | laptop closed beside a finished bill]
+Summary. Items-ல price. Bill-ல select. Total தானா. PDF. || Price List → Select → Total → PDF || flow
+Homework. உங்க கடையோட 10 items-ஐ இன்னைக்கே sheet-ல போடுங்க. முடிச்சதும் "done"-னு comment பண்ணுங்க. || 10 Items Today, Comment "Done" || big
+Billing system, CRM, website, எந்த service வேணும்னாலும், இல்ல ஒரு project பண்ணணும்னாலும், எங்களை கேளுங்க. || galaxytechcorner.com || big
+Galaxy Tech Corner-ஐ Subscribe and Follow பண்ண மறக்காதீங்க. Thank you! || Subscribe & Follow || big

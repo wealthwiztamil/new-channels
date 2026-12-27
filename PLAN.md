@@ -33,3 +33,8 @@ Mystery: 26 Tunguska 1908 | 27 the Voynich manuscript | 28 the Antikythera mecha
 - `plan/`: channel descriptions, keywords, bios, titles of all 30 videos per channel; `python3 plan/build.py` makes the page (data for the "Channel plan" artifact). Update it when scripts are added.
 - 27 Dec 13:24 (owner): the `kalam` channel is named **Zero Light Tamil** (was காலத்தைத் தாண்டி). Deep sea, space, mysteries, told from research; not a history channel. The old history topics (18-25 in the list above) are replaced in plan/titles-kalam.txt, which is the valid list.
 - 27 Dec 13:52 (owner): TWO Telegram bots. The older one carries only finished videos, Shorts and Reels; the new one carries status, warnings ahead of time and takes his orders. What needs an AI is noted for the next session.
+- 27 Dec 14:57 (owner), all scripts from now on:
+  - Hook = a QUESTION the viewer is asking himself ("ஒரு website பண்ண இவ்வளவு செலவாகுமா?"), then "வாங்க, எப்படின்னு பார்க்கலாம்", only then "This is Jeeva, welcome to …", then what is new today.
+  - "This is Jeeva" on THREE channels: Money Mastery Tamil, Galaxy Tech Corner, Wallet & Wall Street (this replaces the earlier rule of two).
+  - Every video of every channel ends with follow and subscribe.
+  - Shorts and Reels never ask "what should we post next?". They ask for a comment that gets the viewer something: "அடுத்த part வேணும்னா comment பண்ணுங்க", "link வேணும்னா LINK-னு comment பண்ணுங்க". Promise a link only once the automatic Instagram reply works; until then say "link bio-ல இருக்கு". Automatic reply on Instagram: next stage.

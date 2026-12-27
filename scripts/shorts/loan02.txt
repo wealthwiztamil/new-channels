@@ -10,3 +10,4 @@ Car loan, 9%, 5 years. 1 lakh-க்கு 2,076. 6 lakh-னா? || Car: 9%, 5 Y
 Rate மாறினா, இந்த number-ம் கொஞ்சம் மாறும். || Rate Changes, Number Changes || 
 ஒரு safety rule. எல்லா EMI-யும் சேர்த்து, salary-ல 40%-க்குள்ள வச்சுக்கோங்க. || All EMIs Under 40% of Salary || tick
 50,000 salary-னா, 20,000 தான் limit. Save பண்ணி வச்சுக்கோங்க! || ₹50,000 × 40% = ₹20,000 || calc:50000*0.40=20000
+Money Mastery Tamil-ஐ follow பண்ணுங்க, subscribe பண்ணுங்க. || Follow & Subscribe || big

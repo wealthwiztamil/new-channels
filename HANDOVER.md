@@ -8,7 +8,7 @@ For any person or AI account (Claude, ChatGPT or other) that takes over this wor
 |---|---|
 | YouTube upload keys | all six right: private test upload 27 Dec 13:32 IST, each clip landed on its own channel (Money Mastery Tamil, Galaxy Tech Corner, Wallet & Wall Street, Vazhithondral, Nattu Boltu, Zero Light Tamil) |
 | Instagram through Buffer | four new accounts connected, see below |
-| Scripts | Money Mastery 30, வழித்தோன்றல் 30, Wallet 30, Nattu Boltu 30, separate Shorts 30, Galaxy Tech Corner 3, Zero Light Tamil 1 |
+| Scripts | Money Mastery 30, வழித்தோன்றல் 30, Wallet 30, Nattu Boltu 30, separate Shorts 30, Galaxy Tech Corner 4, Zero Light Tamil 1 |
 | First video, `fintech/001` | voice recorded, a few lines being recorded again, then the final edit, then the owner's approval |
 | Automatic nightly work (voice, edit, upload) | not built yet |
 | Telegram, two bots | written and tested against a pretend Telegram. Older bot (`TELEGRAM_BOT_TOKEN`): finished videos only, `tools/sendvideo.py`. New bot (`ALERT_BOT_TOKEN`): daily status, warnings and the owner's orders, `tools/bot.py`, workflow **Telegram orders** |
@@ -22,7 +22,7 @@ For any person or AI account (Claude, ChatGPT or other) that takes over this wor
 2. For every new key run the workflow **Private test upload** and check that it landed on the right channel (the upload permission cannot show which channel a key belongs to) and that YouTube does not lock it.
 3. Build the nightly chain: voice on Kaggle, edit on GitHub Actions, upload, Reel, `state/work.json`.
 4. First videos of Galaxy Tech Corner and Wallet, then வழித்தோன்றல் and Nattu Boltu, then Zero Light Tamil. Each gets its own pictures and look.
-5. The remaining 27 Galaxy Tech Corner scripts and the remaining 29 scripts of Zero Light Tamil.
+5. The remaining 26 Galaxy Tech Corner scripts and the remaining 29 scripts of Zero Light Tamil.
 6. The website, then the Jobs & Career channel.
 
 ## Channels
@@ -77,7 +77,7 @@ Never ask for a password, key or token in a chat, never print one, and never rev
 - Finance: education only, never a tip; say so at the start and the end. Forex only as RBI allows.
 - Every fact, date and number needs a source. An old poem needs its text checked in two sources.
 - வழித்தோன்றல் is pure Tamil. The other Tamil channels are everyday Tanglish, with the word next to a number in English.
-- Hook first, welcome within 30 seconds. "This is Jeeva" only on Money Mastery Tamil and Wallet & Wall Street.
+- Hook first, welcome within 30 seconds. The hook is a question. "This is Jeeva" on Money Mastery Tamil, Galaxy Tech Corner and Wallet & Wall Street. End with follow and subscribe.
 - Pictures, templates and movement change from video to video. YouTube does not pay for mass-made videos that all look alike.
 - **Obey the owner's Telegram orders:** every automatic job asks `tools/control.py` first (paused, posting times, skipped videos, OK / redo). At the start of every session read `state/notes.json`, do what is not `done`, tell him, and mark it done. Never read messages of the older bot.
 - Update `state/work.json` after every step; the daily message and the app read it. `posted` holds `{"7": {"at": "2026-12-30T07:00", "yt": "video id"}}`, `log` one line per step (`{"7": ["30 Dec 07:00 posted"]}`), `failed` a list of `{"n": 7, "stage": "voice", "why": "…"}`.
