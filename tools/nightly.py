@@ -1,6 +1,6 @@
 """nightly.py start|collect: the voices of the next videos, without anyone. Only processor jobs (newcpu/newen), so the older channel keeps its graphics places.
 state/auto.json: ok {channel: [numbers whose scripts are finished and may be recorded]}, jobs [{f, tail, at, tries}].
-start: per channel one video not begun yet, at most ROOM jobs open; collect: jobs older than 12 h are fetched once in one run, tried again at most twice.
+start: per channel one video not begun yet, at most ROOM jobs open; collect: jobs older than 10.5 h are fetched once in one run, tried again at most twice.
 Kaggle is never asked again and again; a dispatch costs the private repository about one minute."""
 import datetime as D,json,os,re,sys,time,urllib.request
 import control as K,lint,meta,speak,voicejob
@@ -27,7 +27,9 @@ def start():
         n=next((n for n in A['ok'].get(c,[]) if not K.skipped(c,n) and str(n) not in w['posted'] and not any(n in w.get(k,[]) for k in('voice_done','rendering','ready'))),None)
         if n is None:continue
         P=[[]]
-        for l in lines(c,n):
+        try:T=lines(c,n)
+        except SystemExit as e:print('SKIPPED',e);speak.miss.clear();W[c].setdefault('failed',[]).append(dict(n=n,stage='voice',why='New words need a spelling for the voice'));continue
+        for l in T:
             if sum(len(x['text']) for x in P[-1])+len(l['text'])>MAX:P.append([])
             P[-1].append(l)
         if len(A['jobs'])+len(go)+len(P)>ROOM:continue
@@ -41,7 +43,7 @@ def send():
     for g in G:
         if g['en']:ask(f"newen {g['f']} {g['tail']}")
 def collect():
-    d=[j for j in A['jobs'] if NOW-D.datetime.fromisoformat(j['at'])>D.timedelta(hours=12)]
+    d=[j for j in A['jobs'] if NOW-D.datetime.fromisoformat(j['at'])>D.timedelta(hours=10.5)]
     if not d:print('nothing to collect');return
     ask('fetch '+' '.join(j['f']+':'+j['tail'] for j in d))
     for j in d:j['tries']+=1
