@@ -41,7 +41,10 @@ def understand(w):
     if has('settings|செட்டிங்'):return ('set','')
     return None
 def hear(f):
+    import subprocess,shutil,numpy as np
     from faster_whisper import WhisperModel
+    if not shutil.which('ffmpeg'):subprocess.run('sudo apt-get update -qq; sudo apt-get install -y -qq ffmpeg',shell=True,stdout=subprocess.DEVNULL)
+    f=np.frombuffer(subprocess.run(['ffmpeg','-v','error','-i',f,'-ac','1','-ar','16000','-f','s16le','-'],capture_output=True,check=True).stdout,np.int16).astype(np.float32)/32768
     m=WhisperModel('large-v3-turbo',device='cpu',compute_type='int8',cpu_threads=4);P='Nattu Boltu, வழித்தோன்றல், Money Mastery Tamil, Galaxy Tech Corner, Wallet and Wall Street, Zero Light Tamil. Channel-ஐ நிறுத்து, ஆரம்பி, நேரம் மாத்து, status என்ன?'
     s,i=m.transcribe(f,initial_prompt=P,vad_filter=True,beam_size=5);t=' '.join(x.text.strip() for x in s).strip()
     if i.language not in('ta','en'):s,i=m.transcribe(f,language='ta',initial_prompt=P,vad_filter=True,beam_size=5);t=' '.join(x.text.strip() for x in s).strip()
