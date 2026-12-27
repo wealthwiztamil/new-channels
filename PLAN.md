@@ -71,3 +71,9 @@ Mystery: 26 Tunguska 1908 | 27 the Voynich manuscript | 28 the Antikythera mecha
 - 27 Dec 17:28 (owner): logo opening 3 to 5 seconds. "Welcome to" stands above; "This is Jeeva, welcome to …" (or "Welcome to …") is spoken; then the logo arrives below it with an effect and a sound that belong to that channel alone; no falling money. Made: `intro2.html`, `intro2.py` (till, computer, exchange bell, plucked strings and temple bell, wrench on steel, whale and deep drum). This replaces the silent opening.
 - Kaggle refuses a third job at the same time ("Maximum batch GPU session count of 2 reached") although the GitHub run looks green: read its log after starting one.
 - 27 Dec 17:56 (owner): the opening is the SAME order in every video of every channel: hook, then the whole line spoken and written ("Welcome to Money Mastery Tamil"; "வழித்தோன்றலுக்கு அன்புடன் வரவேற்கிறோம்"), and only after the line is finished the logo, with that channel's own sound. What follows it changes from video to video. No sound is shared between two channels.
+- 27 Dec 18:10 (owner): opening and look APPROVED ("பக்காவாக இருக்குது"), follow it everywhere. And:
+  - End of every LONG video, common to all channels: like, share with friends, "நெக்ஸ்ட் வீடியோல என்ன வேணும்? comment-ல சொல்லுங்க", subscribe, thank you. (Long videos may ask for the next topic.) Vary the wording.
+  - End of every Short and Reel: the full video is on our YouTube channel, watch it; want more like this: like, comment; share with friends.
+  - Important and how-to videos (all of Galaxy Tech Corner; calculations, steps): also "save it, it will help you in future".
+  - Shorts and Reels last at least 1 minute (60 to 75 seconds) and tell their point completely.
+  - Money Mastery: 10 to 12 minutes a chapter. Unit 1 Chapter 1, Chapter 2 ... as many chapters as a detailed, clear explanation needs; shorter only if the official content is short.

@@ -82,9 +82,13 @@ Posting times (IST), long video / Short and Reel: Money Mastery 07:00 / 13:00 an
 
 ## Rules for every video
 
-**Order:** 1. Hook: a QUESTION the viewer is asking himself. 2. "வாங்க, எப்படின்னு பார்க்கலாம்". 3. Logo, 2 to 3 seconds. 4. Welcome. "This is Jeeva, welcome to …" on Money Mastery Tamil, Galaxy Tech Corner and Wallet & Wall Street; only "Welcome to …" on the others; Vazhithondral in Tamil. 5. What is new today. 6. The subject. 7. Follow and subscribe. All of 1 to 4 within 30 seconds.
+**Order:** 1. Hook: a QUESTION the viewer is asking himself. 2. "வாங்க, எப்படின்னு பார்க்கலாம்". 3. Logo, 2 to 3 seconds. 4. Welcome. "This is Jeeva, welcome to …" on Money Mastery Tamil, Galaxy Tech Corner and Wallet & Wall Street; only "Welcome to …" on the others; Vazhithondral in Tamil. 5. What is new today. 6. The subject. 7. The common ending. All of 1 to 4 within 30 seconds. The order of the opening is the same in every video of every channel: the whole welcome line is spoken and written, then the logo comes with that channel's own sound.
 
-**Length:** Money Mastery more than 10 minutes; the others 7 to 8; Zero Light about 10.
+**Ending of a long video:** like, share with friends, "next video-ல உங்களுக்கு என்ன வேணும்? Comment-ல சொல்லுங்க", subscribe, thank you. Important and how-to videos (all of Galaxy Tech Corner) also: save it, it will help in future. Vazhithondral says all this in pure Tamil, Wallet in English.
+
+**Faint name:** the channel's name stands very faintly in the exact centre of every video and Short.
+
+**Length:** Money Mastery 10 to 12 minutes a chapter, as many chapters as a unit needs; the others 7 to 8; Zero Light about 10.
 
 **Speech**
 
@@ -97,7 +101,7 @@ Posting times (IST), long video / Short and Reel: Money Mastery 07:00 / 13:00 an
 
 **Pictures:** realistic, moving, 3D; a new design for every video, never one template. No half dark, half picture screen. A laptop faces the person who uses it. Rooms have big screens with live charts. The owner's face never appears.
 
-**Shorts and Reels:** 30 to 60 seconds, upright. Never the opening of the video and no welcome. Start at the most important moment in the middle, stop before the answer, then send the viewer on: "முழுசா பார்க்கணும்னா, full video-வை click பண்ணுங்க. Follow பண்ணுங்க." Never ask "what should we post next?". Do not promise a link for a comment until the automatic Instagram reply works; say "link bio-ல இருக்கு".
+**Shorts and Reels:** at least 1 minute (60 to 75 seconds), upright. Never the opening of the video and no welcome. Start at the most important moment in the middle, stop before the answer, then send the viewer on: "முழுசா பார்க்கணும்னா, full video-வை click பண்ணுங்க. Follow பண்ணுங்க." Then: like, comment if you want more like this, share with friends; for how-to videos also save it. Do not promise a link for a comment until the automatic Instagram reply works; say "link bio-ல இருக்கு".
 
 **Facts:** every fact, date and number needs a source, official first. Calculate every sum again. A poem's text is checked in two sources.
 
