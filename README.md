@@ -1,6 +1,8 @@
 # new-channels
 
-Scripts and automation for five YouTube and Instagram channels: Money Mastery Tamil, வழித்தோன்றல், Wallet & Wall Street, Nattu Boltu and Galaxy Tech Corner.
+Scripts and automation for six YouTube and Instagram channels: Money Mastery Tamil, வழித்தோன்றல், Wallet & Wall Street, Nattu Boltu, Galaxy Tech Corner and காலத்தைத் தாண்டி.
+
+Start with `HANDOVER.md`: what runs, what is finished, what comes next, and the rules.
 
 - `scripts/<channel>/NNN.txt`: one long video each; `scripts/shorts/`: separate Shorts
 - `facts/`: checked facts behind the finance scripts

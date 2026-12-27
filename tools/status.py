@@ -3,7 +3,7 @@ Scripts are counted from the folders; voices, edits, stock and posts come from s
 numbers are read (only read) from its private repo with OLD_REPO_READ_TOKEN."""
 import base64,glob,json,os,sys,urllib.parse,urllib.request,datetime as D
 R=os.path.dirname(os.path.dirname(os.path.abspath(__file__)));IST=D.timezone(D.timedelta(hours=5,minutes=30));now=D.datetime.now(IST);today=now.date().isoformat();g=lambda k:os.environ.get(k,'').strip()
-CH=[('fintech','Money Mastery Tamil',1),('gtc','Galaxy Tech Corner',1),('wallet','Wallet & Wall Street',1),('vazhi','வழித்தோன்றல்',1),('nattu','Nattu Boltu',1)]
+CH=[('fintech','Money Mastery Tamil',1),('gtc','Galaxy Tech Corner',1),('wallet','Wallet & Wall Street',1),('vazhi','வழித்தோன்றல்',1),('nattu','Nattu Boltu',1),('kalam','காலத்தைத் தாண்டி',1)]
 def rng(a):
     """[1,2,3,7] -> 1-3, 7"""
     a=sorted(set(map(int,a)));o=[]
@@ -27,7 +27,7 @@ def old():
         except Exception as e:return f'📺 <b>Marketing Tips Tamil</b>\n⚠️ படிக்க முடியல ({type(e).__name__})'
     P=s.get('posted',{});ep=[p.get('episode') or 0 for p in P.values()];ep=[x for x in ep if isinstance(x,int) and x>0];td=sum(str(p.get('slot','')).startswith(today) for p in P.values());v=(s.get('voice') or {}).get('episodes',[]);bad=s.get('missed',[]);return block('Marketing Tips Tamil',N,ep,td,s.get('ready',[]),[],[],v,3,f'⚠️ விட்டுப்போனது: {len(bad)}' if bad else '')
 def text():
-    W=json.load(open(R+'/state/work.json'));o=[f'📊 <b>6 சேனல் status</b>\n{now:%d %b %Y, %I:%M %p}',old()]
+    W=json.load(open(R+'/state/work.json'));o=[f'📊 <b>{len(CH)+1} சேனல் status</b>\n{now:%d %b %Y, %I:%M %p}',old()]
     for c,name,pd in CH:
         s=W.get(c,{});p=s.get('posted',{});o.append(block(name,len(glob.glob(f'{R}/scripts/{c}/[0-9]*.txt')),[int(x) for x in p],sum(str(v).startswith(today) for v in p.values()),*(s.get(k,[]) for k in('ready','rendering','voice_done','voice_running')),pd))
     n=len(glob.glob(R+'/scripts/shorts/*.txt'));o.append(f'🎞 Money Mastery தனி Shorts scripts: {n}');return '\n\n'.join(o)
@@ -35,7 +35,7 @@ if __name__=='__main__':
     m=text()
     if sys.argv[1:]==['send']:
         t,c=g('TELEGRAM_BOT_TOKEN'),g('TELEGRAM_CHAT_ID')
-        if not(t and c):sys.exit('TELEGRAM_BOT_TOKEN or TELEGRAM_CHAT_ID is missing')
+        if not(t and c):print('TELEGRAM_BOT_TOKEN or TELEGRAM_CHAT_ID is not in Secrets yet, nothing sent');sys.exit(0)
         try:urllib.request.urlopen(f'https://api.telegram.org/bot{t}/sendMessage',urllib.parse.urlencode(dict(chat_id=c,text=m,parse_mode='HTML',disable_web_page_preview='true')).encode(),timeout=60);print('sent')
         except urllib.error.HTTPError as e:sys.exit(f'Telegram refused: HTTP {e.code}')
     else:print(m)

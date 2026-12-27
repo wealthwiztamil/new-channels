@@ -283,7 +283,7 @@ class Film:
     def card(s,l):
         if l['i'] not in s.cards:
             if len(s.cards)>3:s.cards.pop(next(iter(s.cards)))
-            s.cards[l['i']]=Card(l,s.lk,l.get('keep',()))
+            s.cards[l['i']]=Card(l,{**s.lk,'width':s.lk.get('widths',{}).get(l['photo'],s.lk['width'])},l.get('keep',()))
         return s.cards[l['i']]
     def scene(s,j,t):
         a,b,n,(z0,z1,d,cx)=s.shots[j];u=(t-a)/max(6,b-a);u=min(1.05,u);return s.photo(n).view(z0+(z1-z0)*u,cx,560,d*30*(2*u-1),5*math.sin(t*.7),t)
