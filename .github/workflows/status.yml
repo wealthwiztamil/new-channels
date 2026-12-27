@@ -10,6 +10,12 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 30
     steps:
+      - name: Ask for fresh Reel numbers of the older Buffer (once a day)
+        continue-on-error: true
+        env: {T: "${{ secrets.OLD_REPO_READ_TOKEN }}"}
+        run: |
+          c=$(curl -sS -o /dev/null -w '%{http_code}' -X POST -H "Authorization: Bearer $T" -H "Accept: application/vnd.github+json" https://api.github.com/repos/wealthwiztamil/tamil-shorts/actions/workflows/kaggle-job.yml/dispatches -d '{"ref":"new-channels-voice","inputs":{"job":"reels"}}')
+          echo "asked: HTTP $c"; [ "$c" = 204 ] && sleep 60 || true
       - name: Wait for 8 PM
         if: github.event_name == 'schedule'
         run: |
@@ -19,5 +25,6 @@ jobs:
         env:
           ALERT_BOT_TOKEN: ${{ secrets.ALERT_BOT_TOKEN }}
           TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+          YT_API_KEY: ${{ secrets.YT_API_KEY }}
           BUFFER_API_KEY: ${{ secrets.BUFFER_API_KEY }}
           OLD_REPO_READ_TOKEN: ${{ secrets.OLD_REPO_READ_TOKEN }}
