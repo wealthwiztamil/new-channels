@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="ta"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Channel plan</title>
+<meta name="claude:search" content="Working plan for six YouTube channels: a day timetable of posts, and for each channel its video titles, full scripts, how Shorts are cut and linked to the full video, and channel descriptions with copy buttons. White page with a coloured timetable. Also: content calendar, channel launch plan.">
+<link href="https://fonts.googleapis.com/css2?family=Anek+Tamil:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#07130d);--ink:light-dark(#0b0b10,#eaf5ef);--soft:light-dark(#5a6460,#9db3a8);--mist:light-dark(#eafaf2,#0f2419);--line:light-dark(#d5dfda,#22392d);--g:light-dark(#007a4a,#2fd08b);--on:light-dark(#fff,#07130d)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 "Anek Tamil","Noto Sans Tamil",system-ui,sans-serif;overflow-x:clip}
+h1{font-size:clamp(30px,6vw,46px);line-height:1.12;margin:0 0 10px;font-weight:600;text-wrap:balance}h2{font-size:25px;line-height:1.25;margin:0 0 12px;font-weight:600}h3{font-size:18px;margin:26px 0 8px;font-weight:600}
+p{margin:0 0 12px;max-width:68ch}a{color:var(--g)}ol,ul{padding-left:22px;margin:0 0 14px;max-width:68ch}li{margin:5px 0}
+.band{padding:clamp(28px,5vw,56px) max(5vw,16px)}.in{max-width:1080px;margin:auto}.mist{background:var(--mist)}
+button{font:inherit;color:inherit;min-height:44px;cursor:pointer}button:focus-visible,a:focus-visible,summary:focus-visible{outline:3px solid var(--g);outline-offset:2px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style></head><body>
+<style>
+.day{margin-top:22px}.row{display:grid;grid-template-columns:150px 1fr;gap:12px;align-items:center;border-top:1px solid var(--line);padding:9px 0}
+.row b{font-weight:600;line-height:1.2}.track{position:relative;height:34px;background:linear-gradient(90deg,var(--line) 1px,transparent 1px) 0 0/25% 100%}
+.track i{position:absolute;top:3px;height:28px;border-radius:5px;font:600 13px/28px "Anek Tamil",sans-serif;padding:0 6px;color:#fff;transform:translateX(-50%);white-space:nowrap}
+.track i.s{background:var(--bg)!important;border:2px solid;line-height:24px;color:var(--ink)}
+.hrs{display:grid;grid-template-columns:repeat(4,1fr);color:var(--soft);font-size:13px}
+@media(max-width:600px){.row{grid-template-columns:1fr;gap:4px}.rowh{display:none}}
+</style>
+<header class="band"><div class="in"><h1>6 channel-ல ஒரு நாள் எப்படி போகும்</h1>
+<p>நிறம் நிறைஞ்ச கட்டம் full video. வெறும் கோடு போட்ட கட்டம் Short, அதே Instagram Reel. எல்லாம் இந்திய நேரம். காலத்தைத் தாண்டி நேரம் என் suggestion.</p>
+<div class="day" id="day"></div></div></header>
+<style>
+.tabs{display:flex;gap:8px;overflow-x:auto;padding-bottom:10px}.tabs button{flex:none;border:1px solid var(--line);background:var(--bg);border-radius:8px;padding:0 14px;font-weight:500}
+.tabs button[aria-selected=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.box{position:relative;background:var(--bg);border:1px solid var(--line);border-radius:10px;padding:14px;margin:0 0 6px;white-space:pre-wrap;overflow-wrap:anywhere}
+.cp{border:0;background:var(--g);color:var(--on);border-radius:8px;padding:0 16px;font-weight:600;margin-bottom:8px}
+details{border-top:1px solid var(--line)}summary{cursor:pointer;padding:12px 0;display:grid;grid-template-columns:30px 1fr;gap:6px;list-style:none;min-height:44px}summary::-webkit-details-marker{display:none}summary span:first-child{color:var(--soft);font-variant-numeric:tabular-nums}summary em{font-style:normal;color:var(--soft);font-size:14px;display:block}
+.sc{padding:0 0 16px 36px}.sc h4{margin:14px 0 4px;font-size:15px;color:var(--g)}.sc p{margin:0 0 6px}
+dl{display:grid;grid-template-columns:130px 1fr;gap:8px 14px;margin:0;max-width:80ch}dt{color:var(--soft)}dd{margin:0}
+@media(max-width:600px){dl{grid-template-columns:1fr;gap:0}dd{margin-bottom:10px}.sc{padding-left:0}}
+</style>
+<main class="band mist"><div class="in"><h2>Channel-ஐ தொடுங்க: videos, scripts, description</h2><div class="tabs" id="tabs" role="tablist"></div><div id="ch"></div></div></main>
+<section class="band"><div class="in"><h2>Short-ல இருந்து full video-க்கு எப்படி அனுப்புறோம்</h2>
+<ol><li><b>Short / Reel கடைசி 3 நொடி:</b> குரல்ல சொல்றோம், screen-லயும் காட்டுறோம்: "Full video YouTube-ல".</li>
+<li><b>YouTube Short:</b> description-ல போடுற link தொட முடியாது. "Related video"-னு ஒரு இடம் இருக்கு, அதுல full video-வைப் போட்டா Short மேலயே தொடக்கூடிய link வரும். இது YouTube Studio-ல Short-க்கு ஒரு தடவை கையால போடணும்: Content → Short → Related video → Save.</li>
+<li><b>Instagram Reel:</b> caption-ல link தொட முடியாது. அதனால bio-ல YouTube channel link ஒரே தடவை போடணும். Caption-ல "Full video: link in bio"-னு வரும்.</li>
+<li><b>Full video:</b> description-ல அடுத்த video, playlist link வரும். கடைசி 20 நொடி அடுத்த video காட்டுற end screen-க்கு இடம் விடுறோம்.</li></ol>
+<h3>Instagram bio-ல link போட</h3><p>Instagram app → Edit profile → Links → Add external link → உங்க YouTube channel link → Done.</p>
+</div></section>
+<section class="band mist"><div class="in"><h2>ஒரு video எப்படி உருவாகுது</h2>
+<ol><li><b>Script:</b> உண்மை, கணக்கு check பண்ணி எழுதுறோம்.</li><li><b>Voice:</b> உங்க குரல்ல Kaggle உருவாக்குது.</li><li><b>Editing:</b> படம், எழுத்து, sound சேர்த்து GitHub video ஆக்குது. அந்த video-ல இருந்தே Short-ம் வெட்டுது.</li><li><b>உங்க OK:</b> ஒவ்வொரு channel-ஓட முதல் video-வுக்கு கண்டிப்பா. Money Mastery, Galaxy Tech Corner-க்கு எல்லா video-வுக்கும்.</li><li><b>Post:</b> YouTube-க்கு நேரா, Instagram-க்கு Buffer வழியா.</li><li><b>Telegram:</b> தினமும் இரவு 8 மணிக்கு எல்லா channel status.</li></ol>
+<h2 style="margin-top:32px">செவ்வாய் 29 Dec வரைக்கும் test</h2>
+<ol><li><b>YouTube:</b> 6 channel-லயும் ஒரு sample private-ஆ upload. சரியான channel-ல போகுதான்னு பாக்குறோம்.</li><li><b>Instagram:</b> private test கிடையாது, போட்டா எல்லாருக்கும் தெரியும். அதனால நீங்க OK சொன்ன Reel மட்டும் போகும். முதல்ல Money Mastery, Galaxy Tech Corner.</li><li><b>புது accounts</b> (Vazhithondral, Nattu Boltu): 3-4 நாள் சாதாரணமா use பண்ணின பிறகு Reel.</li></ol></div></section>
+<script>{
+const C=/*DATA*/;
+const $=i=>document.getElementById(i),e=s=>String(s).replace(/[&<>"']/g,c=>'&#'+c.charCodeAt(0)+';');
+const at=t=>{const[h,m]=t.split(':');return (+h+m/60)/24*100},lab=t=>{let[h,m]=t.split(':');h=+h;return (h%12||12)+(m=='00'?'':':'+m)+(h<12?' AM':' PM')};
+$('day').innerHTML='<div class="row rowh" style="border:0;padding:0"><span></span><div class="hrs"><span>12 AM</span><span>6 AM</span><span>12 PM</span><span>6 PM</span></div></div>'+C.map(c=>`<div class="row"><b>${e(c.name)}</b><div class="track"><i style="left:${at(c.long[0])}%;background:${c.color}">${lab(c.long[0])}</i>${c.short[0]?c.short[0].split(', ').map(t=>`<i class="s" style="left:${at(t)}%;border-color:${c.color}">${lab(t)}</i>`).join(''):''}</div></div>`).join('');
+$('tabs').innerHTML=C.map(c=>`<button role="tab" data-c="${c.id}">${e(c.name)}</button>`).join('');
+const cache={};
+const rows=(k,L)=>L.map(([n,t,ok])=>`<details data-k="${k}" data-n="${n}"><summary><span>${n}</span><span>${e(t)}<em>${ok?'Script ரெடி, தொட்டுப் படிங்க':'Script இனிமே எழுதணும்'}</em></span></summary><div class="sc">${ok?'':'<p>தலைப்பு மட்டும் முடிவாகி இருக்கு.</p>'}</div></details>`).join('');
+const copy=(id,t)=>`<button class="cp" data-t="${id}">Copy</button><div class="box" id="${id}">${e(t)}</div>`;
+function show(id){const c=C.find(x=>x.id==id)||C[0];document.querySelectorAll('#tabs button').forEach(b=>b.setAttribute('aria-selected',b.dataset.c==c.id));
+$('ch').innerHTML=`<h3>${e(c.name)}</h3><dl><dt>என்ன சொல்றோம்</dt><dd>${e(c.follow)}</dd><dt>Video ஆரம்பம்</dt><dd>${e(c.open)}</dd><dt>Full video</dt><dd>${lab(c.long[0])}, ${e(c.long[1])}</dd><dt>Short எப்படி</dt><dd>${c.short[0]?c.short[0].split(', ').map(lab).join(', ')+'. ':''}${e(c.cut)}</dd><dt>Short கடைசி வரி</dt><dd>${e(c.end)}</dd><dt>Instagram</dt><dd>${e(c.ig||'இப்போதைக்கு இல்ல')}</dd></dl>
+<h3>Channel description</h3><p>YouTube Studio → Customisation → Profile → Description-ல paste பண்ணுங்க.</p>${copy('d1',c.desc)}
+<h3>Channel keywords</h3><p>YouTube Studio → Settings → Channel → Basic info → Keywords.</p>${copy('d2',c.keys)}${c.bio?`<h3>Instagram bio</h3>${copy('d3',c.bio)}`:''}
+<h3>முதல் ${c.list.length} videos (script ரெடி: ${c.done})</h3>${rows(c.id,c.list)}${c.shorts?`<h3>தனி Shorts scripts: ${c.shorts.length}</h3>${rows('shorts',c.shorts)}`:''}`}
+$('tabs').addEventListener('click',v=>{const b=v.target.closest('button');if(b){show(b.dataset.c);try{localStorage.setItem('ch',b.dataset.c)}catch{}}});
+$('ch').addEventListener('click',async v=>{const b=v.target.closest('.cp');if(!b)return;const x=$(b.dataset.t);try{await navigator.clipboard.writeText(x.textContent);b.textContent='Copied'}catch{const r=document.createRange();r.selectNodeContents(x);getSelection().removeAllRanges();getSelection().addRange(r);b.textContent='Select ஆகிடுச்சு, copy பண்ணுங்க'}setTimeout(()=>b.textContent='Copy',2500)});
+$('ch').addEventListener('toggle',async v=>{const d=v.target,k=d.dataset.k;if(!d.open||d.dataset.ok)return;const o=d.querySelector('.sc');try{cache[k]=cache[k]||await(await fetch(`data/${k}.json`)).json();const r=cache[k].find(x=>x.n==d.dataset.n);if(r.s.length)o.innerHTML=r.s.map(([n,L])=>`<h4>${e(n)}</h4>`+L.map(l=>`<p>${e(l)}</p>`).join('')).join('');d.dataset.ok=1}catch{o.textContent='Load ஆகல. மூடிட்டு திரும்ப திறங்க.'}},true);
+let s='fintech';try{s=localStorage.getItem('ch')||s}catch{}show(s);
+}</script></body></html>
