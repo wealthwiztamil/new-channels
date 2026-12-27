@@ -10,4 +10,4 @@ Bank-க்கு இது எப்படி தெரியும்? இவ�
 செலவை குறைக்க முடியலனா? 2 வழி. || 2 Ways || big
 First, bill date-க்கு முன்னாடியே ஒரு பகுதியை கட்டிடுங்க. || Pay Before the Bill Date || list:1
 Second, limit-ஐ increase பண்ண கேளுங்க. 40,000 divided by 1,50,000, 27%. ஆனா செலவை increase பண்ணாதீங்க! || ₹40,000 ÷ ₹1,50,000 = 27% || calc:40000/150000=0.267
-இதை save பண்ணி வச்சுக்கோங்க. Tamil Fintech-ஐ follow பண்ணுங்க. || Save This || big
+இதை save பண்ணி வச்சுக்கோங்க. Money Mastery Tamil-ஐ follow பண்ணுங்க. || Save This || big

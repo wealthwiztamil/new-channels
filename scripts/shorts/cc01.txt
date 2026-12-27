@@ -9,4 +9,4 @@ Example-க்கு, மாசம் 3.5%-னு வச்சுப்போம
 மொத்தம் 785 rupees. நீங்க கட்டின 1,000-ல, loan குறைஞ்சது 215 rupees மட்டும் தான்! || ₹1,000 − ₹785 = ₹215 || calc:1000-785=215
 இன்னொரு shock. புதுசா வாங்குற பொருளுக்கும், first day-ல இருந்தே interest. || New Purchases: Interest from Day 1 || warn
 அதனால, Total Due-ஐ கட்டுங்க. முடியலனா, முடிஞ்ச அளவு அதிகமா கட்டுங்க. || Pay the Total Due || big
-Part 2-ல, 45 days interest இல்லாம வாங்குறது எப்படினு சொல்றேன். Tamil Fintech-ஐ follow பண்ணுங்க. || Follow for Part 2 || big
+Part 2-ல, 45 days interest இல்லாம வாங்குறது எப்படினு சொல்றேன். Money Mastery Tamil-ஐ follow பண்ணுங்க. || Follow for Part 2 || big
