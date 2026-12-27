@@ -30,6 +30,9 @@ def main():
         if a=='comp+':L.append(dict(handle='@'+h[1],c=c if c in K.BY or c in('old','nanban') else ''))
         put(f,L[-25:])
     elif a=='lead':f=R+'/state/leads.json';put(f,J(f,[])[-2000:]+[dict(at=NOW.isoformat(timespec='minutes'),c=c,v=n[:20],how=t[:30])])
+    elif a=='oldnow':   # the older channel's own step "post": its next episode, right now
+        import urllib.request
+        r=urllib.request.Request('https://api.github.com/repos/wealthwiztamil/tamil-shorts/actions/workflows/daily.yml/dispatches',json.dumps(dict(ref='main',inputs=dict(step='post'))).encode(),{'Authorization':'Bearer '+os.environ.get('OLD_REPO_READ_TOKEN','').strip(),'Accept':'application/vnd.github+json','User-Agent':'app'});urllib.request.urlopen(r,timeout=40).read()
     else:sys.exit('unknown order')
     return 'saved'
 def note(kind,c,t,x=''):

@@ -1,0 +1,34 @@
+name: Copies to watch in the app
+# Branch "view" holds one single commit with encrypted small copies; it is replaced each time, so the repository does not grow.
+on:
+  schedule: [{cron: "20 19 * * *"}]   # 00:50 IST: the next videos of the older channel
+  workflow_dispatch:
+    inputs:
+      what: {description: "channel and number that has just been made, for example: gtc 2", default: ""}
+permissions: {contents: write, actions: write}
+concurrency: {group: view, cancel-in-progress: false}
+jobs:
+  view:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v5
+      - if: inputs.what != ''
+        id: k
+        env: {WHAT: "${{ inputs.what }}"}
+        run: set -- $WHAT; echo "key=stock-$1-$(printf %03d "$2")-" >> "$GITHUB_OUTPUT"; mkdir -p /tmp/stock
+      - if: inputs.what != ''
+        uses: actions/cache/restore@v4
+        with: {path: /tmp/stock, key: "${{ steps.k.outputs.key }}none", restore-keys: "${{ steps.k.outputs.key }}"}
+      - env:
+          DASH_PASSWORD: ${{ secrets.DASH_PASSWORD }}
+          OLD_REPO_READ_TOKEN: ${{ secrets.OLD_REPO_READ_TOKEN }}
+          GH_TOKEN: ${{ github.token }}
+          WHAT: ${{ inputs.what }}
+        run: |
+          which ffmpeg >/dev/null || { sudo apt-get update -qq; sudo apt-get install -y -qq ffmpeg >/dev/null; }
+          python3 -m pip install -q --break-system-packages cryptography
+          U="https://x-access-token:$GH_TOKEN@github.com/$GITHUB_REPOSITORY"; git clone -q --depth 1 -b view "$U" /tmp/view 2>/dev/null || mkdir -p /tmp/view; rm -rf /tmp/view/.git
+          python3 tools/view.py /tmp/view $([ -n "$WHAT" ] && echo /tmp/stock)
+          cd /tmp/view; du -sh .; git init -q -b view; git config user.name "github-actions[bot]"; git config user.email "41898282+github-actions[bot]@users.noreply.github.com"; git add -A; git commit -q --allow-empty -m "Encrypted copies to watch"; git push -q -f "$U" view
+          gh workflow run dash.yml --ref main -R "$GITHUB_REPOSITORY"

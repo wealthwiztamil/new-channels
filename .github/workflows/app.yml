@@ -13,7 +13,7 @@ jobs:
     steps:
       - uses: actions/checkout@v5
       - id: o
-        env: {CMD: "${{ inputs.cmd }}"}
+        env: {CMD: "${{ inputs.cmd }}", OLD_REPO_READ_TOKEN: "${{ secrets.OLD_REPO_READ_TOKEN }}"}
         run: |
           git config user.name "github-actions[bot]"; git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           python3 tools/app.py

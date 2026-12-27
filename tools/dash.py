@@ -9,12 +9,13 @@ IST=D.timezone(D.timedelta(hours=5,minutes=30));NOW=D.datetime.now(IST);g=lambda
 import pub,reels,english as EN,control as K
 numbers=pub.numbers
 def old():
+    global OLDP,OLDR
     t=g('OLD_REPO_READ_TOKEN')
     if not t:return None
     try:
         def get(p):return json.load(urllib.request.urlopen(urllib.request.Request('https://api.github.com/repos/wealthwiztamil/tamil-shorts/'+p,headers={'Authorization':'Bearer '+t,'Accept':'application/vnd.github+json','User-Agent':'dash'}),timeout=60))
         T=get('git/trees/main?recursive=1')['tree'];n=sum(x['path'].startswith('data/year/scripts/') and x['path'].endswith('.json') for x in T);s=json.loads(base64.b64decode(get('git/blobs/'+next(x['sha'] for x in T if x['path']=='data/year/state.json'))['content']));P=s.get('posted',{}).values();v=(s.get('voice') or {}).get('episodes',[]);rd=s.get('ready',[]);td=sum(str(p.get('slot','')).startswith(NOW.date().isoformat()) for p in P)
-        global OLDP;OLDP=[dict(at=str(p.get('slot',''))[:16],yt=p.get('youtube') or '',ig=p.get('instagram_link') or ('x' if p.get('buffer_post') else ''),t=EN.name('old',p.get('episode',0),p.get('title',''))) for p in list(P)];global OLDR;OLDR=rd;return dict(posted=len(P),ready=len(rd),rendering=0,voice_done=0,voice_running=len(v),script=n-len(P)-len(rd)-len(v),today=td)
+        OLDP=[dict(at=str(p.get('slot',''))[:16],yt=p.get('youtube') or '',ig=p.get('instagram_link') or ('x' if p.get('buffer_post') else ''),t=EN.name('old',p.get('episode',0),p.get('title',''))) for p in list(P)];OLDR=rd;return dict(posted=len(P),ready=len(rd),rendering=0,voice_done=0,voice_running=len(v),script=n-len(P)-len(rd)-len(v),today=td)
     except Exception as e:print('older channel not read:',type(e).__name__);return None
 OLDP=[];OLDR=[];J=lambda f,d:json.load(open(R+f)) if os.path.exists(R+f) else d
 def comments(c):
@@ -46,7 +47,7 @@ def plan(c,w,T):
     o=[];d0=NOW.date()-D.timedelta(days=1)
     if c['id']=='old':
         by={p['at']:p for p in OLDP[-40:]}
-        for i in range(9):
+        for i in range(37):
             d=(d0+D.timedelta(days=i)).isoformat()
             for t in(('07:11','15:11','23:11') if d<'2027-01-12' else ('11:11','23:11')):
                 p=by.get(f'{d}T{t}',{});o+=[[d,t,'Short','',p.get('t',''),p.get('yt',''),'',''],[d,t,'Reel','',p.get('t',''),'',p.get('ig',''),'']]
@@ -59,7 +60,7 @@ def plan(c,w,T):
     why='Waiting for your OK' if [n for n in w.get('ready',[]) if K.verdict(c['id'],n)!='ok'] else 'Editing' if w.get('rendering') else 'Voice recording' if w.get('voice_running') else 'No video made yet'
     if K.paused(c['id']):why='Paused by you'
     known=set()
-    for i in range(9):
+    for i in range(37):
         d=(d0+D.timedelta(days=i)).isoformat()
         for t,k in [(l,'Full video')]+[(x,'Short') for x in sh]:
             n,yt,r=P.get((f'{d}T{t}',k),('','',''));known.add((f'{d}T{t}',k));o.append([d,t,k,n,T.get(int(n),'') if n else '',yt,'','' if n else why])
@@ -107,6 +108,11 @@ if __name__=='__main__':
         v=f"{V}/{c['id']}.mp4"
         if os.path.exists(v):n='intro_'+c['id'];iv=os.urandom(12);open(f'{O}/{n}.enc','wb').write(iv+AESGCM(key).encrypt(iv,open(v,'rb').read(),n.encode()));m['intros'].append(c['id'])
     if os.path.isdir(R+'/docs/files'):shutil.copytree(R+'/docs/files',O+'/docs')
+    m['watch']=[]
+    for f in glob.glob(os.environ.get('VIEW','/tmp/view')+'/*.enc'):   # encrypted already, with the same key
+        n=os.path.basename(f)[:-4]
+        if re.fullmatch(r'[a-z]+_\d+\w*',n):shutil.copy(f,f'{O}/w_{n}.enc');m['watch'].append(n)
+    json.dump(dict(subs=[[c['id'],c['name'],c['num']['subs']] for c in m['ch'] if c.get('num')],hot=[[x['handle'],v['id'],v['t'],v['d']] for x in m['rivals'] for v in x.get('videos',[]) if v['hot'] and v['d']>=100 and v['at']>=(NOW-D.timedelta(days=5)).date().isoformat()]),open('/tmp/facts.json','w'))
     enc('main',m)
     for k,L in det.items():enc(k,L)
     json.dump(dict(salt=base64.b64encode(salt).decode(),n=N),open(O+'/lock.json','w'));print('built',len(m['ch']),'channels,',sum(len(x) for x in det.values()),'videos')
