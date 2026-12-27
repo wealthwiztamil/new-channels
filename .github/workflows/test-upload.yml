@@ -1,0 +1,35 @@
+name: Private test upload
+# Sends one 20-second clip without voice (branch test-clips) to each channel named, always private.
+on:
+  workflow_dispatch:
+    inputs:
+      channels:
+        description: "channels, for example: fintech gtc"
+        required: true
+permissions:
+  contents: read
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/checkout@v5
+        with: {ref: test-clips, path: clips}
+      - env:
+          WANT: ${{ inputs.channels }}
+          YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+          YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+          K_fintech: ${{ secrets.YT_REFRESH_MONEY }}
+          K_gtc: ${{ secrets.YT_REFRESH_GTC }}
+          K_wallet: ${{ secrets.YT_REFRESH_WALLET }}
+          K_vazhi: ${{ secrets.YT_REFRESH_VAZHI }}
+          K_nattu: ${{ secrets.YT_REFRESH_NATTU }}
+          K_kalam: ${{ secrets.YT_REFRESH_KALAM }}
+        run: |
+          bad=0
+          for c in $WANT; do
+            case "$c" in fintech|gtc|wallet|vazhi|nattu|kalam) ;; *) echo "unknown channel"; exit 1;; esac
+            k="K_$c"; YT_REFRESH="${!k}" python3 tools/upload.py "$c" "clips/$c.mp4" "Private test, can be deleted" || bad=1
+          done
+          exit $bad
