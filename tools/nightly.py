@@ -24,7 +24,7 @@ def start():
     for c in K.CH:
         c=c['id'];w=W[c]
         if K.paused(c) or w.get('voice_running'):continue
-        n=next((n for n in A['ok'].get(c,[]) if not K.skipped(c,n) and str(n) not in w['posted'] and not any(n in w.get(k,[]) for k in('voice_done','rendering','ready'))),None)
+        n=next((n for n in K.order(c,A['ok'].get(c,[])) if not K.skipped(c,n) and str(n) not in w['posted'] and not any(n in w.get(k,[]) for k in('voice_done','rendering','ready'))),None)
         if n is None:continue
         P=[[]]
         try:T=lines(c,n)
