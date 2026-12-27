@@ -8,7 +8,12 @@ now=lambda:D.datetime.now(IST);e=lambda s:html.escape(str(s),quote=False)
 def tg(m,**q):
     d=urllib.parse.urlencode({k:json.dumps(v) if isinstance(v,(dict,list)) else v for k,v in q.items()}).encode();return json.load(urllib.request.urlopen(f'{API}/bot{T}/{m}',d,timeout=60))['result']
 def say(t,kb=None):
-    q=dict(chat_id=ME,text=t[:4000],parse_mode='HTML',disable_web_page_preview='true')
+    P=['']
+    for b in t.split('\n\n'):   # a long report goes as several messages, never cut in the middle
+        if len(P[-1])+len(b)>3800:P.append('')
+        P[-1]+=('\n\n' if P[-1] else '')+b[:3800]
+    for x in P[:-1]:tg('sendMessage',chat_id=ME,text=x,parse_mode='HTML',disable_web_page_preview='true')
+    t=P[-1];q=dict(chat_id=ME,text=t[:4000],parse_mode='HTML',disable_web_page_preview='true')
     if kb:q['reply_markup']=dict(inline_keyboard=[[dict(text=a,callback_data=b) for a,b in r] for r in kb])
     tg('sendMessage',**q)
 MENU=[[('📊 Status','status'),('⚠️ பிரச்சனை','alerts')],[('📦 எத்தனை நாளைக்கு இருக்கு','stock')],[('⏸ நிறுத்து','p?'),('▶️ திரும்ப ஆரம்பி','r?')],[('🕐 நேரம் மாத்து','t?'),('⏭ Video விடு','s?')],[('💡 Topic சேர்','i?'),('📝 குறிப்பு','n!')],[('⚙️ இப்ப இருக்கிற settings','set')]]
@@ -122,11 +127,13 @@ def words(t,s):
         d['times'].setdefault(p[1],{})[p[2]]=L[0] if p[2]=='long' else sorted(L);K.save(d);return f"🕐 <b>{nm(p[1])}</b> {'Full video' if p[2]=='long' else 'Short'}: {', '.join(L)}. அடுத்த post-ல இருந்து இந்த நேரம்.",None
 def run():
     s=json.load(open(SF)) if os.path.exists(SF) else {};end=time.time()+int(g('WAIT') or 5);n=0;stop=time.time()+50*60
+    one=g('UPDATE')
+    if not one and os.path.exists(R+'/state/worker.json'):return print('the Worker listens now')   # Telegram allows only one listener
     while time.time()<min(end,stop):
-        U=tg('getUpdates',offset=s.get('offset',0),timeout=min(25,max(1,int(end-time.time()))),allowed_updates=['message','callback_query'])
+        U=[json.loads(one)] if one else tg('getUpdates',offset=s.get('offset',0),timeout=min(25,max(1,int(end-time.time()))),allowed_updates=['message','callback_query'])
         for u in U:
             s['offset']=u['update_id']+1;q=u.get('callback_query');m=u.get('message') or {};who=str((q or {}).get('from',{}).get('id') or m.get('chat',{}).get('id') or '')
-            if who!=ME:continue
+            if who!=ME and not one:continue   # the Worker has checked the chat already and leaves the number out
             n+=1
             try:
                 if q:
@@ -136,7 +143,9 @@ def run():
                 else:r=words(m['text'],s) if m.get('text') else voice(m,s) if m.get('voice') or m.get('audio') else ('எழுத்து இல்ல voice அனுப்புங்க, photo புரியாது.',None)
                 say(*(r or ('என்ன பண்ணணும்?',MENU)))
             except Exception as x:print('order failed:',type(x).__name__);say('⚠️ அது இப்ப முடியல. கொஞ்ச நேரம் கழிச்சு திரும்ப அனுப்புங்க.')
-            json.dump(s,open(SF,'w'));end=max(end,time.time()+STAY)
+            json.dump(s,open(SF,'w'))
+            if one:return
+            end=max(end,time.time()+STAY)
             if q and str(q.get('data','')).startswith(('ok:','redo:')):stop=min(stop,time.time()+(20 if q['data'].startswith('ok:') else STAY))   # an OK ends the listening, so that it is carried out at once
     print(n,'orders')
 if __name__=='__main__':

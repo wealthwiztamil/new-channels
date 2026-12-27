@@ -15,10 +15,10 @@ def fetch(b):
             if c['service']!='instagram':continue
             L=[];after=None;seen=set()
             for _ in range(5):   # the newest 500 are enough
-                P=q('query($i: PostsInput!, $a: String) { posts(input: $i, first: 100, after: $a) { pageInfo { hasNextPage endCursor } edges { node { text sentAt externalLink metrics { type value } } } } }',i=dict(organizationId=a['id'],filter=dict(channelIds=[c['id']],status=['sent'])),a=after)['posts']
+                P=q('query($i: PostsInput!, $a: String) { posts(input: $i, first: 100, after: $a) { pageInfo { hasNextPage endCursor } edges { node { id text sentAt externalLink metrics { type value } } } } }',i=dict(organizationId=a['id'],filter=dict(channelIds=[c['id']],status=['sent'])),a=after)['posts']
                 for x in P['edges']:
                     n=x['node'];m={str(k['type']).lower():k['value'] or 0 for k in n.get('metrics') or []};seen|=set(m)
-                    L.append(dict(t=(n['text'] or '').strip().split('\n')[0][:120],at=(n['sentAt'] or '')[:10],url=n['externalLink'] or '',**{k:next((int(m[z]) for z in Z if z in m),None) for k,Z in KEY.items()}))
+                    L.append(dict(t=(n['text'] or '').strip().split('\n')[0][:120],at=(n['sentAt'] or '')[:10],url=n['externalLink'] or '',id=n.get('id'),**{k:next((int(m[z]) for z in Z if z in m),None) for k,Z in KEY.items()}))
                 if not P['pageInfo']['hasNextPage']:break
                 after=P['pageInfo']['endCursor']
             o[c['name'].lower()]=L;print('@'+c['name'],len(L),'reels; numbers given:',', '.join(sorted(seen)) or 'none yet')

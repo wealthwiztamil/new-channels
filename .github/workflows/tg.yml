@@ -1,0 +1,31 @@
+name: Telegram, at once
+run-name: Telegram
+on:
+  workflow_dispatch:
+    inputs:
+      update: {description: "one Telegram update (from the Worker)", required: true}
+permissions: {contents: write, actions: write}
+concurrency: {group: tg, cancel-in-progress: false}
+jobs:
+  one:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v5
+      - run: python3 tools/bot.py
+        env:
+          UPDATE: ${{ inputs.update }}
+          ALERT_BOT_TOKEN: ${{ secrets.ALERT_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+          YT_API_KEY: ${{ secrets.YT_API_KEY }}
+          BUFFER_API_KEY: ${{ secrets.BUFFER_API_KEY }}
+          OLD_REPO_READ_TOKEN: ${{ secrets.OLD_REPO_READ_TOKEN }}
+      - name: Keep the orders
+        env: {GH_TOKEN: "${{ github.token }}"}
+        run: |
+          git config user.name "github-actions[bot]"; git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          for f in state/control.json state/notes.json state/bot.json; do [ -f $f ] && git add $f; done
+          git diff --cached --quiet && exit 0
+          new=$(git diff --cached --name-only | grep -c control.json || true); git commit -q -m "Orders from Telegram"
+          for i in 1 2 3; do git pull -q --rebase && git push -q && break; sleep 4; [ $i = 3 ] && exit 1; done
+          [ "$new" = 0 ] || gh workflow run post.yml --ref main -R "$GITHUB_REPOSITORY"

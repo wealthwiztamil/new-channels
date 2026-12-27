@@ -7,6 +7,7 @@ on:
       listen:
         description: "yes = only test the hearing with computer voices"
         default: ""
+      update: {description: "one update from the Worker (voice)", default: ""}
       minutes: {description: "seconds to listen (a new video: 2400)", default: ""}
 permissions:
   contents: write
@@ -43,6 +44,7 @@ jobs:
       - if: inputs.listen != 'yes'
         run: python3 tools/bot.py
         env:
+          UPDATE: ${{ inputs.update }}
           WAIT: ${{ inputs.minutes && format('{0}', inputs.minutes) || (github.event_name == 'workflow_dispatch' && '900' || '600') }}   # seconds without a message. GitHub starts the clock only every 30 to 40 minutes, so each run listens 10
       - name: Keep the orders
         if: always()

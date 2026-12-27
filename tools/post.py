@@ -18,10 +18,11 @@ def slots(c,n):
         if t>NOW+D.timedelta(minutes=20) and t.isoformat()[:16] not in busy:break
         d+=D.timedelta(days=1)
     q=sorted(at(d+D.timedelta(days=i),h) for i in(0,1) for h in s);return t,[x for x in q if x>t]
-def upload(c,m,f,when):
+def upload(c,m,f,when,public=False):
     import upload as U
     os.environ['YT_REFRESH']=g('K_'+c);t=U.token();b=dict(snippet=dict(title=m['title'],description=m['desc'],tags=m['tags'],categoryId='27',defaultLanguage='en' if c=='wallet' else 'ta',defaultAudioLanguage='en' if c=='wallet' else 'ta'),status=dict(privacyStatus='private',selfDeclaredMadeForKids=False,containsSyntheticMedia=True))
-    if when:b['status']['publishAt']=when.astimezone(D.timezone.utc).strftime('%Y-%m-%dT%H:%M:%SZ')
+    if public:b['status']['privacyStatus']='public'
+    elif when:b['status']['publishAt']=when.astimezone(D.timezone.utc).strftime('%Y-%m-%dT%H:%M:%SZ')
     r=urllib.request.Request('https://www.googleapis.com/upload/youtube/v3/videos?uploadType=resumable&part=snippet,status',json.dumps(b).encode(),{'Authorization':'Bearer '+t,'Content-Type':'application/json; charset=UTF-8','X-Upload-Content-Length':str(os.path.getsize(f)),'X-Upload-Content-Type':'video/mp4'})
     u=urllib.request.urlopen(r,timeout=60).headers['Location'];v=json.load(urllib.request.urlopen(urllib.request.Request(u,open(f,'rb').read(),{'Content-Type':'video/mp4','Authorization':'Bearer '+t},method='PUT'),timeout=1200))
     th=f[:-4]+'.jpg'
@@ -37,7 +38,7 @@ if __name__=='__main__':
     if a=='next':
         for c in K.CH:
             c=c['id']
-            for n in sorted(W[c].get('ready',[])):
+            for n in K.order(c,W[c].get('ready',[])):
                 if str(n) not in W[c]['posted'] and K.verdict(c,n)=='ok' and not K.paused(c) and not K.skipped(c,n):print(c,n);sys.exit()
         sys.exit()
     if a=='stopped':
@@ -52,11 +53,14 @@ if __name__=='__main__':
         W[c]['ready']=sorted(set(W[c].get('ready',[]))|{n});W[c]['failed']=[x for x in W[c].get('failed',[]) if x.get('n')!=n];save()
         tell(f"🎬 <b>{name}</b>: Video {n} ரெடி ({k} videos). பாத்துட்டு OK சொல்லுங்க.\nButton அழுத்தினா ஒரு நிமிஷத்துல பதில் வரும். ரொம்ப நேரம் கழிச்சு அழுத்தினா 40 நிமிஷம் வரைக்கும் ஆகலாம், ஒரு தடவை அழுத்தினா போதும்.",[('✅ OK, post பண்ணு',f'ok:{c}:{n}'),('🔁 திரும்ப பண்ணு',f'redo:{c}:{n}')]);print('in stock',c,n,k)
     if a=='post':
-        test=sys.argv[5:]==['test'];t,q=slots(c,n);o=dict(at=t.isoformat(timespec='minutes'),shorts=[])
+        test=sys.argv[5:]==['test'];t,q=slots(c,n);A='' if test else K.at(c,n);now_=A=='now'
+        if A:   # the owner chose the time in the app
+            t=NOW if now_ else D.datetime.fromisoformat(A).replace(tzinfo=IST);now_=now_ or t<NOW+D.timedelta(minutes=5);q=[x for x in q if x>t] or [t+D.timedelta(hours=3)]
+        o=dict(at=t.isoformat(timespec='minutes'),shorts=[])
         try:
             for m,f in I:
                 if not os.path.exists(f):print('not there',f);continue
-                if m['kind']=='long':o['yt']=upload(c,m,f,None if test else t);continue
+                if m['kind']=='long':o['yt']=upload(c,m,f,None if test else t,now_);continue
                 p=next((x for y,x in zip(meta.cuts(c,n),I[1:]) if x[0]['key']==m['key']),None);cut=next(y for y in meta.cuts(c,n) if meta.key(y)==m['key']);m=meta.short(c,n,cut,o.get('yt',''));w=q.pop(0) if q else t+D.timedelta(hours=3)
                 e=dict(at=w.isoformat(timespec='minutes'),yt=upload(c,m,f,None if test else w));o['shorts'].append(e)
                 if not test and K.BY[c].get('buffer')=='new' and g('BUFFER_API_KEY'):

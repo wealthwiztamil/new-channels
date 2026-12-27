@@ -1,0 +1,32 @@
+name: Door (Cloudflare Worker)
+# Puts worker/w.js on Cloudflare with its secrets and turns Telegram to it: buttons and "report" then answer at once.
+on: {workflow_dispatch: {}}
+permissions: {contents: write}
+jobs:
+  put:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v5
+      - env:
+          A: ${{ secrets.CF_ACCOUNT_ID }}
+          CF: ${{ secrets.CF_WORKER_TOKEN }}
+          GH: ${{ secrets.APP_GITHUB_TOKEN }}
+          DASH_PASSWORD: ${{ secrets.DASH_PASSWORD }}
+          TG: ${{ secrets.ALERT_BOT_TOKEN }}
+          ME: ${{ secrets.TELEGRAM_CHAT_ID }}
+        run: |
+          for k in A CF GH DASH_PASSWORD TG ME; do [ -n "${!k}" ] || { echo "missing: $k"; exit 1; }; done
+          c=$(curl -sS -o /dev/null -w '%{http_code}' -H "Authorization: Bearer $GH" https://api.github.com/repos/wealthwiztamil/new-channels/actions/workflows); echo "GitHub key: $c"; [ "$c" = 200 ]
+          K=$(python3 tools/appkey.py); echo "::add-mask::$K"; S=$(printf 'tg%s' "$K" | sha256sum | cut -c1-48); echo "::add-mask::$S"; export K S
+          U=https://api.cloudflare.com/client/v4/accounts/$A/workers; q() { curl -sS -H "Authorization: Bearer $CF" "$@"; }; ok() { python3 -c "import json,sys;d=json.load(sys.stdin);print('$1',d.get('success'),[e.get('message') for e in d.get('errors') or []]);sys.exit(not d.get('success'))"; }
+          python3 -c "import json,os;json.dump(dict(main_module='w.js',compatibility_date='2026-01-01',bindings=[dict(type='secret_text',name=n,text=os.environ[v].strip()) for n,v in dict(GH_TOKEN='GH',APP_KEY='K',TG_SECRET='S',TG_TOKEN='TG',ME='ME').items()]),open('/tmp/m.json','w'))"
+          q -X PUT "$U/scripts/my-channels" -F 'metadata=@/tmp/m.json;type=application/json' -F 'w.js=@worker/w.js;type=application/javascript+module' | ok upload; rm /tmp/m.json
+          D=$(q "$U/subdomain" | python3 -c "import json,sys;print((json.load(sys.stdin).get('result') or {}).get('subdomain') or '')")
+          if [ -z "$D" ]; then D="galaxy-$(printf %s "$A" | sha256sum | cut -c1-8)"; q -X PUT "$U/subdomain" -H 'Content-Type: application/json' -d "{\"subdomain\":\"$D\"}" | ok subdomain; fi
+          q -X POST "$U/scripts/my-channels/subdomain" -H 'Content-Type: application/json' -d '{"enabled":true}' | ok open
+          W="https://my-channels.$D.workers.dev"; for i in $(seq 20); do [ "$(curl -sS -o /dev/null -w '%{http_code}' $W || true)" = 200 ] && break; sleep 6; done; curl -sS $W; echo
+          [ "$(curl -sS -o /dev/null -w '%{http_code}' -X POST $W/app -d '{}')" = 403 ] && echo "a stranger is refused"
+          curl -sS "https://api.telegram.org/bot$TG/setWebhook" --form-string url="$W/tg" --form-string secret_token="$S" --form-string 'allowed_updates=["message","callback_query"]' --form-string drop_pending_updates=false; echo
+          echo "{\"url\":\"$W\"}" > state/worker.json; git config user.name "github-actions[bot]"; git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add state/worker.json; git diff --cached --quiet || { git commit -q -m "Door is open"; git pull -q --rebase; git push -q; }

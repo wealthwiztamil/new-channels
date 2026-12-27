@@ -21,7 +21,9 @@ jobs:
     steps:
       - uses: actions/checkout@v5
       - name: Problems
-        run: python3 tools/health.py send
+        run: |
+          python3 tools/health.py send
+          python3 tools/live.py || echo 'links not told now'
         env:
           YT_API_KEY: ${{ secrets.YT_API_KEY }}
           CHECK_KEYS: "1"   # a new channel: add its key below
@@ -33,6 +35,7 @@ jobs:
           YT_REFRESH_VAZHI: ${{ secrets.YT_REFRESH_VAZHI }}
           YT_REFRESH_NATTU: ${{ secrets.YT_REFRESH_NATTU }}
           YT_REFRESH_KALAM: ${{ secrets.YT_REFRESH_KALAM }}
+          OLD_REPO_READ_TOKEN: ${{ secrets.OLD_REPO_READ_TOKEN }}
           BUFFER_API_KEY: ${{ secrets.BUFFER_API_KEY }}
           ALERT_BOT_TOKEN: ${{ secrets.ALERT_BOT_TOKEN }}
           TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
@@ -55,9 +58,9 @@ jobs:
       - name: Remember numbers and alerts
         run: |
           git config user.name "github-actions[bot]"; git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add state/alerts.json; [ -f state/english.json ] && git add state/english.json; [ -f state/history.json ] && git add state/history.json
+          git add state/alerts.json; [ -f state/told.json ] && git add state/told.json; [ -f state/english.json ] && git add state/english.json; [ -f state/history.json ] && git add state/history.json
           # numbers change all day; keep one commit a day for them, and one whenever an alert changes
-          git diff --cached --quiet -- state/alerts.json state/english.json && [ "$(git log -1 --format=%cs -- state/history.json)" = "$(date -u +%F)" ] && exit 0
+          git diff --cached --quiet -- state/alerts.json state/english.json state/told.json && [ "$(git log -1 --format=%cs -- state/history.json)" = "$(date -u +%F)" ] && exit 0
           git diff --cached --quiet && exit 0
           git commit -q -m "Numbers and alerts" && git pull -q --rebase && git push -q || echo "kept for the next run"
       - if: steps.build.outputs.made == 'yes'

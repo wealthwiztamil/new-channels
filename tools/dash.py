@@ -1,12 +1,12 @@
 """dash.py <out folder>: data for the owner's own app. Everything is encrypted with DASH_PASSWORD (PBKDF2-SHA256, AES-256-GCM); without it only noise can be read.
 Optional: YT_API_KEY (public numbers of every channel), OLD_REPO_READ_TOKEN (stages of the older channel)."""
-import base64,datetime as D,glob,json,os,shutil,sys,urllib.parse,urllib.request
+import base64,datetime as D,glob,json,os,re,shutil,sys,urllib.parse,urllib.request
 from cryptography.hazmat.primitives.ciphers.aead import AESGCM
 from cryptography.hazmat.primitives.kdf.pbkdf2 import PBKDF2HMAC
 from cryptography.hazmat.primitives import hashes
 R=os.path.dirname(os.path.dirname(os.path.abspath(__file__)));sys.path.insert(0,R+'/tools');import lint
 IST=D.timezone(D.timedelta(hours=5,minutes=30));NOW=D.datetime.now(IST);g=lambda k:os.environ.get(k,'').strip();O=sys.argv[1];ST=['voice_running','voice_done','rendering','ready']
-import pub,reels,english as EN
+import pub,reels,english as EN,control as K
 numbers=pub.numbers
 def old():
     t=g('OLD_REPO_READ_TOKEN')
@@ -14,9 +14,32 @@ def old():
     try:
         def get(p):return json.load(urllib.request.urlopen(urllib.request.Request('https://api.github.com/repos/wealthwiztamil/tamil-shorts/'+p,headers={'Authorization':'Bearer '+t,'Accept':'application/vnd.github+json','User-Agent':'dash'}),timeout=60))
         T=get('git/trees/main?recursive=1')['tree'];n=sum(x['path'].startswith('data/year/scripts/') and x['path'].endswith('.json') for x in T);s=json.loads(base64.b64decode(get('git/blobs/'+next(x['sha'] for x in T if x['path']=='data/year/state.json'))['content']));P=s.get('posted',{}).values();v=(s.get('voice') or {}).get('episodes',[]);rd=s.get('ready',[]);td=sum(str(p.get('slot','')).startswith(NOW.date().isoformat()) for p in P)
-        global OLDP;OLDP=[dict(at=str(p.get('slot',''))[:16],yt=p.get('youtube') or '',ig=p.get('instagram_link') or ('x' if p.get('buffer_post') else ''),t=EN.name('old',p.get('episode',0),p.get('title',''))) for p in list(P)];return dict(posted=len(P),ready=len(rd),rendering=0,voice_done=0,voice_running=len(v),script=n-len(P)-len(rd)-len(v),today=td)
+        global OLDP;OLDP=[dict(at=str(p.get('slot',''))[:16],yt=p.get('youtube') or '',ig=p.get('instagram_link') or ('x' if p.get('buffer_post') else ''),t=EN.name('old',p.get('episode',0),p.get('title',''))) for p in list(P)];global OLDR;OLDR=rd;return dict(posted=len(P),ready=len(rd),rendering=0,voice_done=0,voice_running=len(v),script=n-len(P)-len(rd)-len(v),today=td)
     except Exception as e:print('older channel not read:',type(e).__name__);return None
-OLDP=[]
+OLDP=[];OLDR=[];J=lambda f,d:json.load(open(R+f)) if os.path.exists(R+f) else d
+def comments(c):
+    """the newest 20 comments of a channel; a question is marked"""
+    i=c.get('yt') or (c.get('num') or {}).get('id')
+    if not i or not g('YT_API_KEY'):return []
+    try:
+        o=[]
+        for x in pub.yt('commentThreads',part='snippet',allThreadsRelatedToChannelId=i,order='time',maxResults=20,textFormat='plainText')['items']:
+            s=x['snippet'];t=s['topLevelComment']['snippet'];w=t['textDisplay'][:300];o.append(dict(id=x['id'],v=s.get('videoId',''),t=w,by=t.get('authorDisplayName',''),at=t['publishedAt'][:10],r=s.get('totalReplyCount',0),q=bool(re.search(r'\?|எப்படி|என்ன|எங்க|எவ்வளவு|ஏன்|யார்|epdi|eppadi|enna|evlo|yen\b|how|what|which|why|price|cost',w,re.I))))
+        return o
+    except Exception as e:print(c['name'],'comments not read:',type(e).__name__,getattr(e,'code',''));return []
+def rivals():
+    """other channels the owner watches: views a day of their newest videos; hot = twice their own usual"""
+    o=[]
+    for x in J('/state/competitors.json',[]):
+        n=pub.numbers(dict(name=x['handle'],handle=x['handle']))
+        if not n:o.append(dict(x,bad=1));continue
+        V=[]
+        for v in sorted(n['videos'],key=lambda v:v['time'],reverse=True)[:20]:
+            d=max(1,(NOW-D.datetime.fromisoformat(v['time'].replace('Z','+00:00'))).total_seconds()/86400);V.append(dict(id=v['id'],t=v['t'],v=v['v'],at=v['at'],d=round(v['v']/d)))
+        m=sorted(v['d'] for v in V)[len(V)//2] if V else 0
+        for v in V:v['hot']=v['d']>=2*max(m,1)
+        o.append(dict(x,subs=n['subs'],views=n['views'],videos=sorted(V,key=lambda v:-v['d'])[:8]))
+    return o
 def plan(c,w,T):
     """what is due from yesterday to in 7 days: [day, time, kind, number, title, youtube id, reel, why nothing]. The app itself compares it with the clock."""
     import control as K
@@ -73,7 +96,7 @@ def build():
     hp=R+'/state/history.json';H=json.load(open(hp)) if os.path.exists(hp) else {}
     now={c['id']:[c['num']['subs'],c['num']['views'],sum(v['l'] for v in c['num']['videos']),sum(v['c'] or 0 for v in c['num']['videos'])] for c in out if c['num']}
     if now:H[NOW.date().isoformat()]=now;H=dict(sorted(H.items())[-400:]);json.dump(H,open(hp,'w'),separators=(',',':'))
-    pp=R+'/dash/problems.json';return dict(at=NOW.isoformat(timespec='minutes'),ch=out,hist=H,problems=json.load(open(pp)) if os.path.exists(pp) else []),det
+    pp=R+'/dash/problems.json';return dict(at=NOW.isoformat(timespec='minutes'),ch=out,hist=H,problems=json.load(open(pp)) if os.path.exists(pp) else [],door=J('/state/worker.json',{}).get('url',''),order=K.load()['order'],paused={c['id']:K.paused(c['id']) for c in C},said={k:{n:x.get('say') for n,x in v.items()} for k,v in K.load()['verdict'].items()},ats=K.load()['at'],oldready=[dict(n=int(n),t=EN.N.get(('old',int(n)),f'Episode {n}')) for n in OLDR if str(n).isdigit()],comments=[dict(x,c=c['id']) for c in out for x in comments(c)],rivals=rivals(),cal=J('/plan/calendar.json',[]),leads=J('/state/leads.json',[])[-1000:],ideas=[x for x in J('/state/notes.json',[]) if x.get('kind') in('idea','topic')][-60:]),det
 if __name__=='__main__':
     pw=g('DASH_PASSWORD')
     if len(pw)<8:sys.exit('DASH_PASSWORD is missing or shorter than 8 letters')

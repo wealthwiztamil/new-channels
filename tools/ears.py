@@ -37,7 +37,7 @@ def understand(w):
         return ('set','')
     if has('எத்தனை நாள|stock|ஸ்டாக்|ethana|evlo naal|எவ்வளவு நாள'):return ('stock','')
     if has('பிரச்சன|பிராப்ளம்|ப்ராப்ளம்|problem|issue|இஷ்யூ|அலர்ட்|alert|error|prachan'):return ('alerts','')
-    if has('ஸ்டேட்டஸ்|status|நிலை|அப்டேட் என்ன|என்ன அப்டேட்|எத்தனை வீடியோ|எத்தனை video|how many'):return ('status','')
+    if has('ரிப்போர்ட்|ரிப்போட்|ரெப்போர்ட்|report|ripor|ஸ்டேட்டஸ்|status|நிலை|அப்டேட் என்ன|என்ன அப்டேட்|எத்தனை வீடியோ|எத்தனை video|how many'):return ('status','')
     if has('settings|செட்டிங்'):return ('set','')
     return None
 def hear(f):
