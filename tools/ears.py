@@ -52,5 +52,6 @@ def hear(f):
     if understand(w):return w
     t,_=go(language='en' if i.language=='ta' else 'ta')
     return t if understand(t) or i.language not in('ta','en') else w
-if __name__=='__main__':
+if __name__=='__main__' and sys.argv[1:2]==['--text']:print(hear(sys.argv[2]))
+elif __name__=='__main__':
     for a in sys.argv[1:]:w=hear(a);print(a.split('/')[-1],'|',w,'|',understand(w))

@@ -86,9 +86,11 @@ def voice(m,s):
     if v.get('duration',0)>90:return 'Voice 90 seconds-க்குள்ள பேசுங்க.',None
     say('🎙 கேட்டுட்டு இருக்கேன், 1-3 நிமிஷம் ஆகும்...');import subprocess,tempfile
     f=os.path.join(tempfile.mkdtemp(),'v.ogg');open(f,'wb').write(urllib.request.urlopen(f"{API}/file/bot{T}/{tg('getFile',file_id=v['file_id'])['file_path']}",timeout=60).read())
-    try:import faster_whisper
-    except ImportError:subprocess.run([sys.executable,'-m','pip','install','-q','--break-system-packages','faster-whisper'],check=True)
-    w=ears.hear(f);os.remove(f)
+    if subprocess.run([sys.executable,'-c','import faster_whisper,numpy'],capture_output=True).returncode:subprocess.run([sys.executable,'-m','pip','install','-q','--break-system-packages','faster-whisper','numpy'],check=True)
+    # a fresh process, so that what was installed a moment ago is found
+    q=subprocess.run([sys.executable,R+'/tools/ears.py','--text',f],capture_output=True,text=True);os.remove(f)
+    if q.returncode:print('hearing failed:',q.stderr.strip().split('\n')[-1][:200]);raise RuntimeError
+    w=q.stdout.strip().split('\n')[-1] if q.stdout.strip() else ''
     if not w:return 'குரல் சரியா கேக்கல. திரும்ப பேசுங்க, இல்ல எழுதி அனுப்புங்க.',None
     say('நான் கேட்டது: <i>'+e(w)+'</i>')
     if s.get('ask'):return words(w,s)
