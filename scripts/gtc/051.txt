@@ -1,0 +1,71 @@
+# title: API Key-னா என்ன? ஏன் யார் கிட்டயும் கொடுக்கக்கூடாது? | வீட்டுச் சாவி Example | Tamil
+# desc: Email, password இல்லாமலே ஒரு key வச்சு என்ன பண்ண முடியும்? Hotel card example, YouTube, Telegram bot, பாதுகாப்பு வழிகள், key வெளிய போயிட்டா முதல் 10 நிமிஷம். பாதுகாப்புக்காக மட்டும்.
+# short: 1-4,16-27
+# src: https://myaccount.google.com/permissions ; https://core.telegram.org/bots/features ; https://support.google.com/accounts/answer/13533235
+# cuts: cuts/gtc051.txt
+[Hook | man looking shocked at his phone at night in a small shop]
+உங்க email யாருக்கும் தெரியாது. Password-ம் தெரியாது. || Email தெரியாது, Password தெரியாது || big
+ஆனா உங்க channel-ல, வேற ஒருத்தர் video போடுறார்! || ஆனா உங்க Channel-ல Video! || warn
+OTP கூட வரல. எப்படி? || OTP கூட வரல! எப்படி? || big
+அவர் கிட்ட இருந்தது, ஒரே ஒரு key தான். || ஒரே ஒரு Key || big
+வாங்க, எப்படினு பாக்கலாம். || வாங்க, பாக்கலாம் || 
+This is Jeeva, welcome to Galaxy Tech Corner! || Welcome to Galaxy Tech Corner || logo
+[Key | old brass house key in an open palm, a house door behind]
+API key-னா என்ன? ரொம்ப simple. அது உங்க வீட்டுச் சாவி மாதிரி. || API Key = வீட்டுச் சாவி || big
+கதவுக்கு, உள்ள வர்றது யார்னு தெரியாது. சாவி சரியா இருந்தா, திறந்துடும். || சாவி சரினா, கதவு திறக்கும் || 
+API key-யும் அதே தான். யார் கையில இருக்கோ, அவங்களை நீங்கனு system நினைச்சுக்கும். || Key யார் கிட்டயோ, அவங்க தான் "நீங்க" || warn
+[Hotel | hotel reception desk, a man receiving a plain white room card]
+இப்போ ஒரு hotel-க்கு போறீங்க. || ஒரு Hotel || big
+Reception-ல உங்க ID card காட்டுறீங்க. அது தான் email, password, OTP. || Reception: ID = Password, OTP || list:1
+அவங்க உங்களுக்கு ஒரு room card தர்றாங்க. அது தான் token. || Room Card = Token || list:2
+அதுக்கப்புறம், ஒவ்வொரு தடவை கதவை திறக்கும்போதும் ID கேட்பாங்களா? || திரும்ப ID கேட்பாங்களா? || big
+கேட்க மாட்டாங்க. Card போதும். || Card போதும் || tick
+அந்த card கீழ விழுந்து, வேற ஒருத்தர் எடுத்தா? அவரும் உங்க room-க்குள்ள போகலாம்! || Card தொலைஞ்சா? || warn
+[YouTube | laptop on a desk with a plain video player on the screen, a hand on the mouse]
+YouTube-ல இது எப்படி நடக்குது? || YouTube-ல எப்படி? || big
+நீங்க ஒரு app-ஐ use பண்றீங்க. அது ஒரு கேள்வி கேட்கும். உங்க channel-ல video போட அனுமதி தரீங்களா? || "அனுமதி தரீங்களா?" || big
+நீங்க allow கொடுத்ததும், Google அந்த app-க்கு ஒரு token தரும். || Allow → Token || flow
+அடுத்த தடவை, அந்த app password கேட்காது. Token-ஐ மட்டும் காட்டும். || Password வேண்டாம், Token போதும் || 
+இது தப்பு இல்ல. Automation வேலை செய்றதே இதனால தான். || Automation இப்படி தான் || tick
+ஆனா அந்த token வேற ஒருத்தர் கிட்ட போனா, YouTube-க்கு வித்தியாசம் தெரியாது. || வித்தியாசம் தெரியாது! || warn
+ஒரு முக்கியமான விஷயம். API key வேற, token வேற. || API Key ≠ Token || compare
+API key வச்சு, views, comments மாதிரி public விஷயங்களை படிக்க தான் முடியும். || API Key: படிக்க மட்டும் || list:1
+Video போட, நீங்க கொடுத்த அனுமதி, அதாவது token வேணும். || Token: Video போடலாம் || list:2
+[Bot | phone with a chat screen without readable text beside a small robot toy]
+Telegram bot-ல இது இன்னும் ஆபத்து. || Telegram Bot || warn
+Bot-க்கு phone number இல்ல, password இல்ல, OTP இல்ல. || Number, Password, OTP: எதுவும் இல்ல || big
+அதோட token தான், அதோட முழு அடையாளம். || Token = முழு அடையாளம் || big
+Example-க்கு, உங்க கடை bot-ல 500 customers இருக்காங்க. || 500 Customers || 
+Token வெளிய போயிடுச்சு. உங்க பேர்ல ஒரு message போகுது. || உங்க பேர்ல ஒரு Message || warn
+Offer, இந்த account-க்கு பணம் அனுப்புங்க. Customer அதை நம்பிடுவார்! || "பணம் அனுப்புங்க!" || warn
+[Leaks | messy desk with sticky notes, an open laptop and a phone taking a photo]
+Key எப்படி வெளிய போகுது? பெரும்பாலும் நாமளே கொடுத்துடுறோம். || நாமளே கொடுத்துடுறோம்! || big
+Screenshot எடுத்து அனுப்புறது. || Screenshot || list:1
+இதை சரி பண்ணிக் கொடுங்கனு, WhatsApp-ல key-ஐ அனுப்புறது. || WhatsApp-ல அனுப்புறது || list:2
+Public GitHub-ல, code-ஓட சேர்த்து போடுறது. || Public GitHub || list:3
+Video record பண்ணும்போது, screen-ல தெரியுறது. || Screen Recording || list:4
+[Shield | small steel locker with a strong padlock on a shop shelf]
+சரி, எப்படி பாதுகாக்கிறது? 4 rules. || 4 Rules || big
+Rule 1. Key-ஐ locker-ல வைங்க. GitHub-ல அதுக்கு secrets-னு ஒரு இடம் இருக்கு. || Secrets = Locker || list:1
+அதுல போட்டா, நீங்க கூட திரும்ப படிக்க முடியாது! || நீங்க கூட படிக்க முடியாது || tick
+Rule 2. தேவையான அனுமதி மட்டும் கொடுங்க. வீட்டுல ஒரு room-க்கு வேலை இருந்தா, முழு வீட்டுச் சாவியை கொடுப்பீங்களா? || தேவையான அனுமதி மட்டும் || list:2
+Rule 3. கடைசி தேதி வைங்க. பணம் ஆகுற key-க்கு limit வைங்க. || தேதி + Limit || list:3
+Rule 4. ஒரு வேலைக்கு ஒரு key. ஒண்ணு போனா, அதை மட்டும் மாத்தினா போதும். || ஒரு வேலை, ஒரு Key || list:4
+[First ten minutes | wall clock beside a phone and a notebook, a hand writing quickly]
+Key வெளிய போயிடுச்சுனு தெரிஞ்சா, முதல் 10 minutes முக்கியம். || முதல் 10 நிமிஷம் || big
+முதல்ல, அந்த key-ஐ நிறுத்துங்க. || பழைய Key-ஐ நிறுத்து || list:1
+அப்புறம் புது key எடுங்க. || புது Key || list:2
+அதை locker-ல மாத்துங்க. || Locker-ல மாத்து || list:3
+கடைசியா, உங்க account-ல தெரியாத video, message, bill இருக்கானு பாருங்க. || தெரியாதது இருக்கா பாரு || list:4
+Password மட்டும் மாத்தினா போதாது. கொடுத்த அனுமதியையும் எடுக்கணும். || Password மட்டும் போதாது! || warn
+Google-ல அதுக்கு ஒரு page இருக்கு. Link description-ல இருக்கு. || Link: Description || 
+Telegram-னா, bot father கிட்ட புது token வாங்கணும். || Telegram: BotFather || 
+[Summary | key hanging on a hook beside a closed door, warm light]
+Summary. Key-ங்கிறது சாவி. யார் கையில இருக்கோ, அவங்க தான் நீங்க. || Key = நீங்க || big
+அதை locker-ல வைங்க. யார் கேட்டாலும் கொடுக்காதீங்க. || யார் கேட்டாலும் கொடுக்காதீங்க || warn
+உங்க business-க்கு automation, website, app, எந்த service வேணும்னாலும், எங்களை contact பண்ணுங்க. Link description-ல இருக்கு. || galaxytechcorner.com || big
+இதோட அடுத்த topic-ஐ, அடுத்த video-ல பாக்கலாம். || Next Topic: Next Video ||
+நீங்க யாருக்காவது key அனுப்பியிருக்கீங்களா? ஆமா, இல்லனு மட்டும் comment பண்ணுங்க. || ஆமா? இல்ல? || big
+[End | finger presses like, share, comment, subscribe one by one]
+Like பண்ணுங்க, share பண்ணுங்க. இதை save பண்ணி வச்சுக்கோங்க, future-ல use ஆகும். || Like, Share, Save || end
+Next என்ன video வேணும்னு comment பண்ணுங்க. Subscribe பண்ணிக்கோங்க. Thank you! || Comment & Subscribe || end

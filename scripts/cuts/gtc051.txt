@@ -1,0 +1,23 @@
+# title: API Key-னா என்ன? ஏன் யார் கிட்டயும் கொடுக்கக்கூடாது? #Shorts
+# full: gtc/051
+[Hook | man looking shocked at his phone at night in a small shop]
+உங்க email யாருக்கும் தெரியாது. Password-ம் தெரியாது. || Email தெரியாது, Password தெரியாது || big
+ஆனா உங்க channel-ல, வேற ஒருத்தர் video போடுறார்! || ஆனா உங்க Channel-ல Video! || warn
+OTP கூட வரல. எப்படி? || OTP கூட வரல! எப்படி? || big
+அவர் கிட்ட இருந்தது, ஒரே ஒரு key தான். || ஒரே ஒரு Key || big
+[YouTube | laptop on a desk with a plain video player on the screen, a hand on the mouse]
+YouTube-ல இது எப்படி நடக்குது? || YouTube-ல எப்படி? || big
+நீங்க ஒரு app-ஐ use பண்றீங்க. அது ஒரு கேள்வி கேட்கும். உங்க channel-ல video போட அனுமதி தரீங்களா? || "அனுமதி தரீங்களா?" || big
+நீங்க allow கொடுத்ததும், Google அந்த app-க்கு ஒரு token தரும். || Allow → Token || flow
+அடுத்த தடவை, அந்த app password கேட்காது. Token-ஐ மட்டும் காட்டும். || Password வேண்டாம், Token போதும் || 
+இது தப்பு இல்ல. Automation வேலை செய்றதே இதனால தான். || Automation இப்படி தான் || tick
+ஆனா அந்த token வேற ஒருத்தர் கிட்ட போனா, YouTube-க்கு வித்தியாசம் தெரியாது. || வித்தியாசம் தெரியாது! || warn
+ஒரு முக்கியமான விஷயம். API key வேற, token வேற. || API Key ≠ Token || compare
+API key வச்சு, views, comments மாதிரி public விஷயங்களை படிக்க தான் முடியும். || API Key: படிக்க மட்டும் || list:1
+Video போட, நீங்க கொடுத்த அனுமதி, அதாவது token வேணும். || Token: Video போடலாம் || list:2
+[Bot | phone with a chat screen without readable text beside a small robot toy]
+Telegram bot-ல இது இன்னும் ஆபத்து. || Telegram Bot || warn
+Bot-க்கு phone number இல்ல, password இல்ல, OTP இல்ல. || Number, Password, OTP: எதுவும் இல்ல || big
+[End | the full video itself: thumbnail, title, channel logo, a finger opens it; then like, share, save]
+இதோட மீதி, full video-ல இருக்கு. நம்ம YouTube channel, Galaxy Tech Corner-ல போய் பாருங்க! || முழு வீடியோ: Galaxy Tech Corner || fullvid
+Like பண்ணுங்க, share பண்ணுங்க, save பண்ணி வச்சுக்கோங்க. || Like, Share, Save || end

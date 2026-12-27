@@ -21,7 +21,7 @@ def lines(c,n):
 def save():json.dump(A,open(F,'w'),ensure_ascii=False,indent=1);json.dump(W,open(R+'/state/work.json','w'),ensure_ascii=False,indent=1)
 def start():
     go=[]
-    for c in K.CH:
+    for c in sorted(K.CH,key=lambda c:sum(len(W[c['id']].get(k,[])) for k in('posted','ready','rendering','voice_done'))):   # the channel that has the fewest goes first
         c=c['id'];w=W[c]
         if K.paused(c) or w.get('voice_running'):continue
         n=next((n for n in K.order(c,A['ok'].get(c,[])) if not K.skipped(c,n) and str(n) not in w['posted'] and not any(n in w.get(k,[]) for k in('voice_done','rendering','ready'))),None)
