@@ -1,0 +1,45 @@
+# Nattu Boltu: series "Robotics" (owner, 27 Dec 20:09). Four levels; every video shows the finished thing first.
+# LEVEL 1 | Basics: electronics and the first program (Arduino)
+Arduino Board உள்ள என்ன இருக்கு? வெட்டிப் பார்க்கலாம்
+LED ஏன் எரியுது? உள்ள நடக்கிற ரகசியம்
+முதல் Program: LED-ஐ மின்ன வைக்கலாம்
+Resistor இல்லனா LED ஏன் கருகுது? கணக்கு போட்டு பார்க்கலாம்
+Breadboard உள்ள கம்பி எப்படி ஓடுது?
+Button அழுத்தினா Light: if, else புரிஞ்சுக்கலாம்
+Traffic Signal செய்யலாம்: 3 LED, 1 Program
+Loop-னா என்ன? ஓடுற விளக்கு செய்யலாம்
+Light-ஐ மெதுவா மங்க வைக்கிறது எப்படி? PWM
+Buzzer-ல பாட்டு வாசிக்கலாம்
+# LEVEL 2 | Sensors: the machine sees, hears and feels
+வௌவால் மாதிரி தூரம் அளக்கும் Ultrasonic Sensor
+இருட்டானா தானா எரியும் Light: LDR
+ஆள் வந்தா கண்டுபிடிக்கும் PIR Sensor உள்ள என்ன?
+செடிக்கு தண்ணி வேணுமா? மண் ஈரம் சொல்லும் Sensor
+Temperature எப்படி அளக்குது? Fan தானா ஓடட்டும்
+கை தட்டினா Light எரியும்: Sound Sensor
+Gas Leak ஆனா சத்தம் போடும் Alarm
+Remote-ல இருந்து என்ன வருது? IR உள்ள பார்க்கலாம்
+Fingerprint Lock எப்படி உங்களை கண்டுபிடிக்குது?
+Lift எப்படி சரியான மாடியில நிக்குது?
+# LEVEL 3 | Robots: things that move
+Motor உள்ள என்ன சுத்துது? வெட்டிப் பார்க்கலாம்
+Servo Motor: சொன்ன இடத்துல நிக்கிற கை
+Motor Driver ஏன் வேணும்? Arduino நேரா ஓட்டாதா?
+கோட்டைப் பார்த்து ஓடும் Robot: Line Follower
+சுவத்துல மோதாத Robot செய்யலாம்
+Phone-ல ஓட்டுற Bluetooth Car
+Robot கை எப்படி பொருளை தூக்குது?
+Drone காத்துல எப்படி நிக்குது? 4 Motor கணக்கு
+Robot Vacuum வீட்டை எப்படி ஞாபகம் வச்சுக்குது?
+Factory Robot-க்கு யார் சொல்லித் தர்றா?
+# LEVEL 4 | IoT: things that talk over the internet
+IoT-னா என்ன? உங்க வீட்டு Light Internet-ல
+ESP32 Board உள்ள என்ன இருக்கு?
+Phone-ல இருந்து LED எரிய வைக்கலாம்
+வீட்டுக்கு வெளிய இருந்து Room Temperature பார்க்கலாம்
+செடிக்கு தானா தண்ணி விடும் Smart தோட்டம்
+Tank நிறைஞ்சா Phone-க்கு Message வரும்
+Smart Doorbell எப்படி வேலை செய்யுது?
+"Light போடு"-னு சொன்னா எப்படி கேக்குது?
+Smart Watch இதயத் துடிப்பை எப்படி அளக்குது?
+Smart Home முழுசா: எல்லாத்தையும் சேர்க்கலாம்
