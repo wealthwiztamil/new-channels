@@ -5,7 +5,7 @@ R=os.path.dirname(S.H)
 def lines(k):
     c,n=k.split('/');o=[];i=0
     for q in S.script(f'{R}/scripts/{k}.txt'):
-        if q[0]=='say':i+=1;o.append(dict(id=f'{c}{n}_{i:03d}',text=S.split(S.speak(q[1])),rate=6.0))
+        if q[0]=='say':i+=1;t=S.split(S.speak(q[1]));o.append(dict(id=f'{c}{n}_{i:03d}',text=t,rate=5.0 if S.syl(t)<13 else 6.0))   # very short lines came out hurried at 6.0
     return o
 if __name__=='__main__':
     os.makedirs(R+'/voice',exist_ok=True)
