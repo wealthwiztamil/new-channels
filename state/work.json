@@ -1,19 +1,19 @@
 {
  "fintech": {
-  "voice_running": [
+  "voice_running": [],
+  "voice_done": [],
+  "rendering": [
    1
   ],
-  "voice_done": [],
-  "rendering": [],
   "ready": [],
   "posted": {}
  },
  "gtc": {
-  "voice_running": [
+  "voice_running": [],
+  "voice_done": [],
+  "rendering": [
    1
   ],
-  "voice_done": [],
-  "rendering": [],
   "ready": [],
   "posted": {}
  },
@@ -37,29 +37,29 @@
   "failed": []
  },
  "vazhi": {
-  "voice_running": [
+  "voice_running": [],
+  "voice_done": [],
+  "rendering": [
    1
   ],
-  "voice_done": [],
-  "rendering": [],
   "ready": [],
   "posted": {}
  },
  "nattu": {
-  "voice_running": [
+  "voice_running": [],
+  "voice_done": [],
+  "rendering": [
    1
   ],
-  "voice_done": [],
-  "rendering": [],
   "ready": [],
   "posted": {}
  },
  "kalam": {
-  "voice_running": [
+  "voice_running": [],
+  "voice_done": [],
+  "rendering": [
    1
   ],
-  "voice_done": [],
-  "rendering": [],
   "ready": [],
   "posted": {}
  }
