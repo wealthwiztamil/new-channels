@@ -1,4 +1,4 @@
-# title: ஒரே Share-ல எல்லா பணமும் போட முடியாது! ஏன்? | NISM V-A Unit 4 Part 2
+# title: ஒரே Share-ல எல்லா பணமும் போட முடியாது! ஏன்? | NISM V-A Unit 4 Chapter 2
 # desc: NISM Series V-A Unit 4 part 2: investment limits for mutual fund schemes under the 2026 regulations. 10% rule, debt rating limits, sector limit, borrowing limit, bank deposits, with calculations, a memory trick and practice questions.
 # short: 1-7,20-36
 # src: https://www.nism.ac.in/curriculum-mutual-fund-distributors/ ; https://www.sebi.gov.in/sebi_data/attachdocs/mar-2026/1773399435433.pdf ; https://www.sebi.gov.in/sebi_data/mutualfundfile/sep-2026/1789024197462.pdf
@@ -11,7 +11,7 @@ Mutual fund-ல இந்த கூடை rule-ஐ, சட்டமாவே எ
 எவ்வளவு வரைக்கும் போடலாம்? அதை calculation-ஓட பார்க்கலாம். || How Much is Allowed? || big
 This is Jeeva, welcome to Money Mastery Tamil! || Money Mastery Tamil || big
 இது ஒரு educational video மட்டும் தான். எந்த fund-ஐயும் recommend பண்ணல. || Educational Video Only ||
-NISM Series 5A, Unit 4, part 2. Investment limits. || Unit 4, Part 2: Investment Limits || big
+NISM Series 5A, Unit 4, part 2. Investment limits. || Unit 4, Chapter 2: Investment Limits || big
 இன்னைக்கு நாம 5 things பார்க்கப் போறோம். || Today: 5 Things || big
 (gap)
 Number 1, share limit. || Share Limit || list:1

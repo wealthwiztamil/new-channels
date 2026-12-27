@@ -1,4 +1,4 @@
-# title: உங்க பணத்தை திருடுற 7 திருடர்கள்! | Investment Risks | NISM V-A Module 1 Part 3
+# title: உங்க பணத்தை திருடுற 7 திருடர்கள்! | Investment Risks | NISM V-A Unit 1 Chapter 3
 # desc: NISM Series V-A Unit 1: Types of risks and measures of risk. Inflation, liquidity, credit, market, interest rate risk, standard deviation calculation, beta, practice questions.
 # short: 1-5,60-74
 # src: https://www.nism.ac.in/curriculum-mutual-fund-distributors/
@@ -10,7 +10,7 @@ FD-ல போட்டா, அதுல சில பேர் வருவா�
 இன்னைக்கு 7 people-ஐயும் பிடிச்சு, அவங்களை அளக்கிற கணக்கையும் கத்துக்கலாம். || Catch All 7 + Measure Them || 
 This is Jeeva, welcome to Money Mastery Tamil! || Money Mastery Tamil || big
 இது ஒரு educational video மட்டும் தான். எதையும் recommend பண்ணல. || Educational Video Only || 
-NISM Series 5A, Unit 1, Part 3. Types of risk. || Unit 1, Part 3: Risk || big
+NISM Series 5A, Unit 1, Chapter 3. Types of risk. || Unit 1, Chapter 3: Risk || big
 இன்னைக்கு நாம 4 things பார்க்கப் போறோம். || Today: 4 Things || big
 (gap)
 Number 1, 7 risks. || 7 Risks || list:1
@@ -174,6 +174,6 @@ BBB. ஏன்னா risk அதிகம். || BBB: More Risk || tick
 Summary. I, L I C, M R C. 7 thieves. || I-LIC-MRC: 7 Risks || list:1
 Standard deviation, சிதறல். Beta, market-ஓட ஆட்டம். || SD = Scatter, Beta = Market || list:2
 Rate increase, bond price decrease. || Rate Up, Price Down || list:3
-அடுத்த video-ல Part 4. பணத்தோட பெரிய எதிரி யார் தெரியுமா? நம்ம மூளை தான்! || Next: Your Brain vs Your Money || 
+அடுத்த video-ல Chapter 4. பணத்தோட பெரிய எதிரி யார் தெரியுமா? நம்ம மூளை தான்! || Next: Your Brain vs Your Money || 
 இந்த 7 thieves-ல, உங்க பணத்தை அதிகம் எடுத்தவன் யாரு? Comment பண்ணுங்க. || Which Thief Hit You? || big
 இது ஒரு educational video மட்டும் தான். Subscribe and Follow பண்ண மறக்காதீங்க. Thank you! || Subscribe & Follow || big

@@ -1,4 +1,4 @@
-# title: உங்க பணம் வர லேட் ஆனா 15% வட்டி! Mutual Fund-ல உங்க 8 உரிமைகள் | NISM V-A Unit 4 Part 1
+# title: உங்க பணம் வர லேட் ஆனா 15% வட்டி! Mutual Fund-ல உங்க 8 உரிமைகள் | NISM V-A Unit 4 Chapter 1
 # desc: NISM Series V-A Unit 4: legal and regulatory framework. SEBI, AMFI, investor rights, delay interest calculation, SCORES 2.0 and Smart ODR complaint steps, practice questions.
 # short: 1-6,33-48
 # src: https://scores.sebi.gov.in/faqs ; https://investor.sebi.gov.in/pdf/investor-charter/mf_amc_amfi.pdf ; https://www.nism.ac.in/curriculum-mutual-fund-distributors/
@@ -11,7 +11,7 @@ Fund-ஐ வித்தீங்க. 1 lakh rupees. ஒரு வாரம் �
 இது exam-க்கும் வரும், உங்க பாக்கெட்டுக்கும் உதவும். || For the Exam and Your Pocket || 
 This is Jeeva, welcome to Money Mastery Tamil! || Money Mastery Tamil || big
 இது ஒரு educational video மட்டும் தான். எந்த fund-ஐயும் recommend பண்ணல. || Educational Video Only || 
-NISM Series 5A, Unit 4, Part 1. || Unit 4, Part 1 || big
+NISM Series 5A, Unit 4, Chapter 1. || Unit 4, Chapter 1 || big
 இன்னைக்கு நாம 4 things பார்க்கப் போறோம். || Today: 4 Things || big
 (gap)
 Number 1, யார் யாரை கட்டுப்படுத்துறாங்க? || Who Controls Whom? || list:1
@@ -216,6 +216,6 @@ Question 5. SCORES-ல company-க்கு எத்தனை நாள்? || 
 Summary. 3 days, 7 days, 5 days. Redemption, IDCW, statement. || 3, 7, 5 || list:1
 லேட் ஆனா 15%. 1 lakh-க்கு 41 rupees ஒரு நாளைக்கு. || 15% = ₹41 a Day per Lakh || list:2
 Complaint, 21, 15, 15. || 21, 15, 15 || list:3
-அடுத்த video-ல Part 2. Fund manager ஒரே share-ல எல்லா பணத்தையும் போடலாமா? SEBI போட்ட limits! || Next: Investment Limits || 
+அடுத்த video-ல Chapter 2. Fund manager ஒரே share-ல எல்லா பணத்தையும் போடலாமா? SEBI போட்ட limits! || Next: Investment Limits || 
 இந்த 8 rights-ல, உங்களுக்கு புதுசா தெரிஞ்சது எது? Number-ஐ comment பண்ணுங்க. || Which Right was New? || big
 இது ஒரு educational video மட்டும் தான். Subscribe and Follow பண்ண மறக்காதீங்க. Thank you! || Subscribe & Follow || big

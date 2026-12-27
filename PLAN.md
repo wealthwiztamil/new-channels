@@ -49,3 +49,17 @@ Mystery: 26 Tunguska 1908 | 27 the Voynich manuscript | 28 the Antikythera mecha
 - Lessons: Exam > Unit > Part. The word "Module" is not used.
 - NISM V-A has 12 units; videos 4 to 30 cover units 1 to 8. Units 9 to 12 (44 of 100 marks) come next, before Series XV: done in plan/titles-fintech.txt: videos 31 to 48 are units 9 to 12 and two full mock tests, Series XV starts at 49.
 - 27 Dec 15:27: a number and the word beside it, days, dates and months are spoken in English in every Tanglish channel ("4 things", then "Number 1, goal"). `python3 tools/numbers.py` finds what breaks this; run it on every new script (162 lines corrected). Vazhithondral says them in Tamil (மூன்று விஷயங்கள்).
+
+## Owner, 27 Dec 15:43 (over everything above where it differs)
+- Official words: Module = the whole exam; Unit = one part of the syllabus (V-A has I to XII). Series XV's syllabus says Chapter for the same thing. A unit that needs several videos: "Unit 1, Chapter 1", "Unit 1, Chapter 2". On screen also the official letters it covers (A, B, C).
+- Every NISM video: official links in the description (plan/links-fintech.txt), and one spoken line that they are there. Never upload NISM's own book (reproduction forbidden): link only.
+- Logo: he sends one per channel; 2 to 3 second logo opening after the question, before the welcome.
+- "This is Jeeva, welcome to Galaxy Tech Corner" must be heard (line gt_w is recorded).
+- Channels must not share one flow or one look:
+  - Money Mastery, Wallet: rooms with live screens; more realism, 3D and movement, different per video.
+  - Galaxy: problem, then a real screen recording of the thing being built, before and after.
+  - Nattu Boltu: no dolls, no lists. Real-looking object, cut open, one part at a time, slow motion, what goes wrong (nr1.js).
+  - Zero Light: documentary. Real NASA, ocean footage, depth or distance counter, the mystery solved only at the end.
+  - Vazhithondral: speech and screen in pure Tamil, no English word at all (முதல், இரண்டாம், நான்கு). Old time: stone inscription, palm leaf, lamp (ast/old.py); the full poem is cut line by line, then the meaning. Modern pictures only in the part about today.
+- Shorts and Reels: never the opening of the video, no welcome. Start at the most important moment in the middle, stop before the answer, then "முழுசா பார்க்கணும்னா இதை click பண்ணுங்க".
+- Free footage: NASA (no key), Pexels and Pixabay (free keys).

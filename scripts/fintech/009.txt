@@ -1,4 +1,4 @@
-# title: Mutual Fund-னா உண்மையில என்ன? 10 நண்பர்கள், ஒரு பலாப்பழம்! | NISM V-A Unit 2 Part 1
+# title: Mutual Fund-னா உண்மையில என்ன? 10 நண்பர்கள், ஒரு பலாப்பழம்! | NISM V-A Unit 2 Chapter 1
 # desc: NISM Series V-A Unit 2: Concept and role of a mutual fund. Units, NAV calculation, AUM, advantages, limitations, TER after the 2026 SEBI rules, practice questions.
 # short: 1-7,32-45
 # src: https://www.nism.ac.in/curriculum-mutual-fund-distributors/ ; https://www.tatamutualfund.com/blogs/understanding-sebis-latest-mutual-fund-regulations-circular-updates-planned-2027
@@ -12,7 +12,7 @@ Market-ல ஒரு பெரிய பலாப்பழம். விலை 1
 இதுல இருக்கிற ஒவ்வொரு ஆளுக்கும் ஒரு exam பேரு இருக்கு. அதை இன்னைக்கு பார்க்கலாம். || Everyone Here has an Exam Name || 
 This is Jeeva, welcome to Money Mastery Tamil! || Money Mastery Tamil || big
 இது ஒரு educational video மட்டும் தான். எந்த fund-ஐயும் recommend பண்ணல. || Educational Video Only || 
-NISM Series 5A, Unit 2, Part 1. Concept and role of a mutual fund. || Unit 2, Part 1 || big
+NISM Series 5A, Unit 2, Chapter 1. Concept and role of a mutual fund. || Unit 2, Chapter 1 || big
 இன்னைக்கு நாம 5 things பார்க்கப் போறோம். || Today: 5 Things || big
 (gap)
 Number 1, பேர்கள். || The Names || list:1

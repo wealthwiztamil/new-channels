@@ -1,0 +1,10 @@
+# Official pages for the description of every NISM video. key | words | link
+all | NISM exam register | https://certifications.nism.ac.in/nismaol/Candidate/UserRegistration.aspx
+all | Exam centres | https://www.nism.ac.in/exam-centres/
+all | Official book (free PDF, name & email கேக்கும்) | https://api.nism.ac.in/cmp/
+V-A | Official syllabus: Mutual Fund (V-A) | https://www.nism.ac.in/curriculum-mutual-fund-distributors/
+V-A | Exam-ல என்ன கேப்பாங்க (V-A) | https://www.nism.ac.in/test-objectives-mutual-fund-distributors/
+V-A | கேள்வி பதில் (V-A) | https://www.nism.ac.in/frequently-asked-questions-mutual-fund-distributors/
+XV | Official syllabus: Research Analyst (XV), PDF | https://www.nism.ac.in/wp-content/uploads/2025/12/Annexure-I-Syllabus.pdf
+XV | கேள்வி பதில் (XV) | https://www.nism.ac.in/frequently-asked-questions-research-analyst/
+VIII | கேள்வி பதில் (VIII) | https://www.nism.ac.in/revamp-nism/frequently-asked-questions-equity-derivatives-certification-examination/
