@@ -32,14 +32,14 @@ def rivals():
     """other channels the owner watches: views a day of their newest videos; hot = twice their own usual"""
     o=[]
     for x in J('/state/competitors.json',[]):
-        n=pub.numbers(dict(name=x['handle'],handle=x['handle']))
+        n=pub.numbers(dict(name=x['handle'],handle=x['handle'],yt=x.get('yt','')))
         if not n:o.append(dict(x,bad=1));continue
         V=[]
         for v in sorted(n['videos'],key=lambda v:v['time'],reverse=True)[:20]:
             d=max(1,(NOW-D.datetime.fromisoformat(v['time'].replace('Z','+00:00'))).total_seconds()/86400);V.append(dict(id=v['id'],t=v['t'],v=v['v'],at=v['at'],d=round(v['v']/d)))
         m=sorted(v['d'] for v in V)[len(V)//2] if V else 0
         for v in V:v['hot']=v['d']>=2*max(m,1)
-        o.append(dict(x,subs=n['subs'],views=n['views'],videos=sorted(V,key=lambda v:-v['d'])[:8]))
+        o.append(dict(x,name=n.get('title') or x['handle'],subs=n['subs'],views=n['views'],videos=sorted(V,key=lambda v:-v['d'])[:8]))
     return o
 def plan(c,w,T):
     """what is due from yesterday to in 7 days: [day, time, kind, number, title, youtube id, reel, why nothing]. The app itself compares it with the clock."""

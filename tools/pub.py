@@ -21,7 +21,7 @@ def yt(p,**q):
     else:h={'Authorization':'Bearer '+token()}
     return json.load(urllib.request.urlopen(urllib.request.Request('https://www.googleapis.com/youtube/v3/'+p+'?'+urllib.parse.urlencode(q),headers=h),timeout=40))
 def api(c):
-    a=yt('channels',part='statistics,contentDetails',**(dict(id=c['yt']) if c.get('yt') else dict(forHandle=c['handle'])))['items'][0];s=a['statistics'];v=[];ids=[];pg={}
+    a=yt('channels',part='statistics,contentDetails,snippet',**(dict(id=c['yt']) if c.get('yt') else dict(forHandle=c['handle'])))['items'][0];s=a['statistics'];v=[];ids=[];pg={}
     try:
         for _ in range(6):   # the newest 300
             q=yt('playlistItems',part='contentDetails',maxResults=50,playlistId=a['contentDetails']['relatedPlaylists']['uploads'],**pg);ids+=[x['contentDetails']['videoId'] for x in q['items']]
@@ -32,7 +32,7 @@ def api(c):
         for x in yt('videos',part='snippet,statistics,status',id=','.join(ids[z:z+50]))['items']:
             if x['status']['privacyStatus']!='public':continue
             n=x['statistics'];v.append(dict(id=x['id'],t=x['snippet']['title'],at=x['snippet']['publishedAt'][:10],time=x['snippet']['publishedAt'],v=int(n.get('viewCount',0)),l=int(n.get('likeCount',0)),c=int(n.get('commentCount',0))))
-    return dict(subs=int(s.get('subscriberCount',0)),views=int(s.get('viewCount',0)),n=int(s.get('videoCount',0)),videos=v,how='api',id=a['id'])
+    return dict(subs=int(s.get('subscriberCount',0)),views=int(s.get('viewCount',0)),n=int(s.get('videoCount',0)),videos=v,how='api',id=a['id'],title=a.get('snippet',{}).get('title',''))
 def num(s):
     s=s.replace(' thousand','K').replace(' million','M')
     m=re.match(r'([\d.,]+)\s*([KMB]?)',s.strip());return int(float(m[1].replace(',',''))*dict(K=1e3,M=1e6,B=1e9).get(m[2],1)) if m else 0

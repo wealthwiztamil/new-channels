@@ -24,10 +24,10 @@ def main():
     elif a=='resume':d['paused'][c]=False;K.save(d)
     elif a=='idea' and t:note('idea',c if c in K.BY or c=='old' else '',t)
     elif a in('comp+','comp-'):
-        h=re.fullmatch(r'(?:https?://(?:www\.|m\.)?youtube\.com/)?@?([\w.\-]{3,40})/?(?:\?.*)?',t)
-        if not h:sys.exit('Give the channel like @name')
+        i=re.search(r'youtube\.com/channel/(UC[\w-]{22})',t) or re.fullmatch(r'@?(UC[\w-]{22})',t);h=i or re.fullmatch(r'(?:https?://(?:www\.|m\.)?youtube\.com/)?@?([\w.\-]{3,40})(?:[/?].*)?',t)
+        if not h:sys.exit('Give the channel like @name or its link')
         f=R+'/state/competitors.json';L=[x for x in J(f,[]) if x['handle'].lower()!='@'+h[1].lower()]
-        if a=='comp+':L.append(dict(handle='@'+h[1],c=c if c in K.BY or c in('old','nanban') else ''))
+        if a=='comp+':L.append(dict(handle='@'+h[1],**(dict(yt=h[1]) if i else {}),c=c if c in K.BY or c in('old','nanban') else ''))
         put(f,L[-25:])
     elif a=='lead':f=R+'/state/leads.json';put(f,J(f,[])[-2000:]+[dict(at=NOW.isoformat(timespec='minutes'),c=c,v=n[:20],how=t[:30])])
     elif a=='oldnow':   # the older channel's own step "post": its next episode, right now
