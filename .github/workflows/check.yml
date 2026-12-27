@@ -26,3 +26,5 @@ jobs:
           IG_TOKEN_WALLET: ${{ secrets.IG_TOKEN_WALLET }}
           IG_TOKEN_NATTU: ${{ secrets.IG_TOKEN_NATTU }}
           IG_TOKEN_GTC: ${{ secrets.IG_TOKEN_GTC }}
+          BUFFER_API_KEY: ${{ secrets.BUFFER_API_KEY }}
+          BUFFER_API_KEY_GTC: ${{ secrets.BUFFER_API_KEY_GTC }}

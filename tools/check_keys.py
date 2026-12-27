@@ -27,3 +27,15 @@ for c in('FINTECH','VAZHI','WALLET','NATTU','GTC'):
         try:m=json.load(e)['error'].get('code','?')
         except Exception:m='?'
         print(f'IG_TOKEN_{c}: refused (code {m})')
+for k in('BUFFER_API_KEY','BUFFER_API_KEY_GTC'):
+    t=g(k)
+    if not t:print(k+': missing');continue
+    def gql(q,**v):
+        r=urllib.request.Request('https://api.buffer.com',json.dumps(dict(query=q,variables=v)).encode(),{'Authorization':'Bearer '+t,'Content-Type':'application/json','User-Agent':'new-channels'});d=json.load(urllib.request.urlopen(r,timeout=30))
+        if d.get('errors'):raise ValueError(str(d['errors'][0].get('message'))[:120])
+        return d['data']
+    try:
+        n=[f"{c['service']} @{c['name']}" for o in gql('{ account { organizations { id } } }')['account']['organizations'] for c in gql('query($o: OrganizationId!) { channels(input: {organizationId: $o}) { id name service } }',o=o['id'])['channels']]
+        print(k+': works,',', '.join(n) or 'no account connected yet')
+    except urllib.error.HTTPError as e:print(f'{k}: refused (HTTP {e.code})')
+    except ValueError as e:print(f'{k}: refused ({e})')
