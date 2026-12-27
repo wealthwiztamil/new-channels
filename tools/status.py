@@ -14,7 +14,7 @@ def rng(a):
 def block(name,total,posted,today_n,ready,rendering,vdone,vrun,perday,note=''):
     busy=set(posted)|set(ready)|set(rendering)|set(vdone)|set(vrun);left=total-len(busy);n=lambda a:f'{len(a)}'+(f'  (EP {rng(a)})' if 0<len(a)<=60 else '')
     days=lambda k:f'{k/perday:.0f} நாள்' if k else '0'
-    return '\n'.join([f'📺 <b>{name}</b>',f'✅ இன்னைக்கு post: {today_n}   |   மொத்தம்: {len(posted)}',f'🎬 Post பண்ண ரெடி: {n(ready)}'+(f' = {days(len(ready))}' if ready else ''),f'✂️ Editing நடக்குது (GitHub): {n(rendering)}',f'🎙 Voice ரெடி, editing-க்கு waiting: {n(vdone)}',f'⏳ Voice ஓடுது (Kaggle): {n(vrun)}',f'📝 Script ரெடி, voice-க்கு waiting: {left} = {days(left)}',f'📚 மொத்த scripts: {total}']+([note] if note else []))
+    return '\n'.join([f'📺 <b>{name}</b>',f'✅ இன்னைக்கு post: {today_n}   |   மொத்தம்: {len(posted)}',f'🎬 Post பண்ண ரெடி: {n(ready)}'+(f' = {days(len(ready))}' if ready else ''),f'✂️ Editing நடக்குது (GitHub): {n(rendering)}',f'🎙 Voice முடிஞ்சது, video editing இன்னும் ஆரம்பிக்கல: {n(vdone)}',f'⏳ Voice record ஆகிட்டு இருக்கு (Kaggle): {n(vrun)}',f'📝 Script எழுதியாச்சு, voice இன்னும் record ஆகல: {left} = {days(left)}',f'📚 மொத்த scripts: {total}']+([note] if note else []))
 def old():
     t=g('OLD_REPO_READ_TOKEN')
     def get(p):
