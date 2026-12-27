@@ -1,0 +1,17 @@
+name: Read the numbers once
+on: workflow_dispatch
+permissions: {contents: read}
+jobs:
+  t:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v5
+      - run: python3 tools/pub.py
+        env:
+          YT_API_KEY: ${{ secrets.YT_API_KEY }}
+          YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+          YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+          YT_REFRESH_MONEY: ${{ secrets.YT_REFRESH_MONEY }}
+          YT_REFRESH_GTC: ${{ secrets.YT_REFRESH_GTC }}
+          YT_REFRESH_KALAM: ${{ secrets.YT_REFRESH_KALAM }}
