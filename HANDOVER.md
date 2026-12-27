@@ -59,7 +59,7 @@ Nothing of the six new channels is public yet.
 
 1. First full video of every channel, checked by eye and ear, to him on Telegram. Shorts and Reels after that.
 2. Test: OK button, timed upload, thumbnail, one Reel. Then the Money Mastery Reel.
-3. Bring scripts 002 to 030 to the rules (question hook, spoken words, length, no female figure), put their numbers in `state/auto.json`.
+3. Scripts 002 to 030 are in the fixed frame (`tools/ready.py`, once per script only). Numbers 2 to 6 of each channel (gtc: 2, 51, 3, 4) are in `state/auto.json`.
 4. Missing scripts, 30 per channel first: Money Mastery 18 of V-A, Galaxy 26, Zero Light 29. Then on towards one year (365 per channel), the titles first.
 5. Automatic Instagram reply to comments.
 
@@ -223,3 +223,4 @@ Private repository `tamil-shorts` (his older channel Marketing Tips Tamil) must 
 - 27 Dec morning: this repository, 120 scripts, upload keys, Buffer, guides in two languages, the skill file.
 - 27 Dec afternoon: private test uploads right on six channels; Telegram bot with voice orders; the app; 50 titles per channel.
 - 27 Dec 15:00: the first template rejected; new samples in the 3D style; realistic rooms with live charts; cut-open engine; stone and palm leaf; 162 script lines corrected for numbers; units 9 to 12 added to the exam plan.
+- 28 Dec 00:25: the owner asked that every finished video of every channel goes public by itself, day or night, until 2 January (`state/control.json` "auto"). `tools/check_video.py` checks length, sound, black and frozen picture first. After 2 January his OK is needed again. `nightly.yml` starts voices four times a day; `scenes.yml` draws the pictures. First voices are to be collected on 28 Dec 04:45: `fetch b1:b1 b2:b2 b3:b3 b4:b4 b5:b5 end1:e1`.
