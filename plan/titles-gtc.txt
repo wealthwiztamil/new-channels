@@ -48,3 +48,7 @@ IoT-னா என்ன? கடையோட Fridge-ஐ Phone-ல பாருங
 Staff-க்கு வேலை பிரிச்சு கொடுக்கிற Bot | Tamil
 ERP-னா என்ன? சின்ன Factory-க்கு தேவையா? | Tamil
 AI Project தோத்துப் போக 5 காரணங்கள் | Tamil
+API Key-னா என்ன? ஏன் யார் கிட்டயும் கொடுக்கக்கூடாது? | வீட்டுச் சாவி Example | Tamil
+GitHub-னா என்ன? Private vs Public: எது எப்போ? | Tamil
+OTP, Password, API Key, Token: எது எதுக்கு? | Tamil
+API Key வெளிய போயிடுச்சா? முதல் 10 நிமிஷத்துல பண்ண வேண்டியது | Tamil
