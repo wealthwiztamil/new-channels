@@ -1,0 +1,45 @@
+name: Post what is approved
+# Every half hour: a video with the owner's OK gets its time on YouTube, its Shorts and the Reel too.
+on:
+  schedule:
+    - cron: "19,49 * * * *"
+  workflow_dispatch:
+    inputs:
+      test: {description: "channel and number: upload PRIVATE only, as a test", default: ""}
+permissions: {contents: write}
+concurrency: {group: posting, cancel-in-progress: false}
+jobs:
+  post:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v5
+      - id: n
+        env: {TEST: "${{ inputs.test }}"}
+        run: |
+          x="$TEST"; [ -n "$x" ] || x="$(python3 tools/post.py next)"; [ -n "$x" ] || { echo "nothing approved is waiting"; exit 0; }
+          set -- $x; case "$1" in fintech|gtc|wallet|vazhi|nattu|kalam) ;; *) exit 1;; esac
+          echo "what=$1 $(( 10#$2 ))" >> "$GITHUB_OUTPUT"; echo "key=stock-$1-$(printf %03d $(( 10#$2 )))-" >> "$GITHUB_OUTPUT"
+      - if: steps.n.outputs.what != ''
+        uses: actions/cache/restore@v4
+        with: {path: /tmp/stock, key: "${{ steps.n.outputs.key }}none", restore-keys: "${{ steps.n.outputs.key }}"}
+      - if: steps.n.outputs.what != ''
+        env:
+          WHAT: ${{ steps.n.outputs.what }}
+          MODE: ${{ inputs.test != '' && 'test' || '' }}
+          YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+          YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+          K_fintech: ${{ secrets.YT_REFRESH_MONEY }}
+          K_gtc: ${{ secrets.YT_REFRESH_GTC }}
+          K_wallet: ${{ secrets.YT_REFRESH_WALLET }}
+          K_vazhi: ${{ secrets.YT_REFRESH_VAZHI }}
+          K_nattu: ${{ secrets.YT_REFRESH_NATTU }}
+          K_kalam: ${{ secrets.YT_REFRESH_KALAM }}
+          BUFFER_API_KEY: ${{ secrets.BUFFER_API_KEY }}
+          ALERT_BOT_TOKEN: ${{ secrets.ALERT_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+        run: |
+          python3 -m pip install -q --break-system-packages requests; ls /tmp/stock; r=0; python3 tools/post.py post $WHAT /tmp/stock $MODE || r=1
+          git config user.name "github-actions[bot]"; git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add state/work.json; git commit -q -m "Posted: $WHAT" || exit $r
+          for i in 1 2 3; do git pull -q --rebase && git push -q && exit $r; sleep 5; done; exit 1

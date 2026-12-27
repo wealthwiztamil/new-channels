@@ -1,0 +1,70 @@
+"""post.py next | made <c> <n> <folder> | post <c> <n> <folder> [test]
+next: the first video that the owner said OK to and that is not posted yet -> "c n" (or nothing).
+made: a finished video goes into the stock (state/work.json) and to Telegram with the OK button.
+post: uploads the full video and its Shorts to YouTube, timed for the next free place, and the Reel through Buffer. "test" = private, no time, no Reel."""
+import datetime as D,json,os,sys,urllib.parse,urllib.request
+import control as K,meta
+R=K.R;F=R+'/state/work.json';IST=D.timezone(D.timedelta(hours=5,minutes=30));NOW=D.datetime.now(IST);g=lambda k:os.environ.get(k,'').strip();W=json.load(open(F))
+def save():json.dump(W,open(F,'w'),ensure_ascii=False,indent=1)
+def tell(t,kb=None):
+    q=dict(chat_id=g('TELEGRAM_CHAT_ID'),text=t[:4000],parse_mode='HTML',disable_web_page_preview='true')
+    if kb:q['reply_markup']=json.dumps(dict(inline_keyboard=[[dict(text=a,callback_data=b) for a,b in kb]]))
+    urllib.request.urlopen(f"https://api.telegram.org/bot{g('ALERT_BOT_TOKEN')}/sendMessage",urllib.parse.urlencode(q).encode(),timeout=60).read()
+def slots(c,n):
+    """the next free time for the full video and the times of its Shorts after it"""
+    l,s=K.times(c);busy={p.get('at','')[:16] for p in W[c]['posted'].values()};at=lambda d,h:D.datetime.combine(d,D.time(*map(int,h.split(':'))),IST);d=NOW.date()
+    while True:
+        t=at(d,l)
+        if t>NOW+D.timedelta(minutes=20) and t.isoformat()[:16] not in busy:break
+        d+=D.timedelta(days=1)
+    q=sorted(at(d+D.timedelta(days=i),h) for i in(0,1) for h in s);return t,[x for x in q if x>t]
+def upload(c,m,f,when):
+    import upload as U
+    os.environ['YT_REFRESH']=g('K_'+c);t=U.token();b=dict(snippet=dict(title=m['title'],description=m['desc'],tags=m['tags'],categoryId='27',defaultLanguage='en' if c=='wallet' else 'ta',defaultAudioLanguage='en' if c=='wallet' else 'ta'),status=dict(privacyStatus='private',selfDeclaredMadeForKids=False,containsSyntheticMedia=True))
+    if when:b['status']['publishAt']=when.astimezone(D.timezone.utc).strftime('%Y-%m-%dT%H:%M:%SZ')
+    r=urllib.request.Request('https://www.googleapis.com/upload/youtube/v3/videos?uploadType=resumable&part=snippet,status',json.dumps(b).encode(),{'Authorization':'Bearer '+t,'Content-Type':'application/json; charset=UTF-8','X-Upload-Content-Length':str(os.path.getsize(f)),'X-Upload-Content-Type':'video/mp4'})
+    u=urllib.request.urlopen(r,timeout=60).headers['Location'];v=json.load(urllib.request.urlopen(urllib.request.Request(u,open(f,'rb').read(),{'Content-Type':'video/mp4','Authorization':'Bearer '+t},method='PUT'),timeout=1200))
+    th=f[:-4]+'.jpg'
+    if os.path.exists(th) and m['kind']=='long':
+        try:urllib.request.urlopen(urllib.request.Request('https://www.googleapis.com/upload/youtube/v3/thumbnails/set?videoId='+v['id'],open(th,'rb').read(),{'Content-Type':'image/jpeg','Authorization':'Bearer '+t}),timeout=120).read()
+        except Exception as e:print('thumbnail not set:',type(e).__name__,getattr(e,'code',''))
+    s=v['status'];print('uploaded',c,m['key'],v['id'],s['privacyStatus'],s.get('publishAt',''));return v['id']
+def why(e):
+    try:m=json.load(e)['error'];return (m if isinstance(m,str) else m.get('message',''))[:200]
+    except Exception:return f'{type(e).__name__} {str(e)[:160]}'
+if __name__=='__main__':
+    a=sys.argv[1]
+    if a=='next':
+        for c in K.CH:
+            c=c['id']
+            for n in sorted(W[c].get('ready',[])):
+                if str(n) not in W[c]['posted'] and K.verdict(c,n)=='ok' and not K.paused(c) and not K.skipped(c,n):print(c,n);sys.exit()
+        sys.exit()
+    c,n,d=sys.argv[2],int(sys.argv[3]),sys.argv[4];I=[(m,f"{d}/{m['key']}.mp4") for m in meta.items(c,n)];name=K.BY[c]['name']
+    if a=='made':
+        import sendvideo as S
+        tok=g('TELEGRAM_BOT_TOKEN') or g('ALERT_BOT_TOKEN');k=0
+        for m,f in I:
+            if os.path.exists(f):S.send(tok,S.small(f),f"{name} | {'Full video' if m['kind']=='long' else 'Short + Reel'} {n}\n{m['title']}");k+=1
+        for q in('voice_running','voice_done','rendering'):W[c][q]=[x for x in W[c].get(q,[]) if x!=n]
+        W[c]['ready']=sorted(set(W[c].get('ready',[]))|{n});W[c]['failed']=[x for x in W[c].get('failed',[]) if x.get('n')!=n];save()
+        tell(f"🎬 <b>{name}</b>: Video {n} ரெடி ({k} videos). பாத்துட்டு OK சொல்லுங்க.",[('✅ OK, post பண்ணு',f'ok:{c}:{n}'),('🔁 திரும்ப பண்ணு',f'redo:{c}:{n}')]);print('in stock',c,n,k)
+    if a=='post':
+        test=sys.argv[5:]==['test'];t,q=slots(c,n);o=dict(at=t.isoformat(timespec='minutes'),shorts=[])
+        try:
+            for m,f in I:
+                if not os.path.exists(f):print('not there',f);continue
+                if m['kind']=='long':o['yt']=upload(c,m,f,None if test else t);continue
+                p=next((x for y,x in zip(meta.cuts(c,n),I[1:]) if x[0]['key']==m['key']),None);cut=next(y for y in meta.cuts(c,n) if meta.key(y)==m['key']);m=meta.short(c,n,cut,o.get('yt',''));w=q.pop(0) if q else t+D.timedelta(hours=3)
+                e=dict(at=w.isoformat(timespec='minutes'),yt=upload(c,m,f,None if test else w));o['shorts'].append(e)
+                if not test and K.BY[c].get('buffer')=='new' and g('BUFFER_API_KEY'):
+                    from pathlib import Path
+                    import buffer_post as B
+                    try:e['reel']=B.post_reel(K.BY[c]['ig'],Path(f),m['reel'],w)
+                    except Exception as x:print('Reel:',why(x));W[c].setdefault('failed',[]).append(dict(n=n,stage='Instagram Reel',why=why(x)))
+        except Exception as x:
+            x=why(x);print('STOPPED',x);W[c].setdefault('failed',[]).append(dict(n=n,stage='YouTube upload',why=x));save();sys.exit(1)
+        if test:tell(f"🧪 <b>{name}</b>: test upload சரியா போச்சு (private, யாருக்கும் தெரியாது).\n"+'\n'.join('https://youtu.be/'+x for x in [o.get('yt')]+[e['yt'] for e in o['shorts']] if x))
+        else:
+            W[c]['posted'][str(n)]=o;W[c]['ready']=[x for x in W[c]['ready'] if x!=n];save();z=lambda s:f"{D.datetime.fromisoformat(s):%d %b, %I:%M %p}"
+            tell(f"🕐 <b>{name}</b> video {n}: நேரம் வச்சாச்சு.\nFull video: {z(o['at'])}\nhttps://youtu.be/{o['yt']}"+''.join(f"\nShort{' + Reel' if e.get('reel') else ''}: {z(e['at'])}" for e in o['shorts']))
