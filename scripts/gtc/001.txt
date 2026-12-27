@@ -1,6 +1,6 @@
 # title: AI Agent-னா என்ன? டீக்கடை Example-ல புரிஞ்சுக்கோங்க | Chatbot vs AI Agent Tamil
 # desc: Chatbot-க்கும் AI Agent-க்கும் என்ன difference, ஒரு agent-க்கு வேணும்கிற 4 things, உங்க business-ல எங்க ஆரம்பிக்கலாம், என்ன கவனிக்கணும். உங்க business-க்கு automation வேணும்னா galaxytechcorner.com
-# short: 1-3,18-27
+# short: 1-4,21-28
 # src: concept lesson, no outside figures; the time sums are examples worked out in the video
 [Hook | phone with unread messages beside an alarm clock at night]
 Night 11 o'clock. நீங்க தூங்கிட்டீங்க. உங்க கடைக்கு ஒரு customer message அனுப்புறார். || 11 PM: New Customer Message || big
@@ -87,6 +87,18 @@ Step 3. முதல் 2 weeks, agent எழுதுற ஒவ்வொரு 
 (gap)
 எந்த வேலை நல்ல start? "Open-ஆ இருக்கா, price என்ன"-னு வர்ற கேள்விகள். தப்பானாலும் பெரிய loss இல்ல. || Good Start: Common Questions || tick
 எதை முதல்ல தொடக்கூடாது? பணம் சம்பந்தப்பட்டது, complaint, medical மாதிரி விஷயங்கள். || Not First: Money, Complaints || warn
+[Myths | three sticky notes on a cork board]
+AI agent பத்தி 3 தப்பான நம்பிக்கைகள் பார்க்கலாம். || 3 Myths || big
+(gap)
+Myth 1. Coding தெரிஞ்சா தான் பண்ண முடியும். அப்படி இல்ல. Boxes-ஐ line போட்டு connect பண்ற மாதிரி tools இருக்கு. || Need Coding? Not Always || list:1
+அதை step by step எப்படி பண்றதுனு, இந்த channel-லயே அடுத்தடுத்த videos-ல பார்க்கலாம். || Coming Videos: Step by Step || tick
+(gap)
+Myth 2. Agent வச்சா staff-ஐ வேலைய விட்டு அனுப்பிடலாம். இல்ல. திரும்ப திரும்ப பண்ற வேலை தான் குறையும். || Replaces Your Staff? No || list:2
+ஒரு கோபமான customer-ஐ சமாதானம் பண்ண, இன்னைக்கும் ஒரு மனுஷன் தான் வேணும். || Angry Customer needs a Human || tick
+(gap)
+Myth 3. ஒரு தடவை setup பண்ணிட்டா, அதுக்கப்புறம் பார்க்கவே வேண்டாம். தப்பு! || Set it and Forget it? No || list:3
+Price மாறும், offer மாறும், timing மாறும். அதை agent-க்கு update பண்ணணும். || Update Price, Offer, Timing || tick
+புது staff-க்கு சொல்லித் தர்ற மாதிரி தான் இதுவும். முதல்ல சொல்லித் தரணும், அப்புறம் கவனிக்கணும். || Train it like New Staff || compare
 [Who | hotel, clinic and tuition centre name boards]
 யாருக்கெல்லாம் இது use ஆகும்? || Who can Use It? || big
 Hotel-ல table booking. Clinic-ல appointment. Tuition center-ல fees reminder. || Booking, Appointment, Reminder || list
@@ -97,6 +109,5 @@ Summary. Chatbot பேசும், agent வேலையை முடிக்
 Goal, brain, tools, memory. இந்த 4 things வேணும். || Goal, Brain, Tools, Memory || list
 பணம், password, இது ரெண்டும் எப்பவும் உங்க கைல. || Money and Password: Yours || warn
 Homework ஒண்ணு. நீங்க தினமும் திரும்ப திரும்ப பண்ற ஒரு வேலையை comment பண்ணுங்க. || Comment One Repeated Job || big
-அதுக்கு agent பண்ண முடியுமானு நான் பதில் சொல்றேன். || I will Reply || 
 உங்க business-க்கு AI automation, website, app, CRM, எந்த service வேணும்னாலும், இல்ல ஒரு project பண்ணணும்னாலும், எங்களை கேளுங்க. || galaxytechcorner.com || big
 Galaxy Tech Corner-ஐ Subscribe and Follow பண்ண மறக்காதீங்க. Thank you! || Subscribe & Follow || big
