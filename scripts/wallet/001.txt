@@ -1,13 +1,15 @@
 # title: Full Coverage Isn't Full: The Deductible Math on Your Car Insurance
 # desc: Liability, collision, comprehensive, deductibles and the break-even calculation most drivers skip. Educational only.
+# cuts: cuts/wallet001.txt
 # short: 1-4,27-36
 # src: https://www.bankrate.com/insurance/car/average-cost-of-car-insurance/
 [Hook | rainy street, silver sedan with a dented front bumper]
 Your car gets hit in a parking lot. The repair bill is nine hundred dollars. || Repair Bill: $900 || big
-You have full coverage. You call your insurer. And they pay you... nothing. || Insurance Pays: $0 || big
+You have full coverage. So why does your insurer pay you nothing? || Insurance Pays: $0. Why? || big
+Come on, let's find out. || Let's Find Out || 
+This is Jeeva, welcome to Wallet and Wall Street. || Welcome to Wallet & Wall Street || logo
+[The promise | driver holding a repair bill beside the dented car]
 No trick. No fine print scam. Just one number on your policy that most people never think about. || One Number Decides || 
-Let's find that number, and do the math that could lower your bill. || Let's Do the Math || 
-This is Jeeva, welcome to Wallet and Wall Street. || Wallet & Wall Street || big
 Quick note. This is education, not personal insurance advice. Rules and prices vary by state. || Education Only. Rules Vary by State || 
 [The label | insurance folder open on a kitchen table]
 First, a surprise. Full coverage is not an official product. It's a nickname. || "Full Coverage" is a Nickname || big
@@ -48,6 +50,14 @@ Now try a bad deal. Same extra five hundred of risk, but you only save forty dol
 Five hundred divided by forty is twelve and a half years. That's a long wait. || $500 ÷ $40 = 12.5 Years || calc:500/40=12.5
 Most people would pass on that one. || Weak Deal || warn
 And one rule beats all the math. Never pick a deductible you couldn't pay tomorrow morning. || Can You Pay it Tomorrow? || big
+[Small claim | man on a phone photographing a cracked tail light, estimate sheet in his other hand]
+Now a question almost everyone gets wrong. Should you file every claim? || File Every Claim? || big
+Say someone cracks your tail light. The repair costs twelve hundred dollars. || Repair: $1,200 || 
+Your deductible is one thousand. So insurance would hand you two hundred. || $1,200 − $1,000 = $200 || calc:1200-1000=200
+But a claim can raise your premium at renewal. How much depends on your insurer, your state, and whose fault it was. || A Claim Can Raise Your Premium || warn
+Suppose it goes up fifteen dollars a month for three years. || Example: +$15 a Month, 3 Years || 
+Fifteen times thirty six is five hundred forty dollars. You collected two hundred, and paid back five hundred forty. || $15 × 36 = $540 || calc:15*36=540
+So for a small repair, get the estimate first, then compare. For a big one, or if anyone is hurt, report it right away. || Small Repair? Compare First || tick
 [Old car | older hatchback in a driveway]
 Next question. When does it make sense to drop collision and comprehensive? || When to Drop Coverage? || big
 Insurance won't pay more than the car is worth. That's called actual cash value. || Payout Limit = Car's Value || 
@@ -85,5 +95,7 @@ Let's lock it in. Collision is what you hit. Comprehensive is what hits you. || 
 The deductible is what you pay first. || Deductible: You Pay First || list:2
 And break-even is the extra deductible, divided by the yearly savings. || Break-Even Formula || list:3
 What's your deductible right now? If you had to look it up, tell me in the comments. No judgment. || Do You Know Your Deductible? || big
-Tomorrow, one line on your credit card statement that can turn two thousand dollars into more than eleven years of payments. || Next: The Minimum Payment Trap || 
-Sources are in the description. Subscribe, and I'll see you in the next one. || Subscribe || big
+Next time, one line on your credit card statement that can turn two thousand dollars into more than eleven years of payments. || Next: The Minimum Payment Trap || 
+[End | finger presses like, share, comment, subscribe one by one]
+If this helped, hit like and share it with a friend who drives. || Like & Share || end
+Tell me what you want next in the comments, and subscribe. Thank you! || Comment & Subscribe || end

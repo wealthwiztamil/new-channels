@@ -1,0 +1,18 @@
+# title: 67 போட்டவர் Fail, 65 போட்டவர் Pass! எப்படி? #Shorts
+# full: fintech/001
+[Exam | red pen marking wrong answers one after another]
+NISM exam-ல, ஒரு கேள்வி தப்பா போட்டா, 0.25 marks decrease ஆகும். அதாவது, 4 questions தப்பானா, 1 mark போயிடும். || 4 தப்பு = 1 மார்க் போச்சு || calc:4*0.25=1
+[Ravi | young man answering every question, finger on a calculator]
+இப்போ பார்த்தீங்கன்னா, ரவி 100 questions-உம் attend பண்ணிட்டார், ஓகேவா? அதுல 67 correct. ஆனா 33 wrong. || ரவி: 67 சரி, 33 தப்பு || compare
+33 into 0.25, equal to 8.25 marks. || 33 × 0.25 = 8.25 || calc:33*0.25=8.25
+67 minus 8.25, equal to 58.75. Pass ஆக, 60 marks வேணும். || 67 − 8.25 = 58.75 || calc:67-8.25=58.75
+அதனால தான், 67 correct-ஆ போட்டும், ரவி fail ஆகிட்டார்! || 67 சரி போட்டும் Fail! || warn
+[Teacher | teacher pointing with a stick at a question with four answers]
+சோ, தெரியாத கேள்வியை என்ன பண்ணணும்? 4 options-ல, 2 options தப்புனு உறுதியா தெரிஞ்சா, மீதி 2-ல ஒண்ணு try பண்ணலாம். || 2 தப்புன்னு தெரிஞ்சா → Try || tick
+எதுவுமே தெரியலனா, அந்த கேள்வியை அப்படியே விட்டுடுங்க. || எதுவும் தெரியலனா → விட்டுடுங்க || big
+[Kumar | second young man smiling, holding the result sheet turned away from us]
+ரவியோட friend குமார், இதை தான் பண்ணினார். அவர் 65 questions மட்டும் தான் correct-ஆ போட்டார். ரவியை விட 2 கம்மி. || குமார்: 65 சரி மட்டும் || compare
+67 போட்ட ரவி fail. ஆனா, 65 மட்டும் போட்ட குமார் pass! அது எப்படி? || 67 = Fail, 65 = Pass! எப்படி? || big
+[End | the full video itself: thumbnail, title, channel logo, a finger opens it; then like, share, save]
+குமாரோட calculation, full video-ல இருக்கு. நம்ம YouTube channel, Money Mastery Tamil-ல போய் பாருங்க! || முழு வீடியோ: Money Mastery Tamil || fullvid
+Like பண்ணுங்க, share பண்ணுங்க, save பண்ணி வச்சுக்கோங்க. || Like, Share, Save || end
