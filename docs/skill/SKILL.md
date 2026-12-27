@@ -47,11 +47,11 @@ Read `state/history.json` and `docs/4-report.md`; keep YouTube and Instagram apa
 python3 tools/lint.py fintech              # length and wording of the scripts
 python3 tools/sums.py                      # recalculates every sum
 python3 tools/voicejob.py fintech/001      # lines for the voice job
-python3 tools/render.py fintech/001 stills # one picture per line, to look at first
-python3 tools/make.py fintech/001 2        # the finished video
+gh workflow run make.yml --ref main -f what="nattu 1"      # a whole video, once its voices exist
+gh workflow run post.yml --ref main -f test="nattu 1"      # private test upload
 python3 tools/status.py                    # today's status message, shown only
 ```
 
-`render.py` and `make.py` need the recorded lines in `work/<id>/voice/`; these come from the private repository's voice job and are not in this skill.
+The drawing itself is on the branch `engine` (read its README and v3/RULES.md). `tools/render.py` and `tools/make.py` are an older, rejected look.
 
 After any work, update `state/work.json` and `HANDOVER.md`, so that the next account can carry on from there.

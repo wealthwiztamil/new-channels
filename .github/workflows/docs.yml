@@ -21,7 +21,8 @@ jobs:
           OLD_REPO_READ_TOKEN: ${{ secrets.OLD_REPO_READ_TOKEN }}
         run: python3 tools/docs.py report
       - env: {T: "${{ secrets.ALERT_BOT_TOKEN }}", C: "${{ secrets.TELEGRAM_CHAT_ID }}"}
-        run: curl -sS -o /dev/null -w 'telegram %{http_code}\n' -F chat_id="$C" -F caption="📈 வளர்ச்சி report: எல்லா சேனல் முதல் 5, அடுத்து என்ன மாத்தலாம்" -F document=@docs/files/4-report.pdf "https://api.telegram.org/bot$T/sendDocument"
+        run: |
+          curl -sS -o /dev/null -w 'telegram %{http_code}\n' -F chat_id="$C" -F caption="📈 வளர்ச்சி report: எல்லா சேனல் முதல் 5, அடுத்து என்ன மாத்தலாம்" -F document=@docs/files/4-report.pdf "https://api.telegram.org/bot$T/sendDocument"
       - env: {GH_TOKEN: "${{ github.token }}"}
         run: |
           git config user.name "github-actions[bot]"; git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
