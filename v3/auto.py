@@ -92,7 +92,7 @@ def build(k):
                 w=dict(items=its);w.update(words=lb) if lb else 0
                 if sb:w.update(sub=sb);w.update(off='இணைந்திருங்கள்',on='நன்றி!') if lb else 0
                 S[i]=dict(h=star('பிடித்திருந்தால் சொல்லுங்கள்' if ch=='vazhi' else 'Before you go...' if ch=='wallet' else 'பிடிச்சிருந்தா மறக்காதீங்க'),w=['end10',w],at=[400,225,1120,790],ppl=[] if doc else [['karthik','cheer',230],['arun','wave',1700]],tat=[60,430,960,900])
-                if doc:S[i]['pic']='old_leaf_no' if ch=='vazhi' else 'bike1'
+                if doc:S[i]['pic']='old_leaf_no' if ch=='vazhi' else (lastp or [None])[0] or 'night1' if ch=='kalam' else 'bike1'
                 last=i;continue
             if v=='fullvid':
                 S[i]=dict(h=star('பதில் முழு வீடியோல இருக்கு' if ch not in('vazhi','wallet') else 'முழுப் பாடலும் பொருளும் இங்கே' if ch=='vazhi' else 'The answer is in the full video'),tat=[40,470,1000,1000],th=f'logo/thumb_{ch}.jpg',w=['fullvid',dict(t=FT,ch=NAME[ch],logo=ch,at=.06,fo=.45,go=.66,th=f'logo/thumb_{ch}.jpg')])
@@ -107,7 +107,7 @@ def build(k):
                 if not(SP or SF) and lastp:SP,SF=lastp
                 o=dict(h='',w=['cap',dict(t=star(sh),no=ln or None) if ch!='vazhi' else dict(t=star(sh),mid=v=='big')])
                 if SF and (j%3==2 or not SP):o['film']=SF
-                elif SP:o.update(pic=SP,pz=1 if j%2 else -1)
+                elif SP:o.update(pic=SP+'b' if (j-1)//2%2 and os.path.exists(f'bgs/{SP}b.jpg') else SP,pz=1 if j%2 else -1)
                 else:o.update(pic='space' if os.path.exists('bgs/space.jpg') else 'night1',pz=1)
                 if ch=='nattu' and v in('warn','tick','compare') and not ln:o['w'][1]['i']=icon(low,v)
                 if o.get('film') and cut:o['cx']=800
