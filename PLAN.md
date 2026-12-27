@@ -66,3 +66,5 @@ Mystery: 26 Tunguska 1908 | 27 the Voynich manuscript | 28 the Antikythera mecha
 - New Vazhithondral sample: script vazhi/001 (already pure Tamil), lines in voice/samples-v4.json, Kaggle job "samples-v4:s4", started 27 Dec about 16:05. The full poem on the stone (ast/out/old_stone_txt.png and old_stone_no.png, revealed line by line).
 - New Nattu Boltu sample: v3/nr1.js. mx2 (calculation Short) now begins in the middle.
 - 27 Dec 17:17: logos received (art/logos/). Openings: `intro.html`, `intro.py`; scene `l0` with clip `z_logo_<id>` and `LOGO` in samples.py puts one into a video, between the question and the welcome. Not in Shorts.
+- 27 Dec 17:26 (owner): every video and Short of every channel carries the channel's name very faintly in the exact CENTRE (not in a corner), so that nobody can reuse it; visible only when looked for, never disturbing the words. In the engine: `WM` in k6.js.
+- He may send logo openings made in Gemini: keep only the centred logo (crop to its circle) and place it on our own background.
