@@ -163,7 +163,7 @@ Before a script is ready: read it aloud; look for every number with a Tamil word
 3. **Voice**: made on Kaggle by the model IndicF5 from the owner's own voice sample. The sample and the voice job stay in the private repository, on the branch `new-channels-voice` (workflow "Kaggle job"). Start it with the input `new fintech-001 a`; collect it with `fetch fintech-001:a`. The result lands on the branch `new-channels-out`.
 4. **Trim** the recorded lines into `work/fintech001/voice/<id>.wav`; listen for rushed or wrong words and record those **whole sentences** again. Never join parts of two recordings.
 5. **Edit** (first template, REJECTED by the owner on 27 Dec, kept only for its timing and sound parts): `python3 tools/render.py fintech/001 stills` draws one picture per line to check; `python3 tools/make.py fintech/001 2` makes the video in about 10 minutes and keeps finished pieces if it stops. After a change delete the `p*.mp4` pieces it affects.
-   The approved look is made by the newer video engine (dolls, realistic rooms with live charts, cut-open engine, stone and palm leaf). It is not in this repository yet.
+   The approved look is made by the newer video engine (dolls, realistic rooms with live charts, cut-open engine, stone and palm leaf). It is on the branch `engine` of this repository (https://github.com/wealthwiztamil/new-channels/tree/engine, read its README first), without the owner's voice.
 6. **Pictures**: `art/<channel>/` with a depth map each, chosen by the words in `art/looks.json`. The 3D scenes come from Blender scripts in `art/src/`.
 7. **Post**: YouTube directly; Instagram through Buffer. Every upload is marked as altered content, because the voice is AI-made.
 
