@@ -32,7 +32,7 @@ Mutual fund-ம் அப்படி தான். Cut off 3 PM. || Mutual Fund
 இது equity, debt, hybrid எல்லாத்துக்கும். Liquid, overnight மட்டும் வேற. || Equity, Debt, Hybrid. Not Liquid, Overnight || tick
 வாங்குறதுக்கும் 3, விக்கிறதுக்கும் 3. || Buying 3 PM. Selling 3 PM || big
 [Maths | two unit statements side by side]
-அந்த ரெண்டு friends-க்கு calculation. ரெண்டு பேரும் 1 lakh. || Both Invest ₹1 Lakh || big
+அந்த ரெண்டு friends-க்கு calculation. 2 people-ம் 1 lakh. || Both Invest ₹1 Lakh || big
 இன்னைக்கு NAV, 50. நாளைக்கு NAV, 51. || Today ₹50, Tomorrow ₹51 || compare
 2:59 friend. 1 lakh divided by 50. 2,000 units. || 2:59 → 2,000 Units || calc:100000/50=2000
 3:01 friend. 1 lakh divided by 51. சுமார் 1,960.8 units. || 3:01 → 1,960.8 Units || calc:100000/51=1960.8
@@ -108,7 +108,7 @@ Case 3. Ravi, liquid fund-ஐ Tuesday 2 PM-க்கு விக்கிறா
 (gap)
 Case 4. Latha, equity fund-ஐ Wednesday 3:10 PM-க்கு விக்கிறாங்க. || Case 4: Latha Sells Equity, Wed 3:10 PM || list:4
 10 minutes late. Thursday NAV! || → THURSDAY's NAV || tick
-அடுத்த நாள் market 2% விழுந்தா? 3 lakh-ல 6,000 rupees, அந்த 10 minutes-க்கு! || 2% of ₹3 Lakh = ₹6,000 for 10 Minutes! || calc:300000*0.02=6000
+அடுத்த நாள் market 2% decrease ஆனா? 3 lakh-ல 6,000 rupees, அந்த 10 minutes-க்கு! || 2% of ₹3 Lakh = ₹6,000 for 10 Minutes! || calc:300000*0.02=6000
 ஆனா ஏறியிருந்தா, லாபம். அதனால இதை யாரும் கணிக்க முடியாது. || It could Go Either Way || compare
 [Instant | phone with a fast cash icon, small limit label]
 Liquid fund-ல ஒரு வசதி இருக்கு. Instant redemption. || Instant Redemption || big
@@ -118,7 +118,7 @@ Bank ATM மாதிரி, உடனே பணம். Sunday இரவும�
 2 lakh இருந்தா? 50,000 தான். || ₹2 Lakh → ₹50,000 || calc:min(200000*0.9,50000)=50000
 எல்லா funds-லயும் இந்த வசதி இருக்காது. முதல்லயே பார்த்து வைங்க. || Not in Every Fund: Check First || warn
 [Mistakes | crumpled paper with clock doodles]
-நிறைய பேர் பண்ற 4 தப்புகள். || 4 Common Mistakes || warn
+நிறைய பேர் பண்ற 4 mistakes. || 4 Common Mistakes || warn
 (gap)
 First, இன்னைக்கு market விழுதுனு 3:20-க்கு ஓடி வந்து வாங்குறது. அது நாளைக்கு விலை! || Rushing at 3:20 for Today's Dip || list:1
 (gap)

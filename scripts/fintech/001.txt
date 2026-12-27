@@ -81,7 +81,7 @@ Question 3. Broker office-ல வேலை பார்க்கணுமா? �
 (gap)
 எதுவும் புரியலனா, 5A-ல ஆரம்பிங்க. Pass mark 50, negative mark இல்ல. ஆரம்பிக்கிறவங்களுக்கு இது easy. || Not Sure? Start with 5A || 
 [Three people | college student, shop owner and an accountant at one table]
-இன்னும் தெளிவாக, 3 பேரோட கதையை பார்க்கலாம். || 3 People, 3 Choices || big
+இன்னும் தெளிவாக, 3 people-ஓட கதையை பார்க்கலாம். || 3 People, 3 Choices || big
 (gap)
 First, பிரியா. Insurance office-ல வேலை. தினமும் customers-ஐ சந்திக்கிறாங்க. பேச ரொம்ப பிடிக்கும். || Priya: Loves Meeting People || list:1
 பிரியாவுக்கு Series 5A set ஆகும். ஏற்கனவே தெரிஞ்ச customers-க்கே mutual fund-ஐயும் explain பண்ணலாம். || Priya → V-A || tick
@@ -128,7 +128,7 @@ Number 2. Research Analyst exam. ஒரு company-ஓட profit 100 crore. ம�
 அந்த share-ஓட price 200 rupees-னா, 200 divided by 10, P E ratio 20. அவ்வளவு தான்! || P/E = 200 ÷ 10 = 20 || calc:200/10=20
 (gap)
 Number 3. Derivatives exam. Futures contract-னா என்ன? ஒரு கதை சொல்றேன். || What is a Futures Contract? || big
-ஒரு விவசாயி, மார்ச் மாசம் நெல் அறுவடை பண்ணுவார். ஆனா இன்னைக்கே ஒரு கடைக்காரர் கிட்ட பேசி, 1 kg 30 rupees-னு price-ஐ fix பண்ணிடுறார். || Price fixed Today, Delivery in March || 
+ஒரு விவசாயி, March மாசம் நெல் அறுவடை பண்ணுவார். ஆனா இன்னைக்கே ஒரு கடைக்காரர் கிட்ட பேசி, 1 kg 30 rupees-னு price-ஐ fix பண்ணிடுறார். || Price fixed Today, Delivery in March || 
 மார்ச்ல price 25 rupees ஆனாலும், 40 rupees ஆனாலும், அவங்களுக்குள்ள 30 rupees தான். || March Price 25 or 40? Deal is ₹30 || calc:30
 இன்னைக்கே price பேசி, பின்னாடி முடிக்கிற இந்த deal தான் futures-ஓட அடிப்படை. || Futures = Future Deal at Today's Fixed Price || tick
 3 questions-க்கும் பதில் சொல்லிட்டீங்களா? அப்போ இந்த series உங்களுக்கு கண்டிப்பா புரியும். || You can do this! || big

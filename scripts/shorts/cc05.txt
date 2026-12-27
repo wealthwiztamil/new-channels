@@ -3,11 +3,11 @@
 [Scene | credit card and calculator on a wooden desk]
 Bill-ஐ எப்பவும் full-ஆ கட்டுறீங்க. ஆனாலும் CIBIL score decrease ஆகுதா? || Paid in Full. Score Down? || big
 காரணம், credit utilization. Limit-ல எவ்வளவு use பண்றீங்க. || Credit Utilization || big
-உங்க limit 50,000. மாசம் 40,000 செலவு. || Limit ₹50,000, Spend ₹40,000 || 
+உங்க limit 50,000. மாசம் 40,000 expense. || Limit ₹50,000, Spend ₹40,000 || 
 40,000 divided by 50,000, 80%! || ₹40,000 ÷ ₹50,000 = 80% || calc:40000/50000=0.80
 Bank-க்கு இது எப்படி தெரியும்? இவருக்கு பணம் பத்தலையோ-னு. || Looks Like You Need Money || warn
 பொதுவா 30%-க்கு கீழ வச்சா நல்லதுனு சொல்லுவாங்க. 50,000-ல, 15,000. || 30% of ₹50,000 = ₹15,000 || calc:50000*0.30=15000
-செலவை குறைக்க முடியலனா? 2 வழி. || 2 Ways || big
+செலவை குறைக்க முடியலனா? 2 ways. || 2 Ways || big
 First, bill date-க்கு முன்னாடியே ஒரு பகுதியை கட்டிடுங்க. || Pay Before the Bill Date || list:1
 Second, limit-ஐ increase பண்ண கேளுங்க. 40,000 divided by 1,50,000, 27%. ஆனா செலவை increase பண்ணாதீங்க! || ₹40,000 ÷ ₹1,50,000 = 27% || calc:40000/150000=0.267
 இதை save பண்ணி வச்சுக்கோங்க. Money Mastery Tamil-ஐ follow பண்ணுங்க. || Save This || big

@@ -59,7 +59,7 @@ Calculator! AC bill எவ்வளவு? || What does it Cost? || big
 மாசத்துக்கு 216 units. || × 30 = 216 Units a Month || calc:7.2*30=216
 ஒரு unit 7 rupees-னா, சுமார் 1,500 rupees. || × ₹7 = ₹1,512 || calc:216*7=1512
 Slab ஏறினா, இன்னும் அதிகம் வரும். || Higher Slab = More || warn
-இப்போ ஒரு magic. ஒவ்வொரு 1 degree ஏத்தினாலும், சுமார் 6% மிச்சம். || Each +1°C Saves about 6% || big
+இப்போ ஒரு magic. ஒவ்வொரு 1 degree ஏத்தினாலும், சுமார் 6% saving. || Each +1°C Saves about 6% || big
 18-ல இருந்து 24-க்கு மாத்தினா? 6 degrees. சுமார் 30% வரைக்கும் மிச்சம்! || 18 → 24°C: about 30% Less! || calc:(1-0.94**6)*100=31
 1,500-ல 30%, 450 rupees. ஒரே button! || 30% of ₹1,500 = ₹450. One Button! || calc:1500*0.30=450
 [Myth | remote set at sixteen, person sweating]

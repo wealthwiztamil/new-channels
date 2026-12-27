@@ -81,7 +81,7 @@ Lunch-க்கு அப்புறம் 2 hours, திருத்துற
 கடைசி 1 hour, checking and publish. || Check + Publish: 1 Hour || list:4
 மொத்தம் 2 plus 3 plus 2 plus 1, 8 hours. ஒரு வேலை நாள். || Total: 8 Hours || calc:2+3+2+1=8
 [Tools | laptop with three blank cards on the desk]
-எந்த tool use பண்றது? 3 வழி இருக்கு. || 3 Ways to Build || big
+எந்த tool use பண்றது? 3 ways இருக்கு. || 3 Ways to Build || big
 (gap)
 First, AI website builder. நீங்க type பண்ணா, அதுவே website-ஐ உருவாக்கி, internet-லயும் போடும். || AI Website Builder || list:1
 Beginners-க்கு இது easy. ஆனா மாசா மாசம் ஒரு fee இருக்கலாம். முதல்லயே பாருங்க. || Easy, but Check the Fee || compare

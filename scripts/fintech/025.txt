@@ -52,7 +52,7 @@ FIFO, tax-க்கும் இதே தான். அடுத்த unit-ல
 ஒரு நடைமுறை கேள்வி. 1 year ஆக இன்னும் 5 days இருக்கு. இப்போ விக்கலாமா? || 5 Days Before 1 Year: Sell Now? || big
 2 lakh மதிப்பு. இப்போ வித்தா 2,000 rupees load. || Now: ₹2,000 Load || calc:200000*0.01=2000
 5 days காத்திருந்தா, load இல்ல. || Wait 5 Days: Zero || compare
-ஆனா அந்த 5 days-ல market 2% விழுந்தா? 4,000 போகும். || But a 2% Fall = ₹4,000 || calc:200000*0.02=4000
+ஆனா அந்த 5 days-ல market 2% decrease ஆனா? 4,000 போகும். || But a 2% Fall = ₹4,000 || calc:200000*0.02=4000
 அப்போ சரியான பதில்? அவசரம் இல்லனா காத்திருங்க. ஆனா load-ஐ மட்டும் பார்த்து முடிவு பண்ணாதீங்க. || Usually Wait, but Load isn't Everything || big
 [3 Story | company building with a closed gate, bond paper torn]
 Number 3. இப்போ அந்த தக்காளி கதை. || The Tomato Story || big
@@ -141,7 +141,7 @@ Free, 100 units. மிச்சம் 200-க்கு தான் load. || 10
 NAV 40. 200 into 40, 8,000. 1%, 80 rupees. || 200 × ₹40 × 1% = ₹80 || calc:200*40*0.01=80
 இதை கவனிக்காம, 300-க்கும் கணக்கு போட்டா 120. Exam-ல தப்பு! || Not ₹120! || warn
 [Mistakes | sticky notes with red crosses]
-Exam-ல பண்ற 3 தப்புகள். || 3 Exam Slips || warn
+Exam-ல பண்ற 3 mistakes. || 3 Exam Slips || warn
 (gap)
 First, side pocket-னா fund மூடிடுச்சு-னு நினைக்கிறது. இல்ல! Main fund ஓடிட்டே இருக்கும். || Side Pocket ≠ Fund Closed || list:1
 (gap)
@@ -172,7 +172,7 @@ Question 3. 800 units இருக்கிறவருக்கு, side pocket
 (gap)
 800. அதே எண்ணிக்கை. || 800: the Same || tick
 (gap)
-Question 4. ஒரு share 60% விழுந்துடுச்சு. Side pocket பண்ணலாமா? || Q4. A Share Falls 60%: Side Pocket? || quiz:No
+Question 4. ஒரு share 60% decrease ஆகிடுச்சு. Side pocket பண்ணலாமா? || Q4. A Share Falls 60%: Side Pocket? || quiz:No
 (gap)
 முடியாது. Debt-க்கு மட்டும். || No, Debt Only || tick
 (gap)

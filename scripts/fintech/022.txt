@@ -109,7 +109,7 @@ Customer. என் fund NAV நேத்து 52, இன்னைக்கு 
 (gap)
 Customer. என் friend fund NAV 200. என்னுது 51. நான் ஏமாந்துட்டேனா? || "His NAV is ₹200. Was I Cheated?" || quiz:No
 (gap)
-பதில். NAV-ஐ ஒப்பிடாதீங்க. ரெண்டு பேரும் போட்ட பணம், எத்தனை percent வளர்ந்துச்சு? அதை ஒப்பிடுங்க. || "Compare Growth %, not NAV" || tick
+பதில். NAV-ஐ ஒப்பிடாதீங்க. 2 people-ம் போட்ட பணம், எத்தனை percent வளர்ந்துச்சு? அதை ஒப்பிடுங்க. || "Compare Growth %, not NAV" || tick
 உங்க 51, 30-ல இருந்து வந்திருந்தா? 70% plus. || ₹30 → ₹51 = +70% || calc:21/30*100=70
 அவரோட 200, 160-ல இருந்து வந்திருந்தா? 25% தான்! || ₹160 → ₹200 = +25% || calc:40/160*100=25
 அப்போ யார் முன்னாடி இருக்காங்க? நீங்க! || So Who's Ahead? You! || big
@@ -144,7 +144,7 @@ AMFI website, fund house website. பெரும்பாலான funds-க்
 அமெரிக்க market, நம்ம இரவுல தான் திறக்கும். || US Market Opens at Our Night || flow
 அதனால அந்த NAV அடுத்த நாள் காலையில தான் வரும். || So Its NAV Comes the Next Day || tick
 அதுல இன்னொரு கணக்கும் இருக்கு. Dollar விலை! || And the DOLLAR Rate! || big
-Shares 2% plus. Dollar 1% குறைஞ்சா? || Shares +2%, Dollar −1%? || quiz:about +1%
+Shares 2% plus. Dollar 1% decrease ஆனா? || Shares +2%, Dollar −1%? || quiz:about +1%
 (gap)
 1.02 into 0.99. சுமார் 1% plus தான். || 1.02 × 0.99 = +0.98% || calc:(1.02*0.99-1)*100=0.98
 [Quick four | slate with four short sums]

@@ -4,7 +4,7 @@
 # src: https://www.nism.ac.in/curriculum-mutual-fund-distributors/
 [Hook | gold chain, house model, bank passbook and share chart on one table]
 4 friends. ஆளுக்கு 5 lakh rupees. ஒருத்தர் gold வாங்கினார். ஒருத்தர் land. ஒருத்தர் FD. ஒருத்தர் share. || 4 Friends, ₹5 Lakh Each || big
-ஒரு நாள், நாலு பேருக்கும் அவசரமா 50,000 rupees தேவைப்பட்டது. || All 4 Need ₹50,000 Today || big
+ஒரு நாள், 4 people-க்கும் அவசரமா 50,000 rupees தேவைப்பட்டது. || All 4 Need ₹50,000 Today || big
 அதுல ஒருத்தரால மட்டும், எதுவுமே பண்ண முடியல. யாருனு guess பண்ணுங்க. || Who is Stuck? || quiz:?
 Land வாங்கினவர்! 5 lakh சொத்து இருக்கு. ஆனா கையில 50,000 இல்ல. || Land: Rich on Paper, No Cash || big
 அப்போ land தப்பா? இல்ல. ஒவ்வொண்ணுக்கும் ஒரு வேலை இருக்கு. || Each One has a Job || 
@@ -52,7 +52,7 @@ Example. 1 lakh gold நகை. Making charge 12%. 1,00,000 into 12%, 12,000 rup
 [Real estate | half built house and a plot with stones]
 (gap)
 Fourth, real estate. வீடு, land, கடை. || Real Estate || list:4
-2 வழியில பணம் வரலாம். வாடகை, அப்புறம் விலை ஏற்றம். || Rent + Price Rise || 
+2 ways-ல பணம் வரலாம். வாடகை, அப்புறம் விலை ஏற்றம். || Rent + Price Rise || 
 ஆனா 3 problems. பெரிய பணம் வேணும். உடனே விக்க முடியாது. கொஞ்சம் மட்டும் விக்க முடியாது. || Big Money, Slow to Sell, Can't Sell a Part || list
 Bathroom-ஐ மட்டும் வித்து hospital bill கட்ட முடியுமா? முடியாது தானே! || You Can't Sell just the Bathroom! || big
 [Cash | wallet and a phone showing a savings account]
@@ -140,7 +140,7 @@ Land friend. Buyer தேடணும், document check, registration. மா�
 (gap)
 7 years-க்கு மேல? Equity-க்கு இடம் கொடுக்கலாம், உங்க risk எடுக்கிற சக்தியை பொறுத்து. || Above 7 Years → Room for Equity || list:3
 இது ஒரு பொதுவான குறிப்பு. உங்க நிலைமைக்கு, registered adviser கிட்ட பேசுங்க. || General Guide. Ask a Registered Adviser || warn
-இப்போ ஒரு home work. உங்க வீட்டுல இருக்கிற சொத்து எல்லாத்தையும் இந்த 5 பெட்டியில போட்டு பாருங்க. || Homework: Fill the 5 Boxes || big
+இப்போ ஒரு home work. உங்க வீட்டுல இருக்கிற சொத்து எல்லாத்தையும் இந்த 5 boxes-ல போட்டு பாருங்க. || Homework: Fill the 5 Boxes || big
 நிறைய குடும்பத்துல 80% land-லயும் gold-லயும் இருக்கும். Cash பெட்டி காலியா இருக்கும். அது தான் ஆபத்து. || Cash Box Empty? That's the Danger || warn
 [Gold ways | gold coin, phone with a gold icon, and a certificate]
 Gold-ஐ வாங்க பல வழி இருக்கு. Exam-லயும் வரும். || Ways to Own Gold || big
@@ -182,6 +182,6 @@ Question 4. விலை 40 lakh. வருஷ வாடகை 1.2 lakh. Rental 
 Summary. E D G R C. Equity, debt, gold, real estate, cash. || E-D-G-R-C || list:1
 Safety, liquidity, return, convenience, tax. 5 questions. || 5 Questions Test || list:2
 Double ஆச்சுனு சொன்னா, எத்தனை years-னு கேளுங்க. 72 divided by years. || 72 ÷ Years = CAGR || list:3
-அடுத்த video-ல Part 3, risk. பணத்தை இழக்க வைக்கிற 7 திருடர்களை பிடிக்கப் போறோம். || Next: 7 Risks || 
+அடுத்த video-ல Part 3, risk. பணத்தை இழக்க வைக்கிற 7 thieves-ஐ பிடிக்கப் போறோம். || Next: 7 Risks || 
 உங்க வீட்டுல எந்த பெட்டி பெருசு? E, D, G, R, C, ஒரு letter மட்டும் comment பண்ணுங்க. || Comment One Letter || big
 இது ஒரு educational video மட்டும் தான். Subscribe and Follow பண்ண மறக்காதீங்க. Thank you! || Subscribe & Follow || big

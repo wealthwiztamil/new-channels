@@ -48,3 +48,4 @@ Mystery: 26 Tunguska 1908 | 27 the Voynich manuscript | 28 the Antikythera mecha
 - Money Mastery Shorts: two a day from that day's video, one theory, one calculation. Every Short and Reel leaves a question open and ends: follow, the full video is on our YouTube channel.
 - Lessons: Exam > Unit > Part. The word "Module" is not used.
 - NISM V-A has 12 units; videos 4 to 30 cover units 1 to 8. Units 9 to 12 (44 of 100 marks) come next, before Series XV: plan/titles-fintech.txt must be corrected.
+- 27 Dec 15:27: a number and the word beside it, days, dates and months are spoken in English in every Tanglish channel ("4 things", then "Number 1, goal"). `python3 tools/numbers.py` finds what breaks this; run it on every new script (162 lines corrected). Vazhithondral says them in Tamil (மூன்று விஷயங்கள்).

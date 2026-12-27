@@ -120,7 +120,7 @@ Question 19. NAV 40. IDCW 2 rupees கொடுத்தாங்க. அடு�
 (gap)
 38. உங்க பணமே தான் உங்க கைக்கு வந்துச்சு. || ₹40 − ₹2 = ₹38 || calc:40-2=38
 (gap)
-Question 20. கடைசி question. ஒரு share fund-ல 7%. அது 20% விழுந்தா, NAV எவ்வளவு விழும்? || Q20. 7% Weight, 20% Fall? || quiz:1.4%
+Question 20. கடைசி question. ஒரு share fund-ல 7%. அது 20% decrease ஆனா, NAV எவ்வளவு விழும்? || Q20. 7% Weight, 20% Fall? || quiz:1.4%
 (gap)
 7 into 20, divided by 100. 1.4%. || 7 × 20 ÷ 100 = 1.4% || calc:7*20/100=1.4
 இது Unit 4 question! பழசையும் மறக்க கூடாது-னு தான் கேட்டேன். || That was Unit 4! || big
@@ -140,7 +140,7 @@ Third, அவசரப்படுத்துறது. Open ended-னா எ�
 (gap)
 Fourth, KIM, SID பத்தி பேசவே இல்ல. || No Word About KIM or SID || list:4
 அப்போ என்ன கேட்டிருக்கணும்? உங்க goal எப்போ? எவ்வளவு நஷ்டம் தாங்குவீங்க? இந்த ரெண்டு தான். || Ask: When is the Goal? How Much Fall can You Bear? || tick
-இந்த thematic fund 40% விழுந்தா? 6 lakh, 3 lakh 60 thousand ஆகும். கல்யாணம் காத்திருக்குமா? || 40% Fall: ₹6 Lakh → ₹3.6 Lakh || calc:6*0.60=3.6
+இந்த thematic fund 40% decrease ஆனா? 6 lakh, 3 lakh 60 thousand ஆகும். கல்யாணம் காத்திருக்குமா? || 40% Fall: ₹6 Lakh → ₹3.6 Lakh || calc:6*0.60=3.6
 Exam-ல இப்படி case questions-ம் வரும். முதல்ல goal, நேரம், risk. அப்புறம் தான் fund. || Goal → Time → Risk → Fund || flow
 [Formula | blackboard with four short formulas]
 Unit 5-ஓட 4 formulas. ஒரே மூச்சுல பார்த்துடலாம். || 4 Formulas || big
@@ -154,7 +154,7 @@ Turnover. வாங்கினது, வித்தது, இதுல ச�
 Investor limit. Fund size into 25%. || One Investor: Fund Size × 25% || list:4
 இதை உங்க mirror-ல ஒட்டி வைங்க. பல் தேய்க்கும்போது படிங்க! || Stick it on Your Mirror! || tick
 [Case 2 | college student with a phone, shiny ad on the screen]
-Case study 2. திவ்யா, 21 years. Part time வேலை. மாசம் 1,000 மிச்சம். || Case 2: Divya, 21, ₹1,000 a Month || big
+Case study 2. திவ்யா, 21 years. Part time வேலை. மாசம் 1,000 balance. || Case 2: Divya, 21, ₹1,000 a Month || big
 Instagram-ல ஒரு ad. "இந்த NFO-ல 1,000 போடுங்க, 5 years-ல 5 lakh!" || Ad: "₹1,000 → ₹5 Lakh in 5 Years!" || warn
 கணக்கு போடலாம். 1,000 into 60. போடுறதே 60,000 தான். || You Put In Only ₹60,000 || calc:1000*60=60000
 12% கிடைச்சா கூட, சுமார் 82,000. 5 lakh-ஆ? || At 12%: about ₹82,000. ₹5 Lakh?! || calc:1000*((1.01)**60-1)/0.01=81670
@@ -206,7 +206,7 @@ Score எண்ணுங்க. || Count Your Score || big
 [Revision | calendar with four dates circled]
 இந்த marks மறக்காம இருக்க, ஒரு revision trick. || Revision Trick || big
 இன்னைக்கு ஒரு முறை. 1 day கழிச்சு. 7 days கழிச்சு. 30 days கழிச்சு. || Today, 1 Day, 7 Days, 30 Days || flow
-நாலு முறை, 5 minutes. மொத்தம் 20 minutes. || 4 × 5 = 20 Minutes || calc:4*5=20
+4 times, 5 minutes. மொத்தம் 20 minutes. || 4 × 5 = 20 Minutes || calc:4*5=20
 இதுக்கு பேரு spaced repetition. மூளை, மறுபடியும் வர்றதை தான் முக்கியம்-னு நினைக்கும். || Spaced Repetition || big
 நேத்து சாப்பிட்டது மறந்துடும். ஆனா தினமும் போற road மறக்குமா? || You Never Forget the Daily Road || compare
 [Close | bookmark placed in a workbook]

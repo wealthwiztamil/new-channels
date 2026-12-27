@@ -50,11 +50,11 @@ Gas எவ்வளவு மிச்சம்? || How Much Gas is Saved? || bi
 திறந்த பாத்திரத்துல பருப்பு, 40 minutes. Cooker-ல சுமார் 15 minutes. || 40 Minutes vs 15 || compare
 40 minus 15, 25 minutes மிச்சம். || 25 Minutes Saved || calc:40-15=25
 ஒரு burner, 1 hour-க்கு சுமார் 150 grams gas. 25 minutes-க்கு, 62 grams. || 150 g an Hour → 62 g || calc:150*25/60=62.5
-வருஷத்துக்கு 365 முறை. சுமார் 23 kilos! || × 365 = 23 kg a Year! || calc:0.0625*365=22.8
+வருஷத்துக்கு 365 times. சுமார் 23 kilos! || × 365 = 23 kg a Year! || calc:0.0625*365=22.8
 ஒன்றரை cylinder, வருஷத்துக்கு! || about One and a Half Cylinders! || calc:22.8/14.2=1.6
 [Safety | cutaway showing rubber ring, small metal valve and weight]
 இப்போ ரொம்ப முக்கியமான பகுதி. வெடிக்குமா? || Can it Explode? || warn
-Cooker-ல 3 காவலர்கள் இருக்காங்க. || 3 Guards || big
+Cooker-ல 3 guards இருக்காங்க. || 3 Guards || big
 (gap)
 First, whistle எடை. || The Whistle Weight || list:1
 (gap)

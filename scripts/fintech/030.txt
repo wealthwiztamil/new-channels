@@ -134,7 +134,7 @@ Question 28. Index fund-ஓட அதிகபட்ச BER? || Q28. Index Fund 
 (gap)
 0.90%. || 0.90% || tick
 (gap)
-Question 29. NAV 40% விழுந்தா, பழைய நிலைக்கு எவ்வளவு plus? || Q29. Down 40%: To Recover? || quiz:66.7%
+Question 29. NAV 40% decrease ஆனா, பழைய நிலைக்கு எவ்வளவு plus? || Q29. Down 40%: To Recover? || quiz:66.7%
 (gap)
 40 by 60. 66.7%. || 40 ÷ 60 = 66.7% || calc:40/60*100=66.7
 (gap)
@@ -188,7 +188,7 @@ Trap 8. Trail commission-ஐ customer தனியா கொடுக்கண�
 [Stories | nine small picture frames on a wall]
 இந்த மாசத்துல பார்த்த கதைகளை, ஒரே மூச்சுல ஞாபகப்படுத்தலாம். || All Our Stories in One Go || big
 கோவில் உண்டியல். Trust. || Temple Box → Trust || list:1
-100 முட்டை, 10 கூடை. Diversification. || 10 Baskets → Diversification || list:2
+100 eggs, 10 கூடை. Diversification. || 10 Baskets → Diversification || list:2
 மாப்பிள்ளை, குடும்பம், biodata. SID, SAI, KIM. || Groom, Family, Biodata → SID, SAI, KIM || list:3
 தென்னை மரம். Trail commission. || Coconut Tree → Trail || list:4
 பிரியாணி அண்டா. NAV. || Biryani Pot → NAV || list:5
@@ -208,7 +208,7 @@ Step 3. பணம் யார் கிட்ட இருக்கும்? C
 (gap)
 Step 4. உரிமைகள், nominee. Unit 4. || Step 4: Rights, Nominee (Unit 4) || list:4
 (gap)
-Step 5. SID-ல அந்த 8 இடம். Unit 5. || Step 5: 8 Spots in the SID (Unit 5) || list:5
+Step 5. SID-ல அந்த 8 places. Unit 5. || Step 5: 8 Spots in the SID (Unit 5) || list:5
 (gap)
 Step 6. Direct-ஆ, distributor-ஆ? Unit 6. || Step 6: Direct or Distributor? (Unit 6) || list:6
 (gap)
@@ -217,7 +217,7 @@ Step 7. SIP date, fees. Unit 7. || Step 7: SIP Date, Fees (Unit 7) || list:7
 Step 8. College வரும்போது, 12 months தாண்டின units-ஐ முதல்ல. Unit 8. || Step 8: Older Units First (Unit 8) || list:8
 மாசம் 15,000. 10 years. அவங்க போடுறது 18 lakh. || They Put In ₹18 Lakh || calc:15000*12*10=1800000
 10%-னு கற்பனை பண்ணா, சுமார் 30 lakh 73 thousand. || At an Assumed 10%: ₹30.7 Lakh || calc:15000*((1+0.1/12)**120-1)/(0.1/12)/100000=30.73
-அது கிடைக்கும்-னு guarantee இல்ல. ஆனா இந்த 8 படிகளும் தெரிஞ்ச குடும்பம், ஏமாறாது. || No Guarantee, but This Family Won't be Fooled || big
+அது கிடைக்கும்-னு guarantee இல்ல. ஆனா இந்த 8 steps-ம் தெரிஞ்ச குடும்பம், ஏமாறாது. || No Guarantee, but This Family Won't be Fooled || big
 ஒரு மாசம் நீங்க படிச்சது, ஒரு exam மட்டும் இல்ல. ஒரு வாழ்க்கை திறமை! || Not Just an Exam. a Life Skill! || big
 [Plan | wall calendar with a two week plan]
 அடுத்த 2 weeks-க்கு ஒரு revision plan. || A 2 Week Revision Plan || big

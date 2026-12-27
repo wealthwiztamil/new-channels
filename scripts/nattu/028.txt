@@ -53,7 +53,7 @@ Submarine எப்படி மூழ்கி, மறுபடியும் 
 மீனும் இதையே தான் பண்ணுது! அதோட வயித்துல ஒரு காத்து பை இருக்கு. || Fish Do it Too: an Air Bag Inside! || big
 [Push it | huge propeller turning slowly under water]
 இவ்வளவு பெரிய கப்பலை எது தள்ளுது? || What Pushes Such a Ship? || big
-அடியில ஒரு propeller. சில கப்பல்ல, 3 மாடி வீடு உயரம்! || A Propeller as Tall as a 3 Storey House! || big
+அடியில ஒரு propeller. சில கப்பல்ல, 3 floors வீடு உயரம்! || A Propeller as Tall as a 3 Storey House! || big
 ஒரு minute-ல 100 முறைக்கும் கம்மியா தான் சுத்தும். மெதுவா, ஆனா பெரிய தள்ளு. || Under 100 Turns a Minute: Slow and Strong || compare
 நிறுத்தணும்னா? Brake இல்ல! Engine-ஐ எதிர் பக்கம் சுத்தணும். || To Stop? No Brakes! Reverse the Engine || warn
 முழு வேகத்துல இருந்து நிக்க, சில kilometres ஆகும்! || Needs Kilometres to Stop! || big
@@ -91,13 +91,13 @@ Number 5, மீனவர், கடலோர அவசரத்துக்க�
 [Tide | beach at low tide and high tide side by side]
 அலை ஏத்தம், இறக்கம் எப்படி வருது? || Why do Tides Happen? || big
 நிலா, கடல் தண்ணியை தன் பக்கம் இழுக்குது. || The Moon Pulls the Sea || flow
-ஒரு நாளைக்கு பொதுவா 2 முறை ஏறும், 2 முறை இறங்கும். || Usually 2 High, 2 Low Tides a Day || list
+ஒரு நாளைக்கு பொதுவா 2 times ஏறும், 2 times இறங்கும். || Usually 2 High, 2 Low Tides a Day || list
 துறைமுகத்துல பெரிய கப்பல், தண்ணி ஏறுற நேரத்துக்கு காத்திருந்து தான் உள்ள வரும். || Big Ships Wait for High Tide || tick
 மீனவர்களுக்கும் இந்த நேரம் மனப்பாடம்! || Fishermen Know it by Heart! || compare
 [Horn | captain on the bridge, fog ahead]
 மூடுபனியில கப்பல் எப்படி மோதாம போகுது? || How do Ships Avoid Crashes in Fog? || big
 Radar, GPS, அப்புறம் அந்த பெரிய horn. || Radar, GPS and a Loud Horn || list
-Road மாதிரி, கடல்லயும் ஒரு rule. எதிர்ல கப்பல் வந்தா, ரெண்டு பேரும் வலது பக்கம் விலகணும்! || Sea Rule: Both Turn RIGHT! || tick
+Road மாதிரி, கடல்லயும் ஒரு rule. எதிர்ல கப்பல் வந்தா, 2 ships-ம் வலது பக்கம் விலகணும்! || Sea Rule: Both Turn RIGHT! || tick
 [Anchor | anchor and long chain lying on sea floor]
 நங்கூரம் கப்பலை எப்படி பிடிச்சு வைக்குது? அதோட எடையாலயா? || Does the Anchor's Weight Hold the Ship? || quiz:The Chain!
 (gap)

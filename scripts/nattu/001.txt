@@ -74,7 +74,7 @@ Cubic centimetre. Piston கீழ போகும்போது, cylinder-ல 
 இப்போ உங்க 4 stroke bike-ல நீல புகை வந்தா? அது ஒரு warning. Engine oil உள்ள கசிஞ்சு எரியுதுனு அர்த்தமா இருக்கலாம். Mechanic கிட்ட காட்டுங்க. || Blue Smoke in 4 Stroke? Show a Mechanic || warn
 [Heat | engine fins glowing warm, oil dripping]
 இவ்வளவு வெடி வெடிச்சா, engine ஏன் உருகல? || Why doesn't it Melt? || big
-2 காவலர்கள் இருக்காங்க. || 2 Bodyguards || big
+2 guards இருக்காங்க. || 2 Bodyguards || big
 First, cooling. Engine மேல இருக்கிற மெல்லிய தகடுகள், fins. காத்து பட்டு சூடு வெளிய போகும். சில bikes-ல radiator இருக்கும். || Fins or Radiator: Remove Heat || list:1
 Second, engine oil. Parts ஒண்ணோட ஒண்ணு உரசாம, நடுவுல ஒரு மெல்லிய படலமா நிக்கும். || Engine Oil: Stops the Rubbing || list:2
 Oil இல்லாம engine ஓடினா, சில minutes-லயே piston cylinder-ஓட ஒட்டிக்கும். இதுக்கு பேரு engine seize. || No Oil = Engine Seize || warn

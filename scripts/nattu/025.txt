@@ -2,7 +2,7 @@
 # desc: கொசு நம்மளை எப்படி கண்டுபிடிக்குது, கடிக்கிற ஊசி, ஏன் அரிக்குது, coil, liquid, bat எப்படி வேலை செய்யுது, voltage calculation, கொசு வளராம தடுக்க, dengue warning. Nattu Boltu.
 # short: 1-6,8-24
 [Hook | dark bedroom, tiny mosquito shadow, one of two sleepers scratching]
-ஒரே room. ரெண்டு பேர் தூங்குறாங்க. ஒருத்தரை மட்டும் கொசு கடிச்சு எடுக்குது! || 2 Sleep. Only ONE Gets Bitten! || big
+ஒரே room. 2 people தூங்குறாங்க. ஒருத்தரை மட்டும் கொசு கடிச்சு எடுக்குது! || 2 Sleep. Only ONE Gets Bitten! || big
 அவர் ரத்தம் இனிப்பா? இல்ல! || Sweet Blood? || quiz:No
 (gap)
 உண்மையான காரணம், அவர் விடுற மூச்சு, உடம்பு சூடு, வாசனை! || Breath, Body Heat, Smell! || big
@@ -78,7 +78,7 @@ Current இல்ல, புகை இல்ல, மருந்து இல்
 Tank-ஐ இறுக்கமா மூடுங்க. || Close the Tank Tightly || tick
 [Maths | calculator with multiplying mosquito icons]
 ஒரு பயமுறுத்துற calculation. || A Scary Sum || warn
-ஒரு கொசு, 100 முட்டை. பாதி பெண். 50. || 1 → 100 Eggs → 50 Females || calc:100/2=50
+ஒரு கொசு, 100 eggs. பாதி பெண். 50. || 1 → 100 Eggs → 50 Females || calc:100/2=50
 அந்த 50-ம், ஒவ்வொண்ணும் 100. 5,000! || 50 × 100 = 5,000! || calc:50*100=5000
 அதுல பாதி பெண், ஒவ்வொண்ணும் 100. 2 lakh 50 thousand! || 2,500 × 100 = 2,50,000! || calc:2500*100=250000
 சுமார் ஒரு மாசத்துல! நல்ல வேளை, பெரும்பாலானது செத்துடும். || in about a Month! (Most Die, Luckily) || compare
@@ -122,7 +122,7 @@ Doctor கிட்ட கேட்காம aspirin, ibuprofen போடாத�
 [Summary | family emptying water from pots on a sunny morning]
 Summary. மூச்சு, வாசனை, சூடு. அது தான் அதோட map. || Breath, Smell, Heat || list
 Bat ஒரு கொசுவை கொல்லும். தேங்கின தண்ணியை கொட்டினா, ஆயிரத்தை தடுக்கும்! || The Bat Kills One. Emptying Water Stops Thousands! || big
-இந்த ஞாயிறு, 10 minutes. வீட்டை சுத்தி பாருங்க. || This Sunday: 10 Minutes || tick
+இந்த Sunday, 10 minutes. வீட்டை சுத்தி பாருங்க. || This Sunday: 10 Minutes || tick
 உங்க வீட்டுல கொசுவுக்கு பிடிச்சவர் யார்? Tag பண்ணுங்க! || Who's the Mosquito's Favourite? || big
 அடுத்த video-ல concrete. தண்ணி ஊத்தினா கெட்டியாகுற ஒரே கல்! || Next: Concrete ||
 Subscribe and Follow பண்ண மறக்காதீங்க. Thank you! || Subscribe & Follow || big

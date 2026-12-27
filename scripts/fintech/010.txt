@@ -55,7 +55,7 @@ Target, market கொடுக்கிறதை அப்படியே கொ
 எது best? Active-ல market-ஐ ஜெயிக்கிற வாய்ப்பு இருக்கு, தோக்கிற வாய்ப்பும் இருக்கு. || Active may Win or Lose to the Market || compare
 Passive-ல ஜெயிக்கவும் முடியாது, பெருசா தோக்கவும் முடியாது. || Passive: No Big Win, No Big Miss || compare
 [Index ETF | two doors to the same garden]
-Passive-ல 2 வழி. Index fund, ETF. || Index Fund and ETF || big
+Passive-ல 2 ways. Index fund, ETF. || Index Fund and ETF || big
 தோட்டம் ஒண்ணு தான். கதவு 2. || Same Garden, 2 Doors || compare
 Index fund. Mutual fund மாதிரியே வாங்கலாம். நாள் முடிவுல ஒரே விலை. Demat வேண்டாம். || Index Fund: One Price a Day, No Demat || list:1
 ETF. Share மாதிரி exchange-ல வாங்கணும். Market நேரத்துல விலை மாறிட்டே இருக்கும். Demat வேணும். || ETF: Live Price, Demat Needed || list:2
@@ -151,7 +151,7 @@ Doubt 1. Index fund-ல fund manager இருக்காரா? || Does an Ind
 Doubt 2. Close ended fund-ல பணம் மாட்டிக்கிச்சு. அவசரம். என்ன வழி? || Money Stuck in a Close Ended Fund? || quiz:Exchange
 (gap)
 Exchange-ல விக்கலாம். ஆனா வாங்க ஆள் கம்மியா இருந்தா, NAV-ஐ விட கம்மியா தான் கிடைக்கும். || Sell on the Exchange, Often Below NAV || compare
-NAV 20 இருக்கும்போது 18-க்கு வித்தா? 10% தள்ளுபடி. || ₹18 for a ₹20 NAV = 10% Discount || calc:(20-18)/20*100=10
+NAV 20 இருக்கும்போது 18-க்கு வித்தா? 10% discount. || ₹18 for a ₹20 NAV = 10% Discount || calc:(20-18)/20*100=10
 (gap)
 Doubt 3. Active நல்லதா, passive நல்லதா? || Active or Passive? || quiz:Depends
 (gap)

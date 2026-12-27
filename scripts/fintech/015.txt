@@ -5,7 +5,7 @@
 [Hook | egg basket falling from a bicycle in slow motion]
 ஒரு கூடையில 100 eggs. Cycle-ல போகும்போது கூடை விழுந்துடுச்சு! || 100 Eggs, One Basket, One Fall || big
 எல்லாமே போச்சு. || All Gone || warn
-இதே 100 eggs, 10 baskets-ல இருந்திருந்தா? ஒரு கூடை விழுந்தாலும், 90 மிச்சம். || 10 Baskets: 90 Saved || calc:100-10=90
+இதே 100 eggs, 10 baskets-ல இருந்திருந்தா? ஒரு கூடை விழுந்தாலும், 90 balance. || 10 Baskets: 90 Saved || calc:100-10=90
 Mutual fund-ல இந்த கூடை rule-ஐ, சட்டமாவே எழுதி வச்சிருக்காங்க! || In Mutual Funds, This is Law! || big
 ஒரு fund manager எவ்வளவு ஆசைப்பட்டாலும், ஒரே company-ல எல்லாத்தையும் போட முடியாது. || No Manager can Bet it All || big
 எவ்வளவு வரைக்கும் போடலாம்? அதை calculation-ஓட பார்க்கலாம். || How Much is Allowed? || big
@@ -39,7 +39,7 @@ Calculation பார்க்கலாம். Fund size 1,000 crore. 10%-னா
 அதே 10,000 rupees-ஐ, நேரடியா அந்த ஒரு share-ல போட்டிருந்தா? 5,000 தான் மிச்சம். || Direct in That Share: ₹5,000 || calc:10000*0.50=5000
 இது தான் diversification. கூடை rule. || Diversification = the Basket Rule || big
 Shortcut formula. Fund-ல பங்கு into விழுந்த percent. 10% into 50%, 5%. || Shortcut: Weight × Fall = Hit || calc:0.10*0.50=0.05
-இன்னொன்னு. 6% இருக்கிற share, 30% விழுந்தா? || 6% Weight, 30% Fall = ? || quiz:1.8%
+இன்னொன்னு. 6% இருக்கிற share, 30% decrease ஆனா? || 6% Weight, 30% Fall = ? || quiz:1.8%
 (gap)
 6 into 30, divided by 100. 1.8%. மனசுலயே போடலாம்! || 6 × 30 ÷ 100 = 1.8% || calc:6*30/100=1.8
 [Exceptions | index chart and a factory gate]
@@ -70,14 +70,14 @@ Double A, 8%. || AA: 8% || list:2
 Single A, அதுக்கு கீழ, 6%. || A and Below: 6% || list:3
 Trustee board, AMC board, ரெண்டும் ஒத்துக்கிட்டா, இன்னும் 2% extra போடலாம். || Both Boards Approve: +2% || tick
 அப்போ 12, 10, 8. ஆனா 12%-ஐ தாண்டவே கூடாது. || With Approval: 12 / 10 / 8 || big
-Memory trick. 10, 8, 6. Lift கீழ இறங்குது. ஒவ்வொரு படிக்கும் 2 குறையும்! || 10, 8, 6: Minus 2 Every Step || big
+Memory trick. 10, 8, 6. Lift கீழ இறங்குது. ஒவ்வொரு படிக்கும் 2 decrease ஆகும்! || 10, 8, 6: Minus 2 Every Step || big
 [Bond maths | calculator with 500 crore written on paper]
 Calculation. Debt fund size 500 crore. || Debt Fund: ₹500 Crore || big
 Triple A company-ல? 500 into 10%, 50 crore. || AAA: ₹50 Crore || calc:500*0.10=50
 Double A? 40 crore. || AA: ₹40 Crore || calc:500*0.08=40
 Single A? 30 crore. || A: ₹30 Crore || calc:500*0.06=30
 அந்த single A company பணத்தை திருப்பி தரல. மொத்தமும் போச்சுனு வைங்க. || The A Rated Company Defaults || warn
-30 divided by 500, 6%. ஒரே நாள்ல fund 6% விழும். || 30 ÷ 500 = 6% Fall || calc:30/500=0.06
+30 divided by 500, 6%. ஒரே நாள்ல fund 6% decrease ஆகும். || 30 ÷ 500 = 6% Fall || calc:30/500=0.06
 Debt fund-ல 6%-ங்கிறது, கிட்டத்தட்ட ஒரு வருஷ return. || 6% = Nearly a Year's Return || warn
 அதனால, debt fund safe-னு மட்டும் நினைக்காதீங்க. உள்ள இருக்கிற rating-ஐ பாருங்க. || Check the Ratings Inside || tick
 [Govt | treasury building with a green tick]
@@ -125,7 +125,7 @@ Third, ஒரு fund of funds, இன்னொரு fund of funds-ல போ�
 Sponsor group-ஓட listed shares வாங்கலாம். ஆனா மொத்தமா 25% தான் limit. || Sponsor Group Listed: Max 25% || compare
 [Memory | staircase with numbers on each step]
 இப்போ எல்லாத்தையும் ஒரே கதையா மாத்தலாம். || One Story for All || big
-10 வயசு பையன், 20 வயசு அண்ணன் கிட்ட, 6 months-க்கு cycle கடன் வாங்கினான்! || Age 10, Brother 20, 6 Months! || big
+10 years old பையன், 20 years old அண்ணன் கிட்ட, 6 months-க்கு cycle கடன் வாங்கினான்! || Age 10, Brother 20, 6 Months! || big
 10, ஒரு company. 20, ஒரு sector, கடன். 6, கடன் months. || 10 Company, 20 Sector & Loan, 6 Months || list
 Rating-க்கு lift. 10, 8, 6. || Rating Lift: 10, 8, 6 || big
 [Market use | person reading a monthly factsheet on a phone]
@@ -180,7 +180,7 @@ Question 3. Fund கடன் வாங்குற காலம் அதிக
 (gap)
 6 months. || 6 Months || tick
 (gap)
-Question 4. ஒரு share fund-ல 8%. அது 25% விழுந்தா, NAV எவ்வளவு விழும்? || Q4. 8% Weight, 25% Fall? || quiz:2%
+Question 4. ஒரு share fund-ல 8%. அது 25% decrease ஆனா, NAV எவ்வளவு விழும்? || Q4. 8% Weight, 25% Fall? || quiz:2%
 (gap)
 8 into 25, divided by 100. 2%. || 2% || calc:8*25/100=2
 (gap)

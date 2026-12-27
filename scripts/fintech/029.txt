@@ -105,7 +105,7 @@ Number 4. குடும்பம். 3 rules. || Family: 3 Rules || big
 First, மனைவி பேர்ல பணம் கொடுத்து fund வாங்கினா? லாபம் உங்க கணக்குல தான் வரும். Clubbing. || Gift to Spouse, Gain is YOURS: Clubbing || list:1
 (gap)
 Second, சின்ன குழந்தை பேர்ல? அதிக வருமானம் இருக்கிற பெற்றோர் கணக்குல சேரும். || Minor Child: Added to the Higher Earner || list:2
-18 வயசு ஆனதும், அது அவங்க கணக்கு. || After 18: Their Own || compare
+18 years old ஆனதும், அது அவங்க கணக்கு. || After 18: Their Own || compare
 (gap)
 Third, ஒருத்தர் இறந்து, வாரிசுக்கு units போனா? அந்த நேரத்துல tax இல்ல. || Heir Gets Units: No Tax Then || list:3
 வாரிசு அப்புறம் விக்கும்போது? பழைய owner வாங்கின date, விலை தான் கணக்கு. || When Sold: Original Date and Cost || tick
@@ -139,7 +139,7 @@ Exam-ல வர்ற இன்னொரு word. HUF. Hindu Undivided Family. |
 HUF பேர்லயும் mutual fund வாங்கலாம். || An HUF can Buy Funds Too || tick
 ஆனா HUF folio-வுக்கு nominee போட முடியாது. Exam trap! || No Nominee in an HUF Folio: Exam Trap! || warn
 [SWP mistakes | tank with three small leaks labelled]
-SWP-ல பண்ற 3 தப்புகள். || 3 SWP Mistakes || warn
+SWP-ல பண்ற 3 mistakes. || 3 SWP Mistakes || warn
 (gap)
 First, போட்ட அடுத்த மாசமே ஆரம்பிக்கிறது. Exit load-ம், 20% tax-ம் வரும். || Starting Next Month: Load + 20% Tax || list:1
 12 months காத்திருந்தா, ரெண்டும் தப்பும். || Wait 12 Months: Both Avoided || tick

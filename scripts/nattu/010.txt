@@ -35,7 +35,7 @@ Counterweight இல்லனா? 1,700-ஐ முழுசா தூக்க�
 Lift எப்படி சரியா மாடியில நிக்குது? || How does it Stop Exactly? || big
 குழியில ஒவ்வொரு மாடிக்கும் sensor இருக்கும். பக்கத்துல வரும்போது மெதுவாகி, சரியா நிக்கும். || Sensor at Every Floor || flow
 Auto driver, ஆள் கை காட்டினா முன்னாடியே brake பிடிக்கிற மாதிரி. || Like an Auto Slowing for a Passenger || compare
-மேல button, கீழ button. ரெண்டையும் அழுத்தினா சீக்கிரம் வருமா? வராது! ரெண்டு முறை நிக்கும். எல்லாருக்கும் தாமதம். || Pressing Both Buttons = Slower for All || warn
+மேல button, கீழ button. ரெண்டையும் அழுத்தினா சீக்கிரம் வருமா? வராது! 2 times நிக்கும். எல்லாருக்கும் தாமதம். || Pressing Both Buttons = Slower for All || warn
 நீங்க போக வேண்டிய பக்கத்தை மட்டும் அழுத்துங்க. || Press Only Where You're Going || tick
 [1853 | man standing on an open platform, an axe near the rope]
 இப்போ 1853-க்கு போகலாம். New York. ஒரு பெரிய கண்காட்சி. || New York, 1853 || big

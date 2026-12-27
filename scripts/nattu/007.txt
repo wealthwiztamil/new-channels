@@ -2,7 +2,7 @@
 # desc: தென்னை மரம் தண்ணியை எப்படி மேல தூக்குது, இளநீர் எப்படி உருவாகுது, புயல்ல ஏன் விழாது, வளர்க்கிறது எப்படி, cost calculation.
 # short: 1-6,15-27
 [Hook | very tall coconut palm seen from the ground]
-60 feet உயரம். 6 மாடி கட்டடம் அளவு. மேல இளநீர். || 60 Feet Tall, Water at the Top || big
+60 feet உயரம். 6 floors கட்டடம் அளவு. மேல இளநீர். || 60 Feet Tall, Water at the Top || big
 நம்ம வீட்டுல 2-வது மாடிக்கு தண்ணி போகணும்னாலும் motor வேணும். || We Need a Motor for the 2nd Floor || compare
 இந்த மரத்துக்கு motor இல்ல. Current bill இல்ல. சத்தம் இல்ல. || No Motor, No Bill, No Sound || big
 அப்போ தண்ணி எப்படி மேல போகுது? || Then How? || big

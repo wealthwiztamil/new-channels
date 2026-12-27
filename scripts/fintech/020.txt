@@ -78,12 +78,12 @@ Step 4. AMFI, ARN-ஐ suspend, இல்ல terminate பண்ணும். || 
 அதுல அடிக்கடி வர்ற தப்பு என்ன தெரியுமா? Customer-க்கு தெரியாம ARN code-ஐ மாத்துறது. || Common Case: ARN Code Changed Secretly || warn
 அதாவது, இன்னொருத்தரோட தென்னை மரத்துல, என் பேரை எழுதிக்கிறது! || Writing My Name on Your Coconut Tree! || compare
 [Loss maths | calculator beside a broken ladder]
-ஒரு முக்கியமான calculation. தாத்தா பணம் 30% குறைஞ்சது. பழைய நிலைக்கு வர, எவ்வளவு plus ஆகணும்? || Down 30%. Needs How Much to Recover? || quiz:43%
+ஒரு முக்கியமான calculation. தாத்தா பணம் 30% decrease ஆச்சு. பழைய நிலைக்கு வர, எவ்வளவு plus ஆகணும்? || Down 30%. Needs How Much to Recover? || quiz:43%
 (gap)
 30% இல்ல! 7 lakh, 10 lakh ஆகணும். 3 divided by 7, சுமார் 43%! || 3 ÷ 7 = 43%! || calc:3/7*100=42.9
 Shortcut. விழுந்தது divided by மிச்சம். 30 by 70. || Shortcut: Fall ÷ What's Left || big
-50% விழுந்தா? 50 by 50. அதாவது plus 100%! || Down 50% → Up 100% || calc:50/50*100=100
-20% விழுந்தா? 20 by 80, 25%. || Down 20% → Up 25% || calc:20/80*100=25
+50% decrease ஆனா? 50 by 50. அதாவது plus 100%! || Down 50% → Up 100% || calc:50/50*100=100
+20% decrease ஆனா? 20 by 80, 25%. || Down 20% → Up 25% || calc:20/80*100=25
 அதனால தான், வயசானவங்களுக்கு very high risk fund ஆபத்து. ஏற நேரம் இருக்காது. || Less Time to Climb Back || warn
 [4 Right | notebook with five questions, friendly tea on the table]
 Number 4. அப்போ சரியா விக்கிறது எப்படி? தாத்தாவை மறுபடியும் சந்திக்கலாம். || Do it Right: Meet Him Again || big
@@ -101,10 +101,10 @@ E, experience. இதுக்கு முன்னாடி fund-ல போட
 தாத்தா பதில். மருத்துவ செலவுக்கு. எப்போ வேணாலும் வேணும். 1 rupee கூட குறையக்கூடாது. || Medical, Anytime, Not a Rupee Less || compare
 அப்போ சரியான பதில் என்ன? Sir, இந்த பணத்துக்கு equity fund பொருந்தாது. || "Equity Funds don't Suit This Money" || tick
 வேண்டாம்-னு சொல்ற தைரியம் தான், நல்ல distributor-ஓட அடையாளம்! || Saying NO is the Mark of a Good One || big
-அந்த ஒரு NO-க்காக, தாத்தா தன் 3 பசங்களை உங்க கிட்ட அனுப்புவார். || That NO Brings His 3 Children || tick
+அந்த ஒரு NO-க்காக, தாத்தா தன் 3 students-ஐ உங்க கிட்ட அனுப்புவார். || That NO Brings His 3 Children || tick
 [Record | pen writing on a dated form]
 இன்னொரு பாதுகாப்பு. எழுதி வைங்க. || Write it Down || big
-Date, customer சொன்ன 5 பதில், நீங்க சொன்ன risk. ஒரு பக்கம் போதும். || Date, 5 Answers, Risks Told || list
+Date, customer சொன்ன 5 answers, நீங்க சொன்ன risk. ஒரு பக்கம் போதும். || Date, 5 Answers, Risks Told || list
 Customer பிடிவாதமா, small cap தான் வேணும்-னா? அதையும் எழுதி, கையெழுத்து வாங்குங்க. || He Insists? Record That Too || tick
 நாளைக்கு பிரச்சினை வந்தா, உங்க நோட்டு தான் உங்க வக்கீல். || Your Notebook is Your Lawyer || compare
 [Red words | speech bubbles with crossed out phrases]
@@ -197,7 +197,7 @@ Question 2. பொருந்தாத fund வித்தார். ஆனா
 (gap)
 ஆமா! முறை தான் முக்கியம். || Yes || tick
 (gap)
-Question 3. NAV 25% விழுந்தா, பழைய நிலைக்கு வர எவ்வளவு ஏறணும்? || Q3. Down 25%: Recover? || quiz:33.3%
+Question 3. NAV 25% decrease ஆனா, பழைய நிலைக்கு வர எவ்வளவு ஏறணும்? || Q3. Down 25%: Recover? || quiz:33.3%
 (gap)
 25 by 75. 33.3%. || 25 ÷ 75 = 33.3% || calc:25/75*100=33.3
 (gap)

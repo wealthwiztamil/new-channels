@@ -14,7 +14,7 @@ This is Jeeva, welcome to Money Mastery Tamil! || Money Mastery Tamil || big
 NISM Series 5A, Unit 3. Legal structure of mutual funds. || Unit 3: Legal Structure || big
 இன்னைக்கு நாம 4 things பார்க்கப் போறோம். || Today: 4 Things || big
 (gap)
-Number 1, 5 காவலர்கள். || 5 Guards || list:1
+Number 1, 5 guards. || 5 Guards || list:1
 (gap)
 Number 2, AMC உள்ள யார் யார்? || Inside the AMC || list:2
 (gap)
@@ -25,7 +25,7 @@ Number 4, exam questions. || Exam Questions || list:4
 [Story | village temple festival, donation box and committee]
 Number 1. ஒரு ஊர் திருவிழா. ஊர் மக்கள் எல்லாரும் பணம் போடுறாங்க. || A Village Festival Fund || big
 அந்த பணத்தை யார் கையில கொடுக்கிறது? ஒரே ஆள் கிட்ட கொடுத்தா? ஆபத்து! || All with One Person? Risky! || warn
-அதனால, வேலையை அஞ்சு பேருக்கு பிரிச்சு கொடுத்தாங்க. || So They Split the Work || big
+அதனால, வேலையை 5 people-க்கு பிரிச்சு கொடுத்தாங்க. || So They Split the Work || big
 [Sponsor | wealthy elder starting the festival]
 (gap)
 First, sponsor. திருவிழாவை ஆரம்பிச்சு வைக்கிற பெரியவர். || Sponsor: the One who Starts it || list:1
@@ -121,7 +121,7 @@ Compliance officer, trustees பிடிப்பாங்க. ஒரு compan
 (gap)
 RTA records, SMS, statement. அதனால SMS-ஐ படிக்காம delete பண்ணாதீங்க! || RTA Records + SMS: Read Them! || warn
 (gap)
-Market 20% விழுந்தா? || Market Falls 20%? || quiz:Nobody
+Market 20% decrease ஆனா? || Market Falls 20%? || quiz:Nobody
 (gap)
 யாரும் இல்ல. அது உங்க risk profile பார்த்துக்க வேண்டியது. || No One. That's Your Risk Profile's Job || warn
 [MF Lite | small shop beside a big supermarket]
@@ -174,7 +174,7 @@ Step 4. Dealer, broker வழியா வாங்குவார். || Dealer
 Step 5. Shares, custodian கிட்ட போய் சேரும். பணம் அங்க இருந்து போகும். || Shares to the Custodian, Money Paid Out || list:5
 (gap)
 Step 6. இரவு, fund accountant NAV கணக்கு போடுவார். || Accountant Calculates the NAV at Night || list:6
-இந்த 6 படியில, உங்க பணம் ஒரு முறை கூட fund manager-ஓட சொந்த கைக்கு போகல! || It Never Touches the Manager's Own Hands! || big
+இந்த 6 steps-ல, உங்க பணம் ஒரு முறை கூட fund manager-ஓட சொந்த கைக்கு போகல! || It Never Touches the Manager's Own Hands! || big
 [Role | grandmother asking, granddaughter drawing five people]
 Role play. உங்க பாட்டிக்கு விளக்குங்க! || Explain it to Your Grandma! || big
 (gap)
@@ -222,5 +222,5 @@ Trustee 2 by 3, AMC 1 by 2, sponsor 40%. || 2/3, 1/2, 40% || list:2
 SEBI umpire, AMFI சங்கம். || SEBI Umpire, AMFI Association || list:3
 Numbers புது 2026 regulations படி. உங்க workbook version-ஐயும் பாருங்க. || 2026 Rules. Check Your Workbook || warn
 அடுத்த video-ல Unit 4. உங்க உரிமைகள், SEBI rules, complaint எப்படி கொடுக்கிறது. || Next: Your Rights || 
-இந்த அஞ்சு பேர்ல முக்கியமானவர் யாரு? Comment பண்ணுங்க. || Most Important Guard? || big
+இந்த 5 people-ல முக்கியமானவர் யாரு? Comment பண்ணுங்க. || Most Important Guard? || big
 இது ஒரு educational video மட்டும் தான். Subscribe and Follow பண்ண மறக்காதீங்க. Thank you! || Subscribe & Follow || big

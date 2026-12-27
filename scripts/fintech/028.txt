@@ -15,7 +15,7 @@ This is Jeeva, welcome to Money Mastery Tamil! || Money Mastery Tamil || big
 NISM Series 5A, Unit 8, part 2. || Unit 8, Part 2 || big
 இன்னைக்கு நாம 5 things பார்க்கப் போறோம். || Today: 5 Things || big
 (gap)
-Number 1, 3 பெட்டிகள். || 3 Boxes || list:1
+Number 1, 3 boxes. || 3 Boxes || list:1
 (gap)
 Number 2, debt fund tax. || Debt Fund Tax || list:2
 (gap)
@@ -27,7 +27,7 @@ Number 5, exam questions. || Exam Questions || list:5
 (gap)
 [1 Boxes | three wooden boxes with colored labels]
 Number 1. Tax department-க்கு fund பேர் முக்கியம் இல்ல. உள்ள என்ன இருக்கு-ங்கிறது தான் முக்கியம். || Tax Looks at What's INSIDE || big
-3 பெட்டி. || 3 Boxes || big
+3 boxes. || 3 Boxes || big
 (gap)
 Box A. இந்திய shares 65%-க்கு மேல. Equity பெட்டி. || Box A: 65%+ Indian Shares || list:1
 (gap)
@@ -123,7 +123,7 @@ Slab? 4 lakh வரைக்கும் zero. Tax zero! || Up to ₹4 Lakh: Zer
 Case 3. ரவி, gold fund of funds. 5 lakh போட்டு, 23 months-ல 7 lakh. 30% slab. || Case 3: Ravi, Gold FoF, ₹5 → ₹7 Lakh || list:3
 இப்போ வித்தா, 2 lakh-ல 30%. 60,000. || Now (23 Months): ₹60,000 || calc:200000*0.30=60000
 24 months தாண்டி வித்தா, 25,000. || After 24 Months: ₹25,000 || calc:200000/8=25000
-Difference 35,000. ஆனா அந்த ஒரு மாசத்துல gold விலை 5% விழுந்தா, அதே 35,000 போயிடும்! || ₹35,000 Saved, or Lost in a 5% Fall || calc:700000*0.05=35000
+Difference 35,000. ஆனா அந்த ஒரு மாசத்துல gold விலை 5% decrease ஆனா, அதே 35,000 போயிடும்! || ₹35,000 Saved, or Lost in a 5% Fall || calc:700000*0.05=35000
 பாருங்க, tax-ம் risk-ம் ஒரே அளவு. அதனால தான் இது சுலபமான முடிவு இல்ல. || Tax vs Risk: No Easy Answer || big
 [Hybrid look | plate being divided with a marker]
 உங்க hybrid fund எந்த பெட்டி-னு எப்படி கண்டுபிடிக்கிறது? || Which Box is Your Hybrid? || big

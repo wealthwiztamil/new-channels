@@ -5,7 +5,7 @@
 [Hook | giant jackfruit on a cart, ten people around it]
 Market-ல ஒரு பெரிய பலாப்பழம். விலை 1,000 rupees. உங்ககிட்ட 100 தான் இருக்கு. || Jackfruit ₹1,000. You Have ₹100 || big
 தனியா வாங்க முடியாது. வாங்கினாலும், வெட்ட தெரியாது. தனியா சாப்பிடவும் முடியாது! || Can't Buy, Can't Cut, Can't Finish || list
-10 நண்பர்கள் சேர்ந்தீங்க. ஆளுக்கு 100. || 10 Friends × ₹100 = ₹1,000 || calc:10*100=1000
+10 friends சேர்ந்தீங்க. ஆளுக்கு 100. || 10 Friends × ₹100 = ₹1,000 || calc:10*100=1000
 பலாப்பழம் வெட்ட தெரிஞ்ச ஒரு அண்ணனை கூப்பிட்டீங்க. அவருக்கு 10 rupees கூலி. || An Expert Cuts it. Fee ₹10 || 
 ஆளுக்கு சமமா சுளைகள். அவ்வளவு தான்! || Equal Shares for All || big
 இது தான் mutual fund! || That's a Mutual Fund! || big
@@ -28,7 +28,7 @@ Number 5, exam questions. || Exam Questions || list:5
 [1 Names | jackfruit scene with name cards beside each person]
 Number 1. கதையில இருக்கிறவங்களுக்கு பேர் வைக்கலாம். || Give Everyone a Name || big
 (gap)
-10 நண்பர்கள், investors. Exam-ல unit holders-னு சொல்லுவாங்க. || 10 Friends = Unit Holders || list
+10 friends, investors. Exam-ல unit holders-னு சொல்லுவாங்க. || 10 Friends = Unit Holders || list
 (gap)
 வெட்டுற அண்ணன், fund manager. அவர் வேலை செய்யுற company, AMC. Asset Management Company. || Expert = Fund Manager, His Company = AMC || list
 (gap)
@@ -66,7 +66,7 @@ Stamp duty-னு ஒரு சின்ன தொகை கழியும். 
 NAV பத்தி எல்லாரும் பண்ற ஒரு mistake. || Biggest NAV Mistake || big
 Fund A NAV 10. Fund B NAV 500. A சீப், அதனால A-வை வாங்கலாம். சரியா? || A: NAV 10, B: NAV 500. A is Cheaper? || quiz:No
 (gap)
-தப்பு! Pizza-வை 4 துண்டா வெட்டினாலும், 8 துண்டா வெட்டினாலும், pizza அதே தான். || Same Pizza, More Slices || compare
+தப்பு! Pizza-வை 4 pieces-ஆ வெட்டினாலும், 8 pieces-ஆ வெட்டினாலும், pizza அதே தான். || Same Pizza, More Slices || compare
 ரெண்டும் 10% increase ஆனா? 5,000 rupees போட்டா, A-ல 500 units, NAV 11, 5,500. || A: 500 × 11 = ₹5,500 || calc:500*11=5500
 B-ல 10 units, NAV 550, அதுவும் 5,500! || B: 10 × 550 = ₹5,500 || calc:10*550=5500
 அதனால NAV கம்மியா இருக்குனு புது fund வாங்காதீங்க. || Low NAV doesn't Mean Cheap || warn
@@ -114,7 +114,7 @@ STP, ஒரு fund-ல இருந்து இன்னொரு fund-க்�
 SWP, fund-ல இருந்து bank-க்கு, மாசா மாசம். Retired ஆனவங்களுக்கு salary மாதிரி. || SWP: Fund → Bank || flow
 Shortcut. நடுவுல இருக்கிற letter பாருங்க. I for invest, T for transfer, W for withdraw. || I = Invest, T = Transfer, W = Withdraw || big
 [Real market | person reading a one page fund factsheet]
-இதை real life-ல எப்படி use பண்றது? ஒரு fund-ஐ பார்த்தா, 5 இடம் மட்டும் பாருங்க. || Reading a Fund: 5 Places || big
+இதை real life-ல எப்படி use பண்றது? ஒரு fund-ஐ பார்த்தா, 5 places மட்டும் பாருங்க. || Reading a Fund: 5 Places || big
 (gap)
 Objective. இது எங்க போற bus? || Objective || list:1
 (gap)
@@ -188,7 +188,7 @@ Question 4. NAV 15 fund, NAV 300 fund-ஐ விட சீப். True or false?
 (gap)
 False. Pizza ஞாபகம் வச்சுக்கோங்க. || False. Remember the Pizza || tick
 [Summary | empty jackfruit plate, happy group]
-Summary. 10 நண்பர்கள், ஒரு பலாப்பழம், ஒரு expert. || 10 Friends, 1 Jackfruit, 1 Expert || list:1
+Summary. 10 friends, ஒரு பலாப்பழம், ஒரு expert. || 10 Friends, 1 Jackfruit, 1 Expert || list:1
 NAV, A L U. || NAV: Assets, Liabilities, Units || list:2
 TER, BER plus brokerage plus levies. || TER = BER + Brokerage + Levies || list:3
 அடுத்த video-ல, open ended, close ended, active, passive. எது எதுக்கு? || Next: Types of Funds || 

@@ -3,11 +3,11 @@
 # short: 1-5,60-74
 # src: https://www.nism.ac.in/curriculum-mutual-fund-distributors/
 [Hook | seven shadows standing around a treasure box]
-உங்க பணப்பெட்டியை சுத்தி, இப்போ 7 திருடர்கள் நிக்கிறாங்க. || 7 Thieves Around Your Money || big
+உங்க பணப்பெட்டியை சுத்தி, இப்போ 7 thieves நிக்கிறாங்க. || 7 Thieves Around Your Money || big
 FD-ல போட்டா, அதுல சில பேர் வருவாங்க. Share-ல போட்டா, வேற சில பேர். || FD or Share: Someone is Always There || 
 எங்க போட்டாலும், யாராவது ஒரு திருடன் இருப்பான். Risk இல்லாத இடமே இல்ல! || No Place without Risk || big
 ஆனா ஒவ்வொரு திருடனோட முகமும் தெரிஞ்சா, நீங்க பூட்டு போட முடியும். || Know the Face, Choose the Lock || 
-இன்னைக்கு 7 பேரையும் பிடிச்சு, அவங்களை அளக்கிற கணக்கையும் கத்துக்கலாம். || Catch All 7 + Measure Them || 
+இன்னைக்கு 7 people-ஐயும் பிடிச்சு, அவங்களை அளக்கிற கணக்கையும் கத்துக்கலாம். || Catch All 7 + Measure Them || 
 This is Jeeva, welcome to Money Mastery Tamil! || Money Mastery Tamil || big
 இது ஒரு educational video மட்டும் தான். எதையும் recommend பண்ணல. || Educational Video Only || 
 NISM Series 5A, Unit 1, Part 3. Types of risk. || Unit 1, Part 3: Risk || big
@@ -72,7 +72,7 @@ Seventh thief, concentration risk. || Concentration Risk || list:7
 வேலை பண்ற company-யோட share-லயே எல்லா பணமும் போடுறது, double ஆபத்து. || Job and Savings in the Same Company = Double Risk || warn
 Company விழுந்தா, வேலையும் போகும், சேமிப்பும் போகும். || Lose Both Together || 
 [Memory | seven letters carved on a wooden board]
-7 பேரையும் ஞாபகம் வச்சுக்க ஒரு shortcut. I LIC MRC. I, L, I, C, M, R, C. || I-L-I-C-M-R-C || big
+7 people-ஐயும் ஞாபகம் வச்சுக்க ஒரு shortcut. I LIC MRC. I, L, I, C, M, R, C. || I-L-I-C-M-R-C || big
 Inflation, liquidity, interest rate, credit, market, reinvestment, concentration. || Inflation · Liquidity · Interest · Credit · Market || list
 நடுவுல LIC இருக்கு பாருங்க. அதை வச்சே மத்ததை பிடிச்சுக்கலாம். || Find "LIC" in the Middle || tick
 [2 SD | two archery targets, one tight group and one scattered]
@@ -131,8 +131,8 @@ B அதிக return கொடுத்துச்சு. ஆனா எடு�
 இதை Unit 10-ல full-ஆ படிப்போம். இப்போதைக்கு பேரு தெரிஞ்சா போதும். || Full Lesson in Unit 10 || 
 [Capacity | person carrying a heavy bag, another carrying a light one]
 ஒரு முக்கியமான difference. Risk எடுக்க முடியுறது வேற. Risk எடுக்க பிடிக்கிறது வேற. || Can Take Risk vs Like Risk || compare
-25 வயசு, குடும்ப பொறுப்பு இல்ல, நல்ல salary. Risk எடுக்க முடியும். ஆனா 5% விழுந்தாலே தூக்கம் வராது. || Can, but Doesn't Like || 
-60 வயசு, pension மட்டும் தான். Risk எடுக்க ரொம்ப பிடிக்கும். ஆனா எடுக்க முடியாது. || Likes, but Can't || 
+25 years old, குடும்ப பொறுப்பு இல்ல, நல்ல salary. Risk எடுக்க முடியும். ஆனா 5% decrease ஆனாலே தூக்கம் வராது. || Can, but Doesn't Like || 
+60 years old, pension மட்டும் தான். Risk எடுக்க ரொம்ப பிடிக்கும். ஆனா எடுக்க முடியாது. || Likes, but Can't || 
 Rule simple. ரெண்டுல எது கம்மியோ, அது தான் உங்க limit. || Rule: Take the Lower One || big
 இதை அடுத்த part-ல risk profiling-னு படிப்போம். || Next Part: Risk Profiling ||
 [Two more | globe with coins, government building]
@@ -171,9 +171,9 @@ Question 4. AAA bond, BBB bond. எது அதிக interest கொடுக�
 (gap)
 BBB. ஏன்னா risk அதிகம். || BBB: More Risk || tick
 [Summary | seven locks on a treasure box]
-Summary. I, L I C, M R C. 7 திருடர்கள். || I-LIC-MRC: 7 Risks || list:1
+Summary. I, L I C, M R C. 7 thieves. || I-LIC-MRC: 7 Risks || list:1
 Standard deviation, சிதறல். Beta, market-ஓட ஆட்டம். || SD = Scatter, Beta = Market || list:2
 Rate increase, bond price decrease. || Rate Up, Price Down || list:3
 அடுத்த video-ல Part 4. பணத்தோட பெரிய எதிரி யார் தெரியுமா? நம்ம மூளை தான்! || Next: Your Brain vs Your Money || 
-இந்த 7 திருடர்கள்ல, உங்க பணத்தை அதிகம் எடுத்தவன் யாரு? Comment பண்ணுங்க. || Which Thief Hit You? || big
+இந்த 7 thieves-ல, உங்க பணத்தை அதிகம் எடுத்தவன் யாரு? Comment பண்ணுங்க. || Which Thief Hit You? || big
 இது ஒரு educational video மட்டும் தான். Subscribe and Follow பண்ண மறக்காதீங்க. Thank you! || Subscribe & Follow || big

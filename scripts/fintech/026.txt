@@ -64,7 +64,7 @@ Question 10. Overnight fund, online-ல 6 PM-க்கு விக்கிற�
 (gap)
 ஆமா. 7 PM வரைக்கும். || Yes, Until 7 PM || tick
 [Break | person stretching arms at a desk]
-பாதி முடிஞ்சது! கண்ணை மூடி, 3 முறை ஆழமா மூச்சு விடுங்க. || Halfway! 3 Deep Breaths || big
+பாதி முடிஞ்சது! கண்ணை மூடி, 3 times ஆழமா மூச்சு விடுங்க. || Halfway! 3 Deep Breaths || big
 (gap)
 Exam-லயும் இதை பண்ணுங்க. 10 seconds தான். மூளை புதுசாகும். || Do This in the Exam Too || tick
 [Round 3 | staircase with percentage labels]
@@ -124,9 +124,9 @@ Step 4. லாபம், 13,850! || Step 4: Profit ₹13,850! || calc:113850-100
 [Round 5 | bonus envelope with a star]
 இன்னும் energy இருக்கா? 6 bonus questions. கொஞ்சம் மூளைக்கு வேலை! || Bonus Round: 6 More! || big
 (gap)
-Bonus 1. NAV 80. 25% விழுந்துடுச்சு. அப்புறம் 25% plus. இப்போ NAV எவ்வளவு? || ₹80, −25%, then +25%? || quiz:₹75
+Bonus 1. NAV 80. 25% decrease ஆகிடுச்சு. அப்புறம் 25% plus. இப்போ NAV எவ்வளவு? || ₹80, −25%, then +25%? || quiz:₹75
 (gap)
-80 இல்ல! 80-ல 25% போனா 60. 60-ல 25% கூடினா, 75. || 80 → 60 → ₹75, not ₹80! || calc:80*0.75*1.25=75
+80 இல்ல! 80-ல 25% போனா 60. 60-ல 25% increase ஆனா, 75. || 80 → 60 → ₹75, not ₹80! || calc:80*0.75*1.25=75
 ஏன்? விழும்போது பெரிய number-ல, ஏறும்போது சின்ன number-ல! || Falls from a Big Base, Rises from a Small One || flow
 (gap)
 Bonus 2. ஒரு fund-ல 8% cash. மிச்சம் shares. Shares 5% plus. NAV எவ்வளவு plus? || 8% Cash, Shares +5%: NAV? || quiz:4.6%
@@ -151,8 +151,8 @@ Bonus 6. ஒரு fund-ல 3 crore units. NAV 20. புதுசா 40 crore �
 [Explain | teacher drawing a pot and plates]
 இதுல அதிகம் பேர் தடுமாறுறது, bonus 1. இன்னொரு முறை பார்க்கலாம். || Let's Look Again at Bonus 1 || big
 உங்க கிட்ட 100 rupees. பாதி போச்சு. 50. || ₹100 − 50% = ₹50 || calc:100*0.5=50
-இப்போ 50% கூடுச்சு. 75 தான்! || ₹50 + 50% = ₹75 || calc:50*1.5=75
-பழைய 100-க்கு வர, 100% கூடணும். || To Reach ₹100: +100% || calc:50*2=100
+இப்போ 50% increase ஆச்சு. 75 தான்! || ₹50 + 50% = ₹75 || calc:50*1.5=75
+பழைய 100-க்கு வர, 100% increase ஆகணும். || To Reach ₹100: +100% || calc:50*2=100
 இந்த ஒரு idea புரிஞ்சா, risk-ங்கிற unit பாதி முடிஞ்ச மாதிரி. || Understand This, and Half of "Risk" is Done || tick
 [Time plan | exam clock with coloured slices]
 Exam-ல calculation questions-ஐ எப்படி கையாளுறது? || Handling Sums in the Exam || big
@@ -185,7 +185,7 @@ NAV 56 ஆனப்போ, 14 months-ல எல்லாத்தையும்
 Zero! 1.25 lakh-க்குள்ள. || Zero: Under ₹1.25 Lakh || tick
 ஒரே கதையில, 5 units-ஓட பாடம்! || One Story, 5 Lessons! || big
 [Mistakes | three sticky notes with common slips]
-நிறைய பேர் பண்ற 4 தப்புகள். || 4 Common Slips || warn
+நிறைய பேர் பண்ற 4 mistakes. || 4 Common Slips || warn
 (gap)
 First, கடனை கழிக்க மறக்கிறது. || Forgetting the Dues || list:1
 (gap)

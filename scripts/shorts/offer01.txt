@@ -7,7 +7,7 @@ Question 1. போன மாசம் இதோட விலை என்ன? ||
 பல பொருள் எப்பவும் 1,600-க்கு தான் விக்கும். 5,000-ங்கிறது board-ல மட்டும் இருக்கிற number. || Usual Price: ₹1,600 || compare
 உண்மையான discount, 100 rupees. 100 divided by 1,600, 6%! || ₹100 ÷ ₹1,600 = 6% || calc:100/1600=0.0625
 Question 2. Sale இல்லனாலும் இதை வாங்குவேனா? || Would I Buy it without the Sale? || list:2
-இல்லனா, நீங்க 3,500 மிச்சம் பண்ணல. 1,500 செலவு பண்ணீங்க! || You didn't Save ₹3,500. You Spent ₹1,500! || big
+இல்லனா, நீங்க 3,500 balance பண்ணல. 1,500 expense பண்ணீங்க! || You didn't Save ₹3,500. You Spent ₹1,500! || big
 முதல்ல பார்த்த பெரிய number-ல மாட்டிக்கிறதுக்கு பேரு anchoring. || This Trick = Anchoring || 
 மருந்து. Cart-ல போட்டு, 24 hours காத்திருங்க. || Cure: Wait 24 Hours || tick
 நீங்க sale-ல வாங்கி, use பண்ணாத பொருள் எது? Comment பண்ணுங்க! || What did You Buy and Never Use? || big

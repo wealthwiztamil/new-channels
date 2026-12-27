@@ -57,7 +57,7 @@ Tyre வாங்கும்போது இந்த 3 numbers-ம் அப�
 இப்போ அந்த secret date! DOT-னு ஆரம்பிக்கிற இடத்துல, கடைசியா ஒரு வட்டத்துக்குள்ள 4 digits இருக்கும். || The Last 4 Digits near "DOT" || big
 2324-னு இருந்தா என்ன? || 2324 = ? || quiz:Week 23, 2024
 (gap)
-முதல் ரெண்டு, week. அடுத்த ரெண்டு, year. 2024-ல 23rd week. ஜூன் மாசம்! || Week 23 of 2024: June || big
+முதல் ரெண்டு, week. அடுத்த ரெண்டு, year. 2024-ல 23rd week. June மாசம்! || Week 23 of 2024: June || big
 Tyre வாங்கும்போது இதை பாருங்க. பல years பழசான tyre-ஐ, புதுசு-னு கொடுத்தா வேண்டாம்னு சொல்லுங்க. || Refuse an Old "New" Tyre || warn
 ஏன்னா ஓடலனாலும் rubber வயசாகும். காய்ஞ்ச ரொட்டி மாதிரி வெடிப்பு விழும். || Rubber Ages Even Unused || compare
 பொதுவா 5 to 6 years ஆனா, ஒரு expert கிட்ட காட்டுங்க. || After 5 to 6 Years: Get it Checked || tick
@@ -88,7 +88,7 @@ Pressure குறைஞ்சா, mileage-ம் குறையும். க�
 மணல் மேல இன்னும் மோசம். அதனால, மழையில வேகத்தை குறைங்க, இடைவெளியை கூட்டுங்க. || Rain: Slow Down, Keep Distance || warn
 இது வெறும் tyre கணக்கு. நீங்க பார்த்து, யோசிச்சு, brake அழுத்துறதுக்குள்ள இன்னும் 14 metres போயிடும்! || Plus 14 m While You React! || calc:50/3.6*1=13.9
 [Spare | puncture shop, strips and patch on a table]
-Puncture போடுறதுல ரெண்டு வகை. || 2 Kinds of Repair || big
+Puncture போடுறதுல 2 types. || 2 Kinds of Repair || big
 வெளிய இருந்து ஒரு strip குத்துறது. சீக்கிரம் முடியும், ஆனா தற்காலிகம். || Strip from Outside: Quick || compare
 Tyre-ஐ கழட்டி, உள்ள patch ஒட்டுறது. நேரம் ஆகும், ஆனா பலமானது. || Patch from Inside: Stronger || compare
 Sidewall-ல ஆணி குத்தினா, puncture போடவே கூடாது. Tyre மாத்தணும். || Side Wall Hole: Replace || warn

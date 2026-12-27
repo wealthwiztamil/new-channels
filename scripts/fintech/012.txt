@@ -132,11 +132,11 @@ Equity fund, காரமான பிரியாணி. || Equity = Spicy Biry
 Life cycle fund, வயசுக்கு ஏத்த மாதிரி காரத்தை தானா குறைக்கிற சமையல்காரர்! || Life Cycle = a Cook who Lowers the Spice with Age || big
 [See saw | plank with rate on one end and price on the other]
 Debt fund-ஓட மிக முக்கியமான ஒரு idea. வட்டி ஏறினா, bond விலை குறையும். ஏன்? || Rates Up, Bond Price Down. Why? || big
-நீங்க 7% வட்டி தர்ற bond வாங்கினீங்க. 100 rupees. || You Hold a 7% Bond at ₹100 || flow
+நீங்க 7% interest தர்ற bond வாங்கினீங்க. 100 rupees. || You Hold a 7% Bond at ₹100 || flow
 அடுத்த மாசம், புது bonds 8% தருது. || New Bonds Pay 8% || flow
 உங்க 7% bond-ஐ யார் 100-க்கு வாங்குவாங்க? விலையை குறைச்சா தான் வாங்குவாங்க. || Who'd Pay ₹100 for Yours? || compare
 எவ்வளவு குறையும்? Duration into வட்டி மாற்றம். || Fall = Duration × Rate Change || big
-Duration 5 years. வட்டி plus 1%-னா, சுமார் 5% விழும். || 5 × 1% = 5% Fall || calc:5*1=5
+Duration 5 years. வட்டி plus 1%-னா, சுமார் 5% decrease ஆகும். || 5 × 1% = 5% Fall || calc:5*1=5
 Liquid fund duration, 0.1 year. அதே 1%-க்கு, 0.1% தான்! || Liquid: 0.1 × 1% = 0.1% || calc:0.1*1=0.1
 வட்டி குறைஞ்சா? அப்படியே தலைகீழ். நீண்ட bond-க்கு அதிக லாபம். || Rates Fall: Long Bonds Gain Most || compare
 அதனால "debt fund-ல நஷ்டமே வராது"-ங்கிறது பொய். நீண்ட duration-னா, ஊஞ்சல் பெருசா ஆடும். || Longer Duration = Bigger Swing || warn
@@ -147,7 +147,7 @@ Role play. || Role Play || big
 Customer. Hybrid-னா பாதி risk தானே? || "Hybrid = Half the Risk?" || quiz:Depends
 (gap)
 பதில். எவ்வளவு equity இருக்குனு பாருங்க sir. Aggressive hybrid-ல 80% வரைக்கும் shares இருக்கலாம். || "Aggressive Hybrid can Hold 80% Shares" || compare
-Shares 30% விழுந்தா? 0.75 into 30, சுமார் 22% fund-ம் விழலாம். || 75% Equity × 30% = 22.5% Fall || calc:0.75*30=22.5
+Shares 30% decrease ஆனா? 0.75 into 30, சுமார் 22% fund-ம் விழலாம். || 75% Equity × 30% = 22.5% Fall || calc:0.75*30=22.5
 (gap)
 Customer. அப்போ நான் எப்படி தேர்ந்தெடுக்கிறது? || "So How do I Choose?" || quiz:?
 (gap)
@@ -216,6 +216,6 @@ False! Pizza! || False || tick
 12-ல 9-க்கு மேல? Unit 2 strong! || 9+ = Strong || big
 2 of 12 units முடிஞ்சது. நீங்க இவ்வளவு தூரம் வந்துட்டீங்க. || 2 of 12 Units Done || tick
 Debt, calendar. Hybrid, காரம். Life cycle, autopilot. || Calendar, Spice, Autopilot || list
-அடுத்த video-ல Unit 3. உங்க பணத்தோட AMC ஓடிட்டா என்ன ஆகும்? பயப்படாதீங்க, அங்க 5 காவலர்கள் இருக்காங்க! || Next: Who Guards Your Money? || 
+அடுத்த video-ல Unit 3. உங்க பணத்தோட AMC ஓடிட்டா என்ன ஆகும்? பயப்படாதீங்க, அங்க 5 guards இருக்காங்க! || Next: Who Guards Your Money? || 
 உங்க score எவ்வளவு? Comment பண்ணுங்க. || Comment Your Score || big
 இது ஒரு educational video மட்டும் தான். Subscribe and Follow பண்ண மறக்காதீங்க. Thank you! || Subscribe & Follow || big

@@ -35,9 +35,9 @@ Supermarket trolley சக்கரம், நீங்க தள்ளுற �
 முன்னாடி சக்கரத்துல 44 பற்கள். பின்னாடி 22. || Front 44 Teeth, Rear 22 || big
 ஒரு முறை pedal சுத்தினா, பின் சக்கரம் எத்தனை முறை? || 1 Pedal Turn = ? Wheel Turns || quiz:2
 (gap)
-44 divided by 22. 2 முறை! || 44 ÷ 22 = 2 || calc:44/22=2
+44 divided by 22. 2 times! || 44 ÷ 22 = 2 || calc:44/22=2
 சக்கரம் ஒரு முறை சுத்தினா, சுமார் 2.1 metres. அப்போ ஒரு pedal-க்கு 4.2 metres! || 2 × 2.1 m = 4.2 m a Pedal! || calc:2*2.1=4.2
-ஒரு minute-ல 60 முறை சுத்தினா, 252 metres. ஒரு hour-ல 15 kilometres. || 60 a Minute → 15 km/h || calc:60*4.2*60/1000=15.1
+ஒரு minute-ல 60 times சுத்தினா, 252 metres. ஒரு hour-ல 15 kilometres. || 60 a Minute → 15 km/h || calc:60*4.2*60/1000=15.1
 மேடு ஏறும்போது, பின்னாடி பெரிய பல். 44 by 44. || Uphill: 44 ÷ 44 = 1 || calc:44/44=1
 ஒரு முறை மிதிச்சா, ஒரு முறை தான் சுத்தும். தூரம் கம்மி, ஆனா சுலபம்! || Less Distance, but Easy! || compare
 மூட்டை தூக்கிட்டு படி ஏறும்போது, ஒரு ஒரு படியா ஏறுற மாதிரி. || Like Taking Small Steps with a Load || compare

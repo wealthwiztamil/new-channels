@@ -3,7 +3,7 @@
 # short: 1-5,21-33
 # src: https://www.nism.ac.in/curriculum-mutual-fund-distributors/
 [Hook | two boats, one on a single plank, one on many planks]
-2 நண்பர்கள். ஒருத்தர் best share-ஐ தேடி 10 years ஓடினார். இன்னொருத்தர் ஒரே ஒரு முடிவை எடுத்துட்டு, வருஷத்துக்கு ஒரு நாள் மட்டும் வேலை பார்த்தார். || One Runs 10 Years. One Works 1 Day a Year || big
+2 friends. ஒருத்தர் best share-ஐ தேடி 10 years ஓடினார். இன்னொருத்தர் ஒரே ஒரு முடிவை எடுத்துட்டு, வருஷத்துக்கு ஒரு நாள் மட்டும் வேலை பார்த்தார். || One Runs 10 Years. One Works 1 Day a Year || big
 Second நண்பர் எடுத்த அந்த முடிவு என்ன? || What was that One Decision? || big
 100 rupees-ஐ எப்படி பிரிக்கிறதுங்கிறது தான்! || How to Split ₹100! || big
 இதுக்கு பேரு asset allocation. ஒரு portfolio-ஓட ஆட்டத்தை அதிகமா முடிவு பண்றது இது தான்னு நிறைய studies சொல்லுது. || Asset Allocation: the Big Decision || 
@@ -30,9 +30,9 @@ Market நிலைமையை பார்த்து, 60-ஐ 65 ஆக்க
 Exam shortcut. S for strategic, S for steady. T for tactical, T for temporary. || S = Steady, T = Temporary || big
 [Age rule | ruler with numbers and a birthday cake]
 உங்களுக்கு ஒரு பழைய rule தெரிஞ்சிருக்கும். 100 minus age. || Old Rule: 100 − Age || big
-30 வயசு. 100 minus 30, 70% equity. || 100 − 30 = 70% Equity || calc:100-30=70
-60 வயசு. 100 minus 60, 40%. || 100 − 60 = 40% Equity || calc:100-60=40
-இது ஒரு ஆரம்பம் மட்டும் தான். ஏன் பத்தாது? அதே வயசுல ரெண்டு பேரை பாருங்க. || Only a Starting Point || warn
+30 years old. 100 minus 30, 70% equity. || 100 − 30 = 70% Equity || calc:100-30=70
+60 years old. 100 minus 60, 40%. || 100 − 60 = 40% Equity || calc:100-60=40
+இது ஒரு ஆரம்பம் மட்டும் தான். ஏன் பத்தாது? அதே வயசுல 2 people-ஐ பாருங்க. || Only a Starting Point || warn
 ஒருத்தருக்கு government job, loan இல்ல. இன்னொருத்தருக்கு daily wages, 3 lakh loan. Age ஒண்ணு. ஆனா risk எடுக்கிற சக்தி ஒண்ணா? || Same Age, Same Capacity? || quiz:No
 (gap)
 இல்ல. அதனால தான் போன video-ல பார்த்த risk profile முக்கியம். || Risk Profile Matters More than Age || tick
@@ -63,7 +63,7 @@ Loss 16%. Equity மட்டும் வச்சிருந்தா 30%. ||
 Core-னா, அந்த சாதம். பெரும்பகுதி பணம், பரவலான, எளிமையான funds-ல. || Core = Most of the Money, Simple Funds || list:1
 Satellite-னா, ஊறுகாய். ஒரு சின்ன பகுதி, உங்களுக்கு நம்பிக்கை இருக்கிற ஒரு theme-ல. || Satellite = a Small Part, One Theme || list:2
 Example, 80% core, 20% satellite. || Example: 80% + 20% || calc:80+20=100
-Satellite 50% விழுந்தாலும், மொத்தத்துல 10% தான் பாதிக்கும். || 20% × 50% = 10% || calc:0.2*0.5=0.10
+Satellite 50% decrease ஆனாலும், மொத்தத்துல 10% தான் பாதிக்கும். || 20% × 50% = 10% || calc:0.2*0.5=0.10
 ஊறுகாய் கெட்டா சாப்பாடு போகாது. சாதம் கெட்டா? அதனால core-ல விளையாடாதீங்க! || Never Gamble with the Rice! || big
 [Too many | overcrowded shelf of fund papers]
 எத்தனை funds வேணும்? 15 funds வச்சிருக்கிறவங்களை பார்த்திருக்கேன். || How Many Funds? || big
@@ -79,8 +79,8 @@ Flight இறங்குறதை நினைச்சுக்கோங்க
 இதுக்கு பேரு glide path. || Glide Path || big
 [Family plan | mother and father planning at a kitchen table]
 இப்போ எல்லாத்தையும் சேர்த்து ஒரு குடும்பத்துக்கு plan போட்டு பார்க்கலாம். இது ஒரு example கதை. || One Family, One Plan (Example) || big
-செல்வம், 35 வயசு. மாசம் 50,000 salary. செலவு 35,000. || Income ₹50,000, Spending ₹35,000 || calc:50000-35000=15000
-மாசம் 15,000 மிச்சம். 3 goals. || ₹15,000 a Month, 3 Goals || 
+செல்வம், 35 years old. மாசம் 50,000 salary. செலவு 35,000. || Income ₹50,000, Spending ₹35,000 || calc:50000-35000=15000
+மாசம் 15,000 balance. 3 goals. || ₹15,000 a Month, 3 Goals || 
 (gap)
 Goal 1. Emergency fund. 35,000 into 6, 2.1 lakh. முதல் வேலை இது தான். || 35,000 × 6 = ₹2,10,000 || calc:35000*6=210000
 15,000 into 14, 2.1 lakh. அதாவது 14 months-ல ready. || ₹2,10,000 ÷ 15,000 = 14 Months || calc:210000/15000=14
@@ -165,6 +165,6 @@ Answer B. || Answer: B || tick
 12-ல எத்தனை? 9-க்கு மேல வந்தா, Unit 1 strong. 6-க்கு கீழ வந்தா, Part 1-ல இருந்து ஒரு முறை பாருங்க. || 9+ Strong. Below 6: Watch Again || big
 Full Unit 1 summary. Goal, saving, inflation, 5 asset classes, risks, biases, risk profile, allocation. || Unit 1 Complete! || tick
 12 units-ல ஒண்ணு முடிஞ்சது! || 1 of 12 Done || big
-அடுத்த video-ல Unit 2. Mutual fund-னா உண்மையில என்ன? 10 நண்பர்கள் சேர்ந்து ஒரு பலாப்பழம் வாங்குன கதை! || Next: What is a Mutual Fund? || 
+அடுத்த video-ல Unit 2. Mutual fund-னா உண்மையில என்ன? 10 friends சேர்ந்து ஒரு பலாப்பழம் வாங்குன கதை! || Next: What is a Mutual Fund? || 
 உங்க score-ஐ 12-க்கு எவ்வளவுனு comment பண்ணுங்க. || Comment Your Score || big
 இது ஒரு educational video மட்டும் தான். Subscribe and Follow பண்ண மறக்காதீங்க. Thank you! || Subscribe & Follow || big

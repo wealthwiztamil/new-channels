@@ -4,7 +4,7 @@
 # src: https://www.sebi.gov.in/legal/circulars/feb-2026/categorization-and-rationalization-of-mutual-fund-schemes_99983.html ; https://www.nism.ac.in/curriculum-mutual-fund-distributors/
 [Hook | cricket ground with players of different sizes]
 நூத்துக்கணக்கான equity funds. பேரை பார்த்தாலே தலை சுத்தும்! || Hundreds of Equity Funds! || big
-ஆனா SEBI, எல்லாத்தையும் 13 பெட்டியில போட்டுடுச்சு. || SEBI Put Them in 13 Boxes || big
+ஆனா SEBI, எல்லாத்தையும் 13 boxes-ல போட்டுடுச்சு. || SEBI Put Them in 13 Boxes || big
 அந்த 13-ஐ மனப்பாடம் பண்ண வேண்டாம். || Don't Memorise || 
 ஒரே ஒரு cricket team கதை போதும். கடைசி வரைக்கும் பாருங்க, 13-ம் தானா வரும்! || One Cricket Story is Enough || big
 அதுவும், February 2026-ல மாறின புது numbers-ஓட. || With the New 2026 Numbers || tick
@@ -53,7 +53,7 @@ Multi, flexi. ரெண்டுக்கும் குழப்பம் வ�
 Numbers-ஐ ஞாபகம் வச்சுக்க ஒரு trick. || Number Trick || big
 Large, 80. Seniors-க்கு வயசு 80! || Large = 80 || list:1
 Mid, small, flexi, 65. || Mid, Small, Flexi = 65 || list:2
-ரெண்டு பேர் சேர்ந்தா, 35, 35. மூணு பேர் சேர்ந்தா, 25, 25, 25. || Two: 35 Each. Three: 25 Each || list:3
+2 people சேர்ந்தா, 35, 35. 3 people சேர்ந்தா, 25, 25, 25. || Two: 35 Each. Three: 25 Each || list:3
 [3 By style | seven caps of different colours on hooks]
 Number 3. Style funds. இது player-ஓட ஆட்ட style. மொத்தம் 7. || 7 Funds by Style || big
 இங்க ஒரு நல்ல செய்தி. 7-க்கும் ஒரே number, 80%! || All 7: 80%! || big
@@ -167,7 +167,7 @@ ABC, fund house. || ABC: Fund House || list:1
 Flexi cap, வகை. || Flexi Cap: Category || list:2
 Direct, வாங்குற வழி. || Direct: How You Buy || list:3
 Growth, லாபம் உள்ளயே வளரும். || Growth: Profit Stays Inside || list:4
-4 துண்டு. 4 தகவல். App-ல ஒரே மாதிரி 4 names வந்தா, இனிமே குழப்பம் வராது. || 4 Pieces, 4 Facts || tick
+4 pieces. 4 details. App-ல ஒரே மாதிரி 4 names வந்தா, இனிமே குழப்பம் வராது. || 4 Pieces, 4 Facts || tick
 ஒரே fund-க்கு 4 names? Direct, regular. Growth, IDCW. 2 into 2, 4! || 2 Plans × 2 Options = 4 Names || calc:2*2=4
 [Overlap maths | two circles crossing with a number inside]
 Overlap-ஐ ஒரு calculation-ல பார்க்கலாம். || Overlap in Numbers || big

@@ -23,12 +23,12 @@ Number 5, investor safety. || Investor Safety || list:5
 (gap)
 [1 Share bond | tea shop with a partner shaking hands, and a lender with a paper]
 Number 1. Share, bond. ஒரு tea கடை கதையா பார்க்கலாம். || Share and Bond || big
-குமாருக்கு tea கடை போட 1 lakh rupees வேணும். அவர்கிட்ட பணம் இல்ல. 2 வழி இருக்கு. || Kumar Needs ₹1 Lakh || 
+குமாருக்கு tea கடை போட 1 lakh rupees வேணும். அவர்கிட்ட பணம் இல்ல. 2 ways இருக்கு. || Kumar Needs ₹1 Lakh || 
 First வழி. நண்பர் 1 lakh கொடுக்கிறார். கடையில பாதி owner ஆகிடுறார். இது தான் share, equity. || Friend Becomes Owner = Share || compare
 Second வழி. பக்கத்து வீட்டுக்காரர் 1 lakh கடன் கொடுக்கிறார். வருஷம் 8% interest. இது தான் bond, debt. || Neighbour Lends at 8% = Bond || compare
 இப்போ கடை லாபம் 1 lakh வந்தா? Bond வச்சவருக்கு 8% தான், 8,000 rupees. || Bond: ₹1,00,000 × 8% = ₹8,000 || calc:100000*0.08=8000
 Interest போக மிச்சம் 92,000. அதுல பாதி, owner நண்பருக்கு 46,000 rupees பங்கு. || (1,00,000 − 8,000) ÷ 2 = ₹46,000 || calc:92000/2=46000
-இந்த example-ல குமார் ரெண்டு வழியும் use பண்ணிருக்கார்னு வச்சுக்கோங்க. || Kumar Used Both Ways || 
+இந்த example-ல குமார் 2 ways-ம் use பண்ணிருக்கார்னு வச்சுக்கோங்க. || Kumar Used Both Ways || 
 கடை நஷ்டம் ஆனா? கடன் கொடுத்தவருக்கு முதல்ல பணம் கொடுக்கணும். Owner கடைசியா தான் வாங்குவார். || Loss? Lender First, Owner Last || flow
 ஞாபகம் வச்சுக்க. Share, owner. Bond, lender. || Share = Owner, Bond = Lender || big
 Company மூடும்போது பணம் வாங்குற queue-ல, share holder தான் கடைசி ஆள். Exam-ல இந்த order கேட்கலாம். || Shareholder is Last in the Queue || tick

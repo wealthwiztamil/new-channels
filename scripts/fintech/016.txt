@@ -39,7 +39,7 @@ Number 1. ஒரு கல்யாண கதை. உங்க வீட்ட�
 (gap)
 எத்தனை SAI? || How Many SAIs? || quiz:1
 (gap)
-ஒண்ணு தான்! 40 பசங்க இருந்தாலும், குடும்பம் ஒண்ணு தானே. || Just 1: Same Family! || big
+ஒண்ணு தான்! 40 students இருந்தாலும், குடும்பம் ஒண்ணு தானே. || Just 1: Same Family! || big
 KIM-ம் 40. ஆனா ஒரு விஷயம். Application form கூடவே KIM இருக்கணும். அது கட்டாயம். || KIM Must Go with Every Form || warn
 [SID inside | open document with coloured tabs]
 SID உள்ள என்ன இருக்கும்? 2 sections. || Inside the SID: 2 Sections || big
@@ -65,7 +65,7 @@ SID-ஐ தயார் பண்ணி, உண்மை-னு கையெழ�
 Exam-ல இது அடிக்கடி வர்ற trap. கவனம்! || A Favourite Exam Trap || warn
 [2 Update | wall calendar with March and September circled]
 Number 2. இந்த documents எப்போ update ஆகும்? || When are They Updated? || big
-SID, KIM. வருஷத்துக்கு ரெண்டு முறை. || SID, KIM: Twice a Year || big
+SID, KIM. வருஷத்துக்கு 2 times. || SID, KIM: Twice a Year || big
 September முடிஞ்சு 1 month-க்குள்ள. March முடிஞ்சு 1 month-க்குள்ள. || Within 1 Month of September and March End || flow
 அதாவது October 31, April 30. || By 31 October and 30 April || tick
 SAI? வருஷத்துக்கு ஒரு முறை. March முடிஞ்சு 3 months-க்குள்ள. || SAI: Within 3 Months of March End || big
@@ -161,7 +161,7 @@ Customer. தம்பி, SEBI approve பண்ண fund தானே? நஷ�
 (gap)
 Customer. இவ்வளவு பெரிய book-ஐ யார் படிக்கிறது? || "Who Reads All This?" || quiz:?
 (gap)
-பதில். 10 minutes கொடுங்க சார். சேர்ந்து 8 இடம் பார்க்கலாம். || "Give Me 10 Minutes. We'll Read 8 Spots" || tick
+பதில். 10 minutes கொடுங்க சார். சேர்ந்து 8 places பார்க்கலாம். || "Give Me 10 Minutes. We'll Read 8 Spots" || tick
 (gap)
 Customer. எனக்கு ஒரே line-ல சொல்லு. || "Tell Me in One Line" || quiz:?
 (gap)

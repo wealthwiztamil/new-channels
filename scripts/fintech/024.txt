@@ -45,7 +45,7 @@ Number 2. Slab. Equity fund-க்கு பார்க்கலாம். || S
 இப்படி குறைஞ்சுட்டே போய், 50,000 crore-க்கு மேல, 0.95%. || ... Above ₹50,000 Crore: 0.95% || list:3
 Debt, மத்த funds-க்கு? 1.85%-ல ஆரம்பிச்சு, 0.70% வரைக்கும். || Non Equity: 1.85% Down to 0.70% || compare
 Index fund, ETF? Slab இல்ல. நேரா 0.90%. || Index Funds, ETFs: Flat 0.90% || big
-ஏன் பெரிய fund-க்கு கம்மி? 100 பேருக்கு சமைக்கிறதும், 1,000 பேருக்கு சமைக்கிறதும், master ஒருத்தர் தான்! || Same Cook for 100 or 1,000 || compare
+ஏன் பெரிய fund-க்கு கம்மி? 100 people-க்கு சமைக்கிறதும், 1,000 people-க்கு சமைக்கிறதும், master ஒருத்தர் தான்! || Same Cook for 100 or 1,000 || compare
 [Slab maths | calculator with two blocks of money]
 Exam-ல வர்ற calculation. 700 crore equity fund. அதிகபட்ச BER எவ்வளவு? || ₹700 Crore Equity Fund: Max BER? || quiz:?
 (gap)
@@ -152,7 +152,7 @@ Doubt 3. Regular-ல இருந்து direct-க்கு மாறலா�
 (gap)
 மாறலாம். ஆனா அது ஒரு sale. Exit load, tax ரெண்டும் பார்க்கணும். || Yes, but it's a SALE: Load + Tax || warn
 Example. 4 lakh fund, லாபம் 1 lakh, 2 years. Load இல்ல, tax zero. || ₹1 Lakh Gain, 2 Years: Zero Tax || compare
-வருஷத்துக்கு 0.8% மிச்சம். 3,200 rupees. || Saves 0.8% = ₹3,200 a Year || calc:400000*0.008=3200
+வருஷத்துக்கு 0.8% saving. 3,200 rupees. || Saves 0.8% = ₹3,200 a Year || calc:400000*0.008=3200
 ஆனா அதுக்கு அப்புறம், review, paper வேலை எல்லாம் நீங்களே பண்ணணும். || But You Do the Reviews and Papers || compare
 [Scale | tiny fund and big fund on a balance]
 இன்னொரு உண்மை. ஒரே category-ல, direct plans-ஓட fees-ஏ பல மடங்கு வேறுபடும். || Fees Differ a Lot Even Among Direct Plans || big

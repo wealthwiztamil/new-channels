@@ -7,7 +7,7 @@ Fund-ஐ வித்தீங்க. 1 lakh rupees. ஒரு வாரம் �
 நீங்க என்ன பண்ணுவீங்க? Agent-க்கு phone பண்ணி கெஞ்சுவீங்க. || Beg the Agent? || 
 வேண்டாம்! அவங்க உங்களுக்கு இவ்வளவு லேட்டுக்கு வட்டி கட்டணும். 15%! || They Owe You Interest: 15%! || big
 இது SEBI rule. நிறைய பேருக்கு தெரியாது. || A SEBI Rule Most People Miss || 
-இன்னைக்கு உங்க 8 உரிமைகளையும், complaint கொடுக்கிற 4 படிகளையும் பார்க்கலாம். || 8 Rights + 4 Complaint Steps || big
+இன்னைக்கு உங்க 8 rights-ஐயும், complaint கொடுக்கிற 4 steps-ஐயும் பார்க்கலாம். || 8 Rights + 4 Complaint Steps || big
 இது exam-க்கும் வரும், உங்க பாக்கெட்டுக்கும் உதவும். || For the Exam and Your Pocket || 
 This is Jeeva, welcome to Money Mastery Tamil! || Money Mastery Tamil || big
 இது ஒரு educational video மட்டும் தான். எந்த fund-ஐயும் recommend பண்ணல. || Educational Video Only || 
@@ -16,7 +16,7 @@ NISM Series 5A, Unit 4, Part 1. || Unit 4, Part 1 || big
 (gap)
 Number 1, யார் யாரை கட்டுப்படுத்துறாங்க? || Who Controls Whom? || list:1
 (gap)
-Number 2, உங்க 8 உரிமைகள். || Your 8 Rights || list:2
+Number 2, உங்க 8 rights. || Your 8 Rights || list:2
 (gap)
 Number 3, complaint படிகள். || Complaint Steps || list:3
 (gap)
@@ -50,11 +50,11 @@ P D R. Pappadam, Dal, Rice! || P-D-R: Pappadam, Dal, Rice! || big
 ஒண்ணு ஞாபகம் வச்சுக்கோங்க. SEBI, fund-ஐ approve பண்ணிடுச்சு-னா, அது லாபம் தரும்-னு அர்த்தம் இல்ல. || SEBI Approval ≠ Profit Guarantee || warn
 Driving licence இருக்கிற எல்லாரும், நல்லா ஓட்டுவாங்க-னு அர்த்தமா? அதே மாதிரி. || Like a Driving Licence || compare
 [2 Rights A | charter paper with ticks]
-Number 2. உங்க 8 உரிமைகள். Screenshot எடுங்க! || Your 8 Rights || big
+Number 2. உங்க 8 rights. Screenshot எடுங்க! || Your 8 Rights || big
 (gap)
 Right 1. வித்தா, 3 working days-ல பணம். வெளிநாட்டு fund-னா 5. || Money in 3 Working Days || list:1
 (gap)
-Right 2. லேட் ஆனா, வருஷத்துக்கு 15% வட்டி. || Delay: 15% a Year || list:2
+Right 2. லேட் ஆனா, வருஷத்துக்கு 15% interest. || Delay: 15% a Year || list:2
 (gap)
 Right 3. IDCW அறிவிச்சா, record date-ல இருந்து 7 working days-ல பணம். || IDCW: 7 Working Days || list:3
 (gap)
@@ -98,7 +98,7 @@ PMLA-னா? கருப்பு பணம் உள்ள வராம தட
 நண்பர் account-ல இருந்து உங்க பேர்ல போட்டா? Third party payment. பொதுவா reject. || Third Party Payment: Rejected || warn
 [Minor NRI | child's hand and a passport on a table]
 குழந்தை பேர்ல fund வாங்கலாமா? வாங்கலாம். Guardian கையெழுத்து. || For a Child: Guardian Signs || big
-18 வயசு ஆனதும், KYC மாத்தி, அவங்க பேர்ல முழுசா கொடுக்கணும். அது வரைக்கும் transaction நின்னுடும். || At 18: New KYC, or it Freezes || warn
+18 years old ஆனதும், KYC மாத்தி, அவங்க பேர்ல முழுசா கொடுக்கணும். அது வரைக்கும் transaction நின்னுடும். || At 18: New KYC, or it Freezes || warn
 NRI-யும் வாங்கலாம். அதுக்கு NRE, இல்ல NRO account வேணும். || NRI: NRE or NRO Account || tick
 [Nominee | three name cards on a family tree]
 Nominee பத்தி கொஞ்சம் ஆழமா. || More on Nominees || big
@@ -106,7 +106,7 @@ Nominee, பணத்தோட owner இல்ல. பணத்தை வாங�
 Will எழுதியிருந்தா, அது தான் முடிவு பண்ணும். || A Will Decides || tick
 ஆனா nominee இல்லனா, குடும்பம் மாசக்கணக்குல அலையணும். 2 minutes வேலை, இன்னைக்கே பண்ணுங்க. || No Nominee = Months of Running || warn
 [3 Complaint | staircase with four doors]
-Number 3. பிரச்சனை வந்தா, 4 படிகள். நேரா மேல குதிக்காதீங்க. || Complaint: 4 Steps in Order || big
+Number 3. பிரச்சனை வந்தா, 4 steps. நேரா மேல குதிக்காதீங்க. || Complaint: 4 Steps in Order || big
 (gap)
 Step 1. AMC, இல்ல RTA-வோட customer care. Mail-ல அனுப்புங்க, number வாங்கிக்கோங்க. || Step 1: AMC or RTA, Get a Number || list:1
 (gap)
@@ -150,7 +150,7 @@ March 9. Fund house-க்கு mail. Folio number, transaction number போ�
 திருப்தி இல்லனா? 15 days-க்குள்ள மறுபரிசீலனை கேட்கலாம். April 25. || Not Happy? Ask for Review by 25 April || calc:10+15=25
 அதுக்கு அப்புறமும் இல்லனா, Smart ODR. || Still No? Smart ODR || flow
 முக்கியம். ஒவ்வொரு தேதியையும், பதிலையும் ஒரே file-ல வைங்க. || Keep Every Date and Reply in One File || tick
-கீதா-வுக்கு 2 lakh, 10 days late. 15% வட்டி எவ்வளவு? || ₹2 Lakh, 10 Days Late, 15%? || quiz:₹822
+கீதா-வுக்கு 2 lakh, 10 days late. 15% interest எவ்வளவு? || ₹2 Lakh, 10 Days Late, 15%? || quiz:₹822
 (gap)
 2 lakh into 15%, into 10 by 365. 822 rupees. || ₹2,00,000 × 15% × 10 ÷ 365 = ₹822 || calc:200000*0.15*10/365=822
 சின்ன தொகை தான். ஆனா அது உங்க உரிமை! || Small, but it's Your RIGHT! || big
@@ -217,5 +217,5 @@ Summary. 3 days, 7 days, 5 days. Redemption, IDCW, statement. || 3, 7, 5 || list
 லேட் ஆனா 15%. 1 lakh-க்கு 41 rupees ஒரு நாளைக்கு. || 15% = ₹41 a Day per Lakh || list:2
 Complaint, 21, 15, 15. || 21, 15, 15 || list:3
 அடுத்த video-ல Part 2. Fund manager ஒரே share-ல எல்லா பணத்தையும் போடலாமா? SEBI போட்ட limits! || Next: Investment Limits || 
-இந்த 8 உரிமைல, உங்களுக்கு புதுசா தெரிஞ்சது எது? Number-ஐ comment பண்ணுங்க. || Which Right was New? || big
+இந்த 8 rights-ல, உங்களுக்கு புதுசா தெரிஞ்சது எது? Number-ஐ comment பண்ணுங்க. || Which Right was New? || big
 இது ஒரு educational video மட்டும் தான். Subscribe and Follow பண்ண மறக்காதீங்க. Thank you! || Subscribe & Follow || big

@@ -59,7 +59,7 @@ Formula, present value into, 1 plus rate, power years. || Future = Present × (1
 அந்த திருடன் பேரு தான் inflation. || The Thief = Inflation || big
 [Shortcut | pocket watch and a blackboard with number 72]
 இப்போ ஒரு super shortcut. Rule of 72. இதுக்கு calculator கூட வேண்டாம். || Rule of 72 || big
-72-ஐ rate-ஆல divide பண்ணுங்க. எத்தனை years-ல ரெண்டு மடங்கு ஆகும்னு தெரிஞ்சுடும். || 72 ÷ Rate = Years to Double || big
+72-ஐ rate-ஆல divide பண்ணுங்க. எத்தனை years-ல 2 times ஆகும்னு தெரிஞ்சுடும். || 72 ÷ Rate = Years to Double || big
 Inflation 6%. 72 divided by 6, equal to 12. அதாவது 12 years-ல price double ஆகிடும். || 72 ÷ 6 = 12 Years || calc:72/6=12
 இதே rule பணம் வளர்றதுக்கும் use ஆகும். 8% interest-னா, 72 divided by 8, equal to 9 years. || 72 ÷ 8 = 9 Years || calc:72/8=9
 12% return கிடைச்சா, 72 divided by 12, 6 years. || 72 ÷ 12 = 6 Years || calc:72/12=6
@@ -114,15 +114,15 @@ Salary 30,000. Saving 6,000. செலவுக்கு 24,000. || 30,000 − 6
 Mistake 2. எல்லா பணத்தையும் ஒரே இடத்துல வைக்கிறது. எல்லாமே FD, இல்ல எல்லாமே தங்கம். || All Money in One Place || list:2
 (gap)
 Mistake 3. நண்பர் சொன்னார்னு invest பண்றது. அவரோட goal வேற, உங்க goal வேற. || Copying a Friend || list:3
-அவருக்கு 25 வயசு, உங்களுக்கு 50 வயசுனா, அதே fund ரெண்டு பேருக்கும் set ஆகுமா? || Age 25 and Age 50: Same Plan? || quiz:No
+அவருக்கு 25 years old, உங்களுக்கு 50 years old-னா, அதே fund 2 people-க்கும் set ஆகுமா? || Age 25 and Age 50: Same Plan? || quiz:No
 (gap)
 ஆகாது. Time வேற, பொறுப்பு வேற, risk எடுக்கிற சக்தியும் வேற. || Different Time, Different Risk || tick
 [Start early | two trees, one tall one small]
-கடைசியா ஒரு கதை. மீனா, ரவி. ரெண்டு பேரும் மாசம் 2,000 rupees போடுறாங்க. || Meena and Ravi: ₹2,000 a Month || big
-மீனா 25 வயசுல ஆரம்பிச்சாங்க. ரவி 35 வயசுல. ரெண்டு பேரும் 55 வரைக்கும். || Meena: 30 Years. Ravi: 20 Years || compare
+கடைசியா ஒரு கதை. மீனா, ரவி. 2 people-ம் மாசம் 2,000 rupees போடுறாங்க. || Meena and Ravi: ₹2,000 a Month || big
+மீனா 25 years-ல ஆரம்பிச்சாங்க. ரவி 35 years-ல. 2 people-ம் 55 வரைக்கும். || Meena: 30 Years. Ravi: 20 Years || compare
 மீனா போட்ட பணம், 2,000 into 360 months, 7,20,000 rupees. || Meena Puts In: ₹7,20,000 || calc:2000*360=720000
 ரவி போட்ட பணம், 2,000 into 240 months, 4,80,000 rupees. || Ravi Puts In: ₹4,80,000 || calc:2000*240=480000
-Example-க்கு, ரெண்டு பேருக்கும் வருஷத்துக்கு 10% return-னு வச்சுப்போம். || Example: 10% a Year || 
+Example-க்கு, 2 people-க்கும் வருஷத்துக்கு 10% return-னு வச்சுப்போம். || Example: 10% a Year || 
 ரவிக்கு கிடைக்கிறது, சுமார் 15.3 lakh. || Ravi Gets: about ₹15.3 Lakh || 
 மீனாவுக்கு? சுமார் 45.6 lakh! கிட்டத்தட்ட 3 times. || Meena Gets: about ₹45.6 Lakh || big
 மீனா அதிகமா போட்டது 2.4 lakh மட்டும் தான். ஆனா 30 lakh அதிகமா கிடைச்சது. || ₹2.4 Lakh Extra In, ₹30 Lakh Extra Out || compare

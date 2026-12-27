@@ -16,7 +16,7 @@ Welcome to Nattu Boltu! || Nattu Boltu || big
 தலை எல்லாம் வெளிய, தண்ணி பக்கம் நிக்கும். || Heads Stay in the Water || flow
 இப்போ அந்த எண்ணெய் துளி, ஊசி குத்தின பந்து மாதிரி ஆகிடும். || Like a Ball Full of Pins || compare
 தண்ணி அந்த தலைகளை பிடிச்சு இழுக்கும். எண்ணெய் துணியை விட்டு கிளம்பிடும்! || Water Pulls the Heads, Oil Lifts Off! || big
-அது தான் சுத்தம். Soap ஒரு கல்யாண தரகர் மாதிரி. சேராத ரெண்டு பேரை சேர்த்து வைக்குது! || Soap = a Matchmaker for Oil and Water! || big
+அது தான் சுத்தம். Soap ஒரு கல்யாண தரகர் மாதிரி. சேராத 2 people-ஐ சேர்த்து வைக்குது! || Soap = a Matchmaker for Oil and Water! || big
 [Hands | hands being washed, tiny dirt balls leaving]
 கை கழுவும்போதும் இதே தான். அதனால தான் வெறும் தண்ணி போதாது. || Same for Your Hands || big
 குறைஞ்சது 20 seconds தேய்க்கணும். வால் போய் குத்திக்க நேரம் வேணும்! || 20 Seconds: the Tails Need Time || tick
@@ -33,7 +33,7 @@ Number 4, valves, pump. தண்ணி உள்ள வர, வெளிய ப
 (gap)
 Number 5, control board. மூளை. || Control Board: the Brain || list:5
 [Action | clothes rubbing against each other in swirling water]
-துணி எப்படி சுத்தமாகுது? மூணு பேர் சேர்ந்து வேலை செய்றாங்க. || 3 Workers Together || big
+துணி எப்படி சுத்தமாகுது? 3 people சேர்ந்து வேலை செய்றாங்க. || 3 Workers Together || big
 (gap)
 Soap. அழுக்கை பிடிக்கும். || Soap: Grabs the Dirt || list:1
 (gap)
@@ -43,11 +43,11 @@ Soap. அழுக்கை பிடிக்கும். || Soap: Grabs the D
 அதனால தான், drum-ஐ முட்ட முட்ட அடைச்சா சுத்தமாகாது. உரச இடம் இல்ல! || Overfilled = No Room to Move || warn
 ஒரு கை உள்ள போற அளவுக்கு, மேல இடம் விடுங்க. || Leave One Hand of Space || tick
 [Rinse | cloudy water draining, clear water coming in]
-Wash முடிஞ்சதும் ஏன் ரெண்டு முறை அலசுது? || Why Rinse Twice? || big
+Wash முடிஞ்சதும் ஏன் 2 times அலசுது? || Why Rinse Twice? || big
 Calculation. முதல் wash-க்கு அப்புறம், துணியில 100 grams soap தண்ணி மாதிரி அழுக்கு இருக்குனு வைங்க. || Say 100 Parts of Soap Stay || big
 ஒரு முறை அலசினா, பத்துல ஒரு பங்கு மிஞ்சும். 10. || 1 Rinse: 10 Left || calc:100/10=10
 இன்னொரு முறை அலசினா, 1 தான்! || 2 Rinses: 1 Left! || calc:10/10=1
-ஒரே முறை நிறைய தண்ணி ஊத்துறதை விட, கொஞ்சமா ரெண்டு முறை அலசுறது சிறந்தது. பாத்திரத்துக்கும் இதே தான்! || Two Small Rinses Beat One Big || tick
+ஒரே முறை நிறைய தண்ணி ஊத்துறதை விட, கொஞ்சமா 2 times அலசுறது சிறந்தது. பாத்திரத்துக்கும் இதே தான்! || Two Small Rinses Beat One Big || tick
 [Bill | meter, water tap and a shirt]
 ஒரு wash-க்கு எவ்வளவு செலவு? || Cost of One Wash || big
 குளிர்ந்த தண்ணியில ஒரு wash, சுமார் 0.2 units. 6 rupees-னு வச்சா, 1 rupee 20 paise. || Cold Wash: 0.2 × ₹6 = ₹1.20 || calc:0.2*6=1.2
@@ -73,7 +73,7 @@ Drum ஆரம் 25 centimetres. அந்த வேகத்துல வர�
 அதனால தான் machine அப்படி அதிருது. || That's Why it Shakes || 
 [Shake | machine walking on a tiled floor]
 Machine ஆடிட்டே நகருதா? || Is Your Machine Walking? || big
-3 காரணம். || 3 Reasons || big
+3 reasons. || 3 Reasons || big
 (gap)
 First, துணி ஒரே பக்கம் சேர்ந்திருக்கு. நிறுத்தி, பிரிச்சு போடுங்க. || Clothes on One Side: Spread Them || list:1
 (gap)

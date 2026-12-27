@@ -88,7 +88,7 @@ Question 16. அவங்க neighbour சொன்ன small cap fund வேண�
 (gap)
 Time 1 year. Risk தாங்க முடியாது. பொருந்தாது. || Unsuitable: 1 Year, Low Risk || tick
 (gap)
-Question 17. அந்த fund 35% விழுந்தா, 12 lakh எவ்வளவு ஆகும்? || Q17. A 35% Fall on ₹12 Lakh? || quiz:₹7.8 Lakh
+Question 17. அந்த fund 35% decrease ஆனா, 12 lakh எவ்வளவு ஆகும்? || Q17. A 35% Fall on ₹12 Lakh? || quiz:₹7.8 Lakh
 (gap)
 7 lakh 80 thousand. Repair நின்னுடும். || ₹7.8 Lakh || calc:12*0.65=7.8
 (gap)
@@ -112,10 +112,10 @@ Question 20. கடைசி question. AUM 1.5 crore, trail 0.8%. மாசம�
 First, question 4. ARN வாங்கினதும் எல்லாம் விக்கலாம்-னு நினைப்பாங்க. || ARN isn't Enough || list:1
 Driving licence இருக்கு. ஆனா அந்த bus company உங்களை வேலைக்கு எடுக்கணும்ல? அது தான் empanelment. || Licence vs Getting Hired || compare
 (gap)
-Second, question 8. ரெண்டு condition-க்கும் பொருந்தினா, ரெண்டு முறை கிடைக்கும்-னு நினைப்பாங்க. || Two Conditions, One Reward || list:2
+Second, question 8. ரெண்டு condition-க்கும் பொருந்தினா, 2 times கிடைக்கும்-னு நினைப்பாங்க. || Two Conditions, One Reward || list:2
 ஒரே ஆளுக்கு ஒரே பரிசு. || One Person, One Reward || tick
 (gap)
-Third, question 18. 35% விழுந்தா, plus 35% போதும்-னு நினைப்பாங்க. || Down 35% ≠ Up 35% || list:3
+Third, question 18. 35% decrease ஆனா, plus 35% போதும்-னு நினைப்பாங்க. || Down 35% ≠ Up 35% || list:3
 சின்னதான பணத்துல இருந்து ஏறணும். அதனால percent பெருசு. || Climbing from a Smaller Base || compare
 Check பண்ணலாம். 7.8 lakh-ல plus 35%, 10.5 lakh தான்! || ₹7.8 Lakh + 35% = ₹10.5 Lakh Only || calc:7.8*1.35=10.53
 [Day end | phone ringing at a desk at six in the evening]
@@ -141,7 +141,7 @@ Score எண்ணுங்க. || Count Your Score || big
 12-க்கு கீழ. முந்தின ரெண்டு videos. அப்புறம் வாங்க. || Under 12: Watch the Last Two Again || list:3
 [Customer 5 | teacher couple with a baby photo]
 கதவை மூடும்போது, இன்னும் ஒரு couple வர்றாங்க. Bonus customer! || Bonus Customer! || big
-ரெண்டு பேரும் teachers. குழந்தைக்கு 2 years. 16 years கழிச்சு college. மாசம் 6,000 முடியும். || Teachers, Child 2, College in 16 Years, ₹6,000 || big
+2 people-ம் teachers. குழந்தைக்கு 2 years. 16 years கழிச்சு college. மாசம் 6,000 முடியும். || Teachers, Child 2, College in 16 Years, ₹6,000 || big
 (gap)
 Bonus 1. நீண்ட காலம். மாச வருமானம் நிலையானது. எந்த வகையை பத்தி பேசலாம்? || B1. Which Type to Discuss? || quiz:Equity
 (gap)
@@ -158,7 +158,7 @@ Guardian. 18 ஆனதும் KYC மாத்தணும். || Guardian. Ne
 Bonus 4. College-க்கு 2 years முன்னாடி என்ன சொல்லுவீங்க? || B4. Two Years Before College? || quiz:Lower Risk
 (gap)
 கொஞ்சம் கொஞ்சமா, risk கம்மியான இடத்துக்கு மாத்தலாமா-னு யோசிக்க சொல்லுங்க. || Talk About Moving Slowly to Lower Risk || tick
-ஏன்? College fees கட்டுற மாசம் market 30% விழுந்தா? || A 30% Fall in the Fee Month? || warn
+ஏன்? College fees கட்டுற மாசம் market 30% decrease ஆனா? || A 30% Fall in the Fee Month? || warn
 20 lakh, 14 lakh ஆகிடும். College காத்திருக்காது! || ₹20 Lakh → ₹14 Lakh || calc:20*0.70=14
 இது தான் goal based வேலை. விக்கிறது ஒரு நாள். கூட இருக்கிறது 16 years! || Selling: 1 Day. Staying with Them: 16 Years! || big
 [Diary | open diary with neat short notes]
@@ -171,7 +171,7 @@ Teachers. 2041-ல goal. வருஷா வருஷம் June-ல review. || 
 [Email test | inbox with three unread mails]
 Office inbox-ல 3 mails. எதுக்கு என்ன பதில்? || 3 Mails in Your Inbox || big
 (gap)
-Mail 1. "என் fund 12% விழுந்துடுச்சு. நீங்க தான் காரணம்!" || Mail 1: "Down 12%. Your Fault!" || list:1
+Mail 1. "என் fund 12% decrease ஆகிடுச்சு. நீங்க தான் காரணம்!" || Mail 1: "Down 12%. Your Fault!" || list:1
 கோபத்துக்கு கோபம் வேண்டாம். Goal date, risk பேசின தேதி, இப்போ என்ன பண்ணலாம். 3 lines. || Reply: Goal, What We Discussed, Next Step || tick
 (gap)
 Mail 2. "என் bank account மாத்தணும். புது account number இதோ." || Mail 2: "Change My Bank Account" || list:2

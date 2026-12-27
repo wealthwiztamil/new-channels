@@ -50,7 +50,7 @@ Market increase ஆகும்போது தொடர்ந்து லா�
 (gap)
 Fifth, confirmation bias. || Confirmation Bias || list:5
 ஒரு share வாங்கிட்டோம். அப்புறம் அதை பத்தி நல்ல news மட்டும் தேடுறோம். கெட்ட news வந்தா, அது பொய்-னு சொல்லுவோம். || Reading only the Good News || 
-மருந்து. வாங்குறதுக்கு முன்னாடி, அதை வாங்க கூடாது-னு சொல்ற 3 காரணம் தேடுங்க. || Cure: Find 3 Reasons not to Buy || tick
+மருந்து. வாங்குறதுக்கு முன்னாடி, அதை வாங்க கூடாது-னு சொல்ற 3 reasons தேடுங்க. || Cure: Find 3 Reasons not to Buy || tick
 [6 Recency | rainy window, umbrella shop crowded]
 (gap)
 Sixth, recency bias. கடைசியா நடந்தது தான் எப்பவும் நடக்கும்னு நினைக்கிறது. || Recency Bias || list:6
@@ -76,7 +76,7 @@ Share-லயும், இவ்வளவு போட்டுட்டோம�
 (gap)
 Mental accounting. Bonus பணம்னா ஜாலியா செலவு. Salary பணம்னா யோசிச்சு செலவு. || Mental Accounting: Bonus vs Salary || list:2
 ரெண்டுமே அதே rupee தான்! கடையில எந்த rupee-னு கேக்க மாட்டாங்க. || A Rupee is a Rupee || big
-ஒருத்தர் savings account-ல 1 lakh வச்சுட்டு, credit card-ல 50,000 கடன் வச்சிருந்தார். || ₹1 Lakh Saved, ₹50,000 Card Debt || compare
+ஒருத்தர் savings account-ல 1 lakh வச்சுட்டு, credit card-ல 50,000 loan வச்சிருந்தார். || ₹1 Lakh Saved, ₹50,000 Card Debt || compare
 Savings 3%, card 42%. 50,000 into 39%, வருஷத்துக்கு 19,500 rupees நஷ்டம்! || ₹50,000 × 39% = ₹19,500 || calc:50000*0.39=19500
 (gap)
 Gambler's fallacy. 5 times தலை விழுந்தாச்சு. அடுத்து பூ தான் விழும்-னு நினைக்கிறது. || Gambler's Fallacy: "Now it Must be Tails" || list:3
@@ -126,8 +126,8 @@ Age. 35-க்கு கீழ 3, 35 to 50 2, அதுக்கு மேல 1.
 (gap)
 Emergency fund? 6 months 3, 3 months 2, இல்லனா 1. || Emergency Fund: 3, 2 or 1 || list:3
 (gap)
-20% நஷ்டம் வந்தா? இன்னும் வாங்குவேன் 3, காத்திருப்பேன் 2, உடனே விப்பேன் 1. || 20% Loss: Buy 3, Wait 2, Sell 1 || list:4
-மீனா. 28 வயசு, 3. 12 years, 3. Emergency fund இல்ல, 1. காத்திருப்பாங்க, 2. || Meena: 3, 3, 1, 2 || 
+20% loss வந்தா? இன்னும் வாங்குவேன் 3, காத்திருப்பேன் 2, உடனே விப்பேன் 1. || 20% Loss: Buy 3, Wait 2, Sell 1 || list:4
+மீனா. 28 years old, 3. 12 years, 3. Emergency fund இல்ல, 1. காத்திருப்பாங்க, 2. || Meena: 3, 3, 1, 2 || 
 மொத்தம் 9. 12-க்கு 9. || 3 + 3 + 1 + 2 = 9 of 12 || calc:3+3+1+2=9
 4 to 6, conservative. 7 to 9, moderate. 10 to 12, aggressive. || 4-6 Conservative, 7-9 Moderate, 10-12 Aggressive || list
 மீனா moderate. ஆனா முதல் வேலை emergency fund. அது வந்தா, score 11 ஆகிடும். || Meena: Moderate. First, Emergency Fund || tick
@@ -145,7 +145,7 @@ Fund நல்லதா-னு தேடுறதை விட, நாம நல
 அந்த ஒரு நாள்ல, எதுக்கு வாங்குறேன்-னு ஒரு நண்பருக்கு 2 lines-ல சொல்ல முடியுதானு பாருங்க. || Explain it in 2 Lines || list:2
 சொல்ல முடியலனா, அது முடிவு இல்ல. உணர்ச்சி. || Can't Explain? It's Emotion || warn
 [Real market | distributor talking to an old couple]
-Real life-ல இது ஏன் முக்கியம்? நீங்க distributor ஆனா, ஒரு 65 வயசு தாத்தாவுக்கு, small cap fund கொடுத்து, 30% விழுந்தா? || 65 Years Old in Small Cap, Falls 30%? || warn
+Real life-ல இது ஏன் முக்கியம்? நீங்க distributor ஆனா, ஒரு 65 years old தாத்தாவுக்கு, small cap fund கொடுத்து, 30% decrease ஆனா? || 65 Years Old in Small Cap, Falls 30%? || warn
 2 lakh, 1.4 lakh ஆகிடும். அது அவரோட மருந்து பணம். || ₹2 Lakh × 70% = ₹1.4 Lakh || calc:2*0.7=1.4
 Fund தப்பு இல்ல. ஆளுக்கு பொருத்தம் இல்ல. இதுக்கு பேரு mis-selling. || Wrong Fit = Mis-selling || big
 [3 Questions | question paper and pencil]
@@ -159,7 +159,7 @@ Question 2. நஷ்ட share-ஐ விக்காம வச்சுக்�
 (gap)
 Loss aversion. || Loss Aversion || tick
 (gap)
-Question 3. நல்ல salary, loan இல்ல, ஆனா 5% விழுந்தா தூக்கம் வராது. எது கம்மி? A, Capacity. B, Tolerance. || Low? A Capacity, B Tolerance || quiz:B
+Question 3. நல்ல salary, loan இல்ல, ஆனா 5% decrease ஆனா தூக்கம் வராது. எது கம்மி? A, Capacity. B, Tolerance. || Low? A Capacity, B Tolerance || quiz:B
 (gap)
 Answer B. பணப்பை பெருசு, மனசு பயப்படுது. || Answer: B, Tolerance || tick
 (gap)

@@ -39,7 +39,7 @@ Chemical reaction நடக்கும்போது, electron உருவா
 ஒரு முழு charge-னா என்ன? 50%-ல இருந்து 100% வரைக்கும், 2 times பண்ணா, அது 1 cycle தான். || 50% + 50% = 1 Cycle || calc:50+50=100
 அதனால அடிக்கடி கொஞ்சம் கொஞ்சம் charge போடுறது தப்பே இல்ல! || Small Top Ups are Fine! || tick
 [Phone care | phone on a pillow at night with heat glow]
-Phone battery-யோட 3 எதிரிகள். || 3 Enemies of a Phone Battery || big
+Phone battery-யோட 3 enemies. || 3 Enemies of a Phone Battery || big
 (gap)
 First, சூடு. இது தான் பெரிய எதிரி. Charge போட்டுட்டு game விளையாடுறது, தலையணைக்கு அடியில வைக்கிறது, வெயில்ல car-ல விடுறது. || Heat: the Biggest Enemy || list:1
 (gap)
@@ -102,7 +102,7 @@ Difference பெருசு. ஆனா சில years-க்கு அப்�
 Tap தண்ணி ஊத்தாதீங்க. Distilled water மட்டும் தான். || Only Distilled Water || warn
 [Remote | TV remote with two mixed batteries]
 Remote-க்கு ஒரு tip. ஒரு புது battery, ஒரு பழைய battery சேர்த்து போடாதீங்க. || Never Mix Old and New || warn
-வேகமா ஓடுறவரையும், மெதுவா ஓடுறவரையும் காலை கட்டி விட்ட மாதிரி. ரெண்டு பேரும் விழுவாங்க. || Like a Three Legged Race || compare
+வேகமா ஓடுறவரையும், மெதுவா ஓடுறவரையும் காலை கட்டி விட்ட மாதிரி. 2 people-ம் விழுவாங்க. || Like a Three Legged Race || compare
 பழையதுல இருந்து திரவம் கசிஞ்சு, remote-ஏ போயிடலாம். || Old One can Leak || warn
 ரொம்ப நாள் use பண்ணாத பொருள்ல இருந்து, battery-யை எடுத்து வைங்க. || Not in Use? Take it Out || tick
 [Summary | two tanks, pump working, bulb glowing]

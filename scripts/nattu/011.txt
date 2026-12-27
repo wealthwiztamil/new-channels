@@ -7,7 +7,7 @@
 நீங்க பார்க்கிறது ஒரு number மட்டும் தான். Tank உள்ள என்ன போச்சுனு தெரியாது. || You See Only a Number || 
 அந்த number எங்க இருந்து வருது? யாராவது அதை மாத்த முடியுமா? || Where does the Number Come From? || big
 இன்னைக்கு அந்த machine-ஐ திறந்து பார்க்கலாம். || Let's Open the Machine || 
-கடைசியில, சந்தேகம் வந்தா அங்கயே check பண்ண 5 உரிமைகளும் சொல்றேன். || Your 5 Rights || tick
+கடைசியில, சந்தேகம் வந்தா அங்கயே check பண்ண 5 rights-ம் சொல்றேன். || Your 5 Rights || tick
 Welcome to Nattu Boltu! || Nattu Boltu || big
 [Underground | cutaway of a petrol station with tanks below]
 Bunk-ல petrol எங்க இருக்கு? உங்க காலுக்கு அடியில! || The Petrol is Under Your Feet! || big
@@ -42,7 +42,7 @@ Example, 1 litre-க்கு 100 துடிப்பு-னு வச்ச�
 அந்த seal-ஐ உடைச்சா குற்றம். || Breaking the Seal is an Offence || warn
 பெரும்பாலான bunk-கள் நேர்மையா தான் நடக்குது. ஆனா check பண்ண தெரிஞ்சிருக்கிறது உங்க பலம். || Most are Honest. But Know How to Check || big
 [Rights | customer pointing at a steel five litre can]
-இப்போ உங்க 5 உரிமைகள். Screenshot எடுங்க! || Your 5 Rights || big
+இப்போ உங்க 5 rights. Screenshot எடுங்க! || Your 5 Rights || big
 (gap)
 Number 1, zero. போடுறதுக்கு முன்னாடி, 0.00 இருக்கானு பாருங்க. || Check for 0.00 || list:1
 (gap)
@@ -116,7 +116,7 @@ Plastic bottle-ல petrol வாங்காதீங்க. உரசல்ல 
 Tank-ஐ விளிம்பு வரைக்கும் நிரப்பாதீங்க. வெயில்ல petrol விரியும், வழியும். || Don't Fill to the Brim || warn
 [Summary | receipt in hand, bike leaving the pump]
 Summary. Meter, tumbler எண்ணுற மாதிரி எண்ணுது. || The Meter Counts Tumblers || 
-Zero, 5 litre, filter paper, density, bill. 5 உரிமைகள். || Zero, 5 L, Paper, Density, Bill || list
+Zero, 5 litre, filter paper, density, bill. 5 rights. || Zero, 5 L, Paper, Density, Bill || list
 இதை bike வச்சிருக்கிற ஒரு friend-க்கு அனுப்புங்க. || Share with a Bike Rider || big
 உங்க bike mileage எவ்வளவு? Comment பண்ணுங்க. || Your Mileage? || big
 அடுத்த video-ல, ஒரு அரிசி மணி எப்படி 100 அரிசி ஆகுது? || Next: One Grain of Rice || 

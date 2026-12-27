@@ -26,7 +26,7 @@ Carrom board-ல striker அடிச்சா coin நகருமே, அத�
 Solar panel, சூடுல work ஆகுதா, ஒளியிலயா? || Heat or Light? || quiz:Light
 (gap)
 ஒளி மட்டும் தான்! சூடு அதோட எதிரி! || Only LIGHT! Heat is its Enemy! || big
-Panel சூடாக சூடாக, current குறையும். ஒவ்வொரு 10 degree-க்கும், சுமார் 3 to 4% குறையும். || Every 10°C Hotter: about 3 to 4% Less || warn
+Panel சூடாக சூடாக, current குறையும். ஒவ்வொரு 10 degree-க்கும், சுமார் 3 to 4% decrease ஆகும். || Every 10°C Hotter: about 3 to 4% Less || warn
 அதனால, நல்ல வெயிலும், ஜில்லுனு காத்தும் இருக்கிற நாள் தான் சிறந்தது. || Best: Bright Sun + Cool Wind || tick
 Panel-க்கு கீழ காத்து போக இடம் விடணும். ஒட்டி வைக்க கூடாது. || Leave an Air Gap Below || tick
 [Cloud | cloudy sky over panels, meter at a lower mark]
