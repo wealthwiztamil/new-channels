@@ -61,4 +61,4 @@ jobs:
           ALERT_BOT_TOKEN: ${{ secrets.ALERT_BOT_TOKEN }}
           TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
           WHAT: ${{ inputs.what }}
-        run: python3 -c "import sys,os;sys.path.insert(0,'tools');import post;post.tell('🛑 Video வரல: '+os.environ['WHAT']+'. Editing நின்னுடுச்சு. Claude கிட்ட இதை அனுப்புங்க.')"
+        run: python3 tools/post.py stopped $WHAT

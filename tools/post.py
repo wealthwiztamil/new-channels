@@ -40,6 +40,8 @@ if __name__=='__main__':
             for n in sorted(W[c].get('ready',[])):
                 if str(n) not in W[c]['posted'] and K.verdict(c,n)=='ok' and not K.paused(c) and not K.skipped(c,n):print(c,n);sys.exit()
         sys.exit()
+    if a=='stopped':
+        tell(f"🛑 <b>{K.BY[sys.argv[2]]['name']}</b>: Video {sys.argv[3]} உருவாகல.\nகாரணம்: Voice கிடைக்கல, இல்ல editing நின்னுடுச்சு.\nசெய்ய வேண்டியது: Claude கிட்ட இந்த message-ஐ அனுப்புங்க.");sys.exit()
     c,n,d=sys.argv[2],int(sys.argv[3]),sys.argv[4];I=[(m,f"{d}/{m['key']}.mp4") for m in meta.items(c,n)];name=K.BY[c]['name']
     if a=='made':
         import sendvideo as S
