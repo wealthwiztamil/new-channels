@@ -1,12 +1,18 @@
 """health.py [send]: looks for problems and warns ahead on Telegram. Each warning is sent once; state/alerts.json remembers it.
 Channels come from plan/channels.json; CHECK_KEYS=1 also tests every key. Never prints a secret."""
-import datetime as D,glob,json,os,sys,urllib.error,urllib.parse,urllib.request
+import datetime as D,glob,json,os,re,sys,urllib.error,urllib.parse,urllib.request
 R=os.path.dirname(os.path.dirname(os.path.abspath(__file__)));IST=D.timezone(D.timedelta(hours=5,minutes=30));NOW=D.datetime.now(IST);S=os.environ.get('CHECK_KEYS')=='1';g=lambda k:os.environ.get(k,'').strip()
 C=json.load(open(R+'/plan/channels.json'));day=lambda n:(NOW+D.timedelta(days=n)).strftime('%d %b')
 def post(u,d,h={}):return json.load(urllib.request.urlopen(urllib.request.Request(u,d,h),timeout=40))
+def english(i,what,why):
+    """the same warning in English for the app: (what, why, what to do)"""
+    k=i.split('-')[0];n=(re.search(r'\d+',what) or [''])[0]
+    return {'key':('YouTube key is missing or stopped','The key is not in GitHub Secrets, or app access was removed','Make a new key in OAuth Playground and update the Secret'),'stock4':(f'Videos left for only {n} days','Voice or editing is slow, or stopped','Tell Claude: "stock is low"'),'stock7':(f'Videos left for only {n} days','Voice or editing is slow, or stopped','Tell Claude: "stock is low"'),
+     'script':(f'New scripts left for only {n} days','The written scripts are running out','Ask Claude for the next scripts'),'fail':(re.sub(r'fail ஆயிடுச்சு','failed',what),re.sub(r'[\u0b80-\u0bff]+','',why).strip() or 'See the log','Send this message to Claude'),'buffer':('Buffer key is missing or stopped','The key ended, or a newer one was made','Make a new key in Buffer and update BUFFER_API_KEY'),
+     'ig':('Instagram is not connected in Buffer','The connection was lost','Buffer > Channels > Reconnect'),'late':(re.sub(r'video வரல','video did not come',what),'Nothing finished was ready, or an earlier step stopped' if 'ரெடியான' in why else 'Voice or upload stopped on the way','Send this message to Claude')}.get(k,(f'A key ends in {n} days' if k.startswith('exp') else re.sub(r'[\u0b80-\u0bff]+','',what),'Its last day is near' if k.startswith('exp') else '','Replace the key before that day' if k.startswith('exp') else 'Send this to Claude'))
 def problems():
     """[{id, ch, bad (True: stopped now), what, why, do, when}]"""
-    o=[];add=lambda i,ch,bad,what,why,do,when='':o.append(dict(id=i,ch=ch,bad=bad,what=what,why=why,do=do,when=when));W=json.load(open(R+'/state/work.json'))
+    o=[];add=lambda i,ch,bad,what,why,do,when='':o.append(dict(id=i,ch=ch,bad=bad,what=what,why=why,do=do,when=when,en=english(i,what,why)));W=json.load(open(R+'/state/work.json'))
     for c in C:
         w=W.get(c['id'],{});n=c['name'];k=g(c['key'])
         if S:
@@ -59,7 +65,7 @@ def late():
             elif w.get('failed'):e=w['failed'][-1];why=f"Video {e.get('n')}: {e.get('stage')} fail. {e.get('why','')}"
             elif not w.get('ready'):why='Post பண்ண ரெடியான video இல்ல. '+('Voice இன்னும் ஆகிட்டு இருக்கு' if w.get('voice_running') else 'Editing முடியல' if w.get('rendering') or w.get('voice_done') else 'புது voice ஆரம்பிக்கல')
             else:why='Video ரெடியா இருக்கு, ஆனா YouTube-ல public ஆகல'
-            o.append(dict(id=f"late-{c['id']}-{t:%m%d-%H%M}",ch=c['name'],bad=True,what=f"{t:%d %b, %I:%M %p} video வரல",why=why,do='Claude கிட்ட இந்த message-ஐ அனுப்புங்க',when=''))
+            o.append(dict(id=f"late-{c['id']}-{t:%m%d-%H%M}",ch=c['name'],bad=True,what=f"{t:%d %b, %I:%M %p} video வரல",why=why,do='Claude கிட்ட இந்த message-ஐ அனுப்புங்க',when=''));o[-1]['en']=english(o[-1]['id'],o[-1]['what'],why)
     return o
 def telegram(m):
     t,c=g('ALERT_BOT_TOKEN'),g('TELEGRAM_CHAT_ID')

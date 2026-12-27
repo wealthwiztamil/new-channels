@@ -46,8 +46,9 @@ def build():
         cnt={x:sum(v['s']==x for v in L) for x in('posted','ready','rendering','voice_done','voice_running','script','idea')};cnt['today']=sum(p['at'].startswith(NOW.date().isoformat()) for p in P.values())
         cnt['failed']=len(w.get('failed',[]));sp=f'{R}/plan/shorts-{k}.txt';S2=open(sp).read().strip().split('\n') if os.path.exists(sp) else []
         for v in L:v['sh']=([v['t'].split(' | ')[0]] if c['short'][0] else [])+S2[v['n']-1:v['n']]
-        out.append(dict(reels=(IG or {}).get(c['ig'].lstrip('@').lower()) if c['ig'].startswith('@') else None,id=k,name=c['name'],color=c['color'],yt=c['yt'],ig=c['ig'] if c['ig'].startswith('@') else '',per=c['per_day'],times=[c['long'][0],c['short'][0]],stage=cnt,num=numbers(c)));det[k]=L
+        out.append(dict(reels=(IG or {}).get(c['ig'].lstrip('@').lower()) if c['ig'].startswith('@') else None,id=k,name=c.get('en') or c['name'],color=c['color'],yt=c['yt'],ig=c['ig'] if c['ig'].startswith('@') else '',per=c['per_day'],times=[c['long'][0],c['short'][0]],stage=cnt,num=numbers(c)));det[k]=L
     o=dict(id='old',name='Marketing Tips Tamil',handle='@marketingtipstamil',color='#444f5a',yt='',ig='@marketingtipstamil',per=3,times=['',''],stage=old());o['num']=numbers(o);out.append(o)
+    for w in json.load(open(R+'/plan/watch.json')):out.append(dict(w,ig='',per=1,times=['',''],stage=None,watch=1,num=numbers(w)))
     hp=R+'/state/history.json';H=json.load(open(hp)) if os.path.exists(hp) else {}
     now={c['id']:[c['num']['subs'],c['num']['views'],sum(v['l'] for v in c['num']['videos']),sum(v['c'] or 0 for v in c['num']['videos'])] for c in out if c['num']}
     if now:H[NOW.date().isoformat()]=now;H=dict(sorted(H.items())[-400:]);json.dump(H,open(hp,'w'),separators=(',',':'))
