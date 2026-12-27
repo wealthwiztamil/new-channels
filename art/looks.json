@@ -1,0 +1,35 @@
+{
+ "fintech": {
+  "name": "Tamil Fintech",
+  "x": 96,
+  "width": 800,
+  "accent": "#0f9d74",
+  "hot": "#ffd24a",
+  "panel": "#0d2436",
+  "dim": "#4c6375",
+  "good": "#1fa463",
+  "bad": "#d6452b",
+  "tint": "#06141f",
+  "default": "screen",
+  "say": {
+   "Futures|March": "screen"
+  },
+  "pics": {
+   "answer sheet with a big": "fail",
+   "licen": "licence",
+   "form with": "form",
+   "reports? and a magnif": "report",
+   "trading|broker": "screen",
+   "number blocks": "blocks",
+   "red pen": "redpen",
+   "doors": "doors",
+   "at one table": "names",
+   "envelope|commission": "coins",
+   "sticky": "sticky",
+   "question paper": "paper3",
+   "crumpled": "crumple",
+   "staircase": "stairs",
+   "summary": "summary"
+  }
+ }
+}
