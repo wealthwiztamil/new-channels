@@ -6,22 +6,8 @@ from cryptography.hazmat.primitives.kdf.pbkdf2 import PBKDF2HMAC
 from cryptography.hazmat.primitives import hashes
 R=os.path.dirname(os.path.dirname(os.path.abspath(__file__)));sys.path.insert(0,R+'/tools');import lint
 IST=D.timezone(D.timedelta(hours=5,minutes=30));NOW=D.datetime.now(IST);g=lambda k:os.environ.get(k,'').strip();O=sys.argv[1];ST=['voice_running','voice_done','rendering','ready']
-def yt(p,**q):return json.load(urllib.request.urlopen('https://www.googleapis.com/youtube/v3/'+p+'?'+urllib.parse.urlencode(dict(q,key=g('YT_API_KEY'))),timeout=40))
-def numbers(c):
-    """subscribers, views and the newest 300 public videos of one channel"""
-    if not g('YT_API_KEY'):return None
-    try:
-        a=yt('channels',part='statistics,contentDetails',**(dict(id=c['yt']) if c.get('yt') else dict(forHandle=c['handle'])))['items'][0];s=a['statistics'];v=[]
-        ids=[];pg={}
-        try:
-            for _ in range(6):   # the newest 300
-                q=yt('playlistItems',part='contentDetails',maxResults=50,playlistId=a['contentDetails']['relatedPlaylists']['uploads'],**pg);ids+=[x['contentDetails']['videoId'] for x in q['items']]
-                if not q.get('nextPageToken'):break
-                pg=dict(pageToken=q['nextPageToken'])
-        except urllib.error.HTTPError:pass   # a channel without a public video has no list
-        for z in range(0,len(ids),50):v+=[dict(id=x['id'],t=x['snippet']['title'],at=x['snippet']['publishedAt'][:10],v=int(x['statistics'].get('viewCount',0)),l=int(x['statistics'].get('likeCount',0)),c=int(x['statistics'].get('commentCount',0))) for x in yt('videos',part='snippet,statistics',id=','.join(ids[z:z+50]))['items']]
-        return dict(subs=int(s.get('subscriberCount',0)),views=int(s.get('viewCount',0)),n=int(s.get('videoCount',0)),videos=v)
-    except Exception as e:print(c['name'],'numbers not read:',type(e).__name__);return None
+import pub
+numbers=pub.numbers
 def insta():
     """{instagram name: [reels]} with likes, comments, views as Buffer reports them; None without the key"""
     b=g('BUFFER_API_KEY')
@@ -63,7 +49,7 @@ def build():
         out.append(dict(reels=(IG or {}).get(c['ig'].lstrip('@').lower()) if c['ig'].startswith('@') else None,id=k,name=c['name'],color=c['color'],yt=c['yt'],ig=c['ig'] if c['ig'].startswith('@') else '',per=c['per_day'],times=[c['long'][0],c['short'][0]],stage=cnt,num=numbers(c)));det[k]=L
     o=dict(id='old',name='Marketing Tips Tamil',handle='@marketingtipstamil',color='#444f5a',yt='',ig='@marketingtipstamil',per=3,times=['',''],stage=old());o['num']=numbers(o);out.append(o)
     hp=R+'/state/history.json';H=json.load(open(hp)) if os.path.exists(hp) else {}
-    now={c['id']:[c['num']['subs'],c['num']['views']] for c in out if c['num']}
+    now={c['id']:[c['num']['subs'],c['num']['views'],sum(v['l'] for v in c['num']['videos']),sum(v['c'] or 0 for v in c['num']['videos'])] for c in out if c['num']}
     if now:H[NOW.date().isoformat()]=now;H=dict(sorted(H.items())[-400:]);json.dump(H,open(hp,'w'),separators=(',',':'))
     pp=R+'/dash/problems.json';return dict(at=NOW.isoformat(timespec='minutes'),ch=out,hist=H,problems=json.load(open(pp)) if os.path.exists(pp) else []),det
 if __name__=='__main__':

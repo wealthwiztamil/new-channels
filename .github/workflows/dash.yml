@@ -23,6 +23,7 @@ jobs:
       - name: Problems
         run: python3 tools/health.py send
         env:
+          YT_API_KEY: ${{ secrets.YT_API_KEY }}
           CHECK_KEYS: "1"   # a new channel: add its key below
           YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
           YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
@@ -44,6 +45,9 @@ jobs:
         env:
           DASH_PASSWORD: ${{ secrets.DASH_PASSWORD }}
           YT_API_KEY: ${{ secrets.YT_API_KEY }}
+          YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+          YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+          YT_REFRESH_MONEY: ${{ secrets.YT_REFRESH_MONEY }}
           BUFFER_API_KEY: ${{ secrets.BUFFER_API_KEY }}
           OLD_REPO_READ_TOKEN: ${{ secrets.OLD_REPO_READ_TOKEN }}
       - name: Remember numbers and alerts

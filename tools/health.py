@@ -42,6 +42,25 @@ def problems():
             n=(D.date.fromisoformat(v)-NOW.date()).days
             if n<=7:add(f'exp{"3" if n<=3 else "7"}-{k}-{v}',k,n<0,f'{k} இன்னும் {max(n,0)} நாள்ல முடியுது','Key-ஓட கடைசி தேதி '+v,'அதுக்குள்ள key-ஐ மாத்தணும்',v)
     return o
+def late():
+    """a video that should be public by now but is not: which one, and why"""
+    import control as K,pub
+    o=[];W=json.load(open(R+'/state/work.json'))
+    A=[(c,K.times(c['id'])[0:1],W.get(c['id'],{})) for c in C if W.get(c['id'],{}).get('posted') and not K.paused(c['id'])]+[(dict(id='old',name='Marketing Tips Tamil',handle='@marketingtipstamil'),('07:11','15:11','23:11'),None)]
+    for c,T,w in A:
+        due=[t for d in(0,1) for x in T for t in [D.datetime.combine(NOW.date()-D.timedelta(days=d),D.time(*map(int,x.split(':'))),IST)] if D.timedelta(minutes=45)<=NOW-t<=D.timedelta(hours=5)]
+        if not due:continue
+        n=pub.numbers(c)
+        if not n:continue   # YouTube did not answer: no alarm without looking
+        P=[D.datetime.fromisoformat(v['time'].replace('Z','+00:00')) for v in n['videos'] if v.get('time')]
+        for t in due:
+            if any(abs(p-t)<=D.timedelta(minutes=44) or t<=p<=NOW for p in P):continue
+            if w is None:why='பழைய channel வேலை நடந்த இடத்துல தடங்கல். Voice (Kaggle) அல்லது upload நின்னிருக்கலாம்'
+            elif w.get('failed'):e=w['failed'][-1];why=f"Video {e.get('n')}: {e.get('stage')} fail. {e.get('why','')}"
+            elif not w.get('ready'):why='Post பண்ண ரெடியான video இல்ல. '+('Voice இன்னும் ஆகிட்டு இருக்கு' if w.get('voice_running') else 'Editing முடியல' if w.get('rendering') or w.get('voice_done') else 'புது voice ஆரம்பிக்கல')
+            else:why='Video ரெடியா இருக்கு, ஆனா YouTube-ல public ஆகல'
+            o.append(dict(id=f"late-{c['id']}-{t:%m%d-%H%M}",ch=c['name'],bad=True,what=f"{t:%d %b, %I:%M %p} video வரல",why=why,do='Claude கிட்ட இந்த message-ஐ அனுப்புங்க',when=''))
+    return o
 def telegram(m):
     t,c=g('ALERT_BOT_TOKEN'),g('TELEGRAM_CHAT_ID')
     if not(t and c):print('Telegram secrets are not there yet');return False
@@ -49,7 +68,7 @@ def telegram(m):
     except urllib.error.HTTPError as e:print('Telegram refused: HTTP',e.code);return False
 def text(p):return f"{'🛑' if p['bad'] else '⚠️'} <b>{p['ch']}</b>: {p['what']}\nகாரணம்: {p['why']}\nசெய்ய வேண்டியது: {p['do']}"+(f"\nஎப்போ: {p['when']}" if p['when'] else '')
 if __name__=='__main__':
-    P=problems();f=R+'/state/alerts.json';old=json.load(open(f)) if os.path.exists(f) else {};new={}
+    P=problems()+late();f=R+'/state/alerts.json';old=json.load(open(f)) if os.path.exists(f) else {};new={}
     json.dump(P,open(R+'/dash/problems.json','w'),ensure_ascii=False)
     for p in P:
         i=p['id'];print(('STOPPED ' if p['bad'] else 'WARNING ')+i);o=old.get(i) or {};new[i]=dict(told=o.get('told',''),text=text(p))

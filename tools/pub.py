@@ -34,20 +34,21 @@ def api(c):
             n=x['statistics'];v.append(dict(id=x['id'],t=x['snippet']['title'],at=x['snippet']['publishedAt'][:10],time=x['snippet']['publishedAt'],v=int(n.get('viewCount',0)),l=int(n.get('likeCount',0)),c=int(n.get('commentCount',0))))
     return dict(subs=int(s.get('subscriberCount',0)),views=int(s.get('viewCount',0)),n=int(s.get('videoCount',0)),videos=v,how='api')
 def num(s):
+    s=s.replace(' thousand','K').replace(' million','M')
     m=re.match(r'([\d.,]+)\s*([KMB]?)',s.strip());return int(float(m[1].replace(',',''))*dict(K=1e3,M=1e6,B=1e9).get(m[2],1)) if m else 0
 def get(u):return urllib.request.urlopen(urllib.request.Request(u,headers=UA),timeout=40).read().decode('utf8','replace')
 def page(c):
-    p=get('https://www.youtube.com/'+(f"channel/{c['yt']}" if c.get('yt') else c['handle'])+'?hl=en&gl=US')
+    p=get('https://www.youtube.com/'+(f"channel/{c['yt']}" if c.get('yt') else c['handle'])+'/about?hl=en&gl=US')
     i=c.get('yt') or (re.search(r'"(?:externalId|browseId)":"(UC[\w-]{22})"',p) or [0,''])[1]
-    s=re.search(r'([\d.,]+[KMB]?) subscribers?\b',p);n=re.search(r'([\d.,]+[KMB]?) videos?\b',p)
+    s=re.search(r'"subscriberCountText":"([\d.,]+[KMB]?)',p) or re.search(r'"accessibilityLabel":"([\d.,]+ ?(?:thousand|million)?) subscribers?',p);n=re.search(r'"videoCountText":"([\d.,]+[KMB]?)',p) or re.search(r'subscribers?, ([\d.,]+) videos?"',p);w=re.search(r'"viewCountText":"([\d.,]+)',p)
     if not i:raise ValueError('no channel id')
     v=[]
     try:
         for x in re.findall(r'<entry>.*?</entry>',get('https://www.youtube.com/feeds/videos.xml?channel_id='+i),re.S):
             f=lambda r,d='':(re.search(r,x,re.S) or [0,d])[1]
-            v.append(dict(id=f(r'<yt:videoId>(.*?)<'),t=html.unescape(f(r'<title>(.*?)<')),at=f(r'<published>(.*?)<')[:10],time=f(r'<published>(.*?)<'),v=int(f(r'views="(\d+)"','0')),l=int(f(r'starRating count="(\d+)"','0')),c=0))
+            v.append(dict(id=f(r'<yt:videoId>(.*?)<'),t=html.unescape(f(r'<title>(.*?)<')),at=f(r'<published>(.*?)<')[:10],time=f(r'<published>(.*?)<'),v=int(f(r'views="(\d+)"','0')),l=int(f(r'starRating count="(\d+)"','0')),c=None))
     except urllib.error.HTTPError as e:print(c['name'],'feed: HTTP',e.code)
-    return dict(subs=num(s[1]) if s else 0,views=sum(q['v'] for q in v),n=num(n[1]) if n else len(v),videos=v,how='page',id=i)
+    return dict(subs=num(s[1]) if s else 0,views=num(w[1]) if w else sum(q['v'] for q in v),n=num(n[1]) if n else len(v),videos=v,how='page',id=i)
 def numbers(c):
     for f in ([api] if g('YT_API_KEY') or token() else [])+[page]:
         try:return f(c)
