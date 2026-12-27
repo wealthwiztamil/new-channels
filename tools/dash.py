@@ -14,8 +14,36 @@ def old():
     try:
         def get(p):return json.load(urllib.request.urlopen(urllib.request.Request('https://api.github.com/repos/wealthwiztamil/tamil-shorts/'+p,headers={'Authorization':'Bearer '+t,'Accept':'application/vnd.github+json','User-Agent':'dash'}),timeout=60))
         T=get('git/trees/main?recursive=1')['tree'];n=sum(x['path'].startswith('data/year/scripts/') and x['path'].endswith('.json') for x in T);s=json.loads(base64.b64decode(get('git/blobs/'+next(x['sha'] for x in T if x['path']=='data/year/state.json'))['content']));P=s.get('posted',{}).values();v=(s.get('voice') or {}).get('episodes',[]);rd=s.get('ready',[]);td=sum(str(p.get('slot','')).startswith(NOW.date().isoformat()) for p in P)
-        return dict(posted=len(P),ready=len(rd),rendering=0,voice_done=0,voice_running=len(v),script=n-len(P)-len(rd)-len(v),today=td)
+        global OLDP;OLDP=[dict(at=str(p.get('slot',''))[:16],yt=p.get('youtube') or '',ig=p.get('instagram_link') or ('x' if p.get('buffer_post') else ''),t=p.get('title','')) for p in list(P)[-40:]];return dict(posted=len(P),ready=len(rd),rendering=0,voice_done=0,voice_running=len(v),script=n-len(P)-len(rd)-len(v),today=td)
     except Exception as e:print('older channel not read:',type(e).__name__);return None
+OLDP=[]
+def plan(c,w,T):
+    """what is due from yesterday to in 7 days: [day, time, kind, number, title, youtube id, reel, why nothing]. The app itself compares it with the clock."""
+    import control as K
+    o=[];d0=NOW.date()-D.timedelta(days=1)
+    if c['id']=='old':
+        by={p['at']:p for p in OLDP}
+        for i in range(9):
+            d=(d0+D.timedelta(days=i)).isoformat()
+            for t in(('07:11','15:11','23:11') if d<'2027-01-12' else ('11:11','23:11')):
+                p=by.get(f'{d}T{t}',{});o+=[[d,t,'Short','',p.get('t',''),p.get('yt',''),'',''],[d,t,'Reel','',p.get('t',''),'',p.get('ig',''),'']]
+        return o
+    l,sh=K.times(c['id']);P={}
+    for n,p in w.get('posted',{}).items():
+        if not isinstance(p,dict):continue
+        P[p.get('at','')[:16],'Full video']=(n,p.get('yt',''),'')
+        for x in p.get('shorts',[]):P[x['at'][:16],'Short']=(n,x.get('yt',''),x.get('reel') or '')
+    why='Waiting for your OK' if [n for n in w.get('ready',[]) if K.verdict(c['id'],n)!='ok'] else 'Editing' if w.get('rendering') else 'Voice recording' if w.get('voice_running') else 'No video made yet'
+    if K.paused(c['id']):why='Paused by you'
+    known=set()
+    for i in range(9):
+        d=(d0+D.timedelta(days=i)).isoformat()
+        for t,k in [(l,'Full video')]+[(x,'Short') for x in sh]:
+            n,yt,r=P.get((f'{d}T{t}',k),('','',''));known.add((f'{d}T{t}',k));o.append([d,t,k,n,T.get(int(n),'') if n else '',yt,'','' if n else why])
+            if k=='Short' and c.get('ig','').startswith('@'):o.append([d,t,'Reel',n,T.get(int(n),'') if n else '','',str(r) if r else '','' if r else why if not n else 'Reel not sent'])
+    for (at,k),(n,yt,r) in P.items():   # posted at a time that has been changed since
+        if (at,k) not in known and at[:10]>=d0.isoformat():o.append([at[:10],at[11:16],k,n,T.get(int(n),''),yt,'',''])
+    return o
 def build():
     IG=reels.everything();W=json.load(open(R+'/state/work.json'));C=json.load(open(R+'/plan/channels.json'));out=[];det={}
     for c in C:
@@ -27,8 +55,8 @@ def build():
         cnt={x:sum(v['s']==x for v in L) for x in('posted','ready','rendering','voice_done','voice_running','script','idea')};cnt['today']=sum(p['at'].startswith(NOW.date().isoformat()) for p in P.values())
         cnt['failed']=len(w.get('failed',[]));sp=f'{R}/plan/shorts-{k}.txt';S2=open(sp).read().strip().split('\n') if os.path.exists(sp) else []
         for v in L:v['sh']=([v['t'].split(' | ')[0]] if c['short'][0] else [])+S2[v['n']-1:v['n']]
-        out.append(dict(logo=os.path.exists(f'{R}/dash/logos/{k}.jpg'),reels=IG.get(c['ig'].lstrip('@').lower()) if c['ig'].startswith('@') else None,id=k,name=c.get('en') or c['name'],color=c['color'],yt=c['yt'],ig=c['ig'] if c['ig'].startswith('@') else '',per=c['per_day'],times=[c['long'][0],c['short'][0]],stage=cnt,num=numbers(c)));det[k]=L
-    o=dict(id='old',name='Marketing Tips Tamil',handle='@marketingtipstamil',color='#444f5a',yt='',ig='@marketingtipstamil',per=3,times=['',''],stage=old(),reels=IG.get('marketingtipstamil'));o['num']=numbers(o);out.append(o)
+        out.append(dict(plan=plan(c,w,{v['n']:v['t'] for v in L}),logo=os.path.exists(f'{R}/dash/logos/{k}.jpg'),reels=IG.get(c['ig'].lstrip('@').lower()) if c['ig'].startswith('@') else None,id=k,name=c.get('en') or c['name'],color=c['color'],yt=c['yt'],ig=c['ig'] if c['ig'].startswith('@') else '',per=c['per_day'],times=[c['long'][0],c['short'][0]],stage=cnt,num=numbers(c)));det[k]=L
+    o=dict(id='old',name='Marketing Tips Tamil',handle='@marketingtipstamil',color='#444f5a',yt='',ig='@marketingtipstamil',per=3,times=['',''],stage=old(),reels=IG.get('marketingtipstamil'));o['plan']=plan(o,{},{});o['num']=numbers(o);out.append(o)
     for w in json.load(open(R+'/plan/watch.json')):out.append(dict(w,ig='',per=1,times=['',''],stage=None,watch=1,num=numbers(w)))
     hp=R+'/state/history.json';H=json.load(open(hp)) if os.path.exists(hp) else {}
     now={c['id']:[c['num']['subs'],c['num']['views'],sum(v['l'] for v in c['num']['videos']),sum(v['c'] or 0 for v in c['num']['videos'])] for c in out if c['num']}
