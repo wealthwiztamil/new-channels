@@ -9,7 +9,7 @@ on:
       check: {description: "yes = not to Telegram: an encrypted copy for the one who checks it (key tools/check.pem)", default: ""}
       send: {description: "yes = draw nothing, send the kept video to Telegram with the OK button", default: ""}
       silent: {description: "yes = try without the voice, nothing is kept or sent", default: ""}
-permissions: {contents: write}
+permissions: {contents: write, actions: write}
 concurrency: {group: "make-${{ inputs.what }}", cancel-in-progress: true}
 jobs:
   make:
@@ -74,6 +74,10 @@ jobs:
           git config user.name "github-actions[bot]"; git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add state/work.json; git commit -q -m "Video ready: $WHAT" || exit 0
           for i in 1 2 3; do git pull -q --rebase && git push -q && exit 0; sleep 5; done; exit 1
+      - name: Listen for his OK at once
+        if: success() && inputs.silent != 'yes' && inputs.check != 'yes'
+        env: {GH_TOKEN: "${{ github.token }}"}
+        run: gh workflow run bot.yml --ref main -R "$GITHUB_REPOSITORY" -f minutes=2400 || true
       - name: Say why it did not come
         if: failure() && inputs.silent != 'yes' && inputs.check != 'yes'
         env:

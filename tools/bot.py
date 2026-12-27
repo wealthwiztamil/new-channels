@@ -121,7 +121,7 @@ def words(t,s):
         if not all(L) or (p[2]=='long' and len(L)>1) or len(L)>3:s['ask']=a;return 'நேரம் புரியல. இப்படி அனுப்புங்க: <b>5:30 PM</b>',None
         d['times'].setdefault(p[1],{})[p[2]]=L[0] if p[2]=='long' else sorted(L);K.save(d);return f"🕐 <b>{nm(p[1])}</b> {'Full video' if p[2]=='long' else 'Short'}: {', '.join(L)}. அடுத்த post-ல இருந்து இந்த நேரம்.",None
 def run():
-    s=json.load(open(SF)) if os.path.exists(SF) else {};end=time.time()+int(g('WAIT') or 5);n=0;stop=time.time()+20*60
+    s=json.load(open(SF)) if os.path.exists(SF) else {};end=time.time()+int(g('WAIT') or 5);n=0;stop=time.time()+50*60
     while time.time()<min(end,stop):
         U=tg('getUpdates',offset=s.get('offset',0),timeout=min(25,max(1,int(end-time.time()))),allowed_updates=['message','callback_query'])
         for u in U:
@@ -136,7 +136,8 @@ def run():
                 else:r=words(m['text'],s) if m.get('text') else voice(m,s) if m.get('voice') or m.get('audio') else ('எழுத்து இல்ல voice அனுப்புங்க, photo புரியாது.',None)
                 say(*(r or ('என்ன பண்ணணும்?',MENU)))
             except Exception as x:print('order failed:',type(x).__name__);say('⚠️ அது இப்ப முடியல. கொஞ்ச நேரம் கழிச்சு திரும்ப அனுப்புங்க.')
-            json.dump(s,open(SF,'w'));end=time.time()+STAY
+            json.dump(s,open(SF,'w'));end=max(end,time.time()+STAY)
+            if q and str(q.get('data','')).startswith(('ok:','redo:')):stop=min(stop,time.time()+(20 if q['data'].startswith('ok:') else STAY))   # an OK ends the listening, so that it is carried out at once
     print(n,'orders')
 if __name__=='__main__':
     if not(T and ME):print('ALERT_BOT_TOKEN or TELEGRAM_CHAT_ID is not in Secrets yet');sys.exit(0)

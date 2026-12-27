@@ -7,15 +7,17 @@ on:
       listen:
         description: "yes = only test the hearing with computer voices"
         default: ""
+      minutes: {description: "seconds to listen (a new video: 2400)", default: ""}
 permissions:
   contents: write
+  actions: write
 concurrency:
   group: telegram-orders
   cancel-in-progress: false
 jobs:
   orders:
     runs-on: ubuntu-latest
-    timeout-minutes: 30
+    timeout-minutes: 60
     env:
       ALERT_BOT_TOKEN: ${{ secrets.ALERT_BOT_TOKEN }}
       TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
@@ -41,12 +43,16 @@ jobs:
       - if: inputs.listen != 'yes'
         run: python3 tools/bot.py
         env:
-          WAIT: ${{ github.event_name == 'workflow_dispatch' && '900' || '45' }}   # started by hand: listen 15 minutes
+          WAIT: ${{ inputs.minutes && format('{0}', inputs.minutes) || (github.event_name == 'workflow_dispatch' && '900' || '600') }}   # seconds without a message. GitHub starts the clock only every 30 to 40 minutes, so each run listens 10
       - name: Keep the orders
         if: always()
         run: |
           git config user.name "github-actions[bot]"; git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           for f in state/control.json state/notes.json state/bot.json; do [ -f $f ] && git add $f; done
           git diff --cached --quiet && exit 0
+          new=$(git diff --cached --name-only | grep -c control.json || true)
           git commit -q -m "Orders from Telegram"
-          for i in 1 2 3; do git pull -q --rebase && git push -q && exit 0; sleep 4; done; exit 1
+          for i in 1 2 3; do git pull -q --rebase && git push -q && break; sleep 4; [ $i = 3 ] && exit 1; done
+          # an OK is carried out at once, not at the next half hour
+          [ "$new" = 0 ] || gh workflow run post.yml --ref main -R "$GITHUB_REPOSITORY"
+        env: {GH_TOKEN: "${{ github.token }}"}

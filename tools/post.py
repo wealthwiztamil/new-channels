@@ -50,7 +50,7 @@ if __name__=='__main__':
             if os.path.exists(f):S.send(tok,S.small(f),f"{name} | {'Full video' if m['kind']=='long' else 'Short + Reel'} {n}\n{m['title']}");k+=1
         for q in('voice_running','voice_done','rendering'):W[c][q]=[x for x in W[c].get(q,[]) if x!=n]
         W[c]['ready']=sorted(set(W[c].get('ready',[]))|{n});W[c]['failed']=[x for x in W[c].get('failed',[]) if x.get('n')!=n];save()
-        tell(f"🎬 <b>{name}</b>: Video {n} ரெடி ({k} videos). பாத்துட்டு OK சொல்லுங்க.",[('✅ OK, post பண்ணு',f'ok:{c}:{n}'),('🔁 திரும்ப பண்ணு',f'redo:{c}:{n}')]);print('in stock',c,n,k)
+        tell(f"🎬 <b>{name}</b>: Video {n} ரெடி ({k} videos). பாத்துட்டு OK சொல்லுங்க.\nButton அழுத்தினா ஒரு நிமிஷத்துல பதில் வரும். ரொம்ப நேரம் கழிச்சு அழுத்தினா 40 நிமிஷம் வரைக்கும் ஆகலாம், ஒரு தடவை அழுத்தினா போதும்.",[('✅ OK, post பண்ணு',f'ok:{c}:{n}'),('🔁 திரும்ப பண்ணு',f'redo:{c}:{n}')]);print('in stock',c,n,k)
     if a=='post':
         test=sys.argv[5:]==['test'];t,q=slots(c,n);o=dict(at=t.isoformat(timespec='minutes'),shorts=[])
         try:
