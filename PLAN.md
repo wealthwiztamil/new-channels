@@ -38,3 +38,13 @@ Mystery: 26 Tunguska 1908 | 27 the Voynich manuscript | 28 the Antikythera mecha
   - "This is Jeeva" on THREE channels: Money Mastery Tamil, Galaxy Tech Corner, Wallet & Wall Street (this replaces the earlier rule of two).
   - Every video of every channel ends with follow and subscribe.
   - Shorts and Reels never ask "what should we post next?". They ask for a comment that gets the viewer something: "அடுத்த part வேணும்னா comment பண்ணுங்க", "link வேணும்னா LINK-னு comment பண்ணுங்க". Promise a link only once the automatic Instagram reply works; until then say "link bio-ல இருக்கு". Automatic reply on Instagram: next stage.
+
+## Owner's verdict, 27 Dec 15:02 and 15:19 (follow in every video)
+- Look: the older 3D style (dolls, rooms, objects on stands, calculator, charts), never the half dark, half picture template. Every video designed on its own.
+- Pictures more realistic. Laptops face the person using them, never the viewer. Rooms have big screens (TV, wall) with live candles and prices moving.
+- Words on screen in Tamil; English only for finance words. Vazhithondral pure Tamil. Wallet & Wall Street fully English, as before.
+- Speech: numbers, percent, dates, marks, increase, decrease in English with the word beside them in English. A contrast is always spoken as one ("67 கரெக்டா போட்டும், ரவி fail ஆகிட்டார்"), never two bare facts ("67. Fail").
+- Length: Money Mastery over 10 minutes; the other channels 7 to 8.
+- Money Mastery Shorts: two a day from that day's video, one theory, one calculation. Every Short and Reel leaves a question open and ends: follow, the full video is on our YouTube channel.
+- Lessons: Exam > Unit > Part. The word "Module" is not used.
+- NISM V-A has 12 units; videos 4 to 30 cover units 1 to 8. Units 9 to 12 (44 of 100 marks) come next, before Series XV: plan/titles-fintech.txt must be corrected.
