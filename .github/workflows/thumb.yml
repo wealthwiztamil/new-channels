@@ -1,0 +1,25 @@
+name: Thumbnail again
+on:
+  workflow_dispatch:
+    inputs:
+      what: {description: "channel and number, for example: wallet 1", required: true}
+permissions: {contents: read}
+jobs:
+  set:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/checkout@v5
+        with: {ref: engine, path: eng}
+      - env:
+          WHAT: ${{ inputs.what }}
+          YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+          YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+          K_fintech: ${{ secrets.YT_REFRESH_MONEY }}
+          K_gtc: ${{ secrets.YT_REFRESH_GTC }}
+          K_wallet: ${{ secrets.YT_REFRESH_WALLET }}
+          K_vazhi: ${{ secrets.YT_REFRESH_VAZHI }}
+          K_nattu: ${{ secrets.YT_REFRESH_NATTU }}
+          K_kalam: ${{ secrets.YT_REFRESH_KALAM }}
+        run: set -- $WHAT; python3 -m pip install -q --break-system-packages requests; python3 tools/thumb.py "$1" "$2" "eng/v3/logo/thumb_$1.jpg"
