@@ -1,0 +1,135 @@
+# title: ஒரே நாள்ல ஒரு Website! AI வச்சு எப்படி பண்றது? | Tamil
+# desc: Coding தெரியாம, AI உதவியோட ஒரு நாள்ல business website: என்ன ready பண்ணணும், AI-க்கு என்ன சொல்லணும், publish பண்றதுக்கு முன்னாடி என்ன check பண்ணணும். Website வேணும்னா galaxytechcorner.com
+# short: 1-5,31-38
+# src: method lesson, no outside figures; the times are a sample day plan
+[Hook | shop shutter half open, phone showing an empty search result]
+ஒரு customer உங்க கடை பேரை Google-ல search பண்றார். || Customer Searches Your Shop || big
+ஒண்ணுமே வரல. ஆனா பக்கத்து கடை வருது. || Nothing Found! || warn
+அவர் யார் கிட்ட போவார்? || Who Gets the Customer? || 
+இன்னைக்கு காலைல ஆரம்பிச்சா, சாயங்காலம் உங்க website live! || Morning Start → Evening Live || flow
+Coding தெரியணுமா? வேண்டாம். || No Coding || tick
+Welcome to Galaxy Tech Corner! || Galaxy Tech Corner || big
+இன்னைக்கு நாம 5 things பார்க்கப் போறோம். || Today: 5 Things || big
+(gap)
+Number 1, website-க்கு முன்னாடி என்ன ready பண்ணணும்? || Get Ready || list:1
+(gap)
+Number 2, எத்தனை pages வேணும்? || Pages You Need || list:2
+(gap)
+Number 3, AI-க்கு என்ன சொல்லணும்? || What to Tell the AI || list:3
+(gap)
+Number 4, publish பண்றதுக்கு முன்னாடி 5 checks. || 5 Checks || list:4
+(gap)
+Number 5, AI எங்க தப்பு பண்ணும்? || Where AI Goes Wrong || list:5
+(gap)
+[1 Ready | notebook, phone and product photos on a desk]
+Number 1. எல்லாரும் பண்ற தப்பு என்ன தெரியுமா? நேரா AI-ஐ open பண்றது. || Common Mistake: Open AI First || warn
+வீடு கட்ட போறீங்க. செங்கல் வாங்காம மேஸ்திரியை கூப்பிட்டா என்ன பண்ணுவார்? || Mason without Bricks || compare
+Website-க்கும் செங்கல் வேணும். அது 5 things. || Your Bricks: 5 Things || big
+(gap)
+First, நீங்க என்ன பண்றீங்க? ஒரே ஒரு line-ல எழுதுங்க. || One Line: What You Do || list:1
+"Coimbatore-ல wedding cake பண்றோம்." இவ்வளவு போதும். || "Wedding Cakes in Coimbatore" || tick
+(gap)
+Second, services list. கூடவே price, இல்ல starting price. || Services + Price || list:2
+(gap)
+Third, photos. உங்க phone-ல எடுத்த உண்மையான photos. || Real Photos || list:3
+Internet-ல இருந்து எடுத்த photo வேண்டாம். அது வேற ஒருத்தரோட உரிமை. Customer-ம் கண்டுபிடிச்சிடுவார். || No Copied Photos || warn
+(gap)
+Fourth, phone number, address, timing. || Phone, Address, Timing || list:4
+(gap)
+Fifth, customers சொன்ன நல்ல வார்த்தைகள். அவங்க கிட்ட கேட்டு permission வாங்கிட்டு போடுங்க. || Real Reviews, with Permission || list:5
+(gap)
+[2 Pages | five paper sheets laid out like a site map]
+Number 2. எத்தனை pages? 20 pages வேண்டாம். 4 போதும். || 4 Pages are Enough || big
+(gap)
+Home page. 5 seconds-ல நீங்க யார்னு புரியணும். || Home: Clear in 5 Seconds || list:1
+(gap)
+Services page. என்ன கிடைக்கும், எவ்வளவு. || Services: What, How Much || list:2
+(gap)
+About page. உங்க கதை. நம்பிக்கை இங்க தான் வரும். || About: Your Story || list:3
+(gap)
+Contact page. ஒரே தொடுதல்ல call, WhatsApp, map. || Contact: One Tap || list:4
+(gap)
+ஒரு ரகசியம். Call button, 4 pages-லயும் கண்ணுல படுற மாதிரி இருக்கணும். || Call Button on Every Page || tick
+[3 Prompt | laptop with an empty chat box beside a cup of tea]
+Number 3. AI-க்கு என்ன சொல்லணும்? இது தான் முக்கியம். || What to Tell the AI || big
+"எனக்கு ஒரு website பண்ணு." இப்படி சொன்னா என்ன வரும்? || "Make me a Website" || warn
+யாருக்கும் set ஆகாத ஒரு website வரும்! || Fits Nobody || warn
+Tailor கிட்ட "ஒரு சட்டை தை"-னு மட்டும் சொல்ற மாதிரி. அளவு இல்ல, colour இல்ல. || Tailor without Measurements || compare
+நல்ல prompt-ல 4 things இருக்கும். || A Good Prompt: 4 Things || big
+(gap)
+Who. நீங்க யார், என்ன business. || Who || list:1
+(gap)
+For whom. யார் பார்க்க போறாங்க. || For Whom || list:2
+(gap)
+What. எந்த pages, எந்த services. || What || list:3
+(gap)
+Look. எந்த colour, எப்படி feel ஆகணும். || Look || list:4
+(gap)
+Example கேளுங்க. "நான் Coimbatore-ல cake shop வச்சிருக்கேன். கல்யாணம் பண்ற family-க்காக 4 pages website வேணும். || "4 Pages, for Wedding Families" || 
+Phone-ல நல்லா தெரியணும். மேல பெரிய call button வேணும். Pink and white colour." || "Phone First, Big Call Button" || 
+இப்போ வர்ற result-க்கும், முதல்ல வந்ததுக்கும் வித்தியாசம் பாருங்க! || Clear Prompt = Clear Result || tick
+முதல் தடவையிலயே perfect-ஆ வராது. "Button பெருசா வேணும்", "photo மேல வரணும்"-னு ஒவ்வொண்ணா சொல்லுங்க. || Fix One Thing at a Time || flow
+[Day plan | wall clock beside a day planner]
+ஒரு நாளை எப்படி பிரிக்கிறது? || One Day Plan || big
+காலைல 2 hours, photos and details. || Morning: Details, 2 Hours || list:1
+(gap)
+அடுத்த 3 hours, AI கூட website உருவாக்குறது. || Build with AI: 3 Hours || list:2
+(gap)
+Lunch-க்கு அப்புறம் 2 hours, திருத்துறது. || Fix: 2 Hours || list:3
+(gap)
+கடைசி 1 hour, checking and publish. || Check + Publish: 1 Hour || list:4
+மொத்தம் 2 plus 3 plus 2 plus 1, 8 hours. ஒரு வேலை நாள். || Total: 8 Hours || calc:2+3+2+1=8
+[Tools | laptop with three blank cards on the desk]
+எந்த tool use பண்றது? 3 வழி இருக்கு. || 3 Ways to Build || big
+(gap)
+First, AI website builder. நீங்க type பண்ணா, அதுவே website-ஐ உருவாக்கி, internet-லயும் போடும். || AI Website Builder || list:1
+Beginners-க்கு இது easy. ஆனா மாசா மாசம் ஒரு fee இருக்கலாம். முதல்லயே பாருங்க. || Easy, but Check the Fee || compare
+(gap)
+Second, ChatGPT, Claude மாதிரி AI கிட்ட code எழுத வைக்கிறது. || AI Writes the Code || list:2
+இதுல செலவு கம்மி. ஆனா அந்த code-ஐ internet-ல எப்படி போடுறதுன்னு கத்துக்கணும். || Cheaper, More to Learn || compare
+(gap)
+Third, template. ஏற்கனவே ready-ஆ இருக்கிற design-ல, உங்க details-ஐ மட்டும் மாத்துறது. || Template: Change the Details || list:3
+இதுல எழுதுற வேலைக்கு மட்டும் AI-ஐ use பண்ணிக்கலாம். || AI for the Words || tick
+முதல் தடவை பண்றவங்களுக்கு என் suggestion, first option. || First Time? Start with 1 || big
+[Address | street sign and a small shop model on a table]
+Website ready. இப்போ அதுக்கு ஒரு address வேணும். || Your Website's Address || big
+உங்க கடைக்கு door number மாதிரி, website-க்கு domain name. || Door Number = Domain Name || compare
+Example-க்கு, priyacakes dot com. || priyacakes.com || big
+பேர் எப்படி தேர்ந்தெடுக்கிறது? 3 rules. || 3 Rules for a Name || big
+Rule 1, short-ஆ இருக்கணும். || Short || list:1
+(gap)
+Rule 2, phone-ல சொன்னா spelling கேக்காம புரியணும். || Easy to Spell || list:2
+(gap)
+Rule 3, உங்க சொந்த பேர்ல, உங்க email-ல register பண்ணுங்க. || Register it in Your Name || list:3
+ஏன் தெரியுமா? வேற ஒருத்தர் பேர்ல இருந்தா, நாளைக்கு அது உங்களோடது இல்ல! || Not Your Name = Not Yours || warn
+Domain-க்கு வருஷா வருஷம் renewal உண்டு. அந்த date-ஐ calendar-ல போட்டு வைங்க. || Renew Every Year || warn
+[4 Checks | checklist with a pen, phone beside it]
+Number 4. Publish பண்றதுக்கு முன்னாடி 5 checks. || 5 Checks before Publish || big
+(gap)
+Check 1. உங்க phone-ல open பண்ணி பாருங்க. நிறைய customers phone-ல தான் வருவாங்க. || Open on a Phone || list:1
+(gap)
+Check 2. Call button-ஐ நீங்களே அழுத்தி பாருங்க. சரியான number-க்கு போகுதா? || Test the Call Button || list:2
+(gap)
+Check 3. Price, timing, address. ஒரு digit தப்பா இருந்தா கூட customer போயிடுவார். || Price, Timing, Address || list:3
+(gap)
+Check 4. உங்களுக்கு தெரிஞ்ச 3 people கிட்ட காட்டுங்க. "இது என்ன business?"-னு கேளுங்க. || Ask 3 People || list:4
+(gap)
+Check 5. Address bar-ல https இருக்கா? அது இல்லனா browser "not secure"-னு காட்டும். || https is On || list:5
+(gap)
+[5 Mistakes | sticky notes with red crosses]
+Number 5. AI எங்க தப்பு பண்ணும்? || Where AI Goes Wrong || warn
+AI பொய்யான review எழுதும்! "500 happy customers"-னு போடும். உடனே delete பண்ணுங்க. || Delete Fake Reviews || warn
+உங்க கிட்ட இல்லாத service-ஐயும் சேர்க்கும். ஒவ்வொரு line-ஐயும் படிங்க. || Read Every Line || warn
+Online payment, customer login வேணும்னா, அதை தனியா பண்ணாதீங்க. பணமும் data-வும் இருக்கிற இடம் அது. || Payment, Login: Get Help || warn
+[After | shop owner's hand holding a phone, map pin drawn on paper]
+Website live ஆயிடுச்சு. ஆனா ஒரு உண்மை சொல்றேன். || One Honest Truth || big
+Website போட்ட உடனே customers வர மாட்டாங்க. || Live ≠ Customers || warn
+ஊருக்கு ஒதுக்குப்புறமா ஒரு கடை திறந்த மாதிரி. நீங்க தான் வழி சொல்லணும். || Show People the Way || compare
+அந்த link-ஐ WhatsApp status, Instagram bio, visiting card, எல்லா இடத்துலயும் போடுங்க. || WhatsApp, Instagram, Visiting Card || list
+Google Business Profile-லயும் சேருங்க. அது எப்படினு தனி video-ல பார்க்கலாம். || Google Business Profile || tick
+[Summary | finished website on a phone in a hand]
+Summary. முதல்ல details, அப்புறம் AI. || Details First, Then AI || flow
+4 pages, ஒரு பெரிய call button, 5 checks. || 4 Pages, 1 Button, 5 Checks || list
+Homework. உங்க business-ஐ ஒரே line-ல எழுதி comment பண்ணுங்க. அது தான் உங்க website-ஓட முதல் line! || Comment Your One Line || big
+Website, app, automation, CRM, எந்த service வேணும்னாலும், இல்ல ஒரு project பண்ணணும்னாலும், எங்களை கேளுங்க. || galaxytechcorner.com || big
+Galaxy Tech Corner-ஐ Subscribe and Follow பண்ண மறக்காதீங்க. Thank you! || Subscribe & Follow || big

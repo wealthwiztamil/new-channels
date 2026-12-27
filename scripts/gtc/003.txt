@@ -1,0 +1,113 @@
+# title: நீங்க தூங்கும்போதும் Reply போகும்! WhatsApp Auto Reply Setup | Tamil
+# desc: WhatsApp Business app-ல free-ஆ auto reply: greeting message, away message, quick replies step by step, copy பண்ணிக்க ready messages. பெரிய automation வேணும்னா galaxytechcorner.com
+# short: 1-5,22-28
+# src: https://whatsappbusiness.com/resources/resource-library/automation-101-whatsapp-business-app/ ; https://www.whatsappbusiness.com/products/business-app-features/ ; https://faq.whatsapp.com/501866148528310/ ; https://trengo.com/blog/quick-reply-messages-whatsapp-business/
+[Hook | phone glowing on a bedside table at night with a new message]
+Sunday night 10 o'clock. "Price என்ன?"-னு ஒரு message. || Sunday 10 PM: "Price?" || big
+நீங்க பார்க்கல. Monday காலைல reply பண்றீங்க. || You Reply on Monday || 
+அதுக்குள்ள அவர் வேற 2 shops-ல கேட்டு, வாங்கியும் முடிச்சிட்டார்! || Too Late! || warn
+இதுக்கு ஒரு solution, உங்க phone-லயே free-ஆ இருக்கு. || Free, on Your Phone || tick
+10 minutes போதும். || Setup: 10 Minutes || big
+Welcome to Galaxy Tech Corner! || Galaxy Tech Corner || big
+இன்னைக்கு நாம 4 things பார்க்கப் போறோம். || Today: 4 Things || big
+(gap)
+Number 1, greeting message. || Greeting Message || list:1
+(gap)
+Number 2, away message. || Away Message || list:2
+(gap)
+Number 3, quick replies. || Quick Replies || list:3
+(gap)
+Number 4, இது போதாதுனா அடுத்து என்ன? || What Next? || list:4
+(gap)
+[App | two phone icons side by side, one with a shop badge]
+முதல்ல ஒரு விஷயம். இது normal WhatsApp-ல வராது. || Not in Normal WhatsApp || warn
+WhatsApp Business-னு தனி app இருக்கு. அதுவும் free தான். || WhatsApp Business App: Free || big
+Normal WhatsApp உங்க வீடு மாதிரி. WhatsApp Business உங்க கடை மாதிரி. || Home vs Shop || compare
+கடைக்கு board, timing, price list இருக்கும் இல்லயா? இதுலயும் இருக்கு. || Board, Timing, Price List || tick
+முதல்ல உங்க business name, address, timing எல்லாம் profile-ல போடுங்க. || Fill Your Profile First || tick
+மாத்துறதுக்கு முன்னாடி, பழைய chats-ஐ backup எடுக்க மறக்காதீங்க. || Backup Old Chats || warn
+[1 Greeting | shop door with a welcome board]
+Number 1. Greeting message. || Greeting Message || big
+ஒருத்தர் உங்க கடைக்குள்ள வந்தா என்ன சொல்வீங்க? "வாங்க!" || "Welcome!" || compare
+Greeting message அதே தான். முதல் தடவை message பண்றவங்களுக்கு தானா போகும். || First Message → Auto Welcome || flow
+அதே customer 14 days எதுவும் பேசாம இருந்து, திரும்ப message பண்ணாலும் போகும். || Again after 14 Silent Days || tick
+Setup எப்படி? || Setup || big
+App-ல Business tools, இல்ல Tools open பண்ணுங்க. Greeting message-ஐ தொடுங்க. On பண்ணுங்க. || Tools → Greeting Message → On || flow
+என்ன எழுதணும்? இதை அப்படியே copy பண்ணிக்கோங்க. || Copy This || big
+"வணக்கம்! Priya Cakes-க்கு message பண்ணதுக்கு நன்றி. || "Vanakkam! Thanks for Messaging" || 
+என்ன cake, எந்த date-க்கு வேணும்னு சொல்லுங்க. 30 minutes-ல reply பண்றோம்." || "Which Cake? Which Date?" || 
+இதுல trick என்ன? Welcome மட்டும் இல்ல, ஒரு கேள்வியும் இருக்கு. || Trick: Ask a Question || big
+நீங்க phone-ஐ எடுக்கும்போது, பாதி order details ready-ஆ இருக்கும்! || Half the Order is Ready || tick
+[2 Away | shop shutter closed with a small lamp]
+Number 2. Away message. || Away Message || big
+கடை மூடின பிறகு "Closed" board தொங்க விடுவோம். அது தான் இது. || "Closed" Board || compare
+நீங்க இல்லாத நேரத்துல message வந்தா, இது தானா போகும். || Closed Time → Auto Reply || flow
+இதுல schedule set பண்ணலாம். எப்பவும், குறிப்பிட்ட நேரம், இல்ல business hours-க்கு வெளிய. || Always / Custom / Outside Hours || list
+Best option, outside business hours. ஒரு தடவை set பண்ணா போதும். || Best: Outside Business Hours || tick
+Message இப்படி எழுதுங்க. || Copy This || big
+"கடை இப்போ closed. காலைல 10 o'clock-க்கு open. || "Closed Now. Open at 10 AM" || 
+உங்க order-ஐ இங்கயே type பண்ணி வைங்க. காலைல first உங்களுக்கு தான் reply." || "Type Your Order Now" || 
+எப்போ reply வரும்னு சொல்லிட்டா, customer காத்திருப்பார். || Say When You Will Reply || tick
+[3 Quick | hand typing on a phone, a list of short notes beside it]
+Number 3. Quick replies. இது என்னோட favourite. || Quick Replies || big
+ஒரு நாளைக்கு எத்தனை தடவை address type பண்றீங்க? || Typing the Same Address? || 
+Address, price list, bank details, delivery timing. எல்லாம் அதே பதில் தான். || Same Answers, Daily || 
+இதை ஒரு தடவை save பண்ணுங்க. ஒரு short பேர் கொடுங்க. || Save Once, Name it || flow
+Example-க்கு, slash address. || /address || big
+Chat-ல slash type பண்ணா list வரும். தொட்டா முழு address-ம் வந்துடும்! || Type / → Tap → Done || flow
+50 quick replies வரைக்கும் save பண்ணலாம். || Up to 50 || big
+இது தானா போகாது. நீங்க தான் அனுப்பணும். ஆனா type பண்ற வேலை மிச்சம். || You Send, No Typing || compare
+எவ்வளவு time மிச்சம்? ஒரு reply-க்கு 1 minute, ஒரு நாளைக்கு 30 replies-னு வச்சுப்போம். || 1 Minute × 30 Replies || 
+30 into 26 working days, 780 minutes. || 30 × 26 = 780 Minutes || calc:30*26=780
+60-ஆல divide பண்ணா, மாசம் 13 hours மிச்சம்! || 780 ÷ 60 = 13 Hours || calc:780/60=13
+இது ஒரு example தான். உங்க count-ஐ போட்டு பாருங்க. || Example. Use Your Count || 
+முதல்ல இந்த 5 quick replies save பண்ணுங்க. || Start with These 5 || big
+Price, address, timing, payment, delivery. || Price, Address, Timing, Payment, Delivery || list
+[Labels | coloured paper tags on a string across a desk]
+கூடவே ஒரு bonus tip. Labels. || Bonus: Labels || big
+உங்க chat list-ல 100 names இருக்கு. யார் பணம் கொடுத்தாங்க, யார் கொடுக்கல? || 100 Chats. Who Paid? || 
+ஞாபகம் வச்சுக்க முடியாது. அதனால ஒவ்வொரு chat-க்கும் ஒரு colour label ஒட்டுங்க. || Stick a Label || tick
+நம்ம வீட்டுல மசாலா டப்பால பேர் எழுதி ஒட்டுற மாதிரி. || Like Labels on Spice Boxes || compare
+New customer. Order confirmed. Payment pending. Delivered. || New → Confirmed → Payment → Delivered || flow
+சாயங்காலம் "Payment pending" label-ஐ மட்டும் open பண்ணுங்க. யாருக்கு message பண்ணணும்னு உடனே தெரியும். || Evening: Open "Payment Pending" || tick
+[Catalog | tablet showing blank product cards]
+இன்னொரு tip. Catalog. || Tip: Catalog || big
+Customer "photo அனுப்புங்க"-னு கேக்குறார். நீங்க gallery-ல தேடி, ஒவ்வொண்ணா அனுப்புறீங்க. || Searching Your Gallery? || 
+அதுக்கு பதிலா, product photo, price, description எல்லாத்தையும் catalog-ல ஒரு தடவை போடுங்க. || Photo + Price, Once || tick
+அப்புறம் யார் கேட்டாலும், அந்த link-ஐ அனுப்புங்க. || Send One Link || flow
+Price மாறினா, catalog-ல மட்டும் மாத்துங்க. பழைய price photo சுத்திட்டு இருக்காது. || Change the Price in One Place || tick
+[Story | small cake shop counter at closing time]
+இப்போ எல்லாத்தையும் சேர்த்து பார்க்கலாம். மீனாவோட cake shop. || Meena's Cake Shop || big
+Night 10 o'clock. ஒரு customer message பண்றார். || 10 PM: New Message || 
+Away message போகுது. "காலைல 10-க்கு open. உங்க order-ஐ type பண்ணி வைங்க." || Away Message || tick
+அவர் type பண்ணிட்டு தூங்க போயிடுறார். வேற கடையை தேடல. || Customer Waits || tick
+காலைல மீனா order-ஐ பார்க்குறாங்க. Slash price, slash payment. 2 quick replies. || /price, /payment || flow
+"Payment pending" label ஒட்டுறாங்க. வேலை முடிஞ்சது! || Label: Payment Pending || tick
+எவ்வளவு செலவு? Zero rupees. || Cost: ₹0 || big
+[4 Limits | small bridge ending before a wide river]
+Number 4. இதோட எல்லை எங்க? || The Limits || big
+இந்த messages எல்லாருக்கும் ஒரே பதில் தான் சொல்லும். || Same Answer to Everyone || warn
+"Red colour-ல 2 kg cake Saturday கிடைக்குமா?"-னு கேட்டா, இதுக்கு புரியாது. || Can't Understand Questions || warn
+கேள்வியை புரிஞ்சு பதில் சொல்லணும்னா, AI agent வேணும். அதை நம்ம first video-ல பார்த்தோம். || Next Level: AI Agent || flow
+அதுக்கு WhatsApp Business Platform, அதாவது API வேணும். அது companies-க்கு, message-க்கு charge உண்டு. || WhatsApp Business API: Paid || 
+உங்களுக்கு எது வேணும்? ஒரு நாளைக்கு கொஞ்சம் messages தானா, free app போதும். || Few Messages: Free App || compare
+நிறைய messages, 2, 3 staff பதில் சொல்றாங்கனா, அப்போ API-ஐ யோசிக்கலாம். || Many Messages + Staff: API || compare
+[Test | two phones facing each other on a table]
+Setup முடிஞ்சதா? அப்படியே விடாதீங்க. Test பண்ணுங்க. || Test it || big
+வீட்டுல இருக்கிற வேற ஒரு phone-ல இருந்து உங்க shop number-க்கு message பண்ணுங்க. || Message from Another Phone || flow
+Reply வருதா? Spelling சரியா? Timing சரியா? || Reply, Spelling, Timing || list
+வரலனா முதல்ல internet-ஐ பாருங்க. உங்க phone-ல internet on-ல இருந்தா தான் இது வேலை செய்யும். || Phone needs Internet || warn
+[Mistakes | three crossed notes on a cork board]
+கடைசியா, 3 mistakes பண்ணாதீங்க. || 3 Mistakes || warn
+(gap)
+Mistake 1. ரொம்ப நீளமான message. 3 lines-க்கு மேல யாரும் படிக்க மாட்டாங்க. || Too Long || list:1
+(gap)
+Mistake 2. "30 minutes-ல reply"-னு சொல்லிட்டு, 3 hours ஆக்குறது. || Broken Promise || list:2
+(gap)
+Mistake 3. கேக்காதவங்களுக்கு offer message அனுப்பிட்டே இருக்கிறது. Block பண்ணுவாங்க. உங்க number-க்கே பிரச்சனை வரும். || Spam = Blocked || list:3
+(gap)
+[Summary | phone with three ticks on a shop counter]
+Summary. Greeting, வந்தவங்களுக்கு. Away, மூடின பிறகு. Quick reply, திரும்ப திரும்ப வர்ற கேள்விக்கு. || Greeting, Away, Quick Reply || list
+இன்னைக்கே ஒண்ணு மட்டும் பண்ணுங்க. Greeting message-ஐ on பண்ணிட்டு, comment-ல "done"-னு போடுங்க. || Turn it On, Comment "Done" || big
+WhatsApp automation, AI agent, CRM, எந்த service வேணும்னாலும், இல்ல ஒரு project பண்ணணும்னாலும், எங்களை கேளுங்க. || galaxytechcorner.com || big
+Galaxy Tech Corner-ஐ Subscribe and Follow பண்ண மறக்காதீங்க. Thank you! || Subscribe & Follow || big
