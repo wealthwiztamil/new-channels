@@ -29,6 +29,10 @@ LOGO=dict(fintech='mx1',gtc='gx1',wallet='wx1',vazhi='vr1',nattu='nr1',kalam='zx
 ENG=[(r'silencer|exhaust|புகை','enr_f1'),(r'spark|தீப்பொறி|வெடி|power|சக்தி','enr_e1'),(r'compress|நசுக்','enr_d1'),(r'intake|இழு|air|காத்து|petrol|mixture|filter','enr_c2'),(r'connecting|crank|flywheel|சுத்து|rpm','enr_g1'),(r'valve|plug','enr_b2'),(r'cylinder|piston|stroke|parts|cc','enr_b1'),(r'oil|seize|உருக|சூடு','enr_c0'),(r'engine','enr_a2')]
 BIKE=[(r'signal|start|throttle|speed|kilomet','bike3'),(r'chain|சத்தம்|சக்கர','bike4'),(r'cost|செலவு|₹|service|mechanic','bike2')]
 FLM={k:v for f in glob.glob('film/*.json') if not f.endswith('_m.json') for k,v in((os.path.basename(f)[:-5]+'_'+a,b) for a,b in json.load(open(f)).items() if isinstance(b,int))}
+def scene(ch,p):
+    """the realistic picture and the moving clip of this scene (tools/scenes.py), if they are here"""
+    import scenes
+    i=scenes.hid(ch,p);s=(json.load(open('scenes.json')) if os.path.exists('scenes.json') else {}).get(i,{});return (i if os.path.exists(f'bgs/{i}.jpg') else None),([i,s['film']] if s.get('film') else None)
 def star(s):
     """the part of a headline that is coloured"""
     s=s.replace('*','').strip()
@@ -53,14 +57,14 @@ def build(k):
     ch=k.split('/')[0];nm=k.split('/')[1];cut=ch=='cuts'
     if cut:ch=re.match('[a-z]+',nm)[0]
     key=f"{ch}_{re.sub('[^a-z0-9]','',nm[len(ch):] if cut else nm)}"+('s' if cut else '')
-    h,B=lint.parse(f'{R}scripts/{k}.txt');C=cache();S={};CH={};V=[];PZ={};n=0;letters=[c for c in 'abcdefghijkmnopqrstuvwxyz'];bi=-1;miss=[];last=None;used=[]
+    h,B=lint.parse(f'{R}scripts/{k}.txt');C=cache();S={};CH={};V=[];PZ={};n=0;letters=[c for c in 'abcdefghijkmnopqrstuvwxyz'];bi=-1;miss=[];last=None;used=[];lastp=None
     doc=ch in('nattu','vazhi','kalam');full=h.get('full')
     FT=lint.parse(f'{R}scripts/{full}.txt')[0]['title'].split('|')[0].strip() if full else '';FT=re.split(r'(?<=[!?])\s|: (?=முழு)| \+ ',FT)[0]
     for b in B:
         ls=b['lines']
         if not any(ls):continue
         bi+=1;c=letters[bi];pic=b['pic'].lower();CH[c]=dict(bg=ROOM.get(ch,['rhome'])[bi%len(ROOM.get(ch,['x']))],ac='#ffb52e' if ch=='nattu' else '#e3a13a' if ch=='vazhi' else ACC[bi%len(ACC)],name='' if doc or bi<2 or b['name'] in('End','முடிவு','Hook') else re.sub(r'^\d+ ','',b['name']) if ch=='wallet' else '')
-        who='arun' if 'teacher' in pic else 'ravi' if re.search('ravi|student|young man',pic) else CAST[bi%3];acc=[];j=0;grp=''
+        SP,SF=scene(ch,b['pic']) if b['pic'] else (None,None);who='arun' if 'teacher' in pic else 'ravi' if re.search('ravi|student|young man',pic) else CAST[bi%3];acc=[];j=0;grp=''
         for x in ls:
             if x is None:
                 if last:PZ[last]=.95
@@ -99,6 +103,15 @@ def build(k):
             lm=re.match(r'list:(\d+)',v);ln=int(lm[1]) if lm else 0
             if v=='poem':
                 S[i]=dict(h='',pic='old_stone_no' if '[பாடல்' in open(f'{R}scripts/{k}.txt').read() and bi<9 or cut else 'old_leaf_no',w=['poem',dict(t=re.sub(r"[‘’]",'',re.sub(r'\s+([;,])',r'\1',sh)))]);last=i;continue
+            if doc and (SP or SF or ch=='kalam'):
+                if not(SP or SF) and lastp:SP,SF=lastp
+                o=dict(h='',w=['cap',dict(t=star(sh),no=ln or None) if ch!='vazhi' else dict(t=star(sh),mid=v=='big')])
+                if SF and (j%3==2 or not SP):o['film']=SF
+                elif SP:o.update(pic=SP,pz=1 if j%2 else -1)
+                else:o.update(pic='space' if os.path.exists('bgs/space.jpg') else 'night1',pz=1)
+                if ch=='nattu' and v in('warn','tick','compare') and not ln:o['w'][1]['i']=icon(low,v)
+                if o.get('film') and cut:o['cx']=800
+                lastp=(SP,SF);S[i]=o;last=i;continue
             if ch=='nattu':
                 e=next((q for r,q in ENG if re.search(r,sh.lower())),None) or next((q for r,q in ENG if re.search(r,low)),None);bk=next((q for r,q in BIKE if re.search(r,sh.lower())),None);txt=star(sh)
                 w=['cap',dict(t=txt,no=ln or None)];o=dict(h='',w=w)
@@ -114,7 +127,8 @@ def build(k):
                 pc=pc or ['old_leaf_no','leaf1','rain1','dusk1','wait1'][n%5]
                 if used and used[-1]==pc:pc=['leaf1','rain1','dusk1','wait1','old_leaf_no','bell1'][n%6]
                 used.append(pc);S[i]=dict(h='',pic=pc,pz=1 if n%2 else -1,w=['cap',dict(t=star(sh),mid=v=='big')]);last=i;continue
-            if used and pc and used[-1]==pc:pc=None
+            if SP and ch!='vazhi' and not k.endswith('001'):pc=SP if j%2 else None   # every second line: the realistic picture of this scene, between them the drawn people
+            elif used and pc and used[-1]==pc:pc=None
             used.append(pc)
             if ln:
                 acc=[a for a in acc if a[1]!=sh]+[[-1,sh,icon(low,v)]];it=[list(a) for a in acc[-5:]];it[-1][0]=.06;o['w']=['list',dict(items=it)];o['h']=star(grp or sh);pose='pointup' if who2=='arun' else 'talk'
