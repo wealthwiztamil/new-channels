@@ -106,3 +106,4 @@ Mystery: 26 Tunguska 1908 | 27 the Voynich manuscript | 28 the Antikythera mecha
   SAFETY: only battery or USB, 5 to 9 V. Never show mains (230 V) wiring as a do-it-yourself job; a relay is explained only as a picture, "electrician only".
   Audience: students of 13 and above, ITI, engineering; not set as "made for kids". Order: from video 5 on, about 3 of 7 a week robotics, 4 "cut it open"; a playlist of its own.
   Pictures still to make for it: Arduino, breadboard, LED, sensors, motors, ESP32 as real-looking 3D, and a scene that shows program and wiring side by side.
+- 27 Dec 20:40 (owner): the key YT_REFRESH_NANBAN (upload + readonly) is only stored, for later; nothing posts with it until he says so. TELEGRAM_BOT_TOKEN, YT_API_KEY, PIXABAY_API_KEY and OLD_REPO_READ_TOKEN are in place and tested.
