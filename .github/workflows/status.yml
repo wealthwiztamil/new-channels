@@ -19,4 +19,5 @@ jobs:
         env:
           ALERT_BOT_TOKEN: ${{ secrets.ALERT_BOT_TOKEN }}
           TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+          BUFFER_API_KEY: ${{ secrets.BUFFER_API_KEY }}
           OLD_REPO_READ_TOKEN: ${{ secrets.OLD_REPO_READ_TOKEN }}
