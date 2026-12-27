@@ -54,6 +54,6 @@ def numbers(c):
         try:return f(c)
         except Exception as e:print(c['name'],f.__name__,'not read:',type(e).__name__,getattr(e,'code',''))
 if __name__=='__main__':
-    R=os.path.dirname(os.path.dirname(os.path.abspath(__file__)));L=json.load(open(R+'/plan/channels.json'))+[dict(name='Marketing Tips Tamil',handle='@marketingtipstamil')]
+    R=os.path.dirname(os.path.dirname(os.path.abspath(__file__)));L=json.load(open(R+'/plan/channels.json'))+[dict(name="Marketing Tips Tamil",handle="@marketingtipstamil")]+json.load(open(R+"/plan/watch.json"))
     for c in L:
         n=numbers(c);print(c['name'],'|',{k:v for k,v in (n or {}).items() if k!='videos'},'| newest:',[(x['time'][:16],x['v'],x['l'],x['c']) for x in (n or {}).get('videos',[])[:3]])
