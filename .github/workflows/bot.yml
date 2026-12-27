@@ -23,7 +23,15 @@ jobs:
     steps:
       - uses: actions/checkout@v5
       - uses: actions/cache@v4
-        with: {path: ~/.cache/huggingface, key: whisper-turbo-1}
+        with: {path: ~/.cache/huggingface, key: ears-2}
+        id: ears
+      - name: Fetch the Tamil hearing once
+        if: steps.ears.outputs.cache-hit != 'true'
+        run: |
+          python3 -m pip install -q --break-system-packages faster-whisper numpy "transformers<5" sentencepiece torch --extra-index-url https://download.pytorch.org/whl/cpu
+          PATH="$HOME/.local/bin:$PATH" ct2-transformers-converter --model vasista22/whisper-tamil-medium --output_dir ~/.cache/huggingface/ta-medium --quantization int8 || echo "Tamil model not converted; the general one is used"
+          python3 -c "from huggingface_hub import hf_hub_download as h;open('/tmp/p','w').write(h('openai/whisper-medium','preprocessor_config.json')); h('openai/whisper-medium','tokenizer.json')" && cp -L "$(cat /tmp/p)" ~/.cache/huggingface/ta-medium/ && cp -L "$(dirname $(cat /tmp/p))/tokenizer.json" ~/.cache/huggingface/ta-medium/
+          rm -rf ~/.cache/huggingface/hub/models--vasista22*; ls -la ~/.cache/huggingface/ta-medium || true
       - name: Test the hearing
         if: inputs.listen == 'yes'
         run: |

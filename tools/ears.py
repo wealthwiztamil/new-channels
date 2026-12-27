@@ -2,7 +2,7 @@
 hear(file) -> words (faster-whisper, free, on this machine) · understand(words) -> (order for bot.do, question to confirm or '') or None"""
 import re,sys
 import control as K
-SAY=dict(fintech='money mastery|mastery|மணி ?மா|மனி ?மா|மாஸ்டரி|மாஸ்டர்|மேஸ்ட்ரி|மணிமே',gtc='galaxy|gtc|கேலக்ஸி|கேலக்சி|காலக்ஸி|கேலாக்ஸி',wallet='wallet|wall ?street|வாலட்|வாலெட்|வேலட்|வால் ?ஸ்ட்ரீ',vazhi='vazh|வழித்|வழி ?தோ|வளித்',nattu='nattu|natu|bolt|நட்டு|நட்டு|போல்ட்',kalam='zero|light|ஜீரோ|சீரோ|ஸீரோ|லைட்')
+SAY=dict(fintech='money mastery|mastery|மணி ?மா|மனி ?மா|மாஸ்டரி|மாஸ்டர்|மேஸ்ட்ரி|மணிமே',gtc='galaxy|gtc|கேலக்ஸி|கேலக்சி|காலக்ஸி|கேலாக்ஸி',wallet='wallet|wall ?street|வாலட்|வாலெட்|வேலட்|வால் ?ஸ்ட்ரீ',vazhi='vazh|வழித்|வழி ?தோ|வளித்',nattu='nattu|natu|bolt|நட்டு|நாட்டு|நட்டூ|நெட்டு|போல்ட|போல்டு|போட்டு சேன',kalam='zero|light|ஜீரோ|சீரோ|ஸீரோ|லைட்')
 NUM={'ஒரு':1,'ஒன்':1,'one':1,'oru':1,'ரெண்டு':2,'இரண்டு':2,'two':2,'rendu':2,'மூணு':3,'மூன்று':3,'three':3,'moonu':3,'நாலு':4,'நான்கு':4,'four':4,'naalu':4,'அஞ்சு':5,'ஐந்து':5,'five':5,'anju':5,'ஆறு':6,'six':6,'aaru':6,'ஏழு':7,'seven':7,'எட்டு':8,'eight':8,'ettu':8,'ஒன்பது':9,'nine':9,'பத்து':10,'ten':10,'pathu':10,'பதினொ':11,'eleven':11,'பன்னி':12,'பன்னெ':12,'twelve':12}
 def digits(t):
     for w,n in sorted(NUM.items(),key=lambda x:-len(x[0])):t=re.sub(r'(?<!\S)'+w+r'(?=\s|மணி|நாள்|வார|$)'+('|(?<!\\S)'+w+r'\S*' if len(w)>4 and w[0]>'z' else ''),f' {n} ',t)
@@ -23,7 +23,7 @@ def when(t):
 def clock12(x):h,m=map(int,x.split(':'));return f"{h%12 or 12}{':%02d'%m if m else ''} {'AM' if h<12 else 'PM'}"
 def understand(w):
     t=' '.join(w.lower().split());C=channel(t);d=digits(t);has=lambda p:bool(re.search(p,t));c=C[0] if len(C)==1 else None
-    stop=has('நிறுத்|நிப்பாட்|ஸ்டாப்|பாஸ் பண்ண|பாஸ் பண்ணு|\\bstop|\\bpause|niruth|nippat');go=has('ஆரம்பி|ஸ்டார்ட்|மறுபடி ஓட|\\bstart|\\bresume|aarambi|arambi');no=has('வேண்டாம்|வேணாம்|கூடாது|vendam|venam|\\bdon.?t|\\bnot\\b')
+    stop=has('நிறுத்|நிருத்|நிறுத|நிருத|நிறுட்|நிப்பாட்|ஸ்டாப்|பாஸ் பண்ண|பாஸ் பண்ணு|\\bstop|\\bpause|niruth|nippat');go=has('ஆரம்பி|ஸ்டார்ட்|மறுபடி ஓட|\\bstart|\\bresume|aarambi|arambi');no=has('வேண்டாம்|வேணாம்|கூடாது|vendam|venam|\\bdon.?t|\\bnot\\b')
     if stop and go:return None
     if (stop or go) and no:return None      # "do not stop": too easy to get wrong, so it becomes a note
     if stop:
@@ -45,13 +45,14 @@ def hear(f):
     from faster_whisper import WhisperModel
     if not shutil.which('ffmpeg'):subprocess.run('sudo apt-get update -qq; sudo apt-get install -y -qq ffmpeg',shell=True,stdout=subprocess.DEVNULL)
     f=np.frombuffer(subprocess.run(['ffmpeg','-v','error','-i',f,'-ac','1','-ar','16000','-f','s16le','-'],capture_output=True,check=True).stdout,np.int16).astype(np.float32)/32768
-    m=WhisperModel('large-v3-turbo',device='cpu',compute_type='int8',cpu_threads=4);P='Nattu Boltu, வழித்தோன்றல், Money Mastery Tamil, Galaxy Tech Corner, Wallet and Wall Street, Zero Light Tamil. Channel-ஐ நிறுத்து, ஆரம்பி, நேரம் மாத்து, status என்ன?'
-    def go(**k):s,i=m.transcribe(f,initial_prompt=P,vad_filter=True,beam_size=5,**k);return ' '.join(x.text.strip() for x in s).strip(),i
-    # Tanglish is easily taken for English, so an unclear message is heard a second time as Tamil
-    w,i=go()
-    if understand(w):return w
-    t,_=go(language='en' if i.language=='ta' else 'ta')
-    return t if understand(t) or i.language not in('ta','en') else w
+    import os
+    def go(name,**k):
+        s,i=WhisperModel(name,device='cpu',compute_type='int8',cpu_threads=4).transcribe(f,vad_filter=True,beam_size=5,**k);return ' '.join(x.text.strip() for x in s).strip(),i
+    # A Tamil model first: Tanglish is easily taken for English by the general one. Then the general model, for English.
+    d=os.path.expanduser('~/.cache/huggingface/ta-medium');t=go(d,language='ta',without_timestamps=True)[0] if os.path.exists(d+'/model.bin') else ''
+    if understand(t):return t
+    w,i=go('large-v3-turbo',initial_prompt='Nattu Boltu, வழித்தோன்றல், Money Mastery Tamil, Galaxy Tech Corner, Wallet and Wall Street, Zero Light Tamil. Status என்ன? நேரம் மாத்து.')
+    return w if understand(w) or i.language=='en' or not t else t
 if __name__=='__main__' and sys.argv[1:2]==['--text']:print(hear(sys.argv[2]))
 elif __name__=='__main__':
     for a in sys.argv[1:]:w=hear(a);print(a.split('/')[-1],'|',w,'|',understand(w))
