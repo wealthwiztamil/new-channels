@@ -1,5 +1,5 @@
-# title: 100 ரூபாயை எப்படி பிரிக்கிறது? Asset Allocation + 12 Practice Questions | NISM V-A Unit 1 Complete
-# desc: NISM Series V-A Unit 1 final part: strategic and tactical asset allocation, rebalancing calculation, do it yourself vs professional help, 12 practice questions.
+# title: 100 ரூபாயை எப்படி பிரிக்கிறது? Asset Allocation + 12 Practice Questions | NISM V-A Complete
+# desc: NISM Series V-A: strategic and tactical asset allocation, rebalancing calculation, do it yourself vs professional help, 12 practice questions.
 # short: 1-5,21-33
 # src: https://www.nism.ac.in/curriculum-mutual-fund-distributors/
 [Hook | two boats, one on a single plank, one on many planks]
@@ -7,7 +7,7 @@
 Second நண்பர் எடுத்த அந்த முடிவு என்ன? || What was that One Decision? || big
 100 rupees-ஐ எப்படி பிரிக்கிறதுங்கிறது தான்! || How to Split ₹100! || big
 இதுக்கு பேரு asset allocation. ஒரு portfolio-ஓட ஆட்டத்தை அதிகமா முடிவு பண்றது இது தான்னு நிறைய studies சொல்லுது. || Asset Allocation: the Big Decision || 
-இன்னைக்கு இதை calculator-ஓட கத்துக்கிட்டு, Unit 1-ஐ முழுசா முடிக்கலாம். || Let's Finish Unit 1 || 
+இன்னைக்கு இதை calculator-ஓட கத்துக்கிட்டு, asset allocation-ஐ முழுசா முடிக்கலாம். || Asset Allocation: Full || 
 This is Jeeva, welcome to Money Mastery Tamil! || Money Mastery Tamil || big
 இது ஒரு educational video மட்டும் தான். இங்க வர்ற percentages எல்லாம் example. உங்களுக்கான recommendation இல்ல. || Educational. Percentages are Examples || 
 இன்னைக்கு நாம 4 things பாக்கப் போறோம். || Today: 4 Things || big
@@ -35,7 +35,7 @@ Exam shortcut. S for strategic, S for steady. T for tactical, T for temporary. |
 இது ஒரு ஆரம்பம் மட்டும் தான். ஏன் பத்தாது? அதே வயசுல 2 people-ஐ பாருங்க. || Only a Starting Point || warn
 ஒருத்தருக்கு government job, loan இல்ல. இன்னொருத்தருக்கு daily wages, 3 lakh loan. Age ஒண்ணு. ஆனா risk எடுக்கிற சக்தி ஒண்ணா? || Same Age, Same Capacity? || quiz:No
 (gap)
-இல்ல. அதனால தான் போன video-ல பாத்த risk profile முக்கியம். || Risk Profile Matters More than Age || tick
+இல்ல. அதனால தான் risk profile முக்கியம். || Risk Profile Matters More than Age || tick
 [2 Rebalance | three jars, one overflowing, one half empty]
 Number 2. Rebalancing. இது தான் அந்த 1 day வேலை. || Rebalancing: the 1 Day Job || big
 1 lakh rupees. Equity 60,000. Debt 40,000. || Start: ₹60,000 + ₹40,000 || calc:60000+40000=100000
@@ -162,9 +162,9 @@ Question 12. Emergency fund-க்கு எது முக்கியம்? 
 (gap)
 Answer B. || Answer: B || tick
 [Summary | finished first chapter bookmark in a thick book]
-12-ல எத்தனை? 9-க்கு மேல வந்தா, Unit 1 strong. 6-க்கு கீழ வந்தா, Part 1-ல இருந்து ஒரு முறை பாருங்க. || 9+ Strong. Below 6: Watch Again || big
-Full Unit 1 summary. Goal, saving, inflation, 5 asset classes, risks, biases, risk profile, allocation. || Unit 1 Complete! || tick
+12-ல எத்தனை? 9-க்கு மேல வந்தா, super strong. 6-க்கு கீழ வந்தா, இந்த topics-ஐ இன்னொரு முறை பாருங்க. || 9+ Strong. Below 6: Watch Again || big
+Full summary. Goal, saving, inflation, 5 asset classes, risks, biases, risk profile, allocation. || All in One Look || tick
 12 units-ல ஒண்ணு முடிஞ்சது! || 1 of 12 Done || big
-அடுத்த video-ல Unit 2. Mutual fund-னா உண்மையில என்ன? 10 friends சேர்ந்து ஒரு பலாப்பழம் வாங்குன கதை! || Next: What is a Mutual Fund? || 
+இதோட அடுத்த topic-ஐ, அடுத்த video-ல பாக்கலாம். || Next Topic: Next Video ||
 உங்க score-ஐ 12-க்கு எவ்வளவுனு comment பண்ணுங்க. || Comment Your Score || big
 இது ஒரு educational video மட்டும் தான். Subscribe and Follow பண்ண மறக்காதீங்க. Thank you! || Subscribe & Follow || big

@@ -1,5 +1,5 @@
-# title: இரவு 11 மணிக்குள்ள ஒரு கணக்கு! NAV எப்படி வருது? | NISM V-A Unit 7
-# desc: NISM Series V-A Unit 7 part 1: how a mutual fund NAV is calculated every business day, mark to market, daily expenses, sale and redemption price, stamp duty, with worked examples, shortcuts and practice questions.
+# title: இரவு 11 மணிக்குள்ள ஒரு கணக்கு! NAV எப்படி வருது? | NISM V-A
+# desc: NISM Series V-A: how a mutual fund NAV is calculated every business day, mark to market, daily expenses, sale and redemption price, stamp duty, with worked examples, shortcuts and practice questions.
 # short: 1-7,20-36
 # src: https://www.nism.ac.in/curriculum-mutual-fund-distributors/ ; https://www.amfiindia.com
 [Hook | office lights on at night, calculators and screens]
@@ -11,7 +11,7 @@ Share market 3:30 PM-க்கு மூடிடும். நாம வீட�
 இன்னைக்கு நீங்களே ஒரு fund-ஓட NAV-ஐ கண்டுபிடிக்க போறீங்க! || Today YOU Will Calculate One! || big
 This is Jeeva, welcome to Money Mastery Tamil! || Money Mastery Tamil || big
 இது ஒரு educational video மட்டும் தான். எந்த fund-ஐயும் recommend பண்ணல. || Educational Video Only ||
-NISM Series 5A, Unit 7. NAV, expenses, pricing. || Unit 7: NAV, Expenses, Pricing || big
+NISM Series 5A, Mutual Fund exam. NAV, expenses, pricing. || NAV, Expenses, Pricing || big
 இன்னைக்கு நாம 5 things பாக்கப் போறோம். || Today: 5 Things || big
 (gap)
 Number 1, NAV formula. || NAV Formula || list:1
@@ -186,5 +186,5 @@ Summary. மொத்தம், கடன் கழிச்சு, units-ஆல
 இன்னைக்கு விலை. தினமும் fees. புது பணம் NAV-ஐ மாத்தாது. || Today's Price, Daily Fee, New Money = No Change || list
 இது educational video மட்டும் தான். முதலீடு பண்றதுக்கு முன்னாடி, SEBI registered adviser கிட்ட கேளுங்க. || Educational Only. Consult a SEBI Registered Adviser ||
 5-க்கு எத்தனை வந்துச்சு? Comment பண்ணுங்க. || Your Score out of 5? || big
-அடுத்த video-ல, 2:59 PM vs 3:01 PM. 2 minutes-ல எவ்வளவு பணம் மாறும்? || Next: 2:59 PM vs 3:01 PM ||
+இதோட அடுத்த topic-ஐ, அடுத்த video-ல பாக்கலாம். || Next Topic: Next Video ||
 Subscribe and Follow பண்ண மறக்காதீங்க. Thank you! || Subscribe & Follow || big

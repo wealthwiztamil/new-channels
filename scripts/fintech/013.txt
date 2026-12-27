@@ -1,5 +1,5 @@
-# title: AMC ஓடிட்டா உங்க பணம் என்ன ஆகும்? 5 காவலர்கள்! | NISM V-A Unit 3
-# desc: NISM Series V-A Unit 3: legal structure of mutual funds in India. Sponsor, trust, trustees, AMC, custodian, RTA with the 2026 regulations, a temple festival story, practice questions.
+# title: AMC ஓடிட்டா உங்க பணம் என்ன ஆகும்? 5 காவலர்கள்! | NISM V-A
+# desc: NISM Series V-A: legal structure of mutual funds in India. Sponsor, trust, trustees, AMC, custodian, RTA with the 2026 regulations, a temple festival story, practice questions.
 # short: 1-6,20-34
 # src: https://www.nism.ac.in/curriculum-mutual-fund-distributors/ ; https://elplaw.in/wp-content/uploads/2026/03/SEBI-Revamps-and-Replaces-Its-30-Year-Old-Regulations-for-Mutual-Funds-2.pdf ; https://www.policyedge.in/p/sebi-notifies-mutual-funds-regulations
 [Hook | dark office at night with an empty chair, vault glowing]
@@ -11,7 +11,7 @@
 இந்த காவல் system-ஐ இன்னைக்கு ஒரு கோவில் திருவிழா கதையா பாக்கலாம். || A Temple Festival Story || big
 This is Jeeva, welcome to Money Mastery Tamil! || Money Mastery Tamil || big
 இது ஒரு educational video மட்டும் தான். எந்த fund-ஐயும் recommend பண்ணல. || Educational Video Only || 
-NISM Series 5A, Unit 3. Legal structure of mutual funds. || Unit 3: Legal Structure || big
+NISM Series 5A, Mutual Fund exam. Legal structure of mutual funds. || Legal Structure || big
 இன்னைக்கு நாம 4 things பாக்கப் போறோம். || Today: 4 Things || big
 (gap)
 Number 1, 5 guards. || 5 Guards || list:1
@@ -221,6 +221,6 @@ Summary. S T T A C. ஆரம்பி, வை, பாரு, நடத்து
 Trustee 2 by 3, AMC 1 by 2, sponsor 40%. || 2/3, 1/2, 40% || list:2
 SEBI umpire, AMFI சங்கம். || SEBI Umpire, AMFI Association || list:3
 Numbers புது 2026 regulations படி. உங்க workbook version-ஐயும் பாருங்க. || 2026 Rules. Check Your Workbook || warn
-அடுத்த video-ல Unit 4. உங்க உரிமைகள், SEBI rules, complaint எப்படி கொடுக்கிறது. || Next: Your Rights || 
+இதோட அடுத்த topic-ஐ, அடுத்த video-ல பாக்கலாம். || Next Topic: Next Video ||
 இந்த 5 people-ல முக்கியமானவர் யாரு? Comment பண்ணுங்க. || Most Important Guard? || big
 இது ஒரு educational video மட்டும் தான். Subscribe and Follow பண்ண மறக்காதீங்க. Thank you! || Subscribe & Follow || big

@@ -1,5 +1,5 @@
-# title: TER போச்சு, BER வந்துச்சு! 1% Fee உங்க பணத்துல எவ்வளவு? | NISM V-A Unit 7 Chapter 3
-# desc: NISM Series V-A Unit 7 part 3: Base Expense Ratio from April 2026, slabs, TER split into four lines, slab calculation, what 1% costs over 20 years, direct vs regular, and practice questions.
+# title: TER போச்சு, BER வந்துச்சு! 1% Fee உங்க பணத்துல எவ்வளவு? | NISM V-A
+# desc: NISM Series V-A: Base Expense Ratio from April 2026, slabs, TER split into four lines, slab calculation, what 1% costs over 20 years, direct vs regular, and practice questions.
 # short: 1-7,16-30
 # src: https://upstox.com/learning-center/personal-finance/sebi-mutual-fund-rules-2026/article-1563/ ; https://dhanvantree.com/knowledge-base/expense-ratio/ ; https://krishnavriddhicapital.com/research/expense-ratio-rewritten-2026/
 [Hook | hotel bill showing one total, then splitting into lines]
@@ -11,7 +11,7 @@ April 1, 2026-ல இருந்து, bill-ஐ பிரிச்சு க�
 அது உங்க பணத்துக்கு எவ்வளவு முக்கியம்? 1% fees, 20 years-ல எவ்வளவு சாப்பிடும்? || How Much does 1% Eat in 20 Years? || big
 This is Jeeva, welcome to Money Mastery Tamil! || Money Mastery Tamil || big
 இது ஒரு educational video மட்டும் தான். எந்த fund-ஐயும் recommend பண்ணல. || Educational Video Only ||
-NISM Series 5A, Unit 7, part 3. || Unit 7, Chapter 3 || big
+NISM Series 5A, Mutual Fund exam. || NISM V-A || big
 இன்னைக்கு நாம 5 things பாக்கப் போறோம். || Today: 5 Things || big
 (gap)
 Number 1, புது bill. BER, TER. || The New Bill: BER, TER || list:1
@@ -187,5 +187,5 @@ Summary. BER சாப்பாடு. TER மொத்த bill. || BER = Food, 
 சின்ன ஓட்டை, பெரிய நஷ்டம். || Tiny Hole, Big Loss || big
 இது educational video மட்டும் தான். முதலீடு பண்றதுக்கு முன்னாடி, SEBI registered adviser கிட்ட கேளுங்க. || Educational Only. Consult a SEBI Registered Adviser ||
 உங்க fund-ஓட TER எவ்வளவு? பாத்து comment பண்ணுங்க. || Your Fund's TER? || big
-அடுத்த video-ல, exit load, side pocket. ஒரு கெட்டுப்போன தக்காளி கதை! || Next: Side Pocket, a Rotten Tomato Story! ||
+இதோட அடுத்த topic-ஐ, அடுத்த video-ல பாக்கலாம். || Next Topic: Next Video ||
 Subscribe and Follow பண்ண மறக்காதீங்க. Thank you! || Subscribe & Follow || big

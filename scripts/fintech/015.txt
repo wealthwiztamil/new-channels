@@ -1,5 +1,5 @@
-# title: ஒரே Share-ல எல்லா பணமும் போட முடியாது! ஏன்? | NISM V-A Unit 4 Chapter 2
-# desc: NISM Series V-A Unit 4 part 2: investment limits for mutual fund schemes under the 2026 regulations. 10% rule, debt rating limits, sector limit, borrowing limit, bank deposits, with calculations, a memory trick and practice questions.
+# title: ஒரே Share-ல எல்லா பணமும் போட முடியாது! ஏன்? | NISM V-A
+# desc: NISM Series V-A: investment limits for mutual fund schemes under the 2026 regulations. 10% rule, debt rating limits, sector limit, borrowing limit, bank deposits, with calculations, a memory trick and practice questions.
 # short: 1-7,20-36
 # src: https://www.nism.ac.in/curriculum-mutual-fund-distributors/ ; https://www.sebi.gov.in/sebi_data/attachdocs/mar-2026/1773399435433.pdf ; https://www.sebi.gov.in/sebi_data/mutualfundfile/sep-2026/1789024197462.pdf
 [Hook | egg basket falling from a bicycle in slow motion]
@@ -11,7 +11,7 @@ Mutual fund-ல இந்த கூடை rule-ஐ, சட்டமாவே எ
 எவ்வளவு வரைக்கும் போடலாம்? அதை calculation-ஓட பாக்கலாம். || How Much is Allowed? || big
 This is Jeeva, welcome to Money Mastery Tamil! || Money Mastery Tamil || big
 இது ஒரு educational video மட்டும் தான். எந்த fund-ஐயும் recommend பண்ணல. || Educational Video Only ||
-NISM Series 5A, Unit 4, part 2. Investment limits. || Unit 4, Chapter 2: Investment Limits || big
+NISM Series 5A, Mutual Fund exam. Investment limits. || Investment Limits || big
 இன்னைக்கு நாம 5 things பாக்கப் போறோம். || Today: 5 Things || big
 (gap)
 Number 1, share limit. || Share Limit || list:1
@@ -187,11 +187,11 @@ Question 4. ஒரு share fund-ல 8%. அது 25% decrease ஆனா, NAV �
 Question 5. Issuer limit எதுக்கு பொருந்தாது? Triple A bond, T bill, commercial paper. || Q5. Which is Exempt? || quiz:T Bill
 (gap)
 T bill. Government கொடுக்கிறது. || T-Bill || tick
-5-க்கு 5 வந்தா, Unit 4 முடிஞ்சது! || 5 out of 5? Unit 4 Done! || big
+5-க்கு 5 வந்தா, இந்த topic உங்க கையில! || 5 out of 5? Done! || big
 [Close | ten small baskets safely on a shelf]
 Summary. ஒரு company 10%. ஒரு sector 20%. கடன் 20%, 6 months. || 10% Company, 20% Sector, 20% Loan || list
 Rating limit, 10, 8, 6. || Bonds: 10, 8, 6 || big
 இது educational video மட்டும் தான். முதலீடு பண்றதுக்கு முன்னாடி, SEBI registered adviser கிட்ட கேளுங்க. || Educational Only. Consult a SEBI Registered Adviser ||
 உங்க fund-ஓட முதல் share எத்தனை percent? Factsheet பாத்து comment பண்ணுங்க. || Your Fund's No. 1 Holding: What %? || big
-அடுத்த video-ல Unit 5. 200 பக்க document-ஐ, 10 minutes-ல படிக்கிறது எப்படி? || Next: Read a 200 Page Document in 10 Minutes ||
+இதோட அடுத்த topic-ஐ, அடுத்த video-ல பாக்கலாம். || Next Topic: Next Video ||
 Subscribe and Follow பண்ண மறக்காதீங்க. Thank you! || Subscribe & Follow || big

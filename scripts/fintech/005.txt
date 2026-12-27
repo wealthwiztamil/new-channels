@@ -1,5 +1,5 @@
-# title: Gold, Land, FD, Share: எது Best? | Asset Classes | NISM V-A Unit 1 Chapter 2
-# desc: NISM Series V-A Unit 1: Asset Classes. Equity, debt, gold, real estate, cash. 5 questions test, liquidity, real return calculation, practice questions.
+# title: Gold, Land, FD, Share: எது Best? | Asset Classes | NISM V-A
+# desc: NISM Series V-A: Asset Classes. Equity, debt, gold, real estate, cash. 5 questions test, liquidity, real return calculation, practice questions.
 # short: 1-6,62-73
 # src: https://www.nism.ac.in/curriculum-mutual-fund-distributors/
 [Hook | gold chain, house model, bank passbook and share chart on one table]
@@ -11,7 +11,7 @@ Land வாங்கினவர்! 5 lakh சொத்து இருக்�
 எதுக்கு எது-னு இன்னைக்கு தெளிவா பாக்கலாம். || What is Right for What? || 
 This is Jeeva, welcome to Money Mastery Tamil! || Money Mastery Tamil || big
 இது ஒரு educational video மட்டும் தான். எதையும் வாங்க சொல்லியோ, விக்க சொல்லியோ recommend பண்ணல. || Educational Video Only || 
-NISM Series 5A, Unit 1, Chapter 2. Asset Classes. || Unit 1, Chapter 2: Asset Classes || big
+NISM Series 5A, Mutual Fund exam. Asset Classes. || Asset Classes || big
 இன்னைக்கு நாம 4 things பாக்கப் போறோம். || Today: 4 Things || big
 (gap)
 Number 1, 5 asset classes. || 5 Asset Classes || list:1
@@ -119,7 +119,7 @@ Goalkeeper கிட்ட போய், ஏன் goal அடிக்கலன
 போன வருஷம் first வந்ததை இந்த வருஷம் வாங்குறது, நிறைய பேர் பண்ற mistake. || Buying Last Year's Winner = Mistake || warn
 மழை நின்னதுக்கு அப்புறம் குடை வாங்குற மாதிரி. || Buying an Umbrella after the Rain || compare
 அதனால தான், ஒண்ணை guess பண்றதை விட, எல்லாத்தையும் கொஞ்சம் கொஞ்சம் வச்சுக்கிறாங்க. இதுக்கு பேரு asset allocation. || Asset Allocation: a Bit of Each || tick
-அதை இந்த unit-ஓட கடைசி part-ல full calculation-ஓட பாக்கலாம். || Full Lesson at the End of Unit 1 || 
+அதை asset allocation topic-ல, full calculation-ஓட பாக்கலாம். || Full Lesson: Asset Allocation || 
 [Friends | the same four friends sitting at a tea shop]
 இப்போ முதல்ல பாத்த 4 friends-க்கு திரும்பலாம். ஆளுக்கு 50,000 அவசரமா வேணும். || Back to the 4 Friends || big
 (gap)
@@ -182,6 +182,6 @@ Question 4. விலை 40 lakh. வருஷ வாடகை 1.2 lakh. Rental 
 Summary. E D G R C. Equity, debt, gold, real estate, cash. || E-D-G-R-C || list:1
 Safety, liquidity, return, convenience, tax. 5 questions. || 5 Questions Test || list:2
 Double ஆச்சுனு சொன்னா, எத்தனை years-னு கேளுங்க. 72 divided by years. || 72 ÷ Years = CAGR || list:3
-அடுத்த video-ல Chapter 3, risk. பணத்தை இழக்க வைக்கிற 7 thieves-ஐ பிடிக்கப் போறோம். || Next: 7 Risks || 
+இதோட அடுத்த topic-ஐ, அடுத்த video-ல பாக்கலாம். || Next Topic: Next Video ||
 உங்க வீட்டுல எந்த பெட்டி பெருசு? E, D, G, R, C, ஒரு letter மட்டும் comment பண்ணுங்க. || Comment One Letter || big
 இது ஒரு educational video மட்டும் தான். Subscribe and Follow பண்ண மறக்காதீங்க. Thank you! || Subscribe & Follow || big

@@ -1,5 +1,5 @@
-# title: மாசம் 10,000 வேணும். IDCW-ஆ, SWP-யா? | NISM V-A Unit 8 Chapter 3
-# desc: NISM Series V-A Unit 8 part 3: IDCW versus SWP tax with numbers, ELSS lock-in and deduction, NRI TDS, clubbing for spouse and children, transmission after death, for Tax Year 2026-27, plus practice questions.
+# title: மாசம் 10,000 வேணும். IDCW-ஆ, SWP-யா? | NISM V-A
+# desc: NISM Series V-A: IDCW versus SWP tax with numbers, ELSS lock-in and deduction, NRI TDS, clubbing for spouse and children, transmission after death, for Tax Year 2026-27, plus practice questions.
 # short: 1-7,14-32
 # src: https://www.tatamutualfund.com/blogs/equity-mutual-fund-taxation-2026-stcg-ltcg-and-dividend-income-explained ; https://www.aaptaxlaw.com/international/nri-mutual-fund-capital-gains-tds-tax.html ; https://fermor.in/blogs/mutual-fund-taxation-india
 [Hook | two water taps on the same tank]
@@ -12,7 +12,7 @@
 குழாய் வேற! IDCW ஒரு குழாய், SWP ஒரு குழாய். || Two Different TAPS! || big
 This is Jeeva, welcome to Money Mastery Tamil! || Money Mastery Tamil || big
 இது ஒரு educational video மட்டும் தான். Tax advice இல்ல. || Educational Only, not Tax Advice ||
-NISM Series 5A, Unit 8, part 3. || Unit 8, Chapter 3 || big
+NISM Series 5A, Mutual Fund exam. || NISM V-A || big
 இன்னைக்கு நாம 5 things பாக்கப் போறோம். || Today: 5 Things || big
 (gap)
 Number 1, IDCW, SWP. || IDCW vs SWP || list:1
@@ -178,5 +178,5 @@ ELSS, ஒவ்வொரு SIP-க்கும் 3 years. || ELSS: 3 Years Eac
 NRI, முதல்லயே TDS. || NRI: TDS First || list
 இது educational video மட்டும் தான். Tax-க்கு உங்க auditor, முதலீட்டுக்கு SEBI registered adviser. || Educational Only. Ask Your CA and a SEBI Adviser ||
 உங்க fund-ல IDCW-ஆ, Growth-ஆ? Statement-ஐ பாத்து comment பண்ணுங்க. || IDCW or Growth? || big
-அடுத்த video-ல, Unit 8 test, அதோட 30 videos-ஓட grand finale! || Next: Unit 8 Test and Grand Finale! ||
+இதோட அடுத்த topic-ஐ, அடுத்த video-ல பாக்கலாம். || Next Topic: Next Video ||
 Subscribe and Follow பண்ண மறக்காதீங்க. Thank you! || Subscribe & Follow || big

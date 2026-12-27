@@ -1,5 +1,5 @@
-# title: பணம் சேமிச்சா ஏழை ஆகிடுவீங்களா? Saving vs Investment | NISM V-A Unit 1 Chapter 1
-# desc: NISM Series V-A Unit 1: Investors and their Financial Goals, Savings or Investments. Inflation calculation, Rule of 72, SMART goals, practice questions.
+# title: பணம் சேமிச்சா ஏழை ஆகிடுவீங்களா? Saving vs Investment | NISM V-A
+# desc: NISM Series V-A: Investors and their Financial Goals, Savings or Investments. Inflation calculation, Rule of 72, SMART goals, practice questions.
 # short: 1-5,33-43
 # src: https://www.nism.ac.in/curriculum-mutual-fund-distributors/
 [Hook | old steel almirah with a bundle of notes inside]
@@ -10,7 +10,7 @@
 அந்த திருடன் யாருனு இன்னைக்கு calculator-ல பிடிக்கலாம். || Let's Catch Him || 
 This is Jeeva, welcome to Money Mastery Tamil! || Money Mastery Tamil || big
 இது ஒரு educational video மட்டும் தான். எந்த investment-ஐயும் நாம recommend பண்ணல. || Educational Video Only || 
-NISM Series 5A, Mutual Fund exam. இதுல 12 units இருக்கு. இன்னைக்கு Unit 1, Investment Landscape. Part 1. || Series V-A, Unit 1, Chapter 1 || big
+NISM Series 5A, Mutual Fund exam. இன்னைக்கு, Investment Landscape. || Investment Landscape || big
 இன்னைக்கு நாம 4 things பாக்கப் போறோம். || Today: 4 Things || big
 (gap)
 Number 1, financial goals. || Financial Goals || list:1
@@ -162,7 +162,7 @@ Summary. Goal-னா எதுக்கு, எவ்வளவு, எப்ப�
 Saving, மிச்சம் வைக்கிறது. Investment, வளர வைக்கிறது. || Saving Keeps, Investment Grows || list:2
 Inflation, வாங்கும் சக்தியை decrease பண்ணும். Real return, return minus inflation. || Real Return = Return − Inflation || list:3
 Rule of 72, 72 divided by rate. || 72 ÷ Rate || list:4
-அடுத்த video-ல Chapter 2. Gold, land, FD, share. எதுல என்ன கிடைக்கும், calculator-ஓட பாக்கலாம். || Next: Gold, Land, FD, Share || 
+இதோட அடுத்த topic-ஐ, அடுத்த video-ல பாக்கலாம். || Next Topic: Next Video ||
 உங்க first goal என்ன? எவ்வளவு, எப்போ? Comment பண்ணுங்க. || Comment Your First Goal || big
 Official syllabus link description-ல இருக்கு. இது ஒரு educational video மட்டும் தான். || Syllabus Link in Description || 
 Subscribe and Follow பண்ண மறக்காதீங்க. Thank you! || Subscribe & Follow || big

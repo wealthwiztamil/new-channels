@@ -1,5 +1,5 @@
-# title: சில நாள் பொறுமை, 38,125 Rupees மிச்சம்! | NISM V-A Unit 8
-# desc: NISM Series V-A Unit 8 part 1: tax on equity mutual funds for Tax Year 2026-27. Short term 20%, long term 12.5% above 1.25 lakh, FIFO for SIP, loss set-off, harvesting explained, STT, IDCW, with worked examples and practice questions.
+# title: சில நாள் பொறுமை, 38,125 Rupees மிச்சம்! | NISM V-A
+# desc: NISM Series V-A: tax on equity mutual funds for Tax Year 2026-27. Short term 20%, long term 12.5% above 1.25 lakh, FIFO for SIP, loss set-off, harvesting explained, STT, IDCW, with worked examples and practice questions.
 # short: 1-8,18-34
 # src: https://www.tatamutualfund.com/blogs/post-budget-2026-new-tax-map-equity-investors ; https://files.hdfcfund.com/s3fs-public/2026-06/Tax%20Reckoner%20TY%202026-27_0.pdf ; https://www.taxmann.com/post/blog/mutual-fund-taxation-distributor-brief
 [Hook | calendar page with day 365 and day 366 marked]
@@ -11,7 +11,7 @@
 இன்னைக்கு அதை பத்தே நிமிஷத்துல கத்துக்கலாம். || Learn it in 10 Minutes || tick
 This is Jeeva, welcome to Money Mastery Tamil! || Money Mastery Tamil || big
 இது ஒரு educational video மட்டும் தான். Tax advice இல்ல. உங்க auditor கிட்ட கேளுங்க. || Educational Only, not Tax Advice ||
-NISM Series 5A, Unit 8. Taxation. || Unit 8: Taxation || big
+NISM Series 5A, Mutual Fund exam. Taxation. || Taxation || big
 இன்னைக்கு equity funds மட்டும். Debt, gold அடுத்த video-ல. || Today: Equity Funds Only || big
 இன்னைக்கு நாம 5 things பாக்கப் போறோம். || Today: 5 Things || big
 (gap)
@@ -190,5 +190,5 @@ Summary. 12 months, 12.5%, 1.25 lakh. || 12, 12.5, 1.25 || big
 Switch-ம் sale தான். || A Switch is a Sale || warn
 இது educational video மட்டும் தான். Tax-க்கு உங்க auditor, முதலீட்டுக்கு SEBI registered adviser. || Educational Only. Ask Your CA and a SEBI Adviser ||
 8-ஆல வகுக்கிற trick உங்களுக்கு முன்னாடியே தெரியுமா? Comment பண்ணுங்க. || Knew the ÷8 Trick? || big
-அடுத்த video-ல, debt, gold, hybrid funds tax. அங்க rule-ஏ வேற! || Next: Debt, Gold, Hybrid Fund Tax ||
+இதோட அடுத்த topic-ஐ, அடுத்த video-ல பாக்கலாம். || Next Topic: Next Video ||
 Subscribe and Follow பண்ண மறக்காதீங்க. Thank you! || Subscribe & Follow || big

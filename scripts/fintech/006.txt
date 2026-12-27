@@ -1,5 +1,5 @@
-# title: உங்க பணத்தை திருடுற 7 திருடர்கள்! | Investment Risks | NISM V-A Unit 1 Chapter 3
-# desc: NISM Series V-A Unit 1: Types of risks and measures of risk. Inflation, liquidity, credit, market, interest rate risk, standard deviation calculation, beta, practice questions.
+# title: உங்க பணத்தை திருடுற 7 திருடர்கள்! | Investment Risks | NISM V-A
+# desc: NISM Series V-A: Types of risks and measures of risk. Inflation, liquidity, credit, market, interest rate risk, standard deviation calculation, beta, practice questions.
 # short: 1-5,60-74
 # src: https://www.nism.ac.in/curriculum-mutual-fund-distributors/
 [Hook | seven shadows standing around a treasure box]
@@ -10,7 +10,7 @@ FD-ல போட்டா, அதுல சில பேர் வருவா�
 இன்னைக்கு 7 people-ஐயும் பிடிச்சு, அவங்களை அளக்கிற கணக்கையும் கத்துக்கலாம். || Catch All 7 + Measure Them || 
 This is Jeeva, welcome to Money Mastery Tamil! || Money Mastery Tamil || big
 இது ஒரு educational video மட்டும் தான். எதையும் recommend பண்ணல. || Educational Video Only || 
-NISM Series 5A, Unit 1, Chapter 3. Types of risk. || Unit 1, Chapter 3: Risk || big
+NISM Series 5A, Mutual Fund exam. Types of risk. || Risk || big
 இன்னைக்கு நாம 4 things பாக்கப் போறோம். || Today: 4 Things || big
 (gap)
 Number 1, 7 risks. || 7 Risks || list:1
@@ -28,7 +28,7 @@ Bus 9 AM-க்கு வரும்னு சொன்னாங்க. 9.20-�
 [1 Inflation | tea glass shrinking with the same coin beside it]
 Number 1. இப்போ திருடர்களை பாக்கலாம். || The 7 Thieves || big
 (gap)
-First thief, inflation risk. Part 1-ல பிடிச்சோமே, அவன் தான். || Inflation Risk || list:1
+First thief, inflation risk. சத்தமே இல்லாம திருடுறவன். || Inflation Risk || list:1
 உங்க பணம் அப்படியே இருக்கும். வாங்கும் சக்தி decrease ஆகும். || Purchasing Power Decreases || 
 இவன் அதிகம் வர்ற இடம்? பீரோ, savings account. || Loves: Almirah, Savings Account || warn
 [2 Liquidity | house with a For Sale board covered in dust]
@@ -128,7 +128,7 @@ Fund return-ல இருந்து risk இல்லாத return-ஐ கழ�
 Fund A. 12% return. Risk free 6%. SD 12. 6 divided by 12, 0.5. || A: (12 − 6) ÷ 12 = 0.5 || calc:6/12=0.5
 Fund B. 14% return. Risk free 6%. SD 20. 8 divided by 20, 0.4. || B: (14 − 6) ÷ 20 = 0.4 || calc:8/20=0.4
 B அதிக return கொடுத்துச்சு. ஆனா எடுத்த ஒவ்வொரு risk-க்கும், A தான் நல்ல கூலி கொடுத்துச்சு. || More Return: B. Better Pay for Risk: A || compare
-இதை Unit 10-ல full-ஆ படிப்போம். இப்போதைக்கு பேரு தெரிஞ்சா போதும். || Full Lesson in Unit 10 || 
+இதை risk topic-ல full-ஆ படிப்போம். இப்போதைக்கு பேரு தெரிஞ்சா போதும். || Full Lesson: Risk Topic || 
 [Capacity | person carrying a heavy bag, another carrying a light one]
 ஒரு முக்கியமான difference. Risk எடுக்க முடியுறது வேற. Risk எடுக்க பிடிக்கிறது வேற. || Can Take Risk vs Like Risk || compare
 25 years old, குடும்ப பொறுப்பு இல்ல, நல்ல salary. Risk எடுக்க முடியும். ஆனா 5% decrease ஆனாலே தூக்கம் வராது. || Can, but Doesn't Like || 
@@ -174,6 +174,6 @@ BBB. ஏன்னா risk அதிகம். || BBB: More Risk || tick
 Summary. I, L I C, M R C. 7 thieves. || I-LIC-MRC: 7 Risks || list:1
 Standard deviation, சிதறல். Beta, market-ஓட ஆட்டம். || SD = Scatter, Beta = Market || list:2
 Rate increase, bond price decrease. || Rate Up, Price Down || list:3
-அடுத்த video-ல Chapter 4. பணத்தோட பெரிய எதிரி யார் தெரியுமா? நம்ம மூளை தான்! || Next: Your Brain vs Your Money || 
+இதோட அடுத்த topic-ஐ, அடுத்த video-ல பாக்கலாம். || Next Topic: Next Video ||
 இந்த 7 thieves-ல, உங்க பணத்தை அதிகம் எடுத்தவன் யாரு? Comment பண்ணுங்க. || Which Thief Hit You? || big
 இது ஒரு educational video மட்டும் தான். Subscribe and Follow பண்ண மறக்காதீங்க. Thank you! || Subscribe & Follow || big

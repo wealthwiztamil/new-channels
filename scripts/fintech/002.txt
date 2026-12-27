@@ -149,6 +149,6 @@ Rules, 48 hours, 4 days, 180 days. || 48 → 4 → 180 || list:2
 Study plan, 20, 6, 4. ஒரு question-க்கு 72 seconds. || 20-6-4, 72 Seconds || list:3
 Exam day, admit card, original ID. || Admit Card + Original ID || list:4
 Official links description-ல இருக்கு. || Links in Description || 
-அடுத்த video-ல, 3 exams-லயும் வர்ற common topics. ஒரே ஒரு முறை படிச்சா, 3 exams-க்கும் use ஆகும்! || Next: Common Topics || 
+இதோட அடுத்த topic-ஐ, அடுத்த video-ல பாக்கலாம். || Next Topic: Next Video ||
 நீங்க எந்த date-ல exam எழுதப் போறீங்க? Comment-ல date போடுங்க. அது உங்களுக்கே ஒரு promise. || Comment Your Exam Date || big
 இது ஒரு educational video மட்டும் தான். Subscribe and Follow பண்ண மறக்காதீங்க. Thank you! || Subscribe & Follow || big

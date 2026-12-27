@@ -1,5 +1,5 @@
-# title: Mutual Fund Distributor-க்கு எவ்வளவு வருமானம்? | NISM V-A Unit 6
-# desc: NISM Series V-A Unit 6 part 1: distribution channels, ARN and EUIN, trail commission in numbers, the 2026 incentive for new investors, what is not allowed, distributor vs adviser and practice questions.
+# title: Mutual Fund Distributor-க்கு எவ்வளவு வருமானம்? | NISM V-A
+# desc: NISM Series V-A: distribution channels, ARN and EUIN, trail commission in numbers, the 2026 incentive for new investors, what is not allowed, distributor vs adviser and practice questions.
 # short: 1-7,34-48
 # src: https://www.nism.ac.in/curriculum-mutual-fund-distributors/ ; https://www.freepressjournal.in/business/sebi-extends-deadline-for-new-mf-distributor-incentives-additional-commission-structure-to-start-from-march-1 ; https://www.outlookbusiness.com/news/sebi-scraps-transaction-charges-for-mutual-fund-distributors
 [Hook | coconut tree with one ripe coconut falling each month]
@@ -11,7 +11,7 @@ Mutual fund distributor-ஓட வருமானமும், இதே மா�
 உண்மையான calculation போடலாம். மிகைப்படுத்தாம. || Real Numbers, No Hype || big
 This is Jeeva, welcome to Money Mastery Tamil! || Money Mastery Tamil || big
 இது ஒரு educational video மட்டும் தான். வருமானத்துக்கு guarantee இல்ல. || Educational Only. No Income Guarantee ||
-NISM Series 5A, Unit 6. Fund distribution. || Unit 6: Distribution || big
+NISM Series 5A, Mutual Fund exam. Fund distribution. || Distribution || big
 இன்னைக்கு நாம 5 things பாக்கப் போறோம். || Today: 5 Things || big
 (gap)
 Number 1, யார் யார் விக்கிறாங்க? || Who Sells Funds? || list:1
@@ -194,5 +194,5 @@ Summary. ARN bus. EUIN badge. Trail தென்னை மரம். || Bus, Bad
 Customer நல்லா இருந்தா தான், மரம் காய்க்கும். || The Customer's Growth is Your Fruit || big
 இது educational video மட்டும் தான். முதலீடு பண்றதுக்கு முன்னாடி, SEBI registered adviser கிட்ட கேளுங்க. || Educational Only. Consult a SEBI Registered Adviser ||
 Part time-ஆ இதை பண்ண யோசிக்கிறீங்களா? Yes, no comment பண்ணுங்க. || Would You Do it Part Time? || big
-அடுத்த video-ல, Unit 6 part 2. தப்பா வித்தா என்ன தண்டனை? ஒரு உண்மையான மாதிரி கதை. || Next: Mis-selling, a Case Story ||
+இதோட அடுத்த topic-ஐ, அடுத்த video-ல பாக்கலாம். || Next Topic: Next Video ||
 Subscribe and Follow பண்ண மறக்காதீங்க. Thank you! || Subscribe & Follow || big

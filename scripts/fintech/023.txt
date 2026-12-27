@@ -1,5 +1,5 @@
-# title: 2:59 PM vs 3:01 PM. 2 Minutes-ல விலை மாறும்! | NISM V-A Unit 7 Chapter 2
-# desc: NISM Series V-A Unit 7 part 2: applicable NAV and cut-off times in 2026 for equity, debt, liquid and overnight funds, when money must reach, SIP dates, holidays, switches, with timelines, memory trick and practice questions.
+# title: 2:59 PM vs 3:01 PM. 2 Minutes-ல விலை மாறும்! | NISM V-A
+# desc: NISM Series V-A: applicable NAV and cut-off times in 2026 for equity, debt, liquid and overnight funds, when money must reach, SIP dates, holidays, switches, with timelines, memory trick and practice questions.
 # short: 1-7,18-32
 # src: https://www.bajajamc.com/knowledge-centre/articles/mutual-fund-cut-off-time-and-its-significance ; https://www.tatamutualfund.com/blogs/what-mutual-fund-cut-time-and-why-it-important
 [Hook | two friends at phones, wall clock near three]
@@ -10,7 +10,7 @@
 இதுக்கு பேரு cut off time. Exam-ல கண்டிப்பா வரும். || Cut-off Time: a Sure Exam Topic || warn
 This is Jeeva, welcome to Money Mastery Tamil! || Money Mastery Tamil || big
 இது ஒரு educational video மட்டும் தான். எந்த fund-ஐயும் recommend பண்ணல. || Educational Video Only ||
-NISM Series 5A, Unit 7, part 2. || Unit 7, Chapter 2 || big
+NISM Series 5A, Mutual Fund exam. || NISM V-A || big
 இன்னைக்கு நாம 5 things பாக்கப் போறோம். || Today: 5 Things || big
 (gap)
 Number 1, 3 PM rule. || The 3 PM Rule || list:1
@@ -194,5 +194,5 @@ Liquid வாங்க, 1:30. நேத்து NAV. || Liquid Buy: 1:30, Yeste
 Overnight online விக்க, 7 PM. || Overnight Online Sell: 7 PM || list:3
 இது educational video மட்டும் தான். முதலீடு பண்றதுக்கு முன்னாடி, SEBI registered adviser கிட்ட கேளுங்க. || Educational Only. Consult a SEBI Registered Adviser ||
 நாலாவது question சரியா சொன்னீங்களா? உண்மையை comment பண்ணுங்க! || Did You Get Q4? || big
-அடுத்த video-ல, expense ratio. 2026-ல புதுசா வந்த BER-னா என்ன? || Next: Expense Ratio and the New BER ||
+இதோட அடுத்த topic-ஐ, அடுத்த video-ல பாக்கலாம். || Next Topic: Next Video ||
 Subscribe and Follow பண்ண மறக்காதீங்க. Thank you! || Subscribe & Follow || big

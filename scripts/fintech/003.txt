@@ -153,6 +153,6 @@ Broker, exchange, clearing, depository, SEBI. || Market Chain || list:2
 Return-ல dividend-ஐ சேருங்க. Standard deviation, ஆட்டத்தோட அளவு. || Return + Risk || list:3
 Compounding-ல time தான் hero. || Time = Hero || list:4
 Registration check, SCORES. || Stay Safe || list:5
-அடுத்த video-ல, Mutual Fund exam, Unit 1. பணத்தை சேமிச்சா ஏழை ஆகிடுவீங்களா? Calculator-ஓட பாக்கலாம். || Next: Mutual Fund Unit 1 || 
+இதோட அடுத்த topic-ஐ, அடுத்த video-ல பாக்கலாம். || Next Topic: Next Video ||
 3 questions-ல எத்தனை correct? Comment பண்ணுங்க. || Your Score out of 3? || big
 இது ஒரு educational video மட்டும் தான். Subscribe and Follow பண்ண மறக்காதீங்க. Thank you! || Subscribe & Follow || big

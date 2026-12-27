@@ -1,5 +1,5 @@
-# title: 20 Questions-ல எத்தனை? NISM V-A Unit 5 Full Practice Test
-# desc: NISM Series V-A Unit 5 full practice test: 20 questions on SID, SAI, KIM, NFO, fundamental attributes, riskometer and factsheet, every answer explained with a shortcut.
+# title: 20 Questions-ல எத்தனை? NISM V-A Full Practice Test
+# desc: NISM Series V-A practice test: 20 questions on SID, SAI, KIM, NFO, fundamental attributes, riskometer and factsheet, every answer explained with a shortcut.
 # short: 1-6,11-24
 # src: https://www.nism.ac.in/curriculum-mutual-fund-distributors/ ; https://bullwiser.com/nism-va/chapter-5-scheme-related-information/
 [Hook | exam hall clock, one empty chair with your name]
@@ -7,7 +7,7 @@ Exam hall. உங்க முன்னாடி 100 questions. Pass ஆக 50 m
 படிச்சது எல்லாம் ஞாபகம் இருக்கா? || Do You Remember it All? || big
 இன்னைக்கு பாடம் இல்ல. Test! 20 questions. || No Lesson Today. TEST! || big
 ஒரு paper, ஒரு pen எடுங்க. Score எழுதிட்டே வாங்க. || Paper, Pen, Write Your Score || tick
-15-க்கு மேல வந்தா, Unit 5 உங்க கையில. || 15+ = Unit 5 is Yours || big
+15-க்கு மேல வந்தா, இந்த topic உங்க கையில. || 15+ = It is Yours || big
 This is Jeeva, welcome to Money Mastery Tamil! || Money Mastery Tamil || big
 இது ஒரு educational video மட்டும் தான். எந்த fund-ஐயும் recommend பண்ணல. || Educational Video Only ||
 4 rounds இருக்கு. ஒவ்வொரு round-லயும் 5 questions. || 4 Rounds × 5 = 20 || calc:4*5=20
@@ -123,7 +123,7 @@ Question 19. NAV 40. IDCW 2 rupees கொடுத்தாங்க. அடு�
 Question 20. கடைசி question. ஒரு share fund-ல 7%. அது 20% decrease ஆனா, NAV எவ்வளவு விழும்? || Q20. 7% Weight, 20% Fall? || quiz:1.4%
 (gap)
 7 into 20, divided by 100. 1.4%. || 7 × 20 ÷ 100 = 1.4% || calc:7*20/100=1.4
-இது Unit 4 question! பழசையும் மறக்க கூடாது-னு தான் கேட்டேன். || That was Unit 4! || big
+இது வேற topic question! பழசையும் மறக்க கூடாது-னு தான் கேட்டேன். || That was Another Topic! || big
 [Bonus | golden envelope with five cards inside]
 இன்னும் energy இருக்கா? ஒரு bonus round. Case study. || Bonus Round: Case Study || big
 ராஜா அண்ணா, 45 years. 3 years-ல பொண்ணு கல்யாணம். கையில 6 lakh இருக்கு. || Raja, 45: Wedding in 3 Years, ₹6 Lakh || big
@@ -143,7 +143,7 @@ Fourth, KIM, SID பத்தி பேசவே இல்ல. || No Word About 
 இந்த thematic fund 40% decrease ஆனா? 6 lakh, 3 lakh 60 thousand ஆகும். கல்யாணம் காத்திருக்குமா? || 40% Fall: ₹6 Lakh → ₹3.6 Lakh || calc:6*0.60=3.6
 Exam-ல இப்படி case questions-ம் வரும். முதல்ல goal, நேரம், risk. அப்புறம் தான் fund. || Goal → Time → Risk → Fund || flow
 [Formula | blackboard with four short formulas]
-Unit 5-ஓட 4 formulas. ஒரே மூச்சுல பாத்துடலாம். || 4 Formulas || big
+முக்கியமான 4 formulas. ஒரே மூச்சுல பாத்துடலாம். || 4 Formulas || big
 (gap)
 Units. பணம் divided by NAV. || Units = Money ÷ NAV || list:1
 (gap)
@@ -202,7 +202,7 @@ Score எண்ணுங்க. || Count Your Score || big
 (gap)
 10 to 14. Pass தான். தப்பானதை மட்டும் மறுபடியும் பாருங்க. || 10-14: Pass. Redo the Wrong Ones || list:3
 (gap)
-10-க்கு கீழ. Unit 5-ஓட முதல் ரெண்டு video-ஐயும் இன்னொரு முறை பாருங்க. அப்புறம் இதே test. || Under 10: Watch Both Again || list:4
+10-க்கு கீழ. SID, SAI, NFO topics-ஐ இன்னொரு முறை பாருங்க. அப்புறம் இதே test. || Under 10: Watch Both Again || list:4
 [Revision | calendar with four dates circled]
 இந்த marks மறக்காம இருக்க, ஒரு revision trick. || Revision Trick || big
 இன்னைக்கு ஒரு முறை. 1 day கழிச்சு. 7 days கழிச்சு. 30 days கழிச்சு. || Today, 1 Day, 7 Days, 30 Days || flow
@@ -210,8 +210,7 @@ Score எண்ணுங்க. || Count Your Score || big
 இதுக்கு பேரு spaced repetition. மூளை, மறுபடியும் வர்றதை தான் முக்கியம்-னு நினைக்கும். || Spaced Repetition || big
 நேத்து சாப்பிட்டது மறந்துடும். ஆனா தினமும் போற road மறக்குமா? || You Never Forget the Daily Road || compare
 [Close | bookmark placed in a workbook]
-Unit 5 முடிஞ்சது! 12-ல 5 முடிச்சாச்சு. || 5 of 12 Units Done! || calc:12-5=7
 இது educational video மட்டும் தான். முதலீடு பண்றதுக்கு முன்னாடி, SEBI registered adviser கிட்ட கேளுங்க. || Educational Only. Consult a SEBI Registered Adviser ||
 20-க்கு எத்தனை? உண்மையை comment பண்ணுங்க. || Your Score out of 20? || big
-அடுத்த video-ல Unit 6. Mutual fund distributor-க்கு மாசம் எவ்வளவு வருமானம் வரும்? Calculation-ஓட. || Next: How Much does a Distributor Earn? ||
+இதோட அடுத்த topic-ஐ, அடுத்த video-ல பாக்கலாம். || Next Topic: Next Video ||
 Subscribe and Follow பண்ண மறக்காதீங்க. Thank you! || Subscribe & Follow || big

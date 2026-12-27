@@ -1,5 +1,5 @@
-# title: Calculator எடுங்க! 20 Calculation Test | NISM V-A Unit 7 Practice
-# desc: NISM Series V-A Unit 7 practice test: 20 questions on NAV, applicable NAV, cut-off times, BER slabs, exit load, stamp duty and side pocketing, every answer worked out with a shortcut.
+# title: Calculator எடுங்க! 20 Calculation Test | NISM V-A Practice
+# desc: NISM Series V-A practice test: 20 questions on NAV, applicable NAV, cut-off times, BER slabs, exit load, stamp duty and side pocketing, every answer worked out with a shortcut.
 # short: 1-6,9-24
 # src: https://www.nism.ac.in/curriculum-mutual-fund-distributors/ ; https://dhanvantree.com/knowledge-base/expense-ratio/
 [Hook | calculator, pencil and a timer on a desk]
@@ -11,7 +11,7 @@ Calculation-ல! கஷ்டம்-ங்கிறதால இல்ல. ப�
 ஒவ்வொண்ணுக்கும் ஒரு shortcut-ம் சொல்றேன். || A Shortcut for Each || tick
 This is Jeeva, welcome to Money Mastery Tamil! || Money Mastery Tamil || big
 இது ஒரு educational video மட்டும் தான். || Educational Video Only ||
-NISM Series 5A, Unit 7 practice test. Paper, pen, calculator, ready? || Unit 7 Practice: Ready? || big
+NISM Series 5A, practice test. Paper, pen, calculator, ready? || Practice: Ready? || big
 (gap)
 [Round 1 | biryani pot and plates]
 Round 1. NAV. பிரியாணி அண்டா ஞாபகம் இருக்கா? || Round 1: NAV || big
@@ -204,8 +204,7 @@ Score எண்ணுங்க. || Count Your Score || big
 (gap)
 12-க்கு கீழ. கவலை வேண்டாம். நாளைக்கு இதே 20-ஐ மறுபடியும் போடுங்க. நிச்சயம் கூடும். || Under 12: Same 20 Again Tomorrow || list:3
 [Close | calculator switched off, smile]
-Unit 7 முடிஞ்சது! 12-ல 7. || 7 of 12 Units Done! || calc:12-7=5
 இது educational video மட்டும் தான். முதலீடு பண்றதுக்கு முன்னாடி, SEBI registered adviser கிட்ட கேளுங்க. || Educational Only. Consult a SEBI Registered Adviser ||
 கடைசி question சரியா வந்துச்சா? Comment பண்ணுங்க. || Did You Get Q20? || big
-அடுத்த video-ல Unit 8. வரி! 1 year-க்கு முந்தின நாள் வித்தா, எவ்வளவு அதிகம் கட்டணும்? || Next: Tax. One Day can Cost You! ||
+இதோட அடுத்த topic-ஐ, அடுத்த video-ல பாக்கலாம். || Next Topic: Next Video ||
 Subscribe and Follow பண்ண மறக்காதீங்க. Thank you! || Subscribe & Follow || big

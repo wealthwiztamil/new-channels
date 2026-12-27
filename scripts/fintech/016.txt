@@ -1,5 +1,5 @@
-# title: 200 பக்க Document-ஐ 10 Minutes-ல படிக்கிறது எப்படி? | NISM V-A Unit 5
-# desc: NISM Series V-A Unit 5 part 1: SID, SAI and KIM explained with a marriage biodata story, what each contains, update timelines, a 10 minute reading order, red flags, memory tricks and practice questions.
+# title: 200 பக்க Document-ஐ 10 Minutes-ல படிக்கிறது எப்படி? | NISM V-A
+# desc: NISM Series V-A: SID, SAI and KIM explained with a marriage biodata story, what each contains, update timelines, a 10 minute reading order, red flags, memory tricks and practice questions.
 # short: 1-7,22-36
 # src: https://www.nism.ac.in/curriculum-mutual-fund-distributors/ ; https://www.sebi.gov.in/sebi_data/mutualfundfile/sep-2026/1789024197462.pdf ; https://bullwiser.com/nism-va/chapter-5-scheme-related-information/
 [Hook | thick stack of paper beside a small cup of tea]
@@ -12,7 +12,7 @@ Read all scheme related documents carefully. இந்த line-ஐ எத்த�
 இதை கத்துக்கிட்டா, exam marks-ம் வரும், பணமும் பத்திரம். || Exam Marks + Safer Money || tick
 This is Jeeva, welcome to Money Mastery Tamil! || Money Mastery Tamil || big
 இது ஒரு educational video மட்டும் தான். எந்த fund-ஐயும் recommend பண்ணல. || Educational Video Only ||
-NISM Series 5A, Unit 5. Scheme related information. || Unit 5: Scheme Related Information || big
+NISM Series 5A, Mutual Fund exam. Scheme related information. || Scheme Related Information || big
 இன்னைக்கு நாம 4 things பாக்கப் போறோம். || Today: 4 Things || big
 (gap)
 Number 1, 3 documents. SID, SAI, KIM. || SID, SAI, KIM || list:1
@@ -129,7 +129,7 @@ Difference சுமார் 26,600 rupees. || Gap: ₹26,643 || calc:310585-28
 Asset allocation, equity 65% to 80%, debt 20% to 35%. || Equity 65-80%, Debt 20-35% || compare
 என்ன category? || Which Category? || quiz:Aggressive Hybrid
 (gap)
-Aggressive hybrid. Unit 2-ல படிச்சோமே! || Aggressive Hybrid Fund || tick
+Aggressive hybrid. Fund வகைகள்ல இதுவும் ஒண்ணு! || Aggressive Hybrid Fund || tick
 Exit load, 1 year-க்குள்ள வித்தா 1%. || Exit Load: 1% within 1 Year || big
 50,000 rupees போட்டு, 8 months-ல 54,000 ஆகிடுச்சு. வித்தா கையில எவ்வளவு? || ₹54,000, Sold at 8 Months = ? || quiz:₹53,460
 (gap)
@@ -201,5 +201,5 @@ SID, KIM half yearly. SAI yearly. || Half Yearly, Half Yearly, Yearly || list
 Scroll இல்ல, search. 10 minutes போதும். || Search, 10 Minutes || tick
 இது educational video மட்டும் தான். முதலீடு பண்றதுக்கு முன்னாடி, SEBI registered adviser கிட்ட கேளுங்க. || Educational Only. Consult a SEBI Registered Adviser ||
 Homework. ஒரு SID-ஐ download பண்ணி, அந்த ஒரு line-ஐ comment-ல எழுதுங்க. || Homework: Your One Line || big
-அடுத்த video-ல, NFO. 10 rupees-க்கு கிடைக்குது-னா, அது cheap-ஆ? || Next: NFO at ₹10. Cheap? ||
+இதோட அடுத்த topic-ஐ, அடுத்த video-ல பாக்கலாம். || Next Topic: Next Video ||
 Subscribe and Follow பண்ண மறக்காதீங்க. Thank you! || Subscribe & Follow || big

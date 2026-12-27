@@ -1,5 +1,5 @@
-# title: உங்க பணம் வர லேட் ஆனா 15% வட்டி! Mutual Fund-ல உங்க 8 உரிமைகள் | NISM V-A Unit 4 Chapter 1
-# desc: NISM Series V-A Unit 4: legal and regulatory framework. SEBI, AMFI, investor rights, delay interest calculation, SCORES 2.0 and Smart ODR complaint steps, practice questions.
+# title: உங்க பணம் வர லேட் ஆனா 15% வட்டி! Mutual Fund-ல உங்க 8 உரிமைகள் | NISM V-A
+# desc: NISM Series V-A: legal and regulatory framework. SEBI, AMFI, investor rights, delay interest calculation, SCORES 2.0 and Smart ODR complaint steps, practice questions.
 # short: 1-6,33-48
 # src: https://scores.sebi.gov.in/faqs ; https://investor.sebi.gov.in/pdf/investor-charter/mf_amc_amfi.pdf ; https://www.nism.ac.in/curriculum-mutual-fund-distributors/
 [Hook | wall clock and an empty bank passbook line]
@@ -11,7 +11,7 @@ Fund-ஐ வித்தீங்க. 1 lakh rupees. ஒரு வாரம் �
 இது exam-க்கும் வரும், உங்க பாக்கெட்டுக்கும் உதவும். || For the Exam and Your Pocket || 
 This is Jeeva, welcome to Money Mastery Tamil! || Money Mastery Tamil || big
 இது ஒரு educational video மட்டும் தான். எந்த fund-ஐயும் recommend பண்ணல. || Educational Video Only || 
-NISM Series 5A, Unit 4, Chapter 1. || Unit 4, Chapter 1 || big
+NISM Series 5A, Mutual Fund exam. || NISM V-A || big
 இன்னைக்கு நாம 4 things பாக்கப் போறோம். || Today: 4 Things || big
 (gap)
 Number 1, யார் யாரை கட்டுப்படுத்துறாங்க? || Who Controls Whom? || list:1
@@ -90,7 +90,7 @@ Second, இந்த share-ஐ வாங்கு-னு fund manager-க்க�
 Phone number, bank account மாறினா, உடனே update பண்ணுங்க. || Update Phone and Bank || list:2
 KYC உண்மையா கொடுங்க. || Honest KYC || list:3
 [KYC | ID card, photo and a phone selfie]
-Unit 4-ல அடுத்த topic. KYC, PMLA. || KYC and PMLA || big
+அடுத்த topic. KYC, PMLA. || KYC and PMLA || big
 ஒரு bus-ல ஏற ticket மாதிரி, market உள்ள வர KYC. || KYC = Your Entry Ticket || compare
 ஒரு முறை பண்ணா, எல்லா fund house-க்கும் போதும். KRA-ங்கிற இடத்துல அது save ஆகும். || Do it Once: Saved at a KRA || tick
 PMLA-னா? கருப்பு பணம் உள்ள வராம தடுக்கிற சட்டம். || PMLA: Stops Dirty Money || big
@@ -216,6 +216,6 @@ Question 5. SCORES-ல company-க்கு எத்தனை நாள்? || 
 Summary. 3 days, 7 days, 5 days. Redemption, IDCW, statement. || 3, 7, 5 || list:1
 லேட் ஆனா 15%. 1 lakh-க்கு 41 rupees ஒரு நாளைக்கு. || 15% = ₹41 a Day per Lakh || list:2
 Complaint, 21, 15, 15. || 21, 15, 15 || list:3
-அடுத்த video-ல Chapter 2. Fund manager ஒரே share-ல எல்லா பணத்தையும் போடலாமா? SEBI போட்ட limits! || Next: Investment Limits || 
+இதோட அடுத்த topic-ஐ, அடுத்த video-ல பாக்கலாம். || Next Topic: Next Video ||
 இந்த 8 rights-ல, உங்களுக்கு புதுசா தெரிஞ்சது எது? Number-ஐ comment பண்ணுங்க. || Which Right was New? || big
 இது ஒரு educational video மட்டும் தான். Subscribe and Follow பண்ண மறக்காதீங்க. Thank you! || Subscribe & Follow || big

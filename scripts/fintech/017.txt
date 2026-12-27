@@ -1,5 +1,5 @@
-# title: 10 Rupees NFO Cheap-ஆ? இந்த Trap-ல மாட்டாதீங்க! | NISM V-A Unit 5 Chapter 2
-# desc: NISM Series V-A Unit 5 part 2: NFO rules, the ten rupee myth in numbers, fundamental attributes, risk-o-meter levels, factsheet reading and practice questions.
+# title: 10 Rupees NFO Cheap-ஆ? இந்த Trap-ல மாட்டாதீங்க! | NISM V-A
+# desc: NISM Series V-A: NFO rules, the ten rupee myth in numbers, fundamental attributes, risk-o-meter levels, factsheet reading and practice questions.
 # short: 1-6,18-32
 # src: https://www.nism.ac.in/curriculum-mutual-fund-distributors/ ; https://www.sebi.gov.in/sebi_data/mutualfundfile/sep-2026/1789024197462.pdf
 [Hook | two pizza boxes, one cut in four, one cut in eight]
@@ -11,7 +11,7 @@ Sir, புது fund, NAV 10 rupees தான். பழைய fund 200 rupees
 இது உண்மையா? Calculator வச்சு இன்னைக்கு பாத்துடலாம். || True? Let's Calculate || big
 This is Jeeva, welcome to Money Mastery Tamil! || Money Mastery Tamil || big
 இது ஒரு educational video மட்டும் தான். எந்த fund-ஐயும் recommend பண்ணல. || Educational Video Only ||
-NISM Series 5A, Unit 5, part 2. || Unit 5, Chapter 2 || big
+NISM Series 5A, Mutual Fund exam. || NISM V-A || big
 இன்னைக்கு நாம 5 things பாக்கப் போறோம். || Today: 5 Things || big
 (gap)
 Number 1, NFO. || NFO || list:1
@@ -209,5 +209,5 @@ Summary. NAV 10-ஆ, 200-ஆ, முக்கியம் இல்ல. உள�
 15, 5, 30. 20, 25. T, O, T. || 15-5-30, 20-25, T-O-T || list
 இது educational video மட்டும் தான். முதலீடு பண்றதுக்கு முன்னாடி, SEBI registered adviser கிட்ட கேளுங்க. || Educational Only. Consult a SEBI Registered Adviser ||
 உங்களை யாராவது, 10 rupees-னு சொல்லி NFO விக்க வந்திருக்காங்களா? Comment பண்ணுங்க. || Ever Sold an NFO as "Cheap"? || big
-அடுத்த video-ல, Unit 5-ஓட கடைசி பகுதி. Full practice test. || Next: Unit 5 Practice Test ||
+இதோட அடுத்த topic-ஐ, அடுத்த video-ல பாக்கலாம். || Next Topic: Next Video ||
 Subscribe and Follow பண்ண மறக்காதீங்க. Thank you! || Subscribe & Follow || big

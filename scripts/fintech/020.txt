@@ -1,5 +1,5 @@
-# title: 68 வயசு தாத்தாவோட 10 Lakh. யார் தப்பு? | NISM V-A Unit 6 Chapter 2
-# desc: NISM Series V-A Unit 6 part 2: a fictional mis-selling case, the AMFI code of conduct, what happens to a distributor, suitability in five questions, due diligence, how an investor can complain, and practice questions.
+# title: 68 வயசு தாத்தாவோட 10 Lakh. யார் தப்பு? | NISM V-A
+# desc: NISM Series V-A: a fictional mis-selling case, the AMFI code of conduct, what happens to a distributor, suitability in five questions, due diligence, how an investor can complain, and practice questions.
 # short: 1-8,16-32
 # src: https://www.hdfcfund.com/distributor-corner/code-conduct ; https://www.amfiindia.com/locate-distributor/list-of-arn-misselling ; https://cafemutual.com/news/industry/38241-arn-suspensions-and-terminations-rise-over-the-past-year
 [Hook | elderly man on a verandah holding a statement, glasses in hand]
@@ -12,7 +12,7 @@ Market விழுந்தது தான் காரணமா? இல்ல
 இன்னைக்கு நாம ஒரு நீதிபதி மாதிரி இதை விசாரிக்கலாம். || Today, You are the Judge || big
 This is Jeeva, welcome to Money Mastery Tamil! || Money Mastery Tamil || big
 இது ஒரு கற்பனை கதை. Educational video மட்டும் தான். || A Fictional Story. Educational Only ||
-NISM Series 5A, Unit 6, part 2. || Unit 6, Chapter 2 || big
+NISM Series 5A, Mutual Fund exam. || NISM V-A || big
 இன்னைக்கு நாம 5 things பாக்கப் போறோம். || Today: 5 Things || big
 (gap)
 Number 1, விசாரணை. || The Case || list:1
@@ -214,5 +214,5 @@ G, T, R, I, E. 5 questions. || G T R I E || list
 விழுந்தது divided by மிச்சம். || Fall ÷ What's Left || calc:30/70*100=42.9
 இது educational video மட்டும் தான். முதலீடு பண்றதுக்கு முன்னாடி, SEBI registered adviser கிட்ட கேளுங்க. || Educational Only. Consult a SEBI Registered Adviser ||
 உங்களுக்கோ, உங்க வீட்டுல யாருக்கோ இப்படி நடந்திருக்கா? Comment பண்ணுங்க. || Has This Happened at Home? || big
-அடுத்த video-ல, Unit 6 practice test. || Next: Unit 6 Practice Test ||
+இதோட அடுத்த topic-ஐ, அடுத்த video-ல பாக்கலாம். || Next Topic: Next Video ||
 Subscribe and Follow பண்ண மறக்காதீங்க. Thank you! || Subscribe & Follow || big

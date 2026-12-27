@@ -147,7 +147,7 @@ Number 3. Time-ஐ பாக்காம எழுதுறது. 100 questions
 நம்ம series எப்படி போகும்? ஒவ்வொரு module-ஐயும் 4 steps-ல படிக்கப் போறோம். || ஒவ்வொரு Exam-க்கும் 4 படிகள் || big
 Step 1, theory-ஐ கதையா புரிஞ்சுக்கிறது. Step 2, calculation. Step 3, ஞாபகம் வச்சுக்க shortcut. Step 4, இதை real market-ல எப்படி use பண்றது. || கதை → கணக்கு → Shortcut → Real Market || flow
 ஒவ்வொரு video-ம் முடியும்போது, exam மாதிரியே questions வரும். Video-ஐ நிறுத்தி, நீங்க முதல்ல பதில் சொல்லுங்க. || ஒவ்வொரு வீடியோலயும் கேள்விகள் || tick
-அடுத்த video-ல, exam-க்கு register பண்றதுல இருந்து, 30 days study plan வரைக்கும் பாக்கலாம். || அடுத்து: Register + 30 நாள் திட்டம் || 
+இதோட அடுத்த topic-ஐ, அடுத்த video-ல பாக்கலாம். || Next Topic: Next Video ||
 [Summary | desk with a notebook showing a summary]
 Summary. 5A, Mutual Fund, pass 50, negative இல்ல. 15, Research Analyst, pass 60. 8, Derivatives, pass 60. || 5A: 50, 15: 60, 8: 60 || list
 இந்த exams-ஓட official syllabus, register பண்ற link, எல்லாமே description-ல இருக்கு. Click பண்ணி check பண்ணிக்கோங்க. || Official Links: Description-ல || 

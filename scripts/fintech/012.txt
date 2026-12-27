@@ -1,5 +1,5 @@
-# title: Debt, Hybrid, Life Cycle Funds + 12 Practice Questions | NISM V-A Unit 2 Complete
-# desc: NISM Series V-A Unit 2 final part: debt scheme categories, hybrid ranges and life cycle funds as per SEBI's February 26, 2026 circular, with 12 practice questions.
+# title: Debt, Hybrid, Life Cycle Funds + 12 Practice Questions | NISM V-A Complete
+# desc: NISM Series V-A: debt scheme categories, hybrid ranges and life cycle funds as per SEBI's February 26, 2026 circular, with 12 practice questions.
 # short: 1-6,18-31
 # src: https://www.sebi.gov.in/legal/circulars/feb-2026/categorization-and-rationalization-of-mutual-fund-schemes_99983.html ; https://www.nism.ac.in/curriculum-mutual-fund-distributors/
 [Hook | row of loan papers with different calendar pages]
@@ -7,7 +7,7 @@
 Debt fund-லயும் நஷ்டம் வருமா? வரும்! || Can a Debt Fund Lose? Yes! || big
 அவர் எடுத்தது, 10 years கடன் கொடுக்கிற fund. அவருக்கு பணம் வேணும்ங்கிறது 6 months-ல. || Needed in 6 Months, Chose a 10 Year Fund || warn
 Debt fund-ல safe-ஆ இல்லையா-ங்கிறது கேள்வி இல்ல. எவ்வளவு நாள்-ங்கிறது தான் கேள்வி. || The Real Question: How Long? || big
-இன்னைக்கு அந்த calendar-ஐ கத்துக்கிட்டு, Unit 2-வை முடிச்சுடலாம். || Learn the Calendar, Finish Unit 2 || 
+இன்னைக்கு அந்த calendar-ஐ கத்துக்கிட்டு, debt funds-ஐ முழுசா புரிஞ்சுக்கலாம். || Learn the Calendar || 
 This is Jeeva, welcome to Money Mastery Tamil! || Money Mastery Tamil || big
 இது ஒரு educational video மட்டும் தான். எந்த fund-ஐயும் recommend பண்ணல. || Educational Video Only || 
 இன்னைக்கு நாம 4 things பாக்கப் போறோம். || Today: 4 Things || big
@@ -125,7 +125,7 @@ Equity, debt இல்லாம, gold, silver-க்கும் ETF இரு�
 99.5% purity-க்கு மேல இருக்குற உண்மையான gold-ஐ fund வாங்கி வைக்கும். உங்களுக்கு units. || Fund Holds Real Gold, You Hold Units || flow
 Hybrid funds-லயும் கொஞ்சம் gold, silver ETF வச்சுக்கலாம்-னு புது circular சொல்லுது. || Hybrid Funds can Hold Some Too || tick
 [Compare all | four plates, plain to spicy]
-Unit 2-ஓட எல்லாத்தையும் ஒரே சாப்பாட்டு மேஜையில வைக்கலாம். || All of Unit 2 on One Table || big
+எல்லா fund வகையையும் ஒரே சாப்பாட்டு மேஜையில வைக்கலாம். || All Funds on One Table || big
 Debt fund, தயிர் சாதம். அமைதி. || Debt = Curd Rice || compare
 Hybrid fund, சாம்பார் சாதம். கொஞ்சம் காரம். || Hybrid = Sambar Rice || compare
 Equity fund, காரமான பிரியாணி. || Equity = Spicy Biryani || compare
@@ -153,7 +153,7 @@ Customer. அப்போ நான் எப்படி தேர்ந்த�
 (gap)
 பதில். உங்க பணம் எவ்வளவு விழுந்தா உங்களுக்கு தாங்கும்? 10%-ஆ, 20%-ஆ? அதுல இருந்து ஆரம்பிக்கலாம். || "How Big a Fall can You Take? Start There" || tick
 [Trap round | three small traps on a path]
-Practice-க்கு முன்னாடி, Unit 2-ல அடிக்கடி மாட்டிக்கிற 3 traps. || 3 Exam Traps || big
+Practice-க்கு முன்னாடி, இதுல அடிக்கடி மாட்டிக்கிற 3 traps. || 3 Exam Traps || big
 (gap)
 Trap 1. Liquid fund-ம் overnight fund-ம் ஒண்ணு இல்ல. 91 days, 1 day. || Liquid ≠ Overnight || list:1
 (gap)
@@ -162,7 +162,7 @@ Trap 2. Aggressive hybrid-ஐ equity fund-னு போட்டுடாதீ�
 Trap 3. Corporate bond fund-ல AA plus-க்கு மேல. Credit risk-ல AA-வும், அதுக்கு கீழயும். அந்த ஒரு plus தான் difference! || AA+ or AA: One Plus Sign! || list:3
 Question-ல rating பாத்ததும், plus இருக்கானு முதல்ல பாருங்க. || Look for the Plus First || tick
 [4 Practice A | question paper, pencil, clock]
-Number 4. Unit 2 practice. 12 questions. Paper எடுங்க! || 12 Questions || big
+Number 4. Practice. 12 questions. Paper எடுங்க! || 12 Questions || big
 (gap)
 Question 1. Assets 520 crore, liabilities 20 crore, units 10 crore. NAV? || (520 − 20) ÷ 10? || quiz:50
 (gap)
@@ -213,9 +213,9 @@ Question 12. NFO-ல 10 rupees-க்கு கிடைக்குறதால
 (gap)
 False! Pizza! || False || tick
 [Summary | second bookmark placed in a thick book]
-12-ல 9-க்கு மேல? Unit 2 strong! || 9+ = Strong || big
+12-ல 9-க்கு மேல? super strong! || 9+ = Strong || big
 2 of 12 units முடிஞ்சது. நீங்க இவ்வளவு தூரம் வந்துட்டீங்க. || 2 of 12 Units Done || tick
 Debt, calendar. Hybrid, காரம். Life cycle, autopilot. || Calendar, Spice, Autopilot || list
-அடுத்த video-ல Unit 3. உங்க பணத்தோட AMC ஓடிட்டா என்ன ஆகும்? பயப்படாதீங்க, அங்க 5 guards இருக்காங்க! || Next: Who Guards Your Money? || 
+இதோட அடுத்த topic-ஐ, அடுத்த video-ல பாக்கலாம். || Next Topic: Next Video ||
 உங்க score எவ்வளவு? Comment பண்ணுங்க. || Comment Your Score || big
 இது ஒரு educational video மட்டும் தான். Subscribe and Follow பண்ண மறக்காதீங்க. Thank you! || Subscribe & Follow || big

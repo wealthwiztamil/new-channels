@@ -1,5 +1,5 @@
-# title: 13 Equity Funds ஒரே கதையில்! Large, Mid, Small, Flexi, ELSS | NISM V-A Unit 2 Chapter 3
-# desc: NISM Series V-A Unit 2: equity scheme categories with minimum allocation as per SEBI's February 26, 2026 circular. Memory story, calculation, practice questions.
+# title: 13 Equity Funds ஒரே கதையில்! Large, Mid, Small, Flexi, ELSS | NISM V-A
+# desc: NISM Series V-A: equity scheme categories with minimum allocation as per SEBI's February 26, 2026 circular. Memory story, calculation, practice questions.
 # short: 1-6,17-31
 # src: https://www.sebi.gov.in/legal/circulars/feb-2026/categorization-and-rationalization-of-mutual-fund-schemes_99983.html ; https://www.nism.ac.in/curriculum-mutual-fund-distributors/
 [Hook | cricket ground with players of different sizes]
@@ -11,7 +11,7 @@
 பழைய video, பழைய PDF பாத்து போனா, தப்பான answer போடுவீங்க! || Old PDF = Wrong Answer || warn
 This is Jeeva, welcome to Money Mastery Tamil! || Money Mastery Tamil || big
 இது ஒரு educational video மட்டும் தான். எந்த fund-ஐயும் recommend பண்ணல. || Educational Video Only || 
-Unit 2, Chapter 3. இன்னைக்கு நாம 4 things பாக்கப் போறோம். || Today: 4 Things || big
+இன்னைக்கு நாம 4 things பாக்கப் போறோம். || Today: 4 Things || big
 (gap)
 Number 1, large, mid, small-னா என்ன? || Large, Mid, Small || list:1
 (gap)
@@ -124,7 +124,7 @@ Second, இந்த பணம் குறைஞ்சது 5 to 7 years வ�
 Third, ஏற்கனவே இருக்குற fund-ஓட overlap எவ்வளவு? || Overlap with My Other Funds? || list:3
 (gap)
 Fourth, இதை ஏன் வாங்குறேன்-னு ஒரே line-ல சொல்ல முடியுமா? || Can I Say Why in One Line? || list:4
-நாலாவதுக்கு பதில், போன வருஷம் நல்லா கொடுத்துச்சு-னா, Part 4-ல பாத்த recency bias-ஐ திரும்ப பாருங்க! || "It Did Well Last Year" = Recency Bias! || warn
+நாலாவதுக்கு பதில், போன வருஷம் நல்லா கொடுத்துச்சு-னா, அது தான் recency bias! மாட்டிக்காதீங்க! || "It Did Well Last Year" = Recency Bias! || warn
 [Name game | five flash cards face down]
 ஒரு speed round. நான் ஒரு வரி சொல்றேன். நீங்க fund பேரு சொல்லுங்க. || Speed Round! || big
 (gap)
@@ -202,6 +202,6 @@ Summary. 100, 150, மீதி. || 100, 150, Rest || list:1
 80, 65, 35, 25. Style-க்கு எல்லாம் 80. || 80, 65, 35, 25. Style = 80 || list:2
 D V C F S T E. || D-V-C-F-S-T-E || list:3
 முக்கியம். Exam எழுதும்போது உங்க workbook-ல இந்த புது numbers வந்துடுச்சானு check பண்ணுங்க. || Check Your Workbook Version || warn
-அடுத்த video-ல, debt funds, hybrid funds, life cycle fund. Unit 2 முடிச்சுடலாம்! || Next: Debt, Hybrid, Life Cycle || 
+இதோட அடுத்த topic-ஐ, அடுத்த video-ல பாக்கலாம். || Next Topic: Next Video ||
 உங்களுக்கு பிடிச்ச player யாரு? Large, mid, small, comment பண்ணுங்க. || Large, Mid or Small? || big
 இது ஒரு educational video மட்டும் தான். Subscribe and Follow பண்ண மறக்காதீங்க. Thank you! || Subscribe & Follow || big

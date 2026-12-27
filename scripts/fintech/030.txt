@@ -3,7 +3,7 @@
 # short: 1-6,9-24
 # src: https://www.nism.ac.in/curriculum-mutual-fund-distributors/ ; https://files.hdfcfund.com/s3fs-public/2026-06/Tax%20Reckoner%20TY%202026-27_0.pdf
 [Hook | long road with eight milestones, runner near the eighth]
-30 videos. 8 units. ஒரு மாச பயணம்! || 30 Videos, 8 Units, 1 Month! || big
+8 units-ஐயும் ஒண்ணா பாத்தாச்சு! || 8 Units in One Go! || big
 முதல் நாள், mutual fund-னா என்ன-னு கேட்டோம். இன்னைக்கு, tax கணக்கே போடுறோம்! || From "What is a Fund?" to Tax Sums! || big
 இன்னைக்கு grand test. 30 questions. || Grand Test: 30 Questions || big
 முதல் 10, Unit 8 tax. அடுத்த 20, எல்லா units-ல இருந்தும். || 10 on Tax + 20 on Everything || calc:10+20=30
@@ -148,9 +148,9 @@ Debt, money market bonds. || Debt Securities || tick
 (gap)
 24 to 26. Exam-க்கு நல்ல தயாரிப்பு. || 24-26: Well Prepared || list:2
 (gap)
-18 to 23. எந்த unit-ல தப்பு அதிகம்-னு பாருங்க. அந்த video-ஐ மட்டும் திரும்ப பாருங்க. || 18-23: Redo Your Weak Unit || list:3
+18 to 23. எந்த unit-ல தப்பு அதிகம்-னு பாருங்க. அந்த topic-ஐ மட்டும் திரும்ப பாருங்க. || 18-23: Redo Your Weak Unit || list:3
 (gap)
-18-க்கு கீழ. பயப்படாதீங்க. Playlist-ஐ முதல்ல இருந்து, நாளைக்கு ஒண்ணு. || Under 18: Restart, One a Day || list:4
+18-க்கு கீழ. பயப்படாதீங்க. எல்லா topics-ஐயும் ஒரு தடவை திரும்ப பாருங்க, நாளைக்கு ஒண்ணு. || Under 18: Restart, One a Day || list:4
 [Trick round | magician's hat with five cards]
 Score கம்மியா இருந்தாலும், அதிகமா இருந்தாலும், இது எல்லாருக்கும். 8 trap questions! || 8 Trap Questions for Everyone! || big
 (gap)
@@ -253,4 +253,4 @@ Center, தேதி, நேரம் நீங்களே தேர்ந்�
 நீங்க exam எழுதலனாலும், உங்க பணத்தை இனிமே யாரும் ஏமாத்த முடியாது. அது தான் உண்மையான pass! || Nobody can Fool You Now: the Real Pass! || big
 இது educational video மட்டும் தான். முதலீடு பண்றதுக்கு முன்னாடி, SEBI registered adviser கிட்ட கேளுங்க. || Educational Only. Consult a SEBI Registered Adviser ||
 30-க்கு எத்தனை? அதோட, எந்த video உங்களுக்கு ரொம்ப பிடிச்சது? Comment பண்ணுங்க. || Your Score, and Your Favourite Video? || big
-அடுத்த video-ல, Unit 9. Subscribe and Follow பண்ண மறக்காதீங்க. Thank you! || Next: Unit 9. Subscribe & Follow || big
+இதோட அடுத்த topic-ஐ, அடுத்த video-ல பாக்கலாம். || Next Topic: Next Video ||

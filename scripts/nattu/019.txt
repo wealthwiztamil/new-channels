@@ -115,5 +115,5 @@ Number 5, பழைய battery-ஐ குப்பையில போடாத�
 Summary. Battery ஆறு. Inverter அதை ஊஞ்சல் ஆக்கும். || River → Swing || flow
 Ah into 12, அப்புறம் 0.64, divided by watts. அது தான் hours. || Ah × 12 × 0.64 ÷ Watts = Hours || big
 உங்க battery எத்தனை Ah? எத்தனை மணி நேரம் வரும்? Calculate பண்ணி comment பண்ணுங்க! || Your Hours? Comment! || big
-அடுத்த video-ல தேனீ. ஒரு ஸ்பூன் தேனுக்கு எத்தனை தேனீ வேலை செய்யணும்? || Next: The Honey Bee ||
+இதோட அடுத்த topic-ஐ, அடுத்த video-ல பாக்கலாம். || Next Topic: Next Video ||
 Subscribe and Follow பண்ண மறக்காதீங்க. Thank you! || Subscribe & Follow || big

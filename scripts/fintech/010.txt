@@ -1,5 +1,5 @@
-# title: Open, Close, Active, Passive: எந்த Fund எதுக்கு? | NISM V-A Unit 2 Chapter 2
-# desc: NISM Series V-A Unit 2: classification of mutual funds by structure and by management. Index fund vs ETF, tracking error calculation, 2026 SEBI groups, practice questions.
+# title: Open, Close, Active, Passive: எந்த Fund எதுக்கு? | NISM V-A
+# desc: NISM Series V-A: classification of mutual funds by structure and by management. Index fund vs ETF, tracking error calculation, 2026 SEBI groups, practice questions.
 # short: 1-6,33-46
 # src: https://www.nism.ac.in/curriculum-mutual-fund-distributors/ ; https://www.sebi.gov.in/legal/circulars/feb-2026/categorization-and-rationalization-of-mutual-fund-schemes_99983.html
 [Hook | train station and bus stop side by side]
@@ -11,7 +11,7 @@ Mutual fund-னா எப்போ வேணாலும் எடுக்க�
 இன்னைக்கு fund-ஓட வகைகளை, bus, train வச்சு புரிஞ்சுக்கலாம். || Fund Types with Bus and Train || 
 This is Jeeva, welcome to Money Mastery Tamil! || Money Mastery Tamil || big
 இது ஒரு educational video மட்டும் தான். எந்த fund-ஐயும் recommend பண்ணல. || Educational Video Only || 
-NISM Series 5A, Unit 2, Chapter 2. || Unit 2, Chapter 2 || big
+NISM Series 5A, Mutual Fund exam. || NISM V-A || big
 இன்னைக்கு நாம 4 things பாக்கப் போறோம். || Today: 4 Things || big
 (gap)
 Number 1, open, close, interval. || By Structure || list:1
@@ -81,7 +81,7 @@ Life cycle funds. இது புதுசு! || Life Cycle: New! || list:4
 Other schemes. Index fund, ETF, fund of funds. || Other: Index, ETF, Fund of Funds || list:5
 E D H L O. Ellarum Dosai, Hotel-La Order! || E-D-H-L-O || big
 முன்னாடி 4-வது இடத்துல solution oriented-னு இருந்துச்சு. Children's fund, retirement fund. அது இப்போ நிறுத்திட்டாங்க. || Solution Oriented: Discontinued || warn
-Life cycle fund-னா என்ன? போன video-ல பாத்த glide path ஞாபகம் இருக்கா? Goal date பக்கத்துல வரும்போது, equity தானா குறையும். || Life Cycle = Automatic Glide Path || flow
+Life cycle fund-னா என்ன? Glide path-னு ஒண்ணு இருக்கு. Goal date பக்கத்துல வரும்போது, equity தானா குறையும். || Life Cycle = Automatic Glide Path || flow
 Flight தானா இறங்குற மாதிரி. Autopilot! || Like Autopilot Landing || compare
 உங்க workbook-ல இன்னும் பழைய groups இருக்கலாம். Exam-க்கு உங்க workbook version-ஐ பாருங்க. Real life-க்கு இந்த புது list. || Exam: Your Workbook. Real Life: New List || warn
 [Fund of funds | tiffin carrier with other tiffin boxes inside]
@@ -89,7 +89,7 @@ Fund of funds-னா? இது share வாங்காது. மத்த mut
 Tiffin box-க்குள்ள, இன்னும் 3 tiffin box மாதிரி. || Tiffin Boxes inside a Tiffin Box || compare
 வெளிநாட்டு fund-ல போட இது ஒரு easy வழி. ஆனா உள்ள இருக்குற fund-ஓட செலவும் சேரும். || Easy Foreign Access, but Two Layers of Cost || warn
 [History | old black and white building turning modern]
-Unit 2-ல ஒரு பகுதி, industry-ஓட வளர்ச்சி கதை. சின்னதா பாக்கலாம். || Growth of the Industry || big
+இதுல ஒரு பகுதி, industry-ஓட வளர்ச்சி கதை. சின்னதா பாக்கலாம். || Growth of the Industry || big
 (gap)
 1964. UTI வந்துச்சு. நாட்டோட first mutual fund. || 1964: UTI, the First || list:1
 (gap)
@@ -193,6 +193,6 @@ Fund of funds. Tiffin box! || Fund of Funds || tick
 Summary. Open, town bus. Close, flight. Interval, special train. || Bus, Flight, Special Train || list:1
 Active, chef. Passive, recipe card. || Chef or Recipe Card || list:2
 E D H L O, 5 groups. || E-D-H-L-O || list:3
-அடுத்த video-ல, 13 equity funds. Large, mid, small, flexi, focused. எல்லாத்தையும் ஒரே கதையில! || Next: 13 Equity Funds in One Story || 
+இதோட அடுத்த topic-ஐ, அடுத்த video-ல பாக்கலாம். || Next Topic: Next Video ||
 நீங்க active-ஆ, passive-ஆ? Comment பண்ணுங்க. || Active or Passive? || big
 இது ஒரு educational video மட்டும் தான். Subscribe and Follow பண்ண மறக்காதீங்க. Thank you! || Subscribe & Follow || big

@@ -1,5 +1,5 @@
-# title: Distributor Exam: 20 Questions, 4 Customers | NISM V-A Unit 6 Practice
-# desc: NISM Series V-A Unit 6 practice test: ARN, EUIN, trail commission sums, 2026 incentive rules, code of conduct and four customer case studies, each answer explained.
+# title: Distributor Exam: 20 Questions, 4 Customers | NISM V-A Practice
+# desc: NISM Series V-A practice test: ARN, EUIN, trail commission sums, 2026 incentive rules, code of conduct and four customer case studies, each answer explained.
 # short: 1-6,10-24
 # src: https://www.nism.ac.in/curriculum-mutual-fund-distributors/ ; https://www.freepressjournal.in/business/sebi-extends-deadline-for-new-mf-distributor-incentives-additional-commission-structure-to-start-from-march-1
 [Hook | shop shutter opening, four people waiting outside]
@@ -10,7 +10,7 @@ Ready-யா? 20 questions, 4 customers. || 20 Questions, 4 Customers || calc:4*
 Paper, pen எடுங்க. || Paper, Pen || tick
 This is Jeeva, welcome to Money Mastery Tamil! || Money Mastery Tamil || big
 இது ஒரு educational video மட்டும் தான். கதைகள் கற்பனை. || Educational Only. Fictional Stories ||
-NISM Series 5A, Unit 6 practice test. || Unit 6 Practice Test || big
+NISM Series 5A, practice test. || Practice Test || big
 (gap)
 [Round 1 | wall with a framed certificate and a number plate]
 Customer வர்றதுக்கு முன்னாடி, warm up. 5 quick questions. || Warm Up: 5 Quick Ones || big
@@ -180,7 +180,7 @@ Mail 2. "என் bank account மாத்தணும். புது accoun
 Mail 3. "உங்க சேவைக்கு நன்றி. என் தம்பியையும் பாப்பீங்களா?" || Mail 3: "Will You Meet My Brother?" || list:3
 இது தான் உங்க உண்மையான சம்பளம்! || Your Real Salary! || big
 [Table | clean chart on a blackboard]
-ஒரே பக்கத்துல Unit 6. Screenshot எடுங்க. || Screenshot This: Unit 6 || big
+ஒரே பக்கத்துல எல்லாம். Screenshot எடுங்க. || Screenshot This || big
 ARN, 3 years, AMFI. || ARN: AMFI, 3 Years || list:1
 EUIN, விக்கிற ஆளுக்கு. || EUIN: the Person || list:2
 Upfront இல்ல, trail மட்டும். || Trail Only || list:3
@@ -210,8 +210,7 @@ ARN காட்ட மறுத்தா, அங்கேயே கிளம்
 (gap)
 2 lakh 40 thousand-ல 1%, 2,400. ஆனா limit 2,000 தான்! || 1% = ₹2,400, Capped at ₹2,000 || calc:20000*12*0.01=2400
 [Close | shutter half closed at evening, tidy desk]
-முதல் நாள் முடிஞ்சது! Unit 6-ம் முடிஞ்சது. 12-ல 6. பாதி தூரம்! || 6 of 12 Units: Halfway! || calc:12-6=6
 இது educational video மட்டும் தான். முதலீடு பண்றதுக்கு முன்னாடி, SEBI registered adviser கிட்ட கேளுங்க. || Educational Only. Consult a SEBI Registered Adviser ||
 எந்த customer உங்களை அதிகம் யோசிக்க வச்சார்? 1, 2, 3, 4? Comment பண்ணுங்க. || Which Customer was Hardest? || big
-அடுத்த video-ல Unit 7. NAV-ஐ தினமும் இரவு எப்படி கணக்கு போடுறாங்க? || Next: How NAV is Calculated Every Night ||
+இதோட அடுத்த topic-ஐ, அடுத்த video-ல பாக்கலாம். || Next Topic: Next Video ||
 Subscribe and Follow பண்ண மறக்காதீங்க. Thank you! || Subscribe & Follow || big
