@@ -22,6 +22,7 @@ jobs:
           YT_REFRESH_NATTU: ${{ secrets.YT_REFRESH_NATTU }}
           YT_REFRESH_GTC: ${{ secrets.YT_REFRESH_GTC }}
           YT_REFRESH_MONEY: ${{ secrets.YT_REFRESH_MONEY }}
+          YT_REFRESH_KALAM: ${{ secrets.YT_REFRESH_KALAM }}
           IG_TOKEN_FINTECH: ${{ secrets.IG_TOKEN_FINTECH }}
           IG_TOKEN_VAZHI: ${{ secrets.IG_TOKEN_VAZHI }}
           IG_TOKEN_WALLET: ${{ secrets.IG_TOKEN_WALLET }}
