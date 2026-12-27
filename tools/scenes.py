@@ -11,16 +11,17 @@ def clean(p):
     q=', '.join(x for x in q if x) or p;return re.sub(r'\b(street|sign ?board|shop) sign\b|\bsign board\b','blank sign board without writing',re.sub(r'old Tamil letters','an old weathered stone',q))
 hid=lambda c,p:'ft_'+hashlib.sha1((c+'|'+clean(p).lower()).encode()).hexdigest()[:12]
 def scenes(c,n):return [b['pic'] for b in lint.parse(f'{R}/scripts/{c}/{n:03d}.txt')[1] if b['pic'] and not re.match('end$|முடிவு',b['name'],re.I)]
+def longer(c,n):return [b['pic'] for b in lint.parse(f'{R}/scripts/{c}/{n:03d}.txt')[1] if c in('kalam','vazhi','nattu') and b['pic'] and not re.match('end$|முடிவு',b['name'],re.I) and sum(bool(x) for x in b['lines'])>2]
 def flux(o,what,model='@cf/black-forest-labs/flux-2-klein-4b'):
     b=uuid.uuid4().hex;F=dict(prompt=what,width='1280',height='720');d=''.join(f'--{b}\r\nContent-Disposition: form-data; name="{k}"\r\n\r\n{v}\r\n' for k,v in F.items())+f'--{b}--\r\n'
     r=json.load(urllib.request.urlopen(urllib.request.Request(f"https://api.cloudflare.com/client/v4/accounts/{g('CF_ACCOUNT_ID')}/ai/run/{model}",d.encode(),{'Authorization':'Bearer '+g('CF_API_TOKEN'),'Content-Type':'multipart/form-data; boundary='+b}),timeout=180));open(o,'wb').write(base64.b64decode(r['result']['image']))
 def pictures(D,W):
     os.makedirs(D,exist_ok=True);new=0
     for c,n in W:
-        for p in scenes(c,n):
-            f=f'{D}/{hid(c,p)}.jpg'
+        for p,far in [(p,'') for p in scenes(c,n)]+[(p,'b') for p in longer(c,n)]:   # b: the same scene once more from another side, for scenes with many lines
+            f=f'{D}/{hid(c,p)}{far}.jpg'
             if os.path.exists(f):continue
-            q=re.sub(r'\b(a |the )?(teacher|three men|the three men)\b','a man',clean(p))
+            q=re.sub(r'\b(a |the )?(teacher|three men|the three men)\b','a man',clean(p))+(', seen from another side and distance' if far else '')
             for k in range(3):
                 try:flux(f,f'Realistic photograph: {q}. {LOOK[c]}. Natural, believable, sharp, 35mm photo. Any person is an adult man, modestly dressed. No text, no letters, no numbers, no logos, no watermark.');new+=1;break
                 except urllib.error.HTTPError as e:
@@ -46,8 +47,8 @@ def find(c,p,used):
         try:J=json.loads(get('https://pixabay.com/api/videos/?'+urllib.parse.urlencode(dict(key=g('PIXABAY_API_KEY'),q=q,per_page=20,safesearch='true',min_width=1280))))
         except Exception as e:print('Pixabay:',type(e).__name__,getattr(e,'code',''));return None
         for v in J['hits']:
-            T=v['tags'].lower();ok=sum(x[:5] in T for x in w[:3])
-            if v['id'] in used or ok<min(2,len(w)) or v['duration']<5 or re.search('woman|girl|bikini|dance|logo|flag',T):continue
+            T=v['tags'].lower();ok=sum(x in re.split(r'[^a-z]+',T) for x in w[:3])
+            if v['id'] in used or len(w)<2 or ok<min(3,len(w)) or v['duration']<5 or re.search('woman|girl|bikini|dance|logo|flag',T) or any(a in T and a not in p.lower() for a in 'bird swan duck dog cat insect butterfly animal fish monkey'.split()):continue
             f=v['videos'].get('medium') or v['videos']['large']
             if f.get('width',0)>=1280 and f.get('width',0)>f.get('height',0):used.add(v['id']);return f['url'],'Pixabay'
     return None
