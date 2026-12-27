@@ -2,7 +2,7 @@ name: Voices by themselves
 # Twice a day: collects finished voices, then starts the next ones. Nothing starts for a script that is not in state/auto.json.
 on:
   schedule:
-    - cron: "20 5,11,17,23 * * *"   # 10:50, 16:50, 22:50 and 04:50 IST
+    - cron: "20 1-23/2 * * *"   # every two hours; it asks Kaggle only when a job is 9.5 hours old, so most runs do nothing
   workflow_dispatch:
     inputs:
       only: {description: "test: only ask for the Reel numbers", default: ""}

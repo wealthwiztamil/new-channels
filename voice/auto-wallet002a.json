@@ -3,275 +3,343 @@
 "lines": [
 {
 "id": "wallet002_001",
-"text": "A two thousand dollar credit card balance. You stop using the card. You never miss a payment."
+"text": "A two thousand dollar credit card balance. You stop using the card. You never miss a payment.",
+"rate": 1
 },
 {
 "id": "wallet002_002",
-"text": "You pay exactly what the bank asks for, every month."
+"text": "You pay exactly what the bank asks for, every month.",
+"rate": 1
 },
 {
 "id": "wallet002_003",
-"text": "How long until you're free? Two years? Four?"
+"text": "How long until you're free? Two years? Four?",
+"rate": 1
 },
 {
 "id": "wallet002_004",
-"text": "On a typical card, more than eleven years."
+"text": "On a typical card, more than eleven years.",
+"rate": 1
 },
 {
 "id": "wallet002_005",
-"text": "And it isn't because you did something wrong. It's how the minimum is built."
+"text": "And it isn't because you did something wrong. It's how the minimum is built.",
+"rate": 1
 },
 {
 "id": "wallet002_007",
-"text": "This is education, not financial advice. The numbers are examples, so check your own card's terms."
+"text": "This is education, not financial advice. The numbers are examples, so check your own card's terms.",
+"rate": 1
 },
 {
 "id": "wallet002_008",
-"text": "Let's start with how interest really works. Say your APR is twenty two percent."
+"text": "Let's start with how interest really works. Say your APR is twenty two percent.",
+"rate": 1
 },
 {
 "id": "wallet002_009",
-"text": "APR is a yearly rate. But most cards charge you daily."
+"text": "APR is a yearly rate. But most cards charge you daily.",
+"rate": 1
 },
 {
 "id": "wallet002_010",
-"text": "Twenty two percent, divided by three hundred sixty five, is about six hundredths of one percent a day."
+"text": "Twenty two percent, divided by three hundred sixty five, is about six hundredths of one percent a day.",
+"rate": 1
 },
 {
 "id": "wallet002_011",
-"text": "Sounds tiny. On two thousand dollars, that's about a dollar twenty a day."
+"text": "Sounds tiny. On two thousand dollars, that's about a dollar twenty a day.",
+"rate": 1
 },
 {
 "id": "wallet002_012",
-"text": "You wake up, a dollar twenty. You take a day off, a dollar twenty."
+"text": "You wake up, a dollar twenty. You take a day off, a dollar twenty.",
+"rate": 1
 },
 {
 "id": "wallet002_013",
-"text": "Over a thirty day month, that's roughly thirty six dollars."
+"text": "Over a thirty day month, that's roughly thirty six dollars.",
+"rate": 1
 },
 {
 "id": "wallet002_014",
-"text": "Keep that number in your head. Thirty six dollars, just to stand still."
+"text": "Keep that number in your head. Thirty six dollars, just to stand still.",
+"rate": 1
 },
 {
 "id": "wallet002_015",
-"text": "Now the minimum payment. Every bank has its own formula."
+"text": "Now the minimum payment. Every bank has its own formula.",
+"rate": 1
 },
 {
 "id": "wallet002_016",
-"text": "A common one is one percent of the balance, plus that month's interest."
+"text": "A common one is one percent of the balance, plus that month's interest.",
+"rate": 1
 },
 {
 "id": "wallet002_017",
-"text": "One percent of two thousand is twenty dollars."
+"text": "One percent of two thousand is twenty dollars.",
+"rate": 1
 },
 {
 "id": "wallet002_018",
-"text": "Add the thirty six in interest. Your minimum is about fifty six dollars."
+"text": "Add the thirty six in interest. Your minimum is about fifty six dollars.",
+"rate": 1
 },
 {
 "id": "wallet002_019",
-"text": "You pay fifty six. Your debt falls by only twenty."
+"text": "You pay fifty six. Your debt falls by only twenty.",
+"rate": 1
 },
 {
 "id": "wallet002_020",
-"text": "Next month, the balance is smaller, so the minimum is smaller too."
+"text": "Next month, the balance is smaller, so the minimum is smaller too.",
+"rate": 1
 },
 {
 "id": "wallet002_021",
-"text": "That feels like a reward. It's actually the trap."
+"text": "That feels like a reward. It's actually the trap.",
+"rate": 1
 },
 {
 "id": "wallet002_022",
-"text": "Your payment keeps shrinking, so your progress keeps shrinking with it."
+"text": "Your payment keeps shrinking, so your progress keeps shrinking with it.",
+"rate": 1
 },
 {
 "id": "wallet002_023",
-"text": "It's like walking up a down escalator, and slowing down every time you gain a step."
+"text": "It's like walking up a down escalator, and slowing down every time you gain a step.",
+"rate": 1
 },
 {
 "id": "wallet002_024",
-"text": "Many cards add a floor, so the minimum never drops below, say, twenty five dollars."
+"text": "Many cards add a floor, so the minimum never drops below, say, twenty five dollars.",
+"rate": 1
 },
 {
 "id": "wallet002_025",
-"text": "With that floor, our two thousand dollars takes about eleven and a half years."
+"text": "With that floor, our two thousand dollars takes about eleven and a half years.",
+"rate": 1
 },
 {
 "id": "wallet002_026",
-"text": "And the interest adds up to about twenty six hundred dollars. More than you borrowed."
+"text": "And the interest adds up to about twenty six hundred dollars. More than you borrowed.",
+"rate": 1
 },
 {
 "id": "wallet002_027",
-"text": "So let's break the trap with one move. Freeze your payment."
+"text": "So let's break the trap with one move. Freeze your payment.",
+"rate": 1
 },
 {
 "id": "wallet002_028",
-"text": "Pick a fixed amount, and never let it drop. Say, one hundred dollars."
+"text": "Pick a fixed amount, and never let it drop. Say, one hundred dollars.",
+"rate": 1
 },
 {
 "id": "wallet002_029",
-"text": "First month, thirty six goes to interest. Sixty four goes to your debt."
+"text": "First month, thirty six goes to interest. Sixty four goes to your debt.",
+"rate": 1
 },
 {
 "id": "wallet002_030",
-"text": "Sixty four instead of twenty. That's more than three times the progress, in month one."
+"text": "Sixty four instead of twenty. That's more than three times the progress, in month one.",
+"rate": 1
 },
 {
 "id": "wallet002_031",
-"text": "And it speeds up. As the interest falls, more of your hundred attacks the balance."
+"text": "And it speeds up. As the interest falls, more of your hundred attacks the balance.",
+"rate": 1
 },
 {
 "id": "wallet002_032",
-"text": "At one hundred a month, that two thousand is gone in a little over two years."
+"text": "At one hundred a month, that two thousand is gone in a little over two years.",
+"rate": 1
 },
 {
 "id": "wallet002_033",
-"text": "Total interest, around five hundred fifteen dollars."
+"text": "Total interest, around five hundred fifteen dollars.",
+"rate": 1
 },
 {
 "id": "wallet002_034",
-"text": "Can you manage one fifty? Then it's about sixteen months, and roughly three hundred fifteen in interest."
+"text": "Can you manage one fifty? Then it's about sixteen months, and roughly three hundred fifteen in interest.",
+"rate": 1
 },
 {
 "id": "wallet002_035",
-"text": "Same debt. Same rate. The only thing that changed is one number you chose."
+"text": "Same debt. Same rate. The only thing that changed is one number you chose.",
+"rate": 1
 },
 {
 "id": "wallet002_036",
-"text": "Here's a shortcut you can do in your head. Take the balance, multiply by the APR, divide by twelve."
+"text": "Here's a shortcut you can do in your head. Take the balance, multiply by the APR, divide by twelve.",
+"rate": 1
 },
 {
 "id": "wallet002_037",
-"text": "Two thousand, times twenty two percent, is four hundred forty."
+"text": "Two thousand, times twenty two percent, is four hundred forty.",
+"rate": 1
 },
 {
 "id": "wallet002_038",
-"text": "Divide by twelve, and it's about thirty seven dollars a month."
+"text": "Divide by twelve, and it's about thirty seven dollars a month.",
+"rate": 1
 },
 {
 "id": "wallet002_039",
-"text": "That's your stand-still number. Pay less than that, and the debt grows. Pay more, and it shrinks."
+"text": "That's your stand-still number. Pay less than that, and the debt grows. Pay more, and it shrinks.",
+"rate": 1
 },
 {
 "id": "wallet002_040",
-"text": "So before you decide what to pay, find your stand-still number. Then beat it by as much as you can."
+"text": "So before you decide what to pay, find your stand-still number. Then beat it by as much as you can.",
+"rate": 1
 },
 {
 "id": "wallet002_041",
-"text": "What if you have more than one card? There are two famous methods."
+"text": "What if you have more than one card? There are two famous methods.",
+"rate": 1
 },
 {
 "id": "wallet002_042",
-"text": "Number one, the avalanche. Extra money goes to the card with the highest rate."
+"text": "Number one, the avalanche. Extra money goes to the card with the highest rate.",
+"rate": 1
 },
 {
 "id": "wallet002_043",
-"text": "On paper, this one saves the most interest."
+"text": "On paper, this one saves the most interest.",
+"rate": 1
 },
 {
 "id": "wallet002_044",
-"text": "Number two, the snowball. Extra money goes to the smallest balance."
+"text": "Number two, the snowball. Extra money goes to the smallest balance.",
+"rate": 1
 },
 {
 "id": "wallet002_045",
-"text": "You close one card quickly, and that win keeps you going."
+"text": "You close one card quickly, and that win keeps you going.",
+"rate": 1
 },
 {
 "id": "wallet002_046",
-"text": "Let's compare. Card A, three thousand at twenty six percent. Card B, eight hundred at eighteen percent."
+"text": "Let's compare. Card A, three thousand at twenty six percent. Card B, eight hundred at eighteen percent.",
+"rate": 1
 },
 {
 "id": "wallet002_047",
-"text": "Card A costs you sixty five dollars a month in interest."
+"text": "Card A costs you sixty five dollars a month in interest.",
+"rate": 1
 },
 {
 "id": "wallet002_048",
-"text": "Card B costs you twelve."
+"text": "Card B costs you twelve.",
+"rate": 1
 },
 {
 "id": "wallet002_049",
-"text": "Avalanche says attack A. Snowball says clear B first."
+"text": "Avalanche says attack A. Snowball says clear B first.",
+"rate": 1
 },
 {
 "id": "wallet002_050",
-"text": "Which is better? The one you'll actually finish."
+"text": "Which is better? The one you'll actually finish.",
+"rate": 1
 },
 {
 "id": "wallet002_051",
-"text": "Either way, keep paying at least the minimum on every other card. A missed payment can mean a late fee and a hit to your credit."
+"text": "Either way, keep paying at least the minimum on every other card. A missed payment can mean a late fee and a hit to your credit.",
+"rate": 1
 },
 {
 "id": "wallet002_052",
-"text": "Now, how do people use cards and pay zero interest? The grace period."
+"text": "Now, how do people use cards and pay zero interest? The grace period.",
+"rate": 1
 },
 {
 "id": "wallet002_053",
-"text": "If you pay your full statement balance by the due date, most cards charge no interest on purchases."
+"text": "If you pay your full statement balance by the due date, most cards charge no interest on purchases.",
+"rate": 1
 },
 {
 "id": "wallet002_054",
-"text": "But carry even a small balance over, and you can lose that grace period."
+"text": "But carry even a small balance over, and you can lose that grace period.",
+"rate": 1
 },
 {
 "id": "wallet002_055",
-"text": "Then new purchases may start collecting interest from the day you buy."
+"text": "Then new purchases may start collecting interest from the day you buy.",
+"rate": 1
 },
 {
 "id": "wallet002_056",
-"text": "And cash advances usually have no grace period at all. Plus a fee. Avoid them if you can."
+"text": "And cash advances usually have no grace period at all. Plus a fee. Avoid them if you can.",
+"rate": 1
 },
 {
 "id": "wallet002_057",
-"text": "Three things to do today."
+"text": "Three things to do today.",
+"rate": 1
 },
 {
 "id": "wallet002_058",
-"text": "One. Look at your statement. In the US it must show a minimum payment warning, with how long payoff takes."
+"text": "One. Look at your statement. In the US it must show a minimum payment warning, with how long payoff takes.",
+"rate": 1
 },
 {
 "id": "wallet002_059",
-"text": "Two. Work out your stand-still number for each card."
+"text": "Two. Work out your stand-still number for each card.",
+"rate": 1
 },
 {
 "id": "wallet002_060",
-"text": "Three. Set autopay to a fixed amount above it, not to the minimum."
+"text": "Three. Set autopay to a fixed amount above it, not to the minimum.",
+"rate": 1
 },
 {
 "id": "wallet002_061",
-"text": "And call the number on your card and ask for a lower rate. The answer can be no. It costs you nothing to ask."
+"text": "And call the number on your card and ask for a lower rate. The answer can be no. It costs you nothing to ask.",
+"rate": 1
 },
 {
 "id": "wallet002_062",
-"text": "If the debt already feels too heavy, a nonprofit credit counselor can help you build a plan."
+"text": "If the debt already feels too heavy, a nonprofit credit counselor can help you build a plan.",
+"rate": 1
 },
 {
 "id": "wallet002_063",
-"text": "Remember this. The minimum payment keeps the account in good standing. It isn't designed to set you free."
+"text": "Remember this. The minimum payment keeps the account in good standing. It isn't designed to set you free.",
+"rate": 1
 },
 {
 "id": "wallet002_064",
-"text": "Balance, times APR, divided by twelve. Then beat it."
+"text": "Balance, times APR, divided by twelve. Then beat it.",
+"rate": 1
 },
 {
 "id": "wallet002_065",
-"text": "We'll look at the next topic in the next video."
+"text": "We'll look at the next topic in the next video.",
+"rate": 1
 },
 {
 "id": "wallet002_066",
-"text": "What's your stand-still number? You can keep it private. Just write done when you've found it."
+"text": "What's your stand-still number? You can keep it private. Just write done when you've found it.",
+"rate": 1
 },
 {
 "id": "wallet002_067",
-"text": "Like this video, and share it with a friend."
+"text": "Like this video, and share it with a friend.",
+"rate": 1
 },
 {
 "id": "cutswallet002_013",
-"text": "The rest is in the full video, on our YouTube channel, Wallet and Wall Street."
+"text": "The rest is in the full video, on our YouTube channel, Wallet and Wall Street.",
+"rate": 1
 },
 {
 "id": "cutswallet002_014",
-"text": "Like it, share it, and save it for later."
+"text": "Like it, share it, and save it for later.",
+"rate": 1
 }
 ]
 }

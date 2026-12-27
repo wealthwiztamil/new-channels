@@ -15,7 +15,7 @@ def lines(c,n):
         i=0
         for b in lint.parse(f'{R}/scripts/{f}.txt')[1]:
             for x in b['lines']:
-                if x and x['vis']!='logo':i+=1;o.append(dict(id=f.replace('/','')+f'_{i:03d}',text=x['say'].replace('...',',')))
+                if x and x['vis']!='logo':i+=1;o.append(dict(id=f.replace('/','')+f'_{i:03d}',text=x['say'].replace("Bankrate's 2026","Bankrate's twenty twenty six").replace('...',','),rate=1))
     if speak.miss and c!='wallet':raise SystemExit(f'{c} {n}: the lexicon lacks {sorted(speak.miss)}')
     return o
 def save():json.dump(A,open(F,'w'),ensure_ascii=False,indent=1);json.dump(W,open(R+'/state/work.json','w'),ensure_ascii=False,indent=1)
