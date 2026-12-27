@@ -52,7 +52,7 @@ def late():
     """a video that should be public by now but is not: which one, and why"""
     import control as K,pub
     o=[];W=json.load(open(R+'/state/work.json'))
-    A=[(c,K.times(c['id'])[0:1],W.get(c['id'],{})) for c in C if W.get(c['id'],{}).get('posted') and not K.paused(c['id'])]+[(dict(id='old',name='Marketing Tips Tamil',handle='@marketingtipstamil'),('07:11','15:11','23:11'),None)]
+    A=[(c,K.times(c['id'])[0:1],W.get(c['id'],{})) for c in C if W.get(c['id'],{}).get('posted') and not K.paused(c['id'])]+[(dict(id='old',name='Marketing Tips Tamil',handle='@marketingtipstamil'),('07:11','15:11','23:11') if NOW.date().isoformat()<'2027-01-12' else ('11:11','23:11'),None)]
     for c,T,w in A:
         due=[t for d in(0,1) for x in T for t in [D.datetime.combine(NOW.date()-D.timedelta(days=d),D.time(*map(int,x.split(':'))),IST)] if D.timedelta(minutes=45)<=NOW-t<=D.timedelta(hours=5)]
         if not due:continue

@@ -1,0 +1,28 @@
+name: Documents and growth report
+# 1st and 16th, 08:10 IST: the numbers of every channel, what did well, what to change; all documents anew as PDF and Word for the app; report to Telegram.
+on:
+  schedule:
+    - cron: "40 2 1,16 * *"
+  workflow_dispatch:
+permissions: {contents: write, actions: write}
+concurrency: {group: docs, cancel-in-progress: false}
+jobs:
+  make:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v5
+      - run: |
+          sudo apt-get update -qq; sudo apt-get install -y -qq pandoc fonts-noto-core fonts-noto-mono >/dev/null
+          python3 -m pip install -q --break-system-packages python-docx
+      - env:
+          YT_API_KEY: ${{ secrets.YT_API_KEY }}
+          BUFFER_API_KEY: ${{ secrets.BUFFER_API_KEY }}
+          OLD_REPO_READ_TOKEN: ${{ secrets.OLD_REPO_READ_TOKEN }}
+        run: python3 tools/docs.py report
+      - env: {T: "${{ secrets.ALERT_BOT_TOKEN }}", C: "${{ secrets.TELEGRAM_CHAT_ID }}"}
+        run: curl -sS -o /dev/null -w 'telegram %{http_code}\n' -F chat_id="$C" -F caption="📈 வளர்ச்சி report: எல்லா சேனல் முதல் 5, அடுத்து என்ன மாத்தலாம்" -F document=@docs/files/4-report.pdf "https://api.telegram.org/bot$T/sendDocument"
+      - env: {GH_TOKEN: "${{ github.token }}"}
+        run: |
+          git config user.name "github-actions[bot]"; git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add docs; git commit -q -m "Documents and growth report" && git pull -q --rebase && git push -q; gh workflow run dash.yml --ref main -R "$GITHUB_REPOSITORY"

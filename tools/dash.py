@@ -27,7 +27,7 @@ def build():
         cnt={x:sum(v['s']==x for v in L) for x in('posted','ready','rendering','voice_done','voice_running','script','idea')};cnt['today']=sum(p['at'].startswith(NOW.date().isoformat()) for p in P.values())
         cnt['failed']=len(w.get('failed',[]));sp=f'{R}/plan/shorts-{k}.txt';S2=open(sp).read().strip().split('\n') if os.path.exists(sp) else []
         for v in L:v['sh']=([v['t'].split(' | ')[0]] if c['short'][0] else [])+S2[v['n']-1:v['n']]
-        out.append(dict(reels=IG.get(c['ig'].lstrip('@').lower()) if c['ig'].startswith('@') else None,id=k,name=c.get('en') or c['name'],color=c['color'],yt=c['yt'],ig=c['ig'] if c['ig'].startswith('@') else '',per=c['per_day'],times=[c['long'][0],c['short'][0]],stage=cnt,num=numbers(c)));det[k]=L
+        out.append(dict(logo=os.path.exists(f'{R}/dash/logos/{k}.jpg'),reels=IG.get(c['ig'].lstrip('@').lower()) if c['ig'].startswith('@') else None,id=k,name=c.get('en') or c['name'],color=c['color'],yt=c['yt'],ig=c['ig'] if c['ig'].startswith('@') else '',per=c['per_day'],times=[c['long'][0],c['short'][0]],stage=cnt,num=numbers(c)));det[k]=L
     o=dict(id='old',name='Marketing Tips Tamil',handle='@marketingtipstamil',color='#444f5a',yt='',ig='@marketingtipstamil',per=3,times=['',''],stage=old(),reels=IG.get('marketingtipstamil'));o['num']=numbers(o);out.append(o)
     for w in json.load(open(R+'/plan/watch.json')):out.append(dict(w,ig='',per=1,times=['',''],stage=None,watch=1,num=numbers(w)))
     hp=R+'/state/history.json';H=json.load(open(hp)) if os.path.exists(hp) else {}
@@ -39,6 +39,11 @@ if __name__=='__main__':
     if len(pw)<8:sys.exit('DASH_PASSWORD is missing or shorter than 8 letters')
     m,det=build();shutil.rmtree(O,ignore_errors=True);shutil.copytree(R+'/dash',O,ignore=shutil.ignore_patterns('problems.json'));salt=base64.b64decode(open(R+'/state/salt').read());N=600000;key=PBKDF2HMAC(hashes.SHA256(),32,salt,N).derive(pw.encode())
     def enc(name,x):iv=os.urandom(12);open(f'{O}/{name}.enc','wb').write(iv+AESGCM(key).encrypt(iv,json.dumps(x,ensure_ascii=False).encode(),name.encode()))
+    V=os.environ.get('INTROS','/tmp/intros');m['intros']=[]
+    for c in m['ch']:
+        v=f"{V}/{c['id']}.mp4"
+        if os.path.exists(v):n='intro_'+c['id'];iv=os.urandom(12);open(f'{O}/{n}.enc','wb').write(iv+AESGCM(key).encrypt(iv,open(v,'rb').read(),n.encode()));m['intros'].append(c['id'])
+    if os.path.isdir(R+'/docs/files'):shutil.copytree(R+'/docs/files',O+'/docs')
     enc('main',m)
     for k,L in det.items():enc(k,L)
     json.dump(dict(salt=base64.b64encode(salt).decode(),n=N),open(O+'/lock.json','w'));print('built',len(m['ch']),'channels,',sum(len(x) for x in det.values()),'videos')

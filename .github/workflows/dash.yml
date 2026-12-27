@@ -41,6 +41,8 @@ jobs:
         run: |
           if [ -z "$DASH_PASSWORD" ]; then echo "DASH_PASSWORD is not in Secrets yet: no app is built"; exit 0; fi
           python3 -m pip install --quiet --break-system-packages cryptography
+          # the logo openings lie in the private store; the app shows them only after the password
+          git clone -q --depth 1 --filter=blob:none --sparse -b new-channels-voices "https://x-access-token:$OLD_REPO_READ_TOKEN@github.com/wealthwiztamil/tamil-shorts" /tmp/st 2>/dev/null && (cd /tmp/st && git sparse-checkout set intros 2>/dev/null) && mv /tmp/st/intros /tmp/intros || echo "openings not loaded"
           python3 tools/dash.py /tmp/site && echo "made=yes" >> "$GITHUB_OUTPUT"
         env:
           DASH_PASSWORD: ${{ secrets.DASH_PASSWORD }}

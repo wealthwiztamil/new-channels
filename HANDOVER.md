@@ -38,29 +38,30 @@ Titles for the next month:
 இந்த document-ல இருக்கிற title list-ஐ படி. (channel பேர்)-க்கு அடுத்த 30 titles கொடு. ஏற்கனவே இருக்கிற topic திரும்ப வரக்கூடாது.
 ```
 
-## Where things stand (27 Dec 2026, 16:45)
+## Where things stand (27 Dec 2026, 21:45)
 
 | Part | State |
 |---|---|
-| YouTube | six channels ready; private test uploads landed on the right channels |
-| Instagram | @moneymasterytamil, @galaxytechcorner, @vazhithondral, @nattubolt connected through Buffer; Wallet and Zero Light have none |
-| Titles | Money Mastery 68, the other five 50 each (end of this document) |
-| Scripts | Money Mastery 30, Vazhithondral 30, Wallet 30, Nattu Boltu 30, separate Shorts 30, Galaxy 4, Zero Light 1 |
-| Samples | first samples of all six channels shown; the owner likes the direction and gave corrections (all in the rules below); corrected samples are being made |
-| Telegram | bot "My Channels Alerts": status every day at 20:00, warnings, his orders by button, text or voice |
-| Owner's app | https://wealthwiztamil.github.io/new-channels/ (with a password) |
-| Automatic nightly work | not built yet: voice, edit, upload, Telegram |
+| Keys | all in place and tested, see Secrets |
+| YouTube | seven upload keys work; private test uploads landed on the right channels |
+| Instagram | @galaxytechcorner, @vazhithondral, @nattubolt in this repository's Buffer; @moneymasterytamil and @marketingtipstamil in the older one |
+| Titles, scripts, stock | `docs/3-plan.md` (made anew twice a month) and `state/work.json` |
+| First videos | scripts and pictures ready; voices being recorded; a full video with voice, OK button, timed upload and Reel are not yet tested together |
+| Voices by themselves | `nightly.yml` works; a script starts only when its number is in `state/auto.json` |
+| Videos by themselves | `chain.yml` looks every hour and starts `make.yml` when all sentences exist |
+| Money Mastery Reel | not connected yet: must go out through a job on branch `new-channels-voice` |
+| Marketing Tips Tamil | runs by itself; from 12 Jan 2027 only 11:11 and 23:11 (`shorts/daily.py`, TWO_FROM) |
+| Owner's app | https://wealthwiztamil.github.io/new-channels/ (password); numbers, alerts, documents, prompts, openings |
 
-Nothing is public yet.
+Nothing of the six new channels is public yet.
 
 ## Next jobs, in order
 
-1. Corrected samples of all channels; the owner's OK for each.
-2. Bring all written scripts to the newest rules: question hooks, Money Mastery longer than 10 minutes, the links line, Shorts from the middle.
-3. Write what is missing: Money Mastery units 9 to 12 and two mock tests (18), Galaxy (26), Zero Light (29).
-4. Real footage: `tools/footage.py` is written but not yet tried. Then build the nightly chain: voice, edit, private upload, video to Telegram, posting after OK. Every step first asks `tools/control.py` for the owner's orders.
-5. A stock of finished videos for every channel.
-6. Later: automatic Instagram reply to comments, Jobs & Career channel, webinar.
+1. First full video of every channel, checked by eye and ear, to him on Telegram. Shorts and Reels after that.
+2. Test: OK button, timed upload, thumbnail, one Reel. Then the Money Mastery Reel.
+3. Bring scripts 002 to 030 to the rules (question hook, spoken words, length, no female figure), put their numbers in `state/auto.json`.
+4. Missing scripts, 30 per channel first: Money Mastery 18 of V-A, Galaxy 26, Zero Light 29. Then on towards one year (365 per channel), the titles first.
+5. Automatic Instagram reply to comments.
 
 ## Channels
 
@@ -82,7 +83,7 @@ Posting times (IST), long video / Short and Reel: Money Mastery 07:00 / 13:00 an
 
 ## Rules for every video
 
-**Order:** 1. Hook: a QUESTION the viewer is asking himself. 2. "வாங்க, எப்படின்னு பார்க்கலாம்". 3. Logo, 2 to 3 seconds. 4. Welcome. "This is Jeeva, welcome to …" on Money Mastery Tamil, Galaxy Tech Corner and Wallet & Wall Street; only "Welcome to …" on the others; Vazhithondral in Tamil. 5. What is new today. 6. The subject. 7. The common ending. All of 1 to 4 within 30 seconds. The order of the opening is the same in every video of every channel: the whole welcome line is spoken and written, then the logo comes with that channel's own sound.
+**Order:** 1. Hook: a QUESTION the viewer is asking himself. 2. "வாங்க, எப்படின்னு பாக்கலாம்". 3. Logo, 2 to 3 seconds. 4. Welcome. "This is Jeeva, welcome to …" on Money Mastery Tamil, Galaxy Tech Corner and Wallet & Wall Street; only "Welcome to …" on the others; Vazhithondral in Tamil. 5. What is new today. 6. The subject. 7. The common ending. All of 1 to 4 within 30 seconds. The order of the opening is the same in every video of every channel: the whole welcome line is spoken and written, then the logo comes with that channel's own sound.
 
 **Ending of a long video, 5 to 10 seconds in all:** like, share with friends, "next video-ல உங்களுக்கு என்ன வேணும்? Comment-ல சொல்லுங்க", subscribe, thank you. Important and how-to videos (all of Galaxy Tech Corner) also: save it, it will help in future. Vazhithondral says all this in pure Tamil, Wallet in English.
 
@@ -107,7 +108,7 @@ Posting times (IST), long video / Short and Reel: Money Mastery 07:00 / 13:00 an
 
 ## Rules for each channel
 
-**Money Mastery Tamil.** Lessons for the NISM exams, good enough to study from (the owner studies from them himself). Order: V-A, then XV, then VIII, then market basics, trading, SIP, crypto, forex, world markets. Every lesson: a story from daily life, the rule, a calculation on a calculator, practice questions, a recap. Say at the start and the end that it is education only. Never a tip or a recommendation. Forex only as RBI allows. Say once: "Official book, syllabus, registration links எல்லாம் description-ல இருக்கு". Two Shorts a day from that day's video: one theory, one calculation.
+**Money Mastery Tamil.** Lessons for the NISM exams, good enough to study from (the owner studies from them himself). Order: V-A, then VIII, then XV, then market basics, investment, trading, SIP, insurance, commodity, forex, world markets, crypto. Every lesson: a story from daily life, the rule, a calculation on a calculator, practice questions, a recap. Say at the start and the end that it is education only. Never a tip or a recommendation. Forex only as RBI allows. Say once: "Official book, syllabus, registration links எல்லாம் description-ல இருக்கு". Two Shorts a day from that day's video: one theory, one calculation.
 
 **Galaxy Tech Corner.** AI, websites and automation for small businesses. Flow: a shop's problem, then the real screen while the thing is built, then before and after. Ends with the company's services and galaxytechcorner.com.
 
@@ -158,7 +159,7 @@ Spoken sentence. || Words on screen || big
 
 Picture hints: `big` one large phrase, `list:2` second line of a list, `flow` a chain with arrows, `calc:33*0.25=8.25` the calculator, `warn`, `tick`, `poem`.
 
-Before a script is ready: read it aloud; look for every number with a Tamil word beside it; for bare facts without a joining word; for English in Vazhithondral; check sums, sources, hook, welcome, ending. In the repository: `python3 tools/lint.py`, `tools/sums.py`, `tools/numbers.py`.
+Before a script is ready: read it aloud; look for every number with a Tamil word beside it; for bare facts without a joining word; for English in Vazhithondral; check sums, sources, hook, welcome, ending. In the repository: `python3 tools/lint.py`, `tools/sums.py`, `tools/count_words.py`.
 
 ## How one video is made
 
@@ -185,9 +186,7 @@ Needs: Python 3, ffmpeg, numpy, opencv-python, Pillow with Raqm, and Blender onl
 
 Names only. Values are in GitHub → Settings → Secrets and variables → Actions, and are never shown again.
 
-- Present: `YT_CLIENT_ID`, `YT_CLIENT_SECRET`, the six `YT_REFRESH_…` keys above, `BUFFER_API_KEY`
-- Also present: `ALERT_BOT_TOKEN`, `TELEGRAM_CHAT_ID`, `DASH_PASSWORD`
-- Still to add: `TELEGRAM_BOT_TOKEN` (older bot, finished videos), `YT_API_KEY` (numbers in the app), `OLD_REPO_READ_TOKEN` (read-only, the older channel's numbers), `PIXABAY_API_KEY` (free footage)
+- Present and tested: `YT_CLIENT_ID`, `YT_CLIENT_SECRET`, the `YT_REFRESH_…` keys above and `YT_REFRESH_NANBAN` (stored only, nothing posts with it), `YT_API_KEY`, `BUFFER_API_KEY`, `ALERT_BOT_TOKEN`, `TELEGRAM_BOT_TOKEN`, `TELEGRAM_CHAT_ID`, `DASH_PASSWORD`, `OLD_REPO_READ_TOKEN` (contents read, Actions write), `PIXABAY_API_KEY`
 - To check them, run the workflow **Check keys**. It prints names and results, never values.
 
 Never ask for a password, key or token in a chat, never print one, and never revoke or reset one that exists.
