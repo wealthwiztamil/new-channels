@@ -77,3 +77,4 @@ Mystery: 26 Tunguska 1908 | 27 the Voynich manuscript | 28 the Antikythera mecha
   - Important and how-to videos (all of Galaxy Tech Corner; calculations, steps): also "save it, it will help you in future".
   - Shorts and Reels last at least 1 minute (60 to 75 seconds) and tell their point completely.
   - Money Mastery: 10 to 12 minutes a chapter. Unit 1 Chapter 1, Chapter 2 ... as many chapters as a detailed, clear explanation needs; shorter only if the official content is short.
+- Ending made: `N2.endcard` in k7.js (like, share, comment, save, subscribe), scenes h1 to h6 in mx1.js. Its spoken lines: voice/samples-v6.json, Kaggle job "samples-v6:s6", started 27 Dec 18:12. Collect it in the SAME fetch as "samples-v5:s5" at 19:32, then remake mx1 with the ending, and mx2 and mx3 as Shorts of at least 60 seconds (add mm_f1 to f3, mm_q1; fintech001 016, 055 to 057, mm_q2) with the endings sh_full, sh_more, sh_share.
