@@ -18,11 +18,11 @@
   "posted": {}
  },
  "wallet": {
-  "voice_running": [
+  "voice_running": [],
+  "voice_done": [],
+  "rendering": [
    1
   ],
-  "voice_done": [],
-  "rendering": [],
   "ready": [],
   "posted": {}
  },
