@@ -50,6 +50,7 @@ def speak(t):
         w=num(a.rstrip('⁒'))+(' பர்சென்ட்' if a.endswith('⁒') else '') if a[0].isdigit() else word(a)
         return join(w,s) if s else w
     t=re.sub(r"(\d[\d,]*\d(?:\.\d+)?⁒?|\d(?:\.\d+)?⁒?|[A-Za-z](?:[A-Za-z.']*[A-Za-z])?)(?:-([\u0b80-\u0bff]+))?",f,t)
+    t=re.sub(r'(?<=[\u0b80-\u0bff])-(?=ங்|னு|லா|ன)','',t).replace('-',' ')
     t=re.sub(r'[()"“”]','',t).replace(';',',').replace(':',',');return re.sub(r'\s+',' ',t).strip()
 def syl(t):return max(1,sum('\u0b85'<=c<='\u0bb9' and t[i+1:i+2]!=PUL for i,c in enumerate(t)))
 def split(t,mx=62):
