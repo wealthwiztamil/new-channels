@@ -63,3 +63,5 @@ Mystery: 26 Tunguska 1908 | 27 the Voynich manuscript | 28 the Antikythera mecha
   - Vazhithondral: speech and screen in pure Tamil, no English word at all (முதல், இரண்டாம், நான்கு). Old time: stone inscription, palm leaf, lamp (ast/old.py); the full poem is cut line by line, then the meaning. Modern pictures only in the part about today.
 - Shorts and Reels: never the opening of the video, no welcome. Start at the most important moment in the middle, stop before the answer, then "முழுசா பார்க்கணும்னா இதை click பண்ணுங்க".
 - Free footage: NASA (no key), Pexels and Pixabay (free keys).
+- New Vazhithondral sample: script vazhi/001 (already pure Tamil), lines in voice/samples-v4.json, Kaggle job "samples-v4:s4", started 27 Dec about 16:05. The full poem on the stone (ast/out/old_stone_txt.png and old_stone_no.png, revealed line by line).
+- New Nattu Boltu sample: v3/nr1.js. mx2 (calculation Short) now begins in the middle.
