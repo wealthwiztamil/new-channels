@@ -52,3 +52,5 @@ API Key-னா என்ன? ஏன் யார் கிட்டயும் 
 GitHub-னா என்ன? Private vs Public: எது எப்போ? | Tamil
 OTP, Password, API Key, Token: எது எதுக்கு? | Tamil
 API Key வெளிய போயிடுச்சா? முதல் 10 நிமிஷத்துல பண்ண வேண்டியது | Tamil
+Email, Password இல்லாமலே உங்க Channel-ல Video போட முடியுமா? Token ரகசியம் | Safety Tamil
+உங்க Telegram Bot-ஐ வேற ஒருத்தர் பேச வச்சா? Bot Token Safety | Tamil

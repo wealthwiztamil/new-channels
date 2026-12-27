@@ -172,6 +172,8 @@
 52 What is GitHub? Private vs public
 53 OTP, password, API key, token: which is for what?
 54 API key leaked? What to do in the first 10 minutes
+55 Can someone post on your channel without your email or password? The token secret
+56 If someone else makes your Telegram bot speak? Bot token safety
 == vazhi
 1 Yaadhum Oore Yaavarum Kelir: full poem and meaning (Purananuru)
 2 Why the raw fruit when the ripe one is there? (Kural)
