@@ -22,8 +22,8 @@ def problems():
                 except urllib.error.HTTPError as e:
                     if e.code in(400,401):add('key-'+c['id'],n,True,'YouTube key நின்னுடுச்சு','App access delete ஆகியிருக்கலாம், இல்ல key பழசாகியிருக்கலாம்','OAuth Playground-ல புது key எடுத்து '+c['key']+'-ஐ Update பண்ணுங்க','இனி upload ஆகாது')
                 except Exception:pass   # Google or the network did not answer: no alarm, the next run asks again
-        if w.get('posted'):   # stock matters only once the channel is running
-            busy=set(map(int,w['posted']));left=len(w.get('ready',[]))/c['per_day'];tot=len(glob.glob(f"{R}/scripts/{c['id']}/[0-9]*.txt"));sc=(tot-len(busy)-len(w.get('ready',[])))/c['per_day']
+        if len(w.get('posted',{}))>=3:   # a channel that has just begun is known to have no stock; stock matters only once the channel is running
+            busy=set(map(int,w['posted']));left=(len(w.get('ready',[]))+sum(p.get('at','')>NOW.isoformat() for p in w['posted'].values()))/c['per_day'];tot=len(glob.glob(f"{R}/scripts/{c['id']}/[0-9]*.txt"));sc=(tot-len(busy)-len(w.get('ready',[])))/c['per_day']
             for lim in(4,7):
                 if left<lim:add(f"stock{lim}-{c['id']}",n,left<1,f'{left:.0f} நாளைக்கு தான் video இருக்கு','Voice அல்லது editing மெதுவா போகுது, இல்ல நின்னிருக்கு','Claude கிட்ட "stock குறையுது" சொல்லுங்க',f'{day(int(left))}-ல நின்னுடும்');break
             if sc<7:add('script-'+c['id'],n,False,f'{max(0,sc):.0f} நாளைக்கு தான் புது script இருக்கு','எழுதின scripts தீரப் போகுது','Claude கிட்ட அடுத்த scripts கேளுங்க')
@@ -59,7 +59,9 @@ def late():
         n=pub.numbers(c)
         if not n:continue   # YouTube did not answer: no alarm without looking
         P=[D.datetime.fromisoformat(v['time'].replace('Z','+00:00')) for v in n['videos'] if v.get('time')]
+        first=min((p['at'] for p in (w or {}).get('posted',{}).values()),default='')   # nothing was promised before the first one
         for t in due:
+            if first and t.isoformat(timespec='minutes')<first:continue
             if any(abs(p-t)<=D.timedelta(minutes=44) or t<=p<=NOW for p in P):continue
             if w is None:why='பழைய channel வேலை நடந்த இடத்துல தடங்கல். Voice (Kaggle) அல்லது upload நின்னிருக்கலாம்'
             elif w.get('failed'):e=w['failed'][-1];why=f"Video {e.get('n')}: {e.get('stage')} fail. {e.get('why','')}"
