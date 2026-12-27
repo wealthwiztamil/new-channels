@@ -3,7 +3,7 @@ Scripts are counted from the folders; voices, edits, stock and posts come from s
 numbers are read (only read) from its private repo with OLD_REPO_READ_TOKEN."""
 import base64,glob,json,os,sys,urllib.parse,urllib.request,datetime as D
 R=os.path.dirname(os.path.dirname(os.path.abspath(__file__)));IST=D.timezone(D.timedelta(hours=5,minutes=30));now=D.datetime.now(IST);today=now.date().isoformat();g=lambda k:os.environ.get(k,'').strip()
-CH=[('fintech','Money Mastery Tamil',1),('gtc','Galaxy Tech Corner',1),('wallet','Wallet & Wall Street',1),('vazhi','வழித்தோன்றல்',1),('nattu','Nattu Boltu',1),('kalam','Zero Light Tamil',1)]
+CH=[(c['id'],c['name'],c['per_day']) for c in json.load(open(R+'/plan/channels.json'))]
 def rng(a):
     """[1,2,3,7] -> 1-3, 7"""
     a=sorted(set(map(int,a)));o=[]
@@ -29,7 +29,7 @@ def old():
 def text():
     W=json.load(open(R+'/state/work.json'));o=[f'📊 <b>{len(CH)+1} சேனல் status</b>\n{now:%d %b %Y, %I:%M %p}',old()]
     for c,name,pd in CH:
-        s=W.get(c,{});p=s.get('posted',{});o.append(block(name,len(glob.glob(f'{R}/scripts/{c}/[0-9]*.txt')),[int(x) for x in p],sum(str(v).startswith(today) for v in p.values()),*(s.get(k,[]) for k in('ready','rendering','voice_done','voice_running')),pd))
+        s=W.get(c,{});p=s.get('posted',{});o.append(block(name,len(glob.glob(f'{R}/scripts/{c}/[0-9]*.txt')),[int(x) for x in p],sum(str(v['at'] if isinstance(v,dict) else v).startswith(today) for v in p.values()),*(s.get(k,[]) for k in('ready','rendering','voice_done','voice_running')),pd))
     n=len(glob.glob(R+'/scripts/shorts/*.txt'));o.append(f'🎞 Money Mastery தனி Shorts scripts: {n}');return '\n\n'.join(o)
 if __name__=='__main__':
     m=text()

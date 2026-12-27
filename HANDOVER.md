@@ -12,7 +12,7 @@ For any person or AI account (Claude, ChatGPT or other) that takes over this wor
 | First video, `fintech/001` | voice recorded, a few lines being recorded again, then the final edit, then the owner's approval |
 | Automatic nightly work (voice, edit, upload) | not built yet |
 | Daily Telegram message | written; sends once the Telegram secrets are added |
-| Website with live numbers | not built yet; needs `YT_API_KEY` |
+| Owner's app (GitHub Pages) | built, `dash/`, `tools/dash.py`, `tools/health.py`, workflow **App and alerts**; starts once `DASH_PASSWORD` is in Secrets; numbers need `YT_API_KEY` |
 
 **Nothing has been uploaded. Nothing goes public before the owner says OK to that channel's first video.**
 
@@ -37,6 +37,8 @@ For any person or AI account (Claude, ChatGPT or other) that takes over this wor
 | `kalam` | Zero Light Tamil | `YT_REFRESH_KALAM` | none: long videos only |
 
 Marketing Tips Tamil is a seventh, older channel. It runs by itself from the owner's private repository `tamil-shorts`. **Do not change its main branch, schedule, stock or running jobs.**
+
+**To add a channel:** one entry in `plan/channels.json` (id, name, `yt`, `key`, `per_day`, times …), a folder `scripts/<id>/`, optionally `plan/titles-<id>.txt`, an entry in `state/work.json`, and its key in Secrets. The app, the daily message and the alerts read that list. For the test upload also add it to `test-upload.yml` and `tools/upload.py`.
 
 ## How one video is made
 
@@ -77,7 +79,7 @@ Never ask for a password, key or token in a chat, never print one, and never rev
 - வழித்தோன்றல் is pure Tamil. The other Tamil channels are everyday Tanglish, with the word next to a number in English.
 - Hook first, welcome within 30 seconds. "This is Jeeva" only on Money Mastery Tamil and Wallet & Wall Street.
 - Pictures, templates and movement change from video to video. YouTube does not pay for mass-made videos that all look alike.
-- Update `state/work.json` after every step; the daily message reads it.
+- Update `state/work.json` after every step; the daily message and the app read it. `posted` holds `{"7": {"at": "2026-12-30T07:00", "yt": "video id"}}`, `log` one line per step (`{"7": ["30 Dec 07:00 posted"]}`), `failed` a list of `{"n": 7, "stage": "voice", "why": "…"}`.
 
 ## If something stops
 

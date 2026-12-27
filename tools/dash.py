@@ -1,0 +1,50 @@
+"""dash.py <out folder>: data for the owner's own app. Everything is encrypted with DASH_PASSWORD (PBKDF2-SHA256, AES-256-GCM); without it only noise can be read.
+Optional: YT_API_KEY (public numbers of every channel), OLD_REPO_READ_TOKEN (stages of the older channel)."""
+import base64,datetime as D,glob,json,os,shutil,sys,urllib.parse,urllib.request
+from cryptography.hazmat.primitives.ciphers.aead import AESGCM
+from cryptography.hazmat.primitives.kdf.pbkdf2 import PBKDF2HMAC
+from cryptography.hazmat.primitives import hashes
+R=os.path.dirname(os.path.dirname(os.path.abspath(__file__)));sys.path.insert(0,R+'/tools');import lint
+IST=D.timezone(D.timedelta(hours=5,minutes=30));NOW=D.datetime.now(IST);g=lambda k:os.environ.get(k,'').strip();O=sys.argv[1];ST=['voice_running','voice_done','rendering','ready']
+def yt(p,**q):return json.load(urllib.request.urlopen('https://www.googleapis.com/youtube/v3/'+p+'?'+urllib.parse.urlencode(dict(q,key=g('YT_API_KEY'))),timeout=40))
+def numbers(c):
+    """subscribers, views and the newest 50 public videos of one channel"""
+    if not g('YT_API_KEY'):return None
+    try:
+        a=yt('channels',part='statistics,contentDetails',**(dict(id=c['yt']) if c.get('yt') else dict(forHandle=c['handle'])))['items'][0];s=a['statistics'];v=[]
+        try:ids=[x['contentDetails']['videoId'] for x in yt('playlistItems',part='contentDetails',maxResults=50,playlistId=a['contentDetails']['relatedPlaylists']['uploads'])['items']]
+        except urllib.error.HTTPError:ids=[]   # a channel without a public video has no list
+        if ids:v=[dict(id=x['id'],t=x['snippet']['title'],at=x['snippet']['publishedAt'][:10],v=int(x['statistics'].get('viewCount',0)),l=int(x['statistics'].get('likeCount',0)),c=int(x['statistics'].get('commentCount',0))) for x in yt('videos',part='snippet,statistics',id=','.join(ids))['items']]
+        return dict(subs=int(s.get('subscriberCount',0)),views=int(s.get('viewCount',0)),n=int(s.get('videoCount',0)),videos=v)
+    except Exception as e:print(c['name'],'numbers not read:',type(e).__name__);return None
+def old():
+    t=g('OLD_REPO_READ_TOKEN')
+    if not t:return None
+    try:
+        def get(p):return json.load(urllib.request.urlopen(urllib.request.Request('https://api.github.com/repos/wealthwiztamil/tamil-shorts/'+p,headers={'Authorization':'Bearer '+t,'Accept':'application/vnd.github+json','User-Agent':'dash'}),timeout=60))
+        T=get('git/trees/main?recursive=1')['tree'];n=sum(x['path'].startswith('data/year/scripts/') and x['path'].endswith('.json') for x in T);s=json.loads(base64.b64decode(get('git/blobs/'+next(x['sha'] for x in T if x['path']=='data/year/state.json'))['content']));P=s.get('posted',{}).values();v=(s.get('voice') or {}).get('episodes',[]);rd=s.get('ready',[]);td=sum(str(p.get('slot','')).startswith(NOW.date().isoformat()) for p in P)
+        return dict(posted=len(P),ready=len(rd),rendering=0,voice_done=0,voice_running=len(v),script=n-len(P)-len(rd)-len(v),today=td)
+    except Exception as e:print('older channel not read:',type(e).__name__);return None
+def build():
+    W=json.load(open(R+'/state/work.json'));C=json.load(open(R+'/plan/channels.json'));out=[];det={}
+    for c in C:
+        k=c['id'];w=W.get(k,{});P={int(a):(b if isinstance(b,dict) else dict(at=str(b))) for a,b in w.get('posted',{}).items()};F={int(os.path.basename(f)[:3]):f for f in glob.glob(f'{R}/scripts/{k}/[0-9]*.txt')};tp=f'{R}/plan/titles-{k}.txt';T=dict(enumerate(open(tp).read().strip().split('\n'),1)) if os.path.exists(tp) else {}
+        L=[]
+        for n in sorted(set(F)|set(T)):
+            h,B=lint.parse(F[n]) if n in F else ({},[]);s='posted' if n in P else next((x for x in reversed(ST) if n in w.get(x,[])),'script' if n in F else 'idea')
+            L.append(dict(n=n,t=h.get('title') or T.get(n,''),s=s,at=P.get(n,{}).get('at','')[:16],yt=P.get(n,{}).get('yt',''),log=w.get('log',{}).get(str(n),[]),x=[[b['name'],[q['say'] for q in b['lines'] if q]] for b in B]))
+        cnt={x:sum(v['s']==x for v in L) for x in('posted','ready','rendering','voice_done','voice_running','script','idea')};cnt['today']=sum(p['at'].startswith(NOW.date().isoformat()) for p in P.values())
+        out.append(dict(id=k,name=c['name'],color=c['color'],yt=c['yt'],ig=c['ig'] if c['ig'].startswith('@') else '',per=c['per_day'],times=[c['long'][0],c['short'][0]],stage=cnt,num=numbers(c)));det[k]=L
+    o=dict(id='old',name='Marketing Tips Tamil',handle='@marketingtipstamil',color='#444f5a',yt='',ig='@marketingtipstamil',per=3,times=['',''],stage=old());o['num']=numbers(o);out.append(o)
+    hp=R+'/state/history.json';H=json.load(open(hp)) if os.path.exists(hp) else {}
+    now={c['id']:[c['num']['subs'],c['num']['views']] for c in out if c['num']}
+    if now:H[NOW.date().isoformat()]=now;H=dict(sorted(H.items())[-400:]);json.dump(H,open(hp,'w'),separators=(',',':'))
+    pp=R+'/dash/problems.json';return dict(at=NOW.isoformat(timespec='minutes'),ch=out,hist=H,problems=json.load(open(pp)) if os.path.exists(pp) else []),det
+if __name__=='__main__':
+    pw=g('DASH_PASSWORD')
+    if len(pw)<8:sys.exit('DASH_PASSWORD is missing or shorter than 8 letters')
+    m,det=build();shutil.rmtree(O,ignore_errors=True);shutil.copytree(R+'/dash',O,ignore=shutil.ignore_patterns('problems.json'));salt=base64.b64decode(open(R+'/state/salt').read());N=600000;key=PBKDF2HMAC(hashes.SHA256(),32,salt,N).derive(pw.encode())
+    def enc(name,x):iv=os.urandom(12);open(f'{O}/{name}.enc','wb').write(iv+AESGCM(key).encrypt(iv,json.dumps(x,ensure_ascii=False).encode(),name.encode()))
+    enc('main',m)
+    for k,L in det.items():enc(k,L)
+    json.dump(dict(salt=base64.b64encode(salt).decode(),n=N),open(O+'/lock.json','w'));print('built',len(m['ch']),'channels,',sum(len(x) for x in det.values()),'videos')
