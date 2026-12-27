@@ -46,8 +46,11 @@ def hear(f):
     if not shutil.which('ffmpeg'):subprocess.run('sudo apt-get update -qq; sudo apt-get install -y -qq ffmpeg',shell=True,stdout=subprocess.DEVNULL)
     f=np.frombuffer(subprocess.run(['ffmpeg','-v','error','-i',f,'-ac','1','-ar','16000','-f','s16le','-'],capture_output=True,check=True).stdout,np.int16).astype(np.float32)/32768
     m=WhisperModel('large-v3-turbo',device='cpu',compute_type='int8',cpu_threads=4);P='Nattu Boltu, வழித்தோன்றல், Money Mastery Tamil, Galaxy Tech Corner, Wallet and Wall Street, Zero Light Tamil. Channel-ஐ நிறுத்து, ஆரம்பி, நேரம் மாத்து, status என்ன?'
-    s,i=m.transcribe(f,initial_prompt=P,vad_filter=True,beam_size=5);t=' '.join(x.text.strip() for x in s).strip()
-    if i.language not in('ta','en'):s,i=m.transcribe(f,language='ta',initial_prompt=P,vad_filter=True,beam_size=5);t=' '.join(x.text.strip() for x in s).strip()
-    return t
+    def go(**k):s,i=m.transcribe(f,initial_prompt=P,vad_filter=True,beam_size=5,**k);return ' '.join(x.text.strip() for x in s).strip(),i
+    # Tanglish is easily taken for English, so an unclear message is heard a second time as Tamil
+    w,i=go()
+    if understand(w):return w
+    t,_=go(language='en' if i.language=='ta' else 'ta')
+    return t if understand(t) or i.language not in('ta','en') else w
 if __name__=='__main__':
     for a in sys.argv[1:]:w=hear(a);print(a.split('/')[-1],'|',w,'|',understand(w))
