@@ -52,7 +52,7 @@ def page(c):
 def numbers(c):
     for f in ([api] if g('YT_API_KEY') or token() else [])+[page]:
         try:return f(c)
-        except Exception as e:print(c['name'],f.__name__,'not read:',type(e).__name__,getattr(e,'code',''))
+        except Exception as e:print(c.get('name') or c.get('handle'),f.__name__,'not read:',type(e).__name__,getattr(e,'code',''))
 if __name__=='__main__':
     R=os.path.dirname(os.path.dirname(os.path.abspath(__file__)));L=json.load(open(R+'/plan/channels.json'))+[dict(name="Marketing Tips Tamil",handle="@marketingtipstamil")]+json.load(open(R+"/plan/watch.json"))
     for c in L:
