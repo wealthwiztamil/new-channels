@@ -84,7 +84,7 @@ Posting times (IST), long video / Short and Reel: Money Mastery 07:00 / 13:00 an
 
 **Order:** 1. Hook: a QUESTION the viewer is asking himself. 2. "வாங்க, எப்படின்னு பார்க்கலாம்". 3. Logo, 2 to 3 seconds. 4. Welcome. "This is Jeeva, welcome to …" on Money Mastery Tamil, Galaxy Tech Corner and Wallet & Wall Street; only "Welcome to …" on the others; Vazhithondral in Tamil. 5. What is new today. 6. The subject. 7. The common ending. All of 1 to 4 within 30 seconds. The order of the opening is the same in every video of every channel: the whole welcome line is spoken and written, then the logo comes with that channel's own sound.
 
-**Ending of a long video:** like, share with friends, "next video-ல உங்களுக்கு என்ன வேணும்? Comment-ல சொல்லுங்க", subscribe, thank you. Important and how-to videos (all of Galaxy Tech Corner) also: save it, it will help in future. Vazhithondral says all this in pure Tamil, Wallet in English.
+**Ending of a long video, 5 to 10 seconds in all:** like, share with friends, "next video-ல உங்களுக்கு என்ன வேணும்? Comment-ல சொல்லுங்க", subscribe, thank you. Important and how-to videos (all of Galaxy Tech Corner) also: save it, it will help in future. Vazhithondral says all this in pure Tamil, Wallet in English.
 
 **Faint name:** the channel's name stands very faintly in the exact centre of every video and Short.
 
