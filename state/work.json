@@ -5,10 +5,25 @@
   ],
   "voice_done": [],
   "rendering": [],
-  "ready": [
-   1
-  ],
-  "posted": {},
+  "ready": [],
+  "posted": {
+   "1": {
+    "at": "2026-12-28T05:13+05:30",
+    "shorts": [
+     {
+      "at": "2026-12-28T06:13+05:30",
+      "yt": "xT6C36aVXe8",
+      "reel": "older-buffer"
+     },
+     {
+      "at": "2026-12-28T09:13+05:30",
+      "yt": "U6wmCvdrPH0",
+      "reel": "older-buffer"
+     }
+    ],
+    "yt": "L39vbAjhMMM"
+   }
+  },
   "failed": []
  },
  "gtc": {
