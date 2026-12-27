@@ -18,8 +18,8 @@ def links(c,h,T):
 def full(c,n):
     f=f'{R}/scripts/{c}/{n:03d}.txt';h,B=lint.parse(f);C=BY[c];L=links(c,h,h['title']+' '+h.get('desc',''));en=c=='wallet';vz=c=='vazhi'
     d=[h['desc'],'']+(['Sources:' if en else 'ஆதாரங்கள்:' if vz else 'Official links:' if c=='fintech' else 'Sources:']+L+[''] if L else [])
-    if c=='fintech':d+=['இது கல்விக்காக மட்டும். NISM-ஓட official channel இல்ல. எந்த share-ஐயும், fund-ஐயும் recommend பண்ணல.','']
-    if c=='gtc':d+=['Website, app, CRM, automation வேணுமா? https://galaxytechcorner.com','']
+    if c=='fintech':d+=['⚠️ கவனிக்க: இந்த video கல்வி நோக்கத்துக்காக மட்டும். எந்த share, fund, crypto-ஐயும் வாங்குங்க, விக்குங்கனு நாங்க சொல்லல.','நாங்க SEBI registered adviser இல்ல, NISM-ஓட official channel-உம் இல்ல. Invest பண்றதுக்கு முன்னாடி registered adviser-கிட்ட கேளுங்க.','']
+    if c=='gtc':d+=['இலவசமா கத்துக்க (official):']+[': '.join(x.strip() for x in l.split('|')) for l in open(R+'/plan/links-gtc.txt') if l.strip() and l[0]!='#']+['','Website, app, CRM, automation வேணுமா? https://galaxytechcorner.com','']
     if c=='wallet':d+=['For education only. Not financial, tax, legal or insurance advice.','']
     d+=['The voice in this video is made with AI from the creator\'s own voice.' if en else 'இந்தக் காணொளியின் குரல், உருவாக்கியவரின் சொந்தக் குரலில் இருந்து கணினியால் செய்யப்பட்டது.' if vz else 'இந்த video-ல வர்ற குரல், என் சொந்த குரல்ல இருந்து AI-ஆல உருவாக்கினது.']
     tags=[x.strip() for x in C['keys'].split(',')][:14];return dict(title=h['title'][:100],desc='\n'.join(d)[:4900],tags=tags,key=key(f),kind='long')

@@ -1,0 +1,5 @@
+# Free courses from the makers themselves, under every Galaxy Tech Corner video. Look at them again every month.
+Claude, MCP, Claude Code (Anthropic Academy) | https://anthropic.skilljar.com
+ChatGPT (OpenAI Academy) | https://academy.openai.com
+Google AI | https://grow.google/ai
+Python, SQL, Machine learning (Kaggle Learn) | https://www.kaggle.com/learn
