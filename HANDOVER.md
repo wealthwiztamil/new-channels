@@ -6,7 +6,7 @@ For any person or AI account (Claude, ChatGPT or other) that takes over this wor
 
 | Part | State |
 |---|---|
-| YouTube upload keys for the six channels | work, checked 27 Dec 12:38 IST |
+| YouTube upload keys | private test upload 27 Dec 13:05 IST: Money Mastery and Galaxy Tech Corner right; காலத்தைத் தாண்டி right channel, still shown as "Tamil Fintech"; **Nattu Boltu key belongs to another channel, "Raw & Random"**; **Wallet and வழித்தோன்றல் keys refused: `youtubeSignupRequired`, made for the Google account and not for the channel**. These three need a new key from the owner |
 | Instagram through Buffer | four new accounts connected, see below |
 | Scripts | Money Mastery 30, வழித்தோன்றல் 30, Wallet 30, Nattu Boltu 30, separate Shorts 30, Galaxy Tech Corner 1, காலத்தைத் தாண்டி 0 (topics ready) |
 | First video, `fintech/001` | voice recorded, a few lines being recorded again, then the final edit, then the owner's approval |
@@ -19,7 +19,7 @@ For any person or AI account (Claude, ChatGPT or other) that takes over this wor
 ## Next jobs, in order
 
 1. Finish `fintech/001`, send it to the owner, correct what he asks.
-2. Upload it once as **private** and check that it landed on the right channel (the upload permission cannot show which channel a key belongs to) and that YouTube does not lock it.
+2. Run the workflow **Private test upload** again for `wallet vazhi nattu` once the owner has replaced those keys (it prints the channel each clip landed on). For every new key check that it landed on the right channel (the upload permission cannot show which channel a key belongs to) and that YouTube does not lock it.
 3. Build the nightly chain: voice on Kaggle, edit on GitHub Actions, upload, Reel, `state/work.json`.
 4. First videos of Galaxy Tech Corner and Wallet, then வழித்தோன்றல் and Nattu Boltu, then காலத்தைத் தாண்டி. Each gets its own pictures and look.
 5. The remaining 29 Galaxy Tech Corner scripts and the 30 scripts of காலத்தைத் தாண்டி.
@@ -87,4 +87,5 @@ Never ask for a password, key or token in a chat, never print one, and never rev
 | Kaggle `queued` | both free machines are busy; look again after two hours |
 | Buffer refused the key | someone made a new key; the owner stores the new one in Secrets |
 | `lexicon lacks` | add the word and its Tamil sound to `tools/lexicon.txt` |
+| `youtubeSignupRequired` | the key was made for a Google account without a channel; make it again and choose the channel by name |
 | Video stays private on YouTube | the Google project needs YouTube's audit form |
