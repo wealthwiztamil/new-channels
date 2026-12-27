@@ -1,0 +1,450 @@
+{
+"name": "en1",
+"lines": [
+{
+"id": "wallet001_001",
+"text": "Your car gets hit in a parking lot. The repair bill is nine hundred dollars.",
+"rate": 1
+},
+{
+"id": "wallet001_002",
+"text": "You have full coverage. So why does your insurer pay you nothing?",
+"rate": 1
+},
+{
+"id": "wallet001_003",
+"text": "Come on, let's find out.",
+"rate": 1
+},
+{
+"id": "wallet001_004",
+"text": "This is Jeeva, welcome to Wallet and Wall Street.",
+"rate": 1
+},
+{
+"id": "wallet001_005",
+"text": "No trick. No fine print scam. Just one number on your policy that most people never think about.",
+"rate": 1
+},
+{
+"id": "wallet001_006",
+"text": "Quick note. This is education, not personal insurance advice. Rules and prices vary by state.",
+"rate": 1
+},
+{
+"id": "wallet001_007",
+"text": "First, a surprise. Full coverage is not an official product. It's a nickname.",
+"rate": 1
+},
+{
+"id": "wallet001_008",
+"text": "It usually means three separate coverages bundled together.",
+"rate": 1
+},
+{
+"id": "wallet001_009",
+"text": "Number one, liability. This pays for the other person, when the crash is your fault. Their car, their injuries.",
+"rate": 1
+},
+{
+"id": "wallet001_010",
+"text": "Notice what's missing. It pays nothing for your own car.",
+"rate": 1
+},
+{
+"id": "wallet001_011",
+"text": "Number two, collision. This one repairs your car after you hit another car, a pole, or a wall.",
+"rate": 1
+},
+{
+"id": "wallet001_012",
+"text": "Number three, comprehensive. Think of everything that isn't a crash. Theft, hail, fire, a falling branch, a deer.",
+"rate": 1
+},
+{
+"id": "wallet001_013",
+"text": "Here's a memory trick. Collision is what you hit. Comprehensive is what hits you.",
+"rate": 1
+},
+{
+"id": "wallet001_014",
+"text": "It isn't perfect, but it gets you through most cases. Even the deer counts as comprehensive.",
+"rate": 1
+},
+{
+"id": "wallet001_015",
+"text": "So what does all this cost? Averages differ by source, because each one uses a different sample driver.",
+"rate": 1
+},
+{
+"id": "wallet001_016",
+"text": "Bankrate's twenty twenty six figure is roughly twenty seven hundred dollars a year for full coverage.",
+"rate": 1
+},
+{
+"id": "wallet001_017",
+"text": "State minimum coverage is closer to eight hundred dollars.",
+"rate": 1
+},
+{
+"id": "wallet001_018",
+"text": "The difference is nineteen hundred dollars a year.",
+"rate": 1
+},
+{
+"id": "wallet001_019",
+"text": "That sounds like easy savings. But remember what you give up. Your own car.",
+"rate": 1
+},
+{
+"id": "wallet001_020",
+"text": "Now, the number I promised you. The deductible.",
+"rate": 1
+},
+{
+"id": "wallet001_021",
+"text": "Your deductible is the part of the repair you pay first, before insurance pays a cent.",
+"rate": 1
+},
+{
+"id": "wallet001_022",
+"text": "In our parking lot story, the repair was nine hundred. The deductible was one thousand.",
+"rate": 1
+},
+{
+"id": "wallet001_023",
+"text": "Nine hundred is smaller than one thousand. So the whole bill lands on you.",
+"rate": 1
+},
+{
+"id": "wallet001_024",
+"text": "Change the story. The repair is four thousand dollars.",
+"rate": 1
+},
+{
+"id": "wallet001_025",
+"text": "Four thousand, minus one thousand, equals three thousand. That's what insurance pays.",
+"rate": 1
+},
+{
+"id": "wallet001_026",
+"text": "Here's where the money is. A higher deductible usually means a lower premium.",
+"rate": 1
+},
+{
+"id": "wallet001_027",
+"text": "Say you have two quotes. A five hundred dollar deductible costs two thousand a year.",
+"rate": 1
+},
+{
+"id": "wallet001_028",
+"text": "A one thousand dollar deductible costs seventeen fifty a year.",
+"rate": 1
+},
+{
+"id": "wallet001_029",
+"text": "You save two hundred fifty dollars every year.",
+"rate": 1
+},
+{
+"id": "wallet001_030",
+"text": "But if you crash, you pay five hundred more.",
+"rate": 1
+},
+{
+"id": "wallet001_031",
+"text": "So divide the extra risk by the savings. Five hundred, divided by two fifty, equals two years.",
+"rate": 1
+},
+{
+"id": "wallet001_032",
+"text": "That's your break-even. Go two years without a claim, and the higher deductible wins.",
+"rate": 1
+},
+{
+"id": "wallet001_033",
+"text": "One claim in the first year, and the lower deductible wins.",
+"rate": 1
+},
+{
+"id": "wallet001_034",
+"text": "Remember it as risk over reward. Extra deductible, divided by yearly savings.",
+"rate": 1
+},
+{
+"id": "wallet001_035",
+"text": "Now try a bad deal. Same extra five hundred of risk, but you only save forty dollars a year.",
+"rate": 1
+},
+{
+"id": "wallet001_036",
+"text": "Five hundred divided by forty is twelve and a half years. That's a long wait.",
+"rate": 1
+},
+{
+"id": "wallet001_037",
+"text": "Most people would pass on that one.",
+"rate": 1
+},
+{
+"id": "wallet001_038",
+"text": "And one rule beats all the math. Never pick a deductible you couldn't pay tomorrow morning.",
+"rate": 1
+},
+{
+"id": "wallet001_039",
+"text": "Now a question almost everyone gets wrong. Should you file every claim?",
+"rate": 1
+},
+{
+"id": "wallet001_040",
+"text": "Say someone cracks your tail light. The repair costs twelve hundred dollars.",
+"rate": 1
+},
+{
+"id": "wallet001_041",
+"text": "Your deductible is one thousand. So insurance would hand you two hundred.",
+"rate": 1
+},
+{
+"id": "wallet001_042",
+"text": "But a claim can raise your premium at renewal. How much depends on your insurer, your state, and whose fault it was.",
+"rate": 1
+},
+{
+"id": "wallet001_043",
+"text": "Suppose it goes up fifteen dollars a month for three years.",
+"rate": 1
+},
+{
+"id": "wallet001_044",
+"text": "Fifteen times thirty six is five hundred forty dollars. You collected two hundred, and paid back five hundred forty.",
+"rate": 1
+},
+{
+"id": "wallet001_045",
+"text": "So for a small repair, get the estimate first, then compare. For a big one, or if anyone is hurt, report it right away.",
+"rate": 1
+},
+{
+"id": "wallet001_046",
+"text": "Next question. When does it make sense to drop collision and comprehensive?",
+"rate": 1
+},
+{
+"id": "wallet001_047",
+"text": "Insurance won't pay more than the car is worth. That's called actual cash value.",
+"rate": 1
+},
+{
+"id": "wallet001_048",
+"text": "Say your car is worth three thousand dollars, with a one thousand dollar deductible.",
+"rate": 1
+},
+{
+"id": "wallet001_049",
+"text": "The most you could ever collect is two thousand dollars.",
+"rate": 1
+},
+{
+"id": "wallet001_050",
+"text": "If those two coverages cost you six hundred a year, you'd pay that maximum in about three years.",
+"rate": 1
+},
+{
+"id": "wallet001_051",
+"text": "A common rule of thumb says, look closely when the cost passes ten percent of the car's value.",
+"rate": 1
+},
+{
+"id": "wallet001_052",
+"text": "Here, ten percent of three thousand is three hundred. You're paying six hundred. Time to compare.",
+"rate": 1
+},
+{
+"id": "wallet001_053",
+"text": "It's a guide, not a law. If losing that car would leave you stuck, the coverage may still be worth it.",
+"rate": 1
+},
+{
+"id": "wallet001_054",
+"text": "And if you have a loan or a lease, the lender almost always requires both. Check before you cut.",
+"rate": 1
+},
+{
+"id": "wallet001_055",
+"text": "Now the part that can really hurt. Liability limits.",
+"rate": 1
+},
+{
+"id": "wallet001_056",
+"text": "You'll see three numbers, like fifty, one hundred, fifty. They're in thousands.",
+"rate": 1
+},
+{
+"id": "wallet001_057",
+"text": "First, fifty thousand for each injured person.",
+"rate": 1
+},
+{
+"id": "wallet001_058",
+"text": "Second, one hundred thousand for everyone injured in that crash.",
+"rate": 1
+},
+{
+"id": "wallet001_059",
+"text": "Third, fifty thousand for property damage.",
+"rate": 1
+},
+{
+"id": "wallet001_060",
+"text": "Suppose you injure one person, and their bills reach eighty thousand.",
+"rate": 1
+},
+{
+"id": "wallet001_061",
+"text": "Your policy pays fifty. The other thirty thousand could come from you.",
+"rate": 1
+},
+{
+"id": "wallet001_062",
+"text": "That's why cutting liability to the minimum can be the most expensive way to save.",
+"rate": 1
+},
+{
+"id": "wallet001_063",
+"text": "Raising your deductible risks hundreds. Lowering your liability limits risks your savings.",
+"rate": 1
+},
+{
+"id": "wallet001_064",
+"text": "So here's your ten minute plan for tonight. Four steps.",
+"rate": 1
+},
+{
+"id": "wallet001_065",
+"text": "Step one. Open your policy and find the declarations page. It's usually the first page.",
+"rate": 1
+},
+{
+"id": "wallet001_066",
+"text": "Step two. Write down your deductibles and your three liability numbers.",
+"rate": 1
+},
+{
+"id": "wallet001_067",
+"text": "Step three. Ask for the price at two different deductibles, and run the break-even.",
+"rate": 1
+},
+{
+"id": "wallet001_068",
+"text": "Step four. Get at least three quotes with identical coverage. Same limits, same deductibles.",
+"rate": 1
+},
+{
+"id": "wallet001_069",
+"text": "If the coverage isn't identical, you're not comparing prices. You're comparing different products.",
+"rate": 1
+},
+{
+"id": "wallet001_070",
+"text": "And ask about discounts. Bundling, safe driving, low mileage, good student. They won't always bring them up.",
+"rate": 1
+},
+{
+"id": "wallet001_071",
+"text": "Let's lock it in. Collision is what you hit. Comprehensive is what hits you.",
+"rate": 1
+},
+{
+"id": "wallet001_072",
+"text": "The deductible is what you pay first.",
+"rate": 1
+},
+{
+"id": "wallet001_073",
+"text": "And break-even is the extra deductible, divided by the yearly savings.",
+"rate": 1
+},
+{
+"id": "wallet001_074",
+"text": "What's your deductible right now? If you had to look it up, tell me in the comments. No judgment.",
+"rate": 1
+},
+{
+"id": "wallet001_075",
+"text": "Next time, one line on your credit card statement that can turn two thousand dollars into more than eleven years of payments.",
+"rate": 1
+},
+{
+"id": "wallet001_076",
+"text": "If this helped, hit like and share it with a friend who drives.",
+"rate": 1
+},
+{
+"id": "wallet001_077",
+"text": "Tell me what you want next in the comments, and subscribe. Thank you!",
+"rate": 1
+},
+{
+"id": "cwallet001_001",
+"text": "Two quotes for the same car. The five hundred dollar deductible costs two thousand a year.",
+"rate": 1
+},
+{
+"id": "cwallet001_002",
+"text": "The one thousand dollar deductible costs seventeen fifty. Which one is cheaper?",
+"rate": 1
+},
+{
+"id": "cwallet001_003",
+"text": "Not so fast. Your deductible is the part you pay first, before insurance pays a cent.",
+"rate": 1
+},
+{
+"id": "cwallet001_004",
+"text": "With the higher one, you save two hundred fifty dollars every year.",
+"rate": 1
+},
+{
+"id": "cwallet001_005",
+"text": "But if you crash, you pay five hundred more.",
+"rate": 1
+},
+{
+"id": "cwallet001_006",
+"text": "Divide the extra risk by the savings. Five hundred, divided by two fifty, equals two years.",
+"rate": 1
+},
+{
+"id": "cwallet001_007",
+"text": "Go two years without a claim, and the higher deductible wins. Crash in the first year, and you lose.",
+"rate": 1
+},
+{
+"id": "cwallet001_008",
+"text": "Now a bad deal. Same extra five hundred, but you only save forty dollars a year. That takes twelve and a half years.",
+"rate": 1
+},
+{
+"id": "cwallet001_009",
+"text": "And one rule beats all the math. Never pick a deductible you couldn't pay tomorrow morning.",
+"rate": 1
+},
+{
+"id": "cwallet001_010",
+"text": "But if your car is getting old, there's a moment when this coverage may stop making sense. When is that?",
+"rate": 1
+},
+{
+"id": "cwallet001_011",
+"text": "That answer is in the full video, on our YouTube channel, Wallet and Wall Street. Go watch it!",
+"rate": 1
+},
+{
+"id": "cwallet001_012",
+"text": "Like it, share it, and save it for renewal day.",
+"rate": 1
+}
+]
+}
