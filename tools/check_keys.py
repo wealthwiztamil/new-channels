@@ -15,3 +15,15 @@ for c in('FINTECH','VAZHI','WALLET','NATTU','GTC'):
         try:m=json.load(e).get('error','?')
         except Exception:m='?'
         print(f'YT_REFRESH_{c}: refused ({m})')
+for c in('FINTECH','VAZHI','WALLET','NATTU','GTC'):
+    t=g('IG_TOKEN_'+c)
+    if not t:print(f'IG_TOKEN_{c}: missing');continue
+    try:
+        q=json.load(urllib.request.urlopen('https://graph.instagram.com/v23.0/me?'+urllib.parse.urlencode(dict(fields='username,account_type',access_token=t)),timeout=30))
+        try:p=json.load(urllib.request.urlopen(f"https://graph.instagram.com/v23.0/{q.get('user_id') or q['id']}/content_publishing_limit?"+urllib.parse.urlencode(dict(access_token=t)),timeout=30));may='may publish'
+        except urllib.error.HTTPError:may='but no permission to publish'
+        print(f"IG_TOKEN_{c}: works, @{q.get('username')} ({q.get('account_type')}), {may}")
+    except urllib.error.HTTPError as e:
+        try:m=json.load(e)['error'].get('code','?')
+        except Exception:m='?'
+        print(f'IG_TOKEN_{c}: refused (code {m})')
