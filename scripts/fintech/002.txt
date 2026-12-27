@@ -2,12 +2,13 @@
 # desc: cert.nism.ac.in-ல register, enrol, slot booking, exam day rules, 30 நாள்ல படிக்கிற plan, 72 seconds formula.
 # short: 1-4,38-49
 # src: https://www.nism.ac.in/wp-content/uploads/2026/10/Registration_Guidelines-NISM-and-CPE.pdf ; https://www.nism.ac.in/frequently-asked-questions-research-analyst/
+# cuts: cuts/fintech002.txt
 [Hook | exam centre gate, person turned away with a photocopy in hand]
 30 days படிச்சாரு. Exam fees கட்டினாரு. ஆனா exam hall-க்குள்ள அவரை விடவே இல்ல! || 30 Days Study. Not Allowed Inside! || big
 காரணம், ஒரே ஒரு சின்ன paper. || One Small Mistake || 
 அது என்னனு கடைசியில சொல்றேன். அதை நீங்க பண்ணாம இருந்தா போதும். || What was it? Wait till the End || 
 அதுக்கு முன்னாடி, register பண்றதுல இருந்து pass ஆகுற வரைக்கும் முழு plan-ஐயும் பாக்கலாம். || Register → Study → Pass || flow
-This is Jeeva, welcome to Money Mastery Tamil! || Money Mastery Tamil || big
+This is Jeeva, welcome to Money Mastery Tamil! || Welcome to Money Mastery Tamil || logo
 இது ஒரு educational video மட்டும் தான். எந்த share-ஐயும், fund-ஐயும் recommend பண்ணல. || Educational Video Only || 
 இன்னைக்கு நாம 4 things பாக்கப் போறோம். || Today: 4 Things || big
 (gap)
@@ -151,4 +152,6 @@ Exam day, admit card, original ID. || Admit Card + Original ID || list:4
 Official links description-ல இருக்கு. || Links in Description || 
 இதோட அடுத்த topic-ஐ, அடுத்த video-ல பாக்கலாம். || Next Topic: Next Video ||
 நீங்க எந்த date-ல exam எழுதப் போறீங்க? Comment-ல date போடுங்க. அது உங்களுக்கே ஒரு promise. || Comment Your Exam Date || big
-இது ஒரு educational video மட்டும் தான். Subscribe and Follow பண்ண மறக்காதீங்க. Thank you! || Subscribe & Follow || big
+[End | finger presses like, share, comment, subscribe one by one]
+பிடிச்சிருந்தா ஒரு like பண்ணிடுங்க, friends-க்கும் share பண்ணுங்க. || Like & Share பண்ணுங்க || end
+Next என்ன video வேணும்னு comment பண்ணுங்க. Subscribe பண்ணிக்கோங்க. Thank you! || Comment & Subscribe || end

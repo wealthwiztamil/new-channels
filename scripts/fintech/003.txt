@@ -2,12 +2,14 @@
 # desc: V-A, XV, VIII மூணு exams-லயும் வர்ற basics: share vs bond, market participants, risk and return, compounding, taxes and investor safety.
 # short: 1-4,41-54
 # src: https://www.nism.ac.in/ ; https://investor.sebi.gov.in/
+# cuts: cuts/fintech003.txt
 [Hook | three books on a desk joined with one thread]
 3 exams. 3 workbooks. நூத்துக்கணக்கான pages. பாத்தாலே பயமா இருக்கும். || 3 Exams, 3 Workbooks || big
 ஆனா ஒரு secret சொல்லட்டுமா? 3 books-லயும் ஒரே 5 topics திரும்ப திரும்ப வருது. || Same 5 Topics in All 3 || big
 அந்த 5-ஐ முதல்ல படிச்சா, 3 exams-க்கும் foundation ready. || Learn 5, Use in 3 Exams || 
 Building கட்டுறதுக்கு முன்னாடி அடித்தளம் போடுற மாதிரி. || Foundation First || 
-This is Jeeva, welcome to Money Mastery Tamil! || Money Mastery Tamil || big
+வாங்க, எப்படினு பாக்கலாம். || வாங்க, பாக்கலாம் || 
+This is Jeeva, welcome to Money Mastery Tamil! || Welcome to Money Mastery Tamil || logo
 இது ஒரு educational video மட்டும் தான். எந்த share-ஐயும் recommend பண்ணல. || Educational Video Only || 
 இன்னைக்கு நாம 5 things பாக்கப் போறோம். || Today: 5 Things || big
 (gap)
@@ -155,4 +157,6 @@ Compounding-ல time தான் hero. || Time = Hero || list:4
 Registration check, SCORES. || Stay Safe || list:5
 இதோட அடுத்த topic-ஐ, அடுத்த video-ல பாக்கலாம். || Next Topic: Next Video ||
 3 questions-ல எத்தனை correct? Comment பண்ணுங்க. || Your Score out of 3? || big
-இது ஒரு educational video மட்டும் தான். Subscribe and Follow பண்ண மறக்காதீங்க. Thank you! || Subscribe & Follow || big
+[End | finger presses like, share, comment, subscribe one by one]
+பிடிச்சிருந்தா ஒரு like பண்ணிடுங்க, friends-க்கும் share பண்ணுங்க. || Like & Share பண்ணுங்க || end
+Next என்ன video வேணும்னு comment பண்ணுங்க. Subscribe பண்ணிக்கோங்க. Thank you! || Comment & Subscribe || end

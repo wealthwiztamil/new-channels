@@ -2,6 +2,7 @@
 # desc: The two debt payoff methods compared month by month with a full simulation: smallest balance first versus highest rate first, a hybrid that suits most people, the rollover rule, and what to do before you start. Educational only.
 # short: 1-6,12-28
 # src: https://www.consumerfinance.gov/about-us/blog/how-reduce-your-debt/
+# cuts: cuts/wallet029.txt
 [Hook | two friends at the same table with identical piles of bills]
 Two friends. The exact same debt. Eighteen thousand four hundred dollars. || Same Debt: $18,400 || big
 Both throw two hundred extra dollars a month at it. || Both Add $200 a Month || big
@@ -9,7 +10,8 @@ Jordan pays the smallest debt first. Taylor pays the most expensive one first. |
 One of them saves thirteen hundred dollars. The other one is more likely to finish. || One Saves $1,310. One is Likelier to Finish || big
 So who really wins? Let's run it. || Who Wins? || quiz:?
 (gap)
-This is Jeeva, welcome to Wallet and Wall Street. Education only, not financial advice. || Wallet & Wall Street || big
+Come on, let's find out. || Let's Find Out || 
+This is Jeeva, welcome to Wallet and Wall Street. || Welcome to Wallet & Wall Street || logo
 [Debts | four envelopes with amounts]
 Here are the four debts. || The 4 Debts || big
 (gap)
@@ -95,6 +97,8 @@ Eight hundred a month, at seven percent, for ten years. About one hundred thirty
 The same habit that buried your debt can build your freedom. || Same Habit, New Direction || big
 [Close | two friends at the same table, no bills]
 So, who won? They both did. The loser is the one who never picked. || Both Won. The Loser Never Picked || big
+We'll look at the next topic in the next video. || Next Topic: Next Video ||
 Snowball, avalanche, or the mix? One word below. || Snowball, Avalanche, or Mix? || big
-Next time, thirty videos in one hour a year. The money check-up that catches everything. || Next: The Yearly Money Check-Up ||
-Subscribe, and I'll see you there. || Subscribe || big
+[End | finger presses like, share, comment, subscribe one by one]
+Like this video, and share it with a friend. || Like & Share || end
+Tell me what you want next in the comments, and subscribe. Thank you! || Comment & Subscribe || end

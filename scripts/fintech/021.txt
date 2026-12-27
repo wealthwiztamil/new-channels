@@ -2,13 +2,15 @@
 # desc: NISM Series V-A practice test: ARN, EUIN, trail commission sums, 2026 incentive rules, code of conduct and four customer case studies, each answer explained.
 # short: 1-6,10-24
 # src: https://www.nism.ac.in/curriculum-mutual-fund-distributors/ ; https://www.freepressjournal.in/business/sebi-extends-deadline-for-new-mf-distributor-incentives-additional-commission-structure-to-start-from-march-1
+# cuts: cuts/fintech021.txt
 [Hook | shop shutter opening, four people waiting outside]
 இன்னைக்கு உங்க office-ஓட முதல் நாள்! || Day 1 at Your Office! || big
 வெளிய 4 customers காத்திருக்காங்க. ஒவ்வொருத்தருக்கும் ஒரு கேள்வி. || 4 Customers are Waiting || big
 ஒரு தப்பான பதில், உங்க ARN-ஐயே ஆபத்துல போடும்! || One Wrong Answer can Risk Your ARN! || warn
 Ready-யா? 20 questions, 4 customers. || 20 Questions, 4 Customers || calc:4*5=20
 Paper, pen எடுங்க. || Paper, Pen || tick
-This is Jeeva, welcome to Money Mastery Tamil! || Money Mastery Tamil || big
+வாங்க, எப்படினு பாக்கலாம். || வாங்க, பாக்கலாம் || 
+This is Jeeva, welcome to Money Mastery Tamil! || Welcome to Money Mastery Tamil || logo
 இது ஒரு educational video மட்டும் தான். கதைகள் கற்பனை. || Educational Only. Fictional Stories ||
 NISM Series 5A, practice test. || Practice Test || big
 (gap)
@@ -211,6 +213,8 @@ ARN காட்ட மறுத்தா, அங்கேயே கிளம்
 2 lakh 40 thousand-ல 1%, 2,400. ஆனா limit 2,000 தான்! || 1% = ₹2,400, Capped at ₹2,000 || calc:20000*12*0.01=2400
 [Close | shutter half closed at evening, tidy desk]
 இது educational video மட்டும் தான். முதலீடு பண்றதுக்கு முன்னாடி, SEBI registered adviser கிட்ட கேளுங்க. || Educational Only. Consult a SEBI Registered Adviser ||
-எந்த customer உங்களை அதிகம் யோசிக்க வச்சார்? 1, 2, 3, 4? Comment பண்ணுங்க. || Which Customer was Hardest? || big
 இதோட அடுத்த topic-ஐ, அடுத்த video-ல பாக்கலாம். || Next Topic: Next Video ||
-Subscribe and Follow பண்ண மறக்காதீங்க. Thank you! || Subscribe & Follow || big
+எந்த customer உங்களை அதிகம் யோசிக்க வச்சார்? 1, 2, 3, 4? Comment பண்ணுங்க. || Which Customer was Hardest? || big
+[End | finger presses like, share, comment, subscribe one by one]
+பிடிச்சிருந்தா ஒரு like பண்ணிடுங்க, friends-க்கும் share பண்ணுங்க. || Like & Share பண்ணுங்க || end
+Next என்ன video வேணும்னு comment பண்ணுங்க. Subscribe பண்ணிக்கோங்க. Thank you! || Comment & Subscribe || end

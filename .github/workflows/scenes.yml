@@ -1,0 +1,24 @@
+name: Pictures of the scenes
+# Branch "pics" keeps every drawn scene, so that nothing is drawn twice. The free part of Cloudflare begins anew at 05:30 IST.
+on:
+  schedule: [{cron: "10 0,12 * * *"}]
+  workflow_dispatch:
+    inputs:
+      what: {description: "for example: gtc 2 nattu 2 (empty: the next videos of every channel)", default: ""}
+permissions: {contents: write}
+concurrency: {group: scenes, cancel-in-progress: false}
+jobs:
+  draw:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v5
+      - env: {CF_ACCOUNT_ID: "${{ secrets.CF_ACCOUNT_ID }}", CF_API_TOKEN: "${{ secrets.CF_API_TOKEN }}", WHAT: "${{ inputs.what }}", GH_TOKEN: "${{ github.token }}"}
+        run: |
+          U="https://x-access-token:$GH_TOKEN@github.com/$GITHUB_REPOSITORY"; git clone -q --depth 1 -b pics "$U" /tmp/pics 2>/dev/null || { mkdir -p /tmp/pics; git -C /tmp/pics init -q -b pics; git -C /tmp/pics remote add origin "$U"; }
+          [ -n "$WHAT" ] || WHAT=$(python3 -c "
+          import json,sys;sys.path.insert(0,'tools');import control as K
+          A=json.load(open('state/auto.json'))['ok'];W=json.load(open('state/work.json'));L={c['id']:[n for n in K.order(c['id'],A.get(c['id'],[])) if str(n) not in W[c['id']]['posted'] and n not in W[c['id']]['ready']][:4] for c in K.CH}
+          print(' '.join(f'{c} {L[c][i]}' for i in range(4) for c in L if i<len(L[c]) and c!='fintech'))")
+          echo "$WHAT"; python3 tools/scenes.py pictures /tmp/pics $WHAT
+          cd /tmp/pics; git config user.name "github-actions[bot]"; git config user.email "41898282+github-actions[bot]@users.noreply.github.com"; git add -A; git diff --cached --quiet || { git commit -q -m "Scenes: $WHAT"; git push -q origin HEAD:pics; }; ls | wc -l

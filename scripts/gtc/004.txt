@@ -2,6 +2,7 @@
 # desc: Google Sheet-ல free-ஆ bill மற்றும் quotation: price list, தானா total, GST calculation, PDF, bill number. உங்க business-க்கு முழு billing system வேணும்னா galaxytechcorner.com
 # short: 1-6,33-40
 # src: method lesson in Google Sheets; https://support.google.com/docs/answer/3093318 (VLOOKUP); prices and the 18% rate are examples
+# cuts: cuts/gtc004.txt
 [Hook | bill book, calculator and a pen on a shop counter]
 ஒரு bill போட உங்களுக்கு எவ்வளவு நேரம் ஆகுது? || How Long for One Bill? || big
 ஒரு customer நிக்கிறார். நீங்க calculator-ல total போடுறீங்க. || Customer is Waiting || 
@@ -9,7 +10,8 @@
 ஒரு digit தப்பானா, நஷ்டம் உங்களுக்கு. || One Wrong Digit = Loss || warn
 இன்னைக்கு, item பேரை மட்டும் select பண்ணா, bill தானா ready ஆகுற மாதிரி பண்ணப் போறோம். || Pick the Item, Bill is Ready || flow
 Software வாங்க வேண்டாம். Google Sheet போதும். || Free: Google Sheets || tick
-This is Jeeva, welcome to Galaxy Tech Corner! || Galaxy Tech Corner || big
+வாங்க, எப்படினு பாக்கலாம். || வாங்க, பாக்கலாம் || 
+This is Jeeva, welcome to Galaxy Tech Corner! || Welcome to Galaxy Tech Corner || logo
 இன்னைக்கு நாம 5 steps பாக்கப் போறோம். || Today: 5 Steps || big
 (gap)
 Step 1, price list. || Price List || list:1
@@ -112,4 +114,7 @@ Google Sheets open பண்ணும்போதே Template gallery இரு�
 Summary. Items-ல price. Bill-ல select. Total தானா. PDF. || Price List → Select → Total → PDF || flow
 Homework. உங்க கடையோட 10 items-ஐ இன்னைக்கே sheet-ல போடுங்க. முடிச்சதும் "done"-னு comment பண்ணுங்க. || 10 Items Today, Comment "Done" || big
 Billing system, CRM, website, எந்த service வேணும்னாலும், இல்ல ஒரு project பண்ணணும்னாலும், எங்களை கேளுங்க. || galaxytechcorner.com || big
-Galaxy Tech Corner-ஐ Subscribe and Follow பண்ண மறக்காதீங்க. Thank you! || Subscribe & Follow || big
+இதோட அடுத்த topic-ஐ, அடுத்த video-ல பாக்கலாம். || Next Topic: Next Video ||
+[End | finger presses like, share, comment, subscribe one by one]
+Like பண்ணுங்க, share பண்ணுங்க. இதை save பண்ணி வச்சுக்கோங்க, future-ல use ஆகும். || Like, Share, Save || end
+Next என்ன video வேணும்னு comment பண்ணுங்க. Subscribe பண்ணிக்கோங்க. Thank you! || Comment & Subscribe || end

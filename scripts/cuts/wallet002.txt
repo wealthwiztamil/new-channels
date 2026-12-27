@@ -1,0 +1,19 @@
+# title: The Minimum Payment Trap: $2,000 Can Follow You for 11 Years #Shorts
+# full: wallet/002
+[Hook | credit card on a dark wooden table, long paper receipt]
+A two thousand dollar credit card balance. You stop using the card. You never miss a payment. || $2,000. Never Miss a Payment || big
+You pay exactly what the bank asks for, every month. || You Pay the Minimum || 
+How long until you're free? Two years? Four? || How Long? || quiz:?
+On a typical card, more than eleven years. || More than 11 Years || big
+[The minimum | bank envelope with a small coin stack]
+One percent of two thousand is twenty dollars. || $2,000 × 1% = $20 || calc:2000*0.01=20
+Add the thirty six in interest. Your minimum is about fifty six dollars. || $20 + $36 = $56 || calc:20+36=56
+You pay fifty six. Your debt falls by only twenty. || Paid $56. Debt Down $20 || big
+Next month, the balance is smaller, so the minimum is smaller too. || Smaller Balance, Smaller Payment || flow
+That feels like a reward. It's actually the trap. || That's the Trap || warn
+Your payment keeps shrinking, so your progress keeps shrinking with it. || Progress Shrinks Too || 
+It's like walking up a down escalator, and slowing down every time you gain a step. || Up a Down Escalator || big
+Many cards add a floor, so the minimum never drops below, say, twenty five dollars. || Floor: $25 || 
+[End | the full video itself: thumbnail, title, channel logo, a finger opens it; then like, share, save]
+The rest is in the full video, on our YouTube channel, Wallet and Wall Street. || Full Video: Wallet & Wall Street || fullvid
+Like it, share it, and save it for later. || Like, Share, Save || end

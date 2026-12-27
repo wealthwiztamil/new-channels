@@ -2,6 +2,7 @@
 # desc: Why beneficiary forms beat your will, what probate is, the four papers every adult needs, naming minors, per stirpes, digital accounts and a 20 minute checklist. Educational only, not legal advice.
 # short: 1-7,10-24
 # src: https://www.consumerfinance.gov/consumer-tools/managing-someone-elses-money/ ; https://www.usa.gov/inheritance
+# cuts: cuts/wallet024.txt
 [Hook | two envelopes on a table, one dusty, one new]
 A man divorces in two thousand nine. He remarries. He has two kids. || Divorced 2009, Remarried, 2 Kids || big
 He writes a will. Everything goes to his new wife. || His Will: All to His New Wife || big
@@ -9,7 +10,8 @@ He dies. And his retirement account, three hundred eighty thousand dollars, goes
 The will was perfect. It just didn't matter. || The Will didn't Matter || big
 Because of one form he filled out in his twenties, and forgot. || One Old Form || big
 This is an example, but stories like it keep ending up in court. || An Example. It Really Happens || compare
-This is Jeeva, welcome to Wallet and Wall Street. Education only, not legal advice. || Wallet & Wall Street || big
+Come on, let's find out. || Let's Find Out || 
+This is Jeeva, welcome to Wallet and Wall Street. || Welcome to Wallet & Wall Street || logo
 [Why | mail carrier walking past a will to a form]
 Why does this happen? Because some accounts don't read your will. || Some Accounts Don't Read Your Will || big
 Retirement accounts, life insurance, and some bank accounts carry their own address label. || They Carry Their Own Label || flow
@@ -91,6 +93,8 @@ Marriage. Divorce. A birth. A death. || Marriage, Divorce, Birth, Death || list
 Or every January, with your coffee. || Or Every January || tick
 [Close | new envelope on top of the dusty one]
 Twenty minutes tonight can save your family a year. || 20 Minutes Tonight || big
+We'll look at the next topic in the next video. || Next Topic: Next Video ||
 Go check one account now. Then tell me. Was the name right? || Was the Name Right? || big
-Next time, your most valuable asset isn't your house. It's you. And you've probably never insured it. || Next: Disability Insurance ||
-Subscribe, and I'll see you there. || Subscribe || big
+[End | finger presses like, share, comment, subscribe one by one]
+Like this video, and share it with a friend. || Like & Share || end
+Tell me what you want next in the comments, and subscribe. Thank you! || Comment & Subscribe || end

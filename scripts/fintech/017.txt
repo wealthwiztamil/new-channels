@@ -2,14 +2,16 @@
 # desc: NISM Series V-A: NFO rules, the ten rupee myth in numbers, fundamental attributes, risk-o-meter levels, factsheet reading and practice questions.
 # short: 1-6,18-32
 # src: https://www.nism.ac.in/curriculum-mutual-fund-distributors/ ; https://www.sebi.gov.in/sebi_data/mutualfundfile/sep-2026/1789024197462.pdf
+# cuts: cuts/fintech017.txt
 [Hook | two pizza boxes, one cut in four, one cut in eight]
 ரெண்டு pizza. ஒரே size, ஒரே விலை. ஒண்ணை 4 pieces-ஆ வெட்டினாங்க. இன்னொண்ணை 8 pieces-ஆ. || Same Pizza: 4 Pieces or 8 Pieces || compare
 8 pieces இருக்குறது அதிக pizza-வா? || Is 8 Pieces More Pizza? || quiz:No
 (gap)
 இல்லவே இல்ல! ஆனா mutual fund-ல இதே தப்பை, லட்சக்கணக்கான பேர் பண்றாங்க. || Same Mistake in Mutual Funds! || warn
 Sir, புது fund, NAV 10 rupees தான். பழைய fund 200 rupees. இது cheap! || "NAV ₹10 is Cheap, ₹200 is Costly" || big
-இது உண்மையா? Calculator வச்சு இன்னைக்கு பாத்துடலாம். || True? Let's Calculate || big
-This is Jeeva, welcome to Money Mastery Tamil! || Money Mastery Tamil || big
+இது உண்மையா? Calculator வச்சு இன்னைக்கு பாத்துரலாம். || True? Let's Calculate || big
+வாங்க, எப்படினு பாக்கலாம். || வாங்க, பாக்கலாம் || 
+This is Jeeva, welcome to Money Mastery Tamil! || Welcome to Money Mastery Tamil || logo
 இது ஒரு educational video மட்டும் தான். எந்த fund-ஐயும் recommend பண்ணல. || Educational Video Only ||
 NISM Series 5A, Mutual Fund exam. || NISM V-A || big
 இன்னைக்கு நாம 5 things பாக்கப் போறோம். || Today: 5 Things || big
@@ -208,6 +210,8 @@ Customer. என் friend இந்த NFO double ஆகும்னு சொ�
 Summary. NAV 10-ஆ, 200-ஆ, முக்கியம் இல்ல. உள்ள என்ன இருக்கு-ங்கிறது தான் முக்கியம். || Not the Number of Slices, but What's Inside || big
 15, 5, 30. 20, 25. T, O, T. || 15-5-30, 20-25, T-O-T || list
 இது educational video மட்டும் தான். முதலீடு பண்றதுக்கு முன்னாடி, SEBI registered adviser கிட்ட கேளுங்க. || Educational Only. Consult a SEBI Registered Adviser ||
-உங்களை யாராவது, 10 rupees-னு சொல்லி NFO விக்க வந்திருக்காங்களா? Comment பண்ணுங்க. || Ever Sold an NFO as "Cheap"? || big
 இதோட அடுத்த topic-ஐ, அடுத்த video-ல பாக்கலாம். || Next Topic: Next Video ||
-Subscribe and Follow பண்ண மறக்காதீங்க. Thank you! || Subscribe & Follow || big
+உங்களை யாராவது, 10 rupees-னு சொல்லி NFO விக்க வந்திருக்காங்களா? Comment பண்ணுங்க. || Ever Sold an NFO as "Cheap"? || big
+[End | finger presses like, share, comment, subscribe one by one]
+பிடிச்சிருந்தா ஒரு like பண்ணிடுங்க, friends-க்கும் share பண்ணுங்க. || Like & Share பண்ணுங்க || end
+Next என்ன video வேணும்னு comment பண்ணுங்க. Subscribe பண்ணிக்கோங்க. Thank you! || Comment & Subscribe || end

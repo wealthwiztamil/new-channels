@@ -2,6 +2,7 @@
 # desc: NISM Series V-A: Concept and role of a mutual fund. Units, NAV calculation, AUM, advantages, limitations, TER after the 2026 SEBI rules, practice questions.
 # short: 1-7,32-45
 # src: https://www.nism.ac.in/curriculum-mutual-fund-distributors/ ; https://www.tatamutualfund.com/blogs/understanding-sebis-latest-mutual-fund-regulations-circular-updates-planned-2027
+# cuts: cuts/fintech009.txt
 [Hook | giant jackfruit on a cart, ten people around it]
 Market-ல ஒரு பெரிய பலாப்பழம். விலை 1,000 rupees. உங்ககிட்ட 100 தான் இருக்கு. || Jackfruit ₹1,000. You Have ₹100 || big
 தனியா வாங்க முடியாது. வாங்கினாலும், வெட்ட தெரியாது. தனியா சாப்பிடவும் முடியாது! || Can't Buy, Can't Cut, Can't Finish || list
@@ -10,7 +11,7 @@ Market-ல ஒரு பெரிய பலாப்பழம். விலை 1
 ஆளுக்கு சமமா சுளைகள். அவ்வளவு தான்! || Equal Shares for All || big
 இது தான் mutual fund! || That's a Mutual Fund! || big
 இதுல இருக்குற ஒவ்வொரு ஆளுக்கும் ஒரு exam பேரு இருக்கு. அதை இன்னைக்கு பாக்கலாம். || Everyone Here has an Exam Name || 
-This is Jeeva, welcome to Money Mastery Tamil! || Money Mastery Tamil || big
+This is Jeeva, welcome to Money Mastery Tamil! || Welcome to Money Mastery Tamil || logo
 இது ஒரு educational video மட்டும் தான். எந்த fund-ஐயும் recommend பண்ணல. || Educational Video Only || 
 NISM Series 5A, Mutual Fund exam. Concept and role of a mutual fund. || NISM V-A || big
 இன்னைக்கு நாம 5 things பாக்கப் போறோம். || Today: 5 Things || big
@@ -193,4 +194,6 @@ NAV, A L U. || NAV: Assets, Liabilities, Units || list:2
 TER, BER plus brokerage plus levies. || TER = BER + Brokerage + Levies || list:3
 இதோட அடுத்த topic-ஐ, அடுத்த video-ல பாக்கலாம். || Next Topic: Next Video ||
 பலாப்பழம் பிடிக்குமா? Yes or No, comment பண்ணுங்க! || Jackfruit: Yes or No? || big
-இது ஒரு educational video மட்டும் தான். Subscribe and Follow பண்ண மறக்காதீங்க. Thank you! || Subscribe & Follow || big
+[End | finger presses like, share, comment, subscribe one by one]
+பிடிச்சிருந்தா ஒரு like பண்ணிடுங்க, friends-க்கும் share பண்ணுங்க. || Like & Share பண்ணுங்க || end
+Next என்ன video வேணும்னு comment பண்ணுங்க. Subscribe பண்ணிக்கோங்க. Thank you! || Comment & Subscribe || end

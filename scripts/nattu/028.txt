@@ -1,6 +1,7 @@
 # title: ஒரு ஆணி மூழ்குது, 1 லட்சம் டன் கப்பல் மிதக்குது! எப்படி?
 # desc: கப்பல் எப்படி மிதக்குது, Archimedes, boat calculation, load line, ஏன் கவிழாது, ballast, submarine எப்படி மூழ்கி எழும்புது, propeller, life jacket safety. Nattu Boltu.
 # short: 1-6,8-24
+# cuts: cuts/nattu028.txt
 [Hook | small nail sinking beside a giant ship floating]
 ஒரு சின்ன இரும்பு ஆணி. தண்ணியில போட்டா, உடனே மூழ்கிடும். || A Tiny Nail SINKS || big
 1 lakh tons இரும்பு கப்பல்? மிதக்குது! || A 1,00,000 Ton Ship FLOATS! || big
@@ -8,7 +9,8 @@
 (gap)
 ரகசியம், எடையில இல்ல. வடிவத்துல! || Not Weight. SHAPE! || big
 இதை கண்டுபிடிச்சவர், குளிக்கும்போது கண்டுபிடிச்சு, துணி இல்லாம road-ல ஓடினார்-னு ஒரு கதை! || Found in a Bathtub, the Story Says! || big
-Welcome to Nattu Boltu! || Nattu Boltu || big
+வாங்க, எப்படினு பாக்கலாம். || வாங்க, பாக்கலாம் || 
+Welcome to Nattu Boltu! || Welcome to Nattu Boltu || logo
 [Push | hand pushing a ball under water, ball jumping out]
 ஒரு bucket தண்ணியில, பந்தை அழுத்தி பாருங்க. கையை மேல தள்ளுதா? || Push a Ball into Water: it Pushes Back! || big
 தண்ணி சொல்லுது. என் இடத்தை எடுத்துக்கிட்டியா? அப்போ நான் உன்னை தள்ளுவேன்! || Take My Place? I'll Push You! || compare
@@ -119,6 +121,8 @@ Dead Sea-ல, மனுஷனே மூழ்க முடியாது. ப�
 Summary. எவ்வளவு தண்ணியை விலக்குறியோ, அவ்வளவு தூக்கும். || Water Moved = Lift || big
 ஆணி இல்ல, கிண்ணம்! || Not a Nail, a Bowl! || compare
 அடியில கனம், மேல பத்திரம். || Heavy Below, Safe Above || list
-அந்த முட்டை magic-ஐ செஞ்சு பாத்து comment பண்ணுங்க! || Try the Egg! Comment! || big
 இதோட அடுத்த topic-ஐ, அடுத்த video-ல பாக்கலாம். || Next Topic: Next Video ||
-Subscribe and Follow பண்ண மறக்காதீங்க. Thank you! || Subscribe & Follow || big
+அந்த முட்டை magic-ஐ செஞ்சு பாத்து comment பண்ணுங்க! || Try the Egg! Comment! || big
+[End | finger presses like, share, comment, subscribe one by one]
+Like பண்ணுங்க, share பண்ணுங்க. இதை save பண்ணி வச்சுக்கோங்க, future-ல use ஆகும். || Like, Share, Save || end
+Next என்ன video வேணும்னு comment பண்ணுங்க. Subscribe பண்ணிக்கோங்க. Thank you! || Comment & Subscribe || end

@@ -2,13 +2,15 @@
 # desc: Payment vs total cost, negative equity month by month, the 20/4/10 guide, dealer add-ons and how to escape an underwater loan. Example numbers. Educational only.
 # short: 1-6,14-25
 # src: https://www.consumerfinance.gov/consumer-tools/auto-loans/
+# cuts: cuts/wallet014.txt
 [Hook | crashed car on a tow truck, loan paper on the seat]
 Your car is totaled. You're fine. The insurer pays what it's worth. Nineteen thousand dollars. || Insurance Pays: $19,000 || big
 But you still owe twenty four thousand six hundred. || You Still Owe: $24,600 || big
 You have no car. And fifty six hundred dollars of debt for a car that no longer exists. || No Car. $5,600 of Debt || calc:24600-19000=5600
 That's called being upside down. And it often starts with one friendly question at the dealer. || Upside Down || big
 What monthly payment are you looking for? || "What Monthly Payment?" || big
-This is Jeeva, welcome to Wallet and Wall Street. Education only, not financial advice. || Wallet & Wall Street || big
+Come on, let's find out. || Let's Find Out || 
+This is Jeeva, welcome to Wallet and Wall Street. || Welcome to Wallet & Wall Street || logo
 [Race | two lines on a chart, one curving down quickly, one slowly]
 Every car loan is a race between two lines. || Two Lines in a Race || big
 Line one, what the car is worth. It falls fast at the start. A new car can lose around twenty percent in the first year. || Value: Falls Fast || list:1
@@ -88,6 +90,8 @@ If you must sell, sell it privately, and get more than one quote. || Get More th
 [Close | sunrise road, paid off title in a glovebox]
 So when someone asks what payment you're looking for, smile. || When They Ask About the Payment || 
 Say, I'm looking for a price, a rate, and the fewest months I can afford. || Price, Rate, Fewest Months || big
+We'll look at the next topic in the next video. || Next Topic: Next Video ||
 How long is your loan, or how long was it? Drop the number. || How Many Months? || big
-Next time, Roth or traditional. Pay tax on the seed, or on the harvest? || Next: Roth vs Traditional || 
-Subscribe, and I'll see you there. || Subscribe || big
+[End | finger presses like, share, comment, subscribe one by one]
+Like this video, and share it with a friend. || Like & Share || end
+Tell me what you want next in the comments, and subscribe. Thank you! || Comment & Subscribe || end

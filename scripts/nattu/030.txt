@@ -1,6 +1,7 @@
 # title: 400 Ton விமானத்தை காத்து தூக்குது! Jet Engine உள்ள போகலாம்
 # desc: Jet engine எப்படி work ஆகுது, 4 steps, பலூன் trick, fan எவ்வளவு காத்து இழுக்குது calculation, blade உருகாம இருக்க ரகசியம், engine நின்னா, பறவை மோதினா, passenger safety. Nattu Boltu.
 # short: 1-6,8-24
+# cuts: cuts/nattu030.txt
 [Hook | huge jet engine front spinning up, person standing far beside]
 ஒரு விமானம். 400 tons. கிட்டத்தட்ட 80 elephants! || A 400 Ton Plane = 80 Elephants! || calc:400/5=80
 அதை வானத்துல தூக்கிட்டு போறது, வெறும் காத்து! || Lifted by Nothing but AIR! || big
@@ -8,7 +9,8 @@
 நடு வானத்துல ஒரு engine நின்னா? பறவை மோதினா? || One Engine Stops? A Bird Hits it? || quiz:?
 (gap)
 இந்த மாசத்தோட கடைசி video. பெரிய machine-ஓட முடிக்கலாம்! || The Finale: Our Biggest Machine! || big
-Welcome to Nattu Boltu! || Nattu Boltu || big
+வாங்க, எப்படினு பாக்கலாம். || வாங்க, பாக்கலாம் || 
+Welcome to Nattu Boltu! || Welcome to Nattu Boltu || logo
 [Balloon | balloon released and flying across a room]
 ஒரு பலூனை ஊதி, கட்டாம விடுங்க. என்ன ஆகும்? || Let Go of an Untied Balloon! || big
 காத்து பின்னாடி போகும். பலூன் முன்னாடி பறக்கும்! || Air Goes Back, Balloon Goes FORWARD! || flow
@@ -128,5 +130,8 @@ Bike engine-ல ஆரம்பிச்சோம். Jet engine-ல முட�
 Summary. இழு, அழுத்து, எரி, தள்ளு! || Suck, Squeeze, Bang, Blow! || big
 Engine தள்ளும், இறக்கை தூக்கும். || Engine Pushes, Wing Lifts || list
 இந்த 30-ல, உங்களுக்கு ரொம்ப பிடிச்சது எது? Comment பண்ணுங்க! || Your Favourite of the 30? || big
+இதோட அடுத்த topic-ஐ, அடுத்த video-ல பாக்கலாம். || Next Topic: Next Video ||
 அடுத்த மாசம், எதை பிரிச்சு பாக்கலாம்? நீங்க சொல்லுங்க, நான் திறக்கிறேன்! || What Should We Open Next Month? || big
-Subscribe and Follow பண்ண மறக்காதீங்க. Thank you! || Subscribe & Follow || big
+[End | finger presses like, share, comment, subscribe one by one]
+Like பண்ணுங்க, share பண்ணுங்க. இதை save பண்ணி வச்சுக்கோங்க, future-ல use ஆகும். || Like, Share, Save || end
+Next என்ன video வேணும்னு comment பண்ணுங்க. Subscribe பண்ணிக்கோங்க. Thank you! || Comment & Subscribe || end

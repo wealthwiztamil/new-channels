@@ -2,6 +2,7 @@
 # desc: Coding தெரியாம, AI உதவியோட ஒரு நாள்ல business website: என்ன ready பண்ணணும், AI-க்கு என்ன சொல்லணும், publish பண்றதுக்கு முன்னாடி என்ன check பண்ணணும். Website வேணும்னா galaxytechcorner.com
 # short: 1-5,31-38
 # src: method lesson, no outside figures; the times are a sample day plan
+# cuts: cuts/gtc002.txt
 [Hook | shop shutter half open, phone showing an empty search result]
 ஒரு website பண்ண அவ்வளவு செலவாகுமா? Coding தெரியணுமா? || A Website: Costly? Hard? || big
 ஒரு customer உங்க கடை பேரை Google-ல search பண்றார். || Customer Searches Your Shop || 
@@ -9,7 +10,8 @@
 அவர் யார் கிட்ட போவார்? || Who Gets the Customer? || 
 இன்னைக்கு காலைல ஆரம்பிச்சா, சாயங்காலம் உங்க website live! || Morning Start → Evening Live || flow
 Coding தெரியணுமா? வேண்டாம். || No Coding || tick
-This is Jeeva, welcome to Galaxy Tech Corner! || Galaxy Tech Corner || big
+வாங்க, எப்படினு பாக்கலாம். || வாங்க, பாக்கலாம் || 
+This is Jeeva, welcome to Galaxy Tech Corner! || Welcome to Galaxy Tech Corner || logo
 இன்னைக்கு நாம 5 things பாக்கப் போறோம். || Today: 5 Things || big
 (gap)
 Number 1, website-க்கு முன்னாடி என்ன ready பண்ணணும்? || Get Ready || list:1
@@ -133,4 +135,7 @@ Summary. முதல்ல details, அப்புறம் AI. || Details Fir
 4 pages, ஒரு பெரிய call button, 5 checks. || 4 Pages, 1 Button, 5 Checks || list
 Homework. உங்க business-ஐ ஒரே line-ல எழுதி comment பண்ணுங்க. அது தான் உங்க website-ஓட முதல் line! || Comment Your One Line || big
 Website, app, automation, CRM, எந்த service வேணும்னாலும், இல்ல ஒரு project பண்ணணும்னாலும், எங்களை கேளுங்க. || galaxytechcorner.com || big
-Galaxy Tech Corner-ஐ Subscribe and Follow பண்ண மறக்காதீங்க. Thank you! || Subscribe & Follow || big
+இதோட அடுத்த topic-ஐ, அடுத்த video-ல பாக்கலாம். || Next Topic: Next Video ||
+[End | finger presses like, share, comment, subscribe one by one]
+Like பண்ணுங்க, share பண்ணுங்க. இதை save பண்ணி வச்சுக்கோங்க, future-ல use ஆகும். || Like, Share, Save || end
+Next என்ன video வேணும்னு comment பண்ணுங்க. Subscribe பண்ணிக்கோங்க. Thank you! || Comment & Subscribe || end

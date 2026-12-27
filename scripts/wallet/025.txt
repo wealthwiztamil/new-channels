@@ -2,6 +2,7 @@
 # desc: Disability insurance in plain English: how likely it is, what Social Security pays, short vs long term, own occupation, waiting periods, tax on benefits, cost and how to check your work coverage. Educational only.
 # short: 1-7,12-26
 # src: https://www.ssa.gov/policy/docs/statcomps/di_asr/2025/di_asr25.pdf ; https://www.nerdwallet.com/blog/insurance/disability-insurance-explained/
+# cuts: cuts/wallet025.txt
 [Hook | machine printing money on a kitchen table]
 Imagine a machine in your kitchen. It prints five thousand dollars, every month. || A Machine: $5,000 a Month || big
 Would you insure it? Of course you would. || Would You Insure it? Of Course || big
@@ -9,7 +10,8 @@ You insure your phone. You insure your car. Maybe even your dog. || Phone, Car, 
 But that machine is real. It's you. || The Machine is YOU || big
 Five thousand a month, for thirty years, is one point eight million dollars. || $5,000 × 12 × 30 = $1,800,000 || calc:5000*12*30=1800000
 And most people have never checked what happens if it stops. || What if it Stops? || warn
-This is Jeeva, welcome to Wallet and Wall Street. Education only, not insurance advice. || Wallet & Wall Street || big
+Come on, let's find out. || Let's Find Out || 
+This is Jeeva, welcome to Wallet and Wall Street. || Welcome to Wallet & Wall Street || logo
 [Odds | four chairs, one empty]
 How likely is it? Social Security's own estimate says about one in four people who are twenty today will become disabled before retirement age. || about 1 in 4 of Today's 20 Year Olds || big
 And it's usually not a dramatic accident. It's a bad back, cancer, a heart problem, or depression. || Usually Illness, not Accidents || compare
@@ -88,6 +90,8 @@ Send this to H R. Do I have long term disability? What percent, for how long, an
 That's it. Four answers, and you'll know more than most of your office. || 4 Answers || tick
 [Close | the machine again, now with a small umbrella]
 Protect the machine first. It buys everything else. || Protect the Machine First || big
+We'll look at the next topic in the next video. || Next Topic: Next Video ||
 Do you have it? Yes, no, or no idea? Tell me below. || Yes, No, or No Idea? || big
-Next time, your mortgage is fixed. So why did your payment just go up two hundred dollars? || Next: The Escrow Surprise ||
-Subscribe, and I'll see you there. || Subscribe || big
+[End | finger presses like, share, comment, subscribe one by one]
+Like this video, and share it with a friend. || Like & Share || end
+Tell me what you want next in the comments, and subscribe. Thank you! || Comment & Subscribe || end

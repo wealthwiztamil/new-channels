@@ -1,0 +1,21 @@
+# title: Umbrella Insurance: $1 Million of Protection, and Who Actually Needs It #Shorts
+# full: wallet/013
+[Hook | rainy intersection, traffic light turning red]
+You look down at your phone for two seconds. The light turns red. || Two Seconds || big
+Three people are hurt. Their medical bills and lost wages come to nine hundred thousand dollars. || $900,000 in Damages || big
+Your car insurance covers three hundred thousand. And stops. || Car Insurance: $300,000 || compare
+So who pays the other six hundred thousand? || Who Pays $600,000? || calc:900-300=600
+[Claim | stack of coins filling two containers]
+You keep your savings. You keep the house. And four hundred thousand of the umbrella is still unused. || $400,000 Still Unused || calc:1000-600=400
+Same crash. Completely different life afterwards. || Same Crash, Different Life || big
+[Price | small coffee cup beside a large umbrella]
+What does that cost? As an example, say two hundred forty dollars a year. || Example: $240 a Year || big
+That's twenty a month. || $240 ÷ 12 = $20 a Month || calc:240/12=20
+For one million dollars of cover. That is about twenty four cents for every thousand dollars. || $240 ÷ 1,000 = 24¢ per $1,000 || calc:240/1000=0.24
+Each extra million is often cheaper than the first. || Extra Millions Often Cost Less || tick
+Why so cheap? Because it rarely has to pay. It's built for the rare, enormous day. || Rare, but Enormous || compare
+[Catch | two steps that must be climbed first]
+Now the catch. You can't just buy the big umbrella. You need a strong small one first. || The Catch || big
+[End | the full video itself: thumbnail, title, channel logo, a finger opens it; then like, share, save]
+The rest is in the full video, on our YouTube channel, Wallet and Wall Street. || Full Video: Wallet & Wall Street || fullvid
+Like it, share it, and save it for later. || Like, Share, Save || end

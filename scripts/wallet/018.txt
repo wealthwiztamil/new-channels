@@ -2,13 +2,15 @@
 # desc: When refinancing a mortgage pays off and when it quietly costs more. Break-even, the clock reset, no-cost loans and the one trick that flips it. Example numbers. Educational only.
 # short: 1-6,16-30
 # src: https://www.consumerfinance.gov/owning-a-home/
+# cuts: cuts/wallet018.txt
 [Hook | man smiling at a smaller bill, clock behind him turning back]
 Dan refinances his house. His payment drops by three hundred three dollars a month. || Payment: −$303 a Month || big
 He celebrates. He should be worried. || Celebrate? Not Yet || warn
 Because over the life of that loan, he'll pay about sixteen thousand dollars more. || Lifetime: +$16,000 || big
 Lower rate. Lower payment. Higher cost. How? || Lower Rate, Higher Cost? || big
 And there's one simple move that turns it into a hundred thousand dollar win. || One Move: a $100,000 Win || tick
-This is Jeeva, welcome to Wallet and Wall Street. Education only, not financial advice. || Wallet & Wall Street || big
+Come on, let's find out. || Let's Find Out || 
+This is Jeeva, welcome to Wallet and Wall Street. || Welcome to Wallet & Wall Street || logo
 [Setup | small house with a price tag and a loan paper]
 Here's Dan's loan. Three hundred thousand dollars, seven percent, thirty years. || $300,000 at 7%, 30 Years || big
 His payment is nineteen ninety six a month. || $1,996 a Month || big
@@ -89,6 +91,8 @@ Will I still be here by then? || Will I Still be Here? || list:2
 Did my finish line move? || Did My Finish Line Move? || list:3
 [Close | house at sunset, paid stamp on the door]
 A lower payment isn't the prize. An earlier finish line is. || The Finish Line is the Prize || big
+We'll look at the next topic in the next video. || Next Topic: Next Video ||
 How many years are left on yours? Tell me below. || Years Left? || big
-Next time, a stranger opens a credit card in your name. The free ten minute lock that stops it. || Next: The Credit Freeze ||
-Subscribe, and I'll see you there. || Subscribe || big
+[End | finger presses like, share, comment, subscribe one by one]
+Like this video, and share it with a friend. || Like & Share || end
+Tell me what you want next in the comments, and subscribe. Thank you! || Comment & Subscribe || end

@@ -1,13 +1,15 @@
 # title: 500 அடி ஆழத்துல இருந்து தண்ணி எப்படி மேல வருது? Borewell ரகசியம்
 # desc: Borewell, submersible pump எப்படி work ஆகுது, ஏன் மேல இருந்து உறிஞ்ச முடியாது, stages, HP, current bill calculation, மழைநீர் சேமிப்பு, safety. Nattu Boltu.
 # short: 1-6,8-20
+# cuts: cuts/nattu016.txt
 [Hook | straw going from the ground deep into the dark earth]
 ஒரு 500 feet நீளமான straw. மேல இருந்து உறிஞ்சினா, இளநீர் மாதிரி தண்ணி வருமா? || A 500 Feet Straw: Will it Work? || quiz:No
 (gap)
 வராது! உலகத்துலயே பலமான motor-ஐ மேல வச்சாலும் வராது! || Not Even with the Strongest Motor! || big
 அது physics போட்ட ஒரு limit. || Physics Says No || big
 அப்போ நம்ம borewell-ல தண்ணி எப்படி வருது? Motor எங்க இருக்கு? || Then Where is the Motor? || big
-Welcome to Nattu Boltu! || Nattu Boltu || big
+வாங்க, எப்படினு பாக்கலாம். || வாங்க, பாக்கலாம் || 
+Welcome to Nattu Boltu! || Welcome to Nattu Boltu || logo
 [Suck | glass with a straw, arrows of air pushing down]
 முதல்ல straw ரகசியம். நாம இளநீரை இழுக்கிறோம்-னு நினைக்கிறோம். || Do We Pull the Juice? || big
 உண்மையில, நாம straw உள்ள இருக்குற காத்தை தான் எடுக்கிறோம். || We Only Remove the Air || flow
@@ -115,6 +117,8 @@ Motor ஓடுது, தண்ணி வரல? உடனே off பண்ண�
 Summary. மேல இருந்து இழுக்க 10 metres தான். அதனால கீழ இருந்து தள்ளுறோம். || Can't Pull, so Push || big
 ஒவ்வொரு stage-ம் ஒரு கை. || Each Stage = One More Hand || compare
 எடுத்த தண்ணியை, மழைநீரா திருப்பி கொடுங்க. || Give it Back with Rainwater || tick
-உங்க ஊர்ல எத்தனை feet-ல தண்ணி வருது? ஊர் பேரோட comment பண்ணுங்க. || Your Town: How Many Feet? || big
 இதோட அடுத்த topic-ஐ, அடுத்த video-ல பாக்கலாம். || Next Topic: Next Video ||
-Subscribe and Follow பண்ண மறக்காதீங்க. Thank you! || Subscribe & Follow || big
+உங்க ஊர்ல எத்தனை feet-ல தண்ணி வருது? ஊர் பேரோட comment பண்ணுங்க. || Your Town: How Many Feet? || big
+[End | finger presses like, share, comment, subscribe one by one]
+Like பண்ணுங்க, share பண்ணுங்க. இதை save பண்ணி வச்சுக்கோங்க, future-ல use ஆகும். || Like, Share, Save || end
+Next என்ன video வேணும்னு comment பண்ணுங்க. Subscribe பண்ணிக்கோங்க. Thank you! || Comment & Subscribe || end

@@ -2,6 +2,7 @@
 # desc: NISM Series V-A: equity scheme categories with minimum allocation as per SEBI's February 26, 2026 circular. Memory story, calculation, practice questions.
 # short: 1-6,17-31
 # src: https://www.sebi.gov.in/legal/circulars/feb-2026/categorization-and-rationalization-of-mutual-fund-schemes_99983.html ; https://www.nism.ac.in/curriculum-mutual-fund-distributors/
+# cuts: cuts/fintech011.txt
 [Hook | cricket ground with players of different sizes]
 நூத்துக்கணக்கான equity funds. பேரை பாத்தாலே தலை சுத்தும்! || Hundreds of Equity Funds! || big
 ஆனா SEBI, எல்லாத்தையும் 13 boxes-ல போட்டுடுச்சு. || SEBI Put Them in 13 Boxes || big
@@ -9,7 +10,8 @@
 ஒரே ஒரு cricket team கதை போதும். கடைசி வரைக்கும் பாருங்க, 13-ம் தானா வரும்! || One Cricket Story is Enough || big
 அதுவும், February 2026-ல மாறின புது numbers-ஓட. || With the New 2026 Numbers || tick
 பழைய video, பழைய PDF பாத்து போனா, தப்பான answer போடுவீங்க! || Old PDF = Wrong Answer || warn
-This is Jeeva, welcome to Money Mastery Tamil! || Money Mastery Tamil || big
+வாங்க, எப்படினு பாக்கலாம். || வாங்க, பாக்கலாம் || 
+This is Jeeva, welcome to Money Mastery Tamil! || Welcome to Money Mastery Tamil || logo
 இது ஒரு educational video மட்டும் தான். எந்த fund-ஐயும் recommend பண்ணல. || Educational Video Only || 
 இன்னைக்கு நாம 4 things பாக்கப் போறோம். || Today: 4 Things || big
 (gap)
@@ -204,4 +206,6 @@ D V C F S T E. || D-V-C-F-S-T-E || list:3
 முக்கியம். Exam எழுதும்போது உங்க workbook-ல இந்த புது numbers வந்துடுச்சானு check பண்ணுங்க. || Check Your Workbook Version || warn
 இதோட அடுத்த topic-ஐ, அடுத்த video-ல பாக்கலாம். || Next Topic: Next Video ||
 உங்களுக்கு பிடிச்ச player யாரு? Large, mid, small, comment பண்ணுங்க. || Large, Mid or Small? || big
-இது ஒரு educational video மட்டும் தான். Subscribe and Follow பண்ண மறக்காதீங்க. Thank you! || Subscribe & Follow || big
+[End | finger presses like, share, comment, subscribe one by one]
+பிடிச்சிருந்தா ஒரு like பண்ணிடுங்க, friends-க்கும் share பண்ணுங்க. || Like & Share பண்ணுங்க || end
+Next என்ன video வேணும்னு comment பண்ணுங்க. Subscribe பண்ணிக்கோங்க. Thank you! || Comment & Subscribe || end

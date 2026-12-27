@@ -2,6 +2,7 @@
 # desc: NISM Series V-A: how a mutual fund NAV is calculated every business day, mark to market, daily expenses, sale and redemption price, stamp duty, with worked examples, shortcuts and practice questions.
 # short: 1-7,20-36
 # src: https://www.nism.ac.in/curriculum-mutual-fund-distributors/ ; https://www.amfiindia.com
+# cuts: cuts/fintech022.txt
 [Hook | office lights on at night, calculators and screens]
 Share market 3:30 PM-க்கு மூடிடும். நாம வீட்டுக்கு போய் TV பாப்போம். || Market Closes at 3:30 PM || big
 ஆனா அப்போ தான், fund office-ல ஒரு race ஆரம்பிக்குது! || But a Race Begins! || big
@@ -9,7 +10,8 @@ Share market 3:30 PM-க்கு மூடிடும். நாம வீட�
 ஒரு paise தப்பினாலும், எல்லாருக்கும் தப்பு! || One Paisa Wrong = Everyone Wrong! || warn
 அந்த கணக்கோட பதில் தான், NAV. || The Answer is Called NAV || big
 இன்னைக்கு நீங்களே ஒரு fund-ஓட NAV-ஐ கண்டுபிடிக்க போறீங்க! || Today YOU Will Calculate One! || big
-This is Jeeva, welcome to Money Mastery Tamil! || Money Mastery Tamil || big
+வாங்க, எப்படினு பாக்கலாம். || வாங்க, பாக்கலாம் || 
+This is Jeeva, welcome to Money Mastery Tamil! || Welcome to Money Mastery Tamil || logo
 இது ஒரு educational video மட்டும் தான். எந்த fund-ஐயும் recommend பண்ணல. || Educational Video Only ||
 NISM Series 5A, Mutual Fund exam. NAV, expenses, pricing. || NAV, Expenses, Pricing || big
 இன்னைக்கு நாம 5 things பாக்கப் போறோம். || Today: 5 Things || big
@@ -185,6 +187,8 @@ Question 5. 730 crore fund, 1% expense. ஒரு நாளைக்கு எ�
 Summary. மொத்தம், கடன் கழிச்சு, units-ஆல வகு. || Total − Dues ÷ Units || flow
 இன்னைக்கு விலை. தினமும் fees. புது பணம் NAV-ஐ மாத்தாது. || Today's Price, Daily Fee, New Money = No Change || list
 இது educational video மட்டும் தான். முதலீடு பண்றதுக்கு முன்னாடி, SEBI registered adviser கிட்ட கேளுங்க. || Educational Only. Consult a SEBI Registered Adviser ||
-5-க்கு எத்தனை வந்துச்சு? Comment பண்ணுங்க. || Your Score out of 5? || big
 இதோட அடுத்த topic-ஐ, அடுத்த video-ல பாக்கலாம். || Next Topic: Next Video ||
-Subscribe and Follow பண்ண மறக்காதீங்க. Thank you! || Subscribe & Follow || big
+5-க்கு எத்தனை வந்துச்சு? Comment பண்ணுங்க. || Your Score out of 5? || big
+[End | finger presses like, share, comment, subscribe one by one]
+பிடிச்சிருந்தா ஒரு like பண்ணிடுங்க, friends-க்கும் share பண்ணுங்க. || Like & Share பண்ணுங்க || end
+Next என்ன video வேணும்னு comment பண்ணுங்க. Subscribe பண்ணிக்கோங்க. Thank you! || Comment & Subscribe || end

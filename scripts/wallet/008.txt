@@ -2,6 +2,7 @@
 # desc: How compounding turns APR into APY, daily interest math, mortgage APR, teaser rates and a quick shortcut. Example rates. Educational only.
 # short: 1-6,13-22
 # src: https://www.consumerfinance.gov/ask-cfpb/
+# cuts: cuts/wallet008.txt
 [Hook | two bank posters side by side, one for savings, one for a card]
 Walk past a bank window. The savings poster says four percent, A P Y. || Savings: 4% APY || big
 The credit card poster says twenty two percent, A P R. || Card: 22% APR || big
@@ -9,7 +10,8 @@ Why two different labels? Because the bank wants one number to look big, and the
 In that card's own language, your real yearly cost isn't twenty two. || Is it Really 22%? || quiz:?
 It's about twenty four point six. || About 24.6% || big
 Same card, same math. Just an honest label. || Same Card, Honest Label || 
-This is Jeeva, welcome to Wallet and Wall Street. Education only, not financial advice. || Wallet & Wall Street || big
+Come on, let's find out. || Let's Find Out || 
+This is Jeeva, welcome to Wallet and Wall Street. || Welcome to Wallet & Wall Street || logo
 [Words | two blank price tags on a table]
 Let's decode the letters. || Decode the Letters || big
 A P R. Annual percentage rate. Think R, for rate. The simple yearly rate. || APR: R for Rate || list:1
@@ -81,6 +83,8 @@ Eighteen years for you. Three years for the bank. || 18 Years vs 3 Years || big
 [Close | two posters, now with the same honest label]
 So. R for rate. Y for year end. || R = Rate, Y = Year End || compare
 Saving, look at A P Y. Borrowing, look at A P R, and ask about fees. || Saving: APY. Borrowing: APR + Fees || list
+We'll look at the next topic in the next video. || Next Topic: Next Video ||
 Go check one account tonight, and tell me which label it shows. A P R, or A P Y? || APR or APY? || big
-Next time, the four oh one k match. The closest thing to free money, and how people leave it behind. || Next: The 401(k) Match || 
-Subscribe, and I'll see you there. || Subscribe || big
+[End | finger presses like, share, comment, subscribe one by one]
+Like this video, and share it with a friend. || Like & Share || end
+Tell me what you want next in the comments, and subscribe. Thank you! || Comment & Subscribe || end

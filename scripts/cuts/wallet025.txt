@@ -1,0 +1,18 @@
+# title: Your Biggest Asset Isn't Your House. It's You #Shorts
+# full: wallet/025
+[Hook | machine printing money on a kitchen table]
+Imagine a machine in your kitchen. It prints five thousand dollars, every month. || A Machine: $5,000 a Month || big
+Would you insure it? Of course you would. || Would You Insure it? Of Course || big
+You insure your phone. You insure your car. Maybe even your dog. || Phone, Car, Dog: Insured || list
+But that machine is real. It's you. || The Machine is YOU || big
+[Social | long line at a government counter]
+Social Security disability has a strict test. You must be unable to do almost any substantial work, for at least a year. || Strict: Almost Any Work, 12+ Months || list:1
+There's a waiting period of five full months. And many first applications are denied. || 5 Month Wait. Many First Denials || list:2
+And the average check? About sixteen hundred thirty three dollars a month, at the end of twenty twenty five. || Average: $1,633 a Month || list:3
+On a five thousand dollar income, that's a third. || $1,633 ÷ $5,000 = 33% || calc:1633/5000*100=32.7
+[Two | short bridge and a long bridge]
+So there are two kinds of private coverage. Think of two bridges. || 2 Bridges || big
+The short bridge. Short term disability. It usually starts in a week or two, and lasts up to three or six months. || Short Term: Weeks to 6 Months || list:1
+[End | the full video itself: thumbnail, title, channel logo, a finger opens it; then like, share, save]
+The rest is in the full video, on our YouTube channel, Wallet and Wall Street. || Full Video: Wallet & Wall Street || fullvid
+Like it, share it, and save it for later. || Like, Share, Save || end

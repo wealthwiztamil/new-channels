@@ -1,13 +1,15 @@
 # title: ஒரு ஸ்பூன் தேன் = 12 தேனீக்களோட மொத்த வாழ்க்கை!
 # desc: தேனீ எப்படி தேன் செய்யுது, கூட்டுக்குள்ள யார் யார், நடனம் ஆடி address சொல்றது, அறுகோணம் ஏன், தேன் ஏன் கெடாது, குழந்தைகளுக்கு warning, தேனீ கொட்டினா என்ன செய்யணும். Nattu Boltu.
 # short: 1-6,8-24
+# cuts: cuts/nattu020.txt
 [Hook | golden honey falling slowly from a spoon]
 Tea-ல ஒரு ஸ்பூன் தேன் போடுறீங்க. || One Spoon of Honey || big
 அந்த ஒரு ஸ்பூனுக்கு பின்னாடி, எத்தனை தேனீ உழைச்சிருக்கு தெரியுமா? || How Many Bees Worked for it? || quiz:12
 (gap)
 சுமார் 12 தேனீ. ஒரு நாள் இல்ல. அதோட மொத்த வாழ்க்கையும்! || about 12 Bees. Their WHOLE Lives! || big
 ஒரு தேனீ, வாழ்நாள் முழுக்க உழைச்சா, ஒரு ஸ்பூன்ல பன்னெண்டுல ஒரு பங்கு தான். || 1 Bee's Life = 1/12 Spoon || calc:1/12=0.083
-Welcome to Nattu Boltu! || Nattu Boltu || big
+வாங்க, எப்படினு பாக்கலாம். || வாங்க, பாக்கலாம் || 
+Welcome to Nattu Boltu! || Welcome to Nattu Boltu || logo
 [Maths | world map with a flight path around it]
 ஒரு 500 grams தேன் bottle-ஐ எடுங்க. || Take a 500 g Bottle || big
 அதுக்கு, சுமார் 20 lakh பூக்களை பாக்கணும். || about 20 Lakh Flowers || big
@@ -133,6 +135,8 @@ Number 4, ஊர் தேனீ வளர்ப்பவர் கிட்ட 
 Summary. ஒரு ஸ்பூன், 12 வாழ்க்கை. || 1 Spoon = 12 Lives || big
 நடனம் address. சிறகு fan. அறுகோணம் கணக்கு. || Dance, Wings, Hexagon || list
 குழந்தைக்கு 1 year வரைக்கும் தேன் வேண்டாம். || No Honey Under 1 || warn
-அடுத்த முறை தேன் சாப்பிடும்போது, ஒரு thanks சொல்லுங்க! Comment-லயும் சொல்லலாம். || Say Thanks to the Bees! || big
 இதோட அடுத்த topic-ஐ, அடுத்த video-ல பாக்கலாம். || Next Topic: Next Video ||
-Subscribe and Follow பண்ண மறக்காதீங்க. Thank you! || Subscribe & Follow || big
+அடுத்த முறை தேன் சாப்பிடும்போது, ஒரு thanks சொல்லுங்க! Comment-லயும் சொல்லலாம். || Say Thanks to the Bees! || big
+[End | finger presses like, share, comment, subscribe one by one]
+Like பண்ணுங்க, share பண்ணுங்க. இதை save பண்ணி வச்சுக்கோங்க, future-ல use ஆகும். || Like, Share, Save || end
+Next என்ன video வேணும்னு comment பண்ணுங்க. Subscribe பண்ணிக்கோங்க. Thank you! || Comment & Subscribe || end

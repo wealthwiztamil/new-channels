@@ -1,0 +1,21 @@
+# title: "Don't Take the Raise, You'll Lose Money!" The Tax Bracket Myth #Shorts
+# full: wallet/020
+[Hook | worker holding a raise letter, friend shaking his head]
+Marcus gets offered a five thousand dollar raise. || +$5,000 Raise || big
+His friend says, don't take it. It pushes you into the next bracket. You'll take home less. || "You'll Take Home Less!" || warn
+So he hesitates. Over a mistake that millions of people believe. || Millions Believe This || big
+How much of that raise does he actually keep? || How Much does He Keep? || quiz:?
+[Zero bucket | first bucket with a big zero painted on it]
+After that, twenty two percent. || 22%: Above That || list:3
+[Marcus | calculator beside three buckets]
+Now Marcus. He earns sixty eight thousand dollars. || Marcus: $68,000 || big
+Take out the zero bucket. Fifty one thousand four hundred is taxable. || $68,000 − $16,600 = $51,400 || calc:68000-16600=51400
+Ten percent of the first twelve thousand eight hundred. Twelve hundred eighty. || 10% Bucket: $1,280 || calc:12800*0.10=1280
+Twelve percent of the remaining thirty eight thousand six hundred. Forty six thirty two. || 12% Bucket: $4,632 || calc:(51400-12800)*0.12=4632
+Total, fifty nine hundred twelve dollars. || Tax: $5,912 || calc:1280+4632=5912
+[Raise | extra cup of water poured into the third bucket]
+Now add the raise. Seventy three thousand. Taxable, fifty six thousand four hundred. || $73,000 → $56,400 Taxable || calc:73000-16600=56400
+The twelve percent bucket had room for just six hundred twenty five more dollars. || Room Left: $625 || calc:52025-51400=625
+[End | the full video itself: thumbnail, title, channel logo, a finger opens it; then like, share, save]
+The rest is in the full video, on our YouTube channel, Wallet and Wall Street. || Full Video: Wallet & Wall Street || fullvid
+Like it, share it, and save it for later. || Like, Share, Save || end

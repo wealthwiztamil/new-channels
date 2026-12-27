@@ -1,0 +1,20 @@
+# title: Mutual Fund-னா உண்மையில என்ன? 10 நண்பர்கள், ஒரு பலாப்பழம்! #Shorts
+# full: fintech/009
+[Hook | giant jackfruit on a cart, ten people around it]
+Market-ல ஒரு பெரிய பலாப்பழம். விலை 1,000 rupees. உங்ககிட்ட 100 தான் இருக்கு. || Jackfruit ₹1,000. You Have ₹100 || big
+தனியா வாங்க முடியாது. வாங்கினாலும், வெட்ட தெரியாது. தனியா சாப்பிடவும் முடியாது! || Can't Buy, Can't Cut, Can't Finish || list
+10 friends சேர்ந்தீங்க. ஆளுக்கு 100. || 10 Friends × ₹100 = ₹1,000 || calc:10*100=1000
+பலாப்பழம் வெட்ட தெரிஞ்ச ஒரு அண்ணனை கூப்பிட்டீங்க. அவருக்கு 10 rupees கூலி. || An Expert Cuts it. Fee ₹10 || 
+[2 NAV | scale with assets on one side, small bills on other]
+Calculator எடுங்க. ஒரு fund-ல இருக்குற shares மதிப்பு 100 crore. Cash 5 crore. || Shares ₹100 Cr + Cash ₹5 Cr || calc:100+5=105
+கட்ட வேண்டிய செலவு 1 crore. || Expenses to Pay: ₹1 Cr || 
+105 minus 1, 104 crore. இது net assets. || 105 − 1 = ₹104 Crore || calc:105-1=104
+மொத்தம் 4 crore units இருக்கு. || Units: 4 Crore || 
+104 divided by 4, 26 rupees. இது தான் NAV! || NAV = 104 ÷ 4 = ₹26 || calc:104/4=26
+Formula. Assets minus liabilities, divided by units. || (Assets − Liabilities) ÷ Units || big
+Shortcut. A L U. Aloo மாதிரி. Assets, liabilities, units! || A-L-U, like Aloo! || big
+இப்போ நீங்க 5,200 rupees போட்டா, எத்தனை units? || You Invest ₹5,200 || quiz:?
+5,200 divided by 26, 200 units. || 5,200 ÷ 26 = 200 Units || calc:5200/26=200
+[End | the full video itself: thumbnail, title, channel logo, a finger opens it; then like, share, save]
+இதோட மீதி, full video-ல இருக்கு. நம்ம YouTube channel, Money Mastery Tamil-ல போய் பாருங்க! || முழு வீடியோ: Money Mastery Tamil || fullvid
+Like பண்ணுங்க, share பண்ணுங்க, save பண்ணி வச்சுக்கோங்க. || Like, Share, Save || end

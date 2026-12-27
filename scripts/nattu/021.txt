@@ -1,13 +1,15 @@
 # title: Helicopter நின்ன இடத்துலயே எப்படி பறக்குது? Engine நின்னா என்ன ஆகும்?
 # desc: Helicopter எப்படி மேல எழும்புது, tail rotor எதுக்கு, திரும்புறது எப்படி, engine நின்னா autorotation, blade வேகம் calculation, ஏன் விமானத்தை விட மெதுவா போகுது. Nattu Boltu.
 # short: 1-6,8-24
+# cuts: cuts/nattu021.txt
 [Hook | helicopter hovering over a green field, grass flattening]
 விமானத்துக்கு ஓட ஒரு நீளமான road வேணும். Helicopter-க்கு? உங்க மொட்டை மாடி போதும்! || A Plane Needs a Runway. A Helicopter? Your Roof! || big
 நின்ன இடத்துல மேல போகும். பின்னாடி போகும். காத்துல நிக்கும்! || Up, Backward, or Just Stop in the Air! || big
 ஆனா அதோட வால்ல ஒரு சின்ன fan இருக்கே, அது எதுக்கு? || Why the Tiny Fan on the Tail? || big
 அது இல்லனா, helicopter பம்பரம் மாதிரி சுத்தும்! || Without it, it Spins like a Top! || warn
 நடு வானத்துல engine நின்னா கீழ விழுந்துடுமா? பதில் ஆச்சரியமா இருக்கும். || Engine Stops Mid Air? Surprise! || big
-Welcome to Nattu Boltu! || Nattu Boltu || big
+வாங்க, எப்படினு பாக்கலாம். || வாங்க, பாக்கலாம் || 
+Welcome to Nattu Boltu! || Welcome to Nattu Boltu || logo
 [Wing | hand out of a moving car window tilting up]
 முதல்ல ஒரு experiment. Car-ல போகும்போது கையை வெளிய நீட்டினா? ஆபத்து, பண்ணாதீங்க! கற்பனை மட்டும். || Imagine Your Hand in the Wind || compare
 கையை கொஞ்சம் மேல சாய்ச்சா, காத்து கையை மேல தூக்கும். || Tilt it: the Wind Lifts it || flow
@@ -119,6 +121,8 @@ Helicopter பக்கத்துல போனா? குனிஞ்சு, p
 Summary. Fan இல்ல, சுத்துற இறக்கை. || Not a Fan: Spinning Wings || big
 வால் fan இல்லனா பம்பரம். || No Tail = a Top || compare
 Engine நின்னாலும், விதை மாதிரி சுத்தி இறங்கும். || Engine Stops? Lands like a Seed || flow
-Helicopter-ல போக ஆசையா, பயமா? Comment பண்ணுங்க! || Excited or Scared? || big
 இதோட அடுத்த topic-ஐ, அடுத்த video-ல பாக்கலாம். || Next Topic: Next Video ||
-Subscribe and Follow பண்ண மறக்காதீங்க. Thank you! || Subscribe & Follow || big
+Helicopter-ல போக ஆசையா, பயமா? Comment பண்ணுங்க! || Excited or Scared? || big
+[End | finger presses like, share, comment, subscribe one by one]
+Like பண்ணுங்க, share பண்ணுங்க. இதை save பண்ணி வச்சுக்கோங்க, future-ல use ஆகும். || Like, Share, Save || end
+Next என்ன video வேணும்னு comment பண்ணுங்க. Subscribe பண்ணிக்கோங்க. Thank you! || Comment & Subscribe || end

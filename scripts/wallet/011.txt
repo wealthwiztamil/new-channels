@@ -2,13 +2,15 @@
 # desc: Replacement cost vs market value vs actual cash value, the 80% rule, percentage deductibles, and what's excluded. Example numbers. Educational only.
 # short: 1-6,17-27
 # src: https://content.naic.org/consumer/homeowners-insurance
+# cuts: cuts/wallet011.txt
 [Hook | house frame after a storm with blue tarp on the roof]
 A storm takes your roof. You open your policy. It says, insured for three hundred thousand. || Insured: $300,000 || big
 You feel safe. Then the builder's number arrives. Three hundred ninety thousand to rebuild. || Rebuild Cost: $390,000 || big
 That's a ninety thousand dollar hole. And you paid every bill on time. || $390,000 − $300,000 = $90,000 || calc:390-300=90
 How does a fully insured house end up underinsured? Quietly. One year at a time. || Quietly, One Year at a Time || big
 Let's find the hole before the storm does. || Find it Before the Storm || 
-This is Jeeva, welcome to Wallet and Wall Street. Education only, not insurance advice. || Wallet & Wall Street || big
+Come on, let's find out. || Let's Find Out || 
+This is Jeeva, welcome to Wallet and Wall Street. || Welcome to Wallet & Wall Street || logo
 [Three values | same house with three different price tags]
 Your house has three different prices. People mix them up all the time. || One House, 3 Prices || big
 (gap)
@@ -82,6 +84,8 @@ Losing two thousand hurts. Losing ninety thousand changes your life. || $2,000 H
 Ask about a new roof discount, alarms, and bundling. And think twice before small claims. || New Roof, Alarm, Bundle || list
 [Close | rebuilt house, porch light on]
 Remember the three prices. Insure the rebuild. Read the roof line. And look for the percent sign. || Rebuild, Roof Line, % Sign || list
+We'll look at the next topic in the next video. || Next Topic: Next Video ||
 When did you last check your Coverage A? This year, last year, or, what's Coverage A? || When Did You Last Check? || big
-Next time, five health plan words that decide your bill. Premium, deductible, copay, coinsurance, out of pocket max. || Next: 5 Health Plan Words || 
-Subscribe, and I'll see you there. || Subscribe || big
+[End | finger presses like, share, comment, subscribe one by one]
+Like this video, and share it with a friend. || Like & Share || end
+Tell me what you want next in the comments, and subscribe. Thank you! || Comment & Subscribe || end

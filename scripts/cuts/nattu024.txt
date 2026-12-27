@@ -1,0 +1,21 @@
+# title: AC குளிர்ச்சியை உருவாக்கவே இல்ல! அப்போ என்ன பண்ணுது? #Shorts
+# full: nattu/024
+[Hook | hot street outside, cool room inside, wall between them]
+AC குளிர்ச்சியை கொடுக்குது-னு நினைக்கிறீங்களா? இல்ல! || Does an AC Make Cold? || quiz:No
+(gap)
+அது குளிர்ச்சியை உருவாக்கவே இல்ல. உங்க room-ல இருக்குற சூட்டை திருடிட்டு போகுது! || It STEALS the Heat! || big
+திருடின சூட்டை, வெளிய கொண்டு போய் கொட்டுது. அதனால தான் வெளிய இருக்குற பெட்டி சூடான காத்தை விடுது. || And Dumps it Outside || flow
+[Sweat | arm with a wet patch, breeze blowing]
+ஏன்? அது ஆவியாகும்போது, உங்க கையோட சூட்டை எடுத்துட்டு போகுது. || As it Evaporates, it Takes Your Heat || flow
+AC-யும் இதையே தான் பண்ணுது. திரும்ப திரும்ப. || The AC does This Again and Again || big
+Fridge-ம் அதே தான். உங்க room-ஏ ஒரு பெரிய fridge! || Your Room Becomes a Big Fridge! || compare
+[Loop | pipe loop between indoor and outdoor unit, four stations]
+உள்ள ஒரு திரவம் சுத்திட்டே இருக்கும். Refrigerant. 4 stops. || Refrigerant: 4 Stops || big
+Stop 1, உங்க room உள்ள. திரவம் ஆவியாகும். Room சூட்டை குடிக்கும். || Inside: Evaporates, Drinks Heat || list:1
+Stop 2, compressor. வெளிய இருக்குற பெட்டியில. அந்த gas-ஐ அழுத்தும். அழுத்தினா ரொம்ப சூடாகும். || Compressor: Squeezes it, Very Hot || list:2
+Stop 3, வெளிய குழாய், fan. சூட்டை காத்துல விட்டுட்டு, மறுபடியும் திரவம் ஆகும். || Outside Coil: Dumps the Heat || list:3
+Stop 4, ஒரு குறுகிய வழி. அழுத்தம் குறையும், ஜில்லுனு ஆகும். || Narrow Path: Pressure Drops, Cold || list:4
+மறுபடியும் room-க்கு. சூட்டை தூக்கிட்டு ஓடுற ஒரு porter மாதிரி! || A Porter Carrying Heat Out! || compare
+[End | the full video itself: thumbnail, title, channel logo, a finger opens it; then like, share, save]
+இதோட மீதி, full video-ல இருக்கு. நம்ம YouTube channel, Nattu Boltu-ல போய் பாருங்க! || முழு வீடியோ: Nattu Boltu || fullvid
+Like பண்ணுங்க, share பண்ணுங்க, save பண்ணி வச்சுக்கோங்க. || Like, Share, Save || end

@@ -2,6 +2,7 @@
 # desc: NISM Series V-A: classification of mutual funds by structure and by management. Index fund vs ETF, tracking error calculation, 2026 SEBI groups, practice questions.
 # short: 1-6,33-46
 # src: https://www.nism.ac.in/curriculum-mutual-fund-distributors/ ; https://www.sebi.gov.in/legal/circulars/feb-2026/categorization-and-rationalization-of-mutual-fund-schemes_99983.html
+# cuts: cuts/fintech010.txt
 [Hook | train station and bus stop side by side]
 ஒருத்தருக்கு அவசரமா பணம் வேணும். Mutual fund-ல 2 lakh இருக்கு. எடுக்க போனார். || ₹2 Lakh in a Fund. Needs it Today || big
 இன்னும் 3 years கழிச்சு வாங்கனு சொல்லிட்டாங்க! || "Come Back after 3 Years!" || big
@@ -9,7 +10,8 @@ Mutual fund-னா எப்போ வேணாலும் எடுக்க�
 அவர் பண்ண mistake, ஒரே ஒரு word-ஐ படிக்காதது. || He Missed One Word || 
 அந்த word, close ended. || "Close Ended" || big
 இன்னைக்கு fund-ஓட வகைகளை, bus, train வச்சு புரிஞ்சுக்கலாம். || Fund Types with Bus and Train || 
-This is Jeeva, welcome to Money Mastery Tamil! || Money Mastery Tamil || big
+வாங்க, எப்படினு பாக்கலாம். || வாங்க, பாக்கலாம் || 
+This is Jeeva, welcome to Money Mastery Tamil! || Welcome to Money Mastery Tamil || logo
 இது ஒரு educational video மட்டும் தான். எந்த fund-ஐயும் recommend பண்ணல. || Educational Video Only || 
 NISM Series 5A, Mutual Fund exam. || NISM V-A || big
 இன்னைக்கு நாம 4 things பாக்கப் போறோம். || Today: 4 Things || big
@@ -195,4 +197,6 @@ Active, chef. Passive, recipe card. || Chef or Recipe Card || list:2
 E D H L O, 5 groups. || E-D-H-L-O || list:3
 இதோட அடுத்த topic-ஐ, அடுத்த video-ல பாக்கலாம். || Next Topic: Next Video ||
 நீங்க active-ஆ, passive-ஆ? Comment பண்ணுங்க. || Active or Passive? || big
-இது ஒரு educational video மட்டும் தான். Subscribe and Follow பண்ண மறக்காதீங்க. Thank you! || Subscribe & Follow || big
+[End | finger presses like, share, comment, subscribe one by one]
+பிடிச்சிருந்தா ஒரு like பண்ணிடுங்க, friends-க்கும் share பண்ணுங்க. || Like & Share பண்ணுங்க || end
+Next என்ன video வேணும்னு comment பண்ணுங்க. Subscribe பண்ணிக்கோங்க. Thank you! || Comment & Subscribe || end

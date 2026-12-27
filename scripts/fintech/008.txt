@@ -2,13 +2,15 @@
 # desc: NISM Series V-A: strategic and tactical asset allocation, rebalancing calculation, do it yourself vs professional help, 12 practice questions.
 # short: 1-5,21-33
 # src: https://www.nism.ac.in/curriculum-mutual-fund-distributors/
+# cuts: cuts/fintech008.txt
 [Hook | two boats, one on a single plank, one on many planks]
 2 friends. ஒருத்தர் best share-ஐ தேடி 10 years ஓடினார். இன்னொருத்தர் ஒரே ஒரு முடிவை எடுத்துட்டு, வருஷத்துக்கு ஒரு நாள் மட்டும் வேலை பாத்தார். || One Runs 10 Years. One Works 1 Day a Year || big
 Second நண்பர் எடுத்த அந்த முடிவு என்ன? || What was that One Decision? || big
 100 rupees-ஐ எப்படி பிரிக்கிறதுங்கிறது தான்! || How to Split ₹100! || big
 இதுக்கு பேரு asset allocation. ஒரு portfolio-ஓட ஆட்டத்தை அதிகமா முடிவு பண்றது இது தான்னு நிறைய studies சொல்லுது. || Asset Allocation: the Big Decision || 
 இன்னைக்கு இதை calculator-ஓட கத்துக்கிட்டு, asset allocation-ஐ முழுசா முடிக்கலாம். || Asset Allocation: Full || 
-This is Jeeva, welcome to Money Mastery Tamil! || Money Mastery Tamil || big
+வாங்க, எப்படினு பாக்கலாம். || வாங்க, பாக்கலாம் || 
+This is Jeeva, welcome to Money Mastery Tamil! || Welcome to Money Mastery Tamil || logo
 இது ஒரு educational video மட்டும் தான். இங்க வர்ற percentages எல்லாம் example. உங்களுக்கான recommendation இல்ல. || Educational. Percentages are Examples || 
 இன்னைக்கு நாம 4 things பாக்கப் போறோம். || Today: 4 Things || big
 (gap)
@@ -167,4 +169,6 @@ Full summary. Goal, saving, inflation, 5 asset classes, risks, biases, risk prof
 12 units-ல ஒண்ணு முடிஞ்சது! || 1 of 12 Done || big
 இதோட அடுத்த topic-ஐ, அடுத்த video-ல பாக்கலாம். || Next Topic: Next Video ||
 உங்க score-ஐ 12-க்கு எவ்வளவுனு comment பண்ணுங்க. || Comment Your Score || big
-இது ஒரு educational video மட்டும் தான். Subscribe and Follow பண்ண மறக்காதீங்க. Thank you! || Subscribe & Follow || big
+[End | finger presses like, share, comment, subscribe one by one]
+பிடிச்சிருந்தா ஒரு like பண்ணிடுங்க, friends-க்கும் share பண்ணுங்க. || Like & Share பண்ணுங்க || end
+Next என்ன video வேணும்னு comment பண்ணுங்க. Subscribe பண்ணிக்கோங்க. Thank you! || Comment & Subscribe || end

@@ -1,12 +1,14 @@
 # title: வெங்காயம் வெட்டினா ஏன் அழுகை வருது? அது வெங்காயத்தோட ஆயுதம்!
 # desc: வெங்காயம் கண்ணீர் வரவைக்கிறது எப்படி, அழாம வெட்ட 5 tricks, வெங்காயம் எப்படி வளருது, வதக்கினா ஏன் இனிக்குது, சேமிக்கிற முறை, விலை ஏன் ஏறி இறங்குது. Nattu Boltu.
 # short: 1-6,8-22
+# cuts: cuts/nattu017.txt
 [Hook | knife cutting an onion, one tear falling]
 உலகத்துலயே அதிக பேரை அழ வச்சது எது தெரியுமா? Serial இல்ல! வெங்காயம்! || Who Made the Most People Cry? || big
 நாம வெட்டுறது வெங்காயத்தை. ஆனா கண்ணீர் நமக்கு. ஏன்? || We Cut it. We Cry. Why? || big
 வெங்காயத்துக்கு கை, கால் இல்ல. ஓட முடியாது. அதனால அது ஒரு ஆயுதம் வச்சிருக்கு! || It can't Run. So it has a Weapon! || big
 அந்த ஆயுதத்தை செயலிழக்க வைக்கிற 5 tricks, இன்னைக்கு சொல்றேன். || 5 Tricks to Beat it || big
-Welcome to Nattu Boltu! || Nattu Boltu || big
+வாங்க, எப்படினு பாக்கலாம். || வாங்க, பாக்கலாம் || 
+Welcome to Nattu Boltu! || Welcome to Nattu Boltu || logo
 [Weapon | cutaway of onion cells with two separate liquids]
 வெங்காயத்தை microscope-ல பாத்தா, குட்டி குட்டி அறைகளா இருக்கும். Cells. || Tiny Rooms: Cells || big
 ஒவ்வொரு அறையிலயும் ரெண்டு பொருள் தனித்தனியா இருக்கு. நடுவுல ஒரு சுவர். || 2 Things, Kept Apart by a Wall || compare
@@ -121,6 +123,8 @@ Number 4, அறுவடைக்கு 10 days முன்னாடி தண
 Summary. ரெண்டு பொருள், ஒரு சுவர். கத்தி சுவரை உடைக்குது. || 2 Things, 1 Wall, 1 Knife || big
 குளிர வை, கூர்மையா வெட்டு, fan போடு. || Chill, Sharp, Fan || list
 வெங்காயம் காய் இல்ல, வேர் இல்ல, இலை! || Not Fruit, Not Root: Leaves! || big
-உங்க வீட்டுல யார் அதிகம் அழுவாங்க? Comment பண்ணுங்க! || Who Cries Most at Home? || big
 இதோட அடுத்த topic-ஐ, அடுத்த video-ல பாக்கலாம். || Next Topic: Next Video ||
-Subscribe and Follow பண்ண மறக்காதீங்க. Thank you! || Subscribe & Follow || big
+உங்க வீட்டுல யார் அதிகம் அழுவாங்க? Comment பண்ணுங்க! || Who Cries Most at Home? || big
+[End | finger presses like, share, comment, subscribe one by one]
+Like பண்ணுங்க, share பண்ணுங்க. இதை save பண்ணி வச்சுக்கோங்க, future-ல use ஆகும். || Like, Share, Save || end
+Next என்ன video வேணும்னு comment பண்ணுங்க. Subscribe பண்ணிக்கோங்க. Thank you! || Comment & Subscribe || end

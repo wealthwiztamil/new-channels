@@ -2,13 +2,15 @@
 # desc: Expense ratios and index funds explained. 0.05% versus 1% over 30 years in real numbers, why most active funds lag, hidden fees and how to check yours in two minutes. Educational only.
 # short: 1-6,12-24
 # src: https://www.investor.gov/introduction-investing/investing-basics/glossary/expense-ratio ; https://www.spglobal.com/spdji/en/research-insights/spiva/
+# cuts: cuts/wallet017.txt
 [Hook | two identical houses, one slowly fading away]
 Two sisters invest the same money, in the same market, for thirty years. || Same Money, Same Market, 30 Years || big
 One ends up with one hundred twenty thousand dollars more. || $120,000 Apart || big
 She wasn't smarter. She didn't pick better stocks. || Not Smarter || big
 She just paid a smaller fee. A fee her sister never saw on any bill. || A Fee with No Bill || warn
 Today you'll find yours. It takes two minutes. || Find Yours in 2 Minutes || big
-This is Jeeva, welcome to Wallet and Wall Street. Education only, not investment advice. || Wallet & Wall Street || big
+Come on, let's find out. || Let's Find Out || 
+This is Jeeva, welcome to Wallet and Wall Street. || Welcome to Wallet & Wall Street || logo
 [Fee | faucet dripping into a drain beside a bucket]
 It's called the expense ratio. The yearly price of owning a fund. || Expense Ratio || big
 You never get an invoice. It's shaved off quietly, a little every day, before you see your return. || Shaved Off Every Day || flow
@@ -86,6 +88,8 @@ But check its fee too. Some cost about a tenth of a percent. Others cost seven t
 [Close | two sisters on a porch, one fuller bucket]
 You can't control the market. You can't control the news. || Can't Control the Market || big
 You can control the leak. || Control the Leak || big
+We'll look at the next topic in the next video. || Next Topic: Next Video ||
 What's your highest expense ratio? Drop the number below. No judgment. || Your Highest Fee? || big
-Next time, your neighbor refinanced, and saved three hundred a month. So why did it cost him sixteen thousand dollars? || Next: The Refinance Trap ||
-Subscribe, and I'll see you there. || Subscribe || big
+[End | finger presses like, share, comment, subscribe one by one]
+Like this video, and share it with a friend. || Like & Share || end
+Tell me what you want next in the comments, and subscribe. Thank you! || Comment & Subscribe || end

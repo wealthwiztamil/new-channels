@@ -2,13 +2,14 @@
 # desc: Solar panel எப்படி work ஆகுது, வெயில் அதிகம்னா அதிக current-ஆ, 3 kW calculation, 2026 subsidy, எத்தனை years-ல பணம் திரும்ப வரும், clean பண்ற முறை, ஏமாறாம இருக்க tips. Nattu Boltu.
 # short: 1-6,8-24
 # src: https://solarquarter.com/2026/09/01/pm-surya-ghar-scheme-mnre-details-rooftop-solar-subsidy-guidelines-for-residential-consumers/ ; https://www.businesstoday.in/india/story/high-power-bills-burning-pockets-claim-up-to-rs78000-under-pm-surya-ghar-scheme-545483-2026-07-28
+# cuts: cuts/nattu022.txt
 [Hook | handful of sand turning into a blue solar panel]
 கையில ஒரு பிடி மணல் எடுங்க. || Take a Handful of Sand || big
 இந்த மணல்ல இருந்து தான், உங்க fan, light, TV ஓடுற current வருது! || This can Run Your Fan and TV! || big
 Solar panel-ல எதுவும் சுத்தாது. சத்தம் இல்ல. புகை இல்ல. || Nothing Moves. No Noise. No Smoke || big
 அப்போ உள்ள என்ன தான் நடக்குது? || So What Happens Inside? || big
 உங்க வீட்டுக்கு வச்சா, எத்தனை years-ல போட்ட பணம் திரும்ப வரும்? Calculation-ஓட பாக்கலாம். || When does it Pay Back? || big
-Welcome to Nattu Boltu! || Nattu Boltu || big
+Welcome to Nattu Boltu! || Welcome to Nattu Boltu || logo
 [Sand | sand, molten silicon, thin round wafers]
 மணல்ல silicon-னு ஒரு பொருள் இருக்கு. || Sand has SILICON || big
 அதை உருக்கி, சுத்தம் பண்ணி, பெரிய கட்டி ஆக்குவாங்க. || Melt, Purify, Make a Block || flow
@@ -130,6 +131,8 @@ Solar-ல electric scooter ஓட்டலாமா? || Run an Electric Scooter 
 Summary. மணல், அப்பளம், carrom board, current! || Sand, Slice, Strike, Current! || flow
 ஒளி நண்பன். சூடு எதிரி. நிழல் பெரிய எதிரி. || Light: Friend. Heat, Shade: Enemies || list
 ஒரு kilowatt, ஒரு நாளைக்கு 4 units. || 1 kW = 4 Units a Day || big
-உங்க மாச current bill எவ்வளவு? Comment பண்ணுங்க. எத்தனை kilowatt வேணும்-னு கணக்கு போடலாம்! || Your Monthly Bill? || big
 இதோட அடுத்த topic-ஐ, அடுத்த video-ல பாக்கலாம். || Next Topic: Next Video ||
-Subscribe and Follow பண்ண மறக்காதீங்க. Thank you! || Subscribe & Follow || big
+உங்க மாச current bill எவ்வளவு? Comment பண்ணுங்க. எத்தனை kilowatt வேணும்-னு கணக்கு போடலாம்! || Your Monthly Bill? || big
+[End | finger presses like, share, comment, subscribe one by one]
+Like பண்ணுங்க, share பண்ணுங்க. இதை save பண்ணி வச்சுக்கோங்க, future-ல use ஆகும். || Like, Share, Save || end
+Next என்ன video வேணும்னு comment பண்ணுங்க. Subscribe பண்ணிக்கோங்க. Thank you! || Comment & Subscribe || end

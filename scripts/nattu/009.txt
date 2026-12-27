@@ -1,13 +1,14 @@
 # title: Battery உள்ள Current இல்லவே இல்ல! அப்போ எங்க இருந்து வருது?
 # desc: Battery எப்படி work ஆகுது, phone battery ஏன் சீக்கிரம் தேயுது, mAh calculation, bike battery care, safety. Nattu Boltu.
 # short: 1-6,13-27
+# cuts: cuts/nattu009.txt
 [Hook | small battery cut open, no spark inside]
 Battery-ஐ வெட்டி பாத்தா, உள்ள current-ஏ இருக்காது! || Cut a Battery: No Current Inside! || big
 பசை மாதிரி ஒரு பொருள், 2 உலோகம். அவ்வளவு தான். || Only Paste and 2 Metals || 
 அப்போ torch எப்படி எரியுது? Phone எப்படி ஓடுது? || Then How does a Torch Glow? || big
 அதோட, உங்க phone battery 2 years-ல ஏன் சீக்கிரம் தீருது? || Why does Your Phone Battery Get Weak? || big
 இன்னைக்கு ரெண்டுக்கும் பதில் பாக்கலாம். || Two Answers Today || 
-Welcome to Nattu Boltu! || Nattu Boltu || big
+Welcome to Nattu Boltu! || Welcome to Nattu Boltu || logo
 [Water tank | two water tanks joined by a pipe with a small wheel]
 2 தண்ணி தொட்டி நினைச்சுக்கோங்க. ஒண்ணு மேல, ஒண்ணு கீழ. நடுவுல ஒரு குழாய். || 2 Tanks, One High, One Low || compare
 குழாயை திறந்தா, தண்ணி மேல இருந்து கீழ ஓடும். நடுவுல ஒரு சின்ன சக்கரம் வச்சா, அது சுத்தும். || Water Flows, Wheel Turns || flow
@@ -108,6 +109,8 @@ Remote-க்கு ஒரு tip. ஒரு புது battery, ஒரு ப
 [Summary | two tanks, pump working, bulb glowing]
 Summary. 2 தொட்டி. Electron ஓடுது. Charge பண்ணா மேல ஏறுது. || 2 Tanks: Flow Down, Pump Up || flow
 சூடு தான் பெரிய எதிரி. 20 to 80 தான் நண்பன். || Heat = Enemy, 20 to 80 = Friend || compare
-இப்போ உங்க phone எத்தனை percent-ல இருக்கு? Comment பண்ணுங்க! || Your Phone: How Many %? || big
 இதோட அடுத்த topic-ஐ, அடுத்த video-ல பாக்கலாம். || Next Topic: Next Video ||
-Subscribe and Follow பண்ண மறக்காதீங்க. Thank you! || Subscribe & Follow || big
+இப்போ உங்க phone எத்தனை percent-ல இருக்கு? Comment பண்ணுங்க! || Your Phone: How Many %? || big
+[End | finger presses like, share, comment, subscribe one by one]
+Like பண்ணுங்க, share பண்ணுங்க. இதை save பண்ணி வச்சுக்கோங்க, future-ல use ஆகும். || Like, Share, Save || end
+Next என்ன video வேணும்னு comment பண்ணுங்க. Subscribe பண்ணிக்கோங்க. Thank you! || Comment & Subscribe || end

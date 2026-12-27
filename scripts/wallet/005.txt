@@ -2,13 +2,15 @@
 # desc: How to size, build and store an emergency fund, with the cost of not having one. Educational only.
 # short: 1-5,17-27
 # src: https://www.consumerfinance.gov/an-essential-guide-to-building-an-emergency-fund/ ; https://www.fdic.gov/resources/deposit-insurance
+# cuts: cuts/wallet005.txt
 [Hook | broken water heater, water spreading on a floor]
 Your water heater dies on a Tuesday. The replacement is twelve hundred dollars. || Water Heater: $1,200 || big
 Neighbor A pays from savings. Total cost, twelve hundred. || Neighbor A: $1,200 || compare
 Neighbor B uses a credit card at twenty two percent, and pays fifty a month. || Neighbor B: Card at 22%, $50 a Month || compare
 Neighbor B needs about thirty two months, and pays roughly four hundred dollars extra. || +$396 and 32 Months || big
 Same heater. Same Tuesday. One of them had a boring little account. || One Boring Account || 
-This is Jeeva, welcome to Wallet and Wall Street. This is education, not financial advice. || Wallet & Wall Street || big
+Come on, let's find out. || Let's Find Out || 
+This is Jeeva, welcome to Wallet and Wall Street. || Welcome to Wallet & Wall Street || logo
 [The number | sticky note with 3 to 6 crossed out]
 You've heard the rule. Save three to six months of expenses. || "3 to 6 Months" || big
 It's a fine goal. It's a terrible starting point. || Good Goal, Bad Start || compare
@@ -93,6 +95,8 @@ And if you use the fund, don't feel guilty. That's what it's for. Just start ref
 So forget six months for today. || Forget 6 Months for Today || big
 Ask one thing. If something broke tonight, could I cover five hundred dollars without a card? || Could You Cover $500 Tonight? || big
 If not, set up one small transfer before you go to bed. Even ten dollars. || One Small Transfer, Tonight || tick
+We'll look at the next topic in the next video. || Next Topic: Next Video ||
 Which rung are you on? Zero, one, two, or three? No judgment. || Rung 0, 1, 2 or 3? || big
-Next time, a fifteen year mortgage against a thirty. The answer isn't what most people expect. || Next: 15 vs 30 Year Mortgage || 
-Subscribe, and I'll see you there. || Subscribe || big
+[End | finger presses like, share, comment, subscribe one by one]
+Like this video, and share it with a friend. || Like & Share || end
+Tell me what you want next in the comments, and subscribe. Thank you! || Comment & Subscribe || end

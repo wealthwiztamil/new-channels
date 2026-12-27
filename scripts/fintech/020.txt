@@ -2,6 +2,7 @@
 # desc: NISM Series V-A: a fictional mis-selling case, the AMFI code of conduct, what happens to a distributor, suitability in five questions, due diligence, how an investor can complain, and practice questions.
 # short: 1-8,16-32
 # src: https://www.hdfcfund.com/distributor-corner/code-conduct ; https://www.amfiindia.com/locate-distributor/list-of-arn-misselling ; https://cafemutual.com/news/industry/38241-arn-suspensions-and-terminations-rise-over-the-past-year
+# cuts: cuts/fintech020.txt
 [Hook | elderly man on a verandah holding a statement, glasses in hand]
 68 years ஆன ஒரு தாத்தா. Retirement பணம் 10 lakh. || Retired, 68, ₹10 Lakh || big
 Bank-ல இருந்த FD-ஐ எடுத்து, ஒரு fund-ல போட்டார். யாரோ சொன்னாங்கனு. || Moved His FD into a Fund || flow
@@ -10,7 +11,8 @@ Bank-ல இருந்த FD-ஐ எடுத்து, ஒரு fund-ல ப
 Market விழுந்தது தான் காரணமா? இல்ல, விக்கிறவர் பண்ண தப்பா? || The Market's Fault? Or the Seller's? || quiz:?
 (gap)
 இன்னைக்கு நாம ஒரு நீதிபதி மாதிரி இதை விசாரிக்கலாம். || Today, You are the Judge || big
-This is Jeeva, welcome to Money Mastery Tamil! || Money Mastery Tamil || big
+வாங்க, எப்படினு பாக்கலாம். || வாங்க, பாக்கலாம் || 
+This is Jeeva, welcome to Money Mastery Tamil! || Welcome to Money Mastery Tamil || logo
 இது ஒரு கற்பனை கதை. Educational video மட்டும் தான். || A Fictional Story. Educational Only ||
 NISM Series 5A, Mutual Fund exam. || NISM V-A || big
 இன்னைக்கு நாம 5 things பாக்கப் போறோம். || Today: 5 Things || big
@@ -213,6 +215,8 @@ Summary. நல்ல shoe, சரியான காலுக்கு. || Righ
 G, T, R, I, E. 5 questions. || G T R I E || list
 விழுந்தது divided by மிச்சம். || Fall ÷ What's Left || calc:30/70*100=42.9
 இது educational video மட்டும் தான். முதலீடு பண்றதுக்கு முன்னாடி, SEBI registered adviser கிட்ட கேளுங்க. || Educational Only. Consult a SEBI Registered Adviser ||
-உங்களுக்கோ, உங்க வீட்டுல யாருக்கோ இப்படி நடந்திருக்கா? Comment பண்ணுங்க. || Has This Happened at Home? || big
 இதோட அடுத்த topic-ஐ, அடுத்த video-ல பாக்கலாம். || Next Topic: Next Video ||
-Subscribe and Follow பண்ண மறக்காதீங்க. Thank you! || Subscribe & Follow || big
+உங்களுக்கோ, உங்க வீட்டுல யாருக்கோ இப்படி நடந்திருக்கா? Comment பண்ணுங்க. || Has This Happened at Home? || big
+[End | finger presses like, share, comment, subscribe one by one]
+பிடிச்சிருந்தா ஒரு like பண்ணிடுங்க, friends-க்கும் share பண்ணுங்க. || Like & Share பண்ணுங்க || end
+Next என்ன video வேணும்னு comment பண்ணுங்க. Subscribe பண்ணிக்கோங்க. Thank you! || Comment & Subscribe || end

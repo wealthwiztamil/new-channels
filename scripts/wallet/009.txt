@@ -2,13 +2,15 @@
 # desc: How employer matching works, the formula math, vesting, 2027 limits, and small steps to capture it. Example plan. Educational only.
 # short: 1-6,12-21
 # src: https://irs.gov/newsroom/401k-limit-increases-to-25500-for-2027-ira-limit-remains-7500
+# cuts: cuts/wallet009.txt
 [Hook | paycheck envelope with a corner torn off]
 Imagine your boss hands you eighteen hundred dollars, and says, just sign here. || $1,800. Just Sign Here || big
 Now imagine saying, no thanks. Every single year. || "No Thanks." Every Year || big
 Nobody would do that, right? || Nobody Would... Right? || 
 But that's what happens when you skip an employer match. || That's Skipping the Match || big
 It's part of your pay. It just hides behind a form. || Part of Your Pay, Behind a Form || 
-This is Jeeva, welcome to Wallet and Wall Street. Education only, not financial advice. || Wallet & Wall Street || big
+Come on, let's find out. || Let's Find Out || 
+This is Jeeva, welcome to Wallet and Wall Street. || Welcome to Wallet & Wall Street || logo
 [Basics | jar labelled with a lock, small coins dropping in]
 Quick basics. A four oh one k is a retirement account through your job. || 401(k): Retirement Through Work || big
 Money goes in straight from your paycheck, before you can miss it. || Straight from Your Paycheck || flow
@@ -85,5 +87,8 @@ And if there's high interest card debt, many people take the match first, then a
 [Close | envelope now whole, sunlight on a desk]
 The match is part of your salary. It just needs a signature. || It's Your Salary. Go Get it || big
 Do you know your match formula? Type it below. Or type, checking tonight. || What's Your Match Formula? || big
-Next time, the balance transfer. When a three percent fee can save you a thousand dollars. || Next: Balance Transfers || 
 Sources are in the description. Subscribe, and I'll see you there. || Subscribe || big
+We'll look at the next topic in the next video. || Next Topic: Next Video ||
+[End | finger presses like, share, comment, subscribe one by one]
+Like this video, and share it with a friend. || Like & Share || end
+Tell me what you want next in the comments, and subscribe. Thank you! || Comment & Subscribe || end

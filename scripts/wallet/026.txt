@@ -2,13 +2,15 @@
 # desc: Escrow explained with numbers: property tax and insurance, the yearly analysis, shortage vs deficiency, the cushion rule, options when it jumps, appeals and mistakes to check. Educational only.
 # short: 1-6,10-24
 # src: https://www.consumerfinance.gov/ask-cfpb/what-is-an-escrow-or-impound-account-en-140/ ; https://www.consumerfinance.gov/rules-policy/regulations/1024/17/
+# cuts: cuts/wallet026.txt
 [Hook | letter from a mortgage company opened at breakfast]
 Rosa has a fixed rate mortgage. Fixed. For thirty years. || Fixed for 30 Years || big
 Then a letter comes. Her payment is going up two hundred dollars a month. || +$200 a Month || warn
 She calls, angry. Isn't it fixed? || "Isn't it Fixed?" || big
 The answer is yes. And also, no. || Yes. And No || big
 One part of her payment never moves. The other part is a stranger she's never met. || Half Fixed, Half Stranger || compare
-This is Jeeva, welcome to Wallet and Wall Street. Education only, not financial advice. || Wallet & Wall Street || big
+Come on, let's find out. || Let's Find Out || 
+This is Jeeva, welcome to Wallet and Wall Street. || Welcome to Wallet & Wall Street || logo
 [Four | payment envelope split into four]
 Open the envelope. There are four letters inside. P, I, T, I. || P-I-T-I || big
 Principal. Interest. Those two are fixed. || Principal + Interest: Fixed || list:1
@@ -93,6 +95,8 @@ When you budget for a home, add two to three percent a year to the tax and insur
 In some places it's much more. Ask your neighbors what theirs did. || Ask Your Neighbors || compare
 [Close | Rosa filing the letter, calm]
 Your loan is fixed. Your house isn't. || The Loan is Fixed. The House isn't || big
+We'll look at the next topic in the next video. || Next Topic: Next Video ||
 How much did yours go up this year? Tell me the state and the number. || Your State and Number? || big
-Next time, your car is totaled, insurance pays, and you still owe four thousand. The cheap fix nobody explains. || Next: Gap Insurance ||
-Subscribe, and I'll see you there. || Subscribe || big
+[End | finger presses like, share, comment, subscribe one by one]
+Like this video, and share it with a friend. || Like & Share || end
+Tell me what you want next in the comments, and subscribe. Thank you! || Comment & Subscribe || end

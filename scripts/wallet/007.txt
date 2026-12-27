@@ -2,13 +2,15 @@
 # desc: Personal property, liability, loss of use, replacement cost vs actual cash value, and a 10 minute home inventory. Example prices. Educational only.
 # short: 1-5,20-28
 # src: https://content.naic.org/consumer/renters-insurance
+# cuts: cuts/wallet007.txt
 [Hook | apartment building at night with firefighters outside]
 There's a kitchen fire in your building. Nobody is hurt. The landlord has insurance. || Kitchen Fire. Landlord is Insured || big
 The walls get rebuilt. The roof gets rebuilt. || Walls: Covered. Roof: Covered || tick
 Your laptop, your bed, your clothes? That bill is yours. || Your Things: Not Covered || warn
 The landlord's policy covers the building. Not the life inside it. || Building, Not Your Life Inside || big
 And the fix often costs less than a couple of pizzas a month. || Less than a Few Pizzas || 
-This is Jeeva, welcome to Wallet and Wall Street. Education only, not insurance advice. || Wallet & Wall Street || big
+Come on, let's find out. || Let's Find Out || 
+This is Jeeva, welcome to Wallet and Wall Street. || Welcome to Wallet & Wall Street || logo
 [Count | empty room slowly filling with furniture]
 People say, I don't own anything worth insuring. Let's test that. || "I Don't Own Much" || big
 Walk through one apartment with me. Phone and laptop, two thousand. || Phone + Laptop: $2,000 || list
@@ -90,6 +92,8 @@ Discounts differ, so get the number in writing. || Get it in Writing || tick
 [Close | warm apartment window at night]
 Let's lock it in. The landlord insures the walls. You insure the life inside. || Walls vs Life Inside || compare
 Ask for replacement cost. Check the limits. Film your home. || Replacement Cost, Limits, Video || list
+We'll look at the next topic in the next video. || Next Topic: Next Video ||
 Do you rent, and do you have a policy? Yes or no, in the comments. || Renting? Covered? || big
-Next time, A P R and A P Y. One letter apart, and the bank picks whichever looks better. || Next: APR vs APY || 
-Subscribe, and I'll see you there. || Subscribe || big
+[End | finger presses like, share, comment, subscribe one by one]
+Like this video, and share it with a friend. || Like & Share || end
+Tell me what you want next in the comments, and subscribe. Thank you! || Comment & Subscribe || end

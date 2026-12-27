@@ -1,6 +1,7 @@
 # title: AC குளிர்ச்சியை உருவாக்கவே இல்ல! அப்போ என்ன பண்ணுது?
 # desc: AC எப்படி work ஆகுது, 1 ton னா என்ன, எவ்வளவு AC வேணும் calculation, inverter AC, current bill, 24 degree ஏன், தண்ணி ஏன் சொட்டுது, care, safety. Nattu Boltu.
 # short: 1-6,8-24
+# cuts: cuts/nattu024.txt
 [Hook | hot street outside, cool room inside, wall between them]
 AC குளிர்ச்சியை கொடுக்குது-னு நினைக்கிறீங்களா? இல்ல! || Does an AC Make Cold? || quiz:No
 (gap)
@@ -9,7 +10,8 @@ AC குளிர்ச்சியை கொடுக்குது-னு �
 1 ton AC-னு சொல்றாங்களே. AC எடை 1,000 kilo-வா? || 1 Ton AC: Weighs 1,000 kg? || quiz:No
 (gap)
 அந்த ton-க்கு பின்னாடி, ஒரு ஐஸ் கதை இருக்கு! || There's an Ice Story Behind it! || big
-Welcome to Nattu Boltu! || Nattu Boltu || big
+வாங்க, எப்படினு பாக்கலாம். || வாங்க, பாக்கலாம் || 
+Welcome to Nattu Boltu! || Welcome to Nattu Boltu || logo
 [Sweat | arm with a wet patch, breeze blowing]
 கையில கொஞ்சம் sanitizer விடுங்க. ஜில்லுனு இருக்கா? || Sanitizer on Your Hand: Cold! || big
 ஏன்? அது ஆவியாகும்போது, உங்க கையோட சூட்டை எடுத்துட்டு போகுது. || As it Evaporates, it Takes Your Heat || flow
@@ -124,6 +126,8 @@ Number 5, தனி plug, சரியான தடிமன் wire. Extension 
 Summary. குளிர்ச்சியை உருவாக்கல. சூட்டை திருடுது! || Doesn't Make Cold. Steals Heat! || big
 Ton-னா ஐஸ். பரப்பு divided by 120. || Ton = Ice. Area ÷ 120 || list
 24, கூடவே fan. || 24 + Fan || tick
-உங்க வீட்டு AC எத்தனை degree-ல இருக்கு? உண்மையை சொல்லுங்க! || Your AC's Number? Be Honest! || big
 இதோட அடுத்த topic-ஐ, அடுத்த video-ல பாக்கலாம். || Next Topic: Next Video ||
-Subscribe and Follow பண்ண மறக்காதீங்க. Thank you! || Subscribe & Follow || big
+உங்க வீட்டு AC எத்தனை degree-ல இருக்கு? உண்மையை சொல்லுங்க! || Your AC's Number? Be Honest! || big
+[End | finger presses like, share, comment, subscribe one by one]
+Like பண்ணுங்க, share பண்ணுங்க. இதை save பண்ணி வச்சுக்கோங்க, future-ல use ஆகும். || Like, Share, Save || end
+Next என்ன video வேணும்னு comment பண்ணுங்க. Subscribe பண்ணிக்கோங்க. Thank you! || Comment & Subscribe || end

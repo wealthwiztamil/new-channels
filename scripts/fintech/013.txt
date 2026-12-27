@@ -2,6 +2,7 @@
 # desc: NISM Series V-A: legal structure of mutual funds in India. Sponsor, trust, trustees, AMC, custodian, RTA with the 2026 regulations, a temple festival story, practice questions.
 # short: 1-6,20-34
 # src: https://www.nism.ac.in/curriculum-mutual-fund-distributors/ ; https://elplaw.in/wp-content/uploads/2026/03/SEBI-Revamps-and-Replaces-Its-30-Year-Old-Regulations-for-Mutual-Funds-2.pdf ; https://www.policyedge.in/p/sebi-notifies-mutual-funds-regulations
+# cuts: cuts/fintech013.txt
 [Hook | dark office at night with an empty chair, vault glowing]
 நீங்க 5 lakh rupees, ஒரு mutual fund-ல போட்டிருக்கீங்க. ஒரு நாள் அந்த company-ஏ மூடிட்டாங்க! || Your Fund Company Shuts Down! || big
 உங்க 5 lakh போச்சா? || Is Your ₹5 Lakh Gone? || quiz:?
@@ -9,7 +10,7 @@
 இல்ல! ஏன்னா உங்க பணம், அந்த company-ஓட பெட்டியில இருக்கவே இல்ல. || No! It was Never in Their Box || big
 அது வேற ஒருத்தர் கிட்ட பத்திரமா இருக்கு. அவரை இன்னொருத்தர் பாத்துட்டு இருக்கார். || Someone Else Holds it. Another Watches || flow
 இந்த காவல் system-ஐ இன்னைக்கு ஒரு கோவில் திருவிழா கதையா பாக்கலாம். || A Temple Festival Story || big
-This is Jeeva, welcome to Money Mastery Tamil! || Money Mastery Tamil || big
+This is Jeeva, welcome to Money Mastery Tamil! || Welcome to Money Mastery Tamil || logo
 இது ஒரு educational video மட்டும் தான். எந்த fund-ஐயும் recommend பண்ணல. || Educational Video Only || 
 NISM Series 5A, Mutual Fund exam. Legal structure of mutual funds. || Legal Structure || big
 இன்னைக்கு நாம 4 things பாக்கப் போறோம். || Today: 4 Things || big
@@ -223,4 +224,6 @@ SEBI umpire, AMFI சங்கம். || SEBI Umpire, AMFI Association || list:3
 Numbers புது 2026 regulations படி. உங்க workbook version-ஐயும் பாருங்க. || 2026 Rules. Check Your Workbook || warn
 இதோட அடுத்த topic-ஐ, அடுத்த video-ல பாக்கலாம். || Next Topic: Next Video ||
 இந்த 5 people-ல முக்கியமானவர் யாரு? Comment பண்ணுங்க. || Most Important Guard? || big
-இது ஒரு educational video மட்டும் தான். Subscribe and Follow பண்ண மறக்காதீங்க. Thank you! || Subscribe & Follow || big
+[End | finger presses like, share, comment, subscribe one by one]
+பிடிச்சிருந்தா ஒரு like பண்ணிடுங்க, friends-க்கும் share பண்ணுங்க. || Like & Share பண்ணுங்க || end
+Next என்ன video வேணும்னு comment பண்ணுங்க. Subscribe பண்ணிக்கோங்க. Thank you! || Comment & Subscribe || end

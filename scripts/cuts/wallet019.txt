@@ -1,0 +1,23 @@
+# title: Someone Opened a Credit Card in My Name. The Free 10 Minute Lock #Shorts
+# full: wallet/019
+[Hook | mailbox with an unfamiliar card statement at dusk]
+A bill arrives. Eleven thousand dollars. A credit card you never opened. || $11,000. Not Your Card || big
+The address on the application is three states away. || 3 States Away || big
+The bank says it's yours. Your name. Your birthday. Your Social Security number. || Your Name. Your Number || warn
+You'll probably get it fixed. It may take months of calls and letters. || Months of Calls || big
+[Myths | sticky notes with question marks]
+Let's clear up the worries. || 4 Worries || big
+Does it hurt your score? No. || Hurts Your Score? No || list:1
+Do your current cards still work? Yes, exactly the same. || Current Cards Still Work? Yes || list:2
+Does it cost money? No. Free by federal law, since twenty eighteen. || Costs Money? No, Free by Law || list:3
+Is it permanent? No. It stays until you lift it. And online, a lift has to happen within one hour. || Permanent? No. Lifts within 1 Hour || list:4
+[Do it | three padlocks on three cabinets]
+Let's do it. There are three big bureaus, and you need all three. || All 3 Bureaus || big
+Equifax. || Equifax || list:1
+Experian. || Experian || list:2
+TransUnion. || TransUnion || list:3
+Lock two, and leave one open? That's a house with two locked doors. And an open window. || 2 Locked Doors, 1 Open Window || warn
+On each site, look for the word freeze. Create a login. Turn it on. || Find "Freeze" → Login → Turn On || flow
+[End | the full video itself: thumbnail, title, channel logo, a finger opens it; then like, share, save]
+The rest is in the full video, on our YouTube channel, Wallet and Wall Street. || Full Video: Wallet & Wall Street || fullvid
+Like it, share it, and save it for later. || Like, Share, Save || end

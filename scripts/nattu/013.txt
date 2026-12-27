@@ -1,13 +1,15 @@
 # title: Soap அழுக்கை எப்படி பிடிக்குது? Washing Machine உள்ள நடக்கிற Magic
 # desc: Soap molecules எப்படி work ஆகுது, washing machine parts, top load vs front load, spin force calculation, துணி நீண்ட நாள் வர care tips. Nattu Boltu.
 # short: 1-6,9-22
+# cuts: cuts/nattu013.txt
 [Hook | oil stained shirt spinning in clear water]
 துணியில எண்ணெய் கறை. வெறும் தண்ணியில 100 times அலசினாலும் போகாது. || Oil Stain: Water Alone Won't Work || big
 கொஞ்சம் soap போட்டா, உடனே போயிடும். Soap அப்படி என்ன பண்ணுது? || A Little Soap, and it's Gone. How? || big
 அதோட, washing machine துணியை தேய்க்கவே இல்ல. அப்போ எப்படி சுத்தமாகுது? || The Machine doesn't Scrub! || big
 கடைசியில, துணியை சுத்தி எடுக்கும்போது எவ்வளவு பலம் வருதுனு ஒரு calculation. || Spin Force Maths at the End || 
 இன்னைக்கு machine-ஐ வெட்டி உள்ள போகலாம். || Let's Cut it Open || 
-Welcome to Nattu Boltu! || Nattu Boltu || big
+வாங்க, எப்படினு பாக்கலாம். || வாங்க, பாக்கலாம் || 
+Welcome to Nattu Boltu! || Welcome to Nattu Boltu || logo
 [Soap | giant soap molecule with a round head and a long tail]
 முதல்ல soap ரகசியம். Soap-ஓட ஒரு துகளை பெருசா பாத்தா, ஒரு தலைப்பிரட்டை மாதிரி இருக்கும். || Soap Looks like a Tadpole || big
 அதோட தலைக்கு தண்ணி பிடிக்கும். || Head: Loves Water || compare
@@ -133,6 +135,8 @@ Number 5, குழந்தைகளை பக்கத்துல விட�
 Summary. தலை தண்ணிக்கு, வால் எண்ணெய்க்கு. || Head to Water, Tail to Oil || compare
 Soap, தண்ணி, அசைவு. மூணும் சேர்ந்த வேலை. || Soap + Water + Movement || list
 முட்ட அடைக்காதீங்க, அளவா soap போடுங்க. || Don't Overfill, Don't Overdose || tick
-உங்க வீட்டுல machine-ஆ, கல்லா? Comment பண்ணுங்க! || Machine or Stone? || big
 இதோட அடுத்த topic-ஐ, அடுத்த video-ல பாக்கலாம். || Next Topic: Next Video ||
-Subscribe and Follow பண்ண மறக்காதீங்க. Thank you! || Subscribe & Follow || big
+உங்க வீட்டுல machine-ஆ, கல்லா? Comment பண்ணுங்க! || Machine or Stone? || big
+[End | finger presses like, share, comment, subscribe one by one]
+Like பண்ணுங்க, share பண்ணுங்க. இதை save பண்ணி வச்சுக்கோங்க, future-ல use ஆகும். || Like, Share, Save || end
+Next என்ன video வேணும்னு comment பண்ணுங்க. Subscribe பண்ணிக்கோங்க. Thank you! || Comment & Subscribe || end

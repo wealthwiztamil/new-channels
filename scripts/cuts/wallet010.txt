@@ -1,0 +1,17 @@
+# title: Balance Transfers: When a $150 Fee Saves You $700 #Shorts
+# full: wallet/010
+[Hook | two credit cards with an arrow between them]
+You owe five thousand dollars at twenty two percent. A new card says, move it here, zero percent. || $5,000 at 22% → 0%? || big
+It sounds like a trick. Sometimes it's a gift. Sometimes it's a trap with a bow on it. || Gift or Trap? || big
+The difference is about four minutes of math. || 4 Minutes of Math || 
+[Math | calculator on a kitchen counter]
+Old card first. Five thousand, at twenty two percent, paying three hundred fifty a month. || Old Card: $350 a Month || 
+It takes about seventeen months, and costs around eight hundred fifty in interest. || 17 Months, $850 Interest || big
+Now the transfer. A three percent fee on five thousand is one hundred fifty. || $5,000 × 3% = $150 || calc:5000*0.03=150
+Your new balance is fifty one fifty. || $5,000 + $150 = $5,150 || calc:5000+150=5150
+At zero percent, with the same three fifty a month, it's gone in fifteen months. || $5,150 ÷ $350 = 15 Months || calc:5150/350=14.7
+Eight fifty, minus one fifty. You keep about seven hundred dollars. || $850 − $150 = $700 Saved || calc:850-150=700
+Same monthly payment. You just stopped paying rent on old purchases. || Same Payment, $700 Better || big
+[End | the full video itself: thumbnail, title, channel logo, a finger opens it; then like, share, save]
+The rest is in the full video, on our YouTube channel, Wallet and Wall Street. || Full Video: Wallet & Wall Street || fullvid
+Like it, share it, and save it for later. || Like, Share, Save || end

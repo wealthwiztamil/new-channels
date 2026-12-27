@@ -1,0 +1,23 @@
+# title: Distributor Exam: 20 Questions, 4 Customers #Shorts
+# full: fintech/021
+[Hook | shop shutter opening, four people waiting outside]
+இன்னைக்கு உங்க office-ஓட முதல் நாள்! || Day 1 at Your Office! || big
+வெளிய 4 customers காத்திருக்காங்க. ஒவ்வொருத்தருக்கும் ஒரு கேள்வி. || 4 Customers are Waiting || big
+ஒரு தப்பான பதில், உங்க ARN-ஐயே ஆபத்துல போடும்! || One Wrong Answer can Risk Your ARN! || warn
+Ready-யா? 20 questions, 4 customers. || 20 Questions, 4 Customers || calc:4*5=20
+[Round 1 | wall with a framed certificate and a number plate]
+Question 1. Distributor ஆக எந்த exam? || Q1. Which Exam? || quiz:NISM V-A
+NISM Series 5A. || NISM V-A || tick
+Question 2. ARN எத்தனை years-க்கு செல்லும்? 1, 3, 5. || Q2. ARN Valid For? || quiz:3 Years
+3 years. || 3 Years || tick
+Question 3. 12 staff இருக்குற company-க்கு எத்தனை ARN, எத்தனை EUIN? || Q3. 12 Sales Staff: ARN + EUIN? || quiz:1 + 12
+1 ARN, 12 EUIN. விக்கிற ஒவ்வொருத்தருக்கும் ஒண்ணு. || 1 ARN, 12 EUINs || tick
+Question 4. ARN வாங்கிட்டா, எல்லா fund-ஐயும் உடனே விக்கலாமா? || Q4. ARN = Sell Every Fund? || quiz:No
+இல்ல. ஒவ்வொரு fund house-ஓடயும் empanel ஆகணும். || Empanel with Each AMC First || tick
+Question 5. Direct plan-ல distributor commission எவ்வளவு? || Q5. Commission in a Direct Plan? || quiz:Zero
+Zero. || Zero || tick
+[Customer 1 | young woman with a first salary slip]
+முதல் customer. Priya, 24 years. முதல் சம்பளம் 30,000. || Customer 1: Priya, 24, ₹30,000 || big
+[End | the full video itself: thumbnail, title, channel logo, a finger opens it; then like, share, save]
+இதோட மீதி, full video-ல இருக்கு. நம்ம YouTube channel, Money Mastery Tamil-ல போய் பாருங்க! || முழு வீடியோ: Money Mastery Tamil || fullvid
+Like பண்ணுங்க, share பண்ணுங்க, save பண்ணி வச்சுக்கோங்க. || Like, Share, Save || end

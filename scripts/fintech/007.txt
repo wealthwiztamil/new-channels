@@ -2,13 +2,15 @@
 # desc: NISM Series V-A: Behavioural biases in investment decision making, risk profiling. Examples, score sheet, practice questions.
 # short: 1-6,14-22
 # src: https://www.nism.ac.in/curriculum-mutual-fund-distributors/
+# cuts: cuts/fintech007.txt
 [Hook | brain shaped maze with a coin in the middle]
 100 rupees-க்கு வாங்கின share, 60 rupees ஆகிடுச்சு. விக்க மாட்டோம். ஏன்? 100 வரட்டும்னு காத்திருப்போம். || Bought at 100, Now 60. Wait for 100? || big
 அதே share 110 ஆனா? உடனே வித்துடுவோம்! || At 110? Sell at Once! || big
 கவனிங்க. நஷ்டத்தை பிடிச்சு வச்சுக்கிறோம். லாபத்தை விட்டுடுறோம். தலைகீழ்! || Hold the Loss, Drop the Gain || compare
 இதை பண்ண வைக்கிறது market இல்ல. உங்க மூளை. || Not the Market. Your Brain || big
 இன்னைக்கு அந்த மூளை விளையாடுற 8 விளையாட்டுகளை பிடிக்கலாம். || 8 Tricks Your Brain Plays || 
-This is Jeeva, welcome to Money Mastery Tamil! || Money Mastery Tamil || big
+வாங்க, எப்படினு பாக்கலாம். || வாங்க, பாக்கலாம் || 
+This is Jeeva, welcome to Money Mastery Tamil! || Welcome to Money Mastery Tamil || logo
 இது ஒரு educational video மட்டும் தான். எதையும் recommend பண்ணல. || Educational Video Only || 
 NISM Series 5A, Mutual Fund exam. || NISM V-A || big
 இன்னைக்கு நாம 3 things பாக்கப் போறோம். || Today: 3 Things || big
@@ -178,4 +180,6 @@ Summary. 8 biases, கடல் கதை. || 8 Biases: the Sea Story || list:1
 Need, capacity, tolerance. பணப்பை, மனசு, ரெண்டுல கம்மி எதுவோ அது தான் limit. || Take the Lower One || list:3
 இதோட அடுத்த topic-ஐ, அடுத்த video-ல பாக்கலாம். || Next Topic: Next Video ||
 இந்த 8-ல உங்களை அதிகம் ஏமாத்தினது எது? Comment பண்ணுங்க. || Which One Fooled You? || big
-இது ஒரு educational video மட்டும் தான். Subscribe and Follow பண்ண மறக்காதீங்க. Thank you! || Subscribe & Follow || big
+[End | finger presses like, share, comment, subscribe one by one]
+பிடிச்சிருந்தா ஒரு like பண்ணிடுங்க, friends-க்கும் share பண்ணுங்க. || Like & Share பண்ணுங்க || end
+Next என்ன video வேணும்னு comment பண்ணுங்க. Subscribe பண்ணிக்கோங்க. Thank you! || Comment & Subscribe || end

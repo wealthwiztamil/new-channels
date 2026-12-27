@@ -1,0 +1,19 @@
+# title: ஒரே Share-ல எல்லா பணமும் போட முடியாது! ஏன்? #Shorts
+# full: fintech/015
+[Hook | egg basket falling from a bicycle in slow motion]
+ஒரு கூடையில 100 eggs. Cycle-ல போகும்போது கூடை விழுந்துடுச்சு! || 100 Eggs, One Basket, One Fall || big
+எல்லாமே போச்சு. || All Gone || warn
+இதே 100 eggs, 10 baskets-ல இருந்திருந்தா? ஒரு கூடை விழுந்தாலும், 90 balance. || 10 Baskets: 90 Saved || calc:100-10=90
+Mutual fund-ல இந்த கூடை rule-ஐ, சட்டமாவே எழுதி வச்சிருக்காங்க! || In Mutual Funds, This is Law! || big
+[1 Share | pie chart cut into ten slices on a wooden table]
+100 crore. அதுக்கு மேல ஒரே company share வாங்க முடியாது. || ₹100 Crore Maximum || calc:1000*0.10=100
+[Crash | one slice of the pie turning grey]
+இப்போ இதோட power-ஐ பாருங்க. அந்த company ஒரே நாள்ல பாதியா விழுந்துடுச்சு. || That Company Falls 50% || warn
+100 crore, 50 crore ஆகிடும். நஷ்டம் 50 crore. || Loss: ₹50 Crore || calc:100*0.50=50
+ஆனா மொத்த fund-க்கு எவ்வளவு? 50 divided by 1,000, 5% தான்! || 50 ÷ 1,000 = 5% Only || calc:50/1000=0.05
+நீங்க 10,000 rupees போட்டிருந்தா, 9,500 ஆகும். || ₹10,000 → ₹9,500 || calc:10000*0.95=9500
+அதே 10,000 rupees-ஐ, நேரடியா அந்த ஒரு share-ல போட்டிருந்தா? 5,000 தான் மிச்சம். || Direct in That Share: ₹5,000 || calc:10000*0.50=5000
+இது தான் diversification. கூடை rule. || Diversification = the Basket Rule || big
+[End | the full video itself: thumbnail, title, channel logo, a finger opens it; then like, share, save]
+இதோட மீதி, full video-ல இருக்கு. நம்ம YouTube channel, Money Mastery Tamil-ல போய் பாருங்க! || முழு வீடியோ: Money Mastery Tamil || fullvid
+Like பண்ணுங்க, share பண்ணுங்க, save பண்ணி வச்சுக்கோங்க. || Like, Share, Save || end

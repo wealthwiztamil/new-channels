@@ -1,0 +1,18 @@
+# title: The HSA: Three Tax Breaks, and Why Some People Never Spend It #Shorts
+# full: wallet/016
+[Hook | shoebox full of old medical receipts, warm light]
+Someone paid four hundred dollars for a dental crown, and put the receipt in a shoebox. || $400 Crown, Receipt in a Box || big
+Fifteen years later, they took that four hundred dollars out of an account. Tax free. || 15 Years Later: $400, Tax Free || big
+Except by then, the four hundred had grown to about eleven hundred. And the extra seven hundred is still in there, growing. || It Grew to about $1,100 || calc:400*1.07**15=1104
+That's not a loophole. That's the rulebook. || Not a Loophole || big
+[Receipt | phone scanning a receipt into a folder]
+Now, the shoebox trick. || The Shoebox Trick || big
+There's no deadline to pay yourself back. The expense just has to happen after the H S A was opened. || No Deadline to Reimburse || big
+So if you can afford it, you pay the bill from your checking account. || Pay from Checking || flow
+You scan the receipt. || Scan the Receipt || flow
+And you leave the H S A invested. || Leave it Invested || flow
+Three thousand dollars a year, at seven percent, for twenty five years. About one hundred ninety thousand dollars. || $3,000 × 25 Years at 7% ≈ $190,000 || big
+Seventy five thousand of that is what you put in. || You Put In: $75,000 || calc:3000*25=75000
+[End | the full video itself: thumbnail, title, channel logo, a finger opens it; then like, share, save]
+The rest is in the full video, on our YouTube channel, Wallet and Wall Street. || Full Video: Wallet & Wall Street || fullvid
+Like it, share it, and save it for later. || Like, Share, Save || end

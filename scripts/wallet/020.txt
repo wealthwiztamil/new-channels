@@ -2,6 +2,7 @@
 # desc: How tax brackets really work, with 2027 federal numbers for a single filer. Marginal vs effective rate, deductions vs credits, the refund myth and the real cliffs to watch. Educational only.
 # short: 1-6,16-30
 # src: https://www.irs.gov/newsroom ; https://www.irs.gov/filing/federal-income-tax-rates-and-brackets
+# cuts: cuts/wallet020.txt
 [Hook | worker holding a raise letter, friend shaking his head]
 Marcus gets offered a five thousand dollar raise. || +$5,000 Raise || big
 His friend says, don't take it. It pushes you into the next bracket. You'll take home less. || "You'll Take Home Less!" || warn
@@ -9,7 +10,8 @@ So he hesitates. Over a mistake that millions of people believe. || Millions Bel
 How much of that raise does he actually keep? || How Much does He Keep? || quiz:?
 (gap)
 By the end of this, you'll do it in your head. || You'll Do it in Your Head || big
-This is Jeeva, welcome to Wallet and Wall Street. Education only, not tax advice. || Wallet & Wall Street || big
+Come on, let's find out. || Let's Find Out || 
+This is Jeeva, welcome to Wallet and Wall Street. || Welcome to Wallet & Wall Street || logo
 [Buckets | row of buckets filling one after another with water]
 Forget ladders. Think buckets. || Think Buckets || big
 Your income is water. It fills the first bucket. Only when that's full does it spill into the second. || Fill One, Then the Next || flow
@@ -85,6 +87,8 @@ The whole video in one line. || In One Line || big
 A higher bracket only touches the new money. || A Higher Bracket Only Touches the New Money || big
 [Close | full buckets, sunlight on water]
 Send this to the friend who turned down overtime. || Send it to That Friend || big
+We'll look at the next topic in the next video. || Next Topic: Next Video ||
 And tell me. Did you believe the myth? Yes or no. || Did You Believe it? || big
-Next time, a hospital bill for forty two hundred dollars. One phone call, and it's a different number. || Next: The Hospital Bill Call ||
-Subscribe, and I'll see you there. || Subscribe || big
+[End | finger presses like, share, comment, subscribe one by one]
+Like this video, and share it with a friend. || Like & Share || end
+Tell me what you want next in the comments, and subscribe. Thank you! || Comment & Subscribe || end

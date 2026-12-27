@@ -2,13 +2,15 @@
 # desc: 529 plans explained with 2026 and 2027 rules: tax free growth in numbers, what counts, the $35,000 Roth IRA rollover, grandparents and FAFSA, state tax breaks and common mistakes. Educational only.
 # short: 1-6,12-26
 # src: https://www.irs.gov/newsroom/529-plans-questions-and-answers ; https://www.fidelity.com/learning-center/wealth-management-insights/529-superfunding
+# cuts: cuts/wallet022.txt
 [Hook | baby shoes beside a graduation cap]
 A baby is born. Grandma skips the giant teddy bear. || Grandma Skips the Teddy Bear || big
 She opens an account with one hundred dollars instead. || She Opens an Account: $100 || big
 Eighteen years later, it pays for college. And if there's no college? Part of it can become a retirement account. || No College? It can Become Retirement || big
 It's called a five twenty nine plan. || The 529 Plan || big
 And one mistake with it costs parents thousands. We'll get there. || One Costly Mistake || warn
-This is Jeeva, welcome to Wallet and Wall Street. Education only, not tax advice. || Wallet & Wall Street || big
+Come on, let's find out. || Let's Find Out || 
+This is Jeeva, welcome to Wallet and Wall Street. || Welcome to Wallet & Wall Street || logo
 [What | glass jar with a graduation cap lid]
 Think of a jar with a school sticker on it. || A Jar with a School Sticker || compare
 You put in money you've already paid tax on. || After Tax Money In || list:1
@@ -92,6 +94,8 @@ Next birthday, send it to the family. Twenty dollars instead of one more plastic
 Ten relatives, twice a year. Four hundred dollars. || 10 × 2 × $20 = $400 a Year || calc:10*2*20=400
 [Close | graduation cap on the jar, evening light]
 Start small. Start the clock. Your retirement first. || Start Small, Start the Clock || list
+We'll look at the next topic in the next video. || Next Topic: Next Video ||
 Would you rather get a toy, or a five twenty nine, as a baby? Be honest. || Toy or 529? || big
-Next time, a salesman says, guaranteed income for life. Read page nineteen first. || Next: Annuities ||
-Subscribe, and I'll see you there. || Subscribe || big
+[End | finger presses like, share, comment, subscribe one by one]
+Like this video, and share it with a friend. || Like & Share || end
+Tell me what you want next in the comments, and subscribe. Thank you! || Comment & Subscribe || end

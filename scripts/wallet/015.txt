@@ -2,13 +2,15 @@
 # desc: The math that shows when they're equal, when Roth wins, when traditional wins, and 2027 limits. Educational only, not tax advice.
 # short: 1-6,9-21
 # src: https://irs.gov/newsroom/401k-limit-increases-to-25500-for-2027-ira-limit-remains-7500 ; https://www.kiplinger.com/retirement/roth-ira-limits
+# cuts: cuts/wallet015.txt
 [Hook | farmer holding a seed in one hand, a full basket in other]
 A farmer gets a choice from the tax man. Pay tax on the seed today. Or pay tax on the harvest later. || Tax the Seed, or the Harvest? || big
 Most people shout, the seed! It's smaller! || "The Seed! It's Smaller!" || big
 But if the tax rate is the same, both farmers end up with exactly the same money. || Same Rate = Same Money || big
 Exactly. To the dollar. I'll prove it. || I'll Prove it || 
 Then I'll show you the one question that actually decides. || One Question Decides || big
-This is Jeeva, welcome to Wallet and Wall Street. Education only, not tax advice. || Wallet & Wall Street || big
+Come on, let's find out. || Let's Find Out || 
+This is Jeeva, welcome to Wallet and Wall Street. || Welcome to Wallet & Wall Street || logo
 [Names | two jars labelled seed and harvest]
 The seed farmer is Roth. You pay tax now, and qualified withdrawals later are tax free. || Roth: Tax the Seed || compare
 The harvest farmer is traditional. You skip tax now, and pay it when you take the money out. || Traditional: Tax the Harvest || compare
@@ -87,6 +89,8 @@ Not sure? Split it. || Not Sure → Split || list:3
 The biggest mistake isn't picking the wrong one. It's waiting three years to pick. || Biggest Mistake: Waiting || big
 [Close | two plants of equal height in one garden]
 Seed or harvest. Same rate, same result. || Same Rate, Same Result || big
+We'll look at the next topic in the next video. || Next Topic: Next Video ||
 So, are you a seed farmer or a harvest farmer? One word below. || Seed or Harvest? || big
-Next time, the H S A. The only account with three tax breaks, and why some people never spend it. || Next: The HSA || 
-Subscribe, and I'll see you there. || Subscribe || big
+[End | finger presses like, share, comment, subscribe one by one]
+Like this video, and share it with a friend. || Like & Share || end
+Tell me what you want next in the comments, and subscribe. Thank you! || Comment & Subscribe || end

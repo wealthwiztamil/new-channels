@@ -2,12 +2,14 @@
 # desc: Premium, deductible, copay, coinsurance and out-of-pocket maximum, with one hospital bill worked out step by step, and 2027 limits. Educational only.
 # short: 1-6,18-29
 # src: https://www.healthcare.gov/glossary/out-of-pocket-maximum-limit/ ; https://www.insurance.wa.gov/insurance-resources/health-insurance/health-insurance-coverage/out-pocket-costs
+# cuts: cuts/wallet012.txt
 [Hook | hospital wristband beside a stack of bills]
 A broken leg. The hospital bill says, forty thousand dollars. || Hospital Bill: $40,000 || big
 One person pays six thousand. Another, with the same leg, pays two thousand. || Pays $6,000 vs $2,000 || compare
 The difference is five words on a card they never read. || 5 Words on a Card || big
 Learn them once, and no health plan can confuse you again. || Learn Them Once || 
-This is Jeeva, welcome to Wallet and Wall Street. || Wallet & Wall Street || big
+Come on, let's find out. || Let's Find Out || 
+This is Jeeva, welcome to Wallet and Wall Street. || Welcome to Wallet & Wall Street || logo
 Education only, not medical or insurance advice. Plans differ, so check yours. || Education Only || 
 [Words | five key tags on hooks]
 Let's use one picture. A theme park. || Picture a Theme Park || big
@@ -79,6 +81,8 @@ And if you can't pay, ask the hospital about financial assistance before it goes
 [Close | card with five words circled, calm morning]
 Ticket, first, fixed, split, ceiling. Five words. || Ticket, First, Fixed, Split, Ceiling || big
 Take out your card, and find your ceiling tonight. || Find Your Ceiling Tonight || tick
+We'll look at the next topic in the next video. || Next Topic: Next Video ||
 Which word confused you most, before today? || Which Word Confused You? || big
-Next time, umbrella insurance. A million dollars of protection, for about the price of a streaming plan. || Next: Umbrella Insurance || 
-Subscribe, and I'll see you there. || Subscribe || big
+[End | finger presses like, share, comment, subscribe one by one]
+Like this video, and share it with a friend. || Like & Share || end
+Tell me what you want next in the comments, and subscribe. Thank you! || Comment & Subscribe || end

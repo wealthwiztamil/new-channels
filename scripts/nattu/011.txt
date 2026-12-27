@@ -2,13 +2,15 @@
 # desc: Petrol pump meter எப்படி அளக்குது, 5 litre test, filter paper test, density, எப்படி ஏமாறாம இருக்கிறது. Nattu Boltu.
 # short: 1-6,20-34
 # src: https://iocl.com/download/Citizen_Charter_RO.pdf ; https://weightnmeasures.delhi.gov.in/faqs?page=2
+# cuts: cuts/nattu011.txt
 [Hook | petrol pump display with numbers rolling]
 100 rupees-க்கு petrol போட்டீங்க. உண்மையிலயே 100 rupees-க்கு தான் விழுந்துச்சா? || Did You Really Get ₹100 of Petrol? || big
 நீங்க பாக்கிறது ஒரு number மட்டும் தான். Tank உள்ள என்ன போச்சுனு தெரியாது. || You See Only a Number || 
 அந்த number எங்க இருந்து வருது? யாராவது அதை மாத்த முடியுமா? || Where does the Number Come From? || big
 இன்னைக்கு அந்த machine-ஐ திறந்து பாக்கலாம். || Let's Open the Machine || 
 கடைசியில, சந்தேகம் வந்தா அங்கயே check பண்ண 5 rights-ம் சொல்றேன். || Your 5 Rights || tick
-Welcome to Nattu Boltu! || Nattu Boltu || big
+வாங்க, எப்படினு பாக்கலாம். || வாங்க, பாக்கலாம் || 
+Welcome to Nattu Boltu! || Welcome to Nattu Boltu || logo
 [Underground | cutaway of a petrol station with tanks below]
 Bunk-ல petrol எங்க இருக்கு? உங்க காலுக்கு அடியில! || The Petrol is Under Your Feet! || big
 தரைக்கு அடியில பெரிய tanks. ஒவ்வொண்ணும் சுமார் 20,000 litres. || Tanks: about 20,000 Litres Each || 
@@ -118,6 +120,8 @@ Tank-ஐ விளிம்பு வரைக்கும் நிரப்ப
 Summary. Meter, tumbler எண்ணுற மாதிரி எண்ணுது. || The Meter Counts Tumblers || 
 Zero, 5 litre, filter paper, density, bill. 5 rights. || Zero, 5 L, Paper, Density, Bill || list
 இதை bike வச்சிருக்கிற ஒரு friend-க்கு அனுப்புங்க. || Share with a Bike Rider || big
-உங்க bike mileage எவ்வளவு? Comment பண்ணுங்க. || Your Mileage? || big
 இதோட அடுத்த topic-ஐ, அடுத்த video-ல பாக்கலாம். || Next Topic: Next Video ||
-Subscribe and Follow பண்ண மறக்காதீங்க. Thank you! || Subscribe & Follow || big
+உங்க bike mileage எவ்வளவு? Comment பண்ணுங்க. || Your Mileage? || big
+[End | finger presses like, share, comment, subscribe one by one]
+Like பண்ணுங்க, share பண்ணுங்க. இதை save பண்ணி வச்சுக்கோங்க, future-ல use ஆகும். || Like, Share, Save || end
+Next என்ன video வேணும்னு comment பண்ணுங்க. Subscribe பண்ணிக்கோங்க. Thank you! || Comment & Subscribe || end

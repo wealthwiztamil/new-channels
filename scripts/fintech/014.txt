@@ -2,6 +2,7 @@
 # desc: NISM Series V-A: legal and regulatory framework. SEBI, AMFI, investor rights, delay interest calculation, SCORES 2.0 and Smart ODR complaint steps, practice questions.
 # short: 1-6,33-48
 # src: https://scores.sebi.gov.in/faqs ; https://investor.sebi.gov.in/pdf/investor-charter/mf_amc_amfi.pdf ; https://www.nism.ac.in/curriculum-mutual-fund-distributors/
+# cuts: cuts/fintech014.txt
 [Hook | wall clock and an empty bank passbook line]
 Fund-ஐ வித்தீங்க. 1 lakh rupees. ஒரு வாரம் ஆச்சு. பணம் வரல! || Sold ₹1 Lakh. A Week, No Money! || big
 நீங்க என்ன பண்ணுவீங்க? Agent-க்கு phone பண்ணி கெஞ்சுவீங்க. || Beg the Agent? || 
@@ -9,7 +10,8 @@ Fund-ஐ வித்தீங்க. 1 lakh rupees. ஒரு வாரம் �
 இது SEBI rule. நிறைய பேருக்கு தெரியாது. || A SEBI Rule Most People Miss || 
 இன்னைக்கு உங்க 8 rights-ஐயும், complaint கொடுக்கிற 4 steps-ஐயும் பாக்கலாம். || 8 Rights + 4 Complaint Steps || big
 இது exam-க்கும் வரும், உங்க பாக்கெட்டுக்கும் உதவும். || For the Exam and Your Pocket || 
-This is Jeeva, welcome to Money Mastery Tamil! || Money Mastery Tamil || big
+வாங்க, எப்படினு பாக்கலாம். || வாங்க, பாக்கலாம் || 
+This is Jeeva, welcome to Money Mastery Tamil! || Welcome to Money Mastery Tamil || logo
 இது ஒரு educational video மட்டும் தான். எந்த fund-ஐயும் recommend பண்ணல. || Educational Video Only || 
 NISM Series 5A, Mutual Fund exam. || NISM V-A || big
 இன்னைக்கு நாம 4 things பாக்கப் போறோம். || Today: 4 Things || big
@@ -218,4 +220,6 @@ Summary. 3 days, 7 days, 5 days. Redemption, IDCW, statement. || 3, 7, 5 || list
 Complaint, 21, 15, 15. || 21, 15, 15 || list:3
 இதோட அடுத்த topic-ஐ, அடுத்த video-ல பாக்கலாம். || Next Topic: Next Video ||
 இந்த 8 rights-ல, உங்களுக்கு புதுசா தெரிஞ்சது எது? Number-ஐ comment பண்ணுங்க. || Which Right was New? || big
-இது ஒரு educational video மட்டும் தான். Subscribe and Follow பண்ண மறக்காதீங்க. Thank you! || Subscribe & Follow || big
+[End | finger presses like, share, comment, subscribe one by one]
+பிடிச்சிருந்தா ஒரு like பண்ணிடுங்க, friends-க்கும் share பண்ணுங்க. || Like & Share பண்ணுங்க || end
+Next என்ன video வேணும்னு comment பண்ணுங்க. Subscribe பண்ணிக்கோங்க. Thank you! || Comment & Subscribe || end

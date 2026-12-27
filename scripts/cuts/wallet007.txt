@@ -1,0 +1,21 @@
+# title: Renters Insurance: Your Landlord's Policy Covers Everything Except You #Shorts
+# full: wallet/007
+[Hook | apartment building at night with firefighters outside]
+There's a kitchen fire in your building. Nobody is hurt. The landlord has insurance. || Kitchen Fire. Landlord is Insured || big
+The walls get rebuilt. The roof gets rebuilt. || Walls: Covered. Roof: Covered || tick
+Your laptop, your bed, your clothes? That bill is yours. || Your Things: Not Covered || warn
+The landlord's policy covers the building. Not the life inside it. || Building, Not Your Life Inside || big
+[Three parts | three keys on a ring]
+Number three, loss of use. If your place can't be lived in, it helps with a hotel and extra food costs. || Loss of Use: Hotel, Extra Food || list:3
+Three weeks at one hundred twenty a night is twenty five hundred twenty dollars. || 21 × $120 = $2,520 || calc:21*120=2520
+[Price | receipt and pizza box]
+Now the price. As an example, say fifteen dollars a month. || Example: $15 a Month || big
+That's one hundred eighty a year. || $15 × 12 = $180 || calc:15*12=180
+Our nine thousand dollars of stuff, divided by one eighty, is fifty. || $9,000 ÷ $180 = 50 Years || calc:9000/180=50
+You could pay for fifty years before it cost you what one bad night can. || 50 Years of Premiums = 1 Bad Night || big
+[The word | old television next to a new one]
+But there's one phrase on the policy that decides whether you'll be happy. || One Phrase Decides || big
+Actual cash value, or replacement cost. || Actual Cash Value vs Replacement Cost || compare
+[End | the full video itself: thumbnail, title, channel logo, a finger opens it; then like, share, save]
+The rest is in the full video, on our YouTube channel, Wallet and Wall Street. || Full Video: Wallet & Wall Street || fullvid
+Like it, share it, and save it for later. || Like, Share, Save || end

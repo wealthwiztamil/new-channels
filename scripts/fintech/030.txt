@@ -2,13 +2,15 @@
 # desc: NISM Series V-A revision: a Unit 8 tax test plus a grand quiz across Units 1 to 8, all key numbers for 2026 in one place, a study plan for the remaining units and how to book the exam.
 # short: 1-6,9-24
 # src: https://www.nism.ac.in/curriculum-mutual-fund-distributors/ ; https://files.hdfcfund.com/s3fs-public/2026-06/Tax%20Reckoner%20TY%202026-27_0.pdf
+# cuts: cuts/fintech030.txt
 [Hook | long road with eight milestones, runner near the eighth]
 8 units-ஐயும் ஒண்ணா பாத்தாச்சு! || 8 Units in One Go! || big
 முதல் நாள், mutual fund-னா என்ன-னு கேட்டோம். இன்னைக்கு, tax கணக்கே போடுறோம்! || From "What is a Fund?" to Tax Sums! || big
 இன்னைக்கு grand test. 30 questions. || Grand Test: 30 Questions || big
 முதல் 10, Unit 8 tax. அடுத்த 20, எல்லா units-ல இருந்தும். || 10 on Tax + 20 on Everything || calc:10+20=30
 24-க்கு மேல வந்தா, நீங்க exam-க்கு நல்ல பாதையில இருக்கீங்க. || 24+ = You're on Track || tick
-This is Jeeva, welcome to Money Mastery Tamil! || Money Mastery Tamil || big
+வாங்க, எப்படினு பாக்கலாம். || வாங்க, பாக்கலாம் || 
+This is Jeeva, welcome to Money Mastery Tamil! || Welcome to Money Mastery Tamil || logo
 இது ஒரு educational video மட்டும் தான். எந்த fund-ஐயும் recommend பண்ணல. || Educational Video Only ||
 Paper, pen, calculator. ஆரம்பிக்கலாமா? || Ready? || big
 (gap)
@@ -252,5 +254,8 @@ Center, தேதி, நேரம் நீங்களே தேர்ந்�
 ஒரு மாசம் கூட வந்ததுக்கு, ரொம்ப நன்றி! || Thank You for a Full Month! || big
 நீங்க exam எழுதலனாலும், உங்க பணத்தை இனிமே யாரும் ஏமாத்த முடியாது. அது தான் உண்மையான pass! || Nobody can Fool You Now: the Real Pass! || big
 இது educational video மட்டும் தான். முதலீடு பண்றதுக்கு முன்னாடி, SEBI registered adviser கிட்ட கேளுங்க. || Educational Only. Consult a SEBI Registered Adviser ||
-30-க்கு எத்தனை? அதோட, எந்த video உங்களுக்கு ரொம்ப பிடிச்சது? Comment பண்ணுங்க. || Your Score, and Your Favourite Video? || big
 இதோட அடுத்த topic-ஐ, அடுத்த video-ல பாக்கலாம். || Next Topic: Next Video ||
+30-க்கு எத்தனை? அதோட, எந்த video உங்களுக்கு ரொம்ப பிடிச்சது? Comment பண்ணுங்க. || Your Score, and Your Favourite Video? || big
+[End | finger presses like, share, comment, subscribe one by one]
+பிடிச்சிருந்தா ஒரு like பண்ணிடுங்க, friends-க்கும் share பண்ணுங்க. || Like & Share பண்ணுங்க || end
+Next என்ன video வேணும்னு comment பண்ணுங்க. Subscribe பண்ணிக்கோங்க. Thank you! || Comment & Subscribe || end

@@ -2,6 +2,7 @@
 # desc: Credit freeze vs fraud alert vs paid lock, how to freeze at Equifax, Experian and TransUnion for free, freezing a child's credit, and what to do in the first day after identity theft. Educational only.
 # short: 1-7,14-28
 # src: https://consumer.ftc.gov/blog/2018/09/free-credit-freezes-are-here ; https://www.consumerfinance.gov/askcfpb/1341/ ; https://www.identitytheft.gov
+# cuts: cuts/wallet019.txt
 [Hook | mailbox with an unfamiliar card statement at dusk]
 A bill arrives. Eleven thousand dollars. A credit card you never opened. || $11,000. Not Your Card || big
 The address on the application is three states away. || 3 States Away || big
@@ -9,7 +10,8 @@ The bank says it's yours. Your name. Your birthday. Your Social Security number.
 You'll probably get it fixed. It may take months of calls and letters. || Months of Calls || big
 Or, you could have stopped it last Tuesday. For free. In about ten minutes. || Free. About 10 Minutes || tick
 It's called a credit freeze. And most people have never set one. || The Credit Freeze || big
-This is Jeeva, welcome to Wallet and Wall Street. Education only. || Wallet & Wall Street || big
+Come on, let's find out. || Let's Find Out || 
+This is Jeeva, welcome to Wallet and Wall Street. || Welcome to Wallet & Wall Street || logo
 [How | thief at a bank desk, file cabinet locked behind]
 Here's how the thief does it. || How it Works || big
 He applies for a card in your name. || He Applies as You || flow
@@ -98,6 +100,8 @@ Write down every name, date, and time. Your notebook is your best lawyer. || Wri
 [Close | three locked cabinets, warm lamp]
 Three sites. Ten minutes. Zero dollars. || 3 Sites. 10 Minutes. $0 || big
 Pause this video, and do the first one now. I'll wait. || Pause. Do One Now || big
+We'll look at the next topic in the next video. || Next Topic: Next Video ||
 Then tell me below. Frozen, or not yet? || Frozen or Not Yet? || big
-Next time, you got a raise. Your friend says you'll take home less, because of the tax bracket. He's wrong. Here's the math. || Next: The Tax Bracket Myth ||
-Subscribe, and I'll see you there. || Subscribe || big
+[End | finger presses like, share, comment, subscribe one by one]
+Like this video, and share it with a friend. || Like & Share || end
+Tell me what you want next in the comments, and subscribe. Thank you! || Comment & Subscribe || end

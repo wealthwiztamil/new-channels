@@ -1,6 +1,7 @@
 # title: மஞ்சள் சிவப்பாகும்! உங்க அடுப்படியில ஒரு Science Lab
 # desc: மஞ்சள் எப்படி வளருது, ஏன் வேக வைக்கிறாங்க, சிவப்பாகுற magic, கலப்படம், விலை, விவசாயி கணக்கு, கறை போக்க, உண்மை எது கட்டுக்கதை எது, வீட்டுல வளர்க்க, care. Nattu Boltu.
 # short: 1-6,8-24
+# cuts: cuts/nattu029.txt
 [Hook | turmeric powder turning red when soap water drops on it]
 மஞ்சள் தூள்ல, ஒரு துளி soap தண்ணி விடுங்க. என்ன ஆகுது? || A Drop of Soap Water on Turmeric... || quiz:Red!
 (gap)
@@ -8,7 +9,8 @@
 மறுபடியும் எலுமிச்சை விடுங்க. மஞ்சள் திரும்ப வந்துடும்! || Add Lemon: Yellow Again! || big
 உங்க அடுப்படியில, ஒரு science lab ஒளிஞ்சிருக்கு! || A Science Lab in Your Kitchen! || big
 இதே trick-ஐ வச்சு தான், கறையையும் புரிஞ்சுக்கலாம். || This Explains the Stains Too || flow
-Welcome to Nattu Boltu! || Nattu Boltu || big
+வாங்க, எப்படினு பாக்கலாம். || வாங்க, பாக்கலாம் || 
+Welcome to Nattu Boltu! || Welcome to Nattu Boltu || logo
 [Root | turmeric plant with a cutaway of soil showing fingers]
 மஞ்சள் காயா, பூவா, வேரா? || Fruit, Flower or Root? || quiz:Stem!
 (gap)
@@ -133,6 +135,8 @@ Step 5. 2 months-க்கு ஒரு முறை, மேல கொஞ்ச�
 Summary. வேர் இல்ல, தண்டு. || Not a Root: a Stem || big
 Soap-ல சிவப்பு, எலுமிச்சையில மஞ்சள். || Soap: Red. Lemon: Yellow || compare
 சூரியன் தான் கறையோட எதிரி. || Sun Fades the Stain || tick
-அந்த சிவப்பு magic-ஐ செஞ்சு பாத்து, photo எடுத்து comment பண்ணுங்க! || Try the Red Magic! || big
 இதோட அடுத்த topic-ஐ, அடுத்த video-ல பாக்கலாம். || Next Topic: Next Video ||
-Subscribe and Follow பண்ண மறக்காதீங்க. Thank you! || Subscribe & Follow || big
+அந்த சிவப்பு magic-ஐ செஞ்சு பாத்து, photo எடுத்து comment பண்ணுங்க! || Try the Red Magic! || big
+[End | finger presses like, share, comment, subscribe one by one]
+Like பண்ணுங்க, share பண்ணுங்க. இதை save பண்ணி வச்சுக்கோங்க, future-ல use ஆகும். || Like, Share, Save || end
+Next என்ன video வேணும்னு comment பண்ணுங்க. Subscribe பண்ணிக்கோங்க. Thank you! || Comment & Subscribe || end

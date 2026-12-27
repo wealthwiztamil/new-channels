@@ -1,6 +1,7 @@
 # title: Concrete காய்ஞ்சு கெட்டியாகுதா? தப்பு! தண்ணி குடிச்சு கெட்டியாகுது!
 # desc: Concrete, cement எப்படி வேலை செய்யுது, 1:2:4 mix, ஏன் கம்பி, curing ஏன் முக்கியம், calculation, ஏன் வெடிப்பு வருது, வீடு கட்டும்போது கவனிக்க வேண்டியது, safety. Nattu Boltu.
 # short: 1-6,8-24
+# cuts: cuts/nattu026.txt
 [Hook | grey wet concrete being poured, then a tall building]
 வீடு கட்டும்போது பாத்திருப்பீங்க. கஞ்சி மாதிரி ஊத்துறாங்க. அடுத்த நாள் கல்! || Poured like Porridge, Next Day: Stone! || big
 அது காய்ஞ்சு தான் கெட்டியாகுது-னு நினைக்கிறீங்களா? || Does it Harden by Drying? || quiz:No
@@ -8,7 +9,8 @@
 தப்பு! அது தண்ணியை குடிச்சு கெட்டியாகுது. தண்ணிக்குள்ளயே கூட கெட்டியாகும்! || It Hardens by DRINKING Water, Even Under Water! || big
 அதனால தான், கட்டின வீட்டுக்கு தினமும் தண்ணி ஊத்துறாங்க. || That's Why New Walls are Watered || big
 அந்த தண்ணியை நிறுத்தினா, உங்க வீட்டோட பலம் பாதி போயிடும்! || Stop Too Soon, Lose Much of the Strength! || warn
-Welcome to Nattu Boltu! || Nattu Boltu || big
+வாங்க, எப்படினு பாக்கலாம். || வாங்க, பாக்கலாம் || 
+Welcome to Nattu Boltu! || Welcome to Nattu Boltu || logo
 [Recipe | four piles: cement, sand, stones, water bucket]
 Concrete-ஐ ஒரு கேக் மாதிரி யோசிங்க. 4 ingredients. || Think of a Cake: 4 Ingredients || big
 (gap)
@@ -126,6 +128,8 @@ Roof support கம்புகளை அவசரப்பட்டு எட�
 Summary. காய்ஞ்சு இல்ல, குடிச்சு கெட்டியாகும்! || Drinks to Harden! || big
 தண்ணி அளவா கலக்கு, தாராளமா ஊத்து! || Mix with Little, Cure with Plenty! || big
 28 days பொறுமை. || 28 Days of Patience || list
-உங்க வீட்டுக்கு எத்தனை நாள் தண்ணி ஊத்தினீங்க? Comment பண்ணுங்க! || How Many Days Did You Cure? || big
 இதோட அடுத்த topic-ஐ, அடுத்த video-ல பாக்கலாம். || Next Topic: Next Video ||
-Subscribe and Follow பண்ண மறக்காதீங்க. Thank you! || Subscribe & Follow || big
+உங்க வீட்டுக்கு எத்தனை நாள் தண்ணி ஊத்தினீங்க? Comment பண்ணுங்க! || How Many Days Did You Cure? || big
+[End | finger presses like, share, comment, subscribe one by one]
+Like பண்ணுங்க, share பண்ணுங்க. இதை save பண்ணி வச்சுக்கோங்க, future-ல use ஆகும். || Like, Share, Save || end
+Next என்ன video வேணும்னு comment பண்ணுங்க. Subscribe பண்ணிக்கோங்க. Thank you! || Comment & Subscribe || end

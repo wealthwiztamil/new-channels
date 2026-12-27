@@ -1,0 +1,21 @@
+# title: Current போனாலும் Fan எப்படி ஓடுது? Inverter-க்குள்ள ஒரு நடனம் #Shorts
+# full: nattu/019
+[Hook | street goes dark, one house stays lit]
+இரவு 10 PM. Current போச்சு! ஊரே இருட்டு. || 10 PM. Power Cut! || big
+ஆனா உங்க வீட்டு fan மட்டும் சுத்திட்டே இருக்கு. || But Your Fan Keeps Spinning || big
+ஒரு பெட்டி, ஒரு battery. ஒரு second-க்குள்ள வேலையை எடுத்துக்குது. || One Box, One Battery || big
+ஆனா ஒரு பிரச்சினை. Battery கொடுக்கிற current-ல உங்க fan ஓடவே ஓடாது! || Battery Current can't Run Your Fan! || warn
+[DC AC | one way river beside waves on a beach]
+வீட்டுக்கு வர்றது AC. ஊஞ்சல் மாதிரி, முன்னாடி, பின்னாடி போயிட்டு வரும். || AC: a Swing, Back and Forth || compare
+எவ்வளவு வேகமா? ஒரு second-ல 50 times போயிட்டு வரும். || 50 Times a Second || big
+அதாவது திசை மட்டும், ஒரு second-ல 100 times மாறும்! || Direction Changes 100 Times a Second! || calc:50*2=100
+Fan motor-க்கு இந்த ஊஞ்சல் தான் வேணும். ஆறு கொடுத்தா சுத்தாது, சூடாகி கெட்டுடும். || Fan Needs the Swing, not the River || warn
+[Dance | four switches opening and closing in pairs]
+அப்போ ஆறை, ஊஞ்சலா எப்படி மாத்துறது? || How to Turn a River into a Swing? || big
+உள்ள 4 electronic switches இருக்கு. ரெண்டு, ரெண்டா ஜோடி. || 4 Electronic Switches, in Pairs || list
+முதல் ஜோடி திறந்தா, current இடது பக்கம் இருந்து வலது பக்கம். || Pair 1: Left to Right || flow
+அடுத்த ஜோடி திறந்தா, வலது பக்கம் இருந்து இடது பக்கம். || Pair 2: Right to Left || flow
+இப்படி மாறி மாறி. கும்மி அடிக்கிற மாதிரி, ஆனா ஒரு second-ல 100 times! || Like a Kummi Dance, 100 Times a Second! || big
+[End | the full video itself: thumbnail, title, channel logo, a finger opens it; then like, share, save]
+இதோட மீதி, full video-ல இருக்கு. நம்ம YouTube channel, Nattu Boltu-ல போய் பாருங்க! || முழு வீடியோ: Nattu Boltu || fullvid
+Like பண்ணுங்க, share பண்ணுங்க, save பண்ணி வச்சுக்கோங்க. || Like, Share, Save || end

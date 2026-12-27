@@ -1,13 +1,14 @@
 # title: ஒரு அரிசி மணி எப்படி ஆயிரம் அரிசி ஆகுது? நெல்லோட 120 நாள் பயணம்
 # desc: நெல் எப்படி வளருது, ஏன் தண்ணியில நிக்குது, அரிசி மில்ல என்ன நடக்குது, வெள்ளை அரிசி vs brown rice, சாதம் ஏன் ஒட்டுது. Nattu Boltu.
 # short: 1-6,18-30
+# cuts: cuts/nattu012.txt
 [Hook | single rice grain on a fingertip, a full field behind]
 உங்க தட்டுல இருக்குற ஒவ்வொரு அரிசியும், 4 months வெயில்ல நின்னு வந்திருக்கு. || Every Grain Stood 4 Months in the Sun || big
 ஒரு வேளை சாப்பாட்டுல எத்தனை அரிசி இருக்கும்? சுமார் 5,000! || One Meal: about 5,000 Grains! || big
 ஒரே ஒரு விதை நெல், ஆயிரத்துக்கும் மேல நெல் தரும். எப்படி? || One Seed → More than 1,000 Grains. How? || big
 அதோட, மத்த செடி தண்ணியில நின்னா அழுகிடும். நெல் மட்டும் ஏன் அழுகல? || Why doesn't Rice Rot in Water? || big
 இன்னைக்கு வயலுக்குள்ள இறங்கி பாக்கலாம். || Let's Step into the Field || 
-Welcome to Nattu Boltu! || Nattu Boltu || big
+Welcome to Nattu Boltu! || Welcome to Nattu Boltu || logo
 [Seed | cutaway of a paddy grain with layers]
 முதல்ல ஒரு நெல்லை வெட்டி பாக்கலாம். வெங்காயம் மாதிரி அடுக்குகள். || Inside a Paddy Grain || big
 (gap)
@@ -110,6 +111,8 @@ Brown rice வேக நேரம் அதிகம். 30 minutes ஊற வ�
 Summary. ஒரு விதை, 12 தூர், 1,200 நெல். || 1 Seed → 12 Tillers → 1,200 Grains || flow
 நெல்லுக்கு snorkel இருக்கு. களைக்கு இல்ல. || Rice has a Snorkel, Weeds don't || compare
 அடுத்த முறை சாப்பிடும்போது, அந்த 120 days-க்கு ஒரு நொடி நன்றி சொல்லுங்க. || Thank Those 120 Days || big
-உங்க வீட்டுல என்ன அரிசி? Ponni-யா, வேற ரகமா? Comment பண்ணுங்க. || Which Rice at Home? || big
 இதோட அடுத்த topic-ஐ, அடுத்த video-ல பாக்கலாம். || Next Topic: Next Video ||
-Subscribe and Follow பண்ண மறக்காதீங்க. Thank you! || Subscribe & Follow || big
+உங்க வீட்டுல என்ன அரிசி? Ponni-யா, வேற ரகமா? Comment பண்ணுங்க. || Which Rice at Home? || big
+[End | finger presses like, share, comment, subscribe one by one]
+Like பண்ணுங்க, share பண்ணுங்க. இதை save பண்ணி வச்சுக்கோங்க, future-ல use ஆகும். || Like, Share, Save || end
+Next என்ன video வேணும்னு comment பண்ணுங்க. Subscribe பண்ணிக்கோங்க. Thank you! || Comment & Subscribe || end

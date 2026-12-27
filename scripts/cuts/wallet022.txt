@@ -1,0 +1,22 @@
+# title: The College Account That Can Become a Retirement Account #Shorts
+# full: wallet/022
+[Hook | baby shoes beside a graduation cap]
+A baby is born. Grandma skips the giant teddy bear. || Grandma Skips the Teddy Bear || big
+She opens an account with one hundred dollars instead. || She Opens an Account: $100 || big
+Eighteen years later, it pays for college. And if there's no college? Part of it can become a retirement account. || No College? It can Become Retirement || big
+It's called a five twenty nine plan. || The 529 Plan || big
+[Numbers | calculator beside a growing plant]
+Let's put numbers on it. Two hundred dollars a month, from birth. || $200 a Month from Birth || big
+Six percent a year, for eighteen years. || 6%, 18 Years || big
+You put in forty three thousand two hundred. || You Put In: $43,200 || calc:200*12*18=43200
+It grows to about seventy seven thousand five hundred. || Grows to: $77,471 || calc:200*(1.005**216-1)/0.005=77471
+Growth, about thirty four thousand. || Growth: $34,271 || calc:77471-43200=34271
+In a normal account, at fifteen percent, the tax on that could be over five thousand dollars. Here, zero. || Tax Saved: about $5,141 || calc:34271*0.15=5141
+Now, what if you start when the child is ten? || Start at Age 10? || big
+Same two hundred a month gives about twenty four thousand six hundred. || 8 Years: $24,566 || calc:200*(1.005**96-1)/0.005=24566
+The first ten years did most of the work. || The Early Years Do the Work || big
+[Counts | books, laptop, dorm bed, tool belt]
+What counts as education? More than college. || What Counts? || big
+[End | the full video itself: thumbnail, title, channel logo, a finger opens it; then like, share, save]
+The rest is in the full video, on our YouTube channel, Wallet and Wall Street. || Full Video: Wallet & Wall Street || fullvid
+Like it, share it, and save it for later. || Like, Share, Save || end

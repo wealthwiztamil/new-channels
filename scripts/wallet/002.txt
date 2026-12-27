@@ -2,13 +2,15 @@
 # desc: How credit card interest is really calculated, what the minimum payment does, and avalanche vs snowball. Example rate 22% APR. Educational only.
 # short: 1-5,17-26
 # src: https://www.consumerfinance.gov/ask-cfpb/
+# cuts: cuts/wallet002.txt
 [Hook | credit card on a dark wooden table, long paper receipt]
 A two thousand dollar credit card balance. You stop using the card. You never miss a payment. || $2,000. Never Miss a Payment || big
 You pay exactly what the bank asks for, every month. || You Pay the Minimum || 
 How long until you're free? Two years? Four? || How Long? || quiz:?
 On a typical card, more than eleven years. || More than 11 Years || big
 And it isn't because you did something wrong. It's how the minimum is built. || It's Built That Way || 
-This is Jeeva, welcome to Wallet and Wall Street. || Wallet & Wall Street || big
+Come on, let's find out. || Let's Find Out || 
+This is Jeeva, welcome to Wallet and Wall Street. || Welcome to Wallet & Wall Street || logo
 This is education, not financial advice. The numbers are examples, so check your own card's terms. || Education Only. Example Numbers || 
 [Interest | calculator beside a card statement]
 Let's start with how interest really works. Say your APR is twenty two percent. || Example APR: 22% || big
@@ -80,6 +82,8 @@ If the debt already feels too heavy, a nonprofit credit counselor can help you b
 [Close | open window, morning light on a clean desk]
 Remember this. The minimum payment keeps the account in good standing. It isn't designed to set you free. || Minimum Isn't Freedom || big
 Balance, times APR, divided by twelve. Then beat it. || Balance × APR ÷ 12. Beat It || big
+We'll look at the next topic in the next video. || Next Topic: Next Video ||
 What's your stand-still number? You can keep it private. Just write done when you've found it. || Comment "Done" || 
-Next time, the five things inside your credit score, and the one people get wrong. || Next: Your Credit Score || 
-Subscribe, and I'll see you there. || Subscribe || big
+[End | finger presses like, share, comment, subscribe one by one]
+Like this video, and share it with a friend. || Like & Share || end
+Tell me what you want next in the comments, and subscribe. Thank you! || Comment & Subscribe || end

@@ -1,13 +1,15 @@
 # title: Fan காத்தை குளிர வைக்குதா? இல்லவே இல்ல! அப்போ ஏன் குளிருது?
 # desc: Ceiling fan motor எப்படி சுத்துது, wind chill, regulator, capacitor, BLDC fan current bill calculation, fan care. Nattu Boltu.
 # short: 1-6,24-35
+# cuts: cuts/nattu008.txt
 [Hook | ceiling fan spinning over a person on a mat]
 காலியா இருக்குற room-ல fan ஓடிட்டு இருந்தா, room குளிருமா? || Fan in an Empty Room: Does it Cool? || quiz:?
 குளிராது! உண்மையில room ஒரு துளி சூடாகும்! || No! It gets a Little Hotter! || big
 Fan காத்தை குளிர வைக்கவே இல்ல. || A Fan doesn't Cool the Air || big
 அப்போ நமக்கு மட்டும் ஏன் ஜில்லுனு இருக்கு? || Then Why do We Feel Cool? || big
 அதோட, current கம்பியை தொடாமலே, உள்ள இருக்குற motor எப்படி சுத்துது? || How does the Motor Spin without Touching? || big
-Welcome to Nattu Boltu! || Nattu Boltu || big
+வாங்க, எப்படினு பாக்கலாம். || வாங்க, பாக்கலாம் || 
+Welcome to Nattu Boltu! || Welcome to Nattu Boltu || logo
 [Cool | skin close up with tiny sweat drops and moving air]
 நம்ம உடம்பு 37 degree. அது எப்பவும் சூட்டை வெளிய விட்டுட்டே இருக்கும். || Body: 37°C, Always Giving Heat || 
 காத்து அசையாம நின்னா, தோலை சுத்தி ஒரு சூடான போர்வை மாதிரி நிக்கும். || Still Air = a Warm Blanket || compare
@@ -109,6 +111,8 @@ Switch-ஐ off பண்ணி, முழுசா நின்னதுக்�
 Summary. Fan room-ஐ குளிர வைக்காது. உங்களை குளிர வைக்கும். || Cools You, not the Room || big
 காந்தம் ஓடும், rotor துரத்தும். || Magnet Runs, Rotor Chases || flow
 மெதுவா ஓடினா, முதல்ல capacitor. || Slow Fan? Check the Capacitor || tick
-இப்போ உங்க மேல fan ஓடுதா? மேல பாருங்க, இறக்கை 3-ஆ, 4-ஆ? || Look Up! 3 or 4 Blades? || big
 இதோட அடுத்த topic-ஐ, அடுத்த video-ல பாக்கலாம். || Next Topic: Next Video ||
-Subscribe and Follow பண்ண மறக்காதீங்க. Thank you! || Subscribe & Follow || big
+இப்போ உங்க மேல fan ஓடுதா? மேல பாருங்க, இறக்கை 3-ஆ, 4-ஆ? || Look Up! 3 or 4 Blades? || big
+[End | finger presses like, share, comment, subscribe one by one]
+Like பண்ணுங்க, share பண்ணுங்க. இதை save பண்ணி வச்சுக்கோங்க, future-ல use ஆகும். || Like, Share, Save || end
+Next என்ன video வேணும்னு comment பண்ணுங்க. Subscribe பண்ணிக்கோங்க. Thank you! || Comment & Subscribe || end

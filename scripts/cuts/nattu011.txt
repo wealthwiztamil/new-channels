@@ -1,0 +1,19 @@
+# title: Petrol Bunk-ல ஏமாத்துறாங்களா? Meter உள்ள என்ன நடக்குது + உங்க 5 உரிமைகள் #Shorts
+# full: nattu/011
+[Hook | petrol pump display with numbers rolling]
+100 rupees-க்கு petrol போட்டீங்க. உண்மையிலயே 100 rupees-க்கு தான் விழுந்துச்சா? || Did You Really Get ₹100 of Petrol? || big
+நீங்க பாக்கிறது ஒரு number மட்டும் தான். Tank உள்ள என்ன போச்சுனு தெரியாது. || You See Only a Number || 
+அந்த number எங்க இருந்து வருது? யாராவது அதை மாத்த முடியுமா? || Where does the Number Come From? || big
+இன்னைக்கு அந்த machine-ஐ திறந்து பாக்கலாம். || Let's Open the Machine || 
+[Meter | cutaway of four small pistons turning a shaft]
+எத்தனை முறை நிறைஞ்சுதுனு ஒரு shaft சுத்தி எண்ணும். || A Shaft Counts Every Fill || flow
+அந்த சுத்தை, ஒரு சின்ன கருவி மின்சார துடிப்பா மாத்தும். Computer அதை எண்ணி, litre-ஆ காட்டும். || Turns → Pulses → Litres || flow
+Example, 1 litre-க்கு 100 துடிப்பு-னு வச்சுப்போம். 350 துடிப்பு வந்தா? || Example: 100 Pulses = 1 Litre || 
+350 divided by 100, 3.5 litres. || 350 ÷ 100 = 3.5 Litres || calc:350/100=3.5
+விலை 100 rupees-னா, 350 rupees. || 3.5 × ₹100 = ₹350 || calc:3.5*100=350
+[Seal | wire seal with a stamp on a meter]
+இதை யாராவது மாத்தினா? 100-க்கு பதிலா 95 துடிப்புலயே 1 litre-னு காட்ட வச்சா? || What if Someone Cheats? || big
+நீங்க 1 litre-க்கு பணம் கட்டி, 950 ml தான் வாங்குவீங்க. || You Pay 1 Litre, Get 950 ml || warn
+[End | the full video itself: thumbnail, title, channel logo, a finger opens it; then like, share, save]
+இதோட மீதி, full video-ல இருக்கு. நம்ம YouTube channel, Nattu Boltu-ல போய் பாருங்க! || முழு வீடியோ: Nattu Boltu || fullvid
+Like பண்ணுங்க, share பண்ணுங்க, save பண்ணி வச்சுக்கோங்க. || Like, Share, Save || end

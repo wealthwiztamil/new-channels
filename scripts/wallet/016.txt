@@ -2,13 +2,15 @@
 # desc: How a Health Savings Account works in 2027, contribution limits, the triple tax break in numbers, the receipt strategy, Medicare trap and when an HSA plan is a bad deal. Educational only.
 # short: 1-7,17-30
 # src: https://www.irs.gov/pub/irs-drop/rp-26-24.pdf ; https://www.irs.gov/publications/p969
+# cuts: cuts/wallet016.txt
 [Hook | shoebox full of old medical receipts, warm light]
 Someone paid four hundred dollars for a dental crown, and put the receipt in a shoebox. || $400 Crown, Receipt in a Box || big
 Fifteen years later, they took that four hundred dollars out of an account. Tax free. || 15 Years Later: $400, Tax Free || big
 Except by then, the four hundred had grown to about eleven hundred. And the extra seven hundred is still in there, growing. || It Grew to about $1,100 || calc:400*1.07**15=1104
 That's not a loophole. That's the rulebook. || Not a Loophole || big
 It's called an H S A. And it does something no other account does. || The HSA || big
-This is Jeeva, welcome to Wallet and Wall Street. Education only, not tax advice. || Wallet & Wall Street || big
+Come on, let's find out. || Let's Find Out || 
+This is Jeeva, welcome to Wallet and Wall Street. || Welcome to Wallet & Wall Street || logo
 [Three | three open gates on a country road]
 Think of your money driving down a road with three tax booths. || 3 Tax Booths on the Road || big
 (gap)
@@ -90,6 +92,8 @@ Two. Ask if your employer adds money. Many do. || Ask About Employer Money || li
 Three. Log in, and see if your balance is invested, or just sitting in cash. || Invested or Cash? || list:3
 [Close | shoebox closed on a shelf, sunlight]
 Three booths. No stopping. || 3 Booths, No Stopping || big
+We'll look at the next topic in the next video. || Next Topic: Next Video ||
 Do you spend yours, or shoebox it? Tell me below. || Spend it or Shoebox it? || big
-Next time, a fee so small you'd never notice it. One percent. It can cost you more than a house. || Next: The 1% Fee ||
-Subscribe, and I'll see you there. || Subscribe || big
+[End | finger presses like, share, comment, subscribe one by one]
+Like this video, and share it with a friend. || Like & Share || end
+Tell me what you want next in the comments, and subscribe. Thank you! || Comment & Subscribe || end

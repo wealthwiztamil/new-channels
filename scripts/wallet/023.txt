@@ -2,6 +2,7 @@
 # desc: Annuities explained in plain English: immediate, fixed, indexed and variable. Caps, participation rates, surrender charges in numbers, the free look period, who they fit and the questions to ask. Educational only.
 # short: 1-7,14-28
 # src: https://www.investor.gov/introduction-investing/general-resources/news-alerts/alerts-bulletins/investor-bulletins/updated-13 ; https://www.finra.org/investors/insights/complicated-risks-and-rewards-indexed-annuities
+# cuts: cuts/wallet023.txt
 [Hook | free steak dinner on a table with a contract beside it]
 You get a letter. A free steak dinner, and a talk about retirement. || Free Steak Dinner! || big
 The man on stage says, guaranteed income for life. The market goes up, you win. The market goes down, you lose nothing. || "Market Up, You Win. Down, You Lose Nothing" || big
@@ -9,7 +10,8 @@ The room nods. It sounds perfect. || Sounds Perfect || compare
 Now turn to page nineteen of the contract. || Page 19 || big
 If you need your money back in year two, they keep eight percent. || Leave in Year 2: They Keep 8% || warn
 On one hundred thousand dollars, that's an eight thousand dollar steak. || $100,000 × 8% = an $8,000 Steak || calc:100000*0.08=8000
-This is Jeeva, welcome to Wallet and Wall Street. Education only, not financial advice. || Wallet & Wall Street || big
+Come on, let's find out. || Let's Find Out || 
+This is Jeeva, welcome to Wallet and Wall Street. || Welcome to Wallet & Wall Street || logo
 [What | two hands exchanging a big coin for many small ones]
 So what's an annuity? You hand an insurance company a pile of money. Later, they hand you back a stream. || A Pile Now, a Stream Later || flow
 Life insurance pays if you die too soon. An annuity pays if you live too long. || Insurance for Living Too Long || compare
@@ -90,6 +92,8 @@ Already signed? You usually have a free look period. At least ten days in most s
 And be careful if someone wants you to swap an old annuity for a new one. That can restart the clock, and pay him again. || Swapping can Restart the Clock || warn
 [Close | dinner plate empty, contract closed, reading glasses]
 Eat the steak. Take the contract home. || Eat the Steak. Take the Contract Home || big
+We'll look at the next topic in the next video. || Next Topic: Next Video ||
 Has anyone in your family been to one of those dinners? Tell me what happened. || Been to That Dinner? || big
-Next time, a man divorced in two thousand nine. In twenty twenty six, his ex wife got everything. One form did it. || Next: The Beneficiary Form ||
-Subscribe, and I'll see you there. || Subscribe || big
+[End | finger presses like, share, comment, subscribe one by one]
+Like this video, and share it with a friend. || Like & Share || end
+Tell me what you want next in the comments, and subscribe. Thank you! || Comment & Subscribe || end

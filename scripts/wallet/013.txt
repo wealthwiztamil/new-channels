@@ -2,6 +2,7 @@
 # desc: How umbrella liability works on top of auto and home, the cost per million, required underlying limits, a worked claim, and who may not need one. Example prices. Educational only.
 # short: 1-6,15-26
 # src: https://content.naic.org/consumer/homeowners-insurance ; https://content.naic.org/consumer/auto-insurance.htm
+# cuts: cuts/wallet013.txt
 [Hook | rainy intersection, traffic light turning red]
 You look down at your phone for two seconds. The light turns red. || Two Seconds || big
 Three people are hurt. Their medical bills and lost wages come to nine hundred thousand dollars. || $900,000 in Damages || big
@@ -9,7 +10,8 @@ Your car insurance covers three hundred thousand. And stops. || Car Insurance: $
 So who pays the other six hundred thousand? || Who Pays $600,000? || calc:900-300=600
 Your savings. Possibly your house. Maybe part of your future paychecks. || Savings, House, Paychecks || warn
 Unless you own a boring little policy called an umbrella. || Unless You Own an Umbrella || big
-This is Jeeva, welcome to Wallet and Wall Street. Education only, not insurance or legal advice. || Wallet & Wall Street || big
+Come on, let's find out. || Let's Find Out || 
+This is Jeeva, welcome to Wallet and Wall Street. || Welcome to Wallet & Wall Street || logo
 [How | small umbrella under a much larger umbrella]
 Here's how it works. Your car and home policies are the small umbrella. || Car and Home: the Small Umbrella || big
 When a covered claim soaks through them, the big one opens. || The Big One Opens After || flow
@@ -97,6 +99,8 @@ Three. Does it include uninsured motorist cover, for when the other driver has n
 Write the total down. Then decide with a number, not a feeling. || Decide with a Number || tick
 [Close | dry sidewalk, folded umbrella by the door]
 You don't buy an umbrella because it's raining. You buy it because one day, it might pour. || One Day, it Might Pour || big
+We'll look at the next topic in the next video. || Next Topic: Next Video ||
 Do you know your liability limit without looking? Yes, or no. || Know Your Limit? Yes or No || big
-Next time, a car loan. Forty eight months or seventy two? One of them can leave you owing more than the car is worth. || Next: 48 or 72 Months? || 
-Subscribe, and I'll see you there. || Subscribe || big
+[End | finger presses like, share, comment, subscribe one by one]
+Like this video, and share it with a friend. || Like & Share || end
+Tell me what you want next in the comments, and subscribe. Thank you! || Comment & Subscribe || end

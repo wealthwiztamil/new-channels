@@ -1,13 +1,15 @@
 # title: Motor இல்லாம 60 Feet உயரத்துக்கு தண்ணி! தென்னை மரத்தோட ரகசியம்
 # desc: தென்னை மரம் தண்ணியை எப்படி மேல தூக்குது, இளநீர் எப்படி உருவாகுது, புயல்ல ஏன் விழாது, வளர்க்கிறது எப்படி, cost calculation.
 # short: 1-6,15-27
+# cuts: cuts/nattu007.txt
 [Hook | very tall coconut palm seen from the ground]
 60 feet உயரம். 6 floors கட்டடம் அளவு. மேல இளநீர். || 60 Feet Tall, Water at the Top || big
 நம்ம வீட்டுல 2-வது மாடிக்கு தண்ணி போகணும்னாலும் motor வேணும். || We Need a Motor for the 2nd Floor || compare
 இந்த மரத்துக்கு motor இல்ல. Current bill இல்ல. சத்தம் இல்ல. || No Motor, No Bill, No Sound || big
 அப்போ தண்ணி எப்படி மேல போகுது? || Then How? || big
 இன்னொரு கேள்வியும் இருக்கு. மூடின தேங்காய்க்குள்ள, இளநீர் எப்படி போச்சு? || How did Water Get Inside the Nut? || big
-இன்னைக்கு ரெண்டுக்கும் பதில் பாக்கலாம். Welcome to Nattu Boltu! || Nattu Boltu || big
+வாங்க, எப்படினு பாக்கலாம். || வாங்க, பாக்கலாம் || 
+Welcome to Nattu Boltu! || Welcome to Nattu Boltu || logo
 [Not tree | cut trunk of a palm beside a ringed wooden log]
 முதல்ல ஒரு shock. தென்னை, மரமே இல்ல! || It isn't Really a Tree! || big
 மாமரத்தை வெட்டினா, உள்ள வட்ட வட்டமா வளையங்கள் இருக்கும். வருஷா வருஷம் தடிமன் ஆகும். || Mango Tree: Rings, Gets Thicker || compare
@@ -102,6 +104,8 @@ Number 5, குருத்து. நடு குருத்து வாட
 Summary. Motor சூரியன். குழாய் நார். சங்கிலி தண்ணி. || Sun = Motor, Fibre = Pipe, Water = Chain || list
 இளநீர், மரம் தன் குழந்தைக்கு கட்டி கொடுத்த சாப்பாடு. || Tender Coconut = a Baby's Lunch Box || big
 அடுத்த முறை இளநீர் குடிக்கும்போது, அந்த 60 feet பயணத்தை நினைச்சு பாருங்க! || Think of that 60 Feet Journey || 
-உங்களுக்கு இளநீர் பிடிக்குமா, வழுக்கை பிடிக்குமா? Comment பண்ணுங்க. || Water or Flesh? || big
 இதோட அடுத்த topic-ஐ, அடுத்த video-ல பாக்கலாம். || Next Topic: Next Video ||
-Subscribe and Follow பண்ண மறக்காதீங்க. Thank you! || Subscribe & Follow || big
+உங்களுக்கு இளநீர் பிடிக்குமா, வழுக்கை பிடிக்குமா? Comment பண்ணுங்க. || Water or Flesh? || big
+[End | finger presses like, share, comment, subscribe one by one]
+Like பண்ணுங்க, share பண்ணுங்க. இதை save பண்ணி வச்சுக்கோங்க, future-ல use ஆகும். || Like, Share, Save || end
+Next என்ன video வேணும்னு comment பண்ணுங்க. Subscribe பண்ணிக்கோங்க. Thank you! || Comment & Subscribe || end

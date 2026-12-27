@@ -1,0 +1,26 @@
+# title: Debt, Hybrid, Life Cycle Funds + 12 Practice Questions #Shorts
+# full: fintech/012
+[Hook | row of loan papers with different calendar pages]
+ஒருத்தர், debt fund-னா safe-னு நம்பி போட்டார். ஒரே மாசத்துல minus காட்டுச்சு! || Debt Fund in Minus! || big
+Debt fund-லயும் நஷ்டம் வருமா? வரும்! || Can a Debt Fund Lose? Yes! || big
+அவர் எடுத்தது, 10 years கடன் கொடுக்கிற fund. அவருக்கு பணம் வேணும்ங்கிறது 6 months-ல. || Needed in 6 Months, Chose a 10 Year Fund || warn
+Debt fund-ல safe-ஆ இல்லையா-ங்கிறது கேள்வி இல்ல. எவ்வளவு நாள்-ங்கிறது தான் கேள்வி. || The Real Question: How Long? || big
+[1 Duration | friends lending money for a day, a month, ten years]
+ஒரு rough shortcut. Duration 5 years. Rate 1% increase ஆனா, price சுமார் 5% decrease. || Duration 5, Rate +1% → Price about −5% || calc:5*1=5
+Duration 0.5-னா? அரை percent தான். || Duration 0.5 → −0.5% || calc:0.5*1=0.5
+இப்போ புரியுதா, அவர் fund ஏன் minus ஆச்சுனு? || Now You Know Why || tick
+[1 Ladder | wall calendar ladder from one day to seven years]
+Calendar படி, debt funds. கீழ இருந்து மேல ஏறலாம். || The Calendar Ladder || big
+Overnight fund. ஒரே ஒரு நாள். || Overnight: 1 Day || list:1
+Liquid fund. 91 days வரைக்கும். || Liquid: up to 91 Days || list:2
+Ultra short term. 3 to 6 months. || Ultra Short: 3 to 6 Months || list:3
+Ultra short to short term. 6 to 12 months. முன்னாடி low duration-னு பேரு. || Ultra Short to Short: 6 to 12 Months || list:4
+Money market fund. 1 year வரைக்கும். || Money Market: up to 1 Year || list:5
+Short term. 1 to 3 years. || Short: 1 to 3 Years || list:6
+Medium term. 3 to 4 years. || Medium: 3 to 4 Years || list:7
+Medium to long. 4 to 7 years. || Medium to Long: 4 to 7 Years || list:8
+Long term. 7 years-க்கு மேல. || Long: Above 7 Years || list:9
+Dynamic. Manager இஷ்டம். Flexi cap மாதிரி! || Dynamic: Manager's Choice || list:10
+[End | the full video itself: thumbnail, title, channel logo, a finger opens it; then like, share, save]
+இதோட மீதி, full video-ல இருக்கு. நம்ம YouTube channel, Money Mastery Tamil-ல போய் பாருங்க! || முழு வீடியோ: Money Mastery Tamil || fullvid
+Like பண்ணுங்க, share பண்ணுங்க, save பண்ணி வச்சுக்கோங்க. || Like, Share, Save || end

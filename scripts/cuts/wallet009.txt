@@ -1,0 +1,21 @@
+# title: The 401(k) Match: Don't Leave Part of Your Salary Behind #Shorts
+# full: wallet/009
+[Hook | paycheck envelope with a corner torn off]
+Imagine your boss hands you eighteen hundred dollars, and says, just sign here. || $1,800. Just Sign Here || big
+Now imagine saying, no thanks. Every single year. || "No Thanks." Every Year || big
+Nobody would do that, right? || Nobody Would... Right? || 
+But that's what happens when you skip an employer match. || That's Skipping the Match || big
+[Formula | calculator beside a benefits booklet]
+Matches come with a formula that sounds like a riddle. || The Match Riddle || big
+For example, fifty percent of the first six percent of your pay. || "50% of the First 6%" || big
+Let's solve it. Say you earn sixty thousand dollars. || Salary: $60,000 || 
+Six percent of that is thirty six hundred. That's what you put in. || $60,000 × 6% = $3,600 || calc:60000*0.06=3600
+Your employer adds half of it. Eighteen hundred. || $3,600 × 50% = $1,800 || calc:3600*0.5=1800
+That's a fifty percent gain before a single stock moves. || +50% on Day One || big
+Now, what if you only put in three percent? || What if You Put In 3%? || quiz:?
+You put in eighteen hundred, they add nine hundred. You left nine hundred on the table. || Left Behind: $900 a Year || calc:1800-900=900
+And putting in ten percent doesn't raise the match. It stops at six. || The Match Stops at 6% || 
+So your first target is one number. The percent that earns the full match. || Find Your Full Match Percent || tick
+[End | the full video itself: thumbnail, title, channel logo, a finger opens it; then like, share, save]
+The rest is in the full video, on our YouTube channel, Wallet and Wall Street. || Full Video: Wallet & Wall Street || fullvid
+Like it, share it, and save it for later. || Like, Share, Save || end

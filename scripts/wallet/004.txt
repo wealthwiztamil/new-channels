@@ -2,13 +2,15 @@
 # desc: How term and whole life insurance work, how much coverage to consider, the invest-the-difference math and its catch. Example prices. Educational only.
 # short: 1-5,28-37
 # src: https://content.naic.org/consumer/life-insurance.htm
+# cuts: cuts/wallet004.txt
 [Hook | two insurance folders on a desk, one thin and one thick]
 Two people, same age, same health, both buy five hundred thousand dollars of life insurance. || $500,000 Coverage Each || big
 One pays thirty dollars a month. The other pays about three hundred sixty. || $30 vs $360 a Month || compare
 Did the second person get ripped off? Not automatically. They bought a completely different machine. || Ripped Off? Or Different? || big
 Let's open both machines and see what's inside. || Let's Open Both || 
 These prices are examples. Yours depend on age, health, and the company. || Example Prices || 
-This is Jeeva, welcome to Wallet and Wall Street. This is education, not insurance advice. || Wallet & Wall Street || big
+Come on, let's find out. || Let's Find Out || 
+This is Jeeva, welcome to Wallet and Wall Street. || Welcome to Wallet & Wall Street || logo
 [Term | umbrella by a front door]
 Start with term life. You pick a period. Ten, twenty, thirty years. || Term Life: 10, 20 or 30 Years || big
 If you die during that period, your family gets the money. Usually free of income tax. || Dies in the Term → Family is Paid || flow
@@ -85,6 +87,8 @@ Most states also give you a free look period, often ten days or more, to return 
 [Close | umbrella and safe side by side in evening light]
 So, term is an umbrella. Whole life is an umbrella attached to a safe. || Umbrella vs Umbrella + Safe || compare
 The safe isn't free. Just know what you're paying for it, and why. || Know What You Pay For || big
+We'll look at the next topic in the next video. || Next Topic: Next Video ||
 Which one do you have? Term, whole, or not sure? One word in the comments. || Term, Whole, or Not Sure? || big
-Next time, the emergency fund. Is three months really enough? || Next: Emergency Fund || 
-Subscribe, and I'll see you there. || Subscribe || big
+[End | finger presses like, share, comment, subscribe one by one]
+Like this video, and share it with a friend. || Like & Share || end
+Tell me what you want next in the comments, and subscribe. Thank you! || Comment & Subscribe || end

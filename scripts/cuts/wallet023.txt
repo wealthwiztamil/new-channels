@@ -1,0 +1,22 @@
+# title: "Guaranteed Income for Life." Read Page 19 First #Shorts
+# full: wallet/023
+[Hook | free steak dinner on a table with a contract beside it]
+You get a letter. A free steak dinner, and a talk about retirement. || Free Steak Dinner! || big
+The man on stage says, guaranteed income for life. The market goes up, you win. The market goes down, you lose nothing. || "Market Up, You Win. Down, You Lose Nothing" || big
+The room nods. It sounds perfect. || Sounds Perfect || compare
+Now turn to page nineteen of the contract. || Page 19 || big
+[Kinds | four doors, simple to complicated]
+Door three. Indexed. Linked to the market, with limits. This is the steak dinner one. || Indexed: Market Link, with Limits || list:3
+Door four. Variable. Your money sits in funds. It can fall, and fees are often high. || Variable: can Fall, High Fees || list:4
+[Cap | ruler cutting off the top of a rising line]
+Let's open the steak dinner. How do they promise, you lose nothing? || How can They Promise That? || big
+By keeping part of your good years. || They Keep Part of Your Good Years || big
+First limit, the cap. Say it's seven percent. || Limit 1: the Cap, 7% || list:1
+The market gains twelve. You get seven. || Market +12% → You +7% || compare
+Second limit, the participation rate. Say seventy five percent. || Limit 2: Participation, 75% || list:2
+The market gains ten. You get seven and a half. || 10% × 75% = 7.5% || calc:10*0.75=7.5
+Third limit, the spread. They take three points off the top. || Limit 3: the Spread, 3% || list:3
+Seven and a half, minus three. Four and a half. || 7.5% − 3% = 4.5% || calc:7.5-3=4.5
+[End | the full video itself: thumbnail, title, channel logo, a finger opens it; then like, share, save]
+The rest is in the full video, on our YouTube channel, Wallet and Wall Street. || Full Video: Wallet & Wall Street || fullvid
+Like it, share it, and save it for later. || Like, Share, Save || end

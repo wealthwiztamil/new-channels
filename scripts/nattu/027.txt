@@ -1,12 +1,14 @@
 # title: Cycle ஓடும்போது ஏன் விழல? Scientists-க்கே 100 Years புரியாத Puzzle!
 # desc: Bicycle எப்படி balance ஆகுது, கை விட்டும் ஓடுறது ஏன், gear, pedal calculation, brake எப்படி நிறுத்துது, ஏன் மனுஷனோட சிறந்த machine, care, safety. Nattu Boltu.
 # short: 1-6,8-24
+# cuts: cuts/nattu027.txt
 [Hook | bicycle rolling alone on an empty road without a rider]
 நின்ன cycle விழுந்துடும். ஓடுற cycle விழாது. ஏன்? || Standing: Falls. Moving: Doesn't. Why? || big
 ஆள் இல்லாம ஒரு cycle-ஐ தள்ளி விட்டா கூட, கொஞ்ச தூரம் தானா நேரா போகும்! || Push it Empty: it Steers ITSELF! || big
 இது சின்ன கேள்வி-னு நினைக்காதீங்க. விஞ்ஞானிகளுக்கே 100 years-க்கு மேல குழப்பம்! || Scientists Argued for Over 100 Years! || big
 அதோட, மனுஷன் கண்டுபிடிச்ச machines-லயே, மிகவும் திறமையானது இது தான். || And it's Our Most Efficient Vehicle || big
-Welcome to Nattu Boltu! || Nattu Boltu || big
+வாங்க, எப்படினு பாக்கலாம். || வாங்க, பாக்கலாம் || 
+Welcome to Nattu Boltu! || Welcome to Nattu Boltu || logo
 [Broom | person balancing a broom on a palm]
 ஒரு துடைப்பத்தை, உள்ளங்கையில நிக்க வைச்சிருக்கீங்களா? || Ever Balanced a Broom on Your Palm? || big
 அது இடது பக்கம் சாய்ஞ்சா, கையை இடது பக்கம் நகர்த்துவீங்க. || It Leans Left, Your Hand Goes Left || flow
@@ -122,6 +124,8 @@ Number 5, இரவுல light, reflector. தலையில helmet. || Lights
 [Summary | child riding away freely on a village road]
 Summary. சாயுற பக்கம் திரும்பு. அது தான் balance. || Steer into the Lean || big
 Gear சக்தியை பிரிக்கும். 2 idli, 5 kilometres! || Gears Share Power. 2 Idlis, 5 km! || list
-நீங்க cycle கத்துக்கிட்டப்போ எங்க விழுந்தீங்க? Comment பண்ணுங்க! || Where was Your First Fall? || big
 இதோட அடுத்த topic-ஐ, அடுத்த video-ல பாக்கலாம். || Next Topic: Next Video ||
-Subscribe and Follow பண்ண மறக்காதீங்க. Thank you! || Subscribe & Follow || big
+நீங்க cycle கத்துக்கிட்டப்போ எங்க விழுந்தீங்க? Comment பண்ணுங்க! || Where was Your First Fall? || big
+[End | finger presses like, share, comment, subscribe one by one]
+Like பண்ணுங்க, share பண்ணுங்க. இதை save பண்ணி வச்சுக்கோங்க, future-ல use ஆகும். || Like, Share, Save || end
+Next என்ன video வேணும்னு comment பண்ணுங்க. Subscribe பண்ணிக்கோங்க. Thank you! || Comment & Subscribe || end

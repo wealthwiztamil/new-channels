@@ -1,0 +1,19 @@
+# title: Roth vs Traditional: Tax the Seed or the Harvest? #Shorts
+# full: wallet/015
+[Hook | farmer holding a seed in one hand, a full basket in other]
+A farmer gets a choice from the tax man. Pay tax on the seed today. Or pay tax on the harvest later. || Tax the Seed, or the Harvest? || big
+Most people shout, the seed! It's smaller! || "The Seed! It's Smaller!" || big
+But if the tax rate is the same, both farmers end up with exactly the same money. || Same Rate = Same Money || big
+Exactly. To the dollar. I'll prove it. || I'll Prove it || 
+[Proof | calculator between two plants]
+Now the proof. You have one thousand dollars of income to save. Your tax rate is twenty two percent. || $1,000 to Save, 22% Tax || big
+Roth. You pay two twenty first. Seven hundred eighty goes in. || Roth: $1,000 − $220 = $780 || calc:1000-220=780
+Traditional. All one thousand goes in. || Traditional: $1,000 || 
+Say money grows to four times its size over many years. || Grows 4 Times || 
+Roth becomes three thousand one hundred twenty. All yours. || Roth: $780 × 4 = $3,120 || calc:780*4=3120
+Traditional becomes four thousand. Then tax, at twenty two percent. Eight eighty. || Traditional: $4,000 − $880 || calc:4000*0.22=880
+Which leaves three thousand one hundred twenty. || = $3,120. The Same! || calc:4000-880=3120
+So it was never about the size of the harvest. || Not About the Harvest Size || 
+[End | the full video itself: thumbnail, title, channel logo, a finger opens it; then like, share, save]
+The rest is in the full video, on our YouTube channel, Wallet and Wall Street. || Full Video: Wallet & Wall Street || fullvid
+Like it, share it, and save it for later. || Like, Share, Save || end

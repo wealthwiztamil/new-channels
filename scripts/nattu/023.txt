@@ -1,13 +1,15 @@
 # title: Cooker மூடி மேல 300 Kilo! Pressure Cooker உள்ள என்ன நடக்குது?
 # desc: Pressure cooker எப்படி சீக்கிரம் சமைக்குது, 120 degree ரகசியம், whistle உண்மையில என்ன, மூடி மேல எவ்வளவு எடை calculation, வெடிக்காம இருக்க rules, gas மிச்சம், care. Nattu Boltu.
 # short: 1-6,8-24
+# cuts: cuts/nattu023.txt
 [Hook | pressure cooker on a stove, lid glowing with force arrows]
 உங்க அடுப்புல இருக்குற cooker மூடி மேல, உள்ள இருந்து எவ்வளவு எடை அழுத்துது தெரியுமா? || How Much Force Pushes the Lid? || quiz:?
 (gap)
 சுமார் 300 kilos! 4 persons அந்த மூடி மேல நிக்கிற மாதிரி! || about 300 kg! Like 4 People! || big
 அப்படி இருந்தும் அது பறக்காம எப்படி இருக்கு? || Why doesn't it Fly Off? || big
 அந்த whistle, சாப்பாடு வெந்துடுச்சு-னு சொல்லுதா? இல்ல! || The Whistle doesn't Mean "Cooked"! || big
-Welcome to Nattu Boltu! || Nattu Boltu || big
+வாங்க, எப்படினு பாக்கலாம். || வாங்க, பாக்கலாம் || 
+Welcome to Nattu Boltu! || Welcome to Nattu Boltu || logo
 [Boil | open pot of water with a thermometer at hundred]
 முதல்ல ஒரு ரகசியம். திறந்த பாத்திரத்துல தண்ணி, 100 degree-ல கொதிக்கும். || Open Pot: Water Boils at 100°C || big
 தீயை இன்னும் அதிகம் வச்சா, 110 ஆகுமா? || Bigger Flame = 110°C? || quiz:No
@@ -129,6 +131,8 @@ Number 5, அடி உப்பி, சமமா உட்காரலனா, �
 Summary. ஆவியை பிடி, 120 degree, 4 times வேகம். || Trap Steam → 120°C → 4× Faster || flow
 Whistle நேரம் இல்ல. அழுத்தம். Clock-ஐ பாருங்க. || Whistle = Pressure. Use the Clock || big
 ஓட்டை வழியா வெளிச்சம் பாருங்க. தினமும்! || Check the Vent Daily || warn
-உங்க வீட்டுல பருப்புக்கு எத்தனை whistle? Comment பண்ணுங்க! || How Many Whistles for Dal? || big
 இதோட அடுத்த topic-ஐ, அடுத்த video-ல பாக்கலாம். || Next Topic: Next Video ||
-Subscribe and Follow பண்ண மறக்காதீங்க. Thank you! || Subscribe & Follow || big
+உங்க வீட்டுல பருப்புக்கு எத்தனை whistle? Comment பண்ணுங்க! || How Many Whistles for Dal? || big
+[End | finger presses like, share, comment, subscribe one by one]
+Like பண்ணுங்க, share பண்ணுங்க. இதை save பண்ணி வச்சுக்கோங்க, future-ல use ஆகும். || Like, Share, Save || end
+Next என்ன video வேணும்னு comment பண்ணுங்க. Subscribe பண்ணிக்கோங்க. Thank you! || Comment & Subscribe || end

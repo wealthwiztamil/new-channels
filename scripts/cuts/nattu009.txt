@@ -1,0 +1,23 @@
+# title: Battery உள்ள Current இல்லவே இல்ல! அப்போ எங்க இருந்து வருது? #Shorts
+# full: nattu/009
+[Hook | small battery cut open, no spark inside]
+Battery-ஐ வெட்டி பாத்தா, உள்ள current-ஏ இருக்காது! || Cut a Battery: No Current Inside! || big
+பசை மாதிரி ஒரு பொருள், 2 உலோகம். அவ்வளவு தான். || Only Paste and 2 Metals || 
+அப்போ torch எப்படி எரியுது? Phone எப்படி ஓடுது? || Then How does a Torch Glow? || big
+அதோட, உங்க phone battery 2 years-ல ஏன் சீக்கிரம் தீருது? || Why does Your Phone Battery Get Weak? || big
+[Water tank | two water tanks joined by a pipe with a small wheel]
+Charge பண்றதுனா? ஒரு motor வச்சு, தண்ணியை மறுபடியும் மேல ஏத்துறது! || Charging = Pumping it Back Up || big
+[Inside | cutaway cell, two layers with a separator between]
+இப்போ உள்ள 4 things. || Inside: 4 Things || big
+Number 1, anode. Electron கொடுக்கிற பக்கம். || Anode: Gives Electrons || list:1
+Number 2, cathode. Electron வாங்குற பக்கம். || Cathode: Takes Electrons || list:2
+Number 3, electrolyte. நடுவுல இருக்குற பசை, இல்ல திரவம். || Electrolyte: the Paste Between || list:3
+Number 4, separator. ரெண்டும் தொட்டுக்காம பிரிக்கிற மெல்லிய சுவர். || Separator: a Thin Wall || list:4
+Chemical reaction நடக்கும்போது, electron உருவாகும். உள்ள வழி இல்ல. அதனால வெளிய இருக்குற கம்பி வழியா தான் போகணும். || Electrons Must Take the Outside Wire || flow
+அந்த பயணம் தான் current! || That Trip = Current! || big
+வீட்டுலயே பண்ணலாம். ஒரு எலுமிச்சை பழத்துல, ஒரு copper கம்பி, ஒரு zinc ஆணி. சின்ன voltage வரும்! || Lemon + Copper + Zinc = a Tiny Battery! || tick
+[Lithium | phone battery layers with small balls moving]
+உங்க phone-ல இருக்குறது lithium ion battery. || Phone: Lithium Ion || big
+[End | the full video itself: thumbnail, title, channel logo, a finger opens it; then like, share, save]
+இதோட மீதி, full video-ல இருக்கு. நம்ம YouTube channel, Nattu Boltu-ல போய் பாருங்க! || முழு வீடியோ: Nattu Boltu || fullvid
+Like பண்ணுங்க, share பண்ணுங்க, save பண்ணி வச்சுக்கோங்க. || Like, Share, Save || end

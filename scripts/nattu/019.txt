@@ -1,13 +1,15 @@
 # title: Current போனாலும் Fan எப்படி ஓடுது? Inverter-க்குள்ள ஒரு நடனம்
 # desc: Inverter எப்படி work ஆகுது, DC, AC difference, battery Ah calculation, எத்தனை மணி நேரம் வரும், sine wave, battery care, distilled water, safety, solar. Nattu Boltu.
 # short: 1-6,9-24
+# cuts: cuts/nattu019.txt
 [Hook | street goes dark, one house stays lit]
 இரவு 10 PM. Current போச்சு! ஊரே இருட்டு. || 10 PM. Power Cut! || big
 ஆனா உங்க வீட்டு fan மட்டும் சுத்திட்டே இருக்கு. || But Your Fan Keeps Spinning || big
 ஒரு பெட்டி, ஒரு battery. ஒரு second-க்குள்ள வேலையை எடுத்துக்குது. || One Box, One Battery || big
 ஆனா ஒரு பிரச்சினை. Battery கொடுக்கிற current-ல உங்க fan ஓடவே ஓடாது! || Battery Current can't Run Your Fan! || warn
 அப்போ எப்படி ஓடுது? உள்ள ஒரு நடனம் நடக்குது! || A Dance Happens Inside! || big
-Welcome to Nattu Boltu! || Nattu Boltu || big
+வாங்க, எப்படினு பாக்கலாம். || வாங்க, பாக்கலாம் || 
+Welcome to Nattu Boltu! || Welcome to Nattu Boltu || logo
 [DC AC | one way river beside waves on a beach]
 Current-ல 2 types இருக்கு. || 2 Types of Current || big
 Battery-ல வர்றது DC. ஆறு மாதிரி, ஒரே பக்கமா ஓடும். || DC: a River, One Way || compare
@@ -114,6 +116,8 @@ Number 5, பழைய battery-ஐ குப்பையில போடாத�
 [Summary | family playing under a lit bulb during a power cut]
 Summary. Battery ஆறு. Inverter அதை ஊஞ்சல் ஆக்கும். || River → Swing || flow
 Ah into 12, அப்புறம் 0.64, divided by watts. அது தான் hours. || Ah × 12 × 0.64 ÷ Watts = Hours || big
-உங்க battery எத்தனை Ah? எத்தனை மணி நேரம் வரும்? Calculate பண்ணி comment பண்ணுங்க! || Your Hours? Comment! || big
 இதோட அடுத்த topic-ஐ, அடுத்த video-ல பாக்கலாம். || Next Topic: Next Video ||
-Subscribe and Follow பண்ண மறக்காதீங்க. Thank you! || Subscribe & Follow || big
+உங்க battery எத்தனை Ah? எத்தனை மணி நேரம் வரும்? Calculate பண்ணி comment பண்ணுங்க! || Your Hours? Comment! || big
+[End | finger presses like, share, comment, subscribe one by one]
+Like பண்ணுங்க, share பண்ணுங்க. இதை save பண்ணி வச்சுக்கோங்க, future-ல use ஆகும். || Like, Share, Save || end
+Next என்ன video வேணும்னு comment பண்ணுங்க. Subscribe பண்ணிக்கோங்க. Thank you! || Comment & Subscribe || end

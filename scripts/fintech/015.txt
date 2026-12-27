@@ -2,6 +2,7 @@
 # desc: NISM Series V-A: investment limits for mutual fund schemes under the 2026 regulations. 10% rule, debt rating limits, sector limit, borrowing limit, bank deposits, with calculations, a memory trick and practice questions.
 # short: 1-7,20-36
 # src: https://www.nism.ac.in/curriculum-mutual-fund-distributors/ ; https://www.sebi.gov.in/sebi_data/attachdocs/mar-2026/1773399435433.pdf ; https://www.sebi.gov.in/sebi_data/mutualfundfile/sep-2026/1789024197462.pdf
+# cuts: cuts/fintech015.txt
 [Hook | egg basket falling from a bicycle in slow motion]
 ஒரு கூடையில 100 eggs. Cycle-ல போகும்போது கூடை விழுந்துடுச்சு! || 100 Eggs, One Basket, One Fall || big
 எல்லாமே போச்சு. || All Gone || warn
@@ -9,7 +10,7 @@
 Mutual fund-ல இந்த கூடை rule-ஐ, சட்டமாவே எழுதி வச்சிருக்காங்க! || In Mutual Funds, This is Law! || big
 ஒரு fund manager எவ்வளவு ஆசைப்பட்டாலும், ஒரே company-ல எல்லாத்தையும் போட முடியாது. || No Manager can Bet it All || big
 எவ்வளவு வரைக்கும் போடலாம்? அதை calculation-ஓட பாக்கலாம். || How Much is Allowed? || big
-This is Jeeva, welcome to Money Mastery Tamil! || Money Mastery Tamil || big
+This is Jeeva, welcome to Money Mastery Tamil! || Welcome to Money Mastery Tamil || logo
 இது ஒரு educational video மட்டும் தான். எந்த fund-ஐயும் recommend பண்ணல. || Educational Video Only ||
 NISM Series 5A, Mutual Fund exam. Investment limits. || Investment Limits || big
 இன்னைக்கு நாம 5 things பாக்கப் போறோம். || Today: 5 Things || big
@@ -192,6 +193,8 @@ T bill. Government கொடுக்கிறது. || T-Bill || tick
 Summary. ஒரு company 10%. ஒரு sector 20%. கடன் 20%, 6 months. || 10% Company, 20% Sector, 20% Loan || list
 Rating limit, 10, 8, 6. || Bonds: 10, 8, 6 || big
 இது educational video மட்டும் தான். முதலீடு பண்றதுக்கு முன்னாடி, SEBI registered adviser கிட்ட கேளுங்க. || Educational Only. Consult a SEBI Registered Adviser ||
-உங்க fund-ஓட முதல் share எத்தனை percent? Factsheet பாத்து comment பண்ணுங்க. || Your Fund's No. 1 Holding: What %? || big
 இதோட அடுத்த topic-ஐ, அடுத்த video-ல பாக்கலாம். || Next Topic: Next Video ||
-Subscribe and Follow பண்ண மறக்காதீங்க. Thank you! || Subscribe & Follow || big
+உங்க fund-ஓட முதல் share எத்தனை percent? Factsheet பாத்து comment பண்ணுங்க. || Your Fund's No. 1 Holding: What %? || big
+[End | finger presses like, share, comment, subscribe one by one]
+பிடிச்சிருந்தா ஒரு like பண்ணிடுங்க, friends-க்கும் share பண்ணுங்க. || Like & Share பண்ணுங்க || end
+Next என்ன video வேணும்னு comment பண்ணுங்க. Subscribe பண்ணிக்கோங்க. Thank you! || Comment & Subscribe || end

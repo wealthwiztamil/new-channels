@@ -1,0 +1,24 @@
+# title: He Saved $303 a Month and Lost $16,000. The Refinance Trap #Shorts
+# full: wallet/018
+[Hook | man smiling at a smaller bill, clock behind him turning back]
+Dan refinances his house. His payment drops by three hundred three dollars a month. || Payment: −$303 a Month || big
+He celebrates. He should be worried. || Celebrate? Not Yet || warn
+Because over the life of that loan, he'll pay about sixteen thousand dollars more. || Lifetime: +$16,000 || big
+Lower rate. Lower payment. Higher cost. How? || Lower Rate, Higher Cost? || big
+[Offer | envelope with a six percent stamp]
+He saves three hundred three a month. || $1,996 − $1,693 = $303 || calc:1996-1693=303
+Closing costs are six thousand dollars. || Closing Costs: $6,000 || big
+[Break even | seesaw with coins and a calendar]
+First test. Break even. || Test 1: Break Even || big
+Divide the cost by the monthly saving. || Cost ÷ Monthly Saving || flow
+Six thousand divided by three hundred three. About twenty months. || $6,000 ÷ $303 = 20 Months || calc:6000/303=19.8
+If he sells the house in a year, he loses. If he stays five years, he passes this test. || Move Soon? Skip it || compare
+Most people stop here. That's the trap. || Most People Stop Here || warn
+[Clock | hourglass being flipped over]
+Second test. The clock. || Test 2: The Clock || big
+Dan had twenty five years left. The new loan has thirty. || 25 Years Left → 30 Years || compare
+He just signed up for sixty extra payments. || 60 Extra Payments || calc:360-300=60
+Old loan, what's left to pay. Three hundred payments of nineteen ninety six. About five hundred ninety nine thousand. || Old: $599,000 Left to Pay || calc:1996*300=598800
+[End | the full video itself: thumbnail, title, channel logo, a finger opens it; then like, share, save]
+The rest is in the full video, on our YouTube channel, Wallet and Wall Street. || Full Video: Wallet & Wall Street || fullvid
+Like it, share it, and save it for later. || Like, Share, Save || end

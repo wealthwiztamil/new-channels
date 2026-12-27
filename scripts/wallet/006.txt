@@ -2,13 +2,15 @@
 # desc: Payment and total interest compared, the "30 paid like a 15" strategy, and when each fits. Example rates. Educational only.
 # short: 1-5,16-25
 # src: https://www.consumerfinance.gov/owning-a-home/
+# cuts: cuts/wallet006.txt
 [Hook | two identical front doors, one with 15 and one with 30]
 Same house. Same three hundred thousand dollar loan. Two different clocks. || $300,000 Loan, Two Clocks || big
 On one clock, you pay about one hundred forty one thousand in interest. || 15 Years: $141,000 Interest || compare
 On the other, about three hundred eighty three thousand. || 30 Years: $383,000 Interest || compare
 So the short one wins, right? Case closed? || Case Closed? || quiz:?
 Not so fast. The cheaper loan can be the riskier one. Let me show you why. || Cheaper can be Riskier || big
-This is Jeeva, welcome to Wallet and Wall Street. Education only, not financial advice. || Wallet & Wall Street || big
+Come on, let's find out. || Let's Find Out || 
+This is Jeeva, welcome to Wallet and Wall Street. || Welcome to Wallet & Wall Street || logo
 [Payments | calculator beside house keys]
 Let's set example rates. Five and a half percent for fifteen years. Six and a half for thirty. || Example: 5.5% vs 6.5% || compare
 Shorter loans usually come with a lower rate, because the bank's money is at risk for less time. || Shorter Loan, Usually Lower Rate || 
@@ -83,6 +85,8 @@ Over thirty years, that's more than thirty five thousand dollars for a few phone
 [Close | family unlocking a door at dusk]
 So, fifteen saves the most. Thirty bends the most. Thirty with extra payments sits in the middle. || Saves Most, Bends Most, Middle || list
 The best mortgage isn't the one with the lowest interest. It's the one you can keep paying in your worst year. || Survive Your Worst Year || big
+We'll look at the next topic in the next video. || Next Topic: Next Video ||
 Fifteen, thirty, or thirty with extra? Tell me which one fits you. || 15, 30, or 30 + Extra? || big
-Next time, renters insurance. Your landlord's policy covers the building. Guess what it doesn't cover. || Next: Renters Insurance || 
-Subscribe, and I'll see you there. || Subscribe || big
+[End | finger presses like, share, comment, subscribe one by one]
+Like this video, and share it with a friend. || Like & Share || end
+Tell me what you want next in the comments, and subscribe. Thank you! || Comment & Subscribe || end

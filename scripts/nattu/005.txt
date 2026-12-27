@@ -1,13 +1,15 @@
 # title: வெளிய சூடு, உள்ள குளிர்! Fridge உண்மையில என்ன பண்ணுது?
 # desc: Fridge எப்படி work ஆகுது, refrigerant cycle, current bill calculation, fridge care, உள்ள எதை எங்க வைக்கணும்.
 # short: 1-6,18-30
+# cuts: cuts/nattu005.txt
 [Hook | fridge in a dark kitchen, warm glow behind it]
 Fridge-ஓட பின்னாடி கை வச்சு பாருங்க. சூடா இருக்கும்! || Touch the Back: it's Hot! || big
 உள்ள குளிர். வெளிய சூடு. இது எப்படி? || Cold Inside, Hot Outside. How? || big
 Fridge குளிரை உண்டு பண்ணுதுனு நினைச்சுட்டு இருக்கோம். உண்மையில அது குளிரை உண்டு பண்ணவே இல்ல! || It doesn't Make Cold! || big
 அப்போ என்ன பண்ணுது? உள்ள இருக்குற சூட்டை, வெளிய எடுத்து போடுது. அவ்வளவு தான்! || It Moves Heat Out || flow
 கூட்டமா இருக்குற room-ல இருந்து, ஒவ்வொரு ஆளா வெளிய அனுப்புற watchman மாதிரி. || A Watchman Sending Heat Out || compare
-Welcome to Nattu Boltu! || Nattu Boltu || big
+வாங்க, எப்படினு பாக்கலாம். || வாங்க, பாக்கலாம் || 
+Welcome to Nattu Boltu! || Welcome to Nattu Boltu || logo
 [Experiment | wet hand in front of a table fan]
 முதல்ல ஒரு சின்ன experiment. கையில கொஞ்சம் தண்ணி தடவி, ஊதுங்க. ஜில்லுனு இருக்கா? || Wet Your Hand and Blow || big
 தண்ணி ஆவியா மாற சூடு வேணும். அந்த சூட்டை உங்க கையில இருந்தே எடுத்துக்குது. || Water → Vapour Takes Heat || flow
@@ -118,6 +120,8 @@ Current வந்ததும் voltage ஆடும். அது compressor-�
 Summary. Fridge குளிரை செய்யல. சூட்டை கடத்துது. || Doesn't Make Cold. Moves Heat || big
 Liquid gas ஆனா சூட்டை குடிக்கும். Gas liquid ஆனா சூட்டை விடும். || Liquid → Gas Drinks, Gas → Liquid Releases || compare
 அடுத்த முறை fridge பின்னாடி சூடா இருந்தா, அது உங்க பாலோட சூடுனு சொல்லுங்க! || "That's My Milk's Heat!" || big
-உங்க fridge எத்தனை years பழசு? Comment பண்ணுங்க. || How Old is Your Fridge? || big
 இதோட அடுத்த topic-ஐ, அடுத்த video-ல பாக்கலாம். || Next Topic: Next Video ||
-Subscribe and Follow பண்ண மறக்காதீங்க. Thank you! || Subscribe & Follow || big
+உங்க fridge எத்தனை years பழசு? Comment பண்ணுங்க. || How Old is Your Fridge? || big
+[End | finger presses like, share, comment, subscribe one by one]
+Like பண்ணுங்க, share பண்ணுங்க. இதை save பண்ணி வச்சுக்கோங்க, future-ல use ஆகும். || Like, Share, Save || end
+Next என்ன video வேணும்னு comment பண்ணுங்க. Subscribe பண்ணிக்கோங்க. Thank you! || Comment & Subscribe || end

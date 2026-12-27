@@ -1,0 +1,21 @@
+# title: Emergency Fund: Why "3 to 6 Months" Is the Wrong First Question #Shorts
+# full: wallet/005
+[Hook | broken water heater, water spreading on a floor]
+Your water heater dies on a Tuesday. The replacement is twelve hundred dollars. || Water Heater: $1,200 || big
+Neighbor A pays from savings. Total cost, twelve hundred. || Neighbor A: $1,200 || compare
+Neighbor B uses a credit card at twenty two percent, and pays fifty a month. || Neighbor B: Card at 22%, $50 a Month || compare
+Neighbor B needs about thirty two months, and pays roughly four hundred dollars extra. || +$396 and 32 Months || big
+[Ladder | wooden ladder against a wall, three wide rungs]
+Let's say you spend three thousand, but only twenty one hundred of it is needs. || Spend $3,000. Needs $2,100 || compare
+Your target just dropped by nine hundred a month. || $3,000 − $2,100 = $900 Less || calc:3000-2100=900
+Six months is now twelve thousand six hundred. Not eighteen thousand. || $2,100 × 6 = $12,600 || calc:2100*6=12600
+Rung three. Your personal number. And it isn't the same for everyone. || Rung 3: Your Own Number || list:3
+[Your number | scorecard with four rows]
+Start at three months. Then add one month for every yes. || Start at 3. Add 1 for Each Yes || big
+Do you depend on one income? Add one. || One Income? +1 || list:1
+Does your pay change from month to month? Add one. || Irregular Pay? +1 || list:2
+Does anyone depend on you? Kids, parents. Add one. || Dependents? +1 || list:3
+Would your job be hard to replace quickly? Add one. || Hard Job to Replace? +1 || list:4
+[End | the full video itself: thumbnail, title, channel logo, a finger opens it; then like, share, save]
+The rest is in the full video, on our YouTube channel, Wallet and Wall Street. || Full Video: Wallet & Wall Street || fullvid
+Like it, share it, and save it for later. || Like, Share, Save || end

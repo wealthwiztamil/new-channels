@@ -2,6 +2,7 @@
 # desc: A 12 step yearly money check-up in one hour: credit freeze and reports, insurance, beneficiaries, retirement limits for 2027, fees, debt, emergency fund and subscriptions, with a worked example of what it can save. Educational only.
 # short: 1-6,9-26
 # src: https://www.annualcreditreport.com ; https://www.consumerfinance.gov ; https://www.irs.gov/retirement-plans
+# cuts: cuts/wallet030.txt
 [Hook | car getting an oil change beside a neglected wallet]
 You change your car's oil. You see a dentist. || Oil Change, Dentist || big
 When did you last check your money? || Your Money? || quiz:?
@@ -9,7 +10,8 @@ When did you last check your money? || Your Money? || quiz:?
 One hour. Once a year. Last year, this list found one couple twenty six hundred dollars. || 1 Hour: Found $2,600 || big
 That's an example, and I'll show you every line of it. || I'll Show Every Line || compare
 Twelve steps. Five minutes each. Grab a coffee. || 12 Steps × 5 Minutes = 1 Hour || calc:12*5=60
-This is Jeeva, welcome to Wallet and Wall Street. Education only, not financial advice. || Wallet & Wall Street || big
+Come on, let's find out. || Let's Find Out || 
+This is Jeeva, welcome to Wallet and Wall Street. || Welcome to Wallet & Wall Street || logo
 [Quarter 1 | padlock, report and magnifier on a desk]
 First fifteen minutes. Protect. || Minutes 1 to 15: PROTECT || big
 (gap)
@@ -97,5 +99,8 @@ Put it in your phone right now. Repeat yearly. || Set it Now. Repeat Yearly || t
 [Close | clean desk, coffee cup, morning light]
 That's thirty videos. Insurance, credit, homes, taxes, debt, and now this. || 30 Videos! || big
 If you do just one thing from this whole month, do this hour. || Just One Thing? This Hour || big
+We'll look at the next topic in the next video. || Next Topic: Next Video ||
 Thank you for spending the month with me. What should we cover next? Your questions pick the next thirty. || Your Questions Pick the Next 30 || big
-Subscribe, set the reminder, and I'll see you there. || Subscribe & Set the Reminder || big
+[End | finger presses like, share, comment, subscribe one by one]
+Like this video, and share it with a friend. || Like & Share || end
+Tell me what you want next in the comments, and subscribe. Thank you! || Comment & Subscribe || end

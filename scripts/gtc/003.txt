@@ -2,13 +2,15 @@
 # desc: WhatsApp Business app-ல free-ஆ auto reply: greeting message, away message, quick replies step by step, copy பண்ணிக்க ready messages. பெரிய automation வேணும்னா galaxytechcorner.com
 # short: 1-5,22-28
 # src: https://whatsappbusiness.com/resources/resource-library/automation-101-whatsapp-business-app/ ; https://www.whatsappbusiness.com/products/business-app-features/ ; https://faq.whatsapp.com/501866148528310/ ; https://trengo.com/blog/quick-reply-messages-whatsapp-business/
+# cuts: cuts/gtc003.txt
 [Hook | phone glowing on a bedside table at night with a new message]
 Sunday night 10 o'clock. "Price என்ன?"-னு ஒரு message. || Sunday 10 PM: "Price?" || big
 நீங்க பாக்கல. Monday காலைல reply பண்றீங்க. || You Reply on Monday || 
 அதுக்குள்ள அவர் வேற 2 shops-ல கேட்டு, வாங்கியும் முடிச்சிட்டார்! || Too Late! || warn
 இதுக்கு ஒரு solution, உங்க phone-லயே free-ஆ இருக்கு. || Free, on Your Phone || tick
 10 minutes போதும். || Setup: 10 Minutes || big
-This is Jeeva, welcome to Galaxy Tech Corner! || Galaxy Tech Corner || big
+வாங்க, எப்படினு பாக்கலாம். || வாங்க, பாக்கலாம் || 
+This is Jeeva, welcome to Galaxy Tech Corner! || Welcome to Galaxy Tech Corner || logo
 இன்னைக்கு நாம 4 things பாக்கப் போறோம். || Today: 4 Things || big
 (gap)
 Number 1, greeting message. || Greeting Message || list:1
@@ -110,4 +112,7 @@ Mistake 3. கேக்காதவங்களுக்கு offer message அ
 Summary. Greeting, வந்தவங்களுக்கு. Away, மூடின பிறகு. Quick reply, திரும்ப திரும்ப வர்ற கேள்விக்கு. || Greeting, Away, Quick Reply || list
 இன்னைக்கே ஒண்ணு மட்டும் பண்ணுங்க. Greeting message-ஐ on பண்ணிட்டு, comment-ல "done"-னு போடுங்க. || Turn it On, Comment "Done" || big
 WhatsApp automation, AI agent, CRM, எந்த service வேணும்னாலும், இல்ல ஒரு project பண்ணணும்னாலும், எங்களை கேளுங்க. || galaxytechcorner.com || big
-Galaxy Tech Corner-ஐ Subscribe and Follow பண்ண மறக்காதீங்க. Thank you! || Subscribe & Follow || big
+இதோட அடுத்த topic-ஐ, அடுத்த video-ல பாக்கலாம். || Next Topic: Next Video ||
+[End | finger presses like, share, comment, subscribe one by one]
+Like பண்ணுங்க, share பண்ணுங்க. இதை save பண்ணி வச்சுக்கோங்க, future-ல use ஆகும். || Like, Share, Save || end
+Next என்ன video வேணும்னு comment பண்ணுங்க. Subscribe பண்ணிக்கோங்க. Thank you! || Comment & Subscribe || end

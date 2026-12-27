@@ -2,11 +2,13 @@
 # desc: The 0% balance transfer math, fee vs interest, the payoff schedule, and five ways it goes wrong. Example terms. Educational only.
 # short: 1-5,9-19
 # src: https://www.consumerfinance.gov/ask-cfpb/
+# cuts: cuts/wallet010.txt
 [Hook | two credit cards with an arrow between them]
 You owe five thousand dollars at twenty two percent. A new card says, move it here, zero percent. || $5,000 at 22% → 0%? || big
 It sounds like a trick. Sometimes it's a gift. Sometimes it's a trap with a bow on it. || Gift or Trap? || big
 The difference is about four minutes of math. || 4 Minutes of Math || 
-Let's do it. This is Jeeva, welcome to Wallet and Wall Street. || Wallet & Wall Street || big
+Come on, let's find out. || Let's Find Out || 
+This is Jeeva, welcome to Wallet and Wall Street. || Welcome to Wallet & Wall Street || logo
 Education only. Terms here are examples, so read your own offer. || Education Only. Example Terms || 
 [Idea | water being poured from a leaking bucket to a solid one]
 Here's the idea. You move old debt to a new card with a zero percent period. || Move Old Debt to a 0% Card || flow
@@ -83,6 +85,8 @@ Twice what the transfer saved you. || Bigger than the Savings || big
 [Close | old card cut in half beside a closed book]
 So, three numbers decide it. The fee, the interest you'd pay anyway, and the monthly amount that finishes on time. || Fee, Interest, Monthly Amount || list
 If all three make sense, it's a gift. If not, leave the bow on. || Gift, or Leave it || big
+We'll look at the next topic in the next video. || Next Topic: Next Video ||
 Would you do it? Tell me yes, no, or, I need my calculator. || Yes, No, or Calculator? || big
-Next time, home insurance. Replacement cost against cash value, on the most expensive thing you own. || Next: Home Insurance || 
-Subscribe, and I'll see you there. || Subscribe || big
+[End | finger presses like, share, comment, subscribe one by one]
+Like this video, and share it with a friend. || Like & Share || end
+Tell me what you want next in the comments, and subscribe. Thank you! || Comment & Subscribe || end

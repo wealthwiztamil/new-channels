@@ -1,0 +1,25 @@
+# title: ஒரே நாள்ல ஒரு Website! AI வச்சு எப்படி பண்றது? #Shorts
+# full: gtc/002
+[Hook | shop shutter half open, phone showing an empty search result]
+ஒரு website பண்ண அவ்வளவு செலவாகுமா? Coding தெரியணுமா? || A Website: Costly? Hard? || big
+ஒரு customer உங்க கடை பேரை Google-ல search பண்றார். || Customer Searches Your Shop || 
+ஒண்ணுமே வரல. ஆனா பக்கத்து கடை வருது. || Nothing Found! || warn
+அவர் யார் கிட்ட போவார்? || Who Gets the Customer? || 
+[3 Prompt | laptop with an empty chat box beside a cup of tea]
+"எனக்கு ஒரு website பண்ணு." இப்படி சொன்னா என்ன வரும்? || "Make me a Website" || warn
+யாருக்கும் set ஆகாத ஒரு website வரும்! || Fits Nobody || warn
+Tailor கிட்ட "ஒரு சட்டை தை"-னு மட்டும் சொல்ற மாதிரி. அளவு இல்ல, colour இல்ல. || Tailor without Measurements || compare
+நல்ல prompt-ல 4 things இருக்கும். || A Good Prompt: 4 Things || big
+Who. நீங்க யார், என்ன business. || Who || list:1
+For whom. யார் பாக்க போறாங்க. || For Whom || list:2
+What. எந்த pages, எந்த services. || What || list:3
+Look. எந்த colour, எப்படி feel ஆகணும். || Look || list:4
+Example கேளுங்க. "நான் Coimbatore-ல cake shop வச்சிருக்கேன். கல்யாணம் பண்ற family-க்காக 4 pages website வேணும். || "4 Pages, for Wedding Families" || 
+Phone-ல நல்லா தெரியணும். மேல பெரிய call button வேணும். Pink and white colour." || "Phone First, Big Call Button" || 
+இப்போ வர்ற result-க்கும், முதல்ல வந்ததுக்கும் வித்தியாசம் பாருங்க! || Clear Prompt = Clear Result || tick
+முதல் தடவையிலயே perfect-ஆ வராது. "Button பெருசா வேணும்", "photo மேல வரணும்"-னு ஒவ்வொண்ணா சொல்லுங்க. || Fix One Thing at a Time || flow
+[Day plan | wall clock beside a day planner]
+ஒரு நாளை எப்படி பிரிக்கிறது? || One Day Plan || big
+[End | the full video itself: thumbnail, title, channel logo, a finger opens it; then like, share, save]
+இதோட மீதி, full video-ல இருக்கு. நம்ம YouTube channel, Galaxy Tech Corner-ல போய் பாருங்க! || முழு வீடியோ: Galaxy Tech Corner || fullvid
+Like பண்ணுங்க, share பண்ணுங்க, save பண்ணி வச்சுக்கோங்க. || Like, Share, Save || end

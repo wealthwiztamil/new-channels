@@ -1,6 +1,7 @@
 # title: கயிறு அறுந்தா Lift கீழ விழுமா? 1853-லயே பதில் கிடைச்சுடுச்சு!
 # desc: Lift எப்படி work ஆகுது, counterweight calculation, safety brake, lift நடுவுல நின்னா என்ன பண்ணணும். Nattu Boltu.
 # short: 1-7,24-37
+# cuts: cuts/nattu010.txt
 [Hook | lift cabin in a dark shaft with one rope snapped]
 10-வது மாடி. Lift-ல நீங்க மட்டும். திடீர்னு ஒரு சத்தம். கயிறு அறுந்துடுச்சு! || 10th Floor. The Rope Snaps! || big
 அடுத்து என்ன ஆகும்? Lift கீழ விழுமா? || Will it Fall? || quiz:?
@@ -8,7 +9,8 @@
 காரணம், 1853-ல ஒருத்தர் தன் உயிரை வச்சு பண்ண ஒரு demo. || One Man's Demo in 1853 || 
 அது என்னனு பாத்துட்டு, lift-ஐ வெட்டி உள்ள போகலாம். || Let's Cut the Lift Open || 
 கடைசியில, நடுவுல மாட்டிக்கிட்டா என்ன பண்ணணும்னும் சொல்றேன். || Stuck Inside? I'll Tell You What to Do || 
-Welcome to Nattu Boltu! || Nattu Boltu || big
+வாங்க, எப்படினு பாக்கலாம். || வாங்க, பாக்கலாம் || 
+Welcome to Nattu Boltu! || Welcome to Nattu Boltu || logo
 [Parts | tall shaft cutaway, cabin, pulley, ropes, counterweight]
 முதல்ல parts. மொத்தம் 5. || 5 Parts || big
 (gap)
@@ -109,6 +111,8 @@ Third, service date. Lift உள்ள, கடைசியா எப்போ se
 Summary. மறுபக்கம் எடை இருக்குறதால, motor-க்கு வேலை கம்மி. || Counterweight = Less Work || 
 வேகம் அதிகமானா, இரும்பு கை பிடிச்சுக்கும். || Too Fast = Jaws Grip || flow
 நின்னுடுச்சுனா, அமைதி, alarm, காத்திரு. || Calm, Alarm, Wait || flow
-உங்க வீட்டுல lift இருக்கா, படியா? Comment பண்ணுங்க. || Lift or Stairs? || big
 இதோட அடுத்த topic-ஐ, அடுத்த video-ல பாக்கலாம். || Next Topic: Next Video ||
-Subscribe and Follow பண்ண மறக்காதீங்க. Thank you! || Subscribe & Follow || big
+உங்க வீட்டுல lift இருக்கா, படியா? Comment பண்ணுங்க. || Lift or Stairs? || big
+[End | finger presses like, share, comment, subscribe one by one]
+Like பண்ணுங்க, share பண்ணுங்க. இதை save பண்ணி வச்சுக்கோங்க, future-ல use ஆகும். || Like, Share, Save || end
+Next என்ன video வேணும்னு comment பண்ணுங்க. Subscribe பண்ணிக்கோங்க. Thank you! || Comment & Subscribe || end

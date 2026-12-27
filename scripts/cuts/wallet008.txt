@@ -1,0 +1,18 @@
+# title: APR vs APY: The Bank Shows You Whichever Looks Better #Shorts
+# full: wallet/008
+[Hook | two bank posters side by side, one for savings, one for a card]
+Walk past a bank window. The savings poster says four percent, A P Y. || Savings: 4% APY || big
+The credit card poster says twenty two percent, A P R. || Card: 22% APR || big
+Why two different labels? Because the bank wants one number to look big, and the other to look small. || One Looks Big, One Looks Small || compare
+In that card's own language, your real yearly cost isn't twenty two. || Is it Really 22%? || quiz:?
+[Math | calculator on a desk with a coin stack growing]
+Let's build it slowly. One hundred dollars, twelve percent a year. || $100 at 12% || big
+If interest is added once a year, you get one hundred twelve. || Once a Year: $112 || calc:100*1.12=112
+Now add it every month. Twelve percent, divided by twelve, is one percent a month. || 12% ÷ 12 = 1% a Month || calc:12/12=1
+Month one, one hundred one. Month two, one hundred two dollars and one cent. || $101.00 → $102.01 || calc:101*1.01=102.01
+See that extra cent? That's interest on your interest. || That Extra Cent || big
+After twelve months, one hundred twelve dollars and sixty eight cents. || After 12 Months: $112.68 || calc:100*1.01**12=112.68
+So twelve percent A P R, compounded monthly, is twelve point six eight percent A P Y. || 12% APR = 12.68% APY || compare
+[End | the full video itself: thumbnail, title, channel logo, a finger opens it; then like, share, save]
+The rest is in the full video, on our YouTube channel, Wallet and Wall Street. || Full Video: Wallet & Wall Street || fullvid
+Like it, share it, and save it for later. || Like, Share, Save || end

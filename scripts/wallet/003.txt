@@ -2,11 +2,13 @@
 # desc: How the FICO score is weighted, credit utilization math, and habits that help. Educational only.
 # short: 1-4,18-27
 # src: https://www.myfico.com/CreditEducation/WhatsInYourScore.aspx
+# cuts: cuts/wallet003.txt
 [Hook | two identical houses side by side at dusk]
 Two neighbors. Same salary. Same house price. Same bank. || Same Salary, House, Bank || big
 Over thirty years, one of them pays about eighty five thousand dollars more. || $85,000 More || big
 The only difference is a three digit number. || One 3 Digit Number || 
-This is Jeeva, welcome to Wallet and Wall Street. || Wallet & Wall Street || big
+Come on, let's find out. || Let's Find Out || 
+This is Jeeva, welcome to Wallet and Wall Street. || Welcome to Wallet & Wall Street || logo
 Today, what's inside that number, and which part you can move fastest. Education only, not financial advice. || Education Only || 
 [Proof | mortgage papers and calculator]
 Let me show you that eighty five thousand first. These rates are made up, just to show the effect. || Example Rates || 
@@ -85,6 +87,8 @@ Step three. Find your statement closing date on each card, and pay a chunk befor
 And be careful with anyone who promises to erase accurate information. No one can legally promise that. || "We Erase Bad Credit" = Red Flag || warn
 [Close | keys on a table in front of a sunny window]
 So remember. Pay on time. Keep usage low. That's sixty five percent of the job. || On Time + Low Usage = 65% || big
+We'll look at the next topic in the next video. || Next Topic: Next Video ||
 Did you know about the statement date? Tell me, yes or no. || Yes or No? || big
-Next time, term life versus whole life. One costs a lot more. We'll find out what you get for it. || Next: Term vs Whole Life || 
-Subscribe, and I'll see you there. || Subscribe || big
+[End | finger presses like, share, comment, subscribe one by one]
+Like this video, and share it with a friend. || Like & Share || end
+Tell me what you want next in the comments, and subscribe. Thank you! || Comment & Subscribe || end

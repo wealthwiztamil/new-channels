@@ -2,12 +2,14 @@
 # desc: A simple four step way to size life insurance: debts, income, mortgage, education, minus savings and coverage you have. Worked family example, stay-at-home parents, laddering, work coverage, and mistakes. Educational only.
 # short: 1-6,12-28
 # src: https://content.naic.org/consumer/life-insurance.htm ; https://www.ssa.gov/survivor
+# cuts: cuts/wallet028.txt
 [Hook | napkin with a big ten written and crossed out]
 Ten times your salary. That's what everyone says. || "10 Times Your Salary" || big
 For one family, that's double what they need. For another, it leaves them broke in six years. || Too Much for One, Too Little for Another || warn
 A rule of thumb doesn't know if you have a mortgage. Or three kids. Or none. || It doesn't Know Your Life || compare
 So let's build your real number. Four letters. One napkin. || 4 Letters, 1 Napkin || big
-This is Jeeva, welcome to Wallet and Wall Street. Education only, not insurance advice. || Wallet & Wall Street || big
+Come on, let's find out. || Let's Find Out || 
+This is Jeeva, welcome to Wallet and Wall Street. || Welcome to Wallet & Wall Street || logo
 [First | empty chair at a dinner table]
 First question. Do you need any? || Do You Need Any? || big
 Life insurance isn't about you. It answers one thing. If you're gone, who can't pay the bills? || Who can't Pay the Bills? || big
@@ -103,6 +105,8 @@ Minus savings, minus coverage you own. || − Savings − Coverage || flow
 That's your number. Not a salesman's. || YOUR Number || big
 [Close | family photo on a fridge, napkin under a magnet]
 It takes ten minutes. And it's one of the kindest things you'll ever write on a napkin. || The Kindest Napkin You'll Write || big
+We'll look at the next topic in the next video. || Next Topic: Next Video ||
 Was your number bigger or smaller than you thought? Tell me below. || Bigger or Smaller? || big
-Next time, two friends, the same debt. One pays the smallest first, one the most expensive. Who wins? || Next: Snowball vs Avalanche ||
-Subscribe, and I'll see you there. || Subscribe || big
+[End | finger presses like, share, comment, subscribe one by one]
+Like this video, and share it with a friend. || Like & Share || end
+Tell me what you want next in the comments, and subscribe. Thank you! || Comment & Subscribe || end

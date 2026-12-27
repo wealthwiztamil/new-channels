@@ -1,0 +1,22 @@
+# title: Your Car is Gone, and You Still Owe $4,000. Gap Insurance Explained #Shorts
+# full: wallet/027
+[Hook | empty parking space with broken glass on the ground]
+Tuesday, eight A M. Marcus walks out to his car. It's gone. Stolen. || Stolen Overnight || big
+He has full coverage. So he's calm. || Full Coverage. He's Calm || compare
+Insurance pays twenty one thousand dollars. That's what the car was worth. || Insurance Pays: $21,000 || big
+His loan is twenty five thousand. || Loan Balance: $25,000 || big
+[Why | hole between two cliffs]
+That space in between is the gap. || The Space = the GAP || big
+Gap insurance is a small bridge over that hole. That's all it is. || Gap Insurance = a Small Bridge || compare
+[Full | total loss worksheet with four lines]
+Let's do Marcus's paperwork properly, because there's one more number. The deductible. || One More Number: the Deductible || big
+The car is worth twenty one thousand five hundred. His deductible is five hundred. So he gets twenty one thousand. || $21,500 − $500 = $21,000 || calc:21500-500=21000
+Gap pays the loan minus the car's value. Thirty five hundred. || $25,000 − $21,500 = $3,500 || calc:25000-21500=3500
+Some policies also cover the deductible. Some don't. Ask that exact question. || Deductible Covered? ASK || warn
+[Not | list with five red crosses]
+What gap doesn't do. || What it doesn't Do || big
+It doesn't buy you a new car. It pays the lender, not you. || Pays the Lender, not You || list:1
+It doesn't cover payments you missed, or late fees. || No Missed Payments, Late Fees || list:2
+[End | the full video itself: thumbnail, title, channel logo, a finger opens it; then like, share, save]
+The rest is in the full video, on our YouTube channel, Wallet and Wall Street. || Full Video: Wallet & Wall Street || fullvid
+Like it, share it, and save it for later. || Like, Share, Save || end

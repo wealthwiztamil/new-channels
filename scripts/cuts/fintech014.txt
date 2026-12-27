@@ -1,0 +1,22 @@
+# title: உங்க பணம் வர லேட் ஆனா 15% வட்டி! Mutual Fund-ல உங்க 8 உரிமைகள் #Shorts
+# full: fintech/014
+[Hook | wall clock and an empty bank passbook line]
+Fund-ஐ வித்தீங்க. 1 lakh rupees. ஒரு வாரம் ஆச்சு. பணம் வரல! || Sold ₹1 Lakh. A Week, No Money! || big
+நீங்க என்ன பண்ணுவீங்க? Agent-க்கு phone பண்ணி கெஞ்சுவீங்க. || Beg the Agent? || 
+வேண்டாம்! அவங்க உங்களுக்கு இவ்வளவு லேட்டுக்கு வட்டி கட்டணும். 15%! || They Owe You Interest: 15%! || big
+இது SEBI rule. நிறைய பேருக்கு தெரியாது. || A SEBI Rule Most People Miss || 
+[2 Rights A | charter paper with ticks]
+Right 2. லேட் ஆனா, வருஷத்துக்கு 15% interest. || Delay: 15% a Year || list:2
+Right 3. IDCW அறிவிச்சா, record date-ல இருந்து 7 working days-ல பணம். || IDCW: 7 Working Days || list:3
+Right 4. வாங்கினா, 5 working days-ல account statement. || Statement in 5 Working Days || list:4
+[Delay maths | calculator with days circled on a calendar]
+இப்போ அந்த 15%-ஐ calculate பண்ணலாம். || Calculate the 15% || big
+1 lakh rupees. 10 days லேட். || ₹1 Lakh, 10 Days Late || 
+1 lakh into 15%, 15,000. இது ஒரு வருஷத்துக்கு. || ₹1,00,000 × 15% = ₹15,000 a Year || calc:100000*0.15=15000
+15,000 divided by 365, ஒரு நாளைக்கு 41 rupees. || ₹15,000 ÷ 365 = ₹41 a Day || calc:15000/365=41.1
+41 into 10, சுமார் 411 rupees. || × 10 Days = ₹411 || calc:41.1*10=411
+சின்ன தொகை தான். ஆனா இது உங்க உரிமை. அதோட, இந்த பணம் fund-ல இருந்து வராது. AMC-யே கட்டணும்! || AMC Pays it, not the Fund! || big
+Shortcut. 1 lakh-க்கு, ஒரு நாளைக்கு, 41 rupees. || ₹1 Lakh = ₹41 a Day || big
+[End | the full video itself: thumbnail, title, channel logo, a finger opens it; then like, share, save]
+இதோட மீதி, full video-ல இருக்கு. நம்ம YouTube channel, Money Mastery Tamil-ல போய் பாருங்க! || முழு வீடியோ: Money Mastery Tamil || fullvid
+Like பண்ணுங்க, share பண்ணுங்க, save பண்ணி வச்சுக்கோங்க. || Like, Share, Save || end

@@ -2,6 +2,7 @@
 # desc: What gap insurance covers and doesn't, a worked total loss example, dealer price vs insurer price, who needs it, when to cancel for a refund, leases, and how to challenge a low total loss offer. Educational only.
 # short: 1-7,10-24
 # src: https://www.consumerfinance.gov/ask-cfpb/what-is-guaranteed-asset-protection-gap-insurance-en-797/
+# cuts: cuts/wallet027.txt
 [Hook | empty parking space with broken glass on the ground]
 Tuesday, eight A M. Marcus walks out to his car. It's gone. Stolen. || Stolen Overnight || big
 He has full coverage. So he's calm. || Full Coverage. He's Calm || compare
@@ -9,7 +10,8 @@ Insurance pays twenty one thousand dollars. That's what the car was worth. || In
 His loan is twenty five thousand. || Loan Balance: $25,000 || big
 So now he has no car. And a four thousand dollar bill for it. || $25,000 − $21,000 = $4,000 || calc:25000-21000=4000
 For about the price of a pizza a month, that could have been zero. || A Pizza a Month Could Fix it || tick
-This is Jeeva, welcome to Wallet and Wall Street. Education only, not insurance advice. || Wallet & Wall Street || big
+Come on, let's find out. || Let's Find Out || 
+This is Jeeva, welcome to Wallet and Wall Street. || Welcome to Wallet & Wall Street || logo
 [Why | hole between two cliffs]
 Car insurance pays what the car is worth today. Not what you paid. Not what you owe. || Pays Today's Value, not Your Loan || big
 And a new car loses value faster than most loans go down. || Value Falls Faster than the Loan || flow
@@ -91,6 +93,8 @@ And the best gap insurance? Not having a gap. || Best: No Gap at All || big
 Twenty percent down. A shorter loan. A car that's two or three years old. || 20% Down, Shorter Loan, Used Car || list
 [Close | Marcus with a used car and a small smile]
 Small bridge. Small price. For a short time. || Small Bridge, Short Time || big
+We'll look at the next topic in the next video. || Next Topic: Next Video ||
 Go look. Are you above water, or under? Tell me below. || Above Water or Under? || big
-Next time, how much life insurance do you actually need? Not ten times your salary. Let's build the real number. || Next: Your Life Insurance Number ||
-Subscribe, and I'll see you there. || Subscribe || big
+[End | finger presses like, share, comment, subscribe one by one]
+Like this video, and share it with a friend. || Like & Share || end
+Tell me what you want next in the comments, and subscribe. Thank you! || Comment & Subscribe || end

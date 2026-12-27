@@ -2,6 +2,7 @@
 # desc: NISM Series V-A: exit load rules with the 2026 cap, FIFO and SIP units, why loads exist, side pocketing or segregated portfolio explained with numbers, what to do if it happens, practice questions.
 # short: 1-7,34-50
 # src: https://www.tatamutualfund.com/blogs/segregated-portfolios-side-pocketing-debt-funds-explained ; https://www.sebi.gov.in/reports-and-statistics/publications/aug-2026/Chapter%2005.pdf
+# cuts: cuts/fintech025.txt
 [Hook | basket of tomatoes, one rotten, hands reaching]
 ஒரு கூடை தக்காளி. 100 pieces. அதுல 5 அழுகிடுச்சு. || 100 Tomatoes, 5 Rotten || big
 என்ன பண்ணுவீங்க? மொத்த கூடையையும் தூக்கி போடுவீங்களா? || Throw the Whole Basket? || quiz:No
@@ -10,7 +11,8 @@
 Mutual fund-லயும், ஒரு company பணத்தை தரலனா, இதையே தான் பண்றாங்க. || Funds do the Same with a Bad Bond || compare
 அதுக்கு பேரு side pocket. உங்க பணம் அதுல மாட்டினா என்ன ஆகும்? || SIDE POCKET: What Happens to You? || big
 அதுக்கு முன்னாடி, சீக்கிரம் கிளம்பினா வாங்குற அந்த exit load-ஐயும் முடிச்சுடலாம். || First, Exit Load || flow
-This is Jeeva, welcome to Money Mastery Tamil! || Money Mastery Tamil || big
+வாங்க, எப்படினு பாக்கலாம். || வாங்க, பாக்கலாம் || 
+This is Jeeva, welcome to Money Mastery Tamil! || Welcome to Money Mastery Tamil || logo
 இது ஒரு educational video மட்டும் தான். எந்த fund-ஐயும் recommend பண்ணல. || Educational Video Only ||
 NISM Series 5A, Mutual Fund exam. || NISM V-A || big
 இன்னைக்கு நாம 5 things பாக்கப் போறோம். || Today: 5 Things || big
@@ -188,6 +190,8 @@ Summary. சீக்கிரம் இறங்கினா, bus-க்கு 
 முதல்ல வந்தவர், முதல்ல வெளிய. || FIFO || list:2
 அழுகின தக்காளி தனியா. எல்லாருக்கும் சம பங்கு. || Rotten Tomato Aside, Equal Share || list:3
 இது educational video மட்டும் தான். முதலீடு பண்றதுக்கு முன்னாடி, SEBI registered adviser கிட்ட கேளுங்க. || Educational Only. Consult a SEBI Registered Adviser ||
-Side pocket-ங்கிற word-ஐ இதுக்கு முன்னாடி கேள்விப்பட்டிருக்கீங்களா? Yes, no comment பண்ணுங்க. || Heard of Side Pocket Before? || big
 இதோட அடுத்த topic-ஐ, அடுத்த video-ல பாக்கலாம். || Next Topic: Next Video ||
-Subscribe and Follow பண்ண மறக்காதீங்க. Thank you! || Subscribe & Follow || big
+Side pocket-ங்கிற word-ஐ இதுக்கு முன்னாடி கேள்விப்பட்டிருக்கீங்களா? Yes, no comment பண்ணுங்க. || Heard of Side Pocket Before? || big
+[End | finger presses like, share, comment, subscribe one by one]
+பிடிச்சிருந்தா ஒரு like பண்ணிடுங்க, friends-க்கும் share பண்ணுங்க. || Like & Share பண்ணுங்க || end
+Next என்ன video வேணும்னு comment பண்ணுங்க. Subscribe பண்ணிக்கோங்க. Thank you! || Comment & Subscribe || end

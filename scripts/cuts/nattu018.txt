@@ -1,0 +1,21 @@
+# title: Gas Cylinder-ல இருக்கிறது Gas இல்ல! உள்ள என்ன இருக்கு? #Shorts
+# full: nattu/018
+[Hook | red cylinder in a kitchen, x-ray view showing liquid]
+உங்க வீட்டு gas cylinder-ஐ ஆட்டி பாருங்க. உள்ள ஏதோ தண்ணி மாதிரி ஆடுதா? || Something Splashes Inside! || big
+Gas cylinder-ல gas இல்ல. பெரும்பாலும் தண்ணி மாதிரி ஒரு திரவம் தான்! || Mostly LIQUID, not Gas! || big
+அந்த திரவம் எப்படி அடுப்புல நெருப்பா வருது? || How does it Become a Flame? || big
+Cylinder மேல ஒரு எழுத்து, ஒரு number இருக்கும். அதை படிக்கலனா ஆபத்து. அதையும் சொல்றேன். || A Secret Code on the Ring || big
+[Squeeze | big balloon being pressed into a small bottle]
+ஒரு கூட்டமான bus-ஐ யோசிங்க. எல்லாரும் நெருங்கி நின்னா, நிறைய பேர் போகலாம். || Like a Crowded Bus || compare
+1 litre திரவம், வெளிய வந்தா சுமார் 250 litres gas ஆகும்! || 1 Litre Liquid = about 250 Litres Gas! || big
+Cylinder-ல 14.2 kilos. சுமார் 26 litres திரவம். || 14.2 kg = about 26 Litres || calc:14.2/0.55=25.8
+Gas-ஆ மாறினா? 26 into 250, 6,500 litres! || 26 × 250 = 6,500 Litres of Gas! || calc:26*250=6500
+அதாவது, ஆறரை தண்ணி tank அளவு gas, உங்க அடுப்படி மூலையில! || 6.5 Water Tanks in a Corner! || calc:6500/1000=6.5
+[Boil | cutaway of cylinder: liquid below, gas above, bubbles]
+நீங்க அடுப்பை திறந்ததும் என்ன நடக்குது? || You Turn the Knob... || big
+Cylinder உள்ள, கீழ திரவம். மேல கொஞ்சம் gas. || Liquid Below, Gas on Top || list
+மேல இருக்குற gas முதல்ல வெளிய போகும். || Top Gas Goes Out || flow
+அழுத்தம் குறையும். உடனே கீழ இருக்குற திரவம் கொதிச்சு, புது gas கொடுக்கும். || Pressure Drops, Liquid Boils || flow
+[End | the full video itself: thumbnail, title, channel logo, a finger opens it; then like, share, save]
+இதோட மீதி, full video-ல இருக்கு. நம்ம YouTube channel, Nattu Boltu-ல போய் பாருங்க! || முழு வீடியோ: Nattu Boltu || fullvid
+Like பண்ணுங்க, share பண்ணுங்க, save பண்ணி வச்சுக்கோங்க. || Like, Share, Save || end

@@ -1,0 +1,23 @@
+# title: 2:59 PM vs 3:01 PM. 2 Minutes-ல விலை மாறும்! #Shorts
+# full: fintech/023
+[Hook | two friends at phones, wall clock near three]
+ரெண்டு friends. ஒரே fund, ஒரே நாள், ஒரே பணம். || 2 Friends, Same Fund, Same Day || big
+ஒருத்தர் 2:59 PM-க்கு வாங்கினார். இன்னொருத்தர் 3:01 PM-க்கு. || 2:59 PM vs 3:01 PM || compare
+அடுத்த நாள் பாத்தா, units வேற வேற! || Next Day: Different Units! || big
+ஏன்? அந்த 2 minutes-ல என்ன நடந்துச்சு? || What Happened in 2 Minutes? || big
+[1 Three | post box with collection time written on it]
+3 PM-க்குள்ள வந்தா, இன்னைக்கு NAV. || By 3 PM → TODAY's NAV || list:1
+3 PM தாண்டினா, அடுத்த business day NAV. || After 3 PM → NEXT Business Day's NAV || list:2
+இது equity, debt, hybrid எல்லாத்துக்கும். Liquid, overnight மட்டும் வேற. || Equity, Debt, Hybrid. Not Liquid, Overnight || tick
+வாங்குறதுக்கும் 3, விக்கிறதுக்கும் 3. || Buying 3 PM. Selling 3 PM || big
+[Maths | two unit statements side by side]
+அந்த ரெண்டு friends-க்கு calculation. 2 people-ம் 1 lakh. || Both Invest ₹1 Lakh || big
+இன்னைக்கு NAV, 50. நாளைக்கு NAV, 51. || Today ₹50, Tomorrow ₹51 || compare
+2:59 friend. 1 lakh divided by 50. 2,000 units. || 2:59 → 2,000 Units || calc:100000/50=2000
+3:01 friend. 1 lakh divided by 51. சுமார் 1,960.8 units. || 3:01 → 1,960.8 Units || calc:100000/51=1960.8
+39 units குறைவு! || 39 Units Fewer! || calc:2000-1960.8=39.2
+ஆனா அடுத்த நாள் market விழுந்திருந்தா? 3:01 friend-க்கு லாபம்! || If the Market had Fallen? 3:01 Wins! || compare
+அதனால இது நல்லது, கெட்டது இல்ல. விதி மட்டும். || Not Good or Bad. Just a Rule || big
+[End | the full video itself: thumbnail, title, channel logo, a finger opens it; then like, share, save]
+இதோட மீதி, full video-ல இருக்கு. நம்ம YouTube channel, Money Mastery Tamil-ல போய் பாருங்க! || முழு வீடியோ: Money Mastery Tamil || fullvid
+Like பண்ணுங்க, share பண்ணுங்க, save பண்ணி வச்சுக்கோங்க. || Like, Share, Save || end

@@ -1,0 +1,20 @@
+# title: A $4,200 Hospital Bill, One Phone Call, a Different Number #Shorts
+# full: wallet/021
+[Hook | envelope with a red due stamp on a kitchen table]
+Elena opens an envelope. Four thousand two hundred dollars. Due in thirty days. || $4,200. Due in 30 Days || big
+She reaches for her credit card. || She Reaches for Her Card || warn
+Stop. That's the most expensive thing she could do. || Stop! || warn
+Instead, she makes one phone call, and asks for one piece of paper. || One Call. One Paper || big
+[Itemized | long receipt unrolling from a table]
+Did you even get this? || Never Received? || list:2
+Is this the right number of days? || Right Number of Days? || list:3
+Elena finds the same scan, listed two times. Six hundred fifty dollars, gone. || Duplicate Scan: −$650 || calc:4200-650=3550
+Now it's thirty five fifty. || $3,550 || big
+[Aid | hospital lobby with a small sign on the wall]
+Rule three. And this is the one people miss. || The One People Miss || big
+Most hospitals in America are nonprofits. In return for paying less tax, they must have a financial assistance policy. || Nonprofit Hospitals MUST Have an Aid Policy || big
+It's sometimes called charity care. And it isn't only for people with no income. || Charity Care: not Only for No Income || compare
+Many working families qualify for a discount. Each hospital sets its own line. || Many Working Families Qualify || tick
+[End | the full video itself: thumbnail, title, channel logo, a finger opens it; then like, share, save]
+The rest is in the full video, on our YouTube channel, Wallet and Wall Street. || Full Video: Wallet & Wall Street || fullvid
+Like it, share it, and save it for later. || Like, Share, Save || end

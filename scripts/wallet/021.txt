@@ -2,6 +2,7 @@
 # desc: How to check, question and lower a US medical bill: itemized bill, explanation of benefits, financial assistance at nonprofit hospitals, the $400 estimate rule, interest free plans and what to say on the call. Educational only.
 # short: 1-7,18-32
 # src: https://www.cms.gov/medical-bill-rights ; https://www.consumerfinance.gov/about-us/blog/are-you-getting-the-help-with-your-medical-bills-you-are-entitled-to
+# cuts: cuts/wallet021.txt
 [Hook | envelope with a red due stamp on a kitchen table]
 Elena opens an envelope. Four thousand two hundred dollars. Due in thirty days. || $4,200. Due in 30 Days || big
 She reaches for her credit card. || She Reaches for Her Card || warn
@@ -9,7 +10,8 @@ Stop. That's the most expensive thing she could do. || Stop! || warn
 Instead, she makes one phone call, and asks for one piece of paper. || One Call. One Paper || big
 A few weeks later, she owes eleven hundred and thirty. || She Owes $1,130 || big
 She's not special. She just knew the order. || She Knew the Order || big
-This is Jeeva, welcome to Wallet and Wall Street. Education only, not legal or financial advice. || Wallet & Wall Street || big
+Come on, let's find out. || Let's Find Out || 
+This is Jeeva, welcome to Wallet and Wall Street. || Welcome to Wallet & Wall Street || logo
 [First | three papers laid side by side]
 Rule one. The first bill is not the final bill. Don't pay it yet. || First Bill ≠ Final Bill || big
 It's often printed before your insurance has finished. || Often Before Insurance Finishes || flow
@@ -89,6 +91,8 @@ Five. Get it in writing, then pay. || In Writing, then Pay || list:5
 [Close | envelope marked paid, sunlight on the table]
 And please, never skip care because you're afraid of the bill. || Never Skip Care || big
 There's help. You just have to ask in the right order. || Ask in the Right Order || tick
+We'll look at the next topic in the next video. || Next Topic: Next Video ||
 Has a bill ever dropped after you called? Tell us what you said. || Did a Call Ever Work? || big
-Next time, a college account that can turn into a retirement account. || Next: The 529 Plan ||
-Subscribe, and I'll see you there. || Subscribe || big
+[End | finger presses like, share, comment, subscribe one by one]
+Like this video, and share it with a friend. || Like & Share || end
+Tell me what you want next in the comments, and subscribe. Thank you! || Comment & Subscribe || end

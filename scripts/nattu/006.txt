@@ -1,13 +1,14 @@
 # title: ஒரு விரல் அழுத்தினா 150 Kilo வண்டி நிக்குது! Disc Brake எப்படி Work ஆகுது
 # desc: Hydraulic pressure calculation, disc vs drum brake, ABS, stopping distance, brake pad care. Nattu Boltu.
 # short: 1-5,14-26
+# cuts: cuts/nattu006.txt
 [Hook | hand on a brake lever, front wheel with a shining disc]
 Bike-ம் நீங்களும் சேர்த்து 200 kilos. 60 kilometre speed. || 200 kg at 60 km/h || big
 அதை நிறுத்துறது உங்க 2 விரல்! || Stopped by 2 Fingers! || big
 அந்த 2 விரலுக்கு, இவ்வளவு பலம் எங்க இருந்து வந்துச்சு? || Where does the Force Come From? || big
 பதில், ஒரு சின்ன குழாய்க்குள்ள இருக்குற சில துளி எண்ணெய். || A Little Oil in a Thin Pipe || 
 இன்னைக்கு brake-ஐ வெட்டி, உள்ள போய் பாக்கலாம். || Let's Look Inside || 
-Welcome to Nattu Boltu! || Nattu Boltu || big
+Welcome to Nattu Boltu! || Welcome to Nattu Boltu || logo
 [Parts | cutaway of master cylinder, hose, caliper, pads and disc]
 முதல்ல parts. மொத்தம் 5. || 5 Parts || big
 (gap)
@@ -114,6 +115,8 @@ Summary. விரல், lever, எண்ணெய், pad, disc. || Finger →
 5 kilos உள்ள, 200 kilos வெளிய. || 5 kg In, 200 kg Out || big
 Speed double, தூரம் 4 times. || Double Speed, 4 Times Distance || big
 இந்த video ஒருத்தரை 2 seconds gap விட வச்சா கூட, எனக்கு சந்தோஷம். || Leave a 2 Second Gap || tick
-உங்க bike-ல disc-ஆ, drum-ஆ? Comment பண்ணுங்க. || Disc or Drum? || big
 இதோட அடுத்த topic-ஐ, அடுத்த video-ல பாக்கலாம். || Next Topic: Next Video ||
-Subscribe and Follow பண்ண மறக்காதீங்க. Thank you! || Subscribe & Follow || big
+உங்க bike-ல disc-ஆ, drum-ஆ? Comment பண்ணுங்க. || Disc or Drum? || big
+[End | finger presses like, share, comment, subscribe one by one]
+Like பண்ணுங்க, share பண்ணுங்க. இதை save பண்ணி வச்சுக்கோங்க, future-ல use ஆகும். || Like, Share, Save || end
+Next என்ன video வேணும்னு comment பண்ணுங்க. Subscribe பண்ணிக்கோங்க. Thank you! || Comment & Subscribe || end

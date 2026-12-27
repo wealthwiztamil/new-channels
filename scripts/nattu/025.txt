@@ -1,6 +1,7 @@
 # title: கொசு உங்களை மட்டும் ஏன் கடிக்குது? அது 50 அடி தூரத்துல இருந்தே கண்டுபிடிக்கும்!
 # desc: கொசு நம்மளை எப்படி கண்டுபிடிக்குது, கடிக்கிற ஊசி, ஏன் அரிக்குது, coil, liquid, bat எப்படி வேலை செய்யுது, voltage calculation, கொசு வளராம தடுக்க, dengue warning. Nattu Boltu.
 # short: 1-6,8-24
+# cuts: cuts/nattu025.txt
 [Hook | dark bedroom, tiny mosquito shadow, one of two sleepers scratching]
 ஒரே room. 2 people தூங்குறாங்க. ஒருத்தரை மட்டும் கொசு கடிச்சு எடுக்குது! || 2 Sleep. Only ONE Gets Bitten! || big
 அவர் ரத்தம் இனிப்பா? இல்ல! || Sweet Blood? || quiz:No
@@ -8,7 +9,8 @@
 உண்மையான காரணம், அவர் விடுற மூச்சு, உடம்பு சூடு, வாசனை! || Breath, Body Heat, Smell! || big
 கொசு, இருட்டுலயே 50 feet தூரத்துல இருந்து உங்களை கண்டுபிடிக்கும். எப்படி? || Finds You from 50 Feet in the Dark! || big
 அப்புறம், அந்த bat உள்ள எத்தனை volts இருக்கு தெரியுமா? || How Many Volts in That Bat? || big
-Welcome to Nattu Boltu! || Nattu Boltu || big
+வாங்க, எப்படினு பாக்கலாம். || வாங்க, பாக்கலாம் || 
+Welcome to Nattu Boltu! || Welcome to Nattu Boltu || logo
 [Hunt | mosquito following a trail of breath, then heat]
 கொசு ஒரு detective மாதிரி. 3 clues வச்சு கண்டுபிடிக்கும். || A Detective with 3 Clues || big
 (gap)
@@ -123,6 +125,8 @@ Doctor கிட்ட கேக்காம aspirin, ibuprofen போடாத�
 Summary. மூச்சு, வாசனை, சூடு. அது தான் அதோட map. || Breath, Smell, Heat || list
 Bat ஒரு கொசுவை கொல்லும். தேங்கின தண்ணியை கொட்டினா, ஆயிரத்தை தடுக்கும்! || The Bat Kills One. Emptying Water Stops Thousands! || big
 இந்த Sunday, 10 minutes. வீட்டை சுத்தி பாருங்க. || This Sunday: 10 Minutes || tick
-உங்க வீட்டுல கொசுவுக்கு பிடிச்சவர் யார்? Tag பண்ணுங்க! || Who's the Mosquito's Favourite? || big
 இதோட அடுத்த topic-ஐ, அடுத்த video-ல பாக்கலாம். || Next Topic: Next Video ||
-Subscribe and Follow பண்ண மறக்காதீங்க. Thank you! || Subscribe & Follow || big
+உங்க வீட்டுல கொசுவுக்கு பிடிச்சவர் யார்? Tag பண்ணுங்க! || Who's the Mosquito's Favourite? || big
+[End | finger presses like, share, comment, subscribe one by one]
+Like பண்ணுங்க, share பண்ணுங்க. இதை save பண்ணி வச்சுக்கோங்க, future-ல use ஆகும். || Like, Share, Save || end
+Next என்ன video வேணும்னு comment பண்ணுங்க. Subscribe பண்ணிக்கோங்க. Thank you! || Comment & Subscribe || end

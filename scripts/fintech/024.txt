@@ -2,6 +2,7 @@
 # desc: NISM Series V-A: Base Expense Ratio from April 2026, slabs, TER split into four lines, slab calculation, what 1% costs over 20 years, direct vs regular, and practice questions.
 # short: 1-7,16-30
 # src: https://upstox.com/learning-center/personal-finance/sebi-mutual-fund-rules-2026/article-1563/ ; https://dhanvantree.com/knowledge-base/expense-ratio/ ; https://krishnavriddhicapital.com/research/expense-ratio-rewritten-2026/
+# cuts: cuts/fintech024.txt
 [Hook | hotel bill showing one total, then splitting into lines]
 Hotel-ல சாப்பிட்டீங்க. Bill வருது. 1,000 rupees. அவ்வளவு தான், விவரம் இல்ல. || Hotel Bill: ₹1,000. No Details || big
 சாப்பாடு எவ்வளவு, tax எவ்வளவு, service எவ்வளவு? தெரியாது! || Food? Tax? Service? || quiz:?
@@ -9,7 +10,8 @@ Hotel-ல சாப்பிட்டீங்க. Bill வருது. 1,000 r
 Mutual fund fees-ம், March 2026 வரைக்கும் இப்படி தான் இருந்துச்சு. || Fund Fees were Like This Until March 2026 || compare
 April 1, 2026-ல இருந்து, bill-ஐ பிரிச்சு காட்டணும்! || From 1 April 2026: Show Each Line! || big
 அது உங்க பணத்துக்கு எவ்வளவு முக்கியம்? 1% fees, 20 years-ல எவ்வளவு சாப்பிடும்? || How Much does 1% Eat in 20 Years? || big
-This is Jeeva, welcome to Money Mastery Tamil! || Money Mastery Tamil || big
+வாங்க, எப்படினு பாக்கலாம். || வாங்க, பாக்கலாம் || 
+This is Jeeva, welcome to Money Mastery Tamil! || Welcome to Money Mastery Tamil || logo
 இது ஒரு educational video மட்டும் தான். எந்த fund-ஐயும் recommend பண்ணல. || Educational Video Only ||
 NISM Series 5A, Mutual Fund exam. || NISM V-A || big
 இன்னைக்கு நாம 5 things பாக்கப் போறோம். || Today: 5 Things || big
@@ -93,7 +95,7 @@ Third, உங்க மதிப்பால பெருக்குங்க. 
 அந்த 300-க்கு உங்களுக்கு என்ன சேவை கிடைக்குது? இதை கேளுங்க. || What do You Get for ₹300? || big
 Regular plan-ல இருந்தா, உங்க distributor உங்களுக்கு phone பண்றாரா? Review பண்றாரா? || Does Your Distributor Review it? || compare
 [Sip cost | small coins falling from a growing jar]
-SIP-க்கும் இதை பாத்துடலாம். மாசம் 5,000. 25 years. || SIP ₹5,000 a Month, 25 Years || big
+SIP-க்கும் இதை பாத்துரலாம். மாசம் 5,000. 25 years. || SIP ₹5,000 a Month, 25 Years || big
 நீங்க போடுறது மொத்தம் 15 lakh. || You Put In: ₹15 Lakh || calc:5000*12*25=1500000
 Direct, 12%-னு கற்பனை. சுமார் 93 lakh 94 thousand. || At 12%: ₹93.9 Lakh || calc:5000*((1.01)**300-1)/0.01/100000=93.94
 Regular, 11%-னு கற்பனை. சுமார் 78 lakh 81 thousand. || At 11%: ₹78.8 Lakh || calc:5000*((1+0.11/12)**300-1)/(0.11/12)/100000=78.8
@@ -186,6 +188,8 @@ Summary. BER சாப்பாடு. TER மொத்த bill. || BER = Food, 
 2.10, 1.90, slab slab-ஆ. Index 0.90. || 2.10, 1.90 ... Index 0.90 || list
 சின்ன ஓட்டை, பெரிய நஷ்டம். || Tiny Hole, Big Loss || big
 இது educational video மட்டும் தான். முதலீடு பண்றதுக்கு முன்னாடி, SEBI registered adviser கிட்ட கேளுங்க. || Educational Only. Consult a SEBI Registered Adviser ||
-உங்க fund-ஓட TER எவ்வளவு? பாத்து comment பண்ணுங்க. || Your Fund's TER? || big
 இதோட அடுத்த topic-ஐ, அடுத்த video-ல பாக்கலாம். || Next Topic: Next Video ||
-Subscribe and Follow பண்ண மறக்காதீங்க. Thank you! || Subscribe & Follow || big
+உங்க fund-ஓட TER எவ்வளவு? பாத்து comment பண்ணுங்க. || Your Fund's TER? || big
+[End | finger presses like, share, comment, subscribe one by one]
+பிடிச்சிருந்தா ஒரு like பண்ணிடுங்க, friends-க்கும் share பண்ணுங்க. || Like & Share பண்ணுங்க || end
+Next என்ன video வேணும்னு comment பண்ணுங்க. Subscribe பண்ணிக்கோங்க. Thank you! || Comment & Subscribe || end

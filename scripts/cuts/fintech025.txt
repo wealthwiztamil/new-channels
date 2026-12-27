@@ -1,0 +1,24 @@
+# title: ஒரு அழுகின தக்காளி, மொத்த கூடையும் போச்சா? Side Pocket #Shorts
+# full: fintech/025
+[Hook | basket of tomatoes, one rotten, hands reaching]
+ஒரு கூடை தக்காளி. 100 pieces. அதுல 5 அழுகிடுச்சு. || 100 Tomatoes, 5 Rotten || big
+என்ன பண்ணுவீங்க? மொத்த கூடையையும் தூக்கி போடுவீங்களா? || Throw the Whole Basket? || quiz:No
+(gap)
+மாட்டீங்க! அந்த 5-ஐ தனியா எடுத்து வைப்பீங்க. || Keep the 5 Aside! || big
+[2 FIFO | queue at a ration shop, first person leaving]
+FIFO, tax-க்கும் இதே தான். Tax topic-ல பாப்போம். || Same Rule for Tax || compare
+[Compare | two exits: short road with a toll, long road free]
+ஒரு நடைமுறை கேள்வி. 1 year ஆக இன்னும் 5 days இருக்கு. இப்போ விக்கலாமா? || 5 Days Before 1 Year: Sell Now? || big
+2 lakh மதிப்பு. இப்போ வித்தா 2,000 rupees load. || Now: ₹2,000 Load || calc:200000*0.01=2000
+5 days காத்திருந்தா, load இல்ல. || Wait 5 Days: Zero || compare
+ஆனா அந்த 5 days-ல market 2% decrease ஆனா? 4,000 போகும். || But a 2% Fall = ₹4,000 || calc:200000*0.02=4000
+அப்போ சரியான பதில்? அவசரம் இல்லனா காத்திருங்க. ஆனா load-ஐ மட்டும் பாத்து முடிவு பண்ணாதீங்க. || Usually Wait, but Load isn't Everything || big
+[3 Story | company building with a closed gate, bond paper torn]
+Number 3. இப்போ அந்த தக்காளி கதை. || The Tomato Story || big
+ஒரு debt fund. 100 crore. 20 companies-க்கு கடன் கொடுத்திருக்கு. || Debt Fund: ₹100 Crore, 20 Companies || big
+அதுல ஒரு company, 5 crore. அது வட்டி கொடுக்கல. Default! || One Company, ₹5 Crore: DEFAULT! || warn
+இப்போ என்ன நடக்கும்? விவரம் தெரிஞ்ச பெரிய investors, முதல்ல ஓடுவாங்க! || Big Investors Run First! || flow
+அவங்களுக்கு பணம் கொடுக்க, fund நல்ல bonds-ஐ விக்கும். || Good Bonds are Sold to Pay Them || flow
+[End | the full video itself: thumbnail, title, channel logo, a finger opens it; then like, share, save]
+இதோட மீதி, full video-ல இருக்கு. நம்ம YouTube channel, Money Mastery Tamil-ல போய் பாருங்க! || முழு வீடியோ: Money Mastery Tamil || fullvid
+Like பண்ணுங்க, share பண்ணுங்க, save பண்ணி வச்சுக்கோங்க. || Like, Share, Save || end

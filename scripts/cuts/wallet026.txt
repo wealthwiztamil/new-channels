@@ -1,0 +1,22 @@
+# title: Fixed Mortgage, But the Payment Went Up $200. Why? #Shorts
+# full: wallet/026
+[Hook | letter from a mortgage company opened at breakfast]
+Rosa has a fixed rate mortgage. Fixed. For thirty years. || Fixed for 30 Years || big
+Then a letter comes. Her payment is going up two hundred dollars a month. || +$200 a Month || warn
+She calls, angry. Isn't it fixed? || "Isn't it Fixed?" || big
+The answer is yes. And also, no. || Yes. And No || big
+[Four | payment envelope split into four]
+Your city sets one. Your insurer sets the other. Your lender just collects them. || City and Insurer Decide. Lender Collects || flow
+That collecting jar is called escrow. || The Jar = Escrow || big
+[Jar | glass jar filling monthly, emptied twice a year]
+Here's how the jar works. || How the Jar Works || big
+Rosa's property tax is forty two hundred a year. Insurance is eighteen hundred. || Tax $4,200 + Insurance $1,800 || big
+Six thousand dollars. Divided by twelve, that's five hundred a month into the jar. || $6,000 ÷ 12 = $500 a Month || calc:(4200+1800)/12=500
+When the bills come, the lender pays them from the jar. || Lender Pays from the Jar || flow
+It's helpful. Nobody likes a four thousand dollar surprise in December. || No December Surprise || tick
+[Jump | same jar, water line below a mark]
+Now this year. The city raised her tax to forty eight hundred. Insurance jumped to twenty four hundred. || Tax $4,800 + Insurance $2,400 || warn
+The new total is seventy two hundred. The lender still paid both bills. || New Total: $7,200 || calc:4800+2400=7200
+[End | the full video itself: thumbnail, title, channel logo, a finger opens it; then like, share, save]
+The rest is in the full video, on our YouTube channel, Wallet and Wall Street. || Full Video: Wallet & Wall Street || fullvid
+Like it, share it, and save it for later. || Like, Share, Save || end

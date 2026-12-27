@@ -2,13 +2,15 @@
 # desc: NISM Series V-A: Types of risks and measures of risk. Inflation, liquidity, credit, market, interest rate risk, standard deviation calculation, beta, practice questions.
 # short: 1-5,60-74
 # src: https://www.nism.ac.in/curriculum-mutual-fund-distributors/
+# cuts: cuts/fintech006.txt
 [Hook | seven shadows standing around a treasure box]
 உங்க பணப்பெட்டியை சுத்தி, இப்போ 7 thieves நிக்கிறாங்க. || 7 Thieves Around Your Money || big
 FD-ல போட்டா, அதுல சில பேர் வருவாங்க. Share-ல போட்டா, வேற சில பேர். || FD or Share: Someone is Always There || 
 எங்க போட்டாலும், யாராவது ஒரு திருடன் இருப்பான். Risk இல்லாத இடமே இல்ல! || No Place without Risk || big
 ஆனா ஒவ்வொரு திருடனோட முகமும் தெரிஞ்சா, நீங்க பூட்டு போட முடியும். || Know the Face, Choose the Lock || 
 இன்னைக்கு 7 people-ஐயும் பிடிச்சு, அவங்களை அளக்கிற கணக்கையும் கத்துக்கலாம். || Catch All 7 + Measure Them || 
-This is Jeeva, welcome to Money Mastery Tamil! || Money Mastery Tamil || big
+வாங்க, எப்படினு பாக்கலாம். || வாங்க, பாக்கலாம் || 
+This is Jeeva, welcome to Money Mastery Tamil! || Welcome to Money Mastery Tamil || logo
 இது ஒரு educational video மட்டும் தான். எதையும் recommend பண்ணல. || Educational Video Only || 
 NISM Series 5A, Mutual Fund exam. Types of risk. || Risk || big
 இன்னைக்கு நாம 4 things பாக்கப் போறோம். || Today: 4 Things || big
@@ -176,4 +178,6 @@ Standard deviation, சிதறல். Beta, market-ஓட ஆட்டம். 
 Rate increase, bond price decrease. || Rate Up, Price Down || list:3
 இதோட அடுத்த topic-ஐ, அடுத்த video-ல பாக்கலாம். || Next Topic: Next Video ||
 இந்த 7 thieves-ல, உங்க பணத்தை அதிகம் எடுத்தவன் யாரு? Comment பண்ணுங்க. || Which Thief Hit You? || big
-இது ஒரு educational video மட்டும் தான். Subscribe and Follow பண்ண மறக்காதீங்க. Thank you! || Subscribe & Follow || big
+[End | finger presses like, share, comment, subscribe one by one]
+பிடிச்சிருந்தா ஒரு like பண்ணிடுங்க, friends-க்கும் share பண்ணுங்க. || Like & Share பண்ணுங்க || end
+Next என்ன video வேணும்னு comment பண்ணுங்க. Subscribe பண்ணிக்கோங்க. Thank you! || Comment & Subscribe || end

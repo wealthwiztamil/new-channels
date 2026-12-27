@@ -1,12 +1,14 @@
 # title: Gas Cylinder-ல இருக்கிறது Gas இல்ல! உள்ள என்ன இருக்கு?
 # desc: LPG cylinder உள்ள திரவமா எப்படி இருக்கு, regulator வேலை, எவ்வளவு மிச்சம்னு கண்டுபிடிக்கிற trick, test due date படிக்கிறது எப்படி, leak ஆனா என்ன செய்யணும், 1906, gas மிச்சம் பண்ணும் tips. Nattu Boltu.
 # short: 1-6,8-22
+# cuts: cuts/nattu018.txt
 [Hook | red cylinder in a kitchen, x-ray view showing liquid]
 உங்க வீட்டு gas cylinder-ஐ ஆட்டி பாருங்க. உள்ள ஏதோ தண்ணி மாதிரி ஆடுதா? || Something Splashes Inside! || big
 Gas cylinder-ல gas இல்ல. பெரும்பாலும் தண்ணி மாதிரி ஒரு திரவம் தான்! || Mostly LIQUID, not Gas! || big
 அந்த திரவம் எப்படி அடுப்புல நெருப்பா வருது? || How does it Become a Flame? || big
 Cylinder மேல ஒரு எழுத்து, ஒரு number இருக்கும். அதை படிக்கலனா ஆபத்து. அதையும் சொல்றேன். || A Secret Code on the Ring || big
-Welcome to Nattu Boltu! || Nattu Boltu || big
+வாங்க, எப்படினு பாக்கலாம். || வாங்க, பாக்கலாம் || 
+Welcome to Nattu Boltu! || Welcome to Nattu Boltu || logo
 [Squeeze | big balloon being pressed into a small bottle]
 LPG-னா, Liquefied Petroleum Gas. அழுத்தி திரவமாக்கின gas. || LPG = Gas Pressed into Liquid || big
 ஏன் திரவமாக்கணும்? இடம் மிச்சம் பண்ண! || Why? To Save Space! || big
@@ -128,6 +130,8 @@ Tube-ல ISI mark, date பாருங்க. வெடிப்பு இர�
 [Summary | blue flame under a pot, calm kitchen]
 Summary. உள்ள இருக்குறது திரவம். வெளிய வரும்போது தான் gas. || Liquid Inside, Gas Outside || compare
 Leak ஆனா, switch தொடாதே, கதவை திற, 1906. || No Switch, Open Doors, 1906 || flow
-இப்போவே உங்க cylinder code-ஐ பாருங்க. A, B, C, D, எது? Comment பண்ணுங்க! || Your Code? Comment! || big
 இதோட அடுத்த topic-ஐ, அடுத்த video-ல பாக்கலாம். || Next Topic: Next Video ||
-Subscribe and Follow பண்ண மறக்காதீங்க. Thank you! || Subscribe & Follow || big
+இப்போவே உங்க cylinder code-ஐ பாருங்க. A, B, C, D, எது? Comment பண்ணுங்க! || Your Code? Comment! || big
+[End | finger presses like, share, comment, subscribe one by one]
+Like பண்ணுங்க, share பண்ணுங்க. இதை save பண்ணி வச்சுக்கோங்க, future-ல use ஆகும். || Like, Share, Save || end
+Next என்ன video வேணும்னு comment பண்ணுங்க. Subscribe பண்ணிக்கோங்க. Thank you! || Comment & Subscribe || end

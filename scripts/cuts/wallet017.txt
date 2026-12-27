@@ -1,0 +1,19 @@
+# title: The 1% Fee That Can Cost More Than a House #Shorts
+# full: wallet/017
+[Hook | two identical houses, one slowly fading away]
+Two sisters invest the same money, in the same market, for thirty years. || Same Money, Same Market, 30 Years || big
+One ends up with one hundred twenty thousand dollars more. || $120,000 Apart || big
+She wasn't smarter. She didn't pick better stocks. || Not Smarter || big
+She just paid a smaller fee. A fee her sister never saw on any bill. || A Fee with No Bill || warn
+[Math | calculator between two buckets]
+Maya's fund charges one twentieth of one percent. She keeps six point nine five. || Maya: 0.05% Fee → 6.95% || compare
+Nina's fund charges one percent. She keeps six. || Nina: 1% Fee → 6% || compare
+After thirty years, Maya has about six hundred eighty four thousand. || Maya: $684,000 || big
+Nina has about five hundred sixty two thousand. || Nina: $562,000 || big
+The difference is one hundred twenty two thousand dollars. || Gap: $122,000 || calc:684000-562000=122000
+And they each put in one hundred ninety thousand. So the fee ate more than half of what Nina ever saved. || Each Put In $190,000 || calc:10000+500*360=190000
+One percent sounds small, because we compare it with a hundred. Compare it with your return. || Compare with Your Return || big
+One out of seven is fourteen percent of your growth. Every year. || 1 ÷ 7 = 14% of Your Growth || calc:1/7=0.143
+[End | the full video itself: thumbnail, title, channel logo, a finger opens it; then like, share, save]
+The rest is in the full video, on our YouTube channel, Wallet and Wall Street. || Full Video: Wallet & Wall Street || fullvid
+Like it, share it, and save it for later. || Like, Share, Save || end

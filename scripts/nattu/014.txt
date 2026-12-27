@@ -1,6 +1,7 @@
 # title: Mixie Blade கூர்மையா இருக்கா? தொட்டு பாருங்க, ஷாக் ஆவீங்க!
 # desc: Mixer grinder எப்படி work ஆகுது, universal motor, coupler, carbon brush, overload switch, ஏன் சத்தம், எப்படி care பண்றது. Nattu Boltu.
 # short: 1-6,10-22
+# cuts: cuts/nattu014.txt
 [Hook | turmeric root falling into a mixer jar]
 கல் மாதிரி இருக்குற மஞ்சளை, 1 minute-ல தூளாக்குது mixie. || Hard Turmeric → Powder in 1 Minute || big
 Blade கத்தி மாதிரி கூர்மையா இருக்கும்-னு நினைக்கிறீங்களா? || Sharp as a Knife? || quiz:?
@@ -8,7 +9,7 @@ Blade கத்தி மாதிரி கூர்மையா இருக�
 இல்ல! பல mixie blade, விரலை வெட்டுற அளவு கூட கூர்மை இல்ல. மழுங்கலா தான் இருக்கும்! || No! Most are Blunt! || big
 அப்போ எப்படி அரைக்குது? வேகத்துல! || Then How? Speed! || big
 Unplug பண்ணிட்டு பாருங்க, இன்னைக்கு அந்த வேகத்தோட ரகசியத்தை பாக்கலாம். || Unplug First, then Look || warn
-Welcome to Nattu Boltu! || Nattu Boltu || big
+Welcome to Nattu Boltu! || Welcome to Nattu Boltu || logo
 [Speed maths | calculator with a spinning blade]
 முதல்ல calculation. Mixie motor, சுமார் 18,000 RPM. || Motor: about 18,000 RPM || big
 18,000 divided by 60, ஒரு second-ல 300 rounds! || 18,000 ÷ 60 = 300 Rounds a Second! || calc:18000/60=300
@@ -114,6 +115,8 @@ Blade-ஐ கூர்மை ஆக்க ஒரு trick. கொஞ்சம்
 Summary. கூர்மை இல்ல, வேகம். 270 kilometre speed. || Not Sharp. Fast! || big
 சுழல் இழுக்கும், கோடுகள் திருப்பும். || Whirlpool Pulls, Ridges Return || flow
 Coupler உடைஞ்சா, அது தன் கடமையை செஞ்சுடுச்சு. || Broken Coupler = Did its Duty || compare
-உங்க வீட்டு mixie எத்தனை years ஓடுது? Comment பண்ணுங்க. || How Old is Your Mixie? || big
 இதோட அடுத்த topic-ஐ, அடுத்த video-ல பாக்கலாம். || Next Topic: Next Video ||
-Subscribe and Follow பண்ண மறக்காதீங்க. Thank you! || Subscribe & Follow || big
+உங்க வீட்டு mixie எத்தனை years ஓடுது? Comment பண்ணுங்க. || How Old is Your Mixie? || big
+[End | finger presses like, share, comment, subscribe one by one]
+Like பண்ணுங்க, share பண்ணுங்க. இதை save பண்ணி வச்சுக்கோங்க, future-ல use ஆகும். || Like, Share, Save || end
+Next என்ன video வேணும்னு comment பண்ணுங்க. Subscribe பண்ணிக்கோங்க. Thank you! || Comment & Subscribe || end

@@ -2,6 +2,7 @@
 # desc: NISM Series V-A practice test: 20 questions on NAV, applicable NAV, cut-off times, BER slabs, exit load, stamp duty and side pocketing, every answer worked out with a shortcut.
 # short: 1-6,9-24
 # src: https://www.nism.ac.in/curriculum-mutual-fund-distributors/ ; https://dhanvantree.com/knowledge-base/expense-ratio/
+# cuts: cuts/fintech026.txt
 [Hook | calculator, pencil and a timer on a desk]
 NISM exam-ல நிறைய பேர் எங்க marks விடுறாங்க தெரியுமா? || Where do People Lose Marks? || quiz:Sums
 (gap)
@@ -9,7 +10,8 @@ Calculation-ல! கஷ்டம்-ங்கிறதால இல்ல. ப�
 இன்னைக்கு அந்த பயத்தை 20 questions-ல முடிச்சுடலாம். || Finish That Fear in 20 Questions || big
 முதல் question ரொம்ப easy. கடைசி question, உண்மையான exam level. || Easy to Exam Level || flow
 ஒவ்வொண்ணுக்கும் ஒரு shortcut-ம் சொல்றேன். || A Shortcut for Each || tick
-This is Jeeva, welcome to Money Mastery Tamil! || Money Mastery Tamil || big
+வாங்க, எப்படினு பாக்கலாம். || வாங்க, பாக்கலாம் || 
+This is Jeeva, welcome to Money Mastery Tamil! || Welcome to Money Mastery Tamil || logo
 இது ஒரு educational video மட்டும் தான். || Educational Video Only ||
 NISM Series 5A, practice test. Paper, pen, calculator, ready? || Practice: Ready? || big
 (gap)
@@ -205,6 +207,8 @@ Score எண்ணுங்க. || Count Your Score || big
 12-க்கு கீழ. கவலை வேண்டாம். நாளைக்கு இதே 20-ஐ மறுபடியும் போடுங்க. நிச்சயம் கூடும். || Under 12: Same 20 Again Tomorrow || list:3
 [Close | calculator switched off, smile]
 இது educational video மட்டும் தான். முதலீடு பண்றதுக்கு முன்னாடி, SEBI registered adviser கிட்ட கேளுங்க. || Educational Only. Consult a SEBI Registered Adviser ||
-கடைசி question சரியா வந்துச்சா? Comment பண்ணுங்க. || Did You Get Q20? || big
 இதோட அடுத்த topic-ஐ, அடுத்த video-ல பாக்கலாம். || Next Topic: Next Video ||
-Subscribe and Follow பண்ண மறக்காதீங்க. Thank you! || Subscribe & Follow || big
+கடைசி question சரியா வந்துச்சா? Comment பண்ணுங்க. || Did You Get Q20? || big
+[End | finger presses like, share, comment, subscribe one by one]
+பிடிச்சிருந்தா ஒரு like பண்ணிடுங்க, friends-க்கும் share பண்ணுங்க. || Like & Share பண்ணுங்க || end
+Next என்ன video வேணும்னு comment பண்ணுங்க. Subscribe பண்ணிக்கோங்க. Thank you! || Comment & Subscribe || end

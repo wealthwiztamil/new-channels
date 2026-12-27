@@ -2,13 +2,15 @@
 # desc: NISM Series V-A: applicable NAV and cut-off times in 2026 for equity, debt, liquid and overnight funds, when money must reach, SIP dates, holidays, switches, with timelines, memory trick and practice questions.
 # short: 1-7,18-32
 # src: https://www.bajajamc.com/knowledge-centre/articles/mutual-fund-cut-off-time-and-its-significance ; https://www.tatamutualfund.com/blogs/what-mutual-fund-cut-time-and-why-it-important
+# cuts: cuts/fintech023.txt
 [Hook | two friends at phones, wall clock near three]
 ரெண்டு friends. ஒரே fund, ஒரே நாள், ஒரே பணம். || 2 Friends, Same Fund, Same Day || big
 ஒருத்தர் 2:59 PM-க்கு வாங்கினார். இன்னொருத்தர் 3:01 PM-க்கு. || 2:59 PM vs 3:01 PM || compare
 அடுத்த நாள் பாத்தா, units வேற வேற! || Next Day: Different Units! || big
 ஏன்? அந்த 2 minutes-ல என்ன நடந்துச்சு? || What Happened in 2 Minutes? || big
 இதுக்கு பேரு cut off time. Exam-ல கண்டிப்பா வரும். || Cut-off Time: a Sure Exam Topic || warn
-This is Jeeva, welcome to Money Mastery Tamil! || Money Mastery Tamil || big
+வாங்க, எப்படினு பாக்கலாம். || வாங்க, பாக்கலாம் || 
+This is Jeeva, welcome to Money Mastery Tamil! || Welcome to Money Mastery Tamil || logo
 இது ஒரு educational video மட்டும் தான். எந்த fund-ஐயும் recommend பண்ணல. || Educational Video Only ||
 NISM Series 5A, Mutual Fund exam. || NISM V-A || big
 இன்னைக்கு நாம 5 things பாக்கப் போறோம். || Today: 5 Things || big
@@ -193,6 +195,8 @@ Summary. மத்த எல்லா fund-க்கும், 3 PM. Order-ம�
 Liquid வாங்க, 1:30. நேத்து NAV. || Liquid Buy: 1:30, Yesterday's NAV || list:2
 Overnight online விக்க, 7 PM. || Overnight Online Sell: 7 PM || list:3
 இது educational video மட்டும் தான். முதலீடு பண்றதுக்கு முன்னாடி, SEBI registered adviser கிட்ட கேளுங்க. || Educational Only. Consult a SEBI Registered Adviser ||
-நாலாவது question சரியா சொன்னீங்களா? உண்மையை comment பண்ணுங்க! || Did You Get Q4? || big
 இதோட அடுத்த topic-ஐ, அடுத்த video-ல பாக்கலாம். || Next Topic: Next Video ||
-Subscribe and Follow பண்ண மறக்காதீங்க. Thank you! || Subscribe & Follow || big
+நாலாவது question சரியா சொன்னீங்களா? உண்மையை comment பண்ணுங்க! || Did You Get Q4? || big
+[End | finger presses like, share, comment, subscribe one by one]
+பிடிச்சிருந்தா ஒரு like பண்ணிடுங்க, friends-க்கும் share பண்ணுங்க. || Like & Share பண்ணுங்க || end
+Next என்ன video வேணும்னு comment பண்ணுங்க. Subscribe பண்ணிக்கோங்க. Thank you! || Comment & Subscribe || end

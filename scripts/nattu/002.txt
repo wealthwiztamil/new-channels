@@ -2,13 +2,14 @@
 # desc: தக்காளி விதை முளைக்கிறதுல இருந்து பழம் வரைக்கும் உள்ள நடக்கிற science, வீட்டுல வளர்க்கிறது எப்படி, பூ உதிர்றது, அடி அழுகல் எப்படி தடுக்கிறது.
 # short: 1-5,14-26
 # src: https://gardening.cals.cornell.edu/ ; https://extension.usu.edu/yardandgarden/research/tomatoes-in-the-garden
+# cuts: cuts/nattu002.txt
 [Hook | one tomato seed on a fingertip, a basket of tomatoes behind]
 இந்த விதையோட எடை, சுமார் 3 milligrams. ஒரு மணல் துகளை விட கொஞ்சம் தான் பெருசு. || One Seed: about 3 mg || big
 இதே விதை, சில மாசத்துல உங்களுக்கு 3 kilos தக்காளி தரலாம். || Can Give 3 kg of Tomatoes || big
 அதாவது அதோட எடையை விட 10 lakh மடங்கு! || 30,00,000 mg ÷ 3 mg = 10 Lakh Times || calc:3000000/3=1000000
 இவ்வளவும் எங்க இருந்து வந்துச்சு? மண்ணுல இருந்தா? இல்ல! || From the Soil? No! || big
 பதில் உங்களுக்கு ஆச்சரியமா இருக்கும். உள்ள போய் பாக்கலாம். || Let's Look Inside || 
-Welcome to Nattu Boltu! || Nattu Boltu || big
+Welcome to Nattu Boltu! || Welcome to Nattu Boltu || logo
 [Inside seed | giant cutaway of a tomato seed with a curled baby plant]
 முதல்ல விதையை வெட்டி பாக்கலாம். உள்ள 3 things இருக்கு. || Inside: 3 Things || big
 (gap)
@@ -106,6 +107,8 @@ Summary. விதைக்குள்ள ஒரு குட்டி செ�
 இலை, காத்தையும் வெளிச்சத்தையும் sugar-ஆ மாத்துது. || Leaf: Air + Light → Sugar || flow
 ஒரே மாதிரி தண்ணி, 6 hours வெயில், ஒரு குச்சி. இது போதும். || Even Water, 6 Hours Sun, a Stick || list
 அடுத்த முறை தக்காளி சட்னி சாப்பிடும்போது, நீங்க சாப்பிடுறது காத்தும் வெளிச்சமும்னு ஞாபகம் வச்சுக்கோங்க! || You're Eating Air and Sunlight! || big
-உங்க வீட்டுல என்ன செடி இருக்கு? Comment பண்ணுங்க. || Which Plant is at Your Home? || big
 இதோட அடுத்த topic-ஐ, அடுத்த video-ல பாக்கலாம். || Next Topic: Next Video ||
-Subscribe and Follow பண்ண மறக்காதீங்க. Thank you! || Subscribe & Follow || big
+உங்க வீட்டுல என்ன செடி இருக்கு? Comment பண்ணுங்க. || Which Plant is at Your Home? || big
+[End | finger presses like, share, comment, subscribe one by one]
+Like பண்ணுங்க, share பண்ணுங்க. இதை save பண்ணி வச்சுக்கோங்க, future-ல use ஆகும். || Like, Share, Save || end
+Next என்ன video வேணும்னு comment பண்ணுங்க. Subscribe பண்ணிக்கோங்க. Thank you! || Comment & Subscribe || end

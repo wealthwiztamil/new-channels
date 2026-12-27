@@ -2,6 +2,7 @@
 # desc: NISM Series V-A: SID, SAI and KIM explained with a marriage biodata story, what each contains, update timelines, a 10 minute reading order, red flags, memory tricks and practice questions.
 # short: 1-7,22-36
 # src: https://www.nism.ac.in/curriculum-mutual-fund-distributors/ ; https://www.sebi.gov.in/sebi_data/mutualfundfile/sep-2026/1789024197462.pdf ; https://bullwiser.com/nism-va/chapter-5-scheme-related-information/
+# cuts: cuts/fintech016.txt
 [Hook | thick stack of paper beside a small cup of tea]
 Read all scheme related documents carefully. இந்த line-ஐ எத்தனை times கேட்டிருப்பீங்க? || "Read All Documents Carefully" || big
 உண்மையை சொல்லுங்க. ஒரு முறையாவது படிச்சிருக்கீங்களா? || Ever Read One? Honestly? || quiz:No
@@ -10,7 +11,8 @@ Read all scheme related documents carefully. இந்த line-ஐ எத்த�
 ஆனா அதுல நமக்கு வேண்டியது, சுமார் 8 pages தான்! || You Need only about 8 Pages! || big
 அந்த 8 pages எங்க இருக்கு? 10 minutes-ல எப்படி படிக்கிறது? || Where are They? || big
 இதை கத்துக்கிட்டா, exam marks-ம் வரும், பணமும் பத்திரம். || Exam Marks + Safer Money || tick
-This is Jeeva, welcome to Money Mastery Tamil! || Money Mastery Tamil || big
+வாங்க, எப்படினு பாக்கலாம். || வாங்க, பாக்கலாம் || 
+This is Jeeva, welcome to Money Mastery Tamil! || Welcome to Money Mastery Tamil || logo
 இது ஒரு educational video மட்டும் தான். எந்த fund-ஐயும் recommend பண்ணல. || Educational Video Only ||
 NISM Series 5A, Mutual Fund exam. Scheme related information. || Scheme Related Information || big
 இன்னைக்கு நாம 4 things பாக்கப் போறோம். || Today: 4 Things || big
@@ -200,6 +202,8 @@ Summary. SID மாப்பிள்ளை. SAI குடும்பம். KI
 SID, KIM half yearly. SAI yearly. || Half Yearly, Half Yearly, Yearly || list
 Scroll இல்ல, search. 10 minutes போதும். || Search, 10 Minutes || tick
 இது educational video மட்டும் தான். முதலீடு பண்றதுக்கு முன்னாடி, SEBI registered adviser கிட்ட கேளுங்க. || Educational Only. Consult a SEBI Registered Adviser ||
-Homework. ஒரு SID-ஐ download பண்ணி, அந்த ஒரு line-ஐ comment-ல எழுதுங்க. || Homework: Your One Line || big
 இதோட அடுத்த topic-ஐ, அடுத்த video-ல பாக்கலாம். || Next Topic: Next Video ||
-Subscribe and Follow பண்ண மறக்காதீங்க. Thank you! || Subscribe & Follow || big
+Homework. ஒரு SID-ஐ download பண்ணி, அந்த ஒரு line-ஐ comment-ல எழுதுங்க. || Homework: Your One Line || big
+[End | finger presses like, share, comment, subscribe one by one]
+பிடிச்சிருந்தா ஒரு like பண்ணிடுங்க, friends-க்கும் share பண்ணுங்க. || Like & Share பண்ணுங்க || end
+Next என்ன video வேணும்னு comment பண்ணுங்க. Subscribe பண்ணிக்கோங்க. Thank you! || Comment & Subscribe || end

@@ -1,13 +1,15 @@
 # title: உங்க உயிர், ஒரு உள்ளங்கை அளவு Rubber மேல! Tyre ரகசியம்
 # desc: Tyre எப்படி எடையை தாங்குது, contact patch calculation, ஏன் கருப்பு, கோடுகள் எதுக்கு, tyre மேல இருக்கிற எண்களை படிக்கிறது எப்படி, manufacturing date, pressure, care tips. Nattu Boltu.
 # short: 1-7,9-22
+# cuts: cuts/nattu015.txt
 [Hook | motorbike at speed, close on the tyre touching the road]
 60 kilometre speed-ல bike ஓட்டுறீங்க. Road-ஐ தொடுறது எவ்வளவு இடம் தெரியுமா? || How Much Tyre Touches the Road? || big
 உங்க உள்ளங்கை அளவு. அவ்வளவு தான்! || Just Your Palm! || big
 அந்த உள்ளங்கை அளவு rubber தான், உங்களை நிறுத்துது, திருப்புது, காப்பாத்துது. || It Stops, Turns and Saves You || big
 உள்ள இருக்குறது வெறும் காத்து. அது எப்படி 200 kilo-வை தாங்குது? || Only Air Inside. How does it Hold 200 kg? || big
 அதோட, tyre மேல ஒரு secret date இருக்கு. அதை படிக்கிறது எப்படி-னு கடைசியில சொல்றேன். || A Secret Date on Every Tyre || big
-Welcome to Nattu Boltu! || Nattu Boltu || big
+வாங்க, எப்படினு பாக்கலாம். || வாங்க, பாக்கலாம் || 
+Welcome to Nattu Boltu! || Welcome to Nattu Boltu || logo
 [Air | cutaway of a tyre with air particles hitting the walls]
 காத்து எப்படி எடையை தாங்கும்? || How can Air Hold Weight? || big
 ஒரு பலூனை ஊதுங்க. மேல ஒரு book வைங்க. பலூன் கொஞ்சம் அமுங்கும், ஆனா தாங்கும். || A Balloon can Hold a Book || compare
@@ -121,6 +123,8 @@ Number 5, திடீர் brake, திடீர் start வேண்டா�
 [Summary | bike parked at sunset, clean tyre in front]
 Summary. ஒரு உள்ளங்கை இடம் தான் உங்களை காப்பாத்துது. || One Palm Keeps You Safe || big
 கோடு மழைக்கு. கருப்பு பலத்துக்கு. 4 digits வயசுக்கு. || Grooves: Rain. Black: Strength. 4 Digits: Age || list
-இப்போவே கீழ போய், உங்க tyre-ஓட அந்த 4 digits-ஐ பாருங்க. Comment பண்ணுங்க! || Your 4 Digits? Comment! || big
 இதோட அடுத்த topic-ஐ, அடுத்த video-ல பாக்கலாம். || Next Topic: Next Video ||
-Subscribe and Follow பண்ண மறக்காதீங்க. Thank you! || Subscribe & Follow || big
+இப்போவே கீழ போய், உங்க tyre-ஓட அந்த 4 digits-ஐ பாருங்க. Comment பண்ணுங்க! || Your 4 Digits? Comment! || big
+[End | finger presses like, share, comment, subscribe one by one]
+Like பண்ணுங்க, share பண்ணுங்க. இதை save பண்ணி வச்சுக்கோங்க, future-ல use ஆகும். || Like, Share, Save || end
+Next என்ன video வேணும்னு comment பண்ணுங்க. Subscribe பண்ணிக்கோங்க. Thank you! || Comment & Subscribe || end
