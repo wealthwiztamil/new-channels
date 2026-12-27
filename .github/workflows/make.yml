@@ -6,6 +6,8 @@ on:
     inputs:
       what: {description: "channel and number, for example: nattu 1", required: true}
       only: {description: "empty = everything; short = only the Shorts", default: ""}
+      check: {description: "yes = not to Telegram: an encrypted copy for the one who checks it (key tools/check.pem)", default: ""}
+      send: {description: "yes = draw nothing, send the kept video to Telegram with the OK button", default: ""}
       silent: {description: "yes = try without the voice, nothing is kept or sent", default: ""}
 permissions: {contents: write}
 concurrency: {group: "make-${{ inputs.what }}", cancel-in-progress: true}
@@ -19,19 +21,21 @@ jobs:
       - uses: actions/checkout@v5
         with: {ref: engine, path: eng}
       - name: The recorded voice (private)
-        if: inputs.silent != 'yes'
+        if: inputs.silent != 'yes' && inputs.send != 'yes'
         env: {T: "${{ secrets.OLD_REPO_READ_TOKEN }}"}
         run: |
           [ -n "$T" ] || { echo "OLD_REPO_READ_TOKEN is not in Secrets yet"; exit 1; }
           git clone -q --depth 1 -b new-channels-voices "https://x-access-token:$T@github.com/wealthwiztamil/tamil-shorts" /home/claude/voicestore 2>/dev/null || { echo "voice store not readable"; exit 1; }
           rm -rf /home/claude/voicestore/.git
       - name: Tools
+        if: inputs.send != 'yes'
         run: |
           mv eng/* /home/claude/; ln -s "$PWD" /home/claude/new-channels
           sudo apt-get update -qq; sudo apt-get install -y -qq ffmpeg >/dev/null
           python3 -m pip install -q --break-system-packages playwright numpy scipy soundfile
           python3 -m playwright install --with-deps chromium >/dev/null
       - name: Draw
+        if: inputs.send != 'yes'
         env: {WHAT: "${{ inputs.what }}", ONLY: "${{ inputs.only }}", ALLOW_MISSING: "${{ inputs.silent }}"}
         run: |
           set -- $WHAT; c=$1; n=$(printf %03d "$2"); case "$c" in fintech|gtc|wallet|vazhi|nattu|kalam) ;; *) echo "unknown channel"; exit 1;; esac
@@ -40,11 +44,25 @@ jobs:
           for i in $L; do echo "== $i"; bash /home/claude/v3/cloud.sh "$i" /tmp/out.mp4 && mv /tmp/out.mp4 "/tmp/stock/$(cat /tmp/key).mp4" || bad=1; done
           [ -f "/home/claude/v3/logo/thumb_$c.jpg" ] && [ -f "/tmp/stock/${c}_$n.mp4" ] && cp "/home/claude/v3/logo/thumb_$c.jpg" "/tmp/stock/${c}_$n.jpg"
           ls -la /tmp/stock; echo "KEY=stock-$c-$n" >> "$GITHUB_ENV"; exit $bad
-      - if: inputs.silent != 'yes'
+      - if: inputs.silent != 'yes' && inputs.send != 'yes'
         uses: actions/cache/save@v4
         with: {path: /tmp/stock, key: "${{ env.KEY }}-${{ github.run_id }}"}
+      - name: Encrypted copy for checking
+        if: inputs.check == 'yes'
+        run: |
+          mkdir /tmp/chk; for f in /tmp/stock/*.mp4; do openssl cms -encrypt -binary -stream -aes256 -in "$f" -outform DER -out "/tmp/chk/$(basename "$f").enc" tools/check.pem; done
+      - if: inputs.check == 'yes'
+        uses: actions/upload-artifact@v4
+        with: {name: check, path: /tmp/chk, retention-days: 1, compression-level: 0}
+      - if: inputs.send == 'yes'
+        env: {WHAT: "${{ inputs.what }}"}
+        id: k
+        run: set -- $WHAT; echo "key=stock-$1-$(printf %03d "$2")-" >> "$GITHUB_OUTPUT"
+      - if: inputs.send == 'yes'
+        uses: actions/cache/restore@v4
+        with: {path: /tmp/stock, key: "${{ steps.k.outputs.key }}none", restore-keys: "${{ steps.k.outputs.key }}", fail-on-cache-miss: true}
       - name: To Telegram and into the stock
-        if: inputs.silent != 'yes'
+        if: inputs.silent != 'yes' && inputs.check != 'yes'
         env:
           TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
           ALERT_BOT_TOKEN: ${{ secrets.ALERT_BOT_TOKEN }}
@@ -56,7 +74,7 @@ jobs:
           git add state/work.json; git commit -q -m "Video ready: $WHAT" || exit 0
           for i in 1 2 3; do git pull -q --rebase && git push -q && exit 0; sleep 5; done; exit 1
       - name: Say why it did not come
-        if: failure() && inputs.silent != 'yes'
+        if: failure() && inputs.silent != 'yes' && inputs.check != 'yes'
         env:
           ALERT_BOT_TOKEN: ${{ secrets.ALERT_BOT_TOKEN }}
           TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}

@@ -1,0 +1,23 @@
+name: Files to Telegram
+# Sends the documents, the presentation and the skill file to the owner's chat.
+on:
+  workflow_dispatch:
+permissions: {contents: read}
+jobs:
+  send:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v5
+      - env: {T: "${{ secrets.ALERT_BOT_TOKEN }}", C: "${{ secrets.TELEGRAM_CHAT_ID }}"}
+        run: |
+          bad=0; s() { mkdir -p /tmp/s; cp "docs/files/$1" "/tmp/s/$2"; c=$(curl -sS --retry 4 --retry-all-errors --retry-delay 8 -o /dev/null -w '%{http_code}' --form-string chat_id="$C" --form-string caption="$3" -F "document=@\"/tmp/s/$2\"" "https://api.telegram.org/bot$T/sendDocument" || true); echo "$1 $c"; [ "$c" = 200 ] || bad=1; sleep 2; }
+          s Presentation.pptx "YouTube Instagram Automation using Claude.pptx" "🎤 Presentation, 46 slides"
+          s Presentation.pdf "YouTube Instagram Automation using Claude.pdf" "🎤 அதே presentation, PDF"
+          s 1-setup.pdf "1 Setup step by step.pdf" "1️⃣ எல்லாம் எப்படி பண்ணினோம்"
+          s 2-fix.pdf "2 Problems and changes.pdf" "2️⃣ பிரச்சனை வந்தா, மாத்தணும்னா"
+          s 3-plan.pdf "3 Plan and content.pdf" "3️⃣ Plan, எல்லா தலைப்பும்"
+          s 4-report.pdf "4 Growth report.pdf" "4️⃣ வளர்ச்சி report"
+          s Handover.pdf "Handover for any AI.pdf" "🤖 வேற AI-க்கு கொடுக்க"
+          s youtube-automation.skill "youtube-automation.skill" "🧩 Claude skill file"
+          exit $bad
