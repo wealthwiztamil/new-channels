@@ -25,7 +25,7 @@ jobs:
           D=$(q "$U/subdomain" | python3 -c "import json,sys;print((json.load(sys.stdin).get('result') or {}).get('subdomain') or '')")
           if [ -z "$D" ]; then D="galaxy-$(printf %s "$A" | sha256sum | cut -c1-8)"; q -X PUT "$U/subdomain" -H 'Content-Type: application/json' -d "{\"subdomain\":\"$D\"}" | ok subdomain; fi
           q -X POST "$U/scripts/my-channels/subdomain" -H 'Content-Type: application/json' -d '{"enabled":true}' | ok open
-          W="https://my-channels.$D.workers.dev"; for i in $(seq 20); do [ "$(curl -sS -o /dev/null -w '%{http_code}' $W || true)" = 200 ] && break; sleep 6; done; curl -sS $W; echo
+          W="https://my-channels.$D.workers.dev"; for i in $(seq 40); do [ "$(curl -sS -o /dev/null -w "%{http_code}" $W 2>/dev/null || true)" = 200 ] && break; sleep 9; done; curl -sS $W; echo
           [ "$(curl -sS -o /dev/null -w '%{http_code}' -X POST $W/app -d '{}')" = 403 ] && echo "a stranger is refused"
           curl -sS "https://api.telegram.org/bot$TG/setWebhook" --form-string url="$W/tg" --form-string secret_token="$S" --form-string 'allowed_updates=["message","callback_query"]' --form-string drop_pending_updates=false; echo
           echo "{\"url\":\"$W\"}" > state/worker.json; git config user.name "github-actions[bot]"; git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
