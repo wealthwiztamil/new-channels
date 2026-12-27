@@ -1,6 +1,8 @@
 {
  "fintech": {
-  "voice_running": [],
+  "voice_running": [
+   2
+  ],
   "voice_done": [],
   "rendering": [
    1
@@ -9,7 +11,9 @@
   "posted": {}
  },
  "gtc": {
-  "voice_running": [],
+  "voice_running": [
+   2
+  ],
   "voice_done": [],
   "rendering": [
    1
@@ -18,7 +22,9 @@
   "posted": {}
  },
  "wallet": {
-  "voice_running": [],
+  "voice_running": [
+   2
+  ],
   "voice_done": [],
   "rendering": [],
   "ready": [],
@@ -37,7 +43,9 @@
   "failed": []
  },
  "vazhi": {
-  "voice_running": [],
+  "voice_running": [
+   2
+  ],
   "voice_done": [],
   "rendering": [
    1
