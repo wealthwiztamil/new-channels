@@ -8,7 +8,7 @@ For any person or AI account (Claude, ChatGPT or other) that takes over this wor
 |---|---|
 | YouTube upload keys | all six right: private test upload 27 Dec 13:32 IST, each clip landed on its own channel (Money Mastery Tamil, Galaxy Tech Corner, Wallet & Wall Street, Vazhithondral, Nattu Boltu, Zero Light Tamil) |
 | Instagram through Buffer | four new accounts connected, see below |
-| Scripts | Money Mastery 30, வழித்தோன்றல் 30, Wallet 30, Nattu Boltu 30, separate Shorts 30, Galaxy Tech Corner 1, Zero Light Tamil 0 (topics ready) |
+| Scripts | Money Mastery 30, வழித்தோன்றல் 30, Wallet 30, Nattu Boltu 30, separate Shorts 30, Galaxy Tech Corner 1, Zero Light Tamil 1 |
 | First video, `fintech/001` | voice recorded, a few lines being recorded again, then the final edit, then the owner's approval |
 | Automatic nightly work (voice, edit, upload) | not built yet |
 | Daily Telegram message | written; sends once the Telegram secrets are added |
@@ -22,7 +22,7 @@ For any person or AI account (Claude, ChatGPT or other) that takes over this wor
 2. For every new key run the workflow **Private test upload** and check that it landed on the right channel (the upload permission cannot show which channel a key belongs to) and that YouTube does not lock it.
 3. Build the nightly chain: voice on Kaggle, edit on GitHub Actions, upload, Reel, `state/work.json`.
 4. First videos of Galaxy Tech Corner and Wallet, then வழித்தோன்றல் and Nattu Boltu, then Zero Light Tamil. Each gets its own pictures and look.
-5. The remaining 29 Galaxy Tech Corner scripts and the 30 scripts of Zero Light Tamil.
+5. The remaining 29 Galaxy Tech Corner scripts and the remaining 29 scripts of Zero Light Tamil.
 6. The website, then the Jobs & Career channel.
 
 ## Channels
