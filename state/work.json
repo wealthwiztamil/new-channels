@@ -47,11 +47,12 @@
    2
   ],
   "voice_done": [],
-  "rendering": [
+  "rendering": [],
+  "ready": [
    1
   ],
-  "ready": [],
-  "posted": {}
+  "posted": {},
+  "failed": []
  },
  "nattu": {
   "voice_running": [],
