@@ -1,29 +1,66 @@
-# Handover
+# Handover: Jeeva's YouTube and Instagram channels
 
-For any person or AI account (Claude, ChatGPT or other) that takes over this work. Read this file, then `PLAN.md` (owner's rules and topic lists), then `state/work.json`. Talk to the owner, Jeeva, in simple Tamil or Tanglish, briefly, without technical words, answer first.
+**ஜீவாவுக்கு:** இந்த file-ஐ Claude அல்லது ChatGPT-ல upload பண்ணி, கீழ "Prompts to copy"-ல இருக்கிற ஒண்ணை copy பண்ணி அனுப்புங்க. அது எல்லாத்தையும் புரிஞ்சுக்கிட்டு, விட்ட இடத்துல இருந்து தொடரும். Password, key எதையும் எந்த AI chat-லயும் போடாதீங்க.
 
-## Where things stand (27 Dec 2026)
+**For the AI that reads this:** this file is complete on its own. If you can also open the repository https://github.com/wealthwiztamil/new-channels, read `state/work.json` and `state/notes.json` there for the newest state. Where an older note disagrees with this file, this file is right.
+
+## Talking with the owner
+
+- Jeeva speaks Tamil and Tanglish, often by voice typing, on his phone. Answer in simple Tamil or Tanglish: the answer first, short, no technical words.
+- When he has to do something: one step at a time, with the link, and every text to copy in its own box.
+- He finds one mistake and expects you to find all others of the same kind, in every channel, by yourself.
+- Do not send anything unchecked. Do not make anything public before he says OK.
+- Never ask for a password or key in the chat.
+
+## Prompts to copy
+
+Continue the whole work:
+
+```
+இந்த document-ஐ முழுசா படி. இது என் YouTube சேனல்களோட முழு விவரம். இதுல இருக்கிற rules எல்லாத்தையும் follow பண்ணு. "Where things stand" பார்த்து, அடுத்த வேலை என்னனு சுருக்கமா Tamil-ல சொல்லு.
+```
+
+Write one script (change the channel and the title):
+
+```
+இந்த document-ல இருக்கிற rules, script format, sample script-ஐ படி. Channel: Money Mastery Tamil. Title: (இங்க title). இந்த video-க்கு முழு script எழுது. Facts எல்லாம் official source-ல check பண்ணி, link கொடு. கடைசியில இதுக்கு 2 Shorts script-உம் எழுது: ஒண்ணு theory, ஒண்ணு calculation.
+```
+
+Correct a script:
+
+```
+இந்த document-ல இருக்கிற rules படி, கீழ இருக்கிற script-ஐ check பண்ணு. தப்பு எல்லாத்தையும் நீயே கண்டுபிடிச்சு மாத்து. என்ன மாத்தினேனு list கொடு.
+```
+
+Titles for the next month:
+
+```
+இந்த document-ல இருக்கிற title list-ஐ படி. (channel பேர்)-க்கு அடுத்த 30 titles கொடு. ஏற்கனவே இருக்கிற topic திரும்ப வரக்கூடாது.
+```
+
+## Where things stand (27 Dec 2026, 16:45)
 
 | Part | State |
 |---|---|
-| YouTube upload keys | all six right: private test upload 27 Dec 13:32 IST, each clip landed on its own channel (Money Mastery Tamil, Galaxy Tech Corner, Wallet & Wall Street, Vazhithondral, Nattu Boltu, Zero Light Tamil) |
-| Instagram through Buffer | four new accounts connected, see below |
-| Scripts | Money Mastery 30, வழித்தோன்றல் 30, Wallet 30, Nattu Boltu 30, separate Shorts 30, Galaxy Tech Corner 4, Zero Light Tamil 1 |
-| First video, `fintech/001` | voice recorded, a few lines being recorded again, then the final edit, then the owner's approval |
-| Automatic nightly work (voice, edit, upload) | not built yet |
-| Telegram, two bots | written and tested against a pretend Telegram. Older bot (`TELEGRAM_BOT_TOKEN`): finished videos only, `tools/sendvideo.py`. New bot (`ALERT_BOT_TOKEN`): daily status, warnings and the owner's orders, `tools/bot.py`, workflow **Telegram orders** |
-| Owner's app (GitHub Pages) | built, `dash/`, `tools/dash.py`, `tools/health.py`, workflow **App and alerts**; starts once `DASH_PASSWORD` is in Secrets; numbers need `YT_API_KEY` |
+| YouTube | six channels ready; private test uploads landed on the right channels |
+| Instagram | @moneymasterytamil, @galaxytechcorner, @vazhithondral, @nattubolt connected through Buffer; Wallet and Zero Light have none |
+| Titles | Money Mastery 68, the other five 50 each (end of this document) |
+| Scripts | Money Mastery 30, Vazhithondral 30, Wallet 30, Nattu Boltu 30, separate Shorts 30, Galaxy 4, Zero Light 1 |
+| Samples | first samples of all six channels shown; the owner likes the direction and gave corrections (all in the rules below); corrected samples are being made |
+| Telegram | bot "My Channels Alerts": status every day at 20:00, warnings, his orders by button, text or voice |
+| Owner's app | https://wealthwiztamil.github.io/new-channels/ (with a password) |
+| Automatic nightly work | not built yet: voice, edit, upload, Telegram |
 
-**Nothing has been uploaded. Nothing goes public before the owner says OK to that channel's first video.**
+Nothing is public yet.
 
 ## Next jobs, in order
 
-1. Finish `fintech/001`, send it to the owner, correct what he asks.
-2. For every new key run the workflow **Private test upload** and check that it landed on the right channel (the upload permission cannot show which channel a key belongs to) and that YouTube does not lock it.
-3. Build the nightly chain: voice on Kaggle, edit on GitHub Actions, upload, Reel, `state/work.json`.
-4. First videos of Galaxy Tech Corner and Wallet, then வழித்தோன்றல் and Nattu Boltu, then Zero Light Tamil. Each gets its own pictures and look.
-5. The remaining 26 Galaxy Tech Corner scripts and the remaining 29 scripts of Zero Light Tamil.
-6. The website, then the Jobs & Career channel.
+1. Corrected samples of all channels; the owner's OK for each.
+2. Bring all written scripts to the newest rules: question hooks, Money Mastery longer than 10 minutes, the links line, Shorts from the middle.
+3. Write what is missing: Money Mastery units 9 to 12 and two mock tests (18), Galaxy (26), Zero Light (29).
+4. Real footage: `tools/footage.py` is written but not yet tried. Then build the nightly chain: voice, edit, private upload, video to Telegram, posting after OK. Every step first asks `tools/control.py` for the owner's orders.
+5. A stock of finished videos for every channel.
+6. Later: automatic Instagram reply to comments, Jobs & Career channel, webinar.
 
 ## Channels
 
@@ -38,7 +75,86 @@ For any person or AI account (Claude, ChatGPT or other) that takes over this wor
 
 Marketing Tips Tamil is a seventh, older channel. It runs by itself from the owner's private repository `tamil-shorts`. **Do not change its main branch, schedule, stock or running jobs.**
 
+Posting times (IST), long video / Short and Reel: Money Mastery 07:00 / 13:00 and 19:00; Vazhithondral 06:00 / 18:00; Wallet 18:30 / 05:30; Nattu Boltu 17:00 / 12:00; Galaxy 10:00 / 20:00; Zero Light 21:00, no Shorts.
+
 **To add a channel:** one entry in `plan/channels.json` (id, name, `yt`, `key`, `per_day`, times …), a folder `scripts/<id>/`, optionally `plan/titles-<id>.txt`, an entry in `state/work.json`, and its key in Secrets. The app, the daily message and the alerts read that list. Also name the key in `dash.yml`, `test-upload.yml` and `tools/upload.py`.
+
+
+## Rules for every video
+
+**Order:** 1. Hook: a QUESTION the viewer is asking himself. 2. "வாங்க, எப்படின்னு பார்க்கலாம்". 3. Logo, 2 to 3 seconds. 4. Welcome. "This is Jeeva, welcome to …" on Money Mastery Tamil, Galaxy Tech Corner and Wallet & Wall Street; only "Welcome to …" on the others; Vazhithondral in Tamil. 5. What is new today. 6. The subject. 7. Follow and subscribe. All of 1 to 4 within 30 seconds.
+
+**Length:** Money Mastery more than 10 minutes; the others 7 to 8; Zero Light about 10.
+
+**Speech**
+
+- Everyday Tanglish, like a friend explaining. Vazhithondral: pure Tamil. Wallet: American English.
+- A number and the word beside it are in English: "4 things", not "4 விஷயங்கள்". Then "Number 1, goal", "Number 2, brain". The same for percent, dates, days, months, marks, increase and decrease.
+- Say what the 4 things are before explaining them; about one second of silence after "4 things" and between them.
+- A contrast is one sentence: "67 questions correct-ஆ போட்டும், ரவி fail ஆகிட்டார்". Never "67. Fail."
+
+**Words on screen:** short, in Tamil; English only for finance or technical words that everybody uses. Wallet: English. Vazhithondral: Tamil only.
+
+**Pictures:** realistic, moving, 3D; a new design for every video, never one template. No half dark, half picture screen. A laptop faces the person who uses it. Rooms have big screens with live charts. The owner's face never appears.
+
+**Shorts and Reels:** 30 to 60 seconds, upright. Never the opening of the video and no welcome. Start at the most important moment in the middle, stop before the answer, then send the viewer on: "முழுசா பார்க்கணும்னா, full video-வை click பண்ணுங்க. Follow பண்ணுங்க." Never ask "what should we post next?". Do not promise a link for a comment until the automatic Instagram reply works; say "link bio-ல இருக்கு".
+
+**Facts:** every fact, date and number needs a source, official first. Calculate every sum again. A poem's text is checked in two sources.
+
+## Rules for each channel
+
+**Money Mastery Tamil.** Lessons for the NISM exams, good enough to study from (the owner studies from them himself). Order: V-A, then XV, then VIII, then market basics, trading, SIP, crypto, forex, world markets. Every lesson: a story from daily life, the rule, a calculation on a calculator, practice questions, a recap. Say at the start and the end that it is education only. Never a tip or a recommendation. Forex only as RBI allows. Say once: "Official book, syllabus, registration links எல்லாம் description-ல இருக்கு". Two Shorts a day from that day's video: one theory, one calculation.
+
+**Galaxy Tech Corner.** AI, websites and automation for small businesses. Flow: a shop's problem, then the real screen while the thing is built, then before and after. Ends with the company's services and galaxytechcorner.com.
+
+**Wallet & Wall Street.** For the USA: cards, credit score, insurance, mortgage, retirement. Entirely in English, American figures and rules, official US sources. Education only.
+
+**வழித்தோன்றல் (Vazhithondral).** Old Tamil poems. No English word, spoken or written; numbers as நான்கு, முதல், இரண்டாம். Flow: question, welcome, the FULL poem appearing line by line on a stone inscription or palm leaf, the meaning, the old words, a small story, three lessons for today. Old-time pictures for the poem, today's pictures only in the part about today.
+
+**Nattu Boltu.** How things work, from a bike engine to a tomato. No dolls, no lists. The real-looking object, cut open, one part at a time, slow motion, what goes wrong and how to look after it.
+
+**Zero Light Tamil.** Deep sea, space and mysteries, told as a documentary with real footage (NASA, NOAA, Pexels). Not a history channel. The question is asked at the start and answered at the end. Always separate what is known, what is a theory and what is open. Never invent a mystery.
+
+## The Mutual Fund exam course (NISM Series V-A)
+
+Official words: *Module* is the whole exam, *Unit* one part of the syllabus. Our videos: "Unit 1 Chapter 1", "Unit 1 Chapter 2" when a unit needs several.
+
+| Videos | Unit | Marks |
+|---|---|---|
+| 1-3 | The three exams, registration and study plan, common topics | |
+| 4-8 | 1 Investment Landscape | 8 |
+| 9-12 | 2 Concept and Role of a Mutual Fund | 6 |
+| 13 | 3 Legal Structure | 4 |
+| 14-15 | 4 Legal and Regulatory Framework | 10 |
+| 16-18 | 5 Scheme Related Information | 10 |
+| 19-21 | 6 Fund Distribution and Channel Management | 6 |
+| 22-26 | 7 NAV, Total Expense Ratio and Pricing | 8 |
+| 27-30 | 8 Taxation, and a test on units 1 to 8 | 4 |
+| 31-35 | 9 Investor Services | 15 |
+| 36-38 | 10 Risk, Return and Performance of Funds | 7 |
+| 39-41 | 11 Mutual Fund Scheme Performance | 7 |
+| 42-46 | 12 Mutual Fund Scheme Selection | 15 |
+| 47-48 | Two full mock tests | |
+
+Exam: 100 questions, 2 hours, 50 to pass, no negative marks. Check the marks and the rules on the official pages again before recording. The official links are in `plan/links-fintech.txt`; NISM's own book may not be uploaded, only linked.
+
+## Script format
+
+One text file per video. A line is one spoken sentence: `spoken || words on screen || picture hint`.
+
+```
+# title: …
+# desc: …
+# short: 41-48            (the lines of the Short: from the middle)
+# src: official link ; second link
+[Name of the scene | what the picture shows]
+Spoken sentence. || Words on screen || big
+(gap)                     (one second of silence)
+```
+
+Picture hints: `big` one large phrase, `list:2` second line of a list, `flow` a chain with arrows, `calc:33*0.25=8.25` the calculator, `warn`, `tick`, `poem`.
+
+Before a script is ready: read it aloud; look for every number with a Tamil word beside it; for bare facts without a joining word; for English in Vazhithondral; check sums, sources, hook, welcome, ending. In the repository: `python3 tools/lint.py`, `tools/sums.py`, `tools/numbers.py`.
 
 ## How one video is made
 
@@ -46,7 +162,8 @@ Marketing Tips Tamil is a seventh, older channel. It runs by itself from the own
 2. **Lines for the voice**: `python3 tools/voicejob.py fintech/001` writes `voice/fintech-001.json`. English words are turned into Tamil sounds by `tools/speak.py` and `tools/lexicon.txt`; it stops and names a word the list lacks. Commit and push the file.
 3. **Voice**: made on Kaggle by the model IndicF5 from the owner's own voice sample. The sample and the voice job stay in the private repository, on the branch `new-channels-voice` (workflow "Kaggle job"). Start it with the input `new fintech-001 a`; collect it with `fetch fintech-001:a`. The result lands on the branch `new-channels-out`.
 4. **Trim** the recorded lines into `work/fintech001/voice/<id>.wav`; listen for rushed or wrong words and record those **whole sentences** again. Never join parts of two recordings.
-5. **Edit**: `python3 tools/render.py fintech/001 stills` draws one picture per line to check; `python3 tools/make.py fintech/001 2` makes the video in about 10 minutes and keeps finished pieces if it stops. After a change delete the `p*.mp4` pieces it affects.
+5. **Edit** (first template, REJECTED by the owner on 27 Dec, kept only for its timing and sound parts): `python3 tools/render.py fintech/001 stills` draws one picture per line to check; `python3 tools/make.py fintech/001 2` makes the video in about 10 minutes and keeps finished pieces if it stops. After a change delete the `p*.mp4` pieces it affects.
+   The approved look is made by the newer video engine (dolls, realistic rooms with live charts, cut-open engine, stone and palm leaf). It is not in this repository yet.
 6. **Pictures**: `art/<channel>/` with a depth map each, chosen by the words in `art/looks.json`. The 3D scenes come from Blender scripts in `art/src/`.
 7. **Post**: YouTube directly; Instagram through Buffer. Every upload is marked as altered content, because the voice is AI-made.
 
@@ -65,22 +182,24 @@ Needs: Python 3, ffmpeg, numpy, opencv-python, Pillow with Raqm, and Blender onl
 Names only. Values are in GitHub → Settings → Secrets and variables → Actions, and are never shown again.
 
 - Present: `YT_CLIENT_ID`, `YT_CLIENT_SECRET`, the six `YT_REFRESH_…` keys above, `BUFFER_API_KEY`
-- Still to add, or to confirm with **Check keys**: `ALERT_BOT_TOKEN`, `TELEGRAM_BOT_TOKEN`, `TELEGRAM_CHAT_ID`, `DASH_PASSWORD`, `OLD_REPO_READ_TOKEN` (read-only, for the older channel's numbers), `YT_API_KEY` (website)
+- Also present: `ALERT_BOT_TOKEN`, `TELEGRAM_CHAT_ID`, `DASH_PASSWORD`
+- Still to add: `TELEGRAM_BOT_TOKEN` (older bot, finished videos), `YT_API_KEY` (numbers in the app), `OLD_REPO_READ_TOKEN` (read-only, the older channel's numbers), `PEXELS_API_KEY` (free footage)
 - To check them, run the workflow **Check keys**. It prints names and results, never values.
 
 Never ask for a password, key or token in a chat, never print one, and never revoke or reset one that exists.
 
+## Accounts the owner keeps
+
+Google accounts of the six channels, Google Cloud project (upload permission, "In production"), GitHub `wealthwiztamil`, Kaggle, two Buffer accounts, Telegram (two bots), Claude. He keeps passwords himself. His record of accounts and the two setup guides (Tamil and English) are in his Claude account.
+
+Private repository `tamil-shorts` (his older channel Marketing Tips Tamil) must stay private: it holds his voice sample. Never touch its main branch, schedule or running jobs.
+
 ## Rules that are easy to break
 
-- Never put the voice sample, a key, or the private repository's scripts in this public repository.
-- The owner's face never appears.
-- Finance: education only, never a tip; say so at the start and the end. Forex only as RBI allows.
-- Every fact, date and number needs a source. An old poem needs its text checked in two sources.
-- வழித்தோன்றல் is pure Tamil. The other Tamil channels are everyday Tanglish, with the word next to a number in English.
-- Hook first, welcome within 30 seconds. The hook is a question. "This is Jeeva" on Money Mastery Tamil, Galaxy Tech Corner and Wallet & Wall Street. End with follow and subscribe.
-- Pictures, templates and movement change from video to video. YouTube does not pay for mass-made videos that all look alike.
-- **Obey the owner's Telegram orders:** every automatic job asks `tools/control.py` first (paused, posting times, skipped videos, OK / redo). At the start of every session read `state/notes.json`, do what is not `done`, tell him, and mark it done. Never read messages of the older bot.
-- Update `state/work.json` after every step; the daily message and the app read it. `posted` holds `{"7": {"at": "2026-12-30T07:00", "yt": "video id"}}`, `log` one line per step (`{"7": ["30 Dec 07:00 posted"]}`), `failed` a list of `{"n": 7, "stage": "voice", "why": "…"}`.
+- Never put the voice sample, a key, or the private repository's scripts in a public place.
+- **Obey the owner's Telegram orders:** at the start of every session read `state/notes.json`, do what is not `done`, tell him, mark it done. Never read messages of the older bot.
+- Update `state/work.json` after every step; the daily message and the app read it. `posted` holds `{"7": {"at": "2026-12-30T07:00", "yt": "video id"}}`, `log` one line per step, `failed` a list of `{"n": 7, "stage": "voice", "why": "…"}`.
+- YouTube does not pay for mass-made videos that all look alike: change pictures, flow and words every time. Mark uploads as altered content, because the voice is AI-made from his own voice.
 
 ## If something stops
 
@@ -92,3 +211,10 @@ Never ask for a password, key or token in a chat, never print one, and never rev
 | `lexicon lacks` | add the word and its Tamil sound to `tools/lexicon.txt` |
 | `youtubeSignupRequired` | the key was made for a Google account without a channel; make it again and choose the channel by name |
 | Video stays private on YouTube | the Google project needs YouTube's audit form |
+
+## What was done so far
+
+- 23-26 Dec: samples with his cloned voice; the older channel's stock; first plans.
+- 27 Dec morning: this repository, 120 scripts, upload keys, Buffer, guides in two languages, the skill file.
+- 27 Dec afternoon: private test uploads right on six channels; Telegram bot with voice orders; the app; 50 titles per channel.
+- 27 Dec 15:00: the first template rejected; new samples in the 3D style; realistic rooms with live charts; cut-open engine; stone and palm leaf; 162 script lines corrected for numbers; units 9 to 12 added to the exam plan.
