@@ -15,11 +15,12 @@
    2
   ],
   "voice_done": [],
-  "rendering": [
+  "rendering": [],
+  "ready": [
    1
   ],
-  "ready": [],
-  "posted": {}
+  "posted": {},
+  "failed": []
  },
  "wallet": {
   "voice_running": [
