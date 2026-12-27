@@ -30,7 +30,7 @@ def problems():
             if d.get('errors'):raise ValueError
             return d['data']
         try:
-            have={x['name'].lower() for a in q('{ account { organizations { id } } }')['account']['organizations'] for x in q('query($o: OrganizationId!) { channels(input: {organizationId: $o}) { name service } }',o=a['id'])['channels']}
+            have={x['name'].lower() for a in q('{ account { organizations { id } } }')['account']['organizations'] for x in q('query($o: OrganizationId!) { channels(input: {organizationId: $o}) { name service isDisconnected } }',o=a['id'])['channels'] if not x.get('isDisconnected')}
             for c in C:
                 i=c['ig'].lstrip('@').lower()
                 if c.get('buffer')=='new' and i not in have:add('ig-'+c['id'],c['name'],True,f'Instagram @{i} Buffer-ல இல்ல','Instagram connection பிரிஞ்சிருக்கு','Buffer → Channels → Reconnect','Reel போகாது')

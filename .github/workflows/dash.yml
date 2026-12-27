@@ -44,6 +44,7 @@ jobs:
         env:
           DASH_PASSWORD: ${{ secrets.DASH_PASSWORD }}
           YT_API_KEY: ${{ secrets.YT_API_KEY }}
+          BUFFER_API_KEY: ${{ secrets.BUFFER_API_KEY }}
           OLD_REPO_READ_TOKEN: ${{ secrets.OLD_REPO_READ_TOKEN }}
       - name: Remember numbers and alerts
         run: |
