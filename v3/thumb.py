@@ -1,15 +1,24 @@
-"""thumb.py <picture> <out.jpg> <small line> <big line> <yellow line> [x y zoom flip-side]: a YouTube thumbnail, 1280x720. Few big words left, picture right; bottom right stays free for the length."""
-import sys
-from PIL import Image,ImageDraw,ImageFont,ImageEnhance,ImageFilter
-def make(bg,out,small,big,yel,x=0.,y=0.,z=1.,font='/usr/share/fonts/truetype/google-fonts/ofl/anton/Anton-Regular.ttf'):
-    I=Image.open(bg).convert('RGB');w,h=I.size;cw=w/z;ch=cw*9/16;a=x*(w-cw);b=y*(h-ch);I=I.crop((int(a),int(b),int(a+cw),int(b+ch))).resize((1280,720),3).filter(ImageFilter.UnsharpMask(3,90,2));I=ImageEnhance.Contrast(I).enhance(1.15)
-    m=Image.linear_gradient('L').rotate(-90).resize((1280,720)).point(lambda v:max(0,min(245,int((v-95)*2.6))));I.paste((9,14,38),(0,0),m);d=ImageDraw.Draw(I)
-    def fit(t,W,H):
-        s=H
-        while ImageFont.truetype(font,s).getbbox(t)[2]>W:s-=4
-        return ImageFont.truetype(font,s)
-    Y=46
-    for t,W,H,c in((small,500,118,'white'),(big,500,118,'white'),(yel,640,330,'#ffd43b')):
-        f=fit(t,W,H);q=f.getbbox(t);d.text((48+5,Y-q[1]+7),t,font=f,fill=(0,0,0));d.text((48,Y-q[1]),t,font=f,fill=c,stroke_width=3,stroke_fill=(9,14,38));Y+=q[3]-q[1]+40
-    I.save(out,quality=92,subsampling=0);return I
-if __name__=='__main__':a=sys.argv[1:];make(*a[:5],*map(float,a[5:8]))
+"""thumb.py <picture> <out.jpg> "white:LINE" "yellow:LINE" ...: a YouTube thumbnail, 1280x720. Words on the dark left side (2-6 huge words), picture right, bottom right free for the length.
+Colours: white, yellow, red, cyan. Tamil in Anek Tamil ExtraBold, English in Anton. Needs Pillow with raqm (Tamil letters join right)."""
+import os,re,sys
+from PIL import Image,ImageDraw,ImageFont,ImageEnhance,ImageFilter,features
+H=os.path.dirname(os.path.abspath(__file__));C=dict(white='white',yellow='#ffd500',red='#ff2d2d',cyan='#22e6ff')
+def font(t,s):
+    if re.search('[\u0b80-\u0bff]',t):f=ImageFont.truetype(H+'/AnekTamil-Variable.ttf',s,layout_engine=ImageFont.Layout.RAQM);f.set_variation_by_axes([100,800] if f.get_variation_axes()[0]['maximum']<=130 and f.get_variation_axes()[0]['minimum']<100 else [800,100]);return f
+    return ImageFont.truetype(next(p for p in(H+'/Anton-Regular.ttf','/usr/share/fonts/truetype/google-fonts/ofl/anton/Anton-Regular.ttf') if os.path.exists(p)),s)
+def make(bg,out,lines,W=700,top=50,bottom=650):
+    assert features.check('raqm'),'Pillow without raqm: Tamil would break'
+    I=Image.open(bg).convert('RGB').resize((1280,720),3);I=ImageEnhance.Color(ImageEnhance.Contrast(I).enhance(1.08)).enhance(1.12)
+    m=Image.linear_gradient('L').rotate(-90).resize((1280,720)).point(lambda v:max(0,min(225,int((v-110)*2.4))));I.paste((6,9,24),(0,0),m)
+    F=[]
+    for l in lines:
+        c,t=l.split(':',1);s=300
+        while font(t,s).getbbox(t)[2]-font(t,s).getbbox(t)[0]>W:s-=6
+        F.append([C[c],t,s])
+    gap=30;h=lambda k:sum((lambda q:q[3]-q[1])(font(t,max(40,int(s*k))).getbbox(t)) for _,t,s in F)+gap*(len(F)-1);k=1.
+    while h(k)>bottom-top:k-=.03
+    y=(720-h(k))/2;S=Image.new('RGBA',I.size);d=ImageDraw.Draw(S);G=Image.new('L',I.size);g=ImageDraw.Draw(G)
+    for c,t,s in F:
+        f=font(t,int(s*k));b=f.getbbox(t);x=44-b[0];g.text((x,y-b[1]+6),t,font=f,fill=255,stroke_width=14);d.text((x,y-b[1]),t,font=f,fill=c,stroke_width=5,stroke_fill='#05070f');y+=b[3]-b[1]+gap
+    I.paste((0,0,0),(0,0),G.filter(ImageFilter.GaussianBlur(14)).point(lambda v:int(v*.8)));I.paste(S,(0,0),S);I.save(out,quality=92,subsampling=0)
+if __name__=='__main__':make(sys.argv[1],sys.argv[2],sys.argv[3:])
