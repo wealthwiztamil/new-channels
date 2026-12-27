@@ -51,11 +51,19 @@ if __name__=='__main__':
             if os.path.exists(f):S.send(tok,S.small(f),f"{name} | {'Full video' if m['kind']=='long' else 'Short + Reel'} {n}\n{m['title']}");k+=1
         for q in('voice_running','voice_done','rendering'):W[c][q]=[x for x in W[c].get(q,[]) if x!=n]
         W[c]['ready']=sorted(set(W[c].get('ready',[]))|{n});W[c]['failed']=[x for x in W[c].get('failed',[]) if x.get('n')!=n];save()
+        if K.auto() and not K.paused(c):
+            import check_video as V
+            bad=next((r for m,f in I if os.path.exists(f) for r in [V.fault(f,m['kind'])] if r),'') or ('' if os.path.exists(I[0][1]) else 'Full video இல்ல')
+            if not bad:
+                last=max((p.get('at','') for p in W[c]['posted'].values()),default='');d=K.load();d['verdict'].setdefault(c,{})[str(n)]=dict(say='ok',at=NOW.isoformat(timespec='minutes'),by='auto')
+                if not last or D.datetime.fromisoformat(last)<NOW-D.timedelta(hours=8):d['at'].setdefault(c,{})[str(n)]='now'
+                K.save(d);tell(f"🎬 <b>{name}</b>: புது video ரெடி, {'இப்போவே public ஆகுது' if d['at'].get(c,{}).get(str(n))=='now' else 'அடுத்த நேரத்துக்கு வைக்கிறேன்'}.\n{I[0][0]['title']}\nLink தனியா வரும். திருத்தம் இருந்தா சொல்லுங்க.");print('in stock, goes out by itself',c,n);sys.exit()
+            tell(f"⚠️ <b>{name}</b>: தானா public பண்ணல. காரணம்: {bad}. பாத்துட்டு முடிவு பண்ணுங்க.")
         tell(f"🎬 <b>{name}</b>: Video {n} ரெடி ({k} videos). பாத்துட்டு OK சொல்லுங்க.\nButton அழுத்தினா ஒரு நிமிஷத்துல பதில் வரும். ரொம்ப நேரம் கழிச்சு அழுத்தினா 40 நிமிஷம் வரைக்கும் ஆகலாம், ஒரு தடவை அழுத்தினா போதும்.",[('✅ OK, post பண்ணு',f'ok:{c}:{n}'),('🔁 திரும்ப பண்ணு',f'redo:{c}:{n}')]);print('in stock',c,n,k)
     if a=='post':
         test=sys.argv[5:]==['test'];t,q=slots(c,n);A='' if test else K.at(c,n);now_=A=='now'
         if A:   # the owner chose the time in the app
-            t=NOW if now_ else D.datetime.fromisoformat(A).replace(tzinfo=IST);now_=now_ or t<NOW+D.timedelta(minutes=5);q=[x for x in q if x>t] or [t+D.timedelta(hours=3)]
+            t=NOW if now_ else D.datetime.fromisoformat(A).replace(tzinfo=IST);now_=now_ or t<NOW+D.timedelta(minutes=5);q=[t+D.timedelta(hours=1),t+D.timedelta(hours=4),t+D.timedelta(hours=7)] if now_ else [x for x in q if x>t] or [t+D.timedelta(hours=3)]
         o=dict(at=t.isoformat(timespec='minutes'),shorts=[])
         try:
             for m,f in I:
@@ -63,6 +71,9 @@ if __name__=='__main__':
                 if m['kind']=='long':o['yt']=upload(c,m,f,None if test else t,now_);continue
                 p=next((x for y,x in zip(meta.cuts(c,n),I[1:]) if x[0]['key']==m['key']),None);cut=next(y for y in meta.cuts(c,n) if meta.key(y)==m['key']);m=meta.short(c,n,cut,o.get('yt',''));w=q.pop(0) if q else t+D.timedelta(hours=3)
                 e=dict(at=w.isoformat(timespec='minutes'),yt=upload(c,m,f,None if test else w));o['shorts'].append(e)
+                if not test and c=='fintech':   # its Instagram sits in the older Buffer: a job of the private repository posts it
+                    import shutil
+                    d='/tmp/reel';os.makedirs(d,exist_ok=True);i=len(o['shorts']);shutil.copy(f,f'{d}/{i}.mp4');json.dump(dict(ig=K.BY[c]['ig'],text=m['reel'],at=w.isoformat()),open(f'{d}/{i}.json','w'));e['reel']='older-buffer'
                 if not test and K.BY[c].get('buffer')=='new' and g('BUFFER_API_KEY'):
                     from pathlib import Path
                     import buffer_post as B

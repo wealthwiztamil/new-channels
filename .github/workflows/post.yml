@@ -6,7 +6,7 @@ on:
   workflow_dispatch:
     inputs:
       test: {description: "channel and number: upload PRIVATE only, as a test", default: ""}
-permissions: {contents: write}
+permissions: {contents: write, actions: write}
 concurrency: {group: posting, cancel-in-progress: false}
 jobs:
   post:
@@ -43,3 +43,16 @@ jobs:
           git config user.name "github-actions[bot]"; git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add state/work.json; git commit -q -m "Posted: $WHAT" || exit $r
           for i in 1 2 3; do git pull -q --rebase && git push -q && exit $r; sleep 5; done; exit 1
+      - name: The Reel of Money Mastery goes through the older Buffer
+        if: startsWith(steps.n.outputs.what, 'fintech') && inputs.test == ''
+        uses: actions/upload-artifact@v4
+        with: {name: reel, path: /tmp/reel, retention-days: 1, compression-level: 0, if-no-files-found: ignore}
+      - if: startsWith(steps.n.outputs.what, 'fintech') && inputs.test == ''
+        env: {T: "${{ secrets.OLD_REPO_READ_TOKEN }}"}
+        run: |
+          [ -n "$(ls /tmp/reel 2>/dev/null)" ] || exit 0
+          curl -sS -o /dev/null -w 'asked: %{http_code}\n' -X POST -H "Authorization: Bearer $T" -H "Accept: application/vnd.github+json" https://api.github.com/repos/wealthwiztamil/tamil-shorts/actions/workflows/kaggle-job.yml/dispatches -d "{\"ref\":\"new-channels-voice\",\"inputs\":{\"job\":\"reel $GITHUB_RUN_ID\"}}"
+      - name: The next one, if another waits
+        if: steps.n.outputs.what != '' && inputs.test == ''
+        env: {GH_TOKEN: "${{ github.token }}"}
+        run: git pull -q --rebase; [ -z "$(python3 tools/post.py next)" ] || gh workflow run post.yml --ref main -R "$GITHUB_REPOSITORY"

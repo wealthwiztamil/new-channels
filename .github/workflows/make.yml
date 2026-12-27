@@ -34,6 +34,14 @@ jobs:
           sudo apt-get update -qq; sudo apt-get install -y -qq ffmpeg >/dev/null
           python3 -m pip install -q --break-system-packages playwright numpy scipy soundfile
           python3 -m playwright install --with-deps chromium >/dev/null
+      - name: Realistic pictures and footage of the scenes
+        if: inputs.send != 'yes'
+        continue-on-error: true
+        env: {WHAT: "${{ inputs.what }}", CF_ACCOUNT_ID: "${{ secrets.CF_ACCOUNT_ID }}", CF_API_TOKEN: "${{ secrets.CF_API_TOKEN }}", PIXABAY_API_KEY: "${{ secrets.PIXABAY_API_KEY }}"}
+        run: |
+          case "$WHAT" in fintech*|gtc\ 1|wallet\ 1|vazhi\ 1|nattu\ 1) exit 0;; esac
+          git clone -q --depth 1 -b pics "https://github.com/$GITHUB_REPOSITORY" /tmp/pics && cp /tmp/pics/ft_*.jpg /home/claude/v3/bgs/
+          python3 tools/scenes.py pictures /home/claude/v3/bgs $WHAT; python3 tools/scenes.py clips /home/claude/v3 $WHAT
       - name: Draw
         if: inputs.send != 'yes'
         env: {WHAT: "${{ inputs.what }}", ONLY: "${{ inputs.only }}", ALLOW_MISSING: "${{ inputs.silent }}"}
@@ -72,12 +80,13 @@ jobs:
           which ffprobe >/dev/null || { sudo apt-get update -qq; sudo apt-get install -y -qq ffmpeg >/dev/null; }
           python3 tools/post.py made $WHAT /tmp/stock
           git config user.name "github-actions[bot]"; git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add state/work.json; git commit -q -m "Video ready: $WHAT" || exit 0
+          git add state/work.json state/control.json; git commit -q -m "Video ready: $WHAT" || exit 0
           for i in 1 2 3; do git pull -q --rebase && git push -q && exit 0; sleep 5; done; exit 1
       - name: Listen for his OK at once
         if: success() && inputs.silent != 'yes' && inputs.check != 'yes'
         env: {GH_TOKEN: "${{ github.token }}"}
         run: |
+          gh workflow run post.yml --ref main -R "$GITHUB_REPOSITORY" || true
           gh workflow run view.yml --ref main -R "$GITHUB_REPOSITORY" -f what="${{ inputs.what }}" || true
           [ -f state/worker.json ] || gh workflow run bot.yml --ref main -R "$GITHUB_REPOSITORY" -f minutes=2400 || true
       - name: Say why it did not come

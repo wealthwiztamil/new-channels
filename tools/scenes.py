@@ -5,7 +5,11 @@ import base64,glob,hashlib,json,os,re,subprocess,sys,time,urllib.error,urllib.re
 import lint,meta
 R=lint.__file__.rsplit('/tools/',1)[0];g=lambda k:os.environ.get(k,'').strip()
 LOOK=dict(fintech='modern Indian setting',gtc='small town Tamil Nadu, India, warm light',wallet='American home or street',vazhi='Tamil Nadu, India, village life, golden light, timeless, no modern things unless named',nattu='Indian setting, extreme close up macro photography, bright clear colours',kalam='cinematic documentary, dark, vast, mysterious, blue tones')
-hid=lambda c,p:'ft_'+hashlib.sha1((c+'|'+p.lower()).encode()).hexdigest()[:12]
+def clean(p):
+    """a drawing machine shows "cutaway with rooms" as a doll's house and writes false letters: such words are left out"""
+    q=[re.sub(r'\b(a )?(giant |glass |real looking )*(cutaway|cross section) (of |view of )?(a |an |the )?','',x).strip() for x in p.split(',') if not re.search(r'cutaway with|cut away|rooms|thin pipes|arrows|label',x)] or [re.sub(r'(giant )?cutaway of (a )?','',p.split(',')[0]).split(' with ')[0]]
+    q=', '.join(x for x in q if x) or p;return re.sub(r'\b(street|sign ?board|shop) sign\b|\bsign board\b','blank sign board without writing',re.sub(r'old Tamil letters','an old weathered stone',q))
+hid=lambda c,p:'ft_'+hashlib.sha1((c+'|'+clean(p).lower()).encode()).hexdigest()[:12]
 def scenes(c,n):return [b['pic'] for b in lint.parse(f'{R}/scripts/{c}/{n:03d}.txt')[1] if b['pic'] and not re.match('end$|முடிவு',b['name'],re.I)]
 def flux(o,what,model='@cf/black-forest-labs/flux-2-klein-4b'):
     b=uuid.uuid4().hex;F=dict(prompt=what,width='1280',height='720');d=''.join(f'--{b}\r\nContent-Disposition: form-data; name="{k}"\r\n\r\n{v}\r\n' for k,v in F.items())+f'--{b}--\r\n'
@@ -16,7 +20,7 @@ def pictures(D,W):
         for p in scenes(c,n):
             f=f'{D}/{hid(c,p)}.jpg'
             if os.path.exists(f):continue
-            q=re.sub(r'\b(a |the )?(teacher|three men|the three men)\b','a man',p)
+            q=re.sub(r'\b(a |the )?(teacher|three men|the three men)\b','a man',clean(p))
             for k in range(3):
                 try:flux(f,f'Realistic photograph: {q}. {LOOK[c]}. Natural, believable, sharp, 35mm photo. Any person is an adult man, modestly dressed. No text, no letters, no numbers, no logos, no watermark.');new+=1;break
                 except urllib.error.HTTPError as e:

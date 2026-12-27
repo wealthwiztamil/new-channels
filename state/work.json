@@ -55,7 +55,9 @@
   "posted": {}
  },
  "kalam": {
-  "voice_running": [],
+  "voice_running": [
+   1
+  ],
   "voice_done": [],
   "rendering": [],
   "ready": [],

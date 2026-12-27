@@ -14,9 +14,9 @@ def main():
     G={r.get('id'):r.get('url') for A in reels.everything().values() for r in A if r.get('id')}
     for c,n,kind,x in due:
         old=NOW-D.datetime.fromisoformat(x['at']);v=P.get(x['yt']);ig=c.get('ig','').startswith('@') and kind=='Short';link=G.get(x.get('reel')) if ig else ''
-        if v and ig and x.get('reel') and not link and old<D.timedelta(minutes=50):continue   # give Instagram a little more time
+        if v and ig and x.get('reel') and x['reel']!='older-buffer' and not link and old<D.timedelta(minutes=50):continue   # give Instagram a little more time
         if v:
-            i='' if not kind=='Short' else '\n📸 இந்த சேனலுக்கு Instagram இல்ல' if not ig else f'\n📸 Instagram: {link}' if link else '\n📸 Instagram Reel வரல. காரணம்: '+('Buffer இன்னும் post பண்ணல, Buffer-ல பாருங்க' if x.get('reel') else 'இந்த Reel Buffer-க்கு போகல')
+            i='' if not kind=='Short' else '\n📸 இந்த சேனலுக்கு Instagram இல்ல' if not ig else f'\n📸 Instagram: {link}' if link else '\n📸 Instagram: Reel @moneymasterytamil-க்கு அனுப்பியாச்சு' if x.get('reel')=='older-buffer' else '\n📸 Instagram Reel வரல. காரணம்: '+('Buffer இன்னும் post பண்ணல, Buffer-ல பாருங்க' if x.get('reel') else 'இந்த Reel Buffer-க்கு போகல')
             tell(f"✅ <b>{html.escape(c['name'])}</b>: {kind} public ஆயிடுச்சு\n{html.escape(v['snippet']['title'])}\n\n▶️ YouTube: https://youtu.be/{x['yt']}{i}");T[x['yt']]=NOW.isoformat(timespec='minutes')
         elif old>D.timedelta(minutes=45):
             tell(f"🛑 <b>{html.escape(c['name'])}</b>: {kind} வரல\nநேரம்: {D.datetime.fromisoformat(x['at']):%d %b, %I:%M %p}\nகாரணம்: YouTube-ல இன்னும் private-ஆ இருக்கு, இல்ல நேரம் மாறியிருக்கு.\nசெய்ய வேண்டியது: YouTube Studio-ல Visibility பாருங்க: https://studio.youtube.com/video/{x['yt']}/edit");T[x['yt']]='late '+NOW.isoformat(timespec='minutes')

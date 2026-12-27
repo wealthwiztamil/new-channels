@@ -1,6 +1,6 @@
 """nightly.py start|collect: the voices of the next videos, without anyone. Only processor jobs (newcpu/newen), so the older channel keeps its graphics places.
 state/auto.json: ok {channel: [numbers whose scripts are finished and may be recorded]}, jobs [{f, tail, at, tries}].
-start: per channel one video not begun yet, at most ROOM jobs open; collect: jobs older than 10.5 h are fetched once in one run, tried again at most twice.
+start: per channel one video not begun yet, at most ROOM jobs open; collect: jobs older than 9.5 h are fetched once in one run, tried again at most twice.
 Kaggle is never asked again and again; a dispatch costs the private repository about one minute."""
 import datetime as D,json,os,re,sys,time,urllib.request
 import control as K,lint,meta,speak,voicejob
@@ -29,6 +29,8 @@ def start():
         P=[[]]
         try:T=lines(c,n)
         except SystemExit as e:print('SKIPPED',e);speak.miss.clear();W[c].setdefault('failed',[]).append(dict(n=n,stage='voice',why='New words need a spelling for the voice'));continue
+        if len(sys.argv)>2:   # sentences that are in the store already (endings, welcomes) are not recorded again
+            I=json.load(open(sys.argv[2]));T=[l for l in T if re.sub(r'\W','',l['text']) not in I];G=set();T=[l for l in T if not(l['text'] in G or G.add(l['text']))]
         for l in T:
             if sum(len(x['text']) for x in P[-1])+len(l['text'])>MAX:P.append([])
             P[-1].append(l)
@@ -43,11 +45,11 @@ def send():
     for g in G:
         if g['en']:ask(f"newen {g['f']} {g['tail']}")
 def collect():
-    d=[j for j in A['jobs'] if NOW-D.datetime.fromisoformat(j['at'])>D.timedelta(hours=10.5)]
+    d=[j for j in A['jobs'] if NOW-D.datetime.fromisoformat(j['at'])>D.timedelta(hours=9.5)]
     if not d:print('nothing to collect');return
     ask('fetch '+' '.join(j['f']+':'+j['tail'] for j in d))
     for j in d:j['tries']+=1
-    A['jobs']=[j for j in A['jobs'] if j['tries']<3];save()
+    A['jobs']=[j for j in A['jobs'] if j['tries']<4];save()
 def tidy(index):
     """jobs whose sentences are all in the store need no further look"""
     I=json.load(open(index));N=lambda t:re.sub(r'\W','',t);A['jobs']=[j for j in A['jobs'] if not all(N(l['text']) in I for l in json.load(open(f"{R}/voice/{j['f']}.json"))['lines'])];save()
