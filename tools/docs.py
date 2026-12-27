@@ -24,6 +24,7 @@ def plan():
     for f,t in((x,'Galaxy: நீங்களே பண்ணலாம் வரிசை'),(y,'Nattu Boltu: robotics, Arduino, IoT')):
         o.append(f'## {t}\n\n'+'\n'.join('- '+l.strip() for l in open(f) if l.strip() and l[0]!='#')+'\n')
     open(R+'/docs/3-plan.md','w').write('\n'.join(o))
+RISKY=re.compile('கோடீஸ்வர|பங்கு|லட்ச|profit|nifty|ஆக்கப்போக|வளரப்போக|வாங்க வேண்டிய|crore')   # titles that promise riches or name shares: never suggested (SEBI rules, no tips)
 STOP=set('tamil shorts the and for with youtube video part chapter unit nism in of to a is'.split())
 def words(t):return {w.lower() for w in re.findall(r'[A-Za-z][A-Za-z]{2,}|[\u0b80-\u0bff]{3,}',re.sub(r'#\w+','',t))}-STOP
 def hints(L,k='v'):
@@ -33,7 +34,8 @@ def hints(L,k='v'):
     m=statistics.median(x[k] for x in L);o=[];A={}
     for x in L:
         for w in words(x['t']):A.setdefault(w,[]).append(x[k])
-    G=sorted(((statistics.mean(v)/max(1,m),w,len(v)) for w,v in A.items() if len(v)>=3),reverse=True)
+    G=sorted(((statistics.mean(v)/max(1,m),w,len(v)) for w,v in A.items() if len(v)>=3 and not RISKY.search(w)),reverse=True)
+    if any(RISKY.search(x['t']) for x in sorted(L,key=lambda x:-x[k])[:5]):o.append('முதல் 5-ல "கோடீஸ்வரர்", share பேர் மாதிரி தலைப்பு இருக்கு. Views வந்தாலும் அதை தொடர வேண்டாம்: SEBI rules, monetization ரெண்டுக்கும் ஆபத்து.')
     if G and G[0][0]>=1.4:o.append('**அதிகம் பண்ணுங்க:** '+', '.join(f'"{w}" ({n} video, சராசரியை விட {r:.1f} மடங்கு)' for r,w,n in G[:3] if r>=1.4))
     B=[g for g in G[::-1] if g[0]<=.6][:3]
     if B:o.append('**மாத்திப் பாருங்க:** '+', '.join(f'"{w}" ({n} video, சராசரியில {r*100:.0f}%)' for r,w,n in B))
