@@ -55,9 +55,9 @@ jobs:
       - name: Remember numbers and alerts
         run: |
           git config user.name "github-actions[bot]"; git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add state/alerts.json; [ -f state/history.json ] && git add state/history.json
+          git add state/alerts.json; [ -f state/english.json ] && git add state/english.json; [ -f state/history.json ] && git add state/history.json
           # numbers change all day; keep one commit a day for them, and one whenever an alert changes
-          git diff --cached --quiet -- state/alerts.json && [ "$(git log -1 --format=%cs -- state/history.json)" = "$(date -u +%F)" ] && exit 0
+          git diff --cached --quiet -- state/alerts.json state/english.json && [ "$(git log -1 --format=%cs -- state/history.json)" = "$(date -u +%F)" ] && exit 0
           git diff --cached --quiet && exit 0
           git commit -q -m "Numbers and alerts" && git pull -q --rebase && git push -q || echo "kept for the next run"
       - if: steps.build.outputs.made == 'yes'

@@ -1,0 +1,384 @@
+# English names for the app only (YouTube keeps the Tamil titles). "== channel", then: number English
+== fintech
+1 67 right answers and still FAIL! 3 NISM exams explained
+2 How to register for a NISM exam + 30 day study plan
+3 Study once, use in 3 exams: 5 common topics
+4 Does saving make you poor? Saving vs investment (V-A 1.1)
+5 Gold, land, FD, share: which is best? (V-A 1.2)
+6 7 thieves that steal your money: investment risks (V-A 1.3)
+7 Your brain is money's biggest enemy: 8 biases (V-A 1.4)
+8 How to split 100 rupees: asset allocation (V-A 1.5)
+9 What a mutual fund really is: 10 friends, one jackfruit (V-A 2.1)
+10 Open, close, active, passive: which fund for what? (V-A 2.2)
+11 13 equity funds in one story (V-A 2.3)
+13 If the AMC shuts down, what happens to your money? (V-A 3)
+14 Late money earns 15% interest: your 8 rights (V-A 4.1)
+15 Why all the money cannot go into one share (V-A 4.2)
+16 Read a 200 page document in 10 minutes (V-A 5.1)
+17 Is a 10 rupee NFO cheap? Avoid this trap (V-A 5.2)
+18 How many out of 20? V-A unit 5 practice test
+19 How much does a mutual fund distributor earn? (V-A 6.1)
+20 A 68 year old's 10 lakh: whose mistake? (V-A 6.2)
+22 One sum before 11 PM: how NAV is made (V-A 7.1)
+23 2:59 PM vs 3:01 PM: the price changes in 2 minutes (V-A 7.2)
+24 TER is gone, BER is here: what a 1% fee costs you (V-A 7.3)
+25 One rotten tomato: side pocketing (V-A 7.4)
+26 Take a calculator: 20 sums (V-A 7 practice)
+27 A few days of patience saves 38,125 rupees (V-A 8.1)
+28 Debt, gold, hybrid fund tax: same profit, 3 taxes (V-A 8.2)
+29 Need 10,000 a month: IDCW or SWP? (V-A 8.3)
+30 8 units, 30 questions, one video: V-A grand test
+31 One form mistake and the SIP is rejected: KYC (V-A 9.1)
+32 Purchase, redemption, switch: when does money arrive? (V-A 9.2)
+33 SIP, STP, SWP: 3 people, 3 jobs (V-A 9.3)
+34 No nominee: who gets the money? (V-A 9.4)
+36 Why a fund's price moves: types of risk (V-A 10.1)
+37 Is a 20% return real? Absolute, CAGR, XIRR (V-A 10.2)
+38 Standard deviation, beta, Sharpe made easy (V-A 10.3)
+39 Did your fund pass? Benchmark, PRI vs TRI (V-A 11.1)
+40 Alpha, tracking error: did the manager play well? (V-A 11.2)
+42 Meena, 25, and grandfather, 60: which fund for whom? (V-A 12.1)
+43 7 checks before choosing a fund (V-A 12.2)
+44 Direct vs regular, growth vs IDCW (V-A 12.3)
+45 6 mistakes when choosing a fund (V-A 12.4)
+47 100 question full mock test 1: will you pass? (V-A)
+49 What is a derivative? The tomato trader's deal (VIII 1.1)
+50 Hedger, speculator, arbitrageur (VIII 1.2)
+51 How is Nifty 50 calculated? (VIII 2)
+52 What are futures? Price today, delivery later (VIII 3.1)
+53 Margin, mark to market: why money drops daily (VIII 3.2)
+54 Spot, basis, cost of carry: futures price (VIII 3.3)
+55 How to hedge with futures: beta sums (VIII 3.4)
+56 Call and put: the token advance story (VIII 4.1)
+57 Option buyer and seller: who risks how much? (VIII 4.2)
+58 ITM, ATM, OTM in one picture (VIII 4.3)
+59 Why the premium melts every day: time value (VIII 4.4)
+60 Delta, gamma, theta, vega made simple (VIII 4.5)
+61 Bull spread, bear spread: profit and loss (VIII 5.1)
+62 Straddle, strangle: whichever way it goes? (VIII 5.2)
+64 What happens inside when you place an order? (VIII 6)
+66 SEBI's main F&O rules (VIII 8)
+67 F&O tax and accounting: business income? (VIII 9)
+68 What not to do when selling F&O to a customer (VIII 10)
+69 20 payoff sums: take paper and pen (VIII practice)
+71 Who is a research analyst? Work and duty (XV 1)
+72 Who is who in the share market? (XV 2)
+73 Face, book and market value: 3 prices, one share (XV 3.1)
+74 Bond price up, yield down: why? (XV 3.2)
+75 Top-down, bottom-up: where to look first? (XV 4)
+76 GDP, inflation, repo rate and your share (XV 5)
+77 Good company, wrong industry: Porter's 5 forces (XV 6)
+78 10 questions to check a company (XV 7)
+79 Read a balance sheet in 10 minutes (XV 8.1)
+80 Profit but no cash: the cash flow secret (XV 8.2)
+81 12 ratios with one shop example (XV 8.3)
+82 Bonus, split, rights: does your money really grow? (XV 9)
+83 Is P/E 10 cheap and 50 costly? Valuation 1 (XV)
+84 What is a company really worth? DCF made simple (XV)
+86 Moving average, RSI, volume: which one when? (XV)
+87 20% return, but how much risk? (XV)
+88 What a good research report looks like (XV)
+89 7 things a research analyst must not do (XV)
+91 What is the stock market? Tea shop partnership (Basics 1)
+92 Why does a company sell shares? IPO (Basics 2)
+93 NSE, BSE, broker, demat: who does what? (Basics 3)
+94 What to check when opening a demat account (Basics 4)
+97 Dividend, bonus, split: more money? (Basics 7)
+98 Investment vs trading: the difference
+99 What is intraday? Buy and sell in one day (Trading 1)
+100 Why do most intraday traders lose? SEBI data (Trading 2)
+101 Day trading charges: a profit that is a loss (Trading 3)
+102 What is swing trading? (Trading 4)
+103 Risk management: how much to lose in one trade? (Trading 5)
+104 How to read a candlestick (Trading 6)
+107 8 checks before buying a company (Investment 2)
+108 What is SIP? From 1000 a month (Mutual fund 1)
+109 SIP vs lump sum: 10 year sum (Mutual fund 2)
+110 Index fund or ETF: which is simpler? (Mutual fund 3)
+111 Emergency fund: before any investment (Money 1)
+112 What is insurance? Not an investment (Insurance 1)
+113 Term insurance: how much cover? (Insurance 2)
+114 Health insurance: why claims are rejected (Insurance 3)
+115 PPF, EPF, NPS: which for what? (Government schemes)
+117 What is a commodity? Gold, crude, turmeric (Commodity 1)
+118 MCX, NCDEX: how commodity trading works (Commodity 2)
+119 Commodity investment: gold ETF, SGB, silver (Commodity 3)
+121 What is forex? Why the dollar rises (Forex 1)
+122 Forex from India: what is legal? RBI list (Forex 2)
+123 Forex app fraud: 5 signs (Forex 3)
+124 USD INR futures on NSE (Forex 4)
+125 Can you buy US shares from India? LRS (World market 1)
+126 Foreign shares: tax, TCS, Schedule FA (World market 2)
+127 US, Japan, London markets: times and indexes (World market 3)
+128 What is GIFT City? (World market 4)
+129 What is crypto? Blockchain is a ledger (Crypto 1)
+130 Is crypto legal in India? RBI, SEBI, FIU (Crypto 2)
+131 How to check an exchange is registered with FIU (Crypto 3)
+132 Crypto investment vs trading: the risk (Crypto 4)
+134 Crypto wallet and key: what if it is lost? (Crypto 6)
+135 Crypto fraud: 7 signs (Crypto 7)
+== gtc
+1 What is an AI agent? The tea shop example
+2 A website in one day with AI
+3 WhatsApp auto reply, even while you sleep
+4 Bill and quotation in one click with Google Sheets
+5 Auto reply + DM to Instagram comments
+6 ChatGPT, Claude, Gemini: which for your work?
+7 Shorts automation, step by step
+8 Customer list in a notebook? Why you need a CRM
+9 Your first automation in n8n
+10 AI that talks on the phone: voice assistant
+11 Shop not on Google Maps? Business Profile setup
+12 Domain, hosting, business email: what to buy first?
+13 Website but no enquiry? 5 landing page mistakes
+14 Forgot to reply to a lead? Follow-up automation
+15 Appointments without a phone call: booking system
+16 How to take payments on a website safely
+17 Attendance and leave: one form, one sheet
+18 Laptop gone, data gone? The 3 copy rule
+19 App or website: where to spend first?
+20 If the AI agent answers wrong: 7 tests before launch
+21 AI gives poor answers? The prompt is the reason
+22 A message before stock runs out: reorder alert
+23 Shy to ask for a Google review? Let automation ask
+24 30 days of social posts in 1 hour
+25 Asking for pending money: invoice reminders
+26 A chatbot on your website: how, and what cost?
+27 What does a website cost? Inside a quotation
+28 AI for a tuition centre: fees, attendance, messages
+29 AI for a clinic or hotel reception
+30 Automate your business in 90 days: the full plan
+31 AI that turns voice notes into meeting notes
+32 Is it safe to give customer data to AI? 5 rules
+33 AI in Excel: 2 hours of work in 5 minutes
+34 Logo and poster with AI: any copyright trouble?
+35 Why is your website slow? 5 reasons
+36 Google first page: what SEO really is
+37 Let AI write the email reply, you check it
+38 From WhatsApp catalogue to order and bill
+39 What does an Android app cost? What is inside
+40 AI voice, AI photo: how to spot a fake
+41 A dashboard for your business: every number on one page
+42 QR menu + order system for a restaurant
+43 Never miss a real estate lead: automation
+44 If a password is lost, does business stop? Checklist
+45 n8n, Make, Zapier: which one for you?
+46 Teach AI about your company: knowledge base
+47 What is IoT? See the shop's fridge on your phone
+48 A bot that shares out work to staff
+49 What is ERP? Does a small factory need it?
+50 5 reasons AI projects fail
+== vazhi
+1 Yaadhum Oore Yaavarum Kelir: full poem and meaning (Purananuru)
+2 Why the raw fruit when the ripe one is there? (Kural)
+3 Like rain on red earth: how two hearts mix (Kurunthogai)
+4 What is true beauty? Naladiyar's answer
+5 Think, then act: how to decide (Thirukkural)
+6 What to forget and what never to forget (Kural)
+7 Why does the world still exist? (Purananuru)
+8 Friendship like lotus honey: how trust grows (Natrinai)
+9 Learning has no shore: what to study, what to leave (Naladiyar)
+10 Learn without fault: why study alone changes nothing (Kural)
+11 Bigger than earth, higher than sky: what is it? (Kurunthogai)
+12 It takes five people to make a man (Purananuru)
+13 How to punish those who did wrong (Kural)
+14 If you cannot do good? (Purananuru)
+15 Fate or not, effort is paid (Kural)
+16 Do not say it for me, say the truth (Kurunthogai)
+17 What made you say tomorrow? (Naladiyar)
+18 Patience like the earth: is it weakness? (Kural)
+19 The elephant in the field: how tax should be taken (Purananuru)
+20 A problem? Solve it in three steps (Kural)
+21 Old, but no grey hair: Pisiranthaiyar's secret (Purananuru)
+22 The hand that catches a slipping cloth: friendship (Kural)
+23 What does a rich house lack? (Purananuru)
+24 Fast cars and big talk: is that wealth? (Natrinai)
+25 Is asking low, or refusing to give? (Purananuru)
+26 Can you believe it whoever says it? (Kural)
+27 Can you drive the cart? A king's lesson for leaders (Purananuru)
+28 All are equal by birth (Kural)
+29 Saying is easy. Doing? (Kural)
+30 Do we help only to earn merit? (Purananuru)
+31 Can you smile in trouble? (Kural)
+32 The deeper you dig: how knowledge grows (Kural)
+33 Who decides your height? (Kural)
+34 Which wound never heals? (Kural)
+35 The way to reach what you wish (Kural)
+36 When it seems impossible (Kural)
+37 How to welcome a guest (Kural)
+38 Who truly has love? (Kural)
+39 A Pandya king on education (Purananuru)
+40 Food and water: whose duty? (Purananuru)
+41 Mourning and a wedding drum in one street (Purananuru)
+42 What is a country's life? (Purananuru)
+43 King or scholar: who is honoured everywhere? (Moodhurai)
+44 If there were no farmer? (Kural)
+45 When should one be afraid? (Kural)
+46 A small help in time is bigger than the world (Kural)
+47 Tried, and still did not get it? (Kural)
+48 Is humility weakness? (Kural)
+49 What is a good life? (Kural)
+50 Will what is here today be here tomorrow? (Naladiyar)
+== nattu
+1 What happens inside your bike engine? 4 strokes + care
+2 How one small seed gives a hundred tomatoes
+3 What separates when you press the clutch? Gearbox
+4 A free engineer under the soil: the earthworm
+5 Hot outside, cold inside: what a fridge really does
+6 One finger stops a 150 kg bike: disc brake
+7 Water 60 feet up without a motor: the coconut tree
+8 Does a fan cool the air? Not at all!
+9 There is no current inside a battery! Where from?
+10 If the rope snaps, does the lift fall? Answered in 1853
+11 Cheated at the petrol bunk? Inside the meter + 5 rights
+12 How one grain of rice becomes a thousand: 120 days
+13 How soap catches dirt: inside a washing machine
+14 Is the mixie blade sharp? The surprise
+15 Your life on a palm of rubber: the tyre
+16 Water from 500 feet deep: the borewell secret
+17 Why onions make you cry: the onion's weapon
+18 What is in a gas cylinder is not gas!
+19 How the fan runs in a power cut: the inverter
+20 One spoon of honey = 12 bees' whole life
+21 How a helicopter stands in the air. If the engine stops?
+22 Current from sand: inside a solar panel
+23 300 kg on the lid: inside a pressure cooker
+24 An AC does not make cold! Then what does it do?
+25 Why do mosquitoes bite only you?
+26 Does concrete dry to get hard? Wrong!
+27 Why a moving cycle does not fall
+28 A nail sinks, a 1 lakh ton ship floats: how?
+29 Turmeric turns red: a science lab in your kitchen
+30 Air lifts a 400 ton plane: inside a jet engine
+31 Why a train does not slip off: the wheel's secret
+32 How the UPI speaker box talks: there is a SIM inside
+33 A diesel engine has no spark plug! How does it fire?
+34 Banana is not a tree! Then what is it?
+35 Power steering: how one finger turns a bus
+36 A safety guard in the water heater: thermostat
+37 The electric scooter's motor is inside the wheel
+38 Is a spider's web stronger than iron?
+39 How light becomes a photo inside a lens
+40 How a crane climbs 50 floors without leaning
+41 Why does a transformer hum?
+42 How milk becomes curd
+43 Turbo engine: extra power from waste smoke
+44 What is inside an RO water filter?
+45 How a submarine sinks and rises
+46 How a touch screen finds your finger
+47 Bus air brake: no air, no move
+48 21 days in the egg: how a chick forms
+49 A windmill turns so slowly. How does it give current?
+50 A rocket has no air: what does it push against?
+== kalam
+1 Deep enough to swallow Everest: the Mariana Trench
+2 The ship is there, the people are not: Mary Celeste
+3 Bermuda Triangle: how many ships really vanished?
+4 Titanic: the last 2 hours 40 minutes
+5 A city under the sea: Poompuhar
+6 The terrible sound in the sea: The Bloop
+7 Kumari Kandam: what is story, what does science say?
+8 The sea that glows at night
+9 What happens to you near a black hole?
+10 The 72 second signal: who sent it from space?
+11 The farthest thing humans have sent: Voyager
+12 If the Moon vanished tomorrow?
+13 When will the Sun die? What of the Earth?
+14 Earth's twin turned into hell: Venus
+15 A guest from another star: Oumuamua
+16 Where does the universe end?
+17 Apollo 13: the three who came back
+18 A sea under the ice: is there life on Europa?
+19 Most of the universe is missing: dark matter
+20 Where did the water on Mars go?
+21 Life without light: deep sea vents
+22 Deep sea monster: is the giant squid real?
+23 Such a big universe. Where is everyone? Fermi paradox
+24 A lake under 4 km of ice: Vostok
+25 9 people, one snow mountain, one night: Dyatlov Pass
+26 1908: a whole forest fell. Tunguska
+27 The book nobody can read: Voynich
+28 A computer 2,000 years ago? Antikythera
+29 Drawings seen only from the sky: Nazca lines
+30 MH370: what does the official report say?
+31 Is there a place where time runs slow?
+32 The ship unseen for 100 years: Endurance
+33 What is inside the Earth? We have dug only 12 km
+34 The planet that never sleeps: half day, half night
+35 Do rivers run under the sea? Brine pools
+36 Are Saturn's rings disappearing?
+37 No sound at all: if you shout in space?
+38 The shark that lives 400 years
+39 Will our galaxy crash into Andromeda?
+40 The Challenger accident: that one rubber ring
+41 2,000 year old glass under the sea: Roman ships
+42 If an asteroid comes? NASA's test: DART
+43 The island where people are not allowed: Surtsey
+44 How a star is born and dies
+45 Octopus: 3 hearts, 9 brains. True?
+46 What a year in space does to the body
+47 Why is the sea salty?
+48 Titan: the moon with rivers like petrol
+49 A storm on the Sun: will the internet go? Carrington 1859
+50 First light: what did James Webb see?
+== old
+1 What is digital marketing? A simple explanation
+2 Why online matters for a small business
+3 6 parts of digital marketing: the full map
+4 How do customers find you?
+5 What to fix first? The right order
+6 Google Maps: set up your free shop board
+7 Can a business run without a website?
+8 Plan for Christmas now
+9 WhatsApp: your online counter
+10 Social media: where should you be?
+11 How to tell a Christmas offer on posts and WhatsApp
+12 Why reviews matter: online word of mouth
+13 Never miss a lead: follow up
+14 Christmas day: the rush and the thanks
+15 5 easy ways to take money online
+16 Automation: let the work run by itself
+17 Which numbers to watch?
+18 30 day digital marketing plan
+19 What is a customer journey?
+20 What is a funnel? Simply explained
+21 5 stages of a funnel: awareness to repeat
+22 Awareness: how do customers know you?
+23 Interest: easy ways to grow it
+24 Decision: why customers hesitate
+25 Trust: 5 ways to build it
+26 Purchase: make buying easy, get more orders
+27 Find where customers leave your funnel
+28 After the sale: repeat customer tips
+29 Plan the year-end sale now
+30 The right time to ask for a review: 5 tips
+31 Repeat customers: 6 ways to bring them back
+32 New Year wishes that bring customers back
+33 Referral: customers do your marketing
+34 Draw your own funnel
+35 New Year day, then a new plan
+36 Funnel mistakes and the next step
+37 Why a foundation before marketing?
+38 Who is a target customer?
+39 How to find your best customer
+40 Customer profile: 5 questions, one page
+41 6 ways to learn a customer's problem
+42 Why do customers buy? Not only the price
+43 An offer is not just a discount: a bakery story
+44 5 parts of a good offer: before and after
+45 An offer without a discount: protect the profit
+46 Offers that lower risk: 5 steps
+47 What is a USP? Your own strength
+48 6 questions to find your USP
+49 Write your USP in one line
+50 5 foundation mistakes to avoid
+51 Foundation sheet: what to write before marketing
+52 Why competitor research? A bakery story
+53 Who is a competitor?
+54 An easy way to list your top 5 competitors
+55 Competitor's Google Maps profile: 5 checks
+56 The gold in competitor reviews
+57 Compare competitor prices the smart way
+58 Watch competitor offers: 5 things
+59 Competitor website: 6 checks
+60 What to watch on a competitor's Instagram

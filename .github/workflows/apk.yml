@@ -1,0 +1,33 @@
+name: Android app
+# Builds the small Android window for the owner's app. The signing key is made once and kept here only encrypted with DASH_PASSWORD.
+on:
+  workflow_dispatch:
+    inputs:
+      telegram: {description: "yes: also send it to the owner's Telegram", default: ""}
+permissions: {contents: write}
+concurrency: {group: apk}
+jobs:
+  apk:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    env: {DASH_PASSWORD: "${{ secrets.DASH_PASSWORD }}"}
+    steps:
+      - uses: actions/checkout@v5
+      - run: |
+          set -eo pipefail; cd android
+          BT=$(ls -d $ANDROID_HOME/build-tools/3[4-9]* | sort -V | tail -1); P=$(ls -d $ANDROID_HOME/platforms/android-3[4-9]*/android.jar | sort -V | head -1); echo "$BT $P"
+          mkdir -p /tmp/o/gen /tmp/o/obj; $BT/aapt2 compile --dir res -o /tmp/o/res.zip
+          $BT/aapt2 link -o /tmp/o/b.apk -I $P --manifest AndroidManifest.xml --java /tmp/o/gen --min-sdk-version 24 --target-sdk-version 34 --version-code ${{ github.run_number }} --version-name 1.${{ github.run_number }} /tmp/o/res.zip
+          javac -nowarn --release 11 -cp $P -d /tmp/o/obj $(find java /tmp/o/gen -name '*.java'); $BT/d8 --release --lib $P --min-api 24 --output /tmp/o $(find /tmp/o/obj -name '*.class')
+          (cd /tmp/o && zip -q b.apk classes.dex); $BT/zipalign -p -f 4 /tmp/o/b.apk /tmp/o/a.apk
+          export KP="k$(printf %s "$DASH_PASSWORD" | sha256sum | cut -c1-40)"; echo "::add-mask::$KP"
+          if [ -f key.enc ]; then openssl enc -d -aes-256-cbc -pbkdf2 -iter 600000 -pass env:DASH_PASSWORD -in key.enc -out /tmp/o/k.p12
+          else keytool -genkeypair -keystore /tmp/o/k.p12 -storetype PKCS12 -storepass:env KP -alias a -keyalg RSA -keysize 2048 -validity 10950 -dname "CN=My Channels"; openssl enc -aes-256-cbc -pbkdf2 -iter 600000 -salt -pass env:DASH_PASSWORD -in /tmp/o/k.p12 -out key.enc; fi
+          $BT/apksigner sign --ks /tmp/o/k.p12 --ks-pass env:KP --out ../dash/my-channels.apk /tmp/o/a.apk; rm -f /tmp/o/k.p12 ../dash/*.idsig
+          $BT/apksigner verify --print-certs ../dash/my-channels.apk | head -2; $BT/aapt2 dump badging ../dash/my-channels.apk | head -8; ls -l ../dash/my-channels.apk
+      - run: |
+          git config user.name "github-actions[bot]"; git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add android/key.enc dash/my-channels.apk; git commit -q -m "Android app"; for i in 1 2 3; do git pull -q --rebase && git push -q && exit 0; sleep 4; done; exit 1
+      - if: inputs.telegram == 'yes'
+        env: {T: "${{ secrets.ALERT_BOT_TOKEN }}", C: "${{ secrets.TELEGRAM_CHAT_ID }}"}
+        run: curl -sS -o /dev/null -w '%{http_code}\n' --form-string chat_id="$C" --form-string caption="📱 My Channels app. File-ஐ தொட்டு Install பண்ணுங்க." -F 'document=@dash/my-channels.apk;filename=My Channels.apk' "https://api.telegram.org/bot$T/sendDocument"
