@@ -3,13 +3,13 @@
 # short: 1-4,41-54
 # src: https://www.nism.ac.in/ ; https://investor.sebi.gov.in/
 [Hook | three books on a desk joined with one thread]
-3 exams. 3 workbooks. நூத்துக்கணக்கான pages. பார்த்தாலே பயமா இருக்கும். || 3 Exams, 3 Workbooks || big
+3 exams. 3 workbooks. நூத்துக்கணக்கான pages. பாத்தாலே பயமா இருக்கும். || 3 Exams, 3 Workbooks || big
 ஆனா ஒரு secret சொல்லட்டுமா? 3 books-லயும் ஒரே 5 topics திரும்ப திரும்ப வருது. || Same 5 Topics in All 3 || big
 அந்த 5-ஐ முதல்ல படிச்சா, 3 exams-க்கும் foundation ready. || Learn 5, Use in 3 Exams || 
 Building கட்டுறதுக்கு முன்னாடி அடித்தளம் போடுற மாதிரி. || Foundation First || 
 This is Jeeva, welcome to Money Mastery Tamil! || Money Mastery Tamil || big
 இது ஒரு educational video மட்டும் தான். எந்த share-ஐயும் recommend பண்ணல. || Educational Video Only || 
-இன்னைக்கு நாம 5 things பார்க்கப் போறோம். || Today: 5 Things || big
+இன்னைக்கு நாம 5 things பாக்கப் போறோம். || Today: 5 Things || big
 (gap)
 Number 1, share, bond. || Share and Bond || list:1
 (gap)
@@ -22,7 +22,7 @@ Number 4, compounding. || Compounding || list:4
 Number 5, investor safety. || Investor Safety || list:5
 (gap)
 [1 Share bond | tea shop with a partner shaking hands, and a lender with a paper]
-Number 1. Share, bond. ஒரு tea கடை கதையா பார்க்கலாம். || Share and Bond || big
+Number 1. Share, bond. ஒரு tea கடை கதையா பாக்கலாம். || Share and Bond || big
 குமாருக்கு tea கடை போட 1 lakh rupees வேணும். அவர்கிட்ட பணம் இல்ல. 2 ways இருக்கு. || Kumar Needs ₹1 Lakh || 
 First வழி. நண்பர் 1 lakh கொடுக்கிறார். கடையில பாதி owner ஆகிடுறார். இது தான் share, equity. || Friend Becomes Owner = Share || compare
 Second வழி. பக்கத்து வீட்டுக்காரர் 1 lakh கடன் கொடுக்கிறார். வருஷம் 8% interest. இது தான் bond, debt. || Neighbour Lends at 8% = Bond || compare
@@ -31,7 +31,7 @@ Interest போக மிச்சம் 92,000. அதுல பாதி, owne
 இந்த example-ல குமார் 2 ways-ம் use பண்ணிருக்கார்னு வச்சுக்கோங்க. || Kumar Used Both Ways || 
 கடை நஷ்டம் ஆனா? கடன் கொடுத்தவருக்கு முதல்ல பணம் கொடுக்கணும். Owner கடைசியா தான் வாங்குவார். || Loss? Lender First, Owner Last || flow
 ஞாபகம் வச்சுக்க. Share, owner. Bond, lender. || Share = Owner, Bond = Lender || big
-Company மூடும்போது பணம் வாங்குற queue-ல, share holder தான் கடைசி ஆள். Exam-ல இந்த order கேட்கலாம். || Shareholder is Last in the Queue || tick
+Company மூடும்போது பணம் வாங்குற queue-ல, share holder தான் கடைசி ஆள். Exam-ல இந்த order கேக்கலாம். || Shareholder is Last in the Queue || tick
 [Primary secondary | new car showroom and a used car lot]
 இதோட சேர்ந்த இன்னொரு exam favourite. Primary market, secondary market. || Primary vs Secondary Market || big
 Showroom-ல புது car வாங்கினா, பணம் company-க்கு போகும். அது primary market. IPO இந்த மாதிரி தான். || New Car = Primary = IPO || compare
@@ -58,7 +58,7 @@ Depository. NSDL, CDSL. உங்க shares-ஐ பத்திரமா வச�
 (gap)
 Clearing corporation. நீங்க பணம் கொடுத்தா share வரும், share கொடுத்தா பணம் வரும்னு guarantee பண்றவங்க. || Clearing Corporation = Settlement Guarantee || list
 (gap)
-SEBI. எல்லாரும் rules-ஐ follow பண்றாங்களானு பார்க்கிற police மாதிரி. || SEBI = Rule Keeper || list
+SEBI. எல்லாரும் rules-ஐ follow பண்றாங்களானு பாக்கிற police மாதிரி. || SEBI = Rule Keeper || list
 இதை ஞாபகம் வச்சுக்க ஒரு trick. பணம் போற வழி. நீங்க, broker, exchange, clearing, depository. || You → Broker → Exchange → Clearing → Depository || flow
 இப்போ share market-ல settlement T plus 1. அதாவது Monday வாங்கினா, Tuesday-ல account-க்கு வரும். நடுவுல holiday இருந்தா ஒரு நாள் தள்ளும். || T+1: Buy Monday, Get Tuesday || tick
 [3 Risk | two roads, one flat, one hilly]
@@ -83,7 +83,7 @@ Shortcut. S for systematic, S for system. Full system-க்கே வர்ற�
 [4 Compounding | snowball rolling down a hill growing]
 Number 4. Compounding. Interest மேல interest. || Compounding || big
 10,000 rupees. 10%. 3 years. Simple interest-னா, 1,000 into 3, 3,000. || Simple: ₹1,000 × 3 = ₹3,000 || calc:1000*3=3000
-Compound-ல பார்க்கலாம். First year, 11,000. || Year 1: ₹11,000 || calc:10000*1.1=11000
+Compound-ல பாக்கலாம். First year, 11,000. || Year 1: ₹11,000 || calc:10000*1.1=11000
 Second year, 11,000 into 1.1, 12,100. || Year 2: ₹12,100 || calc:11000*1.1=12100
 Third year, 12,100 into 1.1, 13,310. || Year 3: ₹13,310 || calc:12100*1.1=13310
 3,310 minus 3,000, extra 310 rupees. சின்னதா தெரியுதா? || Extra: ₹310 || calc:3310-3000=310
@@ -98,8 +98,8 @@ Bonus topic. Tax. இது 3 exams-லயும் ஏதாவது ஒரு
 Share-ஐ வாங்கின விலையை விட அதிகமா வித்தா, அந்த லாபத்துக்கு பேரு capital gain. || Profit on Sale = Capital Gain || 
 அதை எவ்வளவு நாள் வச்சிருந்தீங்கங்கிறதை பொறுத்து 2 types. || 2 Types by Time || big
 Listed share-ஐ 12 months-க்குள்ள வித்தா, short term. 12 months-க்கு மேல வச்சிருந்து வித்தா, long term. || Listed Share: 12 Months is the Line || compare
-பொதுவா long term-க்கு tax கம்மி. பொறுமையா இருக்கிறவங்களுக்கு ஒரு discount மாதிரி. || Patience = Lower Tax || 
-Tax rate-ஐ அரசாங்கம் மாத்திட்டே இருப்பாங்க. அதனால exam workbook-ல இருக்கிற rate-ஐ மட்டும் follow பண்ணுங்க. || Rates Change. Follow Your Workbook || warn
+பொதுவா long term-க்கு tax கம்மி. பொறுமையா இருக்குறவங்களுக்கு ஒரு discount மாதிரி. || Patience = Lower Tax || 
+Tax rate-ஐ அரசாங்கம் மாத்திட்டே இருப்பாங்க. அதனால exam workbook-ல இருக்குற rate-ஐ மட்டும் follow பண்ணுங்க. || Rates Change. Follow Your Workbook || warn
 Rate-ஐ tax unit வரும்போது, ஒரு தனி video-ல full-ஆ calculate பண்ணலாம். || Full Tax Lesson Later || 
 [Indian market numbers | thermometer beside a basket of vegetables]
 இன்னொரு bonus. Index. Nifty 50, Sensex. News-ல தினமும் கேக்குறோம். || Bonus: Index || big
@@ -153,6 +153,6 @@ Broker, exchange, clearing, depository, SEBI. || Market Chain || list:2
 Return-ல dividend-ஐ சேருங்க. Standard deviation, ஆட்டத்தோட அளவு. || Return + Risk || list:3
 Compounding-ல time தான் hero. || Time = Hero || list:4
 Registration check, SCORES. || Stay Safe || list:5
-அடுத்த video-ல, Mutual Fund exam, Unit 1. பணத்தை சேமிச்சா ஏழை ஆகிடுவீங்களா? Calculator-ஓட பார்க்கலாம். || Next: Mutual Fund Unit 1 || 
+அடுத்த video-ல, Mutual Fund exam, Unit 1. பணத்தை சேமிச்சா ஏழை ஆகிடுவீங்களா? Calculator-ஓட பாக்கலாம். || Next: Mutual Fund Unit 1 || 
 3 questions-ல எத்தனை correct? Comment பண்ணுங்க. || Your Score out of 3? || big
 இது ஒரு educational video மட்டும் தான். Subscribe and Follow பண்ண மறக்காதீங்க. Thank you! || Subscribe & Follow || big

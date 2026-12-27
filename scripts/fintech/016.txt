@@ -13,7 +13,7 @@ Read all scheme related documents carefully. இந்த line-ஐ எத்த�
 This is Jeeva, welcome to Money Mastery Tamil! || Money Mastery Tamil || big
 இது ஒரு educational video மட்டும் தான். எந்த fund-ஐயும் recommend பண்ணல. || Educational Video Only ||
 NISM Series 5A, Unit 5. Scheme related information. || Unit 5: Scheme Related Information || big
-இன்னைக்கு நாம 4 things பார்க்கப் போறோம். || Today: 4 Things || big
+இன்னைக்கு நாம 4 things பாக்கப் போறோம். || Today: 4 Things || big
 (gap)
 Number 1, 3 documents. SID, SAI, KIM. || SID, SAI, KIM || list:1
 (gap)
@@ -75,7 +75,7 @@ Memory trick. மாப்பிள்ளை அடிக்கடி மாற�
 கல்யாண பத்திரிகையில நேரம் மாறினா, ஒரு sticker ஒட்டுவாங்களே. அதே தான்! || Like a Sticker on the Invitation || compare
 [Dates | calendar with question marks]
 ஒரு date calculation. || Date Practice || big
-இன்னைக்கு 15 May. நீங்க பார்க்கிற SID-ல, September data தான் இருக்கு. சரியா? || 15 May, but September Data: OK? || quiz:No
+இன்னைக்கு 15 May. நீங்க பாக்கிற SID-ல, September data தான் இருக்கு. சரியா? || 15 May, but September Data: OK? || quiz:No
 (gap)
 தப்பு! April 30-க்குள்ள, March data-ஓட புது SID வந்திருக்கணும். || March Data was Due by 30 April || warn
 Website-ல latest version இருக்கும். அதை download பண்ணுங்க. || Get the Latest from the Website || tick
@@ -96,7 +96,7 @@ Minute 6, load. சீக்கிரம் வித்தா எவ்வள�
 (gap)
 Minute 7, expense. வருஷத்துக்கு fees எவ்வளவு? || Min 7: "Expenses" || list:6
 (gap)
-Minute 8, 9. Risk factors. Scheme specific-னு இருக்கிறதை மட்டும் படிங்க. || Min 8-9: "Scheme Specific Risk" || list:7
+Minute 8, 9. Risk factors. Scheme specific-னு இருக்குறதை மட்டும் படிங்க. || Min 8-9: "Scheme Specific Risk" || list:7
 (gap)
 Minute 10. ஒரு paper-ல, ஒரே line-ல எழுதுங்க. இந்த fund என்ன பண்ணுது? || Min 10: Write it in ONE Line || list:8
 ஒரே line-ல எழுத முடியலனா, உங்களுக்கு புரியல. புரியாததுல பணம் போடாதீங்க! || Can't Write it? Don't Buy it! || warn
@@ -117,7 +117,7 @@ IDCW. உங்க பணத்துல இருந்தே, கொஞ்ச�
 IDCW extra வருமானம் இல்ல. NAV அந்த அளவு குறையும்! || NAV Falls by That Much! || warn
 Example. NAV 50, IDCW 3 rupees. அடுத்து NAV 47. || ₹50 − ₹3 = ₹47 || calc:50-3=47
 [Plans | two identical trees, one with a slightly thicker trunk]
-Direct, regular difference எவ்வளவு? Calculation பார்க்கலாம். || Direct vs Regular in Rupees || big
+Direct, regular difference எவ்வளவு? Calculation பாக்கலாம். || Direct vs Regular in Rupees || big
 1 lakh rupees, 10 years. Direct 12%, regular 11%-னு கற்பனை பண்ணுங்க. || ₹1 Lakh, 10 Years: 12% vs 11% || big
 Direct-ல சுமார் 3 lakh 10 thousand. || Direct: ₹3,10,585 || calc:100000*1.12**10=310585
 Regular-ல சுமார் 2 lakh 84 thousand. || Regular: ₹2,83,942 || calc:100000*1.11**10=283942
@@ -144,7 +144,7 @@ First, fund பேர் ஒண்ணு, asset allocation வேற. || Name an
 (gap)
 Second, உங்க goal-ஐ விட risk அதிகம். 1 year-ல வேண்டிய பணத்துக்கு, very high risk fund. || Risk Higher than Your Goal || list:2
 (gap)
-Third, agent சொன்னதும், SID-ல இருக்கிறதும் வேற வேற. || Agent Says One, SID Says Another || list:3
+Third, agent சொன்னதும், SID-ல இருக்குறதும் வேற வேற. || Agent Says One, SID Says Another || list:3
 அப்போ யாரை நம்பணும்? SID-ஐ தான். வாய்ல சொன்னது சட்டப்படி நிக்காது. || Trust the SID, not the Talk || big
 [Job | distributor and customer at a table with a printed sheet]
 நீங்க distributor ஆனா, இதை எப்படி use பண்றது? || As a Distributor || big
@@ -161,7 +161,7 @@ Customer. தம்பி, SEBI approve பண்ண fund தானே? நஷ�
 (gap)
 Customer. இவ்வளவு பெரிய book-ஐ யார் படிக்கிறது? || "Who Reads All This?" || quiz:?
 (gap)
-பதில். 10 minutes கொடுங்க சார். சேர்ந்து 8 places பார்க்கலாம். || "Give Me 10 Minutes. We'll Read 8 Spots" || tick
+பதில். 10 minutes கொடுங்க சார். சேர்ந்து 8 places பாக்கலாம். || "Give Me 10 Minutes. We'll Read 8 Spots" || tick
 (gap)
 Customer. எனக்கு ஒரே line-ல சொல்லு. || "Tell Me in One Line" || quiz:?
 (gap)
@@ -188,7 +188,7 @@ Question 3. SAI எப்போ update ஆகணும்? || Q3. SAI Update? ||
 (gap)
 Financial year முடிஞ்சு 3 months-க்குள்ள. || Within 3 Months of Year End || tick
 (gap)
-Question 4. SID-ல இருக்கிறது உண்மை-னு யார் பொறுப்பு? SEBI, AMFI, AMC. || Q4. Who Vouches for the SID? || quiz:AMC
+Question 4. SID-ல இருக்குறது உண்மை-னு யார் பொறுப்பு? SEBI, AMFI, AMC. || Q4. Who Vouches for the SID? || quiz:AMC
 (gap)
 AMC. SEBI இல்ல! || The AMC || tick
 (gap)

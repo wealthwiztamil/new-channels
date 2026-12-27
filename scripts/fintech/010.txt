@@ -12,7 +12,7 @@ Mutual fund-னா எப்போ வேணாலும் எடுக்க�
 This is Jeeva, welcome to Money Mastery Tamil! || Money Mastery Tamil || big
 இது ஒரு educational video மட்டும் தான். எந்த fund-ஐயும் recommend பண்ணல. || Educational Video Only || 
 NISM Series 5A, Unit 2, Chapter 2. || Unit 2, Chapter 2 || big
-இன்னைக்கு நாம 4 things பார்க்கப் போறோம். || Today: 4 Things || big
+இன்னைக்கு நாம 4 things பாக்கப் போறோம். || Today: 4 Things || big
 (gap)
 Number 1, open, close, interval. || By Structure || list:1
 (gap)
@@ -49,7 +49,7 @@ Number 2. யாரு முடிவு எடுக்கிறாங்க? 
 Active fund. Fund manager யோசிச்சு, எந்த share வாங்கணும்னு முடிவு பண்ணுவார். புது dish செய்யுற chef மாதிரி. || Active = Chef Creating a Dish || list:1
 Target, market-ஐ விட அதிகம் கொடுக்கிறது. || Goal: Beat the Market || 
 (gap)
-Passive fund. ஒரு index-ஐ அப்படியே copy பண்ணும். Recipe card-ஐ பார்த்து சமைக்கிற மாதிரி. || Passive = Follow the Recipe Card || list:2
+Passive fund. ஒரு index-ஐ அப்படியே copy பண்ணும். Recipe card-ஐ பாத்து சமைக்கிற மாதிரி. || Passive = Follow the Recipe Card || list:2
 Target, market கொடுக்கிறதை அப்படியே கொடுக்கிறது. || Goal: Match the Market || 
 யோசிக்க ஆள் வேண்டாம். அதனால செலவு கம்மி. || Less Work, Lower Cost || tick
 எது best? Active-ல market-ஐ ஜெயிக்கிற வாய்ப்பு இருக்கு, தோக்கிற வாய்ப்பும் இருக்கு. || Active may Win or Lose to the Market || compare
@@ -66,7 +66,7 @@ ETF. Share மாதிரி exchange-ல வாங்கணும். Market �
 Index 12% கொடுத்துச்சு. Fund 11.7%. Difference 0.3%. || 12 − 11.7 = 0.3% || calc:12-11.7=0.3
 ஏன்? Expense, கொஞ்சம் cash, வாங்குற விக்கிற செலவு. || Why? Expense, Cash, Trading Cost || list
 Tracking error-னா? நாய் எவ்வளவு ஒழுங்கா கூட வருது-ங்கிறது. ஒரு நாள் பின்னாடி, ஒரு நாள் முன்னாடி-னு ஆடினா, error அதிகம். || Tracking Error = How Steadily it Follows || big
-Index fund choose பண்ணும்போது, return பார்க்காதீங்க. ரெண்டும் கம்மியா இருக்கானு பாருங்க. || Index Fund: Look for Low Cost, Low Error || tick
+Index fund choose பண்ணும்போது, return பாக்காதீங்க. ரெண்டும் கம்மியா இருக்கானு பாருங்க. || Index Fund: Look for Low Cost, Low Error || tick
 [3 Groups | five labelled boxes on a clean table]
 Number 3. SEBI-யோட புது 5 groups. February 26, 2026-ல circular வந்துச்சு. || SEBI Circular: Feb 26, 2026 || big
 (gap)
@@ -81,15 +81,15 @@ Life cycle funds. இது புதுசு! || Life Cycle: New! || list:4
 Other schemes. Index fund, ETF, fund of funds. || Other: Index, ETF, Fund of Funds || list:5
 E D H L O. Ellarum Dosai, Hotel-La Order! || E-D-H-L-O || big
 முன்னாடி 4-வது இடத்துல solution oriented-னு இருந்துச்சு. Children's fund, retirement fund. அது இப்போ நிறுத்திட்டாங்க. || Solution Oriented: Discontinued || warn
-Life cycle fund-னா என்ன? போன video-ல பார்த்த glide path ஞாபகம் இருக்கா? Goal date பக்கத்துல வரும்போது, equity தானா குறையும். || Life Cycle = Automatic Glide Path || flow
+Life cycle fund-னா என்ன? போன video-ல பாத்த glide path ஞாபகம் இருக்கா? Goal date பக்கத்துல வரும்போது, equity தானா குறையும். || Life Cycle = Automatic Glide Path || flow
 Flight தானா இறங்குற மாதிரி. Autopilot! || Like Autopilot Landing || compare
 உங்க workbook-ல இன்னும் பழைய groups இருக்கலாம். Exam-க்கு உங்க workbook version-ஐ பாருங்க. Real life-க்கு இந்த புது list. || Exam: Your Workbook. Real Life: New List || warn
 [Fund of funds | tiffin carrier with other tiffin boxes inside]
 Fund of funds-னா? இது share வாங்காது. மத்த mutual fund-ஐ வாங்கும். || Fund of Funds: Buys Other Funds || big
 Tiffin box-க்குள்ள, இன்னும் 3 tiffin box மாதிரி. || Tiffin Boxes inside a Tiffin Box || compare
-வெளிநாட்டு fund-ல போட இது ஒரு easy வழி. ஆனா உள்ள இருக்கிற fund-ஓட செலவும் சேரும். || Easy Foreign Access, but Two Layers of Cost || warn
+வெளிநாட்டு fund-ல போட இது ஒரு easy வழி. ஆனா உள்ள இருக்குற fund-ஓட செலவும் சேரும். || Easy Foreign Access, but Two Layers of Cost || warn
 [History | old black and white building turning modern]
-Unit 2-ல ஒரு பகுதி, industry-ஓட வளர்ச்சி கதை. சின்னதா பார்க்கலாம். || Growth of the Industry || big
+Unit 2-ல ஒரு பகுதி, industry-ஓட வளர்ச்சி கதை. சின்னதா பாக்கலாம். || Growth of the Industry || big
 (gap)
 1964. UTI வந்துச்சு. நாட்டோட first mutual fund. || 1964: UTI, the First || list:1
 (gap)
@@ -113,16 +113,16 @@ Example, passive செலவு 0.2%. Active செலவு 1%. || Passive 0.2
 அதாவது active manager, market-ஐ 0.8% தாண்டினா தான், சமம் ஆகவே முடியும். || Active Must Beat the Market by 0.8% to Tie || calc:1-0.2=0.8
 அதிகமான பையை தூக்கிட்டு ஓடுறவர் மாதிரி. ஜெயிக்கலாம், ஆனா கஷ்டம். || Running with a Heavier Bag || compare
 [Benchmark | exam mark sheet beside class average]
-அப்போ ஒரு active fund நல்லா பண்ணுதானு எப்படி பார்க்கிறது? Benchmark. || Check the Benchmark || big
+அப்போ ஒரு active fund நல்லா பண்ணுதானு எப்படி பாக்கிறது? Benchmark. || Check the Benchmark || big
 Fund 14% கொடுத்துச்சு. Super-னு சொல்லலாமா? || Fund Gave 14%. Good? || quiz:Depends
 (gap)
 Benchmark 17%-னா, அது fail! Benchmark 10%-னா, அது super. || vs 17%: Poor. vs 10%: Great || compare
 Extra கிடைச்சதுக்கு பேரு alpha. 14 minus 10, 4%. || Alpha = 14 − 10 = 4% || calc:14-10=4
-ஒரு வருஷத்தை மட்டும் பார்க்காதீங்க. குறைஞ்சது 5 years-ஐ பாருங்க. || Look at 5 Years, not 1 || tick
+ஒரு வருஷத்தை மட்டும் பாக்காதீங்க. குறைஞ்சது 5 years-ஐ பாருங்க. || Look at 5 Years, not 1 || tick
 [NFO myth | shiny new shop with a big banner]
 கடைசியா ஒரு பெரிய myth. NFO-ல 10 rupees-க்கு கிடைக்குது, சீப்! || "NFO at ₹10 is Cheap!" || big
 Pizza ஞாபகம் இருக்கா? 10 rupees-ங்கிறது ஆரம்ப number மட்டும் தான். || ₹10 is only a Starting Number || compare
-புது fund-க்கு பழைய record இல்ல. அதனால கேட்க வேண்டிய question, இது ஏற்கனவே இருக்கிற fund-ஐ விட எதுல வேற? || Ask: How is it Different from Existing Funds? || tick
+புது fund-க்கு பழைய record இல்ல. அதனால கேக்க வேண்டிய question, இது ஏற்கனவே இருக்குற fund-ஐ விட எதுல வேற? || Ask: How is it Different from Existing Funds? || tick
 [Real market | three envelopes labelled 1 year, 5 years, 15 years]
 Real life-ல எப்படி use பண்றது? || Use it in Real Life || big
 அவசர பணத்துக்கு, close ended வேண்டவே வேண்டாம். || Emergency Money: Never Close Ended || list:1
@@ -140,7 +140,7 @@ Post office-ல கடைசி post எடுக்கிற நேரம் �
 Regular-ல distributor commission உள்ள இருக்கும். Direct-ல இல்ல. || Regular: With Commission. Direct: Without || compare
 அதனால அதே fund-க்கு, direct NAV கொஞ்சம் அதிகமா இருக்கும். || Same Fund, Direct NAV is a Bit Higher || 
 Example, regular 100. Direct 104. அதே manager, அதே shares! || Regular ₹100, Direct ₹104: Same Shares || compare
-Help வேணும்னா regular. நீங்களே பார்த்துக்க முடியும்னா direct. ரெண்டுமே தப்பு இல்ல. || Need Help? Regular. Can Manage? Direct || tick
+Help வேணும்னா regular. நீங்களே பாத்துக்க முடியும்னா direct. ரெண்டுமே தப்பு இல்ல. || Need Help? Regular. Can Manage? Direct || tick
 [Doubt | three sticky notes with question marks]
 Doubt round. 3 questions, எனக்கு அடிக்கடி வர்றது. || Doubt Round: 3 Questions || big
 (gap)
@@ -163,7 +163,7 @@ Doubt 3. Active நல்லதா, passive நல்லதா? || Active or Pas
 (gap)
 யார் சொல்றது சரி? || Who's Right? || quiz:Not Enough Data
 (gap)
-ஒரு வருஷத்தை வச்சு சொல்ல முடியாது! 5, 7 years பார்க்கணும். || One Year Proves Nothing! || big
+ஒரு வருஷத்தை வச்சு சொல்ல முடியாது! 5, 7 years பாக்கணும். || One Year Proves Nothing! || big
 அதோட fees-க்கு அப்புறம் கிடைச்ச return-ஐ ஒப்பிடணும். || Compare After Fees || tick
 இன்னொண்ணு. போன வருஷம் முதல் இடம் வந்த fund, அடுத்த வருஷமும் வரும்-னு எந்த உத்தரவாதமும் இல்ல. || Last Year's No. 1 may Not Repeat || warn
 Cricket-ல, போன match-ல century அடிச்சவர், இந்த match-ல zero ஆகலாம்ல? || Century Last Match, Zero Today || compare
@@ -174,7 +174,7 @@ Question 1. NFO-க்கு அப்புறம் fund house கிட்ட
 (gap)
 Close ended. || Close Ended || tick
 (gap)
-Question 2. Market நேரத்துல விலை மாறிட்டே இருக்கிறது? A, Index fund. B, ETF. || Price Moves All Day? A Index Fund, B ETF || quiz:B
+Question 2. Market நேரத்துல விலை மாறிட்டே இருக்குறது? A, Index fund. B, ETF. || Price Moves All Day? A Index Fund, B ETF || quiz:B
 (gap)
 Answer B. || Answer: B || tick
 (gap)

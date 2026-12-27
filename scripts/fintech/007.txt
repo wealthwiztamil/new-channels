@@ -11,7 +11,7 @@
 This is Jeeva, welcome to Money Mastery Tamil! || Money Mastery Tamil || big
 இது ஒரு educational video மட்டும் தான். எதையும் recommend பண்ணல. || Educational Video Only || 
 NISM Series 5A, Unit 1, Chapter 4. || Unit 1, Chapter 4 || big
-இன்னைக்கு நாம 3 things பார்க்கப் போறோம். || Today: 3 Things || big
+இன்னைக்கு நாம 3 things பாக்கப் போறோம். || Today: 3 Things || big
 (gap)
 Number 1, 8 biases. || 8 Biases || list:1
 (gap)
@@ -28,18 +28,18 @@ Number 1. Bias-னா என்ன? மூளை எடுக்கிற கு
 (gap)
 First, loss aversion. || Loss Aversion || list:1
 Road-ல 500 rupees கிடைச்சா சந்தோஷம். 500 தொலைஞ்சா? அந்த வலி, சந்தோஷத்தை விட சுமார் double. || Losing Hurts about 2 Times More || big
-அதனால தான் நஷ்டத்துல இருக்கிற share-ஐ விக்க மனசு வராது. || So We Hold Losers || 
+அதனால தான் நஷ்டத்துல இருக்குற share-ஐ விக்க மனசு வராது. || So We Hold Losers || 
 மருந்து. ஒரே ஒரு question. இன்னைக்கு என் கையில பணம் இருந்தா, இதே share-ஐ 60-க்கு வாங்குவேனா? || Cure: Would I Buy it Today? || tick
 இல்லனா, ஏன் வச்சிருக்கீங்கனு யோசிங்க. || If No, Why Hold it? || 
 [2 Anchor | price tag with a crossed out number]
 (gap)
-Second, anchoring. முதல்ல பார்த்த number-ல மாட்டிக்கிறது. || Anchoring: Stuck on the First Number || list:2
+Second, anchoring. முதல்ல பாத்த number-ல மாட்டிக்கிறது. || Anchoring: Stuck on the First Number || list:2
 துணி கடையில, 2,000 rupees-ஐ அடிச்சுட்டு 999. சீப்பா தெரியுது! ஆனா அதோட உண்மையான மதிப்பு யாருக்கு தெரியும்? || ₹2,000 Crossed Out, Now ₹999 || compare
 Share-லயும், 500-ல இருந்து 200 வந்துடுச்சு, சீப்-னு வாங்குறோம். || 500 → 200 doesn't Mean Cheap || warn
 [3 Herd | sheep following each other off a path]
 (gap)
 Third, herd mentality. ஊரோட ஒத்து வாழ். || Herd Mentality || list:3
-கூட்டமா இருக்கிற hotel-ல சாப்பாடு நல்லா இருக்கும்னு போறது மாதிரி. Hotel-க்கு சரி. Share-க்கு? || Crowded Hotel: Fine. Crowded Share? || compare
+கூட்டமா இருக்குற hotel-ல சாப்பாடு நல்லா இருக்கும்னு போறது மாதிரி. Hotel-க்கு சரி. Share-க்கு? || Crowded Hotel: Fine. Crowded Share? || compare
 பக்கத்து வீட்டுக்காரர், auto driver, barber, எல்லாரும் ஒரே share-ஐ சொன்னா, நீங்க கடைசி ஆளா இருக்கலாம். || You may be the Last to Join || warn
 [4 Overconfidence | driver with sunglasses at night]
 (gap)
@@ -59,18 +59,18 @@ Sixth, recency bias. கடைசியா நடந்தது தான் �
 [7 Availability | newspaper with a plane, road full of bikes]
 (gap)
 Seventh, availability bias. சீக்கிரம் ஞாபகம் வர்றதை பெருசா நினைக்கிறது. || Availability Bias || list:7
-Flight விபத்து news பார்த்தா, flight-ல போக பயம். ஆனா தினமும் helmet இல்லாம bike-ல போவோம். || Fear the Flight, Ride without a Helmet || compare
+Flight விபத்து news பாத்தா, flight-ல போக பயம். ஆனா தினமும் helmet இல்லாம bike-ல போவோம். || Fear the Flight, Ride without a Helmet || compare
 பணத்துலயும், ஒரு friend-க்கு share-ல நஷ்டம்னு கேட்டதும், share-ஏ சூதாட்டம்-னு முடிவு பண்றது. || One Friend's Loss ≠ Everyone's Story || 
 [8 Status quo | person sleeping on a pile of old passbooks]
 (gap)
-Eighth, status quo bias. இருக்கிறது இருக்கட்டும். || Status Quo Bias || list:8
-Savings account-ல 5 lakh 3 years-ஆ தூங்குது. மாத்தணும்னு தெரியும். நாளைக்கு பார்க்கலாம். || ₹5 Lakh Sleeping for 3 Years || 
+Eighth, status quo bias. இருக்குறது இருக்கட்டும். || Status Quo Bias || list:8
+Savings account-ல 5 lakh 3 years-ஆ தூங்குது. மாத்தணும்னு தெரியும். நாளைக்கு பாக்கலாம். || ₹5 Lakh Sleeping for 3 Years || 
 அதோட விலை? Savings 3%, FD 7%. Difference 4%. 5 lakh into 4%, வருஷத்துக்கு 20,000 rupees. || ₹5 Lakh × 4% = ₹20,000 a Year || calc:500000*0.04=20000
 3 years-ல 60,000. சோம்பேறித்தனத்துக்கு கட்டின fees! || ₹60,000: the Fee for Laziness || calc:20000*3=60000
 [Bonus | gambler's dice, sunk boat, small envelope]
 Bonus. Real life-ல அதிகம் வர்ற இன்னும் 3. || Bonus: 3 More || big
 (gap)
-Sunk cost. 300 rupees ticket வாங்கிட்டோம்னு, போர் அடிக்கிற படத்தை முழுசா பார்க்கிறது. || Sunk Cost: Sitting through a Bad Film || list:1
+Sunk cost. 300 rupees ticket வாங்கிட்டோம்னு, போர் அடிக்கிற படத்தை முழுசா பாக்கிறது. || Sunk Cost: Sitting through a Bad Film || list:1
 பணம் ஏற்கனவே போயிடுச்சு. இப்போ நேரமும் போகுது! || Money Gone. Now Time Too! || big
 Share-லயும், இவ்வளவு போட்டுட்டோம், இன்னும் போடலாம்-னு நஷ்டத்துல மேல மேல போடுறது இதே தான். || Adding More only Because You Already Did || warn
 (gap)

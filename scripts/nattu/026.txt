@@ -2,7 +2,7 @@
 # desc: Concrete, cement எப்படி வேலை செய்யுது, 1:2:4 mix, ஏன் கம்பி, curing ஏன் முக்கியம், calculation, ஏன் வெடிப்பு வருது, வீடு கட்டும்போது கவனிக்க வேண்டியது, safety. Nattu Boltu.
 # short: 1-6,8-24
 [Hook | grey wet concrete being poured, then a tall building]
-வீடு கட்டும்போது பார்த்திருப்பீங்க. கஞ்சி மாதிரி ஊத்துறாங்க. அடுத்த நாள் கல்! || Poured like Porridge, Next Day: Stone! || big
+வீடு கட்டும்போது பாத்திருப்பீங்க. கஞ்சி மாதிரி ஊத்துறாங்க. அடுத்த நாள் கல்! || Poured like Porridge, Next Day: Stone! || big
 அது காய்ஞ்சு தான் கெட்டியாகுது-னு நினைக்கிறீங்களா? || Does it Harden by Drying? || quiz:No
 (gap)
 தப்பு! அது தண்ணியை குடிச்சு கெட்டியாகுது. தண்ணிக்குள்ளயே கூட கெட்டியாகும்! || It Hardens by DRINKING Water, Even Under Water! || big
@@ -77,13 +77,13 @@ OPC 53, cement-ஓட பலம். || OPC 53: Strength of the Cement || list:2
 PPC, சாம்பல் கலந்த cement. மெதுவா பலம் வரும், ஆனா நீண்ட நாள் நல்லது. வீட்டுக்கு போதும். || PPC: Slower, Long Lasting, Fine for Homes || list:3
 அதிக number-னா எப்பவும் சிறந்தது-னு இல்ல. OPC 53 வேகமா சூடாகும், curing சரியில்லனா வெடிக்கும். || Bigger Number isn't Always Better || compare
 [Crack | wall with thin hairlines and one wide diagonal crack]
-வீட்டுல வெடிப்பு பார்த்தா பயப்படணுமா? || Crack in the Wall: Worry? || big
+வீட்டுல வெடிப்பு பாத்தா பயப்படணுமா? || Crack in the Wall: Worry? || big
 தலைமுடி மாதிரி மெலிசா இருந்தா? பூச்சு வெடிப்பு. பெரும்பாலும் ஆபத்து இல்ல. || Hairline: Usually Just Plaster || compare
 சாய்வா, படிக்கட்டு மாதிரி, இல்ல ஒரு coin நுழையற அளவு இருந்தா? உடனே engineer! || Slanted, Stair Shaped, Fits a Coin: ENGINEER! || warn
 வளர்ந்துட்டே இருக்கா? பக்கத்துல pencil-ல கோடு, date போட்டு வைங்க. || Growing? Mark it with a Date || tick
 கம்பி துரு பிடிச்சா, அது பெருசாகி concrete-ஐ வெடிக்க வைக்கும். அதனால தண்ணி கசிவை உடனே சரி பண்ணுங்க. || Rust Swells and Bursts it: Fix Leaks Fast || warn
 [Buy | hand testing cement, site engineer checking rods]
-வீடு கட்டும்போது, நீங்களே பார்க்கலாம். 5 checks. || Building? 5 Checks You can Do || big
+வீடு கட்டும்போது, நீங்களே பாக்கலாம். 5 checks. || Building? 5 Checks You can Do || big
 (gap)
 Number 1, cement மூட்டையில week, year இருக்கும். 3 months-க்கு மேல பழசு வேண்டாம். || Cement Date: Under 3 Months || list:1
 (gap)
@@ -98,8 +98,8 @@ Number 5, கலக்கின concrete-ஐ, 45 minutes to 1 hour-க்கு�
 Engineer-ங்க ஒரு சின்ன test பண்ணுவாங்க. Slump test. || The Slump Test || big
 ஒரு இரும்பு கூம்புல concrete-ஐ நிரப்பி, கூம்பை தூக்குவாங்க. || Fill a Cone, Lift the Cone || flow
 இட்லி மாதிரி நின்னா, நல்லது. தோசை மாவு மாதிரி பரவினா? தண்ணி அதிகம்! || Stands like Idli: Good. Spreads like Dosa: Too Wet! || compare
-இதை நீங்களும் உங்க வீட்டு வேலையில கேட்கலாம். 2 minutes தான். || Ask for it at Your Site: 2 Minutes || tick
-இன்னொண்ணு, cube test. 6 inch concrete கட்டியை, 28 days கழிச்சு machine-ல நசுக்கி பார்ப்பாங்க. || Cube Test: Crushed After 28 Days || flow
+இதை நீங்களும் உங்க வீட்டு வேலையில கேக்கலாம். 2 minutes தான். || Ask for it at Your Site: 2 Minutes || tick
+இன்னொண்ணு, cube test. 6 inch concrete கட்டியை, 28 days கழிச்சு machine-ல நசுக்கி பாப்பாங்க. || Cube Test: Crushed After 28 Days || flow
 M20 cube எவ்வளவு தாங்கும்? 150 into 150 into 20. 4 lakh 50 thousand newtons. || 150 × 150 × 20 = 4,50,000 N || calc:150*150*20=450000
 அதாவது சுமார் 45 tons! ஒரு சின்ன கட்டி மேல, 9 elephants! || about 45 Tons: 9 Elephants on One Small Cube! || calc:450000/9.81/1000/5=9.17
 [Hot cold | labourers pouring at dawn, another under heavy rain with cover]

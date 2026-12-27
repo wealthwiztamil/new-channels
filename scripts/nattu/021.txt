@@ -27,7 +27,7 @@ Helicopter நிக்குது. ஆனா அதோட இறக்கை, 
 [Tail | helicopter body spinning like a top]
 இப்போ அந்த வால் fan. ஒரு rotating chair-ல உட்காருங்க. || Sit on a Rotating Chair || compare
 கையில ஒரு கனமான சக்கரத்தை வலது பக்கம் சுத்தினா, நீங்க இடது பக்கம் சுத்துவீங்க. || Turn a Wheel Right, You Turn Left || flow
-Helicopter-ம் அதே. மேல இறக்கை ஒரு பக்கம் சுத்தினா, உடம்பு எதிர் பக்கம் சுத்த பார்க்கும். || Rotor One Way, Body the Other || flow
+Helicopter-ம் அதே. மேல இறக்கை ஒரு பக்கம் சுத்தினா, உடம்பு எதிர் பக்கம் சுத்த பாக்கும். || Rotor One Way, Body the Other || flow
 அதை தடுக்க தான் வால் fan. பக்கவாட்டுல தள்ளி, உடம்பை நேரா பிடிக்கும். || Tail Fan Pushes Sideways to Hold it || big
 யாரோ உங்க chair-ஐ பிடிச்சிருக்கிற மாதிரி. || Like a Friend Holding Your Chair || compare
 இன்னொரு வழியும் இருக்கு. மேல 2 rotors. எதிர் எதிர் பக்கம். அப்போ வால் fan தேவையில்ல! || Or 2 Rotors, Opposite Ways: No Tail Fan || tick
@@ -55,7 +55,7 @@ Ceiling fan blade-ஐ கொஞ்சம் திருப்பி விட�
 [Engine fail | helicopter gliding down, rotor turning by the wind]
 இப்போ அந்த பெரிய கேள்வி. நடு வானத்துல engine நின்னா? கல் மாதிரி விழுமா? || Engine Stops: Falls like a Stone? || quiz:No
 (gap)
-இல்ல! ஒரு மரத்துல இருந்து, சுத்திட்டே மெதுவா விழுற விதையை பார்த்திருக்கீங்களா? || Seen a Spinning Seed Fall Slowly? || compare
+இல்ல! ஒரு மரத்துல இருந்து, சுத்திட்டே மெதுவா விழுற விதையை பாத்திருக்கீங்களா? || Seen a Spinning Seed Fall Slowly? || compare
 அதே தான்! Pilot உடனே blade சாய்வை குறைப்பார். || Pilot Lowers the Blade Angle || flow
 கீழ இருந்து வர்ற காத்து, rotor-ஐ தானா சுத்த வைக்கும். காத்தாடி மாதிரி! || Rising Air Spins the Rotor || flow
 தரை கிட்ட வரும்போது, சேர்த்து வச்ச அந்த வேகத்தை, ஒரே தடவை use பண்ணி மெதுவா இறங்குவார். || Near the Ground, Use the Stored Spin to Land || flow
@@ -86,7 +86,7 @@ Drone-ல blade சாய்வு மாறாது, வேகம் மாற
 500 years முன்னாடியே, Leonardo da Vinci ஒரு சுருள் வடிவ இயந்திரத்தை வரைஞ்சார். || Leonardo da Vinci Drew One 500 Years Ago || big
 ஆனா அப்போ engine இல்ல. மனுஷ பலம் போதல. || No Engine Then || compare
 நம்ம ஊர் பனை ஓலை காத்தாடி, மூங்கில் பறவை பொம்மை. கையால சுத்தி விட்டா பறக்குமே, அதுவும் ஒரு குட்டி helicopter தான்! || The Bamboo Flying Toy is a Tiny Helicopter! || big
-1939-ல தான், Igor Sikorsky இன்னைக்கு நாம பார்க்கிற வடிவத்தை பறக்க வச்சார். || 1939: Sikorsky Flew Today's Shape || tick
+1939-ல தான், Igor Sikorsky இன்னைக்கு நாம பாக்கிற வடிவத்தை பறக்க வச்சார். || 1939: Sikorsky Flew Today's Shape || tick
 [Try | paper strip helicopter falling from a chair]
 வீட்டுலயே ஒரு helicopter செய்யலாமா? 1 minute போதும். || Make One in 1 Minute! || big
 ஒரு நீளமான paper துண்டு எடுங்க. மேல் பாதியை நடுவுல வெட்டுங்க. || Cut the Top Half Down the Middle || flow
@@ -108,11 +108,11 @@ Mount Everest மேல helicopter போக முடியுமா? || Can it
 [Care | mechanic checking a blade with a torch, safety line on ground]
 Helicopter care, ரொம்ப கண்டிப்பு. || Helicopter Care || big
 (gap)
-ஒவ்வொரு முறை பறக்கிறதுக்கு முன்னாடியும், blade-ல சின்ன வெடிப்பு கூட இருக்கானு பார்ப்பாங்க. || Blades Checked Before Every Flight || list:1
+ஒவ்வொரு முறை பறக்கிறதுக்கு முன்னாடியும், blade-ல சின்ன வெடிப்பு கூட இருக்கானு பாப்பாங்க. || Blades Checked Before Every Flight || list:1
 (gap)
 சில parts-க்கு ஆயுசு நேரம் இருக்கும். நல்லா இருந்தாலும், அந்த hours முடிஞ்சா மாத்தணும். || Parts Changed by Hours, Even if Good || list:2
 (gap)
-Helicopter பக்கத்துல போனா? குனிஞ்சு, pilot பார்க்கிற மாதிரி முன்னாடி இருந்து மட்டும் போகணும். || Approach from the Front, Bend Low || list:3
+Helicopter பக்கத்துல போனா? குனிஞ்சு, pilot பாக்கிற மாதிரி முன்னாடி இருந்து மட்டும் போகணும். || Approach from the Front, Bend Low || list:3
 (gap)
 வால் பக்கம் போகவே கூடாது. அந்த சின்ன fan சுத்துறது கண்ணுக்கே தெரியாது! || NEVER Near the Tail! || warn
 [Summary | helicopter silhouette at sunset]

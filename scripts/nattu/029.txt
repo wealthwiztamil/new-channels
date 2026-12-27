@@ -15,7 +15,7 @@ Welcome to Nattu Boltu! || Nattu Boltu || big
 எதுவும் இல்ல! அது மண்ணுக்குள்ள வளர்ற தண்டு! || An Underground STEM! || big
 இஞ்சியோட சொந்தக்காரன். || Ginger's Cousin || compare
 மேல வாழை மாதிரி பெரிய இலை. கீழ, கை விரல் மாதிரி மஞ்சள். || Big Leaves Above, "Fingers" Below || list
-நடுவுல இருக்கிற உருண்டை, தாய். சுத்தி வர்றது பசங்க. || Round Mother, Finger Children || compare
+நடுவுல இருக்குற உருண்டை, தாய். சுத்தி வர்றது பசங்க. || Round Mother, Finger Children || compare
 [Grow | calendar with months, farmer planting pieces]
 எப்படி வளர்க்கிறாங்க? விதை இல்ல! || No Seeds! || big
 போன வருஷ மஞ்சள் துண்டையே நடுவாங்க. || Plant a Piece of Last Year's || flow
@@ -61,9 +61,9 @@ Soap போட்டா சிவப்பாகும். பயந்து �
 துவைச்சு, ஈரமாவே வெயில்ல போடுங்க. சில மணி நேரத்துல மங்கிடும். || Wash, then Dry in Sunlight: it Fades || flow
 அதனால தான், மஞ்சள் தூளை கண்ணாடி bottle-ல வெயில்ல வைக்கக்கூடாது! || So Never Store the Powder in Sunlight! || warn
 [Pepper | turmeric, black pepper and ghee on a spoon]
-மஞ்சளோட ஏன் மிளகு சேர்க்கிறோம்? || Why Add Pepper? || big
+மஞ்சளோட ஏன் மிளகு சேக்குறோம்? || Why Add Pepper? || big
 Curcumin உடம்புல சேர்றது ரொம்ப கஷ்டம். || Curcumin is Poorly Absorbed || flow
-மிளகுல இருக்கிற piperine, அதை பல மடங்கு கூட்டும்-னு ஆராய்ச்சி சொல்லுது. || Pepper's Piperine Boosts it Many Times || big
+மிளகுல இருக்குற piperine, அதை பல மடங்கு கூட்டும்-னு ஆராய்ச்சி சொல்லுது. || Pepper's Piperine Boosts it Many Times || big
 கொஞ்சம் நெய்யும் சேர்த்தா, இன்னும் நல்லது. ஏன்னா அது எண்ணெய்ல கரையும். || A Little Ghee Helps Too || tick
 நம்ம ரசம், பொங்கல், மஞ்சள் பால். எல்லாத்துலயும் இந்த ஜோடி இருக்கே! || Rasam, Pongal, Golden Milk: the Same Pair! || big
 [Truth | scale with claims on one side and a doctor on the other]
@@ -71,8 +71,8 @@ Curcumin உடம்புல சேர்றது ரொம்ப கஷ்�
 (gap)
 இல்ல. வீக்கத்தை கொஞ்சம் குறைக்க உதவலாம்-னு சில ஆராய்ச்சிகள் இருக்கு. ஆனா அது மருந்துக்கு பதில் இல்ல. || May Help a Little. NOT a Replacement for Medicine || warn
 சமையல்ல போடுற அளவு பாதுகாப்பானது. || Cooking Amounts are Safe || tick
-Tablet-ஆ அதிகம் சாப்பிடுறது வேற. கல்லீரல் பிரச்சினை வந்தவங்க இருக்காங்க. Doctor கிட்ட கேட்காம வேண்டாம். || High Dose Tablets: Ask a Doctor (Liver Risk) || warn
-ரத்தத்தை மெலிசாக்குற மருந்து சாப்பிடுறவங்களும் கேட்கணும். || On Blood Thinners? Ask First || warn
+Tablet-ஆ அதிகம் சாப்பிடுறது வேற. கல்லீரல் பிரச்சினை வந்தவங்க இருக்காங்க. Doctor கிட்ட கேக்காம வேண்டாம். || High Dose Tablets: Ask a Doctor (Liver Risk) || warn
+ரத்தத்தை மெலிசாக்குற மருந்து சாப்பிடுறவங்களும் கேக்கணும். || On Blood Thinners? Ask First || warn
 காயத்துல அடுப்படி மஞ்சள் தூளை போடாதீங்க. சுத்தமா இருக்காது. கழுவி, doctor கிட்ட காட்டுங்க. || Don't Put Kitchen Powder on Wounds || warn
 [Fake | two spoons of powder, one too bright]
 கலப்படம் எப்படி கண்டுபிடிக்கிறது? || How to Spot Fakes || big
@@ -89,7 +89,7 @@ Lead chromate-ங்கிற ஒரு கலப்படம், குழந�
 (gap)
 கல்யாணத்துல, தாலி கயிறு, நலங்கு. || Weddings: Thali Thread, Nalangu || list:2
 (gap)
-உணவுக்கு நிறம். Butter, cheese, noodles பாக்கெட்ல E100-னு பார்த்தா, அது மஞ்சள்! || "E100" on Food Packets = Turmeric! || list:3
+உணவுக்கு நிறம். Butter, cheese, noodles பாக்கெட்ல E100-னு பாத்தா, அது மஞ்சள்! || "E100" on Food Packets = Turmeric! || list:3
 (gap)
 வாசல்ல தண்ணியில கலந்து தெளிப்பாங்க. || Sprinkled at the Doorstep || list:4
 ஒரே செடி. ஊர் முழுக்க வேலை! || One Plant, a Hundred Jobs! || big
@@ -115,7 +115,7 @@ Lead chromate-ங்கிற ஒரு கலப்படம், குழந�
 [Pot | turmeric in a grow bag on a terrace]
 மொட்டை மாடியில வளர்க்கலாமா? சுலபம்! || Grow on Your Terrace? Easy! || big
 (gap)
-Step 1. மொட்டு இருக்கிற பச்சை மஞ்சள் துண்டு எடுங்க. || A Fresh Piece with a Bud || list:1
+Step 1. மொட்டு இருக்குற பச்சை மஞ்சள் துண்டு எடுங்க. || A Fresh Piece with a Bud || list:1
 (gap)
 Step 2. 12 inch ஆழமான பை. மண், தொழு உரம், தேங்காய் நார். || 12 Inch Deep Bag: Soil, Compost, Coir || list:2
 (gap)
@@ -133,6 +133,6 @@ Step 5. 2 months-க்கு ஒரு முறை, மேல கொஞ்ச�
 Summary. வேர் இல்ல, தண்டு. || Not a Root: a Stem || big
 Soap-ல சிவப்பு, எலுமிச்சையில மஞ்சள். || Soap: Red. Lemon: Yellow || compare
 சூரியன் தான் கறையோட எதிரி. || Sun Fades the Stain || tick
-அந்த சிவப்பு magic-ஐ செஞ்சு பார்த்து, photo எடுத்து comment பண்ணுங்க! || Try the Red Magic! || big
+அந்த சிவப்பு magic-ஐ செஞ்சு பாத்து, photo எடுத்து comment பண்ணுங்க! || Try the Red Magic! || big
 அடுத்த video, இந்த மாசத்தோட கடைசி. Jet engine! || Next, the Finale: the Jet Engine! ||
 Subscribe and Follow பண்ண மறக்காதீங்க. Thank you! || Subscribe & Follow || big

@@ -4,12 +4,12 @@
 # src: https://whatsappbusiness.com/resources/resource-library/automation-101-whatsapp-business-app/ ; https://www.whatsappbusiness.com/products/business-app-features/ ; https://faq.whatsapp.com/501866148528310/ ; https://trengo.com/blog/quick-reply-messages-whatsapp-business/
 [Hook | phone glowing on a bedside table at night with a new message]
 Sunday night 10 o'clock. "Price என்ன?"-னு ஒரு message. || Sunday 10 PM: "Price?" || big
-நீங்க பார்க்கல. Monday காலைல reply பண்றீங்க. || You Reply on Monday || 
+நீங்க பாக்கல. Monday காலைல reply பண்றீங்க. || You Reply on Monday || 
 அதுக்குள்ள அவர் வேற 2 shops-ல கேட்டு, வாங்கியும் முடிச்சிட்டார்! || Too Late! || warn
 இதுக்கு ஒரு solution, உங்க phone-லயே free-ஆ இருக்கு. || Free, on Your Phone || tick
 10 minutes போதும். || Setup: 10 Minutes || big
 This is Jeeva, welcome to Galaxy Tech Corner! || Galaxy Tech Corner || big
-இன்னைக்கு நாம 4 things பார்க்கப் போறோம். || Today: 4 Things || big
+இன்னைக்கு நாம 4 things பாக்கப் போறோம். || Today: 4 Things || big
 (gap)
 Number 1, greeting message. || Greeting Message || list:1
 (gap)
@@ -77,24 +77,24 @@ Customer "photo அனுப்புங்க"-னு கேக்குறா�
 அப்புறம் யார் கேட்டாலும், அந்த link-ஐ அனுப்புங்க. || Send One Link || flow
 Price மாறினா, catalog-ல மட்டும் மாத்துங்க. பழைய price photo சுத்திட்டு இருக்காது. || Change the Price in One Place || tick
 [Story | small cake shop counter at closing time]
-இப்போ எல்லாத்தையும் சேர்த்து பார்க்கலாம். மீனாவோட cake shop. || Meena's Cake Shop || big
+இப்போ எல்லாத்தையும் சேர்த்து பாக்கலாம். மீனாவோட cake shop. || Meena's Cake Shop || big
 Night 10 o'clock. ஒரு customer message பண்றார். || 10 PM: New Message || 
 Away message போகுது. "காலைல 10-க்கு open. உங்க order-ஐ type பண்ணி வைங்க." || Away Message || tick
 அவர் type பண்ணிட்டு தூங்க போயிடுறார். வேற கடையை தேடல. || Customer Waits || tick
-காலைல மீனா order-ஐ பார்க்குறாங்க. Slash price, slash payment. 2 quick replies. || /price, /payment || flow
+காலைல மீனா order-ஐ பாக்குறாங்க. Slash price, slash payment. 2 quick replies. || /price, /payment || flow
 "Payment pending" label ஒட்டுறாங்க. வேலை முடிஞ்சது! || Label: Payment Pending || tick
 எவ்வளவு செலவு? Zero rupees. || Cost: ₹0 || big
 [4 Limits | small bridge ending before a wide river]
 Number 4. இதோட எல்லை எங்க? || The Limits || big
 இந்த messages எல்லாருக்கும் ஒரே பதில் தான் சொல்லும். || Same Answer to Everyone || warn
 "Red colour-ல 2 kg cake Saturday கிடைக்குமா?"-னு கேட்டா, இதுக்கு புரியாது. || Can't Understand Questions || warn
-கேள்வியை புரிஞ்சு பதில் சொல்லணும்னா, AI agent வேணும். அதை நம்ம first video-ல பார்த்தோம். || Next Level: AI Agent || flow
+கேள்வியை புரிஞ்சு பதில் சொல்லணும்னா, AI agent வேணும். அதை நம்ம first video-ல பாத்தோம். || Next Level: AI Agent || flow
 அதுக்கு WhatsApp Business Platform, அதாவது API வேணும். அது companies-க்கு, message-க்கு charge உண்டு. || WhatsApp Business API: Paid || 
 உங்களுக்கு எது வேணும்? ஒரு நாளைக்கு கொஞ்சம் messages தானா, free app போதும். || Few Messages: Free App || compare
 நிறைய messages, 2, 3 staff பதில் சொல்றாங்கனா, அப்போ API-ஐ யோசிக்கலாம். || Many Messages + Staff: API || compare
 [Test | two phones facing each other on a table]
 Setup முடிஞ்சதா? அப்படியே விடாதீங்க. Test பண்ணுங்க. || Test it || big
-வீட்டுல இருக்கிற வேற ஒரு phone-ல இருந்து உங்க shop number-க்கு message பண்ணுங்க. || Message from Another Phone || flow
+வீட்டுல இருக்குற வேற ஒரு phone-ல இருந்து உங்க shop number-க்கு message பண்ணுங்க. || Message from Another Phone || flow
 Reply வருதா? Spelling சரியா? Timing சரியா? || Reply, Spelling, Timing || list
 வரலனா முதல்ல internet-ஐ பாருங்க. உங்க phone-ல internet on-ல இருந்தா தான் இது வேலை செய்யும். || Phone needs Internet || warn
 [Mistakes | three crossed notes on a cork board]
@@ -104,7 +104,7 @@ Mistake 1. ரொம்ப நீளமான message. 3 lines-க்கு ம�
 (gap)
 Mistake 2. "30 minutes-ல reply"-னு சொல்லிட்டு, 3 hours ஆக்குறது. || Broken Promise || list:2
 (gap)
-Mistake 3. கேக்காதவங்களுக்கு offer message அனுப்பிட்டே இருக்கிறது. Block பண்ணுவாங்க. உங்க number-க்கே பிரச்சனை வரும். || Spam = Blocked || list:3
+Mistake 3. கேக்காதவங்களுக்கு offer message அனுப்பிட்டே இருக்குறது. Block பண்ணுவாங்க. உங்க number-க்கே பிரச்சனை வரும். || Spam = Blocked || list:3
 (gap)
 [Summary | phone with three ticks on a shop counter]
 Summary. Greeting, வந்தவங்களுக்கு. Away, மூடின பிறகு. Quick reply, திரும்ப திரும்ப வர்ற கேள்விக்கு. || Greeting, Away, Quick Reply || list

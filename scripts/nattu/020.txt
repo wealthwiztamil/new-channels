@@ -10,7 +10,7 @@ Tea-ல ஒரு ஸ்பூன் தேன் போடுறீங்க. |
 Welcome to Nattu Boltu! || Nattu Boltu || big
 [Maths | world map with a flight path around it]
 ஒரு 500 grams தேன் bottle-ஐ எடுங்க. || Take a 500 g Bottle || big
-அதுக்கு, சுமார் 20 lakh பூக்களை பார்க்கணும். || about 20 Lakh Flowers || big
+அதுக்கு, சுமார் 20 lakh பூக்களை பாக்கணும். || about 20 Lakh Flowers || big
 பறக்கிற தூரம்? சுமார் 88,000 kilometres! || about 88,000 km of Flying! || big
 பூமியை சுத்தி வர 40,000 kilometres. அப்போ 2.2 times! || 2.2 Times Around the Earth! || calc:88000/40000=2.2
 அடுத்த முறை bottle-ஐ காலி-னு தூக்கி போடுறதுக்கு முன்னாடி, யோசிங்க! || Don't Waste the Last Drop! || big
@@ -34,7 +34,7 @@ Welcome to Nattu Boltu! || Nattu Boltu || big
 மொத்த வாழ்க்கை? சுமார் 6 weeks தான். || Whole Life: about 6 Weeks || big
 [Honey | cutaway of a bee with a honey stomach]
 இப்போ, தேன் எப்படி செய்யுது? || How is Honey Made? || big
-பூவுல இருக்கிறது தேன் இல்ல. Nectar. சர்க்கரை தண்ணி மாதிரி. || Flowers Give Nectar, not Honey || compare
+பூவுல இருக்குறது தேன் இல்ல. Nectar. சர்க்கரை தண்ணி மாதிரி. || Flowers Give Nectar, not Honey || compare
 தேனீக்கு ரெண்டு வயிறு! ஒண்ணு சாப்பிட, இன்னொண்ணு tanker lorry. || 2 Stomachs: 1 to Eat, 1 a Tanker! || big
 Tanker-ல நிரப்பிட்டு கூட்டுக்கு வரும். இன்னொரு தேனீக்கு வாயால மாத்தும். || Passed Mouth to Mouth || flow
 அப்படி மாத்தும்போது, ஒரு enzyme கலந்து, சர்க்கரையை மாத்தும். || An Enzyme Changes the Sugar || flow
@@ -82,12 +82,12 @@ Google Maps வர்றதுக்கு முன்னாடியே, த�
 இருட்டான தேன் கெட்டுப்போனது இல்ல. பூ வேற, அவ்வளவு தான். || Dark doesn't Mean Bad || tick
 [Spoil | ancient sealed clay pot with honey]
 தேன் ஏன் கெட்டு போறதே இல்ல? || Why doesn't Honey Spoil? || big
-அதுல தண்ணி ரொம்ப கம்மி. Bacteria உள்ள போனா, அதோட உடம்புல இருக்கிற தண்ணியையே தேன் உறிஞ்சிடும்! || Honey Sucks Water Out of Germs! || big
+அதுல தண்ணி ரொம்ப கம்மி. Bacteria உள்ள போனா, அதோட உடம்புல இருக்குற தண்ணியையே தேன் உறிஞ்சிடும்! || Honey Sucks Water Out of Germs! || big
 கூடவே லேசான acid. Bacteria-வுக்கு வாழவே முடியாது. || Slightly Acidic Too || list
 ஆயிரக்கணக்கான வருஷ பழைய கல்லறைகள்லயும் தேன் கிடைச்சிருக்கு-னு சொல்றாங்க. || Found in Ancient Tombs || compare
 ஆனா ஈர ஸ்பூன் போட்டா, கெட்டு போகும்! || Wet Spoon Spoils it! || warn
 [Baby | baby bottle with a red cross over a honey jar]
-ரொம்ப முக்கியமான warning. 1 year-க்கு கீழ இருக்கிற குழந்தைக்கு, தேன் கொடுக்கவே கூடாது! || NO Honey Under Age 1! || warn
+ரொம்ப முக்கியமான warning. 1 year-க்கு கீழ இருக்குற குழந்தைக்கு, தேன் கொடுக்கவே கூடாது! || NO Honey Under Age 1! || warn
 அதுல சில நேரம் ஒரு கிருமியோட விதை இருக்கும். நமக்கு ஒண்ணும் பண்ணாது. குழந்தைக்கு ஆபத்து. || Can Carry Botulism Spores || warn
 நாக்குல தேன் தொட்டு வைக்கிற பழக்கம் இருந்தா, பெரியவங்க கிட்ட அன்பா சொல்லுங்க. || Tell Elders Gently || tick
 [Real fake | glass of water, honey and a match]
@@ -96,7 +96,7 @@ Google Maps வர்றதுக்கு முன்னாடியே, த�
 தண்ணியில போடு, தீக்குச்சி வை-னு சொல்ற tests எல்லாம் நம்ப முடியாது. || Water and Match Tests: Unreliable || warn
 தேன் கெட்டியாகி, சர்க்கரை மாதிரி ஆனா போலியா? இல்ல! உண்மையான தேனும் கெட்டியாகும். || Crystals doesn't Mean Fake || big
 சுடு தண்ணி பாத்திரத்துல bottle-ஐ வச்சா, மறுபடியும் இளகும். || Warm Water Melts it Again || tick
-FSSAI number இருக்கிறதை பார்த்து வாங்குங்க. சந்தேகம்னா lab test மட்டும் தான் உறுதி. || FSSAI Number. Only a Lab can Prove it || tick
+FSSAI number இருக்குறதை பாத்து வாங்குங்க. சந்தேகம்னா lab test மட்டும் தான் உறுதி. || FSSAI Number. Only a Lab can Prove it || tick
 [Food | fruit and vegetable basket, half of it fading]
 தேனீ இல்லனா என்ன ஆகும்? தேன் மட்டும் போகாது. || No Bees: Not Just No Honey || big
 பூவுல இருந்து பூவுக்கு மகரந்தத்தை எடுத்துட்டு போறது இவங்க தான். || They Carry Pollen || flow

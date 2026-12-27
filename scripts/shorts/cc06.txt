@@ -9,6 +9,6 @@ Example-க்கு, 1 point 25 paise. || Example: 1 Point = 25 Paise ||
 2 into 0.25, 50 paise. 0.50 divided by 150, 0.33%! || ₹0.50 ÷ ₹150 = 0.33% || calc:0.50/150=0.0033
 அதாவது, 1 lakh செலவு பண்ணா, 333 rupees தான் கிடைக்கும். || Spend ₹1 Lakh, Get ₹333 || calc:100000*0.0033=333
 Points-க்காக extra செலவு பண்ணாதீங்க. அது bank-க்கு தான் reward! || Never Spend Extra for Points || warn
-ஆனா இருக்கிற points-ஐ விட்டுடாதீங்க. Expiry date பாருங்க. || Check the Expiry Date || tick
+ஆனா இருக்குற points-ஐ விட்டுடாதீங்க. Expiry date பாருங்க. || Check the Expiry Date || tick
 உங்க card-ல எத்தனை points இருக்கு? இன்னைக்கே பாருங்க. || Check Your Points Today || big
 Money Mastery Tamil-ஐ follow பண்ணுங்க, subscribe பண்ணுங்க. || Follow & Subscribe || big

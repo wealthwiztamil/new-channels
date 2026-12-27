@@ -6,11 +6,11 @@
 [Hook | exam hall, young man staring at his answer sheet with a red FAIL stamp]
 100 marks exam. ரவி, 67 questions correct-ஆ போட்டார். Pass mark, 60 marks தான். || 67 சரி. Pass Mark 60 || big
 இருந்தாலும், ரவி fail ஆகிட்டார்! அது எப்படி? || ஆனாலும் Fail! எப்படி? || big
-வாங்க, எப்படினு பார்க்கலாம். || வாங்க, பார்க்கலாம் || 
+வாங்க, எப்படினு பாக்கலாம். || வாங்க, பார்க்கலாம் || 
 This is Jeeva, welcome to Money Mastery Tamil! || Welcome to Money Mastery Tamil || logo
 [Today | teacher in a real classroom, pointing at the board with a stick, one point at a time]
 இது ஒரு educational video மட்டும் தான். எந்த share-ஐயும், எந்த fund-ஐயும் நாம recommend பண்ணல. || கல்விக்காக மட்டும் || 
-ஓகே, இன்னைக்கு 4 things பார்க்கப் போறோம். அந்த ரவி calculation, Number 3-ல வரும். || இன்னைக்கு: 4 விஷயம் || big
+ஓகே, இன்னைக்கு 4 things பாக்கப் போறோம். அந்த ரவி calculation, Number 3-ல வரும். || இன்னைக்கு: 4 விஷயம் || big
 (gap)
 Number 1, NISM-னா என்ன? || NISM-னா என்ன? || list:1
 (gap)
@@ -21,7 +21,7 @@ Number 3, negative mark calculation. || Negative Mark கணக்கு || list
 Number 4, உங்களுக்கு எந்த exam set ஆகும்? || உங்களுக்கு எது Set ஆகும்? || list:4
 (gap)
 [1 NISM | young man at the wheel showing a driving licence, then a certificate in the same hand]
-Number 1. இப்போ பார்த்தீங்கன்னா, car ஓட்டணும்னா driving licence வேணும். அதே மாதிரி, share market-ல சில வேலைகளை பண்ணணும்னா NISM certificate வேணும். || Driving Licence மாதிரி தான் NISM || compare
+Number 1. இப்போ பாத்தீங்கன்னா, car ஓட்டணும்னா driving licence வேணும். அதே மாதிரி, share market-ல சில வேலைகளை பண்ணணும்னா NISM certificate வேணும். || Driving Licence மாதிரி தான் NISM || compare
 NISM-னா National Institute of Securities Markets. இதை ஆரம்பிச்சது SEBI. || NISM: National Institute of Securities Markets || 
 SEBI தான் நம்ம நாட்டோட market-ஐ கவனிக்கிற regulator. || SEBI = Market-ஐ கவனிக்கிறவங்க || 
 ஆனா ஒரு விஷயம் note பண்ணிக்கோங்க. நீங்க உங்க சொந்த பணத்துல share வாங்க, SIP போட, இந்த exam தேவையே இல்ல, ஓகேவா? || சொந்த பணம் = Exam வேண்டாம் || 
@@ -64,12 +64,12 @@ Pass mark-க்கும் trick இருக்கு. 5-ல ஆரம்ப�
 Number 3. முதல்ல கேட்ட கேள்விக்கு வருவோம். 67 questions correct-ஆ போட்டும், ரவி ஏன் fail ஆனார்? || 67 சரி போட்டும் Fail ஏன்? || big
 Research Analyst, Derivatives, இந்த 2 exams-லயும் ஒரு கேள்வி தப்பா போட்டா, 0.25 marks decrease ஆகும். || 1 தப்பு = −0.25 || 
 அதாவது, 4 questions தப்பானா 1 mark போயிடும். || 4 தப்பு = −1 மார்க் || calc:4*0.25=1
-இப்போ பார்த்தீங்கன்னா, ரவி 100 questions-உம் attend பண்ணிட்டார், ஓகேவா? அதுல 67 correct. ஆனா 33 wrong. || ரவி: 67 சரி, 33 தப்பு || 
+இப்போ பாத்தீங்கன்னா, ரவி 100 questions-உம் attend பண்ணிட்டார், ஓகேவா? அதுல 67 correct. ஆனா 33 wrong. || ரவி: 67 சரி, 33 தப்பு || 
 33 into 0.25, equal to 8.25. || 33 × 0.25 = 8.25 || calc:33*0.25=8.25
 67 minus 8.25, equal to 58.75. Pass ஆக 60 marks வேணும். அதனால தான், 67 correct-ஆ போட்டும், ரவி fail ஆகிட்டார்! || 67 − 8.25 = 58.75 → FAIL || calc:67-8.25=58.75
 இப்போ குமார். அவர் 80 questions மட்டும் தான் attend பண்ணினார். அதுல 65 correct, 15 wrong. தெரியாத 20 questions-ஐ, அப்படியே விட்டுட்டார். || குமார்: 65 சரி, 15 தப்பு, 20 விட்டது || 
 15 into 0.25, equal to 3.75. 65 minus 3.75, equal to 61.25. சோ, குமார் pass ஆகிட்டார்! || 65 − 3.75 = 61.25 → PASS || calc:65-3.75=61.25
-பார்த்தீங்களா? ரவி 67 போட்டும் fail. குமார் 65 மட்டும் போட்டும் pass! ஏன்னா, குமார் தப்பான பதில் கம்மியா போட்டார். || ரவி 58.75, குமார் 61.25 || compare
+பாத்தீங்களா? ரவி 67 போட்டும் fail. குமார் 65 மட்டும் போட்டும் pass! ஏன்னா, குமார் தப்பான பதில் கம்மியா போட்டார். || ரவி 58.75, குமார் 61.25 || compare
 அப்போ தெரியாத கேள்வியை எப்பவும் விட்டுடணுமா? இல்ல. 4 options-ல 2 options கண்டிப்பா தப்புனு தெரிஞ்சா, மீதி 2-ல ஒண்ணை choose பண்ணலாம். || 2 பதில் மிச்சம்னா → முயற்சி || tick
 எதுவுமே தெரியலனா, அந்த கேள்வியை அப்படியே விட்டுடுங்க. || எதுவும் தெரியலனா → விட்டுடுங்க || 
 [4 Which one | young man walking in a corridor and stopping before three doors with signs]
@@ -79,16 +79,16 @@ Question 1. உங்களுக்கு மக்கள்கிட்ட ப
 (gap)
 Question 2. Numbers, news, reports படிக்க பிடிக்குமா? அப்போ Research Analyst. || Numbers பிடிக்குமா? → 15 || list:2
 (gap)
-Question 3. Broker office-ல வேலை பார்க்கணுமா? அப்போ Equity Derivatives. || Broker Office வேலையா? → 8 || list:3
+Question 3. Broker office-ல வேலை பாக்கணுமா? அப்போ Equity Derivatives. || Broker Office வேலையா? → 8 || list:3
 (gap)
 எதுவும் புரியலனா, 5A-ல ஆரம்பிங்க. Pass mark 50, negative mark இல்ல. ஆரம்பிக்கிறவங்களுக்கு இது easy. || புரியலயா? 5A-ல ஆரம்பிங்க || 
 [Three people | three men at a tea shop table: insurance agent, B.Com graduate, broker trainee]
-இன்னும் தெளிவாக, 3 people-ஓட கதையை பார்க்கலாம். || 3 பேர், 3 முடிவு || big
+இன்னும் தெளிவாக, 3 people-ஓட கதையை பாக்கலாம். || 3 பேர், 3 முடிவு || big
 (gap)
 First, குமார். Insurance office-ல வேலை. தினமும் customers-ஐ meet பண்றார். பேச ரொம்ப பிடிக்கும். || குமார்: பேச பிடிக்கும் || list:1
 குமாருக்கு Series 5A set ஆகும். ஏற்கனவே தெரிஞ்ச customers-க்கே mutual fund-ஐயும் explain பண்ணலாம். || குமார் → V-A || tick
 (gap)
-Second, அருண். B.Com முடிச்சவர். Balance sheet பார்த்தா தூக்கம் வராது, ஆர்வம் வரும். || அருண்: Numbers பிடிக்கும் || list:2
+Second, அருண். B.Com முடிச்சவர். Balance sheet பாத்தா தூக்கம் வராது, ஆர்வம் வரும். || அருண்: Numbers பிடிக்கும் || list:2
 அருணுக்கு Series 15. ஆனா ஒரு விஷயம். Research Analyst-ஆ SEBI-ல register பண்ண, exam மட்டும் போதாது. படிப்பு தகுதியும், மத்த conditions-ம் இருக்கு. || அருண் → XV (+ SEBI விதிகள்) || warn
 (gap)
 Third, கார்த்திக். Broker office-ல வேலைக்கு try பண்றார். F and O desk-ல இடம் இருக்கு. || கார்த்திக்: Broker Office வேலை || list:3
@@ -99,7 +99,7 @@ Third, கார்த்திக். Broker office-ல வேலைக்க�
 [Earnings | man opening an envelope with a commission slip, then working the calculator]
 அடுத்த கேள்வி எல்லாருக்கும் இருக்கும். Mutual Fund Distributor-க்கு வருமானம் எப்படி வருது? || வருமானம் எப்படி வருது? || big
 பொதுவா customer தனியா fees கொடுக்க மாட்டார். Fund company, trail commission கொடுப்பாங்க. || Fund Company தர்றது: Trail Commission || 
-Trail-னா, customer-ஓட பணம் fund-ல இருக்கிற வரைக்கும், ஒரு சின்ன percentage. || பணம் இருக்கிற வரைக்கும் கிடைக்கும் || 
+Trail-னா, customer-ஓட பணம் fund-ல இருக்குற வரைக்கும், ஒரு சின்ன percentage. || பணம் இருக்கிற வரைக்கும் கிடைக்கும் || 
 Example-க்கு, உங்க வழியா மொத்தம் 1 crore rupees invest ஆகியிருக்கு. Trail 0.8%-னு வச்சுப்போம். || உதாரணம்: ₹1 கோடி, 0.8% || 
 1 crore into 0.8%, equal to 80,000 rupees. அது ஒரு வருஷத்துக்கு. || ₹1 கோடி × 0.8% = வருஷம் ₹80,000 || calc:10000000*0.008=80000
 80,000 divided by 12, சுமார் 6,667 rupees ஒரு மாசத்துக்கு. || ₹80,000 ÷ 12 = மாசம் ₹6,667 || calc:80000/12=6667
@@ -116,7 +116,7 @@ Myth 2. English நல்லா வந்தா தான் pass ஆக மு�
 Myth 3. Certificate இருந்தா யாருக்கு வேணாலும் share tips கொடுக்கலாம். ரொம்ப பெரிய தப்பு! || Certificate = Tips தரலாமா? கூடாது! || list:3
 SEBI registration இல்லாம share advice கொடுத்தா, அது சட்டப்படி தப்பு. || SEBI பதிவு இல்லனா, Advice தரக்கூடாது || warn
 [Practice | exam computer screen, hand on the mouse choosing A, B or C]
-இப்போ, exam-ல கேள்வி எப்படி இருக்கும்னு பார்க்கலாம். 3 sample questions. நீங்களும் பதில் சொல்லுங்க. || 3 மாதிரி கேள்விகள் || big
+இப்போ, exam-ல கேள்வி எப்படி இருக்கும்னு பாக்கலாம். 3 sample questions. நீங்களும் பதில் சொல்லுங்க. || 3 மாதிரி கேள்விகள் || big
 (gap)
 Number 1. Mutual Fund exam. Indian market-ஓட securities regulator யாரு? A, RBI. B, SEBI. C, IRDAI. || Regulator யார்? A RBI, B SEBI, C IRDAI || quiz:B
 (gap)
@@ -141,13 +141,13 @@ Number 1. Workbook-ஐ படிக்காம, மத்தவங்க கொ
 (gap)
 Number 2. Calculation chapters-ஐ விட்டுடுறது. பயந்து விடுற அந்த marks தான் pass, fail-ஐ முடிவு பண்ணும். || கணக்கை விட்டுடுறது || list:2
 (gap)
-Number 3. Time-ஐ பார்க்காம எழுதுறது. 100 questions, 120 minutes. அதாவது ஒரு question-க்கு 72 seconds. || 120 நிமிஷம் ÷ 100 = 72 Seconds || calc:7200/100=72
-முதல் round-ல தெரிஞ்ச questions. Second round-ல calculation. கடைசியா doubt இருக்கிறது. இந்த order-ல எழுதுங்க. || தெரிஞ்சது → கணக்கு → Doubt || flow
+Number 3. Time-ஐ பாக்காம எழுதுறது. 100 questions, 120 minutes. அதாவது ஒரு question-க்கு 72 seconds. || 120 நிமிஷம் ÷ 100 = 72 Seconds || calc:7200/100=72
+முதல் round-ல தெரிஞ்ச questions. Second round-ல calculation. கடைசியா doubt இருக்குறது. இந்த order-ல எழுதுங்க. || தெரிஞ்சது → கணக்கு → Doubt || flow
 [Series | teacher climbing four real steps, pointing at the board on each with a stick]
 நம்ம series எப்படி போகும்? ஒவ்வொரு module-ஐயும் 4 steps-ல படிக்கப் போறோம். || ஒவ்வொரு Exam-க்கும் 4 படிகள் || big
 Step 1, theory-ஐ கதையா புரிஞ்சுக்கிறது. Step 2, calculation. Step 3, ஞாபகம் வச்சுக்க shortcut. Step 4, இதை real market-ல எப்படி use பண்றது. || கதை → கணக்கு → Shortcut → Real Market || flow
 ஒவ்வொரு video-ம் முடியும்போது, exam மாதிரியே questions வரும். Video-ஐ நிறுத்தி, நீங்க முதல்ல பதில் சொல்லுங்க. || ஒவ்வொரு வீடியோலயும் கேள்விகள் || tick
-அடுத்த video-ல, exam-க்கு register பண்றதுல இருந்து, 30 days study plan வரைக்கும் பார்க்கலாம். || அடுத்து: Register + 30 நாள் திட்டம் || 
+அடுத்த video-ல, exam-க்கு register பண்றதுல இருந்து, 30 days study plan வரைக்கும் பாக்கலாம். || அடுத்து: Register + 30 நாள் திட்டம் || 
 [Summary | desk with a notebook showing a summary]
 Summary. 5A, Mutual Fund, pass 50, negative இல்ல. 15, Research Analyst, pass 60. 8, Derivatives, pass 60. || 5A: 50, 15: 60, 8: 60 || list
 இந்த exams-ஓட official syllabus, register பண்ற link, எல்லாமே description-ல இருக்கு. Click பண்ணி check பண்ணிக்கோங்க. || Official Links: Description-ல || 

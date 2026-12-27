@@ -13,7 +13,7 @@
 This is Jeeva, welcome to Money Mastery Tamil! || Money Mastery Tamil || big
 இது ஒரு educational video மட்டும் தான். Tax advice இல்ல. உங்க auditor கிட்ட கேளுங்க. || Educational Only, not Tax Advice ||
 NISM Series 5A, Unit 8, part 2. || Unit 8, Chapter 2 || big
-இன்னைக்கு நாம 5 things பார்க்கப் போறோம். || Today: 5 Things || big
+இன்னைக்கு நாம 5 things பாக்கப் போறோம். || Today: 5 Things || big
 (gap)
 Number 1, 3 boxes. || 3 Boxes || list:1
 (gap)
@@ -34,7 +34,7 @@ Box A. இந்திய shares 65%-க்கு மேல. Equity பெட்
 Box B. Debt 65%-க்கு மேல. Debt பெட்டி. || Box B: Over 65% Debt || list:2
 (gap)
 Box C. மத்த எல்லாம். Gold, வெளிநாடு, நடுத்தர hybrid. || Box C: Everything Else || list:3
-அடுத்த முறை ஒரு fund பார்த்தா, முதல்ல இதை கேளுங்க. A-வா, B-யா, C-யா? || First Ask: A, B or C? || tick
+அடுத்த முறை ஒரு fund பாத்தா, முதல்ல இதை கேளுங்க. A-வா, B-யா, C-யா? || First Ask: A, B or C? || tick
 Quick test. Small cap fund? || Small Cap Fund? || quiz:A
 (gap)
 A. || Box A || tick
@@ -74,13 +74,13 @@ Number 3. Box C. Gold, international, நடுத்தர hybrid. || Box C || 
 Indexation இல்ல. பழைய books-ல இருக்கும், மறந்துடுங்க. || No Indexation Now || warn
 ஒரு சின்ன exception. Exchange-ல trade ஆகுற gold ETF-க்கு, 12 months போதும். || Listed Gold ETF: 12 Months || compare
 ஆனா gold fund of funds-க்கு, 24. || Gold Fund of Funds: 24 || compare
-Hybrid எல்லாம் C-யா? இல்ல! உள்ள பார்க்கணும். || All Hybrids in C? || quiz:No
+Hybrid எல்லாம் C-யா? இல்ல! உள்ள பாக்கணும். || All Hybrids in C? || quiz:No
 (gap)
 Aggressive hybrid, 65% to 80% shares. அது A! || Aggressive Hybrid: Box A || list:1
 Balanced, 40% to 60% shares. அது C. || Balanced: Box C || list:2
 Conservative, 10% to 25% shares. மிச்சம் debt. அது B! || Conservative: Box B || list:3
 Arbitrage fund? Risk கம்மி, ஆனா உள்ள shares 65%. அது A! || Arbitrage: Low Risk, but Box A! || big
-அதனால தான், 30% slab-ல இருக்கிறவங்க arbitrage பத்தி அதிகம் கேட்கிறாங்க. || Why High Slab People Ask About it || compare
+அதனால தான், 30% slab-ல இருக்குறவங்க arbitrage பத்தி அதிகம் கேக்குறாங்க. || Why High Slab People Ask About it || compare
 [Solve | three friends again, slips now explained]
 இப்போ அந்த 3 friends-ஐ கண்டுபிடிங்க! || Solve the 3 Friends! || big
 முதல் friend, zero tax. எந்த பெட்டி? || Friend 1, ₹0: Which Box? || quiz:A
@@ -104,7 +104,7 @@ Fund. 7%-ல முழுசா வளரும். 9 lakh 84 thousand. கட�
 கையில சுமார் 8 lakh 39 thousand. || In Hand: ₹8.39 Lakh || calc:9.836-(9.836-5)*0.30=8.385
 Difference சுமார் 32,000 rupees. || about ₹32,000 More || calc:(8.385-8.067)*100=31.8
 ஆனா fund-ல 7% guarantee இல்ல. FD-ல இருக்கு. அதுக்கு 5 lakh வரைக்கும் insurance-ம் இருக்கு. || But: Fund has No Guarantee. FD does || warn
-அதனால tax மட்டும் பார்த்து முடிவு பண்ணாதீங்க. || Tax is Only One Part || tick
+அதனால tax மட்டும் பாத்து முடிவு பண்ணாதீங்க. || Tax is Only One Part || tick
 [Life | calendar with a wedding, a trip and a school icon]
 இப்போ 3 real life கணக்குகள். || 3 Real Life Sums || big
 (gap)
@@ -152,12 +152,12 @@ B. Debt. எப்பவும் slab. || B: Always Slab || list:2
 C. மத்தது. 24 months. Slab, 12.5%. || C: 24 Months. Slab / 12.5% || list:3
 12, எப்பவும், 24. || 12, Always, 24 || big
 [Old units | faded statement with a 2021 date]
-பழைய debt units-ஐ ஒரு example-ல பார்க்கலாம். || Old Debt Units: an Example || big
+பழைய debt units-ஐ ஒரு example-ல பாக்கலாம். || Old Debt Units: an Example || big
 ராணி madam, 2021-ல 3 lakh போட்டாங்க. இப்போ 4 lakh 20 thousand. 30% slab. || Rani: 2021, ₹3 L → ₹4.2 L, 30% Slab || flow
 April 2023-க்கு முன்னாடி வாங்கினது. 24 months தாண்டிடுச்சு. || Bought Before April 2023, Over 24 Months || tick
 1 lakh 20 thousand-ல 12.5%. 15,000. || ₹1,20,000 ÷ 8 = ₹15,000 || calc:120000/8=15000
 இதே units 2024-ல வாங்கியிருந்தா? 36,000! || Bought in 2024? ₹36,000! || calc:120000*0.30=36000
-அதனால பழைய debt units இருக்கிறவங்க, அவசரப்பட்டு மாத்தாதீங்க. அது ஒரு சின்ன பொக்கிஷம்! || Don't Switch Old Debt Units in a Hurry || big
+அதனால பழைய debt units இருக்குறவங்க, அவசரப்பட்டு மாத்தாதீங்க. அது ஒரு சின்ன பொக்கிஷம்! || Don't Switch Old Debt Units in a Hurry || big
 [Loss debt | red and green coins on a scale]
 Debt, gold நஷ்டத்தை எங்க கழிக்கலாம்? || Losses in Box B and C || big
 Debt fund நஷ்டம், short term நஷ்டம் மாதிரி. எந்த capital gain-லயும் கழிக்கலாம். || Debt Loss = Short Term: Against Any Capital Gain || list:1
@@ -200,9 +200,9 @@ Question 5. Aggressive hybrid, 2 years. லாபம் 1 lakh 10 thousand. || Q
 (gap)
 A பெட்டி. 1.25 lakh-க்குள்ள. Zero! || Box A: Zero! || tick
 [Close | three boxes closed neatly on a shelf]
-Summary. பேரை பார்க்காதே, உள்ள பாரு. || Look Inside, not at the Name || big
+Summary. பேரை பாக்காதே, உள்ள பாரு. || Look Inside, not at the Name || big
 A 12, B எப்பவும் slab, C 24. || A 12, B Slab, C 24 || list
 இது educational video மட்டும் தான். Tax-க்கு உங்க auditor, முதலீட்டுக்கு SEBI registered adviser. || Educational Only. Ask Your CA and a SEBI Adviser ||
-உங்க கிட்ட இருக்கிற fund எந்த பெட்டி? A, B, C? Comment பண்ணுங்க. || Your Fund: A, B or C? || big
+உங்க கிட்ட இருக்குற fund எந்த பெட்டி? A, B, C? Comment பண்ணுங்க. || Your Fund: A, B or C? || big
 அடுத்த video-ல, மாசம் 10,000 வேணும். IDCW-ஆ, SWP-யா? Tax-ல பெரிய difference! || Next: IDCW or SWP? ||
 Subscribe and Follow பண்ண மறக்காதீங்க. Thank you! || Subscribe & Follow || big

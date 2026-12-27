@@ -9,7 +9,7 @@
 இன்னைக்கு machine-ஐ வெட்டி உள்ள போகலாம். || Let's Cut it Open || 
 Welcome to Nattu Boltu! || Nattu Boltu || big
 [Soap | giant soap molecule with a round head and a long tail]
-முதல்ல soap ரகசியம். Soap-ஓட ஒரு துகளை பெருசா பார்த்தா, ஒரு தலைப்பிரட்டை மாதிரி இருக்கும். || Soap Looks like a Tadpole || big
+முதல்ல soap ரகசியம். Soap-ஓட ஒரு துகளை பெருசா பாத்தா, ஒரு தலைப்பிரட்டை மாதிரி இருக்கும். || Soap Looks like a Tadpole || big
 அதோட தலைக்கு தண்ணி பிடிக்கும். || Head: Loves Water || compare
 வாலுக்கு எண்ணெய் பிடிக்கும், தண்ணி பிடிக்காது. || Tail: Loves Oil, Hates Water || compare
 அழுக்குல எண்ணெய் பசை இருக்கும். வால் எல்லாம் போய் அந்த எண்ணெய்ல குத்திக்கும். || Tails Stick into the Oil || flow
@@ -23,7 +23,7 @@ Welcome to Nattu Boltu! || Nattu Boltu || big
 [Machine | cutaway of a top load washing machine]
 இப்போ machine உள்ள. 5 parts. || Inside the Machine: 5 Parts || big
 (gap)
-Number 1, inner drum. ஓட்டைகள் இருக்கிற தொட்டி. துணி இதுல. || Inner Drum with Holes || list:1
+Number 1, inner drum. ஓட்டைகள் இருக்குற தொட்டி. துணி இதுல. || Inner Drum with Holes || list:1
 (gap)
 Number 2, outer tub. தண்ணியை பிடிச்சு வைக்கும். || Outer Tub Holds Water || list:2
 (gap)
@@ -79,7 +79,7 @@ First, துணி ஒரே பக்கம் சேர்ந்திரு�
 (gap)
 Second, கால் சமமா இல்ல. அடியில திருகி சமம் பண்ணலாம். || Uneven Legs: Adjust || list:2
 (gap)
-Third, புதுசா வாங்கினப்போ, பின்னாடி இருக்கிற transit bolts-ஐ எடுக்கல. Front load-ல இது முக்கியம்! || Transit Bolts not Removed! || warn
+Third, புதுசா வாங்கினப்போ, பின்னாடி இருக்குற transit bolts-ஐ எடுக்கல. Front load-ல இது முக்கியம்! || Transit Bolts not Removed! || warn
 [Detergent | two spoons of powder, one tiny one huge]
 அதிக soap போட்டா அதிக சுத்தம்? || More Soap = Cleaner? || quiz:No
 (gap)
@@ -88,7 +88,7 @@ Third, புதுசா வாங்கினப்போ, பின்னா�
 Packet-ல சொன்ன அளவு போதும். Front load-க்கு அதுக்கான powder மட்டும். || Follow the Packet || tick
 [Hard water | kettle with white scale next to a tap]
 நம்ம ஊர் borewell தண்ணில நுரையே வரலயா? அது உப்பு தண்ணி, hard water. || No Lather? Hard Water || big
-அதுல இருக்கிற calcium, soap-ஐ முதல்ல பிடிச்சுக்கும். அழுக்கை பிடிக்க soap மிஞ்சாது. || Calcium Steals the Soap || flow
+அதுல இருக்குற calcium, soap-ஐ முதல்ல பிடிச்சுக்கும். அழுக்கை பிடிக்க soap மிஞ்சாது. || Calcium Steals the Soap || flow
 அதனால hard water-க்கு கொஞ்சம் அதிக detergent, இல்ல liquid detergent உதவும். || A Little More, or Liquid Detergent || tick
 [Stains | three stained cloth pieces: blood, ink, turmeric]
 கறைகளுக்கு ஒரு சின்ன guide. || Stain Guide || big

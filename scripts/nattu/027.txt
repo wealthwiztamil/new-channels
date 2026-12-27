@@ -22,7 +22,7 @@ Cycle-ஏ! முன் சக்கரத்தோட கம்பி நேர
 Supermarket trolley சக்கரம், நீங்க தள்ளுற பக்கம் தானா திரும்புமே, அதே மாதிரி. || Like a Trolley Wheel || compare
 அதனால தான், கை விட்டும் ஓட்ட முடியுது. ஆனா road-ல பண்ணாதீங்க! || That's Why No Hands Works. Not on the Road! || warn
 சக்கரம் சுத்துறதால தான் விழல-னு சொல்லுவாங்க. அது கொஞ்சம் உதவும், ஆனா அது மட்டும் காரணம் இல்ல. || Spinning Wheels Help, but aren't the Whole Reason || compare
-அதை cancel பண்ணி ஒரு cycle செஞ்சு பார்த்தாங்க. அதுவும் விழல! || They Built One without That. Still Stable! || big
+அதை cancel பண்ணி ஒரு cycle செஞ்சு பாத்தாங்க. அதுவும் விழல! || They Built One without That. Still Stable! || big
 [Turn | cyclist leaning into a curve]
 இன்னொரு ரகசியம். வலது பக்கம் திரும்பணும்னா, முதல்ல handle-ஐ எந்த பக்கம் திருப்புவீங்க? || To Turn Right, First Steer...? || quiz:LEFT!
 (gap)
@@ -52,13 +52,13 @@ Car? அதே தூரத்துக்கு பல times அதிக ச�
 2 idli-ல ஓடுற ஒரே வண்டி! || The Only Vehicle that Runs on Idlis! || big
 [Wheel | wheel with thin spokes, weight hanging from the top]
 அந்த மெல்லிசு கம்பிகள் எப்படி உங்களை தாங்குது? || How do Thin Spokes Hold You? || big
-கீழ இருக்கிற கம்பி தூண் மாதிரி தாங்குதா? இல்ல! || Like Pillars? || quiz:No
+கீழ இருக்குற கம்பி தூண் மாதிரி தாங்குதா? இல்ல! || Like Pillars? || quiz:No
 (gap)
 எல்லா கம்பியும் இறுக்கமா இழுத்து கட்டியிருக்கு. கூடாரம் கயிறு மாதிரி. || All are Pulled Tight, like Tent Ropes || flow
 அதனால எடை குறைவு, பலம் அதிகம். ஒரு கம்பி உடைஞ்சா? உடனே மாத்துங்க. மத்ததுக்கு சுமை ஏறும். || One Broken? Fix it Soon || warn
 [Brake | brake pad gripping a rim, warm glow]
 Brake பிடிச்சா, உங்க வேகம் எங்க போகுது? || Where does Your Speed Go? || big
-சூடா மாறுது! Rim-ஐ தொட்டு பார்த்தா லேசா சூடா இருக்கும். || Into HEAT! || flow
+சூடா மாறுது! Rim-ஐ தொட்டு பாத்தா லேசா சூடா இருக்கும். || Into HEAT! || flow
 முன் brake-ஆ, பின் brake-ஆ? எது பலம்? || Front or Back: Stronger? || quiz:Front
 (gap)
 முன் brake! நிக்கும்போது எடை முன்னாடி சாயும். || Front! Weight Shifts Forward || big
@@ -91,7 +91,7 @@ Number 1, இடது ஓரமா, ஆனா ரொம்ப ஓரம் வ�
 (gap)
 Number 2, நிக்கிற car பக்கத்துல போகும்போது, ஒரு கதவு அளவு இடைவெளி விடுங்க. || Leave a Car Door's Gap || list:2
 (gap)
-Number 3, திரும்புறதுக்கு முன்னாடி, பின்னாடி பார்த்து, கை காட்டுங்க. || Look Back, Signal, Turn || list:3
+Number 3, திரும்புறதுக்கு முன்னாடி, பின்னாடி பாத்து, கை காட்டுங்க. || Look Back, Signal, Turn || list:3
 (gap)
 Number 4, headphone வேண்டாம். காது தான் உங்க பின் கண்ணாடி! || No Headphones: Ears are Your Mirror! || warn
 (gap)
@@ -106,7 +106,7 @@ Pedal-ஐ கழட்டிட்டு, seat-ஐ இறக்குங்க. 
 முதல் cycle-ல pedal-ஏ இல்ல! 1817. கால்ல தள்ளி ஓடணும். || 1817: the First had No Pedals! || big
 ஏன் கண்டுபிடிச்சாங்க? ஒரு எரிமலை வெடிச்சு, பயிர் நாசமாகி, குதிரைக்கு தீனி இல்ல-னு ஒரு கதை உண்டு. || One Story: Horses had No Food After a Volcano || compare
 அப்புறம் முன் சக்கரம் ஆள் உயர cycle. விழுந்தா அவ்வளவு தான்! || Then a Wheel as Tall as a Man! || compare
-1885-ல தான், இன்னைக்கு இருக்கிற வடிவம். 140 years-ஆ கிட்டத்தட்ட மாறவே இல்ல! || 1885: Today's Shape. Hardly Changed Since! || big
+1885-ல தான், இன்னைக்கு இருக்குற வடிவம். 140 years-ஆ கிட்டத்தட்ட மாறவே இல்ல! || 1885: Today's Shape. Hardly Changed Since! || big
 [Care | drop of oil on a chain, rag beside it]
 Cycle care. 5 things. || Cycle Care: 5 Things || big
 (gap)

@@ -1,4 +1,4 @@
-"""numbers.py [fix]: a number and the word beside it are spoken in English ("4 things", "2% increase").
+"""count_words.py [fix]: a number and the word beside it are spoken in English ("4 things", "2% increase").
 Without "fix" it lists every place where a counted Tamil noun still follows a number. Channels in Tanglish only."""
 import re,glob,sys,os
 R=os.path.dirname(os.path.dirname(os.path.abspath(__file__)))

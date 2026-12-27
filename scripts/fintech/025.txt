@@ -13,7 +13,7 @@ Mutual fund-லயும், ஒரு company பணத்தை தரலன�
 This is Jeeva, welcome to Money Mastery Tamil! || Money Mastery Tamil || big
 இது ஒரு educational video மட்டும் தான். எந்த fund-ஐயும் recommend பண்ணல. || Educational Video Only ||
 NISM Series 5A, Unit 7, part 4. || Unit 7, Chapter 4 || big
-இன்னைக்கு நாம 5 things பார்க்கப் போறோம். || Today: 5 Things || big
+இன்னைக்கு நாம 5 things பாக்கப் போறோம். || Today: 5 Things || big
 (gap)
 Number 1, exit load rules. || Exit Load Rules || list:1
 (gap)
@@ -47,13 +47,13 @@ Calculation. 15 months-ல, முதல் 3 months units மட்டும்
 மீதி 12 months units-க்கு load உண்டு. || 12 Months' Units Still Have Load || calc:15-3=12
 அந்த 12 months units மதிப்பு, 63,000 rupees. 1%, 630 rupees. || ₹63,000 × 1% = ₹630 || calc:63000*0.01=630
 அவசரம் இல்லனா, load முடிஞ்ச units-ஐ மட்டும் முதல்ல விக்கலாம். || No Hurry? Sell the Free Units First || tick
-FIFO, tax-க்கும் இதே தான். அடுத்த unit-ல பார்ப்போம். || Same Rule for Tax || compare
+FIFO, tax-க்கும் இதே தான். அடுத்த unit-ல பாப்போம். || Same Rule for Tax || compare
 [Compare | two exits: short road with a toll, long road free]
 ஒரு நடைமுறை கேள்வி. 1 year ஆக இன்னும் 5 days இருக்கு. இப்போ விக்கலாமா? || 5 Days Before 1 Year: Sell Now? || big
 2 lakh மதிப்பு. இப்போ வித்தா 2,000 rupees load. || Now: ₹2,000 Load || calc:200000*0.01=2000
 5 days காத்திருந்தா, load இல்ல. || Wait 5 Days: Zero || compare
 ஆனா அந்த 5 days-ல market 2% decrease ஆனா? 4,000 போகும். || But a 2% Fall = ₹4,000 || calc:200000*0.02=4000
-அப்போ சரியான பதில்? அவசரம் இல்லனா காத்திருங்க. ஆனா load-ஐ மட்டும் பார்த்து முடிவு பண்ணாதீங்க. || Usually Wait, but Load isn't Everything || big
+அப்போ சரியான பதில்? அவசரம் இல்லனா காத்திருங்க. ஆனா load-ஐ மட்டும் பாத்து முடிவு பண்ணாதீங்க. || Usually Wait, but Load isn't Everything || big
 [3 Story | company building with a closed gate, bond paper torn]
 Number 3. இப்போ அந்த தக்காளி கதை. || The Tomato Story || big
 ஒரு debt fund. 100 crore. 20 companies-க்கு கடன் கொடுத்திருக்கு. || Debt Fund: ₹100 Crore, 20 Companies || big
@@ -73,7 +73,7 @@ Main NAV, 19. Side pocket, ஆரம்பத்துல 1 rupee மதிப�
 அப்போ உங்க மொத்தம், 19 rupees 25 paise. || Total: ₹19.25 || calc:19+0.25=19.25
 [Later | company paying part of its dues, coins into a box]
 1 year கழிச்சு, அந்த company பாதி பணத்தை திருப்பி கொடுக்குது. || 1 Year Later: Half is Recovered || big
-Side pocket-ல இருக்கிற எல்லாருக்கும், ஒரு unit-க்கு 50 paise. || ₹0.50 per Side Unit || calc:1*0.50=0.5
+Side pocket-ல இருக்குற எல்லாருக்கும், ஒரு unit-க்கு 50 paise. || ₹0.50 per Side Unit || calc:1*0.50=0.5
 1,000 units-க்கு, 500 rupees. || 1,000 × ₹0.50 = ₹500 || calc:1000*0.5=500
 அந்த 500, default நாள்ல இருந்தவங்களுக்கு தான். அப்புறம் வந்தவங்களுக்கு இல்ல. || Only for Those There on That Day || tick
 முன்னாடியே வித்துட்டு ஓடினவங்களுக்கு? அவங்களுக்கும் side units இருக்கும், default நாள்ல இருந்திருந்தா. || Held on That Day? You Keep the Side Units || compare
@@ -96,21 +96,21 @@ Number 4. உங்க fund-ல இப்படி நடந்தா? || If it 
 (gap)
 First, பயந்து main fund-ஐ உடனே விக்காதீங்க. கெட்டது ஏற்கனவே வெளிய போயிடுச்சு. || Don't Panic Sell the Main Fund || list:1
 (gap)
-Second, மிச்சம் இருக்கிற bonds-ஓட rating-ஐ பாருங்க. இன்னும் அழுகல் இருக்கா? || Check the Rest: More Rot? || list:2
+Second, மிச்சம் இருக்குற bonds-ஓட rating-ஐ பாருங்க. இன்னும் அழுகல் இருக்கா? || Check the Rest: More Rot? || list:2
 (gap)
 Third, side units-ஐ மறக்காம பாருங்க. Statement-ல தனியா இருக்கும். || Track the Side Units || list:3
 (gap)
 Fourth, ஒரு debt fund ஏன் அதிக return கொடுக்குது-னு இனிமே கேளுங்க. || High Return Debt Fund? Ask WHY || list:4
 மத்த funds 7% கொடுக்கும்போது, ஒண்ணு மட்டும் 10% கொடுத்தா? அது கூடுதல் risk-ஓட விலை. || 7% vs 10%: the Extra is the Price of Risk || warn
-கடைக்காரர் தக்காளியை பாதி விலைக்கு கொடுத்தா, முதல்ல அழுகியிருக்கா-னு பார்ப்பீங்கல்ல? || Half Price Tomatoes? Check for Rot First! || compare
+கடைக்காரர் தக்காளியை பாதி விலைக்கு கொடுத்தா, முதல்ல அழுகியிருக்கா-னு பாப்பீங்கல்ல? || Half Price Tomatoes? Check for Rot First! || compare
 [Two people | two notebooks, early leaver and one who stayed]
-இப்போ, side pocket இருந்தா, இல்லனா. ரெண்டையும் calculation-ல பார்க்கலாம். || With and Without a Side Pocket || big
+இப்போ, side pocket இருந்தா, இல்லனா. ரெண்டையும் calculation-ல பாக்கலாம். || With and Without a Side Pocket || big
 ஒரு fund, 100 crore. Bad bond, 10 crore. மிச்சம் 90, நல்லது. || ₹90 Crore Good + ₹10 Crore Bad || calc:90+10=100
 பெரிய investor, 40 crore வச்சிருக்கார். News வந்ததும் எல்லாத்தையும் எடுக்கிறார். || Big Investor Pulls Out ₹40 Crore || flow
 Side pocket இல்லனா? விலை இன்னும் குறையல-னு வைங்க. அவர் முழு 40 crore-ஐ எடுத்துட்டு போவார். || No Side Pocket: He Takes the Full ₹40 Crore || warn
 நல்ல bonds-ல இருந்து. மிச்சம் 50 நல்லது, 10 கெட்டது. || Left: ₹50 Cr Good + ₹10 Cr Bad || calc:90-40=50
 இப்போ கெட்டது எத்தனை percent? 10 by 60. 16.7%! || 10 ÷ 60 = 16.7% Bad! || calc:10/60*100=16.7
-முன்னாடி 10% தான் இருந்துச்சு. இருக்கிறவங்க சுமை கூடிடுச்சு! || It was 10%. Those Who Stayed Suffer More! || warn
+முன்னாடி 10% தான் இருந்துச்சு. இருக்குறவங்க சுமை கூடிடுச்சு! || It was 10%. Those Who Stayed Suffer More! || warn
 Side pocket இருந்தா? அவருக்கும் 10% கெட்ட பங்கு உண்டு. || With it: He Carries His 10% Too || tick
 அவர் 36 crore எடுப்பார். 4 crore side pocket-ல தங்கும். || Takes ₹36 Crore, ₹4 Crore Stays in the Side || calc:40*0.90=36
 எல்லாருக்கும் சம நீதி. இது தான் idea. || Equal for All || big
@@ -168,7 +168,7 @@ Question 2. அதிகபட்ச exit load, 2026 rules படி? || Q2. Max
 (gap)
 3%. || 3% || tick
 (gap)
-Question 3. 800 units இருக்கிறவருக்கு, side pocket-ல எத்தனை units? || Q3. 800 Units: Side Pocket Units? || quiz:800
+Question 3. 800 units இருக்குறவருக்கு, side pocket-ல எத்தனை units? || Q3. 800 Units: Side Pocket Units? || quiz:800
 (gap)
 800. அதே எண்ணிக்கை. || 800: the Same || tick
 (gap)

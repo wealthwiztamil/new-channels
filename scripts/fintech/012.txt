@@ -10,7 +10,7 @@ Debt fund-ல safe-ஆ இல்லையா-ங்கிறது கேள்�
 இன்னைக்கு அந்த calendar-ஐ கத்துக்கிட்டு, Unit 2-வை முடிச்சுடலாம். || Learn the Calendar, Finish Unit 2 || 
 This is Jeeva, welcome to Money Mastery Tamil! || Money Mastery Tamil || big
 இது ஒரு educational video மட்டும் தான். எந்த fund-ஐயும் recommend பண்ணல. || Educational Video Only || 
-இன்னைக்கு நாம 4 things பார்க்கப் போறோம். || Today: 4 Things || big
+இன்னைக்கு நாம 4 things பாக்கப் போறோம். || Today: 4 Things || big
 (gap)
 Number 1, debt funds. || Debt Funds || list:1
 (gap)
@@ -55,7 +55,7 @@ Shortcut. 1 day, 91 days, 3-6-12 months, 1-3-4-7 years. || 1, 91, 3-6-12, 1-3-4-
 [1 Quality | sorting tray with three labels: trust, company, government]
 மீதி debt funds, நாளை வச்சு இல்ல. யாருக்கு கடன் கொடுக்கிறோம்-ங்கிறதை வச்சு. || The Rest: Who Gets the Loan? || big
 (gap)
-Corporate bond fund. 80%, AA plus, இல்ல அதுக்கு மேல rating இருக்கிற companies. || Corporate Bond: 80% in AA+ and Above || list:1
+Corporate bond fund. 80%, AA plus, இல்ல அதுக்கு மேல rating இருக்குற companies. || Corporate Bond: 80% in AA+ and Above || list:1
 (gap)
 Credit risk fund. 65%, AA, இல்ல அதுக்கு கீழ. அதிக interest, அதிக risk. || Credit Risk: 65% in AA and Below || warn
 (gap)
@@ -71,11 +71,11 @@ Sectoral debt fund. இது புதுசு! ஒரே துறைக்�
 False. பணம் திரும்ப வராம போகிற credit risk கிட்டத்தட்ட இல்ல. ஆனா rate risk அதிகம்! || Low Credit Risk, but High Rate Risk! || warn
 [YTM | price tags and a calendar on a bond paper]
 Debt fund factsheet-ல இன்னொரு word. YTM. Yield to maturity. || YTM || big
-Fund-ல இருக்கிற எல்லா கடனும் முடியும் வரைக்கும் வச்சிருந்தா, சுமார் எவ்வளவு கிடைக்கும்-ங்கிறது தான் YTM. || YTM = Approximate Yield if Held to the End || 
+Fund-ல இருக்குற எல்லா கடனும் முடியும் வரைக்கும் வச்சிருந்தா, சுமார் எவ்வளவு கிடைக்கும்-ங்கிறது தான் YTM. || YTM = Approximate Yield if Held to the End || 
 Example, YTM 7.5%. செலவு 0.5%. கைக்கு சுமார் 7%. || 7.5% − 0.5% = about 7% || calc:7.5-0.5=7
 ஆனா இது promise இல்ல. Rate மாறினாலும், யாராவது கட்டலனாலும் மாறும். || Not a Promise || warn
-2 debt funds பார்க்கிறீங்க. ஒண்ணு YTM 7%, இன்னொண்ணு 10%. || Fund A 7%, Fund B 10% || compare
-10% பார்த்ததும் ஓடாதீங்க. ஏன் அதிகம்? உள்ள rating என்னனு பாருங்க. Interest rate-ஓட first rule, இனாம் இல்ல! || Higher YTM = Look for the Risk || warn
+2 debt funds பாக்கிறீங்க. ஒண்ணு YTM 7%, இன்னொண்ணு 10%. || Fund A 7%, Fund B 10% || compare
+10% பாத்ததும் ஓடாதீங்க. ஏன் அதிகம்? உள்ள rating என்னனு பாருங்க. Interest rate-ஓட first rule, இனாம் இல்ல! || Higher YTM = Look for the Risk || warn
 [Match | three envelopes matched with three calendars]
 Practical-ஆ எப்படி use பண்றது? ஒரே rule. || One Rule || big
 உங்க goal நாளும், fund நாளும் match ஆகணும். || Match Your Date with the Fund's Date || big
@@ -85,7 +85,7 @@ Practical-ஆ எப்படி use பண்றது? ஒரே rule. || One 
 6 months? Ultra short பக்கம். || 6 Months → Ultra Short || list:2
 (gap)
 2 years? Short term பக்கம். || 2 Years → Short Term || list:3
-முதல்ல பார்த்தவர், இந்த ஒரு rule-ஐ தெரிஞ்சிருந்தா, minus பார்த்திருக்க மாட்டார். || This Rule would have Saved Him || tick
+முதல்ல பாத்தவர், இந்த ஒரு rule-ஐ தெரிஞ்சிருந்தா, minus பாத்திருக்க மாட்டார். || This Rule would have Saved Him || tick
 இது பொதுவான வழிகாட்டி. உங்களுக்கு எது சரினு registered adviser கிட்ட கேளுங்க. || General Guide Only || warn
 [Side pocket | one rotten mango moved to a separate basket]
 Exam-ல வர்ற ஒரு புது word. Side pocketing. || Side Pocketing || big
@@ -101,7 +101,7 @@ Balanced hybrid. 40 to 60%. சரி பாதி. || Balanced: Equity 40 to 60
 (gap)
 Aggressive hybrid. 65 to 80%. காரம் அதிகம். || Aggressive: Equity 65 to 80% || list:3
 (gap)
-Dynamic asset allocation. Market-ஐ பார்த்து மாத்துவாங்க. || Dynamic: Changes with the Market || list:4
+Dynamic asset allocation. Market-ஐ பாத்து மாத்துவாங்க. || Dynamic: Changes with the Market || list:4
 (gap)
 Multi asset. குறைஞ்சது 3 asset classes, ஒவ்வொண்ணுலயும் 10%. || Multi Asset: 3 Classes, 10% Each || list:5
 (gap)
@@ -122,7 +122,7 @@ Goal date-க்கு ஒரு autopilot. ஆனா பொறுப்பு �
 இது வந்ததால, பழைய solution oriented funds நிறுத்தப்பட்டாச்சு. || Solution Oriented: Stopped || warn
 [Gold silver | gold and silver bars beside a fund paper]
 Equity, debt இல்லாம, gold, silver-க்கும் ETF இருக்கு. || Gold and Silver ETFs || big
-99.5% purity-க்கு மேல இருக்கிற உண்மையான gold-ஐ fund வாங்கி வைக்கும். உங்களுக்கு units. || Fund Holds Real Gold, You Hold Units || flow
+99.5% purity-க்கு மேல இருக்குற உண்மையான gold-ஐ fund வாங்கி வைக்கும். உங்களுக்கு units. || Fund Holds Real Gold, You Hold Units || flow
 Hybrid funds-லயும் கொஞ்சம் gold, silver ETF வச்சுக்கலாம்-னு புது circular சொல்லுது. || Hybrid Funds can Hold Some Too || tick
 [Compare all | four plates, plain to spicy]
 Unit 2-ஓட எல்லாத்தையும் ஒரே சாப்பாட்டு மேஜையில வைக்கலாம். || All of Unit 2 on One Table || big
@@ -160,7 +160,7 @@ Trap 1. Liquid fund-ம் overnight fund-ம் ஒண்ணு இல்ல. 9
 Trap 2. Aggressive hybrid-ஐ equity fund-னு போட்டுடாதீங்க. அது hybrid group. || Aggressive Hybrid = Hybrid Group || list:2
 (gap)
 Trap 3. Corporate bond fund-ல AA plus-க்கு மேல. Credit risk-ல AA-வும், அதுக்கு கீழயும். அந்த ஒரு plus தான் difference! || AA+ or AA: One Plus Sign! || list:3
-Question-ல rating பார்த்ததும், plus இருக்கானு முதல்ல பாருங்க. || Look for the Plus First || tick
+Question-ல rating பாத்ததும், plus இருக்கானு முதல்ல பாருங்க. || Look for the Plus First || tick
 [4 Practice A | question paper, pencil, clock]
 Number 4. Unit 2 practice. 12 questions. Paper எடுங்க! || 12 Questions || big
 (gap)
@@ -193,7 +193,7 @@ Question 7. AA rating bonds-ல 65% போடுற fund? || 65% in AA and Below
 (gap)
 Credit risk fund. || Credit Risk Fund || tick
 (gap)
-Question 8. Equity 72% இருக்கிற hybrid? || Hybrid with 72% Equity? || quiz:Aggressive
+Question 8. Equity 72% இருக்குற hybrid? || Hybrid with 72% Equity? || quiz:Aggressive
 (gap)
 Aggressive hybrid. || Aggressive Hybrid || tick
 (gap)

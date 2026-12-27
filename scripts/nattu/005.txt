@@ -5,8 +5,8 @@
 Fridge-ஓட பின்னாடி கை வச்சு பாருங்க. சூடா இருக்கும்! || Touch the Back: it's Hot! || big
 உள்ள குளிர். வெளிய சூடு. இது எப்படி? || Cold Inside, Hot Outside. How? || big
 Fridge குளிரை உண்டு பண்ணுதுனு நினைச்சுட்டு இருக்கோம். உண்மையில அது குளிரை உண்டு பண்ணவே இல்ல! || It doesn't Make Cold! || big
-அப்போ என்ன பண்ணுது? உள்ள இருக்கிற சூட்டை, வெளிய எடுத்து போடுது. அவ்வளவு தான்! || It Moves Heat Out || flow
-கூட்டமா இருக்கிற room-ல இருந்து, ஒவ்வொரு ஆளா வெளிய அனுப்புற watchman மாதிரி. || A Watchman Sending Heat Out || compare
+அப்போ என்ன பண்ணுது? உள்ள இருக்குற சூட்டை, வெளிய எடுத்து போடுது. அவ்வளவு தான்! || It Moves Heat Out || flow
+கூட்டமா இருக்குற room-ல இருந்து, ஒவ்வொரு ஆளா வெளிய அனுப்புற watchman மாதிரி. || A Watchman Sending Heat Out || compare
 Welcome to Nattu Boltu! || Nattu Boltu || big
 [Experiment | wet hand in front of a table fan]
 முதல்ல ஒரு சின்ன experiment. கையில கொஞ்சம் தண்ணி தடவி, ஊதுங்க. ஜில்லுனு இருக்கா? || Wet Your Hand and Blow || big
@@ -16,28 +16,28 @@ Welcome to Nattu Boltu! || Nattu Boltu || big
 Gas திரும்ப liquid ஆகும்போது? குடிச்ச சூட்டை கக்கிடும். || Gas → Liquid = Gives Heat Back || big
 Fridge முழுக்க முழுக்க இந்த ஒரு விளையாட்டு தான். || The Whole Fridge is this One Game || tick
 [Parts | cutaway fridge with coloured pipes]
-இப்போ fridge-ஐ வெட்டி பார்க்கலாம். 4 parts. || 4 Main Parts || big
+இப்போ fridge-ஐ வெட்டி பாக்கலாம். 4 parts. || 4 Main Parts || big
 (gap)
-Number 1, compressor. அடியில, பின்னாடி இருக்கிற கருப்பு உருண்டை. இதயம் மாதிரி. || Compressor: the Heart || list:1
+Number 1, compressor. அடியில, பின்னாடி இருக்குற கருப்பு உருண்டை. இதயம் மாதிரி. || Compressor: the Heart || list:1
 (gap)
-Number 2, condenser. பின்னாடி, இல்ல பக்கவாட்டுல இருக்கிற குழாய். சூட்டை வெளிய விடும். || Condenser: Lets Heat Out || list:2
+Number 2, condenser. பின்னாடி, இல்ல பக்கவாட்டுல இருக்குற குழாய். சூட்டை வெளிய விடும். || Condenser: Lets Heat Out || list:2
 (gap)
 Number 3, expansion. ரொம்ப மெல்லிய குழாய். || Thin Tube: Drops the Pressure || list:3
 (gap)
-Number 4, evaporator. உள்ள, freezer பக்கம் இருக்கிற குழாய். சூட்டை குடிக்கும். || Evaporator: Drinks the Heat || list:4
+Number 4, evaporator. உள்ள, freezer பக்கம் இருக்குற குழாய். சூட்டை குடிக்கும். || Evaporator: Drinks the Heat || list:4
 இந்த 4-க்குள்ளயும் ஒரு விசேஷமான திரவம் சுத்திட்டே இருக்கும். பேரு refrigerant. || Refrigerant Goes Round and Round || flow
 [Cycle 1 | red hot pipe leaving the compressor]
 இப்போ அந்த refrigerant கூட ஒரு பயணம் போகலாம். || Travel with the Refrigerant || big
 (gap)
 Step 1. Compressor. Gas-ஐ நசுக்குது. நசுக்கினா சூடாகும். Cycle pump ஞாபகம் இருக்கா? || Squeezed Gas = Hot Gas || list:1
 (gap)
-Step 2. பின்னாடி குழாய். சூடான gas, வெளிய இருக்கிற காத்துக்கு சூட்டை கொடுத்துட்டு, liquid ஆகிடும். || Gives Heat to the Room → Liquid || list:2
+Step 2. பின்னாடி குழாய். சூடான gas, வெளிய இருக்குற காத்துக்கு சூட்டை கொடுத்துட்டு, liquid ஆகிடும். || Gives Heat to the Room → Liquid || list:2
 நீங்க பின்னாடி கை வச்சப்போ உணர்ந்த சூடு, இது தான்! உங்க பால்ல இருந்தும், காய்கறியில இருந்தும் எடுத்த சூடு. || That's the Heat from Your Milk! || big
 (gap)
 Step 3. மெல்லிய குழாய். அதை தாண்டினதும் அழுத்தம் டக்குனு குறையும். Liquid ரொம்ப குளிர்ந்துடும். || Pressure Drops → Very Cold || list:3
 Deodorant spray அடிக்கும்போது can ஜில்லுனு ஆகுமே, அதே மாதிரி. || Like a Cold Spray Can || compare
 (gap)
-Step 4. உள்ள குழாய். குளிர்ந்த liquid, fridge உள்ள இருக்கிற சூட்டை குடிச்சு, gas ஆகிடும். || Drinks Heat Inside → Gas || list:4
+Step 4. உள்ள குழாய். குளிர்ந்த liquid, fridge உள்ள இருக்குற சூட்டை குடிச்சு, gas ஆகிடும். || Drinks Heat Inside → Gas || list:4
 மறுபடியும் compressor. மறுபடியும் சுத்து. || Back to the Compressor || flow
 நசுக்கு, சூட்டை விடு, குளிர்ந்து போ, சூட்டை குடி. || Squeeze, Release, Cool, Drink || big
 [Thermostat | fridge humming then silent, small dial]
@@ -48,7 +48,7 @@ Fridge சில நேரம் சத்தம் போடும், சி�
 Inverter fridge-ல compressor முழுசா நிக்காம, மெதுவா ஓடும். அதனால current மிச்சம், சத்தமும் கம்மி. || Inverter: Runs Slow, Saves Power || compare
 [History | old ice box and ice blocks on a cart]
 Fridge வர்றதுக்கு முன்னாடி என்ன பண்ணாங்க? Ice கட்டியை மரப்பெட்டியில வச்சு, அதுக்குள்ள சாப்பாடு. || Before Fridges: Ice in a Box || big
-அந்த காலத்துல Chennai-க்கு America-ல இருந்து கப்பல்ல ice வந்துச்சு! அதை வச்ச கட்டடம் தான், இன்னைக்கும் Chennai-ல இருக்கிற Ice House. || Ice Came by Ship from America! || big
+அந்த காலத்துல Chennai-க்கு America-ல இருந்து கப்பல்ல ice வந்துச்சு! அதை வச்ச கட்டடம் தான், இன்னைக்கும் Chennai-ல இருக்குற Ice House. || Ice Came by Ship from America! || big
 இன்னைக்கு ஒரு button அழுத்தினா, வீட்டுலயே ice. || Today: Ice at Home || compare
 [Food science | bread with mould next to fresh bread]
 சாப்பாடு குளிர்ல ஏன் கெடல? || Why doesn't Cold Food Spoil? || big
@@ -57,7 +57,7 @@ Fridge வர்றதுக்கு முன்னாடி என்ன ப�
 1 hour-ல 3 times double. 2 hours-ல 6 times. ஒண்ணு, 64 ஆகிடும்! || 2 Hours: 1 → 64 || calc:2**6=64
 குளிர்ல அது சாகாது. தூங்கும், மெதுவா வளரும். அதனால fridge-ல வச்சதும் ஒரு நாள் கெடும். || Cold: They Slow Down, not Die || warn
 சமைச்ச சாப்பாட்டை 3 to 4 days-க்குள்ள முடிச்சுடுங்க. || Cooked Food: 3 to 4 Days || tick
-Smell பார்த்து மட்டும் நம்பாதீங்க. சில கெட்ட சாப்பாட்டுல வாசனையே வராது. || No Smell doesn't Mean Safe || warn
+Smell பாத்து மட்டும் நம்பாதீங்க. சில கெட்ட சாப்பாட்டுல வாசனையே வராது. || No Smell doesn't Mean Safe || warn
 [Trap | person sitting in front of an open fridge in summer]
 இப்போ ஒரு செம question. வெயில் காலத்துல, room-ஐ மூடிட்டு fridge கதவை திறந்து வச்சா, room குளிருமா? || Open Fridge Cools the Room? || quiz:?
 (gap)
@@ -65,18 +65,18 @@ Smell பார்த்து மட்டும் நம்பாதீங்
 ஏன்னா உள்ள இருந்து எடுக்கிற சூட்டை, அதே room-ல தான் பின்னாடி விடுது. Compressor-ஓட சூடும் சேரும். || Heat Goes Out the Back, Same Room || flow
 AC-ல மட்டும் ஏன் குளிருது? ஏன்னா அதோட சூடான பாதி, வீட்டுக்கு வெளிய இருக்கு. || AC: the Hot Half is Outside || compare
 [Bill | electricity meter and calculator]
-Current bill கணக்கு பார்க்கலாம். Star label-ல, வருஷத்துக்கு எத்தனை units-னு போட்டிருக்கும். || Read the Star Label || big
+Current bill கணக்கு பாக்கலாம். Star label-ல, வருஷத்துக்கு எத்தனை units-னு போட்டிருக்கும். || Read the Star Label || big
 Example, ஒரு fridge 200 units. இன்னொண்ணு 300 units. || 200 Units vs 300 Units a Year || compare
 300 minus 200, 100 units. ஒரு unit 6 rupees-னு வச்சா, 600 rupees. || 100 × ₹6 = ₹600 a Year || calc:100*6=600
 10 years-ல, 6,000 rupees. || ₹600 × 10 = ₹6,000 || calc:600*10=6000
-அதனால கடையில 3,000 rupees கம்மினு பார்த்து வாங்கின fridge, உண்மையில 3,000 அதிகம்! || ₹3,000 Cheaper, but Costs ₹3,000 More || big
+அதனால கடையில 3,000 rupees கம்மினு பாத்து வாங்கின fridge, உண்மையில 3,000 அதிகம்! || ₹3,000 Cheaper, but Costs ₹3,000 More || big
 [Buy | two fridges of different sizes in a shop]
 புதுசா வாங்கப் போறீங்களா? 3 things பாருங்க. || Buying New? 3 Things || big
 (gap)
 First, அளவு. ஒரு ஆளுக்கு சுமார் 70 to 80 litres. 4 people-க்கு 280 to 320. || About 70 to 80 Litres a Person || calc:4*75=300
 தேவையை விட பெருசு வாங்கினா, காலி இடத்தையும் சேர்த்து குளிர வைக்கும். || Too Big = Wasted Power || warn
 (gap)
-Second, star label. Star எண்ணிக்கையை மட்டும் பார்க்காதீங்க. Units-ஐ பாருங்க. Year-ம் பாருங்க. || Check Units and Year, not just Stars || list:2
+Second, star label. Star எண்ணிக்கையை மட்டும் பாக்காதீங்க. Units-ஐ பாருங்க. Year-ம் பாருங்க. || Check Units and Year, not just Stars || list:2
 (gap)
 Third, உங்க ஊர்ல service center இருக்கா? || Service Centre Nearby? || list:3
 [Shelves | open fridge with labelled zones]
@@ -95,7 +95,7 @@ Fridge உள்ள வாசனை வருதா? ஒரு சின்ன �
 மாசத்துக்கு ஒரு முறை மாத்துங்க. மூடி இல்லாத வெங்காயம், மீன் தான் பெரும்பாலும் காரணம். || Usually an Open Onion or Fish || warn
 [Ice | clear ice cube beside a cloudy one]
 ஒரு சின்ன curiosity. வீட்டு ice cube நடுவுல ஏன் வெள்ளையா இருக்கு? கடை ice மட்டும் கண்ணாடி மாதிரி இருக்கே? || Cloudy Ice, Clear Ice. Why? || big
-வீட்டுல எல்லா பக்கத்துல இருந்தும் ஒரே நேரத்துல உறையும். தண்ணியில இருக்கிற காத்து தப்பிக்க வழி இல்லாம நடுவுல மாட்டிக்கும். || Air Gets Trapped in the Middle || flow
+வீட்டுல எல்லா பக்கத்துல இருந்தும் ஒரே நேரத்துல உறையும். தண்ணியில இருக்குற காத்து தப்பிக்க வழி இல்லாம நடுவுல மாட்டிக்கும். || Air Gets Trapped in the Middle || flow
 கடையில ஒரே பக்கத்துல இருந்து மெதுவா உறைய வைப்பாங்க. காத்து வெளிய போயிடும். || Frozen Slowly from One Side = Clear || compare
 [Care | hand cleaning a rubber door seal]
 இப்போ care. 5 things. || Fridge Care: 5 Things || big

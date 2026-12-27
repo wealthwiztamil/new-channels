@@ -5,7 +5,7 @@
 60 kilometre speed-ல bike ஓட்டுறீங்க. Road-ஐ தொடுறது எவ்வளவு இடம் தெரியுமா? || How Much Tyre Touches the Road? || big
 உங்க உள்ளங்கை அளவு. அவ்வளவு தான்! || Just Your Palm! || big
 அந்த உள்ளங்கை அளவு rubber தான், உங்களை நிறுத்துது, திருப்புது, காப்பாத்துது. || It Stops, Turns and Saves You || big
-உள்ள இருக்கிறது வெறும் காத்து. அது எப்படி 200 kilo-வை தாங்குது? || Only Air Inside. How does it Hold 200 kg? || big
+உள்ள இருக்குறது வெறும் காத்து. அது எப்படி 200 kilo-வை தாங்குது? || Only Air Inside. How does it Hold 200 kg? || big
 அதோட, tyre மேல ஒரு secret date இருக்கு. அதை படிக்கிறது எப்படி-னு கடைசியில சொல்றேன். || A Secret Date on Every Tyre || big
 Welcome to Nattu Boltu! || Nattu Boltu || big
 [Air | cutaway of a tyre with air particles hitting the walls]
@@ -22,7 +22,7 @@ Bike-ஓட பின் tyre மேல 200 kilos எடை. || Back Tyre Load: 
 Pressure குறைஞ்சா என்ன ஆகும்? 20 PSI-னா, 1.4. 200 divided by 1.4, 143. || 20 PSI → 143 sq cm || calc:200/1.4=143
 இடம் பெருசாகும். Grip அதிகம்-னு நினைக்காதீங்க. Tyre அமுங்கி, சூடாகி, வெடிக்கும்! || Bigger Patch, but it Overheats! || warn
 [Layers | tyre cut open showing rubber, steel and thread layers]
-Tyre-ஐ கேக் மாதிரி வெட்டி பார்க்கலாம். || Cut it like a Cake || big
+Tyre-ஐ கேக் மாதிரி வெட்டி பாக்கலாம். || Cut it like a Cake || big
 (gap)
 மேல் layer, tread. Road-ஐ பிடிக்கிற rubber. || Tread: Grips the Road || list:1
 (gap)
@@ -39,7 +39,7 @@ Carbon black! ஒரு வகை கரி தூள் கலக்குற�
 அழகுக்கு இல்ல. அது rubber-ஐ பல மடங்கு பலமாக்கும். வெயில்ல இருந்தும் காப்பாத்தும். || Stronger, and Sun Proof || tick
 100 years முன்னாடி tyres வெள்ளையா தான் இருந்துச்சு. சீக்கிரம் தேஞ்சு போயிடும்! || Early Tyres were White, and Wore Out Fast || compare
 [Grooves | tyre rolling through water, water shooting out]
-Tyre மேல இருக்கிற கோடுகள், grip-க்கா? || Are Grooves for Grip? || quiz:Not Exactly
+Tyre மேல இருக்குற கோடுகள், grip-க்கா? || Are Grooves for Grip? || quiz:Not Exactly
 (gap)
 காய்ஞ்ச road-ல, கோடு இல்லாத tyre தான் அதிக grip! அதனால தான் race car tyre வழவழப்பா இருக்கும். || Dry Road: Smooth Grips More! || big
 அப்போ கோடு எதுக்கு? மழைக்கு! || Grooves are for RAIN || big
@@ -86,7 +86,7 @@ Pressure குறைஞ்சா, mileage-ம் குறையும். க�
 50 kilometre speed-ல, காய்ஞ்ச road-ல brake போட்டா, சுமார் 14 metres-ல நிக்கும். || 50 km/h, Dry: about 14 m || calc:(50/3.6)**2/(2*0.7*9.81)=14.04
 ஈரமான road-ல, சுமார் 25 metres. கிட்டத்தட்ட double! || Wet: about 25 m || calc:(50/3.6)**2/(2*0.4*9.81)=24.6
 மணல் மேல இன்னும் மோசம். அதனால, மழையில வேகத்தை குறைங்க, இடைவெளியை கூட்டுங்க. || Rain: Slow Down, Keep Distance || warn
-இது வெறும் tyre கணக்கு. நீங்க பார்த்து, யோசிச்சு, brake அழுத்துறதுக்குள்ள இன்னும் 14 metres போயிடும்! || Plus 14 m While You React! || calc:50/3.6*1=13.9
+இது வெறும் tyre கணக்கு. நீங்க பாத்து, யோசிச்சு, brake அழுத்துறதுக்குள்ள இன்னும் 14 metres போயிடும்! || Plus 14 m While You React! || calc:50/3.6*1=13.9
 [Spare | puncture shop, strips and patch on a table]
 Puncture போடுறதுல 2 types. || 2 Kinds of Repair || big
 வெளிய இருந்து ஒரு strip குத்துறது. சீக்கிரம் முடியும், ஆனா தற்காலிகம். || Strip from Outside: Quick || compare
@@ -99,7 +99,7 @@ Bike tyre, பொதுவா 20,000 to 40,000 kilometres. ஓட்டுற �
 8 paise மிச்சம் பண்ண, உயிரை பணயம் வைக்க வேண்டாம். தேஞ்சா மாத்துங்க. || Don't Risk Life for 8 Paise a km || warn
 Car-ல, 10,000 kilometres-க்கு ஒரு முறை, முன் பின் tyre-ஐ மாத்தி போடுங்க. சமமா தேயும். || Cars: Rotate Every 10,000 km || tick
 [Wear | three tyre treads worn in different places]
-Tyre-ஐ பார்த்தே நோயை சொல்லலாம்! || Diagnose from the Wear || big
+Tyre-ஐ பாத்தே நோயை சொல்லலாம்! || Diagnose from the Wear || big
 (gap)
 நடுவுல மட்டும் தேஞ்சிருந்தா, காத்து அதிகம். || Worn in the Middle: Too Much Air || list:1
 (gap)
@@ -122,5 +122,5 @@ Number 5, திடீர் brake, திடீர் start வேண்டா�
 Summary. ஒரு உள்ளங்கை இடம் தான் உங்களை காப்பாத்துது. || One Palm Keeps You Safe || big
 கோடு மழைக்கு. கருப்பு பலத்துக்கு. 4 digits வயசுக்கு. || Grooves: Rain. Black: Strength. 4 Digits: Age || list
 இப்போவே கீழ போய், உங்க tyre-ஓட அந்த 4 digits-ஐ பாருங்க. Comment பண்ணுங்க! || Your 4 Digits? Comment! || big
-அடுத்த video-ல borewell. பூமிக்குள்ள 500 feet-ல இருக்கிற தண்ணி, மேல எப்படி வருது? || Next: The Borewell ||
+அடுத்த video-ல borewell. பூமிக்குள்ள 500 feet-ல இருக்குற தண்ணி, மேல எப்படி வருது? || Next: The Borewell ||
 Subscribe and Follow பண்ண மறக்காதீங்க. Thank you! || Subscribe & Follow || big

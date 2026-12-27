@@ -135,7 +135,7 @@ Bonus 2. ஒரு fund-ல 8% cash. மிச்சம் shares. Shares 5% plu
 (gap)
 Bonus 3. IDCW. 1,200 units. ஒரு unit-க்கு 1.50. கைக்கு எவ்வளவு? || 1,200 Units × ₹1.50 IDCW? || quiz:₹1,800
 (gap)
-1,800. 10,000-க்குள்ள இருக்கிறதால, TDS இல்ல. || ₹1,800, No TDS || calc:1200*1.5=1800
+1,800. 10,000-க்குள்ள இருக்குறதால, TDS இல்ல. || ₹1,800, No TDS || calc:1200*1.5=1800
 (gap)
 Bonus 4. Regular plan TER 1.7. Direct 0.9. 5 lakh-க்கு வருஷத்துக்கு difference? || TER 1.7% vs 0.9% on ₹5 Lakh? || quiz:₹4,000
 (gap)
@@ -149,7 +149,7 @@ Bonus 6. ஒரு fund-ல 3 crore units. NAV 20. புதுசா 40 crore �
 (gap)
 40 divided by 20, 2 crore புது units. 3 plus 2, 5 crore. NAV மாறாது! || 3 + 2 = 5 Crore, NAV Same || calc:3+40/20=5
 [Explain | teacher drawing a pot and plates]
-இதுல அதிகம் பேர் தடுமாறுறது, bonus 1. இன்னொரு முறை பார்க்கலாம். || Let's Look Again at Bonus 1 || big
+இதுல அதிகம் பேர் தடுமாறுறது, bonus 1. இன்னொரு முறை பாக்கலாம். || Let's Look Again at Bonus 1 || big
 உங்க கிட்ட 100 rupees. பாதி போச்சு. 50. || ₹100 − 50% = ₹50 || calc:100*0.5=50
 இப்போ 50% increase ஆச்சு. 75 தான்! || ₹50 + 50% = ₹75 || calc:50*1.5=75
 பழைய 100-க்கு வர, 100% increase ஆகணும். || To Reach ₹100: +100% || calc:50*2=100
@@ -163,7 +163,7 @@ Exam-ல calculation questions-ஐ எப்படி கையாளுறத�
 (gap)
 மூணாவது சுற்று. சந்தேகம் வந்ததை பாருங்க. காலியா எதையும் விடாதீங்க. || Round 3: Doubts. Leave Nothing Blank || list:3
 2 hours-ல இது எல்லாம் அழகா முடியும். || Fits Easily in 2 Hours || tick
-இன்னொண்ணு. பதில் கிடைச்சதும், options-ல அது இருக்கா-னு மட்டும் பார்க்காதீங்க. || Your Answer is in the Options? Still Check || warn
+இன்னொண்ணு. பதில் கிடைச்சதும், options-ல அது இருக்கா-னு மட்டும் பாக்காதீங்க. || Your Answer is in the Options? Still Check || warn
 நிறைய பேர் பண்ற தப்பான பதிலும் options-ல இருக்கும்! || The Common WRONG Answer is There Too! || warn
 உதாரணத்துக்கு, slab question-ல, மொத்தத்துக்கும் ஒரே rate போட்ட பதில் கண்டிப்பா இருக்கும். || E.g. the One Rate for All Answer || compare
 [Story sum | long paper with a family story and numbers]

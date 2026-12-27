@@ -33,7 +33,7 @@ Question 4. September half year முடிஞ்சது. SID எப்போ
 (gap)
 October 31. 1 month-க்குள்ள. || 31 October || tick
 (gap)
-Question 5. Fund house மேல இருக்கிற வழக்கு, அபராதம் எங்க பார்க்கலாம்? || Q5. Penalties and Cases: Where? || quiz:SAI
+Question 5. Fund house மேல இருக்குற வழக்கு, அபராதம் எங்க பாக்கலாம்? || Q5. Penalties and Cases: Where? || quiz:SAI
 (gap)
 SAI-ல. SID, KIM-லயும் penalty பத்தின குறிப்பு இருக்கும். ஆனா company விவரம்-னு கேட்டா SAI. || Company Details = SAI || tick
 Round 1 score எழுதுங்க. || Write Your Score || big
@@ -88,7 +88,7 @@ Question 13. Risk-o-meter-ல high-க்கு அடுத்த level? || Q13
 (gap)
 Very high. அது தான் கடைசி, 6th level. || Very High: Level 6 || tick
 (gap)
-Question 14. Risk-o-meter எவ்வளவு அடிக்கடி பார்க்கப்படும்? Daily, monthly, yearly. || Q14. Riskometer Reviewed? || quiz:Monthly
+Question 14. Risk-o-meter எவ்வளவு அடிக்கடி பாக்கப்படும்? Daily, monthly, yearly. || Q14. Riskometer Reviewed? || quiz:Monthly
 (gap)
 Monthly. || Every Month || tick
 (gap)
@@ -143,7 +143,7 @@ Fourth, KIM, SID பத்தி பேசவே இல்ல. || No Word About 
 இந்த thematic fund 40% decrease ஆனா? 6 lakh, 3 lakh 60 thousand ஆகும். கல்யாணம் காத்திருக்குமா? || 40% Fall: ₹6 Lakh → ₹3.6 Lakh || calc:6*0.60=3.6
 Exam-ல இப்படி case questions-ம் வரும். முதல்ல goal, நேரம், risk. அப்புறம் தான் fund. || Goal → Time → Risk → Fund || flow
 [Formula | blackboard with four short formulas]
-Unit 5-ஓட 4 formulas. ஒரே மூச்சுல பார்த்துடலாம். || 4 Formulas || big
+Unit 5-ஓட 4 formulas. ஒரே மூச்சுல பாத்துடலாம். || 4 Formulas || big
 (gap)
 Units. பணம் divided by NAV. || Units = Money ÷ NAV || list:1
 (gap)
@@ -164,7 +164,7 @@ First, return வாக்குறுதி. Second, risk line இல்ல. Th
 இதை SEBI SCORES-லயும், AMFI-லயும் report பண்ணலாம். || Report it to SEBI or AMFI || tick
 அப்போ திவ்யா என்ன பண்ணணும்? முதல்ல ஒரு சின்ன emergency பணம். அப்புறம் SID, KIM படிச்சு, தன் goal-க்கு ஏத்தது. || Emergency Money First, Then Read and Choose || flow
 மாசம் ஆயிரம்-ங்கிறது சின்ன தொகை இல்ல. 40 years-ல, 12%-னு கற்பனை பண்ணா, 1 crore-க்கு மேல! || ₹1,000 for 40 Years at 12% = Over ₹1 Crore! || calc:1000*((1.01)**480-1)/0.01/10000000=1.176
-அவங்க கிட்ட இருக்கிற பெரிய சொத்து பணம் இல்ல. நேரம்! || Her Biggest Asset is TIME! || big
+அவங்க கிட்ட இருக்குற பெரிய சொத்து பணம் இல்ல. நேரம்! || Her Biggest Asset is TIME! || big
 12%-ங்கிறது கணக்குக்காக மட்டும். Guarantee இல்ல. || 12% is Only an Example || warn
 [Doubts | three hands raised in a small class]
 நிறைய பேர் அனுப்புற 3 doubts. || 3 Common Doubts || big

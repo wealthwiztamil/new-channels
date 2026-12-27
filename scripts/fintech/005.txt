@@ -8,11 +8,11 @@
 அதுல ஒருத்தரால மட்டும், எதுவுமே பண்ண முடியல. யாருனு guess பண்ணுங்க. || Who is Stuck? || quiz:?
 Land வாங்கினவர்! 5 lakh சொத்து இருக்கு. ஆனா கையில 50,000 இல்ல. || Land: Rich on Paper, No Cash || big
 அப்போ land தப்பா? இல்ல. ஒவ்வொண்ணுக்கும் ஒரு வேலை இருக்கு. || Each One has a Job || 
-எதுக்கு எது-னு இன்னைக்கு தெளிவா பார்க்கலாம். || What is Right for What? || 
+எதுக்கு எது-னு இன்னைக்கு தெளிவா பாக்கலாம். || What is Right for What? || 
 This is Jeeva, welcome to Money Mastery Tamil! || Money Mastery Tamil || big
 இது ஒரு educational video மட்டும் தான். எதையும் வாங்க சொல்லியோ, விக்க சொல்லியோ recommend பண்ணல. || Educational Video Only || 
 NISM Series 5A, Unit 1, Chapter 2. Asset Classes. || Unit 1, Chapter 2: Asset Classes || big
-இன்னைக்கு நாம 4 things பார்க்கப் போறோம். || Today: 4 Things || big
+இன்னைக்கு நாம 4 things பாக்கப் போறோம். || Today: 4 Things || big
 (gap)
 Number 1, 5 asset classes. || 5 Asset Classes || list:1
 (gap)
@@ -46,7 +46,7 @@ Third, gold. நம்ம வீட்டு favourite. || Gold || list:3
 Gold உங்களுக்கு interest கொடுக்காது, dividend கொடுக்காது, வாடகை கொடுக்காது. || No Interest, No Dividend, No Rent || 
 விலை increase ஆனா மட்டும் தான் லாபம். || Gain only if the Price Rises || 
 அப்போ ஏன் வைக்கணும்? பல நேரங்கள்ல, share market விழும்போது gold தாங்கி நிக்கும். Cricket-ல night watchman மாதிரி. || Often Holds when Shares Fall || compare
-நகையா வாங்கினா, செய்கூலி, சேதாரம் தனி. Investment-ஆ பார்த்தா, அது முதல் நாளே minus. || Jewellery: Making Charges = Day 1 Loss || warn
+நகையா வாங்கினா, செய்கூலி, சேதாரம் தனி. Investment-ஆ பாத்தா, அது முதல் நாளே minus. || Jewellery: Making Charges = Day 1 Loss || warn
 Example. 1 lakh gold நகை. Making charge 12%. 1,00,000 into 12%, 12,000 rupees. || ₹1,00,000 × 12% = ₹12,000 || calc:100000*0.12=12000
 திரும்ப விக்கும்போது அந்த 12,000 பொதுவா கிடைக்காது. || That ₹12,000 Usually doesn't Come Back || 
 [Real estate | half built house and a plot with stones]
@@ -84,7 +84,7 @@ Absolute return. லாபம் 5 lakh divided by 5 lakh, 100%. || ₹5 Lakh ÷
 100 divided by 8, 12.5%-னு போடாதீங்க. அது தப்பு. Compounding-ஐ மறந்துட்டீங்க. || 100 ÷ 8 = 12.5%? Wrong! || warn
 Shortcut, Rule of 72. 8 years-ல double. 72 divided by 8, 9%. || 72 ÷ 8 = 9% a Year || calc:72/8=9
 Formula-ல போட்டா, 10 divided by 5, power 1 by 8, minus 1. 9.05%. || (10 ÷ 5)^(1/8) − 1 = 9.05% || calc:2**0.125=1.0905
-பார்த்தீங்களா, 100%-னு சொன்னது, உண்மையில 9%. || "100% Profit" = 9% a Year || big
+பாத்தீங்களா, 100%-னு சொன்னது, உண்மையில 9%. || "100% Profit" = 9% a Year || big
 இதுல registration செலவு, வருஷா வருஷம் tax, compound wall செலவு, எல்லாத்தையும் கழிக்கணும். || Minus Registration, Tax, Upkeep || warn
 வாங்கும்போது செலவு 50,000-னு வச்சுப்போம். அப்போ போட்ட பணம் 5.5 lakh. || Buying Cost ₹50,000 → ₹5.5 Lakh || calc:5+0.5=5.5
 10 divided by 5.5, power 1 by 8, minus 1. சுமார் 7.8%. || CAGR: about 7.8% || calc:(10/5.5)**0.125=1.0776
@@ -94,7 +94,7 @@ Formula-ல போட்டா, 10 divided by 5, power 1 by 8, minus 1. 9.05%. |
 வீட்டோட விலை 50 lakh. மாச வாடகை 12,500. || House ₹50 Lakh, Rent ₹12,500 || 
 12,500 into 12, 1,50,000 rupees. || 12,500 × 12 = ₹1,50,000 || calc:12500*12=150000
 1.5 lakh divided by 50 lakh, 3%. || ₹1.5 Lakh ÷ ₹50 Lakh = 3% || calc:150000/5000000=0.03
-FD-ஐ விட கம்மி. ஆனா வீட்டோட விலையும் ஏற வாய்ப்பு இருக்கு. ரெண்டையும் சேர்த்து தான் பார்க்கணும். || Rent + Price Rise = Full Picture || tick
+FD-ஐ விட கம்மி. ஆனா வீட்டோட விலையும் ஏற வாய்ப்பு இருக்கு. ரெண்டையும் சேர்த்து தான் பாக்கணும். || Rent + Price Rise = Full Picture || tick
 [Real or financial | gold bar on one side, phone screen on the other]
 Exam-ல இன்னொரு பிரிவு கேப்பாங்க. Physical asset, financial asset. || Physical vs Financial || big
 கையால தொட முடிஞ்சா, physical. Gold நகை, land. || Can Touch it = Physical || compare
@@ -119,9 +119,9 @@ Goalkeeper கிட்ட போய், ஏன் goal அடிக்கலன
 போன வருஷம் first வந்ததை இந்த வருஷம் வாங்குறது, நிறைய பேர் பண்ற mistake. || Buying Last Year's Winner = Mistake || warn
 மழை நின்னதுக்கு அப்புறம் குடை வாங்குற மாதிரி. || Buying an Umbrella after the Rain || compare
 அதனால தான், ஒண்ணை guess பண்றதை விட, எல்லாத்தையும் கொஞ்சம் கொஞ்சம் வச்சுக்கிறாங்க. இதுக்கு பேரு asset allocation. || Asset Allocation: a Bit of Each || tick
-அதை இந்த unit-ஓட கடைசி part-ல full calculation-ஓட பார்க்கலாம். || Full Lesson at the End of Unit 1 || 
+அதை இந்த unit-ஓட கடைசி part-ல full calculation-ஓட பாக்கலாம். || Full Lesson at the End of Unit 1 || 
 [Friends | the same four friends sitting at a tea shop]
-இப்போ முதல்ல பார்த்த 4 friends-க்கு திரும்பலாம். ஆளுக்கு 50,000 அவசரமா வேணும். || Back to the 4 Friends || big
+இப்போ முதல்ல பாத்த 4 friends-க்கு திரும்பலாம். ஆளுக்கு 50,000 அவசரமா வேணும். || Back to the 4 Friends || big
 (gap)
 FD friend. FD-ஐ உடைச்சார். கொஞ்சம் interest குறைஞ்சது. ஆனா அன்னைக்கே பணம் கிடைச்சது. || FD: Small Penalty, Money Same Day || list:1
 (gap)
@@ -140,7 +140,7 @@ Land friend. Buyer தேடணும், document check, registration. மா�
 (gap)
 7 years-க்கு மேல? Equity-க்கு இடம் கொடுக்கலாம், உங்க risk எடுக்கிற சக்தியை பொறுத்து. || Above 7 Years → Room for Equity || list:3
 இது ஒரு பொதுவான குறிப்பு. உங்க நிலைமைக்கு, registered adviser கிட்ட பேசுங்க. || General Guide. Ask a Registered Adviser || warn
-இப்போ ஒரு home work. உங்க வீட்டுல இருக்கிற சொத்து எல்லாத்தையும் இந்த 5 boxes-ல போட்டு பாருங்க. || Homework: Fill the 5 Boxes || big
+இப்போ ஒரு home work. உங்க வீட்டுல இருக்குற சொத்து எல்லாத்தையும் இந்த 5 boxes-ல போட்டு பாருங்க. || Homework: Fill the 5 Boxes || big
 நிறைய குடும்பத்துல 80% land-லயும் gold-லயும் இருக்கும். Cash பெட்டி காலியா இருக்கும். அது தான் ஆபத்து. || Cash Box Empty? That's the Danger || warn
 [Gold ways | gold coin, phone with a gold icon, and a certificate]
 Gold-ஐ வாங்க பல வழி இருக்கு. Exam-லயும் வரும். || Ways to Own Gold || big
@@ -150,7 +150,7 @@ First, நகை, coin. கையில இருக்கும். ஆனா m
 Second, Gold ETF. Share மாதிரி demat account-ல வாங்கலாம். || Gold ETF: in a Demat Account || list:2
 (gap)
 Third, gold mutual fund. Demat account இல்லாமலும் SIP போடலாம். || Gold Fund: SIP, No Demat || list:3
-Example, 10,000 rupees-க்கு 12% making charge-ஓட நகை வாங்கினா, உள்ள இருக்கிற gold எவ்வளவு? || ₹10,000 Jewellery at 12% Charge || 
+Example, 10,000 rupees-க்கு 12% making charge-ஓட நகை வாங்கினா, உள்ள இருக்குற gold எவ்வளவு? || ₹10,000 Jewellery at 12% Charge || 
 10,000 divided by 1.12, 8,929 rupees. GST-ஐ இன்னும் சேர்க்கல. || 10,000 ÷ 1.12 = ₹8,929 || calc:10000/1.12=8929
 அணியுறதுக்கு வாங்கினா சந்தோஷம். Investment-னு சொல்லி நகை வாங்கும்போது மட்டும், இந்த கணக்கை பாருங்க. || To Wear: Fine. To Invest: Do the Maths || tick
 [Mix maths | three jars being poured into one]

@@ -1,7 +1,7 @@
 # title: Insurance Part 1: Term vs money back
 # note: education only; figures are examples
 [Scene | insurance paper, umbrella and calculator on a wooden desk]
-மாசம் 5,000 rupees insurance கட்டுறீங்களா? குடும்பத்துக்கு எவ்வளவு கிடைக்கும்னு பார்த்தீங்களா? || ₹5,000 a Month. How Much Cover? || big
+மாசம் 5,000 rupees insurance கட்டுறீங்களா? குடும்பத்துக்கு எவ்வளவு கிடைக்கும்னு பாத்தீங்களா? || ₹5,000 a Month. How Much Cover? || big
 ஒருத்தர் savings insurance எடுத்தார். Cover 10 lakh தான். || Savings Policy: ₹10 Lakh Cover || compare
 இன்னொருத்தர் term insurance. Example-க்கு, மாசம் 1,000 rupees. Cover 1 crore! || Term: ₹1,000 a Month, ₹1 Crore Cover || compare
 Difference என்ன? Term-ல, நீங்க நல்லா இருந்தா பணம் திரும்ப வராது. || Term: No Money Back || warn

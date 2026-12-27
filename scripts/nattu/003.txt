@@ -5,7 +5,7 @@
 மேடு ஏறும்போது top gear-ல போட்டா, bike திணறும். First gear போட்டா, மெதுவா ஆனா ஜம்முனு ஏறும். || Hill: Top Gear Struggles, First Gear Climbs || big
 Engine அதே தான். Petrol அதே தான். அப்போ first gear-ல மட்டும் எங்க இருந்து இந்த பலம்? || Same Engine. Where's the Extra Force From? || big
 அதோட ரகசியம், 2 பல் சக்கரத்துல இருக்கு. || The Secret: Two Toothed Wheels || 
-இன்னைக்கு gearbox-ஐ திறந்து, clutch பிடிக்கும்போது என்ன பிரியுதுனு பார்க்கலாம். || Let's Open the Gearbox || 
+இன்னைக்கு gearbox-ஐ திறந்து, clutch பிடிக்கும்போது என்ன பிரியுதுனு பாக்கலாம். || Let's Open the Gearbox || 
 Welcome to Nattu Boltu! || Nattu Boltu || big
 [Why clutch | two spinning plates facing each other]
 முதல்ல ஒரு problem. Engine start ஆனதும் சுத்திட்டே இருக்கும். நிக்காது. || Engine Never Stops Spinning || big
@@ -17,7 +17,7 @@ Clutch உள்ள என்ன இருக்கு? வட்டமான �
 இப்போ கையை லேசா விலக்குங்க. ஒண்ணு சுத்தினாலும் இன்னொண்ணு நிக்கும். அவ்வளவு தான் clutch! || Loosen: One Turns, One Stops || big
 Spring எப்பவும் தட்டுகளை அழுத்தி வச்சிருக்கும். அப்போ engine சக்தி சக்கரத்துக்கு போகும். || Springs Press → Power Flows || flow
 நீங்க lever பிடிச்சா, அந்த அழுத்தம் போயிடும். தட்டுகள் பிரியும். சக்தி cut. || Lever Pulled → Plates Part → Power Cut || flow
-அதனால, clutch பிடிக்கிறதுனா சேர்க்கிறது இல்ல. பிரிக்கிறது! || Pulling the Clutch = Separating || tick
+அதனால, clutch பிடிக்கிறதுனா சேக்குறது இல்ல. பிரிக்கிறது! || Pulling the Clutch = Separating || tick
 [Half clutch | hand holding a lever half way, faint smoke]
 மெதுவா விடும்போது, தட்டுகள் கொஞ்சம் வழுக்கி, மெல்ல ஒட்டும். அதனால தான் bike குலுங்காம கிளம்புது. || Release Slowly: Smooth Start || tick
 ஆனா half clutch-லயே ரொம்ப நேரம் வச்சா? தட்டுகள் உரசிட்டே இருக்கும். சூடு. தேய்மானம். || Half Clutch Too Long = Heat and Wear || warn
@@ -38,7 +38,7 @@ First gear. பலம் அதிகம், speed கம்மி. கிளம
 (gap)
 Top gear. Speed அதிகம், பலம் கம்மி. நேரான காலி road-க்கு. || Top Gear: Most Speed, Least Force || list:3
 Gear மாத்தும்போது சக்கரங்கள் இடம் மாறுதுனு நினைப்போம். பல bikes-ல எல்லா ஜோடியும் எப்பவும் ஒட்டிட்டே தான் சுத்தும். || All Pairs are Always Touching || big
-நீங்க காலால அழுத்தும்போது, ஒரு கை மாதிரி இருக்கிற fork, எந்த ஜோடி shaft-ஓட பூட்டணும்னு முடிவு பண்ணும். || Shift Fork Locks One Pair || flow
+நீங்க காலால அழுத்தும்போது, ஒரு கை மாதிரி இருக்குற fork, எந்த ஜோடி shaft-ஓட பூட்டணும்னு முடிவு பண்ணும். || Shift Fork Locks One Pair || flow
 மத்த ஜோடிகள் சும்மா சுத்திட்டு இருக்கும். Neutral-ல எந்த ஜோடியும் பூட்டி இருக்காது. || Neutral: No Pair Locked || tick
 [Maths | speedometer, calculator, notebook]
 இப்போ ஒரு calculation. Engine 5,000 RPM. First gear-ல engine-க்கும் சக்கரத்துக்கும் மொத்த ratio 30. || Example: 5,000 RPM, Ratio 30 || 
@@ -83,7 +83,7 @@ Number 5, engine oil. பல bikes-ல gearbox-க்கும் clutch-க்�
 Car oil போட்டா clutch வழுக்க வாய்ப்பு இருக்கு. || Car Oil can Make the Clutch Slip || warn
 [Synchro | fork sliding a toothed ring, close cutaway]
 Gear மாத்தும்போது டக்னு ஒரு சத்தம் வருமே, அது என்ன? || What's that "Tak" Sound? || big
-Fork ஒரு வளையத்தை நகர்த்தும். அந்த வளையத்துல இருக்கிற பற்கள், பக்கத்து gear-ஓட குழியில விழும். || Ring Slides → Teeth Drop into Slots || flow
+Fork ஒரு வளையத்தை நகர்த்தும். அந்த வளையத்துல இருக்குற பற்கள், பக்கத்து gear-ஓட குழியில விழும். || Ring Slides → Teeth Drop into Slots || flow
 அந்த பூட்டு விழுற சத்தம் தான் அது. லேசா வந்தா normal. || Light Sound = Normal || tick
 கரகரனு வந்தா, clutch முழுசா பிரியலனு அர்த்தமா இருக்கலாம். Cable-ஐ adjust பண்ண சொல்லுங்க. || Grinding Sound? Check the Cable || warn
 அதனால தான், bike நிக்கும்போது சில நேரம் gear விழாது. பற்களும் குழியும் நேரா இல்ல. || Gear won't Go In when Stopped? || big

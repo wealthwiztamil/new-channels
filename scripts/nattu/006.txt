@@ -5,15 +5,15 @@
 Bike-ம் நீங்களும் சேர்த்து 200 kilos. 60 kilometre speed. || 200 kg at 60 km/h || big
 அதை நிறுத்துறது உங்க 2 விரல்! || Stopped by 2 Fingers! || big
 அந்த 2 விரலுக்கு, இவ்வளவு பலம் எங்க இருந்து வந்துச்சு? || Where does the Force Come From? || big
-பதில், ஒரு சின்ன குழாய்க்குள்ள இருக்கிற சில துளி எண்ணெய். || A Little Oil in a Thin Pipe || 
-இன்னைக்கு brake-ஐ வெட்டி, உள்ள போய் பார்க்கலாம். || Let's Look Inside || 
+பதில், ஒரு சின்ன குழாய்க்குள்ள இருக்குற சில துளி எண்ணெய். || A Little Oil in a Thin Pipe || 
+இன்னைக்கு brake-ஐ வெட்டி, உள்ள போய் பாக்கலாம். || Let's Look Inside || 
 Welcome to Nattu Boltu! || Nattu Boltu || big
 [Parts | cutaway of master cylinder, hose, caliper, pads and disc]
 முதல்ல parts. மொத்தம் 5. || 5 Parts || big
 (gap)
 Number 1, lever. நீங்க அழுத்துற இடம். || Lever || list:1
 (gap)
-Number 2, master cylinder. Handle பக்கத்துல இருக்கிற சின்ன எண்ணெய் டப்பா. || Master Cylinder || list:2
+Number 2, master cylinder. Handle பக்கத்துல இருக்குற சின்ன எண்ணெய் டப்பா. || Master Cylinder || list:2
 (gap)
 Number 3, brake hose. எண்ணெய் போற குழாய். || Brake Hose || list:3
 (gap)
@@ -23,7 +23,7 @@ Number 5, disc. சக்கரத்தோட சேர்ந்து சு�
 [Pascal | two syringes joined with a tube, one thin one fat]
 இப்போ magic. ஒரு மெல்லிய injection, ஒரு பெரிய injection. நடுவுல ஒரு குழாய். உள்ள தண்ணி. || Thin and Fat Syringe, Joined || big
 மெல்லியதை அழுத்தினா, பெரியது மேல வரும். ஆனா பல times பலத்தோட! || Push the Thin One: Big Force Out || flow
-ஏன்னா, மூடின இடத்துல இருக்கிற தண்ணியை அழுத்தினா, அந்த அழுத்தம் எல்லா பக்கமும் ஒரே அளவுல போகும். || Pressure is Equal Everywhere || big
+ஏன்னா, மூடின இடத்துல இருக்குற தண்ணியை அழுத்தினா, அந்த அழுத்தம் எல்லா பக்கமும் ஒரே அளவுல போகும். || Pressure is Equal Everywhere || big
 இதை கண்டுபிடிச்சவர் பேரு Pascal. || Pascal's Law || 
 [Maths | calculator beside a brake lever]
 Calculator எடுங்க. விரலால lever மேல 5 kilos பலம். || Finger: 5 kg || 
@@ -33,7 +33,7 @@ Master cylinder-ஓட piston, 1 square centimetre. Caliper piston, 8 square cen
 5 kilos அழுத்தினீங்க. Disc-ஐ 200 kilos பலத்தோட கவ்வுது! || 5 kg In, 200 kg Out! || big
 இந்த numbers ஒரு example. ஆனா idea இது தான். || Example Numbers || 
 இலவசமா கிடைச்சதா? இல்ல. Lever நிறைய நகரும், pad கொஞ்சம் தான் நகரும். || Lever Moves a Lot, Pad Moves a Little || compare
-Gearbox-ல பார்த்த அதே rule. ஒண்ணை கொடுத்து ஒண்ணை வாங்குறோம். || Give Distance, Get Force || flow
+Gearbox-ல பாத்த அதே rule. ஒண்ணை கொடுத்து ஒண்ணை வாங்குறோம். || Give Distance, Get Force || flow
 [Heat | disc glowing orange, holes visible]
 இப்போ ஒரு கேள்வி. ஓடுற வண்டியோட சக்தி எங்க போச்சு? மாயமா மறைஞ்சுடுச்சா? || Where did the Speed Go? || big
 இல்ல. சூடா மாறிடுச்சு! 2 கையையும் வேகமா உரசுங்க. அதே தான். || Speed → Heat. Rub Your Hands || flow
@@ -42,7 +42,7 @@ Gearbox-ல பார்த்த அதே rule. ஒண்ணை கொடு�
 [Drum | opened drum brake with curved shoes]
 பழைய bikes-ல drum brake. அது எப்படி? || Drum Brake || big
 ஒரு மூடின டப்பாக்குள்ள, 2 வளைஞ்ச கட்டைகள் வெளிய விரிஞ்சு, உள் சுவத்தை அழுத்தும். || Shoes Push Outward Inside a Drum || flow
-மூடி இருக்கிறதால சூடு வெளிய போகாது. தொடர்ந்து பிடிச்சா, பிடி குறையும். || Closed: Heat Stays, Grip Drops || warn
+மூடி இருக்குறதால சூடு வெளிய போகாது. தொடர்ந்து பிடிச்சா, பிடி குறையும். || Closed: Heat Stays, Grip Drops || warn
 Disc வெளிய காத்துல சுத்துது. சீக்கிரம் ஆறிடும். || Disc: Cools Fast || tick
 அப்போ drum தப்பா? இல்ல. விலை கம்மி, தூசி உள்ள போகாது, பின் சக்கரத்துக்கு போதும். || Drum: Cheap, Simple, Fine at the Back || compare
 [Front | bike leaning forward while braking]
@@ -59,7 +59,7 @@ Speed double ஆனா, நிக்கிற தூரம் double ஆகு�
 இல்ல! 4 times ஆகும்! || No! 4 Times! || big
 30 kilometre speed-ல, brake பிடிச்சதுக்கு அப்புறம் சுமார் 5 metres. || 30 km/h: about 5 m || compare
 60-ல? 5 into 4, 20 metres. || 60 km/h: 5 × 4 = 20 m || calc:5*4=20
-இதோட, நீங்க பார்த்து, brake பிடிக்க 1 second ஆகும். 60-ல, 1 second-ல 17 metres போயிடும். || 1 Second at 60 = 17 m || calc:60/3.6=16.7
+இதோட, நீங்க பாத்து, brake பிடிக்க 1 second ஆகும். 60-ல, 1 second-ல 17 metres போயிடும். || 1 Second at 60 = 17 m || calc:60/3.6=16.7
 17 plus 20, 37 metres. 3 bus நீளத்துக்கும் மேல! || 17 + 20 = 37 m || calc:17+20=37
 அதனால முன்னாடி வண்டியில இருந்து, குறைஞ்சது 2 seconds தூரம் விடுங்க. மழையில 4 seconds. || Gap: 2 Seconds, Rain 4 || big
 எப்படி அளக்கிறது? முன்னாடி வண்டி ஒரு post-ஐ தாண்டும்போது எண்ண ஆரம்பிங்க. || Count from a Lamp Post || tick
@@ -102,13 +102,13 @@ Brake care. 4 things. || Brake Care: 4 Things || big
 Number 1, brake pad. கீச்சுனு சத்தம் வந்தா, இல்ல ரொம்ப மெல்லிசா ஆகிடுச்சுனா, உடனே மாத்துங்க. || Worn Pads: Change Now || list:1
 Example, pad 400 rupees. விட்டுட்டா disc-ஏ தேஞ்சு, 2,500 rupees. || Pad ₹400 or Disc ₹2,500 || compare
 (gap)
-Number 2, brake oil. Manual-ல சொன்ன காலத்துல மாத்துங்க. பல bikes-ல 2 years. அது காத்துல இருக்கிற ஈரத்தை குடிக்கும். || Brake Oil: See the Manual || list:2
+Number 2, brake oil. Manual-ல சொன்ன காலத்துல மாத்துங்க. பல bikes-ல 2 years. அது காத்துல இருக்குற ஈரத்தை குடிக்கும். || Brake Oil: See the Manual || list:2
 (gap)
 Number 3, disc மேல எண்ணெய் படவே கூடாது. Chain-க்கு oil போடும்போது கவனம். || No Oil on the Disc! || warn
 (gap)
 Number 4, lever spongy-ஆ, பஞ்சு மாதிரி உள்ள போனா, குழாய்ல காத்து புகுந்திருக்கலாம். ஓட்டாதீங்க. Mechanic கிட்ட போங்க. || Spongy Lever? Don't Ride || warn
 ஏன்னா காத்தை நசுக்க முடியும். எண்ணெயை நசுக்க முடியாது. உங்க பலம் காத்துலயே வீணாகிடும். || Air Squeezes, Oil doesn't || compare
-Brake வேலையை YouTube பார்த்து நீங்களே பண்ணாதீங்க. இது உயிர் விஷயம். || Leave Brake Work to a Mechanic || warn
+Brake வேலையை YouTube பாத்து நீங்களே பண்ணாதீங்க. இது உயிர் விஷயம். || Leave Brake Work to a Mechanic || warn
 [Summary | bike stopped safely at a zebra crossing]
 Summary. விரல், lever, எண்ணெய், pad, disc. || Finger → Lever → Oil → Pad → Disc || flow
 5 kilos உள்ள, 200 kilos வெளிய. || 5 kg In, 200 kg Out || big

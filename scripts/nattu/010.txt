@@ -6,7 +6,7 @@
 அடுத்து என்ன ஆகும்? Lift கீழ விழுமா? || Will it Fall? || quiz:?
 படத்துல காட்டுறது மாதிரி நடக்கவே நடக்காது. || Not like the Movies || big
 காரணம், 1853-ல ஒருத்தர் தன் உயிரை வச்சு பண்ண ஒரு demo. || One Man's Demo in 1853 || 
-அது என்னனு பார்த்துட்டு, lift-ஐ வெட்டி உள்ள போகலாம். || Let's Cut the Lift Open || 
+அது என்னனு பாத்துட்டு, lift-ஐ வெட்டி உள்ள போகலாம். || Let's Cut the Lift Open || 
 கடைசியில, நடுவுல மாட்டிக்கிட்டா என்ன பண்ணணும்னும் சொல்றேன். || Stuck Inside? I'll Tell You What to Do || 
 Welcome to Nattu Boltu! || Nattu Boltu || big
 [Parts | tall shaft cutaway, cabin, pulley, ropes, counterweight]
@@ -46,9 +46,9 @@ All safe, gentlemen-னு சொன்னாராம். || Safe! ||
 அந்த நாள்ல இருந்து தான், உயரமான கட்டடங்கள் கட்ட மக்களுக்கு தைரியம் வந்துச்சு. || Tall Buildings Became Possible || tick
 [Safety | cutaway of wedge jaws gripping a rail]
 அந்த ரகசியம் என்ன? Safety brake. || The Secret: Safety Brake || big
-மேல ஒரு சின்ன சக்கரம் இருக்கும். பேரு governor. Lift எவ்வளவு வேகமா போகுதுனு பார்த்துட்டே இருக்கும். || Governor: Watches the Speed || list:1
+மேல ஒரு சின்ன சக்கரம் இருக்கும். பேரு governor. Lift எவ்வளவு வேகமா போகுதுனு பாத்துட்டே இருக்கும். || Governor: Watches the Speed || list:1
 வேகம் limit-ஐ தாண்டினா, உடனே அது பூட்டிக்கும். || Too Fast → it Locks || flow
-Cabin-க்கு அடியில இருக்கிற 2 இரும்பு கைகள், rail-ஐ கவ்வி பிடிச்சுக்கும். || Iron Jaws Grip the Rails || flow
+Cabin-க்கு அடியில இருக்குற 2 இரும்பு கைகள், rail-ஐ கவ்வி பிடிச்சுக்கும். || Iron Jaws Grip the Rails || flow
 Car seat belt-ஐ மெதுவா இழுத்தா வரும், டக்னு இழுத்தா பூட்டிக்குமே. அதே idea! || Like a Seat Belt Locking || compare
 இதுக்கு current வேண்டாம். Computer வேண்டாம். Power cut-லயும் வேலை செய்யும்! || Needs No Power! || big
 கடைசி பாதுகாப்பு, குழியோட அடியில buffer. பெரிய spring, இல்ல எண்ணெய் தலையணை. || Last Line: Buffer at the Bottom || list:3
@@ -59,13 +59,13 @@ Car seat belt-ஐ மெதுவா இழுத்தா வரும், ட�
 உலகத்தோட வேகமான lifts, ஒரு second-ல 20 metres போகும். அது மணிக்கு 72 kilometre speed! || Fastest: 20 m/s = 72 km/h! || calc:20*3.6=72
 காது அடைக்கும். Flight மாதிரி, அழுத்தம் மாறுறதால. || Ears Pop, like in a Flight || 
 [Weight feel | person on a weighing scale inside a lift]
-Lift கிளம்பும்போது கனமா இருக்கிற மாதிரியும், நிக்கும்போது லேசா இருக்கிற மாதிரியும் தோணுமே. உண்மையா? || Feel Heavy, then Light? || big
+Lift கிளம்பும்போது கனமா இருக்குற மாதிரியும், நிக்கும்போது லேசா இருக்குற மாதிரியும் தோணுமே. உண்மையா? || Feel Heavy, then Light? || big
 ஒரு weighing machine மேல நின்னு பாருங்க. மேல கிளம்பும்போது, 60 kilo, 66-னு காட்டும்! || 60 kg Shows 66! || calc:60*1.1=66
 உங்க எடை மாறல. தரை உங்களை மேல தள்ளுது. அதனால machine அதிகமா காட்டுது. || Your Weight is Same. The Floor Pushes More || flow
 நிக்கப் போகும்போது குறைவா காட்டும். வயித்துல ஒரு மாதிரி இருக்குமே, அது அந்த நொடி தான்! || Slowing Down: Shows Less || compare
 [Types | glass capsule, hospital lift, goods lift]
 Lift-ல வேற வகைகளும் இருக்கு. || Other Types || big
-Hydraulic lift. கயிறே இல்ல. Disc brake-ல பார்த்த அதே எண்ணெய் அழுத்தம், அடியில இருந்து தள்ளும். || Hydraulic: Oil Pushes from Below || list:1
+Hydraulic lift. கயிறே இல்ல. Disc brake-ல பாத்த அதே எண்ணெய் அழுத்தம், அடியில இருந்து தள்ளும். || Hydraulic: Oil Pushes from Below || list:1
 கம்மி மாடிகளுக்கு, கனமான பொருளுக்கு நல்லது. || For Few Floors, Heavy Loads || 
 Escalator? அது முடிவே இல்லாத ஒரு படி மாலை. மேல போன படி, உள்ள வழியா கீழ வந்து, மறுபடியும் மேல! || Escalator: an Endless Necklace of Steps || list:2
 Escalator-ல புடவை, shoe lace கவனம். ஓரத்துல படாம நில்லுங்க. || Mind Loose Clothes and Laces || warn
@@ -73,15 +73,15 @@ Escalator-ல புடவை, shoe lace கவனம். ஓரத்துல 
 ஒரு பழைய myth. Lift விழும்போது, கடைசி நொடியில குதிச்சா தப்பிக்கலாமா? || Jump at the Last Second? || quiz:No
 (gap)
 முடியாது. நீங்களும் அதே வேகத்துல தான் விழுந்துட்டு இருக்கீங்க. ஒரு குதி அதை நிறுத்தாது. || You're Falling at the Same Speed || warn
-நல்ல செய்தி, மேல சொன்ன பாதுகாப்பு எல்லாம் இருக்கிறதால, இந்த நிலைமை வர்றதே ரொம்ப அரிது. || It's Extremely Rare || tick
+நல்ல செய்தி, மேல சொன்ன பாதுகாப்பு எல்லாம் இருக்குறதால, இந்த நிலைமை வர்றதே ரொம்ப அரிது. || It's Extremely Rare || tick
 உண்மையான ஆபத்து எங்க தெரியுமா? கதவுல! மூடுற கதவுக்கு நடுவுல கை, கால் விடாதீங்க. || The Real Danger: the Doors || warn
-கதவு திறந்ததும், உள்ள cabin இருக்கானு பார்த்துட்டு தான் கால் வைக்கணும். || Look: Is the Cabin There? || warn
+கதவு திறந்ததும், உள்ள cabin இருக்கானு பாத்துட்டு தான் கால் வைக்கணும். || Look: Is the Cabin There? || warn
 [Door | two door layers with a small hook lock]
 கதவுக்குள்ள ஒரு பாதுகாப்பு இருக்கு. நிறைய பேருக்கு தெரியாது. || A Hidden Door Safety || big
-மாடியில இருக்கிற கதவு, cabin அங்க வந்தா தான் திறக்கும். ஒரு சின்ன கொக்கி பூட்டி வச்சிருக்கும். || Floor Door Opens only When the Cabin is There || flow
+மாடியில இருக்குற கதவு, cabin அங்க வந்தா தான் திறக்கும். ஒரு சின்ன கொக்கி பூட்டி வச்சிருக்கும். || Floor Door Opens only When the Cabin is There || flow
 அதே மாதிரி, கதவு முழுசா மூடலனா, lift நகரவே நகராது. || Door Not Shut = Lift won't Move || tick
 கதவு மூடாம lift நகர்ந்தா? அது பெரிய கோளாறு. உடனே எல்லாரையும் எச்சரிக்கை பண்ணி, use பண்றதை நிறுத்துங்க. || Moves with an Open Door? Stop Using it! || warn
-பழைய grill கதவு lift-ல, குழந்தைகளோட கை வெளிய போகாம பார்த்துக்கோங்க. || Old Grill Doors: Mind Children's Hands || warn
+பழைய grill கதவு lift-ல, குழந்தைகளோட கை வெளிய போகாம பாத்துக்கோங்க. || Old Grill Doors: Mind Children's Hands || warn
 [Stuck | person inside a stopped lift pressing the alarm]
 இப்போ முக்கியமான பகுதி. Lift நடுவுல நின்னா என்ன பண்ணணும்? || Lift Stopped Midway? || big
 (gap)
@@ -96,7 +96,7 @@ Step 4. காத்திருங்க. கதவை பலமா திற�
 தீ பிடிச்சா, நிலநடுக்கம் வந்தா? Lift வேண்டவே வேண்டாம். படி தான். || Fire or Earthquake: Use the Stairs || warn
 [Mirror | mirror inside a lift cabin]
 ஒரு fun fact. Lift உள்ள ஏன் கண்ணாடி இருக்கு? || Why is There a Mirror? || big
-அழகு பார்க்க மட்டும் இல்ல. Wheelchair-ல வர்றவங்க, பின்னாடி பார்த்து வெளிய வர உதவும். || Helps Wheelchair Users Back Out || tick
+அழகு பாக்க மட்டும் இல்ல. Wheelchair-ல வர்றவங்க, பின்னாடி பாத்து வெளிய வர உதவும். || Helps Wheelchair Users Back Out || tick
 [Daily | crowded lift with a max weight sign]
 தினமும் ஞாபகம் வச்சுக்க 3 things. || Every Day: 3 Things || big
 (gap)
@@ -106,7 +106,7 @@ Second, குழந்தைகள் தனியா போக வேண்ட
 (gap)
 Third, service date. Lift உள்ள, கடைசியா எப்போ service பண்ணாங்கனு கேளுங்க. உங்க உரிமை அது. || Ask About the Last Service || list:3
 [Summary | lift doors opening to a bright floor]
-Summary. மறுபக்கம் எடை இருக்கிறதால, motor-க்கு வேலை கம்மி. || Counterweight = Less Work || 
+Summary. மறுபக்கம் எடை இருக்குறதால, motor-க்கு வேலை கம்மி. || Counterweight = Less Work || 
 வேகம் அதிகமானா, இரும்பு கை பிடிச்சுக்கும். || Too Fast = Jaws Grip || flow
 நின்னுடுச்சுனா, அமைதி, alarm, காத்திரு. || Calm, Alarm, Wait || flow
 உங்க வீட்டுல lift இருக்கா, படியா? Comment பண்ணுங்க. || Lift or Stairs? || big

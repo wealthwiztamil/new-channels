@@ -2,7 +2,7 @@
 # desc: Pressure cooker எப்படி சீக்கிரம் சமைக்குது, 120 degree ரகசியம், whistle உண்மையில என்ன, மூடி மேல எவ்வளவு எடை calculation, வெடிக்காம இருக்க rules, gas மிச்சம், care. Nattu Boltu.
 # short: 1-6,8-24
 [Hook | pressure cooker on a stove, lid glowing with force arrows]
-உங்க அடுப்புல இருக்கிற cooker மூடி மேல, உள்ள இருந்து எவ்வளவு எடை அழுத்துது தெரியுமா? || How Much Force Pushes the Lid? || quiz:?
+உங்க அடுப்புல இருக்குற cooker மூடி மேல, உள்ள இருந்து எவ்வளவு எடை அழுத்துது தெரியுமா? || How Much Force Pushes the Lid? || quiz:?
 (gap)
 சுமார் 300 kilos! 4 persons அந்த மூடி மேல நிக்கிற மாதிரி! || about 300 kg! Like 4 People! || big
 அப்படி இருந்தும் அது பறக்காம எப்படி இருக்கு? || Why doesn't it Fly Off? || big
@@ -76,14 +76,14 @@ Number 4, ஆவி முழுசா போற வரைக்கும் த
 Number 5, original safety valve, gasket மட்டும் போடுங்க. 10 rupees மிச்சம் பண்ண உயிரை பணயம் வைக்காதீங்க. || Original Parts Only || warn
 [Foam | dal foam rising to the valve]
 பருப்பு வைக்கும்போது ஏன் மஞ்சள் தண்ணி பொங்கி வெளிய வருது? || Why does Dal Water Spray Out? || big
-பருப்புல இருக்கிற புரதம் நுரை ஆகும். அது மேல ஏறி, ஓட்டை வழியா வரும். || Protein Makes Foam || flow
+பருப்புல இருக்குற புரதம் நுரை ஆகும். அது மேல ஏறி, ஓட்டை வழியா வரும். || Protein Makes Foam || flow
 அந்த நுரை தான் ஓட்டையை அடைக்கிற முதல் எதிரி! || Foam can Block the Vent! || warn
 ஒரு ஸ்பூன் எண்ணெய் விடுங்க. நுரை குறையும். || A Spoon of Oil Cuts the Foam || tick
 [Mountain | cooker on a snowy hill camp]
 மலை மேல சமைக்க cooker இல்லாம முடியாது! ஏன்? || On a Mountain, You Need a Cooker. Why? || big
 மேல போக போக, காத்து அழுத்தம் குறையும். தண்ணி 100-ல இல்ல, 90 degree-லயே கொதிச்சிடும். || Less Air Pressure: Boils at 90°C || flow
 அந்த சூட்டுல அரிசி வேகவே வேகாது. அரை வேக்காடு தான்! || Rice Stays Half Cooked! || warn
-அதனால மலையில இருக்கிற ராணுவ வீரர்களுக்கு, cooker ஒரு உயிர் நண்பன். || A Soldier's Best Friend || compare
+அதனால மலையில இருக்குற ராணுவ வீரர்களுக்கு, cooker ஒரு உயிர் நண்பன். || A Soldier's Best Friend || compare
 [History | old iron digester with a lever, 1679]
 இதை கண்டுபிடிச்சது எப்போ? 1679! || Invented in 1679! || big
 Denis Papin-ங்கிறவர். எலும்பையே மென்மையாக்கி காட்டினார். || Denis Papin Softened BONES in it || big
@@ -97,12 +97,12 @@ Cooker-ல சமைச்சா சத்து போயிடுமா? || Do
 காய்கறியை கடைசியா, குறைஞ்ச நேரம் மட்டும் வைங்க. குழைய விடாதீங்க. || Vegetables: Short Time Only || tick
 [Electric | electric pressure cooker with buttons, cutaway of a sensor]
 இப்போ electric pressure cooker வந்திருக்கு. அது எப்படி? || Electric Pressure Cooker || big
-அதுல whistle இல்ல. உள்ள ஒரு sensor, அழுத்தத்தையும், சூட்டையும் பார்த்துட்டே இருக்கும். || No Whistle: Sensors Watch Inside || flow
+அதுல whistle இல்ல. உள்ள ஒரு sensor, அழுத்தத்தையும், சூட்டையும் பாத்துட்டே இருக்கும். || No Whistle: Sensors Watch Inside || flow
 போதும்-னா, தானா heater-ஐ நிறுத்தும். ஆறினா, மறுபடியும் போடும். || Turns the Heater Off and On by Itself || flow
 அதனால ஆவி வெளிய போகாது. சத்தமும் இல்ல, gas-ம் வீணாகாது. || No Steam Lost, No Noise || tick
 ஆனா current இல்லனா வேலை செய்யாது. சாதாரண cooker தான் எப்பவும் நம்பிக்கையான நண்பன்! || Power Cut? The Old Cooker Wins! || compare
 [Doubt | three common questions on cards]
-நிறைய பேர் கேட்கிற 3 doubts பார்க்கலாம். || 3 Common Doubts || big
+நிறைய பேர் கேக்குற 3 doubts பாக்கலாம். || 3 Common Doubts || big
 (gap)
 First, whistle வராம, பக்கவாட்டுல ஆவி வருது. ஏன்? || Steam from the Side: Why? || list:1
 Gasket சரியா உட்காரல, இல்ல தேஞ்சிருக்கு. Off பண்ணி, ஆறின பிறகு சரி பண்ணுங்க. || Gasket Loose or Worn || tick

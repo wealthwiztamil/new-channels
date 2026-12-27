@@ -7,7 +7,7 @@
 இந்த மணல்ல இருந்து தான், உங்க fan, light, TV ஓடுற current வருது! || This can Run Your Fan and TV! || big
 Solar panel-ல எதுவும் சுத்தாது. சத்தம் இல்ல. புகை இல்ல. || Nothing Moves. No Noise. No Smoke || big
 அப்போ உள்ள என்ன தான் நடக்குது? || So What Happens Inside? || big
-உங்க வீட்டுக்கு வச்சா, எத்தனை years-ல போட்ட பணம் திரும்ப வரும்? Calculation-ஓட பார்க்கலாம். || When does it Pay Back? || big
+உங்க வீட்டுக்கு வச்சா, எத்தனை years-ல போட்ட பணம் திரும்ப வரும்? Calculation-ஓட பாக்கலாம். || When does it Pay Back? || big
 Welcome to Nattu Boltu! || Nattu Boltu || big
 [Sand | sand, molten silicon, thin round wafers]
 மணல்ல silicon-னு ஒரு பொருள் இருக்கு. || Sand has SILICON || big
@@ -27,7 +27,7 @@ Solar panel, சூடுல work ஆகுதா, ஒளியிலயா? || 
 (gap)
 ஒளி மட்டும் தான்! சூடு அதோட எதிரி! || Only LIGHT! Heat is its Enemy! || big
 Panel சூடாக சூடாக, current குறையும். ஒவ்வொரு 10 degree-க்கும், சுமார் 3 to 4% decrease ஆகும். || Every 10°C Hotter: about 3 to 4% Less || warn
-அதனால, நல்ல வெயிலும், ஜில்லுனு காத்தும் இருக்கிற நாள் தான் சிறந்தது. || Best: Bright Sun + Cool Wind || tick
+அதனால, நல்ல வெயிலும், ஜில்லுனு காத்தும் இருக்குற நாள் தான் சிறந்தது. || Best: Bright Sun + Cool Wind || tick
 Panel-க்கு கீழ காத்து போக இடம் விடணும். ஒட்டி வைக்க கூடாது. || Leave an Air Gap Below || tick
 [Cloud | cloudy sky over panels, meter at a lower mark]
 மேகம் வந்தா நின்னுடுமா? || Cloudy: Does it Stop? || quiz:No
@@ -69,7 +69,7 @@ Off grid. Battery-ல சேமிக்கும். EB line இல்லாத
 (gap)
 Hybrid. ரெண்டும் சேர்ந்தது. விலை அதிகம். || Hybrid: Both, Costlier || list:3
 [Direction | compass over a roof, panel tilted]
-எந்த பக்கம் பார்க்க வைக்கணும்? || Which Way Should it Face? || quiz:South
+எந்த பக்கம் பாக்க வைக்கணும்? || Which Way Should it Face? || quiz:South
 (gap)
 தெற்கு! நம்ம நாட்டுல சூரியன், வருஷத்துல பெரும்பாலும் கொஞ்சம் தெற்கா தான் போகும். || SOUTH || big
 சாய்வு, Tamil Nadu-ல சுமார் 10 to 13 degree. மழை தண்ணியும் வடிஞ்சிடும். || Tilt: about 10 to 13° in Tamil Nadu || tick
@@ -108,13 +108,13 @@ Calculator-ல, street light-ல, விவசாய pump-ல, ரயில் �
 [Cheat | two quotation papers, one with a red circle]
 வாங்கும்போது ஏமாறாம இருக்க, 4 checks. || Before You Buy: 4 Checks || big
 (gap)
-Subsidy list-ல இருக்கிற vendor தானா? || Registered Vendor? || list:1
+Subsidy list-ல இருக்குற vendor தானா? || Registered Vendor? || list:1
 (gap)
 Subsidy-க்கு இந்தியாவுல செஞ்ச cells, panel வேணும். Bill-ல எழுதி வாங்குங்க. || Indian Made Panels for Subsidy || list:2
 (gap)
 Inverter-க்கு தனி warranty எத்தனை years? || Inverter Warranty? || list:3
 (gap)
-5 years service யார் பார்ப்பாங்க? எழுத்துல வாங்குங்க. || 5 Years of Service, in Writing || list:4
+5 years service யார் பாப்பாங்க? எழுத்துல வாங்குங்க. || 5 Years of Service, in Writing || list:4
 [EV | scooter charging under a small solar roof]
 Solar-ல electric scooter ஓட்டலாமா? || Run an Electric Scooter on Sunlight? || big
 ஒரு scooter, 1 unit-ல சுமார் 30 kilometres. || 1 Unit = about 30 km || big

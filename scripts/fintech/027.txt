@@ -13,7 +13,7 @@ This is Jeeva, welcome to Money Mastery Tamil! || Money Mastery Tamil || big
 இது ஒரு educational video மட்டும் தான். Tax advice இல்ல. உங்க auditor கிட்ட கேளுங்க. || Educational Only, not Tax Advice ||
 NISM Series 5A, Unit 8. Taxation. || Unit 8: Taxation || big
 இன்னைக்கு equity funds மட்டும். Debt, gold அடுத்த video-ல. || Today: Equity Funds Only || big
-இன்னைக்கு நாம 5 things பார்க்கப் போறோம். || Today: 5 Things || big
+இன்னைக்கு நாம 5 things பாக்கப் போறோம். || Today: 5 Things || big
 (gap)
 Number 1, 2 types வருமானம். || 2 Kinds of Income || list:1
 (gap)
@@ -47,7 +47,7 @@ Number 2. 12 months கோடு. || The 12 Month Line || big
 Memory trick. 12, 12.5, 1.25. எல்லாத்துலயும் 1, 2 இருக்கு! || 12 Months, 12.5%, ₹1.25 Lakh! || big
 கூடவே 4% cess உண்டு. Exam-ல சொன்னா மட்டும் சேருங்க. || +4% Cess, if the Question Says So || compare
 [Examples | three envelopes with different amounts]
-3 examples. வேகமா பார்த்துடலாம். || 3 Quick Examples || big
+3 examples. வேகமா பாத்துடலாம். || 3 Quick Examples || big
 (gap)
 Example 1. 2 years. லாபம் 90,000. Tax? || 2 Years, Gain ₹90,000? || quiz:Zero
 (gap)
@@ -67,7 +67,7 @@ Shortcut. 12.5%-னா, 8-ஆல வகுத்தா போதும்! || Sh
 8 lakh 75 thousand-க்கு tax. 1 lakh 9 thousand 375. || 8,75,000 ÷ 8 = ₹1,09,375 || calc:875000/8=109375
 மொத்த லாபத்துல, சுமார் 11% தான். || about 11% of the Total Gain || calc:109375/1000000*100=10.9
 FD வட்டி 30% slab-ல? 30%. || FD Interest at 30% Slab: 30% || compare
-ஆனா FD-ல risk வேற. Tax-ஐ மட்டும் பார்த்து முடிவு பண்ணாதீங்க. || Different Risk. Don't Choose Only by Tax || warn
+ஆனா FD-ல risk வேற. Tax-ஐ மட்டும் பாத்து முடிவு பண்ணாதீங்க. || Different Risk. Don't Choose Only by Tax || warn
 [3 SIP | twelve seedlings planted month by month]
 Number 3. SIP. ஒவ்வொரு மாசமும் ஒரு புது செடி. || SIP: a New Seedling Every Month || big
 18 months SIP. இப்போ எல்லாத்தையும் வித்தா? || 18 Month SIP, Sell All? || quiz:Mixed
@@ -104,14 +104,14 @@ Equity fund units-ஐ fund கிட்ட விக்கும்போது,
 1 lakh-க்கு எவ்வளவு? 1 rupee! || ₹1 Lakh → ₹1! || calc:100000*0.00001=1
 Debt funds-க்கு STT இல்ல. || Debt Funds: No STT || tick
 [Old units | dusty certificate dated before 2018]
-ரொம்ப பழைய units இருக்கிறவங்களுக்கு ஒரு rule. January 31, 2018. || Very Old Units: 31 January 2018 || big
+ரொம்ப பழைய units இருக்குறவங்களுக்கு ஒரு rule. January 31, 2018. || Very Old Units: 31 January 2018 || big
 அதுக்கு முன்னாடி, long term equity லாபத்துக்கு tax-ஏ இல்ல! || Before Then: No Tax on Long Term Gains || flow
 அதனால, அது வரைக்கும் வந்த லாபத்துக்கு இப்பவும் tax போட மாட்டாங்க. Grandfathering. || Gains Until Then are Protected: Grandfathering || big
 Example. 2014-ல 20-க்கு வாங்கினது. 2018 January 31-ல 50. இப்போ 90. || Bought ₹20, Was ₹50 on That Day, Now ₹90 || compare
 லாபம் 70 இல்ல. 90 minus 50. 40 தான்! || Taxable Gain: ₹90 − ₹50 = ₹40 || calc:90-50=40
 தாத்தா காலத்துல இருந்த வீட்டுக்கு, புது rule-ஆல அபராதம் போடாத மாதிரி. || Old House, Old Rules || compare
 [Year end | march calendar with a checklist]
-March மாசத்துக்கு முன்னாடி பார்க்க வேண்டிய 4 things. || Before March Ends: 4 Checks || big
+March மாசத்துக்கு முன்னாடி பாக்க வேண்டிய 4 things. || Before March Ends: 4 Checks || big
 (gap)
 First, இந்த வருஷம் எவ்வளவு long term லாபம் எடுத்திருக்கீங்க? || Long Term Gains Taken So Far? || list:1
 (gap)

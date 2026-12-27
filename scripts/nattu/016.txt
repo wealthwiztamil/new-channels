@@ -10,9 +10,9 @@
 Welcome to Nattu Boltu! || Nattu Boltu || big
 [Suck | glass with a straw, arrows of air pushing down]
 முதல்ல straw ரகசியம். நாம இளநீரை இழுக்கிறோம்-னு நினைக்கிறோம். || Do We Pull the Juice? || big
-உண்மையில, நாம straw உள்ள இருக்கிற காத்தை தான் எடுக்கிறோம். || We Only Remove the Air || flow
-வெளிய இருக்கிற காத்து, இளநீரை அழுத்தி மேல தள்ளுது! || Outside Air PUSHES it Up! || big
-நம்ம தலைக்கு மேல இருக்கிற காத்துக்கு எடை இருக்கு. ஆனா அந்த எடை, தண்ணியை சுமார் 10 metres தான் தள்ளும். || Air can Push Water only about 10 Metres || big
+உண்மையில, நாம straw உள்ள இருக்குற காத்தை தான் எடுக்கிறோம். || We Only Remove the Air || flow
+வெளிய இருக்குற காத்து, இளநீரை அழுத்தி மேல தள்ளுது! || Outside Air PUSHES it Up! || big
+நம்ம தலைக்கு மேல இருக்குற காத்துக்கு எடை இருக்கு. ஆனா அந்த எடை, தண்ணியை சுமார் 10 metres தான் தள்ளும். || Air can Push Water only about 10 Metres || big
 அதாவது சுமார் 33 feet. அதுக்கு மேல, முடியவே முடியாது. || That's about 33 Feet || calc:10*3.28=32.8
 நடைமுறையில 7 metres தான் வரும். அதனால தான் மேல வைக்கிற motor, கிணத்துக்கு, sump-க்கு மட்டும். || In Practice about 7 Metres || compare
 [Down | long thin pump lowered into a borewell, cutaway]
@@ -29,12 +29,12 @@ Motor-ஐ steel குழாய்க்குள்ள வச்சு, seal �
 [Stages | stack of spinning wheels passing water upwards]
 500 feet மேல தள்ள எவ்வளவு பலம் வேணும்? ஒரே சக்கரத்தால முடியாது. || One Wheel isn't Enough || big
 அதனால ஒண்ணு மேல ஒண்ணா, நிறைய சக்கரங்கள். இதுக்கு பேரு stages. || Many Wheels = Stages || big
-கட்டிட வேலையில செங்கல் மேல போறதை பார்த்திருக்கீங்களா? கீழ இருக்கிறவர், அடுத்தவர் கிட்ட கொடுப்பார். அவர் அதுக்கு மேல. || Like Workers Passing Bricks Up || compare
+கட்டிட வேலையில செங்கல் மேல போறதை பாத்திருக்கீங்களா? கீழ இருக்குறவர், அடுத்தவர் கிட்ட கொடுப்பார். அவர் அதுக்கு மேல. || Like Workers Passing Bricks Up || compare
 ஒவ்வொரு stage-ம் தண்ணியை கொஞ்சம் கொஞ்சமா மேல தள்ளும். || Each Stage Adds a Push || flow
 ஒரு stage 10 metres-னு வைங்க. 150 metres-க்கு 15 stages. || 150 m ÷ 10 = 15 Stages || calc:150/10=15
 Shop-ல stage எத்தனை-னு கேட்டா, இனிமே புரியும்! || Now You Know What "Stage" Means || tick
 [Valve | one way flap inside a pipe]
-Motor நின்னதும், pipe-ல இருக்கிற தண்ணி எல்லாம் கீழ போயிடாதா? || Motor Off: does it All Fall Back? || big
+Motor நின்னதும், pipe-ல இருக்குற தண்ணி எல்லாம் கீழ போயிடாதா? || Motor Off: does it All Fall Back? || big
 அங்க ஒரு கதவு இருக்கு. Non return valve. மேல போக விடும், கீழ வர விடாது. || Non Return Valve: One Way Door || big
 நம்ம இதயத்துலயும் இதே மாதிரி 4 valves இருக்கு! || Your Heart has 4 of These! || compare
 [Bill | electricity meter beside a full tank]
@@ -58,7 +58,7 @@ Borewell-ல ஊறுறதை விட வேகமா எடுத்தா,
 பெரும்பாலும் இல்ல! மண் துகளுக்கு நடுவுலயும், பாறை வெடிப்புலயும் தான் தண்ணி இருக்கும். || Water Sits in Sand Gaps and Rock Cracks || big
 தண்ணியில நனைச்ச sponge மாதிரி. || Like a Wet Sponge || compare
 அந்த வெடிப்பு கிடைச்சா தண்ணி. கிடைக்கலனா, பக்கத்து வீட்டுல வந்தாலும், உங்க வீட்டுல வராது! || Miss the Crack, Miss the Water || warn
-தேங்காய் வச்சு பார்க்கிறது நம்பிக்கை. Resistivity test-னு ஒரு அறிவியல் முறை இருக்கு. அதுவும் 100% guarantee இல்ல. || Resistivity Survey: Scientific, not 100% || compare
+தேங்காய் வச்சு பாக்கிறது நம்பிக்கை. Resistivity test-னு ஒரு அறிவியல் முறை இருக்கு. அதுவும் 100% guarantee இல்ல. || Resistivity Survey: Scientific, not 100% || compare
 [Rain | rooftop with a pipe going into a gravel pit]
 நம்ம எடுக்கிறோம். திருப்பி கொடுக்கிறோமா? || We Take. Do We Give Back? || big
 1,000 square feet மொட்டை மாடி. அது சுமார் 93 square metres. || 1,000 sq ft = 93 sq m || calc:1000*0.0929=92.9
@@ -69,7 +69,7 @@ Tamil Nadu-ல வருஷத்துக்கு சுமார் 900 milli
 முதல் மழை தண்ணியை மட்டும் விட்டுடுங்க. தூசி, பறவை எச்சம் எல்லாம் போகட்டும். || Let the First Rain Go || tick
 [Quality | glass of borewell water, test kit beside it]
 Borewell தண்ணி குடிக்கலாமா? || Is it Safe to Drink? || big
-பார்க்க தெளிவா இருந்தாலும், உள்ள உப்பு, fluoride, bacteria இருக்கலாம். கண்ணுக்கு தெரியாது! || Clear doesn't Mean Safe || warn
+பாக்க தெளிவா இருந்தாலும், உள்ள உப்பு, fluoride, bacteria இருக்கலாம். கண்ணுக்கு தெரியாது! || Clear doesn't Mean Safe || warn
 TDS-னு ஒரு number சொல்லுவாங்க. தண்ணியில கரைஞ்சிருக்கிற உப்போட அளவு. || TDS = Dissolved Salts || big
 இந்திய தரம், 500-க்குள்ள இருந்தா நல்லது. வேற வழி இல்லனா 2,000 வரைக்கும். || Good: under 500. Limit: 2,000 || compare
 ஆனா TDS கம்மியா இருந்தாலும், bacteria இருக்கலாம். அதனால அரசு lab-ல வருஷத்துக்கு ஒரு முறை test பண்ணுங்க. || Lab Test Once a Year || tick
@@ -97,7 +97,7 @@ Third, tank நிரம்ப முன்ன விட அதிக நேர�
 ரொம்ப முக்கியமான ஒரு விஷயம். மூடாத borewell. || Open Borewells || warn
 நம்ம நாட்டுல பல குழந்தைகள் இதுல விழுந்து உயிர் இழந்திருக்காங்க. || Children have Lost Their Lives || warn
 தண்ணி வரலனா, அன்னைக்கே steel மூடி போட்டு இறுக்கணும், இல்ல மண் போட்டு முழுசா மூடணும். || Cap it or Fill it the Same Day || big
-உங்க ஊர்ல மூடாத borewell பார்த்தா, உடனே ஊராட்சி, இல்ல 112-க்கு சொல்லுங்க. || See One? Call 112 || tick
+உங்க ஊர்ல மூடாத borewell பாத்தா, உடனே ஊராட்சி, இல்ல 112-க்கு சொல்லுங்க. || See One? Call 112 || tick
 [Care | control box with a small meter]
 Motor நீண்ட நாள் வர, 5 things. || Long Life: 5 Things || big
 (gap)

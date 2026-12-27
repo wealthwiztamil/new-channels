@@ -13,7 +13,7 @@
 This is Jeeva, welcome to Money Mastery Tamil! || Money Mastery Tamil || big
 இது ஒரு educational video மட்டும் தான். Tax advice இல்ல. || Educational Only, not Tax Advice ||
 NISM Series 5A, Unit 8, part 3. || Unit 8, Chapter 3 || big
-இன்னைக்கு நாம 5 things பார்க்கப் போறோம். || Today: 5 Things || big
+இன்னைக்கு நாம 5 things பாக்கப் போறோம். || Today: 5 Things || big
 (gap)
 Number 1, IDCW, SWP. || IDCW vs SWP || list:1
 (gap)
@@ -33,7 +33,7 @@ Fund house எப்போ கொடுக்கணும்னு நினை�
 ஒரு வேடிக்கை. அந்த பணம் உங்க சொந்த முதலா கூட இருக்கலாம். அதுக்கும் tax! || Even if it's Your Own Capital! || warn
 ரெண்டாவது குழாய். SWP. Systematic Withdrawal Plan. || Tap 2: SWP || big
 நீங்க சொல்ற தேதியில, நீங்க சொல்ற பணத்துக்கு, units-ஐ விப்பாங்க. || YOU Choose the Date and Amount || list:1
-Tax, வந்த பணம் முழுசுக்கும் இல்ல. அதுல இருக்கிற லாபத்துக்கு மட்டும்! || Tax Only on the GAIN Inside || list:2
+Tax, வந்த பணம் முழுசுக்கும் இல்ல. அதுல இருக்குற லாபத்துக்கு மட்டும்! || Tax Only on the GAIN Inside || list:2
 [Maths | calculator, units being counted]
 Calculation. வாங்கினப்போ NAV 100. இப்போ 110. || Bought at ₹100, Now ₹110 || big
 10,000 rupees வேணும். எத்தனை units விக்கணும்? 90.9. || ₹10,000 ÷ ₹110 = 90.9 Units || calc:10000/110=90.9
@@ -51,7 +51,7 @@ Fund அதை விட கம்மியா வளர்ந்தா, tank �
 Market விழும்போதும் எடுத்துட்டே இருந்தா, இன்னும் சீக்கிரம் காலியாகும். || Falling Market + Withdrawals = Faster || warn
 அதனால எவ்வளவு எடுக்கிறோம்-ங்கிறது தான், tax-ஐ விட முக்கியம்! || HOW MUCH You Take Matters More than Tax || big
 [Year five | calendar flipping five years, small table]
-5 years கழிச்சு SWP எப்படி இருக்கும்-னு பார்க்கலாம். || SWP After 5 Years || big
+5 years கழிச்சு SWP எப்படி இருக்கும்-னு பாக்கலாம். || SWP After 5 Years || big
 Fund 9% வளருது-னு கற்பனை. மாசம் 6,000 தான் எடுக்கிறீங்க. || Fund Grows 9%, You Take ₹6,000 a Month || big
 வருஷத்துக்கு 72,000. 10 lakh-ல 7.2%. || ₹72,000 = 7.2% a Year || calc:72000/1000000*100=7.2
 வளர்ச்சி 9, எடுக்கிறது 7.2. Tank நிரம்பிட்டே இருக்கும்! || Growth 9% > Withdrawal 7.2%: Tank Rises || tick
@@ -63,7 +63,7 @@ Fund 9% வளருது-னு கற்பனை. மாசம் 6,000 த�
 [Which | two cards side by side with ticks]
 அப்போ IDCW யாருக்கும் வேண்டாமா? || Is IDCW Useless? || quiz:Not Always
 (gap)
-வருமானம் கம்மியா, tax slab zero-ல இருக்கிறவங்களுக்கு, tax difference இல்ல. || Zero Slab? No Tax Difference || compare
+வருமானம் கம்மியா, tax slab zero-ல இருக்குறவங்களுக்கு, tax difference இல்ல. || Zero Slab? No Tax Difference || compare
 ஆனா எவ்வளவு வரும், எப்போ வரும்-னு தெரியாது. வராமலும் போகலாம். || But Amount and Date aren't Assured || warn
 Milk packet மாதிரி தினமும் வேணும்னா SWP. பக்கத்து வீட்டு மாங்காய் மாதிரி, வரும்போது சந்தோஷம்னா IDCW! || SWP = Daily Milk. IDCW = Neighbour's Mangoes! || compare
 [2 ELSS | locked piggy bank with three on the lock]
@@ -89,7 +89,7 @@ Lock கம்மி-ங்கிறதால மட்டும் ELSS-ஐ வ
 Income tax website-ல ஒரு free calculator இருக்கு. ரெண்டையும் போட்டு பாருங்க. || Use the Free Calculator on the Tax Site || tick
 Tax-ஐ மிச்சம் பண்ண மட்டும் முதலீடு பண்ணாதீங்க. Goal தான் முதல்ல! || Goal First, Tax Second || big
 [3 NRI | passport and a plane beside a fund form]
-Number 3. NRI. வெளிநாட்டுல இருக்கிற நம்ம ஆட்கள். || NRI || big
+Number 3. NRI. வெளிநாட்டுல இருக்குற நம்ம ஆட்கள். || NRI || big
 Tax rate, நம்மளை மாதிரி தான். ஆனா ஒரு பெரிய difference. TDS! || Same Rates, but TDS! || big
 நாம units-ஐ வித்தா, முழு பணமும் கைக்கு வரும். Tax-ஐ நாம அப்புறம் கட்டுவோம். || Resident: Full Money, Pay Tax Later || compare
 NRI வித்தா, fund house முதல்லயே பிடிச்சிட்டு தான் கொடுக்கும். || NRI: Cut First, Then Paid || compare
@@ -104,7 +104,7 @@ Number 4. குடும்பம். 3 rules. || Family: 3 Rules || big
 (gap)
 First, மனைவி பேர்ல பணம் கொடுத்து fund வாங்கினா? லாபம் உங்க கணக்குல தான் வரும். Clubbing. || Gift to Spouse, Gain is YOURS: Clubbing || list:1
 (gap)
-Second, சின்ன குழந்தை பேர்ல? அதிக வருமானம் இருக்கிற பெற்றோர் கணக்குல சேரும். || Minor Child: Added to the Higher Earner || list:2
+Second, சின்ன குழந்தை பேர்ல? அதிக வருமானம் இருக்குற பெற்றோர் கணக்குல சேரும். || Minor Child: Added to the Higher Earner || list:2
 18 years old ஆனதும், அது அவங்க கணக்கு. || After 18: Their Own || compare
 (gap)
 Third, ஒருத்தர் இறந்து, வாரிசுக்கு units போனா? அந்த நேரத்துல tax இல்ல. || Heir Gets Units: No Tax Then || list:3
@@ -134,7 +134,7 @@ Customer. மாத்தலனா என்ன ஆகும்? || "And if I Do
 பதில். சட்டப்படி தப்பு. விக்கும்போதும் சிக்கல் வரும். Units-ஐ விக்க வேண்டிய அவசியம் இல்ல, தகவலை மாத்தினா போதும். || "No Need to Sell. Just Update" || tick
 [HUF | family sitting around one account book]
 Exam-ல வர்ற இன்னொரு word. HUF. Hindu Undivided Family. || HUF || big
-ஒரு குடும்பத்தையே, சட்டம் ஒரு தனி நபர் மாதிரி பார்க்கும். தனி PAN! || The Family = a Separate Person, Own PAN || flow
+ஒரு குடும்பத்தையே, சட்டம் ஒரு தனி நபர் மாதிரி பாக்கும். தனி PAN! || The Family = a Separate Person, Own PAN || flow
 குடும்ப தலைவர், Karta-னு பேர். அவர் தான் கையெழுத்து. || The Head Signs: the "Karta" || list:1
 HUF பேர்லயும் mutual fund வாங்கலாம். || An HUF can Buy Funds Too || tick
 ஆனா HUF folio-வுக்கு nominee போட முடியாது. Exam trap! || No Nominee in an HUF Folio: Exam Trap! || warn
@@ -177,6 +177,6 @@ Summary. IDCW முழுசுக்கும் tax. SWP லாபத்த�
 ELSS, ஒவ்வொரு SIP-க்கும் 3 years. || ELSS: 3 Years Each || list
 NRI, முதல்லயே TDS. || NRI: TDS First || list
 இது educational video மட்டும் தான். Tax-க்கு உங்க auditor, முதலீட்டுக்கு SEBI registered adviser. || Educational Only. Ask Your CA and a SEBI Adviser ||
-உங்க fund-ல IDCW-ஆ, Growth-ஆ? Statement-ஐ பார்த்து comment பண்ணுங்க. || IDCW or Growth? || big
+உங்க fund-ல IDCW-ஆ, Growth-ஆ? Statement-ஐ பாத்து comment பண்ணுங்க. || IDCW or Growth? || big
 அடுத்த video-ல, Unit 8 test, அதோட 30 videos-ஓட grand finale! || Next: Unit 8 Test and Grand Finale! ||
 Subscribe and Follow பண்ண மறக்காதீங்க. Thank you! || Subscribe & Follow || big

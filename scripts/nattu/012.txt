@@ -2,20 +2,20 @@
 # desc: நெல் எப்படி வளருது, ஏன் தண்ணியில நிக்குது, அரிசி மில்ல என்ன நடக்குது, வெள்ளை அரிசி vs brown rice, சாதம் ஏன் ஒட்டுது. Nattu Boltu.
 # short: 1-6,18-30
 [Hook | single rice grain on a fingertip, a full field behind]
-உங்க தட்டுல இருக்கிற ஒவ்வொரு அரிசியும், 4 months வெயில்ல நின்னு வந்திருக்கு. || Every Grain Stood 4 Months in the Sun || big
+உங்க தட்டுல இருக்குற ஒவ்வொரு அரிசியும், 4 months வெயில்ல நின்னு வந்திருக்கு. || Every Grain Stood 4 Months in the Sun || big
 ஒரு வேளை சாப்பாட்டுல எத்தனை அரிசி இருக்கும்? சுமார் 5,000! || One Meal: about 5,000 Grains! || big
 ஒரே ஒரு விதை நெல், ஆயிரத்துக்கும் மேல நெல் தரும். எப்படி? || One Seed → More than 1,000 Grains. How? || big
 அதோட, மத்த செடி தண்ணியில நின்னா அழுகிடும். நெல் மட்டும் ஏன் அழுகல? || Why doesn't Rice Rot in Water? || big
-இன்னைக்கு வயலுக்குள்ள இறங்கி பார்க்கலாம். || Let's Step into the Field || 
+இன்னைக்கு வயலுக்குள்ள இறங்கி பாக்கலாம். || Let's Step into the Field || 
 Welcome to Nattu Boltu! || Nattu Boltu || big
 [Seed | cutaway of a paddy grain with layers]
-முதல்ல ஒரு நெல்லை வெட்டி பார்க்கலாம். வெங்காயம் மாதிரி அடுக்குகள். || Inside a Paddy Grain || big
+முதல்ல ஒரு நெல்லை வெட்டி பாக்கலாம். வெங்காயம் மாதிரி அடுக்குகள். || Inside a Paddy Grain || big
 (gap)
-Number 1, husk. வெளிய இருக்கிற உமி. நாம சாப்பிட முடியாது. || Husk || list:1
+Number 1, husk. வெளிய இருக்குற உமி. நாம சாப்பிட முடியாது. || Husk || list:1
 (gap)
 Number 2, bran. பழுப்பு தோல், தவிடு. சத்து, நார் இதுல தான் அதிகம். || Bran: Fibre and Vitamins || list:2
 (gap)
-Number 3, endosperm. நடுவுல இருக்கிற வெள்ளை பகுதி. நாம சாப்பிடுற அரிசி. || Endosperm: the White Part || list:3
+Number 3, endosperm. நடுவுல இருக்குற வெள்ளை பகுதி. நாம சாப்பிடுற அரிசி. || Endosperm: the White Part || list:3
 (gap)
 Number 4, germ. ஓரத்துல ஒரு சின்ன புள்ளி. அது தான் குட்டி செடி! || Germ: the Baby Plant! || list:4
 [Nursery | thick green carpet of seedlings]
@@ -32,7 +32,7 @@ Calculator! 12 தூர் into 100, 1,200 நெல்! || 12 × 100 = 1,200 G
 கூட்டமான bus-ல கையை விரிக்க முடியாத மாதிரி. || Like a Crowded Bus || compare
 [Water | cutaway of a rice stem with air channels down to roots]
 இப்போ second question. தண்ணியில நின்னும் ஏன் அழுகல? || Why No Rotting? || big
-வேருக்கும் மூச்சு விட காத்து வேணும். தக்காளி video-ல பார்த்தோமே? || Roots Need Air Too || 
+வேருக்கும் மூச்சு விட காத்து வேணும். தக்காளி video-ல பாத்தோமே? || Roots Need Air Too || 
 நெல் தண்டுக்குள்ள, இலையில இருந்து வேர் வரைக்கும் காத்து குழாய்கள் இருக்கு! || Air Pipes from Leaf to Root! || big
 தண்ணிக்கு அடியில நீந்துறவர், snorkel குழாய் வழியா மூச்சு விடுற மாதிரி. || Like a Snorkel || compare
 அப்போ தண்ணி எதுக்கு? நெல்லுக்கு மட்டும் இல்ல. களை செடிகளை அமுக்க! || Water Also Drowns the Weeds! || big
@@ -43,10 +43,10 @@ Calculator! 12 தூர் into 100, 1,200 நெல்! || 12 × 100 = 1,200 G
 அதனால இப்போ ஒரு புது முறை. எப்பவும் தண்ணி நிரப்பாம, காய விட்டு, மறுபடியும் பாய்ச்சுறது. || New Way: Wet, Dry, Wet || flow
 இதுல சுமார் 25% தண்ணி மிச்சம் ஆகலாம். விளைச்சலும் பெருசா குறையாது. || Can Save about 25% Water || tick
 [Flower | tiny rice flowers opening in the morning]
-நெல்லுக்கும் பூ இருக்கு! பார்த்திருக்கீங்களா? || Rice has Flowers Too! || big
+நெல்லுக்கும் பூ இருக்கு! பாத்திருக்கீங்களா? || Rice has Flowers Too! || big
 ரொம்ப சின்னது. காலையில சில மணி நேரம் மட்டும் திறக்கும். || Tiny, Open for a Few Hours || 
 அந்த நேரத்துல பலத்த மழை, இல்ல அதிக சூடு வந்தா, மகரந்தம் சேராது. உள்ள அரிசி இல்லாத பதர் ஆகிடும். || Rain or Heat Then = Empty Husks || warn
-ஒரு விவசாயி வானத்தை பார்க்கிறது ஏன்னு இப்போ புரியுதா? || Now You Know Why Farmers Watch the Sky || big
+ஒரு விவசாயி வானத்தை பாக்கிறது ஏன்னு இப்போ புரியுதா? || Now You Know Why Farmers Watch the Sky || big
 அப்புறம் உள்ள பால் மாதிரி நிரம்பும். மெல்ல கெட்டியாகி, அரிசி ஆகும். || Milky, then Hard || flow
 [Mill | cutaway of a rice mill, paddy going in, rice coming out]
 அறுவடை முடிஞ்சு, மில்லுக்கு போகலாம். || To the Mill || big
@@ -59,14 +59,14 @@ Step 2. தவிட்டை தேய்ச்சு எடுப்பாங�
 [Boiled | steaming paddy in a large drum]
 புழுங்கல் அரிசி, பச்சரிசி. என்ன difference? || Boiled Rice vs Raw Rice || big
 புழுங்கல்-னா, நெல்லோட சேர்த்தே ஊற வச்சு, ஆவியில வேக வச்சு, காய வச்சு, அப்புறம் அரைக்கிறது. || Soak, Steam, Dry, then Mill || flow
-அப்போ தவிட்டுல இருக்கிற சில சத்துகள், உள்ள அரிசிக்குள்ள போயிடும். || Some Vitamins Move Inside || tick
+அப்போ தவிட்டுல இருக்குற சில சத்துகள், உள்ள அரிசிக்குள்ள போயிடும். || Some Vitamins Move Inside || tick
 அதனால தான் நம்ம முன்னோர் இதை கண்டுபிடிச்சாங்க. ஒரு vitamin tablet-ஐ அரிசிக்குள்ளயே அடைச்ச மாதிரி! || Like a Vitamin Packed Inside! || big
 [Cooking | two bowls, one sticky and one fluffy]
 சில சாதம் ஒட்டுது, சில சாதம் உதிரியா இருக்கு. ஏன்? || Why is Some Rice Sticky? || big
 அரிசிக்குள்ள 2 types மாவு சத்து இருக்கு. ஒண்ணு நேரான சங்கிலி. ஒண்ணு கிளை விட்ட மரம். || 2 Starches: Straight Chain, Branched Tree || compare
 கிளை மரம் அதிகம் இருந்தா, ஒண்ணை ஒண்ணு பிடிச்சு ஒட்டும். இட்லி மாவு பசை ஆகுறது மாதிரி. || More Branches = Sticky || list:1
 நேரான சங்கிலி அதிகம் இருந்தா, உதிரி. பிரியாணி அரிசி! || More Straight = Fluffy: Biryani! || list:2
-சாதம் உதிரியா வேணும்னா, அரிசியை 2 to 3 times கழுவி, மேல இருக்கிற மாவை போக்குங்க. || Rinse 2 to 3 Times for Fluffy Rice || tick
+சாதம் உதிரியா வேணும்னா, அரிசியை 2 to 3 times கழுவி, மேல இருக்குற மாவை போக்குங்க. || Rinse 2 to 3 Times for Fluffy Rice || tick
 [Varieties | small bowls of red, black, short and long rice]
 நம்ம நாட்டுல ஆயிரக்கணக்கான நெல் ரகங்கள் இருந்துச்சு. || Thousands of Native Varieties || big
 மாப்பிள்ளை சம்பா, கருப்பு கவுனி, சீரக சம்பா, பூங்கார். || Mappillai Samba, Karuppu Kavuni, Seeraga Samba || list
@@ -90,7 +90,7 @@ Brown rice வேக நேரம் அதிகம். 30 minutes ஊற வ�
 [Straw | bundles of straw, cow, mushroom bed]
 அறுவடைக்கு அப்புறம் வைக்கோல். அதுவும் வீண் இல்ல. || Straw is not Waste || big
 மாட்டுக்கு சாப்பாடு. காளான் வளர்க்க படுக்கை. பழம் கட்டி அனுப்ப மெத்தை. || Cattle Feed, Mushroom Bed, Packing || list
-எரிச்சா? புகையும் வரும், மண்ணுல இருக்கிற நல்ல உயிர்களும் போகும். || Burning = Smoke + Dead Soil || warn
+எரிச்சா? புகையும் வரும், மண்ணுல இருக்குற நல்ல உயிர்களும் போகும். || Burning = Smoke + Dead Soil || warn
 [Safety | rice pot with a clock beside it]
 ஒரு health tip. சமைச்ச சாதத்தை ரொம்ப நேரம் வெளிய வைக்காதீங்க. || Don't Leave Cooked Rice Out || warn
 சூட்டுலயும் பிழைக்கிற ஒரு வகை bacteria அரிசியில இருக்கும். வெளிய வச்சா பெருகும். || Some Bacteria Survive Cooking || warn

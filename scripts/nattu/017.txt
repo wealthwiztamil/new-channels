@@ -8,10 +8,10 @@
 அந்த ஆயுதத்தை செயலிழக்க வைக்கிற 5 tricks, இன்னைக்கு சொல்றேன். || 5 Tricks to Beat it || big
 Welcome to Nattu Boltu! || Nattu Boltu || big
 [Weapon | cutaway of onion cells with two separate liquids]
-வெங்காயத்தை microscope-ல பார்த்தா, குட்டி குட்டி அறைகளா இருக்கும். Cells. || Tiny Rooms: Cells || big
+வெங்காயத்தை microscope-ல பாத்தா, குட்டி குட்டி அறைகளா இருக்கும். Cells. || Tiny Rooms: Cells || big
 ஒவ்வொரு அறையிலயும் ரெண்டு பொருள் தனித்தனியா இருக்கு. நடுவுல ஒரு சுவர். || 2 Things, Kept Apart by a Wall || compare
 ஒண்ணு, sulphur கலந்த ஒரு பொருள். இன்னொண்ணு, enzyme. || Sulphur Compound + Enzyme || list
-தனித்தனியா இருக்கிற வரைக்கும், எந்த வாசனையும் இல்ல. முழு வெங்காயத்தை மோந்து பாருங்க, அழுகை வராது. || Whole Onion: No Tears || tick
+தனித்தனியா இருக்குற வரைக்கும், எந்த வாசனையும் இல்ல. முழு வெங்காயத்தை மோந்து பாருங்க, அழுகை வராது. || Whole Onion: No Tears || tick
 கத்தி பட்டதும், சுவர் உடையும். ரெண்டும் கலக்கும். || Knife Breaks the Wall. They Mix || flow
 ஒரு gas உருவாகும். அது காத்துல பறந்து, நேரா உங்க கண்ணுக்கு! || A Gas Flies to Your Eyes! || big
 பட்டாசு மாதிரி. திரி பத்த வைக்கிற வரைக்கும் அமைதி! || Like a Firecracker: Quiet Until Lit || compare
@@ -46,7 +46,7 @@ Fan பக்கத்துல வைங்க. அது நிச்சயம
 ரெண்டும் இல்ல! அது இலை! || It's LEAVES! || big
 ஒண்ணு மேல ஒண்ணா மடிஞ்சு, சாப்பாட்டை சேமிச்சு வச்சிருக்கிற தடிமனான இலைகள். || Thick Leaves Packed with Food || flow
 அதனால தான் உரிக்க உரிக்க வந்துட்டே இருக்கு! || That's Why it Keeps Peeling! || big
-அடியில இருக்கிற தட்டையான பகுதி தான் தண்டு. அதுல இருந்து நூல் மாதிரி வேர். || Flat Base = Stem. Threads = Roots || list
+அடியில இருக்குற தட்டையான பகுதி தான் தண்டு. அதுல இருந்து நூல் மாதிரி வேர். || Flat Base = Stem. Threads = Roots || list
 ஏன் சேமிக்குது? அடுத்த season-ல பூ பூக்க. நாம அதுக்கு முன்னாடியே சாம்பார்ல போட்டுடுறோம்! || Saved for its Flowers. We Eat it First! || big
 [Grow | rows of onion plants in a dry field]
 எப்படி வளர்க்கிறாங்க? || How is it Grown? || big
@@ -64,7 +64,7 @@ Kilo 20 rupees-க்கு வாங்கினா, 2,000 rupees. மிச்
 2,000 divided by 70, சுமார் 28 rupees 60 paise. நஷ்டம் இல்லாம இருக்கவே அவ்வளவு வேணும்! || ₹28.60 Just to Break Even || calc:2000/70=28.57
 அதனால நல்ல storage இருந்தா, விவசாயிக்கும் லாபம், நமக்கும் விலை குறையும். || Good Storage Helps Everyone || tick
 [Cook | pan with onions turning golden]
-பச்சையா காரமா இருக்கிற வெங்காயம், வதக்கினா ஏன் இனிக்குது? || Why does it Turn Sweet? || big
+பச்சையா காரமா இருக்குற வெங்காயம், வதக்கினா ஏன் இனிக்குது? || Why does it Turn Sweet? || big
 சூட்டுல, அந்த கார gas பறந்துடும். || Heat Drives the Sharp Gas Away || list:1
 தண்ணி வத்தும். ஏற்கனவே உள்ள சர்க்கரை மட்டும் மிஞ்சி நிக்கும். || Water Leaves, Sugar Stays || list:2
 இன்னும் வதக்கினா, brown ஆகி, நூத்துக்கணக்கான புது வாசனை வரும். பிரியாணி வாசனை! || Browning = Hundreds of New Aromas || big

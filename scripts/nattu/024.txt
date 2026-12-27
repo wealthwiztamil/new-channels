@@ -4,8 +4,8 @@
 [Hook | hot street outside, cool room inside, wall between them]
 AC குளிர்ச்சியை கொடுக்குது-னு நினைக்கிறீங்களா? இல்ல! || Does an AC Make Cold? || quiz:No
 (gap)
-அது குளிர்ச்சியை உருவாக்கவே இல்ல. உங்க room-ல இருக்கிற சூட்டை திருடிட்டு போகுது! || It STEALS the Heat! || big
-திருடின சூட்டை, வெளிய கொண்டு போய் கொட்டுது. அதனால தான் வெளிய இருக்கிற பெட்டி சூடான காத்தை விடுது. || And Dumps it Outside || flow
+அது குளிர்ச்சியை உருவாக்கவே இல்ல. உங்க room-ல இருக்குற சூட்டை திருடிட்டு போகுது! || It STEALS the Heat! || big
+திருடின சூட்டை, வெளிய கொண்டு போய் கொட்டுது. அதனால தான் வெளிய இருக்குற பெட்டி சூடான காத்தை விடுது. || And Dumps it Outside || flow
 1 ton AC-னு சொல்றாங்களே. AC எடை 1,000 kilo-வா? || 1 Ton AC: Weighs 1,000 kg? || quiz:No
 (gap)
 அந்த ton-க்கு பின்னாடி, ஒரு ஐஸ் கதை இருக்கு! || There's an Ice Story Behind it! || big
@@ -20,7 +20,7 @@ Fridge-ம் அதே தான். உங்க room-ஏ ஒரு பெர�
 (gap)
 Stop 1, உங்க room உள்ள. திரவம் ஆவியாகும். Room சூட்டை குடிக்கும். || Inside: Evaporates, Drinks Heat || list:1
 (gap)
-Stop 2, compressor. வெளிய இருக்கிற பெட்டியில. அந்த gas-ஐ அழுத்தும். அழுத்தினா ரொம்ப சூடாகும். || Compressor: Squeezes it, Very Hot || list:2
+Stop 2, compressor. வெளிய இருக்குற பெட்டியில. அந்த gas-ஐ அழுத்தும். அழுத்தினா ரொம்ப சூடாகும். || Compressor: Squeezes it, Very Hot || list:2
 (gap)
 Stop 3, வெளிய குழாய், fan. சூட்டை காத்துல விட்டுட்டு, மறுபடியும் திரவம் ஆகும். || Outside Coil: Dumps the Heat || list:3
 (gap)
@@ -49,7 +49,7 @@ Watts-ல சொன்னா, சுமார் 3,500 watts சூட்டை 
 [Humidity | water drops on a cold bottle]
 AC-ல இருந்து ஏன் தண்ணி சொட்டுது? || Why does Water Drip? || big
 குளிர்ந்த தண்ணி bottle வெளிய வச்சா, மேல துளி துளியா வருமே? அதே தான். || Like Drops on a Cold Bottle || compare
-காத்துல இருக்கிற ஈரம், குளிர்ந்த குழாய் மேல தண்ணி ஆகுது. || Moisture Turns to Water on the Cold Coil || flow
+காத்துல இருக்குற ஈரம், குளிர்ந்த குழாய் மேல தண்ணி ஆகுது. || Moisture Turns to Water on the Cold Coil || flow
 Chennai மாதிரி ஊர்ல, ஒரு நாளைக்கு 10 litres-க்கு மேல கூட வரும்! || In Humid Cities: 10+ Litres a Day! || big
 அந்த தண்ணியை செடிக்கு ஊத்தலாம், தரை துடைக்கலாம். ஆனா குடிக்க கூடாது! || Good for Plants and Floors. Not to Drink! || warn
 [Bill | electricity meter with a remote beside it]
@@ -75,7 +75,7 @@ Inverter AC, வேகத்தை மட்டும் குறைக்க�
 அதனால current மிச்சம், சத்தம் கம்மி. || Less Power, Less Noise || tick
 தினமும் நீண்ட நேரம் போடுறவங்களுக்கு லாபம். மாசம் 5 days மட்டும் போடுறவங்களுக்கு? அவசியம் இல்ல. || Worth it for Daily Long Use || compare
 [Star | label with five stars and a unit number]
-Star label-ல star மட்டும் பார்க்காதீங்க. கீழ ஒரு unit number இருக்கும். || Read the Units, not Only the Stars || tick
+Star label-ல star மட்டும் பாக்காதீங்க. கீழ ஒரு unit number இருக்கும். || Read the Units, not Only the Stars || tick
 3 star, வருஷத்துக்கு 1,100 units. 5 star, 800 units-னு வைங்க. || 3 Star 1,100 vs 5 Star 800 Units || compare
 300 units மிச்சம். 7 rupees-னா, வருஷத்துக்கு 2,100. || 300 × ₹7 = ₹2,100 a Year || calc:300*7=2100
 5 star, 8,000 rupees அதிகம்னா? 3.8 years-ல திரும்ப வந்துடும். || ₹8,000 ÷ ₹2,100 = 3.8 Years || calc:8000/2100=3.8
@@ -93,7 +93,7 @@ Number 2, மொட்டை மாடிக்கு வெள்ளை cool ro
 (gap)
 Number 3, மாலையில எதிர் எதிர் ஜன்னலை திறங்க. சூடான காத்து வெளிய போகும். || Open Opposite Windows in the Evening || list:3
 (gap)
-Number 4, table fan-ஐ ஜன்னல் பக்கத்துல, வெளிய பார்க்க வைங்க. சூட்டை வெளிய தள்ளும்! || Fan Facing OUT Pushes Heat Out! || list:4
+Number 4, table fan-ஐ ஜன்னல் பக்கத்துல, வெளிய பாக்க வைங்க. சூட்டை வெளிய தள்ளும்! || Fan Facing OUT Pushes Heat Out! || list:4
 (gap)
 Number 5, மேற்கு பக்கம் ஒரு மரம். 5 years-ல அது உங்க free AC! || A Tree on the West: a Free AC || list:5
 இதெல்லாம் பண்ணா, AC போட்டாலும் current கம்மியா தான் ஆகும். || These Cut Your AC Bill Too || tick
@@ -105,15 +105,15 @@ Chennai மாதிரி ஈரமான ஊர்ல? காத்து ஏ�
 ஆனா current? AC 900 watts. Cooler 200 watts தான். || AC 900 W, Cooler 200 W || compare
 8 hours-க்கு, 7.2 units எதிர் 1.6 units. || 7.2 Units vs 1.6 Units || calc:0.2*8=1.6
 [Danger | parked car with AC on and windows shut]
-ஒரு முக்கியமான warning. நின்னுட்டு இருக்கிற car-ல, AC போட்டு, மூடிட்டு தூங்கவே கூடாது! || NEVER Sleep in a Parked Car with the AC On! || warn
-Engine புகையில இருக்கிற carbon monoxide உள்ள வரலாம். வாசனையே இருக்காது. உயிர் போகும். || Carbon Monoxide: No Smell, Deadly || warn
+ஒரு முக்கியமான warning. நின்னுட்டு இருக்குற car-ல, AC போட்டு, மூடிட்டு தூங்கவே கூடாது! || NEVER Sleep in a Parked Car with the AC On! || warn
+Engine புகையில இருக்குற carbon monoxide உள்ள வரலாம். வாசனையே இருக்காது. உயிர் போகும். || Carbon Monoxide: No Smell, Deadly || warn
 Garage-க்குள்ள engine ஓட்டுறதும் அதே ஆபத்து. || Same in a Closed Garage || warn
 [Care | filter being washed under a tap]
 AC care. 5 things. || AC Care: 5 Things || big
 (gap)
 Number 1, filter. 2 weeks-க்கு ஒரு முறை கழுவி, நிழல்ல காய வைங்க. நீங்களே பண்ணலாம்! || Filter: Every 2 Weeks || list:1
 (gap)
-Number 2, வெளிய இருக்கிற பெட்டிக்கு காத்து வேணும். துணி போட்டு மூடாதீங்க. || Outdoor Unit Needs Air || list:2
+Number 2, வெளிய இருக்குற பெட்டிக்கு காத்து வேணும். துணி போட்டு மூடாதீங்க. || Outdoor Unit Needs Air || list:2
 (gap)
 Number 3, வருஷத்துக்கு ஒரு முறை service. வெயில் காலத்துக்கு முன்னாடி. || Service Once a Year, Before Summer || list:3
 (gap)

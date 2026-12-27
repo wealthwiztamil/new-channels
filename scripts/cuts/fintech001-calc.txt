@@ -3,7 +3,7 @@
 [Exam | red pen marking wrong answers one after another]
 NISM exam-ல, ஒரு கேள்வி தப்பா போட்டா, 0.25 marks decrease ஆகும். அதாவது, 4 questions தப்பானா, 1 mark போயிடும். || 4 தப்பு = 1 மார்க் போச்சு || calc:4*0.25=1
 [Ravi | young man answering every question, finger on a calculator]
-இப்போ பார்த்தீங்கன்னா, ரவி 100 questions-உம் attend பண்ணிட்டார், ஓகேவா? அதுல 67 correct. ஆனா 33 wrong. || ரவி: 67 சரி, 33 தப்பு || compare
+இப்போ பாத்தீங்கன்னா, ரவி 100 questions-உம் attend பண்ணிட்டார், ஓகேவா? அதுல 67 correct. ஆனா 33 wrong. || ரவி: 67 சரி, 33 தப்பு || compare
 33 into 0.25, equal to 8.25 marks. || 33 × 0.25 = 8.25 || calc:33*0.25=8.25
 67 minus 8.25, equal to 58.75. Pass ஆக, 60 marks வேணும். || 67 − 8.25 = 58.75 || calc:67-8.25=58.75
 அதனால தான், 67 correct-ஆ போட்டும், ரவி fail ஆகிட்டார்! || 67 சரி போட்டும் Fail! || warn

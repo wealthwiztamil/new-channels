@@ -49,7 +49,7 @@ BLDC fan-னா, 30 watts தான். 3 fans, 90. மொத்தம் 140. |
 Shop-ல 900 VA-னு சொல்லுவாங்க. 900 watts ஓடுமா? || 900 VA = 900 Watts? || quiz:No
 (gap)
 இல்ல! சுமார் 70 to 80% தான். 900 VA-னா, சுமார் 650 watts. || about 70-80%: 650 W || calc:900*0.72=648
-VA, பாத்திரத்தோட அளவு. Watts, உள்ள இருக்கிற பால். மேல நுரை இருக்கும்ல! || VA = Glass with Foam. Watts = the Milk || compare
+VA, பாத்திரத்தோட அளவு. Watts, உள்ள இருக்குற பால். மேல நுரை இருக்கும்ல! || VA = Glass with Foam. Watts = the Milk || compare
 Watts தாண்டினா, inverter beep அடிச்சு நின்னுடும். || Over the Limit = Beep, Stop || warn
 [Switch | relay flipping inside the box as street light goes out]
 Current போன உடனே inverter-க்கு எப்படி தெரியும்? || How does it Know? || big

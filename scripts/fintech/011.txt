@@ -3,15 +3,15 @@
 # short: 1-6,17-31
 # src: https://www.sebi.gov.in/legal/circulars/feb-2026/categorization-and-rationalization-of-mutual-fund-schemes_99983.html ; https://www.nism.ac.in/curriculum-mutual-fund-distributors/
 [Hook | cricket ground with players of different sizes]
-நூத்துக்கணக்கான equity funds. பேரை பார்த்தாலே தலை சுத்தும்! || Hundreds of Equity Funds! || big
+நூத்துக்கணக்கான equity funds. பேரை பாத்தாலே தலை சுத்தும்! || Hundreds of Equity Funds! || big
 ஆனா SEBI, எல்லாத்தையும் 13 boxes-ல போட்டுடுச்சு. || SEBI Put Them in 13 Boxes || big
 அந்த 13-ஐ மனப்பாடம் பண்ண வேண்டாம். || Don't Memorise || 
 ஒரே ஒரு cricket team கதை போதும். கடைசி வரைக்கும் பாருங்க, 13-ம் தானா வரும்! || One Cricket Story is Enough || big
 அதுவும், February 2026-ல மாறின புது numbers-ஓட. || With the New 2026 Numbers || tick
-பழைய video, பழைய PDF பார்த்து போனா, தப்பான answer போடுவீங்க! || Old PDF = Wrong Answer || warn
+பழைய video, பழைய PDF பாத்து போனா, தப்பான answer போடுவீங்க! || Old PDF = Wrong Answer || warn
 This is Jeeva, welcome to Money Mastery Tamil! || Money Mastery Tamil || big
 இது ஒரு educational video மட்டும் தான். எந்த fund-ஐயும் recommend பண்ணல. || Educational Video Only || 
-Unit 2, Chapter 3. இன்னைக்கு நாம 4 things பார்க்கப் போறோம். || Today: 4 Things || big
+Unit 2, Chapter 3. இன்னைக்கு நாம 4 things பாக்கப் போறோம். || Today: 4 Things || big
 (gap)
 Number 1, large, mid, small-னா என்ன? || Large, Mid, Small || list:1
 (gap)
@@ -83,7 +83,7 @@ Index 10 தான் விழுந்துச்சு. உங்க fund 14
 அதனால, factsheet-ல மீதி 20% எங்க இருக்குனு பாருங்க. || Check Where the Other 20% is || tick
 [Overlap | two shopping bags with the same items]
 இன்னொரு புது rule. Overlap. || New Rule: Overlap || big
-ஒரே fund house, value fund, contra fund ரெண்டும் வச்சிருக்கலாம். ஆனா உள்ள இருக்கிற shares 50%-க்கு மேல ஒண்ணா இருக்க கூடாது. || Value + Contra: Max 50% Same || big
+ஒரே fund house, value fund, contra fund ரெண்டும் வச்சிருக்கலாம். ஆனா உள்ள இருக்குற shares 50%-க்கு மேல ஒண்ணா இருக்க கூடாது. || Value + Contra: Max 50% Same || big
 இனி ஒவ்வொரு fund house-ம், மாசா மாசம் overlap எவ்வளவுனு website-ல போடணும். || Overlap Shown Every Month || tick
 2 funds வாங்குறதுக்கு முன்னாடி, இதை ஒரு முறை பாருங்க. Same biryani வேண்டாமே! || Avoid the Same Biryani! || compare
 [Risk ladder | ladder with labels from calm to wild]
@@ -94,7 +94,7 @@ Risk படி ஏணியில வைக்கலாம். || Risk Ladder ||
 [SIP in small cap | small plant with rain and sun]
 ELSS பத்தி ஒரு extra point. Tax saving-க்காக மட்டும் போடுறவங்க, ஒரு விஷயத்தை மறந்துடுறாங்க. || ELSS: One Thing People Forget || big
 அது ஒரு equity fund. 80% shares-ல இருக்கும். அதனால ஆட்டமும் இருக்கும். || It's 80% Equity: it Swings || warn
-அதோட, tax நன்மை எந்த tax regime-ல கிடைக்கும்னு பார்க்கணும். பழைய regime-ல தான் பொதுவா கிடைக்கும். || Tax Benefit: Usually the Old Regime || tick
+அதோட, tax நன்மை எந்த tax regime-ல கிடைக்கும்னு பாக்கணும். பழைய regime-ல தான் பொதுவா கிடைக்கும். || Tax Benefit: Usually the Old Regime || tick
 உங்க regime எது-னு தெரியாம, March கடைசியில ஓடி ஓடி ELSS போடுறது வேண்டாம். || Check Your Regime before March || warn
 [NFO names | shop boards with fancy names]
 இன்னொரு புது rule. Fund பேரு, அதோட category-ஓட match ஆகணும். || Fund Name Must Match the Category || big
@@ -115,16 +115,16 @@ Large cap, plus 12%, plus 5%. 1 into 1.12 into 1.05, 1,17,600. || Steady: +12%, 
 Average return ரெண்டும் கிட்டத்தட்ட ஒண்ணு. ஆனா முடிவு? அமைதி ஜெயிச்சது. || Similar Average. Steady Won || compare
 Small cap கெட்டதுனு அர்த்தம் இல்ல. நீண்ட வருஷமும், தைரியமும் வேணும்-னு அர்த்தம். || Small Cap Needs Years and Nerves || tick
 [Real market | person with three questions on a sticky note]
-Real life-ல ஒரு equity fund பார்த்தா, 4 questions கேளுங்க. || Before Any Equity Fund: 4 Questions || big
+Real life-ல ஒரு equity fund பாத்தா, 4 questions கேளுங்க. || Before Any Equity Fund: 4 Questions || big
 (gap)
 First, இது 13-ல எந்த பெட்டி? || Which of the 13? || list:1
 (gap)
 Second, இந்த பணம் குறைஞ்சது 5 to 7 years வேண்டாமா? || Can it Stay 5 to 7 Years? || list:2
 (gap)
-Third, ஏற்கனவே இருக்கிற fund-ஓட overlap எவ்வளவு? || Overlap with My Other Funds? || list:3
+Third, ஏற்கனவே இருக்குற fund-ஓட overlap எவ்வளவு? || Overlap with My Other Funds? || list:3
 (gap)
 Fourth, இதை ஏன் வாங்குறேன்-னு ஒரே line-ல சொல்ல முடியுமா? || Can I Say Why in One Line? || list:4
-நாலாவதுக்கு பதில், போன வருஷம் நல்லா கொடுத்துச்சு-னா, Part 4-ல பார்த்த recency bias-ஐ திரும்ப பாருங்க! || "It Did Well Last Year" = Recency Bias! || warn
+நாலாவதுக்கு பதில், போன வருஷம் நல்லா கொடுத்துச்சு-னா, Part 4-ல பாத்த recency bias-ஐ திரும்ப பாருங்க! || "It Did Well Last Year" = Recency Bias! || warn
 [Name game | five flash cards face down]
 ஒரு speed round. நான் ஒரு வரி சொல்றேன். நீங்க fund பேரு சொல்லுங்க. || Speed Round! || big
 (gap)
@@ -170,7 +170,7 @@ Growth, லாபம் உள்ளயே வளரும். || Growth: Profit
 4 pieces. 4 details. App-ல ஒரே மாதிரி 4 names வந்தா, இனிமே குழப்பம் வராது. || 4 Pieces, 4 Facts || tick
 ஒரே fund-க்கு 4 names? Direct, regular. Growth, IDCW. 2 into 2, 4! || 2 Plans × 2 Options = 4 Names || calc:2*2=4
 [Overlap maths | two circles crossing with a number inside]
-Overlap-ஐ ஒரு calculation-ல பார்க்கலாம். || Overlap in Numbers || big
+Overlap-ஐ ஒரு calculation-ல பாக்கலாம். || Overlap in Numbers || big
 உங்க கிட்ட 2 funds. ரெண்டுலயும் ஒரே company, 8%, 9%. ஆளுக்கு 50,000. || 2 Funds, ₹50,000 Each: 8% and 9% in One Company || big
 4,000, 4,500. மொத்தம் 8,500. || ₹4,000 + ₹4,500 = ₹8,500 || calc:50000*0.08+50000*0.09=8500
 1 lakh-ல 8.5%, ஒரே company-ல! || 8.5% of ₹1 Lakh in One Company || calc:8500/100000*100=8.5

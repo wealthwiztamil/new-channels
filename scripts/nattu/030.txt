@@ -27,7 +27,7 @@ Step 3, எரி. எண்ணெய் தெளிச்சு, நெரு�
 (gap)
 Step 4, தள்ளு. சூடான gas, பயங்கர வேகத்துல பின்னாடி போகும். || BLOW: Hot Gas Rushes Out || list:4
 போற வழியில, ஒரு turbine-ஐ சுத்தி விட்டுட்டு போகும். || On the Way, it Spins a TURBINE || flow
-அந்த turbine தான், முன்னாடி இருக்கிற fan-ஐ சுத்த வைக்குது! || The Turbine Turns the Front Fan! || big
+அந்த turbine தான், முன்னாடி இருக்குற fan-ஐ சுத்த வைக்குது! || The Turbine Turns the Front Fan! || big
 அதாவது, கடைசி ஆள் சம்பாதிச்சு, முதல் ஆளுக்கு சாப்பாடு போடுறார். ஒரு கூட்டு குடும்பம்! || Last One Earns, First One Eats: a Joint Family! || compare
 [Bypass | airflow going around the core in blue]
 ஒரு ஆச்சரியம். உள்ள போற காத்துல, எரியுற இடத்துக்கு எவ்வளவு போகுது? || How Much Air Goes to the Fire? || quiz:Only 10%
@@ -69,7 +69,7 @@ Chennai மேல engine நின்னா, கிட்டத்தட்ட P
 2009-ல, New York-ல பறவைகள் மோதி ரெண்டு engine-ம் நின்னுச்சு. Pilot ஆத்துல இறக்கினார். 155 persons-ம் பிழைச்சாங்க! || 2009, New York: Landed on a River. All 155 Survived! || big
 [Bird | test lab with a gelatin block fired at an engine]
 பறவை மோதினா என்ன ஆகும்-னு எப்படி சோதிக்கிறாங்க? || How do They Test Bird Hits? || big
-ஓடுற engine உள்ள, பறவை அளவு எடையை வேகமா எறிஞ்சு பார்ப்பாங்க. || Bird Weight Fired into a Running Engine || flow
+ஓடுற engine உள்ள, பறவை அளவு எடையை வேகமா எறிஞ்சு பாப்பாங்க. || Bird Weight Fired into a Running Engine || flow
 தண்ணி, ஐஸ் கட்டியும் கொட்டுவாங்க. || Water and Ice Too || list
 ஒரு blade உடைஞ்சா கூட, துண்டு வெளிய பறக்காம, உறை பிடிச்சு வைக்கணும். || A Broken Blade Must Stay Inside the Case || tick
 இதெல்லாம் pass ஆனா தான், உங்களை ஏத்திக்கும்! || Only Then can it Carry You! || big
@@ -101,7 +101,7 @@ Number 3, oxygen mask வந்தா, முதல்ல உங்களுக�
 Number 4, power bank கைப்பையில மட்டும். Check in bag-ல போடாதீங்க. || Power Bank: Cabin Bag Only || warn
 (gap)
 Number 5, காது அடைச்சா, கொட்டாவி விடுங்க, இல்ல chocolate சப்புங்க. || Ears Blocked? Yawn or Suck a Sweet || list:5
-குலுக்கல் பயமா இருக்கா? அது காத்துல இருக்கிற மேடு பள்ளம். இறக்கை அதுக்கு மேல வளைஞ்சு கொடுக்கும். || Bumps are Potholes in the Air. Wings Bend || compare
+குலுக்கல் பயமா இருக்கா? அது காத்துல இருக்குற மேடு பள்ளம். இறக்கை அதுக்கு மேல வளைஞ்சு கொடுக்கும். || Bumps are Potholes in the Air. Wings Bend || compare
 [Reverse | landing plane with engine doors open, spray on runway]
 விமானம் இறங்கினதும், engine திடீர்னு சத்தம் அதிகமாகுமே, ஏன்? || Why does the Engine Roar After Landing? || big
 இப்போ அது விமானத்தை நிறுத்த உதவுது! Reverse thrust. || It's Helping to STOP: Reverse Thrust || big
@@ -115,8 +115,8 @@ Engine எதிர் பக்கம் சுத்தாது. பக்க
 Bike-க்கு self start motor மாதிரி! || Like Your Bike's Self Start! || compare
 [Care | engineer with a torch and a tiny camera inside an engine]
 இதை எப்படி பராமரிக்கிறாங்க? || How is it Cared For? || big
-ஒவ்வொரு பயணத்துக்கு முன்னாடியும், வெளிய சுத்தி பார்ப்பாங்க. || Checked Before Every Flight || list:1
-உள்ள ஒரு குட்டி camera-ஐ விட்டு பார்ப்பாங்க. நமக்கு endoscopy மாதிரி! || Tiny Camera Inside, like an Endoscopy! || list:2
+ஒவ்வொரு பயணத்துக்கு முன்னாடியும், வெளிய சுத்தி பாப்பாங்க. || Checked Before Every Flight || list:1
+உள்ள ஒரு குட்டி camera-ஐ விட்டு பாப்பாங்க. நமக்கு endoscopy மாதிரி! || Tiny Camera Inside, like an Endoscopy! || list:2
 பறக்கும்போதே, engine தன் health report-ஐ கீழ அனுப்பிட்டே இருக்கும்! || It Sends Its Health Report While Flying! || big
 [Recap | small icons of all thirty topics flying past]
 30 days. 30 machines, செடிகள், உயிர்கள்! || 30 Days: Machines, Plants, Living Things! || big
@@ -128,5 +128,5 @@ Bike engine-ல ஆரம்பிச்சோம். Jet engine-ல முட�
 Summary. இழு, அழுத்து, எரி, தள்ளு! || Suck, Squeeze, Bang, Blow! || big
 Engine தள்ளும், இறக்கை தூக்கும். || Engine Pushes, Wing Lifts || list
 இந்த 30-ல, உங்களுக்கு ரொம்ப பிடிச்சது எது? Comment பண்ணுங்க! || Your Favourite of the 30? || big
-அடுத்த மாசம், எதை பிரிச்சு பார்க்கலாம்? நீங்க சொல்லுங்க, நான் திறக்கிறேன்! || What Should We Open Next Month? || big
+அடுத்த மாசம், எதை பிரிச்சு பாக்கலாம்? நீங்க சொல்லுங்க, நான் திறக்கிறேன்! || What Should We Open Next Month? || big
 Subscribe and Follow பண்ண மறக்காதீங்க. Thank you! || Subscribe & Follow || big

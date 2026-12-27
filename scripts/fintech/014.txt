@@ -7,12 +7,12 @@ Fund-ஐ வித்தீங்க. 1 lakh rupees. ஒரு வாரம் �
 நீங்க என்ன பண்ணுவீங்க? Agent-க்கு phone பண்ணி கெஞ்சுவீங்க. || Beg the Agent? || 
 வேண்டாம்! அவங்க உங்களுக்கு இவ்வளவு லேட்டுக்கு வட்டி கட்டணும். 15%! || They Owe You Interest: 15%! || big
 இது SEBI rule. நிறைய பேருக்கு தெரியாது. || A SEBI Rule Most People Miss || 
-இன்னைக்கு உங்க 8 rights-ஐயும், complaint கொடுக்கிற 4 steps-ஐயும் பார்க்கலாம். || 8 Rights + 4 Complaint Steps || big
+இன்னைக்கு உங்க 8 rights-ஐயும், complaint கொடுக்கிற 4 steps-ஐயும் பாக்கலாம். || 8 Rights + 4 Complaint Steps || big
 இது exam-க்கும் வரும், உங்க பாக்கெட்டுக்கும் உதவும். || For the Exam and Your Pocket || 
 This is Jeeva, welcome to Money Mastery Tamil! || Money Mastery Tamil || big
 இது ஒரு educational video மட்டும் தான். எந்த fund-ஐயும் recommend பண்ணல. || Educational Video Only || 
 NISM Series 5A, Unit 4, Chapter 1. || Unit 4, Chapter 1 || big
-இன்னைக்கு நாம 4 things பார்க்கப் போறோம். || Today: 4 Things || big
+இன்னைக்கு நாம 4 things பாக்கப் போறோம். || Today: 4 Things || big
 (gap)
 Number 1, யார் யாரை கட்டுப்படுத்துறாங்க? || Who Controls Whom? || list:1
 (gap)
@@ -48,7 +48,7 @@ Second, market-ஐ வளர்க்கிறது. || Develop the Market || l
 Third, ஒழுங்குபடுத்துறது. || Regulate it || list:3
 P D R. Pappadam, Dal, Rice! || P-D-R: Pappadam, Dal, Rice! || big
 ஒண்ணு ஞாபகம் வச்சுக்கோங்க. SEBI, fund-ஐ approve பண்ணிடுச்சு-னா, அது லாபம் தரும்-னு அர்த்தம் இல்ல. || SEBI Approval ≠ Profit Guarantee || warn
-Driving licence இருக்கிற எல்லாரும், நல்லா ஓட்டுவாங்க-னு அர்த்தமா? அதே மாதிரி. || Like a Driving Licence || compare
+Driving licence இருக்குற எல்லாரும், நல்லா ஓட்டுவாங்க-னு அர்த்தமா? அதே மாதிரி. || Like a Driving Licence || compare
 [2 Rights A | charter paper with ticks]
 Number 2. உங்க 8 rights. Screenshot எடுங்க! || Your 8 Rights || big
 (gap)
@@ -77,11 +77,11 @@ Right 7. 75% unit holders ஒண்ணு சேர்ந்தா, AMC-யை�
 (gap)
 Right 8. Nominee போடுற உரிமை. || Right to Nominate || list:8
 75% எப்படி கணக்கு போடுறது? ஆட்களை எண்ணி இல்ல. Units-ஐ எண்ணி. || 75% of Units, not People || warn
-1,000 units இருக்கிற fund-ல, 750 units வச்சிருக்கிறவங்க சம்மதிக்கணும். || 1,000 Units → 750 || calc:1000*0.75=750
+1,000 units இருக்குற fund-ல, 750 units வச்சிருக்கிறவங்க சம்மதிக்கணும். || 1,000 Units → 750 || calc:1000*0.75=750
 [Not rights | crossed out signs on a board]
 உரிமை இல்லாத 2 things-ஐயும் தெரிஞ்சுக்கோங்க. || 2 Things You Can't Claim || big
 (gap)
-First, நஷ்டம் ஆச்சு, பணத்தை திருப்பி கொடு-னு கேட்க முடியாது. || No Refund for Market Loss || list:1
+First, நஷ்டம் ஆச்சு, பணத்தை திருப்பி கொடு-னு கேக்க முடியாது. || No Refund for Market Loss || list:1
 (gap)
 Second, இந்த share-ஐ வாங்கு-னு fund manager-க்கு சொல்ல முடியாது. || Can't Tell the Manager What to Buy || list:2
 [Duties | person reading before signing]
@@ -102,7 +102,7 @@ PMLA-னா? கருப்பு பணம் உள்ள வராம தட
 NRI-யும் வாங்கலாம். அதுக்கு NRE, இல்ல NRO account வேணும். || NRI: NRE or NRO Account || tick
 [Nominee | three name cards on a family tree]
 Nominee பத்தி கொஞ்சம் ஆழமா. || More on Nominees || big
-Nominee, பணத்தோட owner இல்ல. பணத்தை வாங்கி, சட்டப்படி உரியவங்க கிட்ட சேர்க்கிற ஆள். || Nominee = Caretaker, not Always Owner || compare
+Nominee, பணத்தோட owner இல்ல. பணத்தை வாங்கி, சட்டப்படி உரியவங்க கிட்ட சேக்குற ஆள். || Nominee = Caretaker, not Always Owner || compare
 Will எழுதியிருந்தா, அது தான் முடிவு பண்ணும். || A Will Decides || tick
 ஆனா nominee இல்லனா, குடும்பம் மாசக்கணக்குல அலையணும். 2 minutes வேலை, இன்னைக்கே பண்ணுங்க. || No Nominee = Months of Running || warn
 [3 Complaint | staircase with four doors]
@@ -113,7 +113,7 @@ Step 1. AMC, இல்ல RTA-வோட customer care. Mail-ல அனுப்�
 Step 2. SCORES. SEBI-யோட complaint website. scores.sebi.gov.in. || Step 2: scores.sebi.gov.in || list:2
 அவங்களுக்கு 21 days time. || They Get 21 Days || big
 (gap)
-Step 3. பதில் பிடிக்கலயா? 15 days-க்குள்ள review கேளுங்க. முதல்ல AMFI மாதிரி அமைப்பு பார்க்கும். அப்புறமும் பிடிக்கலனா, SEBI-யே பார்க்கும். || Step 3: Review in 15 Days, then SEBI || list:3
+Step 3. பதில் பிடிக்கலயா? 15 days-க்குள்ள review கேளுங்க. முதல்ல AMFI மாதிரி அமைப்பு பாக்கும். அப்புறமும் பிடிக்கலனா, SEBI-யே பாக்கும். || Step 3: Review in 15 Days, then SEBI || list:3
 (gap)
 Step 4. Smart ODR. Online-லயே சமரசம், நடுவர் தீர்ப்பு. || Step 4: Smart ODR Online || list:4
 Numbers ஞாபகம் வச்சுக்க. 21, 15, 15. || 21 → 15 → 15 || big
@@ -134,7 +134,7 @@ Advertisement-க்கும் SEBI rules இருக்கு. TV-ல வே
 Mutual fund investments are subject to market risks-னு. அது சும்மா இல்ல, கட்டாயம். || The Risk Line is Compulsory || tick
 Celebrity வந்து, இந்த fund-ஐ வாங்குங்க-னு சொல்ல முடியாது. || No Celebrity can Push One Scheme || warn
 பழைய return காட்டினா, benchmark-ஓட சேர்த்து காட்டணும். || Past Return Shown with the Benchmark || tick
-அதனால, benchmark இல்லாம return மட்டும் காட்டுற poster பார்த்தா, சந்தேகப்படுங்க. || Return without Benchmark? Doubt it || warn
+அதனால, benchmark இல்லாம return மட்டும் காட்டுற poster பாத்தா, சந்தேகப்படுங்க. || Return without Benchmark? Doubt it || warn
 [Unclaimed | dusty envelope in a cupboard]
 ஒரு interesting topic. Unclaimed amount. || Unclaimed Money || big
 Address மாறினதால, பணம் சேராம நிக்கும். அதை fund house தனியா ஒரு safe scheme-ல வைக்கும். || Kept in a Separate Safe Scheme || 
@@ -142,12 +142,12 @@ Address மாறினதால, பணம் சேராம நிக்க�
 SEBI 2025-ல ஆரம்பிச்ச free platform இது. || Free Platform, Started in 2025 || big
 10 minutes தேடல். யாருக்கு தெரியும், மறந்த பணம் கிடைக்கலாம்! || 10 Minutes: You May Find Forgotten Money! || big
 [Case day | long calendar strip with a complaint letter moving along]
-ஒரு complaint-ஓட முழு பயணத்தை, தேதியோட பார்க்கலாம். || A Complaint's Journey with Dates || big
+ஒரு complaint-ஓட முழு பயணத்தை, தேதியோட பாக்கலாம். || A Complaint's Journey with Dates || big
 கீதா madam, March 2-ல units வித்தாங்க. 3 working days ஆகியும் பணம் வரல. || Geetha Sold on 2 March. No Money in 3 Working Days || flow
 March 9. Fund house-க்கு mail. Folio number, transaction number போட்டு. || 9 March: Mail to the Fund House || list:1
 பதில் வரல. March 20. SCORES-ல complaint. || 20 March: SCORES Complaint || list:2
 21 calendar days-க்குள்ள fund house பதில் சொல்லணும். April 10. || Reply Due in 21 Days: 10 April || calc:20+21-31=10
-திருப்தி இல்லனா? 15 days-க்குள்ள மறுபரிசீலனை கேட்கலாம். April 25. || Not Happy? Ask for Review by 25 April || calc:10+15=25
+திருப்தி இல்லனா? 15 days-க்குள்ள மறுபரிசீலனை கேக்கலாம். April 25. || Not Happy? Ask for Review by 25 April || calc:10+15=25
 அதுக்கு அப்புறமும் இல்லனா, Smart ODR. || Still No? Smart ODR || flow
 முக்கியம். ஒவ்வொரு தேதியையும், பதிலையும் ஒரே file-ல வைங்க. || Keep Every Date and Reply in One File || tick
 கீதா-வுக்கு 2 lakh, 10 days late. 15% interest எவ்வளவு? || ₹2 Lakh, 10 Days Late, 15%? || quiz:₹822

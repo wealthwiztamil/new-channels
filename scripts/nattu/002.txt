@@ -7,43 +7,43 @@
 இதே விதை, சில மாசத்துல உங்களுக்கு 3 kilos தக்காளி தரலாம். || Can Give 3 kg of Tomatoes || big
 அதாவது அதோட எடையை விட 10 lakh மடங்கு! || 30,00,000 mg ÷ 3 mg = 10 Lakh Times || calc:3000000/3=1000000
 இவ்வளவும் எங்க இருந்து வந்துச்சு? மண்ணுல இருந்தா? இல்ல! || From the Soil? No! || big
-பதில் உங்களுக்கு ஆச்சரியமா இருக்கும். உள்ள போய் பார்க்கலாம். || Let's Look Inside || 
+பதில் உங்களுக்கு ஆச்சரியமா இருக்கும். உள்ள போய் பாக்கலாம். || Let's Look Inside || 
 Welcome to Nattu Boltu! || Nattu Boltu || big
 [Inside seed | giant cutaway of a tomato seed with a curled baby plant]
-முதல்ல விதையை வெட்டி பார்க்கலாம். உள்ள 3 things இருக்கு. || Inside: 3 Things || big
+முதல்ல விதையை வெட்டி பாக்கலாம். உள்ள 3 things இருக்கு. || Inside: 3 Things || big
 (gap)
 Number 1, baby plant. சுருண்டு தூங்கிட்டு இருக்கு. ஆமா, விதைக்குள்ள ஏற்கனவே ஒரு குட்டி செடி இருக்கு! || Baby Plant, Asleep || list:1
 (gap)
 Number 2, food. அந்த குட்டி செடிக்கு முதல் சில நாளைக்கு சாப்பாடு. || Food Store || list:2
 (gap)
-Number 3, coat. வெளிய இருக்கிற கவசம். || Seed Coat || list:3
+Number 3, coat. வெளிய இருக்குற கவசம். || Seed Coat || list:3
 ஒரு tiffin box எடுத்துட்டு பயணம் போற குழந்தை மாதிரி. || A Child with a Tiffin Box || compare
 [Germination | seed in dark moist soil, white root coming out]
 இப்போ அந்த குழந்தை எப்படி எழுந்திரிக்குது? || How does it Wake Up? || big
 Alarm என்ன தெரியுமா? தண்ணி. || The Alarm = Water || big
 விதை தண்ணியை உறிஞ்சும். உப்பும். கவசம் உடையும். || Water In → Swells → Coat Breaks || flow
-உள்ள இருக்கிற சாப்பாடு sugar-ஆ மாறும். அந்த சக்தியில முதல்ல வேர் வெளிய வரும். || Food → Sugar → First Root || flow
+உள்ள இருக்குற சாப்பாடு sugar-ஆ மாறும். அந்த சக்தியில முதல்ல வேர் வெளிய வரும். || Food → Sugar → First Root || flow
 ஏன் முதல்ல வேர்? ஏன் இலை இல்ல? || Why Root First? || big
 ஏன்னா tiffin box சீக்கிரம் தீர்ந்துடும். தண்ணி குடிக்க முதல்ல ஒரு வழி வேணும். || It Needs Water First || 
 நம்ம ஊர் சூட்டுல, சுமார் 1 week-ல முளைச்சு மேல வந்துடும். || Sprouts in about 1 Week || tick
 ஒரு ஆச்சரியம். விதையை தலைகீழா போட்டாலும், வேர் கீழ தான் போகும். அதுக்கு எப்படி தெரியும்? || Planted Upside Down? Root Still goes Down || big
-வேர் நுனியில சின்ன சின்ன கனமான துகள்கள் இருக்கு. அது கீழ விழுற பக்கம் தான், வேருக்கு கீழ். நம்ம காதுல balance இருக்கிற மாதிரி. || Tiny Weights Show the Way Down || 
+வேர் நுனியில சின்ன சின்ன கனமான துகள்கள் இருக்கு. அது கீழ விழுற பக்கம் தான், வேருக்கு கீழ். நம்ம காதுல balance இருக்குற மாதிரி. || Tiny Weights Show the Way Down || 
 [Leaf factory | sunlit leaf, cutaway with small green rooms]
 முளைச்சதும், முதல் 2 இலை வரும். இப்போ factory open. || First 2 Leaves: Factory Opens || big
 ஆரம்பத்துல கேட்ட கேள்வி ஞாபகம் இருக்கா? 3 kilo எங்க இருந்து வந்துச்சு? || Where did 3 kg Come From? || big
 பெரும்பகுதி தண்ணி. தக்காளியில சுமார் 94% தண்ணி தான். || Tomato: about 94% Water || 
 3,000 grams into 0.94, 2,820 grams தண்ணி! || 3,000 × 0.94 = 2,820 g Water || calc:3000*0.94=2820
 மிச்சம் 180 grams. அதுவும் பெரும்பாலும் காத்துல இருந்து! || Other 180 g: Mostly from Air! || calc:3000-2820=180
-இலை, காத்துல இருக்கிற carbon dioxide-ஐ எடுக்கும். வேர் தண்ணியை அனுப்பும். சூரிய ஒளி சக்தி கொடுக்கும். || CO2 + Water + Sunlight → Sugar || flow
+இலை, காத்துல இருக்குற carbon dioxide-ஐ எடுக்கும். வேர் தண்ணியை அனுப்பும். சூரிய ஒளி சக்தி கொடுக்கும். || CO2 + Water + Sunlight → Sugar || flow
 மண்ணு என்ன கொடுக்குது? உப்பு மாதிரி. கொஞ்சம் தான், ஆனா அது இல்லனா சமையல் இல்ல. || Soil Gives Minerals: Little, but Needed || compare
 [Pump | cutaway of a stem with water rising in thin pipes]
-அடுத்த கேள்வி. Motor இல்லாம, வேர்ல இருக்கிற தண்ணி மேல எப்படி போகுது? || Water Goes Up without a Motor? || big
+அடுத்த கேள்வி. Motor இல்லாம, வேர்ல இருக்குற தண்ணி மேல எப்படி போகுது? || Water Goes Up without a Motor? || big
 இலையில கோடிக்கணக்கான சின்ன ஓட்டைகள் இருக்கு. அது வழியா தண்ணி ஆவியா போகும். || Tiny Holes Let Water Out || 
-மேல ஒரு துளி போனா, அது கீழ இருக்கிற துளியை இழுக்கும். Straw-ல juice குடிக்கிற மாதிரி. || Like Juice in a Straw || big
+மேல ஒரு துளி போனா, அது கீழ இருக்குற துளியை இழுக்கும். Straw-ல juice குடிக்கிற மாதிரி. || Like Juice in a Straw || big
 அதனால தான், வெயில் அதிகமான நேரத்துல செடி வாடுது. குடிக்கிறதை விட வெளிய போறது அதிகம். || Hot Afternoon: More Out than In || warn
 சாயங்காலம் தானா நிமிர்ந்துடுச்சுனா பயப்பட வேண்டாம். காலையிலயும் வாடி இருந்தா தான் problem. || Droopy in the Morning = Problem || tick
 [Root | cutaway of soil with fine white root hairs]
-மண்ணுக்கு கீழ என்ன நடக்குதுனும் பார்க்கலாம். || Under the Soil || big
+மண்ணுக்கு கீழ என்ன நடக்குதுனும் பாக்கலாம். || Under the Soil || big
 வேர் நுனிக்கு பக்கத்துல, முடி மாதிரி மெல்லிய இழைகள். Root hairs. தண்ணி குடிக்கிறது பெரிய வேர் இல்ல, இது தான். || Root Hairs Drink the Water || 
 அதனால தான், செடியை பிடுங்கி நட்டா சில நாள் வாடுது. அந்த முடிகள் அறுந்துடும். || Pulled Out = Root Hairs Break || warn
 மாத்தி நடும்போது மண்ணோட சேர்த்து எடுங்க. சாயங்கால நேரத்துல நடுங்க. || Move with Soil, in the Evening || tick
@@ -80,10 +80,10 @@ N, nitrogen. இலைக்கு. || N: Leaves || list:N
 P, phosphorus. வேருக்கும் பூவுக்கும். || P: Roots and Flowers || list:P
 K, potassium. பழத்துக்கும், செடியோட பலத்துக்கும். || K: Fruit and Strength || list:K
 செடி பச்சை பசேல்னு இருக்கு, ஆனா பூவே இல்லையா? Nitrogen அதிகமாகிடுச்சுனு அர்த்தமா இருக்கலாம். || All Leaves, No Flowers? Too Much N || warn
-வீட்டுல இருக்கிற மக்கிய காய்கறி கழிவு, மண்புழு உரம், ரெண்டுமே நல்லது. மக்காத கழிவை நேரா போடாதீங்க. வேர் சூடாகிடும். || Use Compost, not Fresh Waste || tick
+வீட்டுல இருக்குற மக்கிய காய்கறி கழிவு, மண்புழு உரம், ரெண்டுமே நல்லது. மக்காத கழிவை நேரா போடாதீங்க. வேர் சூடாகிடும். || Use Compost, not Fresh Waste || tick
 [Saving seeds | tomato seeds drying on paper]
 அடுத்த வருஷத்துக்கு விதை எடுக்கலாமா? எடுக்கலாம். || Save Your Own Seeds || big
-நல்லா பழுத்த ஒரு தக்காளி. விதையை தண்ணியில 2 to 3 days ஊற வைங்க. மேல இருக்கிற வழுவழுப்பு போயிடும். || Soak 2 to 3 Days || list:1
+நல்லா பழுத்த ஒரு தக்காளி. விதையை தண்ணியில 2 to 3 days ஊற வைங்க. மேல இருக்குற வழுவழுப்பு போயிடும். || Soak 2 to 3 Days || list:1
 கழுவி, நிழல்ல காய வச்சு, paper cover-ல போட்டு date எழுதுங்க. || Wash, Dry in Shade, Write the Date || list:2
 Hybrid தக்காளியா இருந்தா, அடுத்த செடி அதே மாதிரி வராம போகலாம். நாட்டு ரகத்துல வரும். || Hybrid Seeds may not Match || warn
 [Problem | tomato with a dark sunken patch at the bottom]

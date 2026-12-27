@@ -12,7 +12,7 @@ Mutual fund distributor-ஓட வருமானமும், இதே மா�
 This is Jeeva, welcome to Money Mastery Tamil! || Money Mastery Tamil || big
 இது ஒரு educational video மட்டும் தான். வருமானத்துக்கு guarantee இல்ல. || Educational Only. No Income Guarantee ||
 NISM Series 5A, Unit 6. Fund distribution. || Unit 6: Distribution || big
-இன்னைக்கு நாம 5 things பார்க்கப் போறோம். || Today: 5 Things || big
+இன்னைக்கு நாம 5 things பாக்கப் போறோம். || Today: 5 Things || big
 (gap)
 Number 1, யார் யார் விக்கிறாங்க? || Who Sells Funds? || list:1
 (gap)
@@ -28,7 +28,7 @@ Number 5, exam questions. || Exam Questions || list:5
 Number 1. ஒரு soap வாங்கணும்னா, எங்கெல்லாம் வாங்கலாம்? மளிகை கடை, supermarket, online. || Soap: Shop, Supermarket, Online || compare
 Fund-ம் அதே தான். || Funds are the Same || big
 (gap)
-தனி நபர்கள். உங்க ஊர்ல இருக்கிற distributor. || Individual Distributors || list:1
+தனி நபர்கள். உங்க ஊர்ல இருக்குற distributor. || Individual Distributors || list:1
 (gap)
 Banks. || Banks || list:2
 (gap)
@@ -45,7 +45,7 @@ Step 1, NISM Series 5A exam pass. 100 questions, 50 marks. || Pass NISM V-A || l
 (gap)
 Step 2, AMFI-ல register பண்ணி, ARN வாங்கணும். AMFI Registration Number. || Get an ARN from AMFI || list:2
 (gap)
-Step 3, KYD. Know Your Distributor. உங்க அடையாளம், address சரிபார்ப்பு. || KYD Check || list:3
+Step 3, KYD. Know Your Distributor. உங்க அடையாளம், address சரிபாப்பு. || KYD Check || list:3
 (gap)
 Step 4, ஒவ்வொரு fund house-ஓடயும் empanel ஆகணும். || Empanel with Fund Houses || list:4
 ARN, ஒரு வண்டி number plate மாதிரி. அது இல்லாம road-ல போக முடியாது. || ARN = Number Plate || compare
@@ -71,7 +71,7 @@ Calculator! Trail 0.8%-னு ஒரு உதாரணம். Fund-க்கு
 50 customers, ஒவ்வொருத்தரும் மாசம் 3,000 rupees SIP. || 50 Customers × ₹3,000 SIP || big
 மாசம் 1 lakh 50 thousand வருது. வருஷத்துக்கு 18 lakh. || ₹1.5 Lakh a Month, ₹18 Lakh a Year || calc:50*3000*12=1800000
 முதல் வருஷ கடைசியில, 18 lakh. Trail, 14,400. மாசத்துக்கு 1,200 rupees தான்! || End of Year 1: ₹1,200 a Month || calc:1800000*0.008/12=1200
-5 years-ல, வளர்ச்சி இல்லாம பார்த்தாலும், 90 lakh. || Year 5: ₹90 Lakh, No Growth || calc:18*5=90
+5 years-ல, வளர்ச்சி இல்லாம பாத்தாலும், 90 lakh. || Year 5: ₹90 Lakh, No Growth || calc:18*5=90
 90 lakh-ல 0.8%, 72,000. மாசத்துக்கு 6,000 rupees. || ₹72,000 a Year = ₹6,000 a Month || calc:9000000*0.008/12=6000
 1 crore AUM இருந்தா, மாசம் சுமார் 6,667. || ₹1 Crore AUM = ₹6,667 a Month || calc:10000000*0.008/12=6667
 Shortcut. AUM crore into 6,667. 3 crore-னா, 20,000. || ₹3 Crore = ₹20,000 a Month || calc:3*6666.67=20000
@@ -94,7 +94,7 @@ Calculation. ஒரு அக்கா மாசம் 5,000 SIP ஆரம்ப
 2,000 தான். Limit! || Capped at ₹2,000 || tick
 சின்ன ஊர், அதோட பெண். 2 times கிடைக்குமா? கிடைக்காது. ஒரு முறை தான். || Small Town AND Woman: Only Once || warn
 [Gone | old receipt with a line struck through]
-பழைய books-ல இருக்கிற ஒண்ணை மறந்துடுங்க. Transaction charge. || Old Books: Transaction Charge || big
+பழைய books-ல இருக்குற ஒண்ணை மறந்துடுங்க. Transaction charge. || Old Books: Transaction Charge || big
 10,000 rupees-க்கு மேல போட்டா, 100, 150 rupees பிடிப்பாங்க-னு இருக்கும். || ₹100, ₹150 on ₹10,000+ ||
 2025 August-ல அதை SEBI எடுத்துடுச்சு. || Removed in August 2025 || warn
 Exam-க்கு போறதுக்கு முன்னாடி, NISM website-ல latest workbook-ஐ பாருங்க. || Check the Latest NISM Workbook || tick
@@ -130,7 +130,7 @@ Customer phone பண்ணுவார். எல்லாத்தையும
 மழை பெய்யும்போது குடை கொடுக்கிறவர் தான், ஞாபகத்துல நிப்பார். || They Remember Who Held the Umbrella || compare
 Calculation. 200 customers இருந்து, பயத்துல 40 customers வெளிய போனா, உங்க வருமானமும் 20% போகும். || 40 of 200 Leave = 20% of Income Gone || calc:40/200*100=20
 [Growth | small tree growing across three frames]
-அதே 90 lakh உதாரணத்தை, 10% growth-ஓட பார்த்தா? || With 10% Growth a Year? || big
+அதே 90 lakh உதாரணத்தை, 10% growth-ஓட பாத்தா? || With 10% Growth a Year? || big
 மாசம் 1.5 lakh SIP, 5 years, சுமார் 1 crore 16 lakh. || ₹1.5 Lakh a Month, 5 Years ≈ ₹1.16 Crore || calc:1.5*((1+0.1/12)**60-1)/(0.1/12)=116.2
 Trail, மாசம் சுமார் 7,750. || Trail ≈ ₹7,750 a Month || calc:11620000*0.008/12=7747
 10 years-னா? சுமார் 3 crore 7 lakh. மாசம் சுமார் 20,500. || 10 Years: ₹3.07 Crore ≈ ₹20,500 a Month || calc:1.5*((1+0.1/12)**120-1)/(0.1/12)=307.3
@@ -140,7 +140,7 @@ Trail, மாசம் சுமார் 7,750. || Trail ≈ ₹7,750 a Month |
 Distributor, investment adviser. ரெண்டும் ஒண்ணா? || Distributor = Adviser? || quiz:No
 (gap)
 இல்ல. Distributor, medical shop மாதிரி. பொருளை விளக்கி கொடுப்பார். வருமானம் company கிட்ட இருந்து. || Distributor: Pharmacy, Paid by the Company || compare
-Adviser, doctor மாதிரி. உங்களை பார்த்து, உங்களுக்காக plan போடுவார். Fees நீங்க கொடுப்பீங்க. || Adviser: Doctor, Paid by You || compare
+Adviser, doctor மாதிரி. உங்களை பாத்து, உங்களுக்காக plan போடுவார். Fees நீங்க கொடுப்பீங்க. || Adviser: Doctor, Paid by You || compare
 Adviser ஆக, SEBI registration வேணும். NISM 10A, 10B exams. || Adviser: SEBI Registration, 10A + 10B || big
 ஒரே customer-க்கு, ரெண்டு வேலையும் சேர்த்து பண்ண கூடாது. || Not Both for the Same Customer || warn
 [Day | wall clock with a distributor's daily tasks]
@@ -158,7 +158,7 @@ Adviser ஆக, SEBI registration வேணும். NISM 10A, 10B exams. || Ad
 பாருங்க. இதுல "எந்த share ஏறும்"-ங்கிற வேலையே இல்ல! || No "Which Share will Rise" Anywhere! || big
 இது பணத்தோட வேலை இல்ல. மனுஷங்களோட வேலை. || It's a People Job || big
 [Cost | small notebook of monthly expenses]
-செலவும் பார்க்கணும். மாசம் எவ்வளவு ஆகும்? || The Costs || big
+செலவும் பாக்கணும். மாசம் எவ்வளவு ஆகும்? || The Costs || big
 Phone, internet, 1,000. பயணம், 2,000. Software, 500. || ₹1,000 + ₹2,000 + ₹500 || calc:1000+2000+500=3500
 மாசம் 3,500. முதல் வருஷ trail 1,200 தான்! || Costs ₹3,500, Trail ₹1,200 in Year 1 || compare
 அதாவது முதல் வருஷம் கையில இருந்து போகும். மாசம் 2,300. || First Year: −₹2,300 a Month || calc:3500-1200=2300

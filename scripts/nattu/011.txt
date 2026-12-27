@@ -4,9 +4,9 @@
 # src: https://iocl.com/download/Citizen_Charter_RO.pdf ; https://weightnmeasures.delhi.gov.in/faqs?page=2
 [Hook | petrol pump display with numbers rolling]
 100 rupees-க்கு petrol போட்டீங்க. உண்மையிலயே 100 rupees-க்கு தான் விழுந்துச்சா? || Did You Really Get ₹100 of Petrol? || big
-நீங்க பார்க்கிறது ஒரு number மட்டும் தான். Tank உள்ள என்ன போச்சுனு தெரியாது. || You See Only a Number || 
+நீங்க பாக்கிறது ஒரு number மட்டும் தான். Tank உள்ள என்ன போச்சுனு தெரியாது. || You See Only a Number || 
 அந்த number எங்க இருந்து வருது? யாராவது அதை மாத்த முடியுமா? || Where does the Number Come From? || big
-இன்னைக்கு அந்த machine-ஐ திறந்து பார்க்கலாம். || Let's Open the Machine || 
+இன்னைக்கு அந்த machine-ஐ திறந்து பாக்கலாம். || Let's Open the Machine || 
 கடைசியில, சந்தேகம் வந்தா அங்கயே check பண்ண 5 rights-ம் சொல்றேன். || Your 5 Rights || tick
 Welcome to Nattu Boltu! || Nattu Boltu || big
 [Underground | cutaway of a petrol station with tanks below]
@@ -16,7 +16,7 @@ Bunk-ல petrol எங்க இருக்கு? உங்க காலுக
 [Parts | cutaway of a dispenser: pump, filter, meter, pulser, display]
 Machine உள்ள 5 parts. || Inside the Machine: 5 Parts || big
 (gap)
-Number 1, pump. அடியில இருக்கிற petrol-ஐ மேல இழுக்கும். || Pump || list:1
+Number 1, pump. அடியில இருக்குற petrol-ஐ மேல இழுக்கும். || Pump || list:1
 (gap)
 Number 2, filter. தூசியை தடுக்கும். || Filter || list:2
 (gap)
@@ -51,7 +51,7 @@ Number 2, 5 litre can. ஒவ்வொரு bunk-லயும், seal போ�
 Number 3, filter paper. Nozzle வாயை துடைச்சுட்டு, ஒரு சொட்டு petrol-ஐ paper-ல விடுங்க. சுமார் 2 minutes-ல ஆவியாகணும். || Filter Paper Test: 2 Minutes || list:3
 கறை இருந்தா, கலப்படமா இருக்கலாம். லேசான pink நிறம் மட்டும் இருந்தா, அது petrol-ஓட நிறம். || Stain = Doubt. Light Pink = Normal || compare
 (gap)
-Number 4, density. அன்னைய density-ஐ board-ல, இல்ல bill-ல பார்க்கலாம். || Check the Day's Density || list:4
+Number 4, density. அன்னைய density-ஐ board-ல, இல்ல bill-ல பாக்கலாம். || Check the Day's Density || list:4
 (gap)
 Number 5, bill. கேட்டு வாங்குங்க. Bill இல்லாம புகார் கொடுக்கிறது கஷ்டம். || Always Take the Bill || list:5
 [Tricks | attendant distracting a rider, display half covered]
@@ -62,7 +62,7 @@ Zero பண்ணாம, 200-ல இருந்து 500 வரைக்கு
 மொத்தம் விழுந்தது 500. ஆனா முதல்ல 200, அப்புறம் 500-னு சொல்லி, 700 கேப்பார்! || Got ₹500, Asked for ₹700! || warn
 (gap)
 Trick 2. பேச்சு கொடுக்கிறது. Card இருக்கா, app இருக்கா-னு கேட்டு, உங்க கண்ணை display-ல இருந்து திருப்புறது. || Distraction || list:2
-மருந்து ஒண்ணு தான். Bike-ல இருந்து இறங்கி, display-ஐ பார்த்துட்டு நில்லுங்க. || Get Down and Watch the Display || tick
+மருந்து ஒண்ணு தான். Bike-ல இருந்து இறங்கி, display-ஐ பாத்துட்டு நில்லுங்க. || Get Down and Watch the Display || tick
 [Myths | sunrise clock and round number tags crossed out]
 2 நம்பிக்கைகளை check பண்ணலாம். || 2 Beliefs, Checked || big
 (gap)
@@ -83,17 +83,17 @@ Tank full பண்ணுங்க. Kilometre எழுதுங்க. அட�
 அங்க camera இல்ல, computer இல்ல! || No Camera, No Computer! || big
 Nozzle நுனியில ஒரு சின்ன ஓட்டை இருக்கும். அது வழியா காத்து உறிஞ்சிட்டே இருக்கும். || A Tiny Hole Keeps Sucking Air || list:1
 Petrol அந்த ஓட்டை வரைக்கும் ஏறினதும், காத்து வர்ற வழி அடைச்சுடும். || Petrol Covers the Hole || list:2
-அந்த அழுத்த மாற்றத்துல, உள்ள இருக்கிற spring டக்னு மூடிடும்! || Pressure Changes → Click! || flow
+அந்த அழுத்த மாற்றத்துல, உள்ள இருக்குற spring டக்னு மூடிடும்! || Pressure Changes → Click! || flow
 Straw-ல juice குடிக்கும்போது, straw வாயை விரலால மூடினா என்ன ஆகும்? அதே idea. || Like a Finger on a Straw || compare
 அதனால, ஒரு முறை click ஆனதும், இன்னும் கொஞ்சம் போடுங்க-னு கேக்காதீங்க. || After the Click, Stop || tick
 [Reserve | fuel gauge near empty]
-Reserve-ல ரொம்ப நாள் ஓட்டாதீங்க. Tank அடியில இருக்கிற தூசி, filter-ஐ அடைக்கும். || Don't Always Ride on Reserve || warn
+Reserve-ல ரொம்ப நாள் ஓட்டாதீங்க. Tank அடியில இருக்குற தூசி, filter-ஐ அடைக்கும். || Don't Always Ride on Reserve || warn
 [Octane | two fuel cans labelled 91 and 95]
 Normal petrol, premium petrol. எது போடணும்? || Normal or Premium? || big
 இதுல வர்ற number, octane. Petrol எவ்வளவு அழுத்தம் தாங்கும்-ங்கிறது தான் அது. || Octane = How Much Squeezing it Can Take || big
 Engine video ஞாபகம் இருக்கா? Compression stroke-ல நசுக்கும்போது, spark-க்கு முன்னாடியே பத்திக்க கூடாது. || It Must not Burn before the Spark || flow
 உங்க manual-ல 91 போதும்-னு இருந்தா, premium போட்டாலும் பெரிய நன்மை வராது. || Manual Says 91? Premium Won't Help Much || tick
-அதிக compression இருக்கிற sports bike-க்கு மட்டும், manual சொன்னா போடுங்க. || Sports Bikes: Follow the Manual || compare
+அதிக compression இருக்குற sports bike-க்கு மட்டும், manual சொன்னா போடுங்க. || Sports Bikes: Follow the Manual || compare
 [Smell | shimmering air above a fuel nozzle]
 Petrol போடும்போது காத்துல ஒரு அலை மாதிரி தெரியுமே, அது என்ன? || What is That Shimmer? || big
 அது petrol ஆவி. Petrol, குளிர்லயும் ஆவியாகிட்டே இருக்கும். || Petrol Vapour || flow

@@ -10,7 +10,7 @@
 இன்னைக்கு, item பேரை மட்டும் select பண்ணா, bill தானா ready ஆகுற மாதிரி பண்ணப் போறோம். || Pick the Item, Bill is Ready || flow
 Software வாங்க வேண்டாம். Google Sheet போதும். || Free: Google Sheets || tick
 This is Jeeva, welcome to Galaxy Tech Corner! || Galaxy Tech Corner || big
-இன்னைக்கு நாம 5 steps பார்க்கப் போறோம். || Today: 5 Steps || big
+இன்னைக்கு நாம 5 steps பாக்கப் போறோம். || Today: 5 Steps || big
 (gap)
 Step 1, price list. || Price List || list:1
 (gap)
@@ -38,12 +38,12 @@ Bill number ரொம்ப முக்கியம். ஒவ்வொரு b
 [3 Formula | laptop showing an empty grid beside a cup of tea]
 Step 3. இது தான் magic. || The Magic Step || big
 Item column-ல type பண்ண வேண்டாம். ஒரு list-ல இருந்து select பண்ணலாம். || Select, Don't Type || tick
-அந்த cells-ஐ select பண்ணிட்டு, Data menu, Data validation, Dropdown from a range. Items tab-ல இருக்கிற பேர்களை காட்டுங்க. || Data → Data Validation → Dropdown || flow
+அந்த cells-ஐ select பண்ணிட்டு, Data menu, Data validation, Dropdown from a range. Items tab-ல இருக்குற பேர்களை காட்டுங்க. || Data → Data Validation → Dropdown || flow
 இப்போ price தானா வரணும். அதுக்கு ஒரு formula. பேர், VLOOKUP. || Formula: VLOOKUP || big
 பயப்படாதீங்க. இது ஒரு telephone directory மாதிரி. || Like a Phone Directory || compare
 பேரை கொடுத்தா, number-ஐ தேடி கொடுக்கும். இங்க item-ஐ கொடுத்தா, price-ஐ தேடி கொடுக்கும். || Item → Price || flow
 Formula எழுத தெரியலயா? AI கிட்ட கேளுங்க. || Ask AI for the Formula || tick
-"Items tab-ல A column-ல பேர், B column-ல price இருக்கு. Bill tab-ல A10-ல இருக்கிற item-ஓட price வேணும்"-னு சொல்லுங்க. || Tell it Your Columns || 
+"Items tab-ல A column-ல பேர், B column-ல price இருக்கு. Bill tab-ல A10-ல இருக்குற item-ஓட price வேணும்"-னு சொல்லுங்க. || Tell it Your Columns || 
 வர்ற formula-வை copy பண்ணி paste பண்ணுங்க. ஒரு item-ஐ select பண்ணி check பண்ணுங்க. || Copy → Paste → Check || flow
 [4 Total | calculator and a notepad on a wooden table]
 Step 4. Total. Quantity into price, amount. || Quantity × Price = Amount || big
@@ -81,7 +81,7 @@ Google Sheets-க்கு phone app இருக்கு. அதே sheet, pho
 இன்னொண்ணு. தப்பா ஏதாவது delete ஆயிட்டா, File, Version history. பழைய நிலைக்கு திரும்ப போகலாம். || File → Version History || flow
 நம்ம notebook கிழிஞ்சா திரும்ப வராது. இது வரும்! || Torn Notebook vs Google Sheet || compare
 [Story | cake shop counter with a phone and a boxed cake]
-மீனாவோட cake shop-ல எப்படி போகுதுன்னு பார்க்கலாம். || Meena's Cake Shop || big
+மீனாவோட cake shop-ல எப்படி போகுதுன்னு பாக்கலாம். || Meena's Cake Shop || big
 Customer 2 chocolate cakes, 4 candles கேக்குறார். || 2 Cakes, 4 Candles || 
 மீனா item-ஐ select பண்றாங்க. Quantity type பண்றாங்க. || Select, Type Quantity || flow
 1,770 rupees. உடனே வருது. Calculator எடுக்கவே இல்ல. || ₹1,770. No Calculator || tick
@@ -94,7 +94,7 @@ Mistake 1. பழைய bill மேலயே புது bill எழுது�
 (gap)
 Mistake 2. Same bill number 2 customers-க்கு போடுறது. || Same Bill Number Twice || list:2
 (gap)
-Mistake 3. Formula இருக்கிற cell-ல number-ஐ type பண்றது. Formula அழிஞ்சிடும். || Typing over a Formula || list:3
+Mistake 3. Formula இருக்குற cell-ல number-ஐ type பண்றது. Formula அழிஞ்சிடும். || Typing over a Formula || list:3
 (gap)
 [Limits | small bridge ending before a wide river]
 இதோட எல்லை எங்க? || The Limits || warn

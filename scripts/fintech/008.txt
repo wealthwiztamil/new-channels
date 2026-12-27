@@ -3,14 +3,14 @@
 # short: 1-5,21-33
 # src: https://www.nism.ac.in/curriculum-mutual-fund-distributors/
 [Hook | two boats, one on a single plank, one on many planks]
-2 friends. ஒருத்தர் best share-ஐ தேடி 10 years ஓடினார். இன்னொருத்தர் ஒரே ஒரு முடிவை எடுத்துட்டு, வருஷத்துக்கு ஒரு நாள் மட்டும் வேலை பார்த்தார். || One Runs 10 Years. One Works 1 Day a Year || big
+2 friends. ஒருத்தர் best share-ஐ தேடி 10 years ஓடினார். இன்னொருத்தர் ஒரே ஒரு முடிவை எடுத்துட்டு, வருஷத்துக்கு ஒரு நாள் மட்டும் வேலை பாத்தார். || One Runs 10 Years. One Works 1 Day a Year || big
 Second நண்பர் எடுத்த அந்த முடிவு என்ன? || What was that One Decision? || big
 100 rupees-ஐ எப்படி பிரிக்கிறதுங்கிறது தான்! || How to Split ₹100! || big
 இதுக்கு பேரு asset allocation. ஒரு portfolio-ஓட ஆட்டத்தை அதிகமா முடிவு பண்றது இது தான்னு நிறைய studies சொல்லுது. || Asset Allocation: the Big Decision || 
 இன்னைக்கு இதை calculator-ஓட கத்துக்கிட்டு, Unit 1-ஐ முழுசா முடிக்கலாம். || Let's Finish Unit 1 || 
 This is Jeeva, welcome to Money Mastery Tamil! || Money Mastery Tamil || big
 இது ஒரு educational video மட்டும் தான். இங்க வர்ற percentages எல்லாம் example. உங்களுக்கான recommendation இல்ல. || Educational. Percentages are Examples || 
-இன்னைக்கு நாம 4 things பார்க்கப் போறோம். || Today: 4 Things || big
+இன்னைக்கு நாம 4 things பாக்கப் போறோம். || Today: 4 Things || big
 (gap)
 Number 1, asset allocation types. || Allocation Types || list:1
 (gap)
@@ -23,9 +23,9 @@ Number 4, 12 practice questions. || 12 Practice Questions || list:4
 [1 Types | cook adding fixed spoons of spice, notebook recipe]
 Number 1. Sambar செய்யுறதை நினைச்சுக்கோங்க. பருப்பு இவ்வளவு, காய் இவ்வளவு, உப்பு இவ்வளவு. ஒரு recipe இருக்கு. || Like a Sambar Recipe || compare
 Strategic asset allocation-னா, அந்த recipe-ஐ எழுதி வச்சு follow பண்றது. || Strategic = Follow the Recipe || big
-Example, equity 60%, debt 30%, gold 10%. Goal-ம் risk profile-ம் பார்த்து ஒரு முறை முடிவு பண்றது. || Example: 60 / 30 / 10 || calc:60+30+10=100
+Example, equity 60%, debt 30%, gold 10%. Goal-ம் risk profile-ம் பாத்து ஒரு முறை முடிவு பண்றது. || Example: 60 / 30 / 10 || calc:60+30+10=100
 Tactical asset allocation-னா? இன்னைக்கு தக்காளி விலை கம்மி, கொஞ்சம் அதிகமா போடலாம்-னு மாத்துறது. || Tactical = Change for Today's Price || big
-Market நிலைமையை பார்த்து, 60-ஐ 65 ஆக்குறது, இல்ல 55 ஆக்குறது. || 60 → 65 or 55 || flow
+Market நிலைமையை பாத்து, 60-ஐ 65 ஆக்குறது, இல்ல 55 ஆக்குறது. || 60 → 65 or 55 || flow
 இதுக்கு அனுபவம் வேணும். தப்பா போனா, sambar கெட்டுடும். || Needs Skill || warn
 Exam shortcut. S for strategic, S for steady. T for tactical, T for temporary. || S = Steady, T = Temporary || big
 [Age rule | ruler with numbers and a birthday cake]
@@ -35,7 +35,7 @@ Exam shortcut. S for strategic, S for steady. T for tactical, T for temporary. |
 இது ஒரு ஆரம்பம் மட்டும் தான். ஏன் பத்தாது? அதே வயசுல 2 people-ஐ பாருங்க. || Only a Starting Point || warn
 ஒருத்தருக்கு government job, loan இல்ல. இன்னொருத்தருக்கு daily wages, 3 lakh loan. Age ஒண்ணு. ஆனா risk எடுக்கிற சக்தி ஒண்ணா? || Same Age, Same Capacity? || quiz:No
 (gap)
-இல்ல. அதனால தான் போன video-ல பார்த்த risk profile முக்கியம். || Risk Profile Matters More than Age || tick
+இல்ல. அதனால தான் போன video-ல பாத்த risk profile முக்கியம். || Risk Profile Matters More than Age || tick
 [2 Rebalance | three jars, one overflowing, one half empty]
 Number 2. Rebalancing. இது தான் அந்த 1 day வேலை. || Rebalancing: the 1 Day Job || big
 1 lakh rupees. Equity 60,000. Debt 40,000. || Start: ₹60,000 + ₹40,000 || calc:60000+40000=100000
@@ -51,7 +51,7 @@ Debt 5% increase. 40,000 into 1.05, 42,000. || Debt: 40,000 × 1.05 = ₹42,000 
 இன்னொரு வழி இருக்கு. விக்காம, புதுசா போடுற SIP பணத்தை debt-க்கு திருப்பி விடலாம். Tax-ம் மிச்சம். || Or: Send New SIP Money to Debt || tick
 எப்போ பண்ணணும்? வருஷத்துக்கு ஒரு முறை, இல்ல 5% தள்ளி போனா. || Once a Year, or When 5% Off || tick
 [Bad year | umbrella and the same three jars in rain]
-கெட்ட வருஷத்துலயும் பார்க்கலாம். Equity 30% decrease. || Bad Year: Equity −30% || big
+கெட்ட வருஷத்துலயும் பாக்கலாம். Equity 30% decrease. || Bad Year: Equity −30% || big
 60,000 into 0.7, 42,000. Debt 42,000. மொத்தம் 84,000. || 42,000 + 42,000 = ₹84,000 || calc:60000*0.7=42000
 Loss 16%. Equity மட்டும் வச்சிருந்தா 30%. || Loss 16%, not 30% || compare
 இப்போ equity 50% தான். 60% ஆக்க, 84,000 into 0.6, 50,400. || 84,000 × 60% = ₹50,400 || calc:84000*0.6=50400
@@ -61,15 +61,15 @@ Loss 16%. Equity மட்டும் வச்சிருந்தா 30%. ||
 இன்னொரு practical முறை. Core and satellite. || Core and Satellite || big
 சாப்பாட்டு தட்டை பாருங்க. நடுவுல சாதம். சுத்தி சின்ன கிண்ணத்துல ஊறுகாய், அப்பளம். || Rice in the Middle, Sides Around || compare
 Core-னா, அந்த சாதம். பெரும்பகுதி பணம், பரவலான, எளிமையான funds-ல. || Core = Most of the Money, Simple Funds || list:1
-Satellite-னா, ஊறுகாய். ஒரு சின்ன பகுதி, உங்களுக்கு நம்பிக்கை இருக்கிற ஒரு theme-ல. || Satellite = a Small Part, One Theme || list:2
+Satellite-னா, ஊறுகாய். ஒரு சின்ன பகுதி, உங்களுக்கு நம்பிக்கை இருக்குற ஒரு theme-ல. || Satellite = a Small Part, One Theme || list:2
 Example, 80% core, 20% satellite. || Example: 80% + 20% || calc:80+20=100
 Satellite 50% decrease ஆனாலும், மொத்தத்துல 10% தான் பாதிக்கும். || 20% × 50% = 10% || calc:0.2*0.5=0.10
 ஊறுகாய் கெட்டா சாப்பாடு போகாது. சாதம் கெட்டா? அதனால core-ல விளையாடாதீங்க! || Never Gamble with the Rice! || big
 [Too many | overcrowded shelf of fund papers]
-எத்தனை funds வேணும்? 15 funds வச்சிருக்கிறவங்களை பார்த்திருக்கேன். || How Many Funds? || big
+எத்தனை funds வேணும்? 15 funds வச்சிருக்கிறவங்களை பாத்திருக்கேன். || How Many Funds? || big
 நிறைய fund வச்சா safe-னு நினைப்போம். ஆனா 5 large cap fund வாங்கினா, உள்ள அதே companies தான் இருக்கும். || 5 Large Cap Funds = the Same Companies || warn
 ஒரே hotel-ல இருந்து, 5 வேற வேற bag-ல அதே biryani வாங்குற மாதிரி! || Same Biryani in 5 Bags! || compare
-இதுக்கு பேரு over diversification. பார்க்க நிறைய, உள்ள ஒண்ணு தான். || Over Diversification || big
+இதுக்கு பேரு over diversification. பாக்க நிறைய, உள்ள ஒண்ணு தான். || Over Diversification || big
 [Goal date | staircase going down with a flag at the end]
 இன்னொரு முக்கியமான விஷயம். Goal பக்கத்துல வரும்போது என்ன பண்ணணும்? || Goal is Near. Now What? || big
 பொண்ணோட college-க்கு 15 years இருக்கு. Equity 70%. || 15 Years Left: 70% Equity || list:1
@@ -78,7 +78,7 @@ Satellite 50% decrease ஆனாலும், மொத்தத்துல 10%
 Flight இறங்குறதை நினைச்சுக்கோங்க. Runway பக்கத்துல வந்து திடீர்னு இறங்க மாட்டாங்க. மெதுவா உயரத்தை குறைப்பாங்க. || Like a Plane Landing Slowly || compare
 இதுக்கு பேரு glide path. || Glide Path || big
 [Family plan | mother and father planning at a kitchen table]
-இப்போ எல்லாத்தையும் சேர்த்து ஒரு குடும்பத்துக்கு plan போட்டு பார்க்கலாம். இது ஒரு example கதை. || One Family, One Plan (Example) || big
+இப்போ எல்லாத்தையும் சேர்த்து ஒரு குடும்பத்துக்கு plan போட்டு பாக்கலாம். இது ஒரு example கதை. || One Family, One Plan (Example) || big
 செல்வம், 35 years old. மாசம் 50,000 salary. செலவு 35,000. || Income ₹50,000, Spending ₹35,000 || calc:50000-35000=15000
 மாசம் 15,000 balance. 3 goals. || ₹15,000 a Month, 3 Goals || 
 (gap)
@@ -150,7 +150,7 @@ Question 9. மனசு நஷ்டத்தை தாங்குற அள�
 (gap)
 Answer B. || Answer: B || tick
 (gap)
-Question 10. Market பார்த்து தற்காலிகமா percentage மாத்துறது? || Temporary Change by Market View? || quiz:Tactical
+Question 10. Market பாத்து தற்காலிகமா percentage மாத்துறது? || Temporary Change by Market View? || quiz:Tactical
 (gap)
 Tactical. T for temporary. || Tactical || tick
 (gap)

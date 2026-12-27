@@ -2,11 +2,11 @@
 # desc: Battery எப்படி work ஆகுது, phone battery ஏன் சீக்கிரம் தேயுது, mAh calculation, bike battery care, safety. Nattu Boltu.
 # short: 1-6,13-27
 [Hook | small battery cut open, no spark inside]
-Battery-ஐ வெட்டி பார்த்தா, உள்ள current-ஏ இருக்காது! || Cut a Battery: No Current Inside! || big
+Battery-ஐ வெட்டி பாத்தா, உள்ள current-ஏ இருக்காது! || Cut a Battery: No Current Inside! || big
 பசை மாதிரி ஒரு பொருள், 2 உலோகம். அவ்வளவு தான். || Only Paste and 2 Metals || 
 அப்போ torch எப்படி எரியுது? Phone எப்படி ஓடுது? || Then How does a Torch Glow? || big
 அதோட, உங்க phone battery 2 years-ல ஏன் சீக்கிரம் தீருது? || Why does Your Phone Battery Get Weak? || big
-இன்னைக்கு ரெண்டுக்கும் பதில் பார்க்கலாம். || Two Answers Today || 
+இன்னைக்கு ரெண்டுக்கும் பதில் பாக்கலாம். || Two Answers Today || 
 Welcome to Nattu Boltu! || Nattu Boltu || big
 [Water tank | two water tanks joined by a pipe with a small wheel]
 2 தண்ணி தொட்டி நினைச்சுக்கோங்க. ஒண்ணு மேல, ஒண்ணு கீழ. நடுவுல ஒரு குழாய். || 2 Tanks, One High, One Low || compare
@@ -23,14 +23,14 @@ Number 1, anode. Electron கொடுக்கிற பக்கம். || Ano
 (gap)
 Number 2, cathode. Electron வாங்குற பக்கம். || Cathode: Takes Electrons || list:2
 (gap)
-Number 3, electrolyte. நடுவுல இருக்கிற பசை, இல்ல திரவம். || Electrolyte: the Paste Between || list:3
+Number 3, electrolyte. நடுவுல இருக்குற பசை, இல்ல திரவம். || Electrolyte: the Paste Between || list:3
 (gap)
 Number 4, separator. ரெண்டும் தொட்டுக்காம பிரிக்கிற மெல்லிய சுவர். || Separator: a Thin Wall || list:4
-Chemical reaction நடக்கும்போது, electron உருவாகும். உள்ள வழி இல்ல. அதனால வெளிய இருக்கிற கம்பி வழியா தான் போகணும். || Electrons Must Take the Outside Wire || flow
+Chemical reaction நடக்கும்போது, electron உருவாகும். உள்ள வழி இல்ல. அதனால வெளிய இருக்குற கம்பி வழியா தான் போகணும். || Electrons Must Take the Outside Wire || flow
 அந்த பயணம் தான் current! || That Trip = Current! || big
 வீட்டுலயே பண்ணலாம். ஒரு எலுமிச்சை பழத்துல, ஒரு copper கம்பி, ஒரு zinc ஆணி. சின்ன voltage வரும்! || Lemon + Copper + Zinc = a Tiny Battery! || tick
 [Lithium | phone battery layers with small balls moving]
-உங்க phone-ல இருக்கிறது lithium ion battery. || Phone: Lithium Ion || big
+உங்க phone-ல இருக்குறது lithium ion battery. || Phone: Lithium Ion || big
 2 apartment நினைச்சுக்கோங்க. Lithium ஆட்கள், charge ஆகும்போது A building-க்கு போவாங்க. Use பண்ணும்போது B building-க்கு திரும்புவாங்க. || Lithium Moves between 2 Buildings || flow
 ஒவ்வொரு முறை மாறும்போதும், சில பேர் வழியில மாட்டிக்குவாங்க. || A Few Get Stuck Each Trip || warn
 அதனால தான் battery பழசு ஆகுது. || That's Battery Ageing || big
@@ -89,10 +89,10 @@ Terminal மேல வெள்ளை, இல்ல பச்சை பொடி
 Battery பக்கத்துல தீ, cigarette வேண்டாம். Charge ஆகும்போது எரியக்கூடிய gas வரும். || No Flame Near a Charging Battery || warn
 [Electric scooter | many small cells packed under a scooter seat]
 Electric scooter-ல என்ன இருக்கு? உங்க phone மாதிரி நூத்துக்கணக்கான சின்ன battery-கள்! || Electric Scooter: Hundreds of Small Cells || big
-ஒரு charge செலவு பார்க்கலாம். Battery 3 units. ஒரு unit 6 rupees. 18 rupees. || 3 Units × ₹6 = ₹18 || calc:3*6=18
+ஒரு charge செலவு பாக்கலாம். Battery 3 units. ஒரு unit 6 rupees. 18 rupees. || 3 Units × ₹6 = ₹18 || calc:3*6=18
 அதுல சுமார் 100 kilometres போகும்னா, 1 kilometre-க்கு 18 paise. || ₹18 ÷ 100 km = 18 Paise a km || calc:18/100=0.18
 Petrol bike-ல, 1 litre 100 rupees, 50 kilometres. 1 kilometre-க்கு 2 rupees. || Petrol: ₹100 ÷ 50 km = ₹2 a km || calc:100/50=2
-Difference பெருசு. ஆனா சில years-க்கு அப்புறம் battery மாத்துற செலவையும் சேர்த்து பார்க்கணும். || Add the Battery Replacement Cost Too || warn
+Difference பெருசு. ஆனா சில years-க்கு அப்புறம் battery மாத்துற செலவையும் சேர்த்து பாக்கணும். || Add the Battery Replacement Cost Too || warn
 [Who | frog leg sketch style lab table, old coins and salt cloth]
 இதை முதல்ல கண்டுபிடிச்சது யாரு? 1800-ல, Volta-ங்கிற Italy விஞ்ஞானி. || 1800: Volta, Italy || big
 வேற வேற உலோக தட்டுகளை மாத்தி மாத்தி அடுக்கினார். நடுவுல உப்பு தண்ணியில நனைச்ச துணி. || Metal Plates + Salty Cloth, in a Pile || flow

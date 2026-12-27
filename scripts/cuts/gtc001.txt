@@ -5,7 +5,7 @@
 40 into 3, equal to 120 minutes. அதாவது, daily 2 hours! || 40 × 3 = 120 நிமிஷம் || calc:40*3=120
 1 month-க்கு, 2 hours into 30 days, equal to 60 hours. || 2 × 30 = 60 மணி நேரம் || calc:2*30=60
 இதுல 50% messages, ஒரே மாதிரி கேள்வி தான். Price என்ன, address எங்க, open-ஆ இருக்கா, இந்த மாதிரி. || 50% அதே கேள்வி || compare
-அந்த வேலையை மட்டும் AI agent பார்த்தா கூட, உங்களுக்கு 30 hours மிச்சம்! || 30 மணி நேரம் மிச்சம்! || calc:60/2=30
+அந்த வேலையை மட்டும் AI agent பாத்தா கூட, உங்களுக்கு 30 hours மிச்சம்! || 30 மணி நேரம் மிச்சம்! || calc:60/2=30
 [Shop | cake shop, phone replying by itself while the owner packs a cake]
 Example-க்கு, சுரேஷ் ஒரு cake shop வச்சிருக்கார். Customer, "Saturday 1 kg cake வேணும்"-னு message பண்றார். || "Saturday 1 kg Cake வேணும்" || 
 Agent, Saturday-க்கு எத்தனை orders இருக்குனு check பண்ணும். Cake-ல என்ன பேர் எழுதணும்னு கேக்கும். Order-ஐ sheet-ல எழுதும். || பார்க்கும் → கேக்கும் → எழுதும் || flow

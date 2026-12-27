@@ -2,12 +2,12 @@
 # desc: Mixer grinder எப்படி work ஆகுது, universal motor, coupler, carbon brush, overload switch, ஏன் சத்தம், எப்படி care பண்றது. Nattu Boltu.
 # short: 1-6,10-22
 [Hook | turmeric root falling into a mixer jar]
-கல் மாதிரி இருக்கிற மஞ்சளை, 1 minute-ல தூளாக்குது mixie. || Hard Turmeric → Powder in 1 Minute || big
+கல் மாதிரி இருக்குற மஞ்சளை, 1 minute-ல தூளாக்குது mixie. || Hard Turmeric → Powder in 1 Minute || big
 Blade கத்தி மாதிரி கூர்மையா இருக்கும்-னு நினைக்கிறீங்களா? || Sharp as a Knife? || quiz:?
 (gap)
 இல்ல! பல mixie blade, விரலை வெட்டுற அளவு கூட கூர்மை இல்ல. மழுங்கலா தான் இருக்கும்! || No! Most are Blunt! || big
 அப்போ எப்படி அரைக்குது? வேகத்துல! || Then How? Speed! || big
-Unplug பண்ணிட்டு பாருங்க, இன்னைக்கு அந்த வேகத்தோட ரகசியத்தை பார்க்கலாம். || Unplug First, then Look || warn
+Unplug பண்ணிட்டு பாருங்க, இன்னைக்கு அந்த வேகத்தோட ரகசியத்தை பாக்கலாம். || Unplug First, then Look || warn
 Welcome to Nattu Boltu! || Nattu Boltu || big
 [Speed maths | calculator with a spinning blade]
 முதல்ல calculation. Mixie motor, சுமார் 18,000 RPM. || Motor: about 18,000 RPM || big
@@ -18,9 +18,9 @@ Blade நீளம், நுனியில இருந்து நுனி 
 அதாவது 270 kilometre speed! ஒரு bullet train வேகத்துல blade உங்க மஞ்சளை அடிக்குது. || 270 km/h: a Bullet Train! || calc:75*3.6=270
 அந்த வேகத்துல மழுங்கல் கூட வெட்டும். || At that Speed, Blunt also Breaks || big
 [Vortex | swirling liquid in a jar, cutaway]
-ஆனா blade அடியில தான் இருக்கு. மேல இருக்கிற பொருள் எப்படி கீழ வருது? || How does the Top Come Down? || big
+ஆனா blade அடியில தான் இருக்கு. மேல இருக்குற பொருள் எப்படி கீழ வருது? || How does the Top Come Down? || big
 குளியலறையில தண்ணி வடியும்போது ஒரு சுழல் வருமே? அதே மாதிரி உள்ள ஒரு சுழல் உருவாகும். || A Whirlpool Forms || compare
-அது மேல இருக்கிறதை நடுவுல இழுத்து, blade கிட்ட அனுப்பும். || Pulls Food to the Blade || flow
+அது மேல இருக்குறதை நடுவுல இழுத்து, blade கிட்ட அனுப்பும். || Pulls Food to the Blade || flow
 அடிபட்டது சுவர் பக்கம் போய், மேல ஏறி, மறுபடியும் நடுவுல விழும். || Out, Up, and Down Again || flow
 Jar உள்ள மேடு மேடா கோடுகள் இருக்கே? அது எதுக்கு? || Why the Ridges Inside the Jar? || big
 அது இல்லனா, எல்லாம் சும்மா சுத்திட்டே இருக்கும். கோடுகள் மோதி திருப்பி விடும். || Ridges Bounce Food Back || tick
@@ -48,7 +48,7 @@ Jar-க்கும் motor-க்கும் நடுவுல ஒரு pla
 சட்னி, juice மட்டும்னா 500 போதும். மஞ்சள், மசாலா, இட்லி மாவுனா 750. || Chutney: 500. Masala, Batter: 750 || compare
 Current bill பயமா? 750 watts, ஒரு நாளைக்கு 10 minutes. 750 into 10 divided by 60, 125 watt hours. || 750 × 10 ÷ 60 = 125 Wh || calc:750*10/60=125
 மாசத்துக்கு 3.75 units. சுமார் 23 rupees தான்! || 3.75 Units = about ₹23 a Month || calc:0.125*30*6=22.5
-அதனால watts பார்த்து பயப்படாதீங்க. நேரத்தை பாருங்க. || Time Matters, not just Watts || tick
+அதனால watts பாத்து பயப்படாதீங்க. நேரத்தை பாருங்க. || Time Matters, not just Watts || tick
 [Heat smell | warm masala powder, steam rising]
 அரைக்கும்போது மசாலா ஏன் சூடாகுது? || Why does Masala Get Hot? || big
 Blade அடிக்கிற சக்தி, உரசல், எல்லாம் சூடா மாறுது. || Hitting + Rubbing = Heat || flow
@@ -104,7 +104,7 @@ Number 1, காலியா ஓட்டாதீங்க. || Never Run Empty 
 (gap)
 Number 2, முக்கால் jar-க்கு மேல நிரப்பாதீங்க. || Fill under Three Quarters || list:2
 (gap)
-Number 3, jar அடியில இருக்கிற bush-ஐ தண்ணியில ஊற வைக்காதீங்க. கழுவி உடனே துடைங்க. || Don't Soak the Jar Base || list:3
+Number 3, jar அடியில இருக்குற bush-ஐ தண்ணியில ஊற வைக்காதீங்க. கழுவி உடனே துடைங்க. || Don't Soak the Jar Base || list:3
 (gap)
 Number 4, அடியில கசிஞ்சா, washer மாத்துங்க. சின்ன செலவு. || Leaking? Change the Washer || list:4
 (gap)

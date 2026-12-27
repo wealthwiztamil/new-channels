@@ -5,13 +5,13 @@
 [Hook | two friends at phones, wall clock near three]
 ரெண்டு friends. ஒரே fund, ஒரே நாள், ஒரே பணம். || 2 Friends, Same Fund, Same Day || big
 ஒருத்தர் 2:59 PM-க்கு வாங்கினார். இன்னொருத்தர் 3:01 PM-க்கு. || 2:59 PM vs 3:01 PM || compare
-அடுத்த நாள் பார்த்தா, units வேற வேற! || Next Day: Different Units! || big
+அடுத்த நாள் பாத்தா, units வேற வேற! || Next Day: Different Units! || big
 ஏன்? அந்த 2 minutes-ல என்ன நடந்துச்சு? || What Happened in 2 Minutes? || big
 இதுக்கு பேரு cut off time. Exam-ல கண்டிப்பா வரும். || Cut-off Time: a Sure Exam Topic || warn
 This is Jeeva, welcome to Money Mastery Tamil! || Money Mastery Tamil || big
 இது ஒரு educational video மட்டும் தான். எந்த fund-ஐயும் recommend பண்ணல. || Educational Video Only ||
 NISM Series 5A, Unit 7, part 2. || Unit 7, Chapter 2 || big
-இன்னைக்கு நாம 5 things பார்க்கப் போறோம். || Today: 5 Things || big
+இன்னைக்கு நாம 5 things பாக்கப் போறோம். || Today: 5 Things || big
 (gap)
 Number 1, 3 PM rule. || The 3 PM Rule || list:1
 (gap)
@@ -43,7 +43,7 @@ Mutual fund-ம் அப்படி தான். Cut off 3 PM. || Mutual Fund
 [Why | man holding tomorrow's newspaper crossed out]
 ஏன் இந்த rule? || Why This Rule? || big
 Market 3:30-க்கு மூடும். 4 PM-க்கு இன்னைக்கு விலை எல்லாருக்கும் தெரிஞ்சிடும். || By 4 PM, Everyone Knows Today's Price || flow
-அப்போ பழைய விலையில வாங்க விட்டா? நேத்து விடைத்தாளை பார்த்துட்டு, இன்னைக்கு exam எழுதுற மாதிரி! || Like Writing the Exam After Seeing the Answers! || warn
+அப்போ பழைய விலையில வாங்க விட்டா? நேத்து விடைத்தாளை பாத்துட்டு, இன்னைக்கு exam எழுதுற மாதிரி! || Like Writing the Exam After Seeing the Answers! || warn
 மத்த investors ஏமாறுவாங்க. இதை late trading-னு சொல்லுவாங்க. || Late Trading: Cheats the Others || big
 அதனால எல்லாருக்கும் ஒரே நேரம். || One Time for All = Fair || tick
 [2 Money | coin racing a clock to a bank gate]
@@ -92,7 +92,7 @@ App-ல வாங்கும்போது இன்னொண்ணு கவ�
 App-ல cut off time எங்க இருக்குனு, ஒரு முறை தேடி பாருங்க. || Find Your App's Cut-off || tick
 Statement-ல NAV date-ம் பாருங்க. Order date-ம், NAV date-ம் வேறயா இருக்கலாம். || Order Date ≠ NAV Date || compare
 [Timeline | long rope with days marked on it, clips at different points]
-இப்போ 4 உண்மையான சூழ்நிலைகள். Timeline போட்டு பார்க்கலாம். || 4 Real Situations || big
+இப்போ 4 உண்மையான சூழ்நிலைகள். Timeline போட்டு பாக்கலாம். || 4 Real Situations || big
 (gap)
 Case 1. Kumar, Friday இரவு 10 PM-க்கு, app-ல equity fund வாங்குறார். UPI-ல பணமும் உடனே போச்சு. || Case 1: Kumar, Friday 10 PM || list:1
 Saturday, Sunday market இல்ல. Monday NAV தான். || → MONDAY's NAV || tick
@@ -116,7 +116,7 @@ Bank ATM மாதிரி, உடனே பணம். Sunday இரவும�
 ஆனா limit உண்டு. ஒரு நாளைக்கு 50,000 rupees, இல்ல உங்க மதிப்புல 90%. எது கம்மியோ அது. || Limit: ₹50,000 or 90%, Whichever is Lower || big
 உங்க கிட்ட 40,000 இருந்தா? 90%, 36,000 தான். || ₹40,000 → ₹36,000 || calc:40000*0.90=36000
 2 lakh இருந்தா? 50,000 தான். || ₹2 Lakh → ₹50,000 || calc:min(200000*0.9,50000)=50000
-எல்லா funds-லயும் இந்த வசதி இருக்காது. முதல்லயே பார்த்து வைங்க. || Not in Every Fund: Check First || warn
+எல்லா funds-லயும் இந்த வசதி இருக்காது. முதல்லயே பாத்து வைங்க. || Not in Every Fund: Check First || warn
 [Mistakes | crumpled paper with clock doodles]
 நிறைய பேர் பண்ற 4 mistakes. || 4 Common Mistakes || warn
 (gap)
@@ -133,7 +133,7 @@ Role play. || Role Play || big
 (gap)
 Customer. சார், நேத்து 2 PM-க்கு வாங்கினேன். ஆனா இன்னைக்கு NAV போட்டிருக்காங்க. ஏமாத்துறாங்களா? || "Bought at 2 PM, Got the Next Day's NAV!" || quiz:?
 (gap)
-பதில். பணம் எத்தனை மணிக்கு போச்சு-னு பார்க்கலாம் sir. Bank message-ஐ காட்டுங்க. || "Let's See When the Money Reached" || tick
+பதில். பணம் எத்தனை மணிக்கு போச்சு-னு பாக்கலாம் sir. Bank message-ஐ காட்டுங்க. || "Let's See When the Money Reached" || tick
 (gap)
 Customer. 3:40 PM-னு இருக்கு. || "It Says 3:40 PM" ||
 (gap)
@@ -150,12 +150,12 @@ Customer. 3:40 PM-னு இருக்கு. || "It Says 3:40 PM" ||
 STP பண்ணும்போது cut off எப்படி? || Cut-off in an STP? || big
 Liquid fund-ல இருந்து equity fund-க்கு, மாசம் 10,000. || Liquid → Equity, ₹10,000 a Month || flow
 ஒவ்வொரு முறையும், liquid-ல விக்கிறது, equity-ல வாங்குறது. ரெண்டு NAV. || Each Time: 2 Jobs, 2 NAVs || list
-நீங்க நேரத்தை கவனிக்க வேண்டாம். Fund house தானா பார்த்துக்கும். || The Fund House Handles the Timing || tick
+நீங்க நேரத்தை கவனிக்க வேண்டாம். Fund house தானா பாத்துக்கும். || The Fund House Handles the Timing || tick
 ஆனா ஒவ்வொரு மாச liquid விற்பனைக்கும், tax கணக்கு உண்டு. || Each Liquid Sale has a Tax Entry || warn
 [Myth | rumour bubbles above two people in a tea shop]
 Tea கடை பேச்சு. உண்மையா, பொய்யா? || Tea Shop Talk: True or False? || big
 (gap)
-"3 PM-க்கு முன்னாடி NAV பார்த்துட்டு வாங்கலாம்." || "See the NAV, then Buy by 3" || quiz:False
+"3 PM-க்கு முன்னாடி NAV பாத்துட்டு வாங்கலாம்." || "See the NAV, then Buy by 3" || quiz:False
 (gap)
 பொய்! இன்னைக்கு NAV, இரவு தான் வரும். யாருக்கும் முன்னாடி தெரியாது. || False! It Comes at Night || tick
 (gap)

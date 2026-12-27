@@ -158,7 +158,7 @@ Trap 1. SEBI registered fund. அப்போ return guarantee? || T1. SEBI Regi
 (gap)
 இல்ல. Rules-க்கு தான் SEBI. Return-க்கு இல்ல. || No || tick
 (gap)
-Trap 2. NAV 10 இருக்கிற NFO, NAV 300 fund-ஐ விட cheap-ஆ? || T2. ₹10 NFO Cheaper than ₹300? || quiz:No
+Trap 2. NAV 10 இருக்குற NFO, NAV 300 fund-ஐ விட cheap-ஆ? || T2. ₹10 NFO Cheaper than ₹300? || quiz:No
 (gap)
 இல்ல. Pizza! || No: Pizza! || tick
 (gap)
@@ -186,7 +186,7 @@ Trap 8. Trail commission-ஐ customer தனியா கொடுக்கண�
 (gap)
 இல்ல. Expense-ல இருந்து போகும். ஆனா அதுவும் customer பணம் தான்! || No, it's Inside the Expense || tick
 [Stories | nine small picture frames on a wall]
-இந்த மாசத்துல பார்த்த கதைகளை, ஒரே மூச்சுல ஞாபகப்படுத்தலாம். || All Our Stories in One Go || big
+இந்த மாசத்துல பாத்த கதைகளை, ஒரே மூச்சுல ஞாபகப்படுத்தலாம். || All Our Stories in One Go || big
 கோவில் உண்டியல். Trust. || Temple Box → Trust || list:1
 100 eggs, 10 கூடை. Diversification. || 10 Baskets → Diversification || list:2
 மாப்பிள்ளை, குடும்பம், biodata. SID, SAI, KIM. || Groom, Family, Biodata → SID, SAI, KIM || list:3
@@ -227,7 +227,7 @@ Day 11. இந்த grand test, மறுபடியும். || Day 11: This
 Day 12 to 14. NISM workbook-ல கடைசி summary, sample questions. || Days 12-14: Workbook Summary, Sample Questions || list:4
 ஒரு நாளைக்கு 30 minutes. 14 days-க்கு 7 hours. || 30 Minutes × 14 = 7 Hours || calc:30*14/60=7
 [Numbers | wall chart full of key numbers]
-Exam-க்கு முந்தின நாள் பார்க்க, ஒரே பக்கம். Screenshot! || The Night Before Page: Screenshot! || big
+Exam-க்கு முந்தின நாள் பாக்க, ஒரே பக்கம். Screenshot! || The Night Before Page: Screenshot! || big
 10, 20, 6. Company, sector, கடன் months. || 10 Company, 20 Sector, 6 Months || list:1
 10, 8, 6. Bond rating. || 10, 8, 6: Ratings || list:2
 15, 5, 30. NFO. || 15, 5, 30: NFO || list:3

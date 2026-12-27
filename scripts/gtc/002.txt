@@ -10,7 +10,7 @@
 இன்னைக்கு காலைல ஆரம்பிச்சா, சாயங்காலம் உங்க website live! || Morning Start → Evening Live || flow
 Coding தெரியணுமா? வேண்டாம். || No Coding || tick
 This is Jeeva, welcome to Galaxy Tech Corner! || Galaxy Tech Corner || big
-இன்னைக்கு நாம 5 things பார்க்கப் போறோம். || Today: 5 Things || big
+இன்னைக்கு நாம 5 things பாக்கப் போறோம். || Today: 5 Things || big
 (gap)
 Number 1, website-க்கு முன்னாடி என்ன ready பண்ணணும்? || Get Ready || list:1
 (gap)
@@ -60,7 +60,7 @@ Tailor கிட்ட "ஒரு சட்டை தை"-னு மட்டு
 (gap)
 Who. நீங்க யார், என்ன business. || Who || list:1
 (gap)
-For whom. யார் பார்க்க போறாங்க. || For Whom || list:2
+For whom. யார் பாக்க போறாங்க. || For Whom || list:2
 (gap)
 What. எந்த pages, எந்த services. || What || list:3
 (gap)
@@ -89,7 +89,7 @@ Beginners-க்கு இது easy. ஆனா மாசா மாசம் �
 Second, ChatGPT, Claude மாதிரி AI கிட்ட code எழுத வைக்கிறது. || AI Writes the Code || list:2
 இதுல செலவு கம்மி. ஆனா அந்த code-ஐ internet-ல எப்படி போடுறதுன்னு கத்துக்கணும். || Cheaper, More to Learn || compare
 (gap)
-Third, template. ஏற்கனவே ready-ஆ இருக்கிற design-ல, உங்க details-ஐ மட்டும் மாத்துறது. || Template: Change the Details || list:3
+Third, template. ஏற்கனவே ready-ஆ இருக்குற design-ல, உங்க details-ஐ மட்டும் மாத்துறது. || Template: Change the Details || list:3
 இதுல எழுதுற வேலைக்கு மட்டும் AI-ஐ use பண்ணிக்கலாம். || AI for the Words || tick
 முதல் தடவை பண்றவங்களுக்கு என் suggestion, first option. || First Time? Start with 1 || big
 [Address | street sign and a small shop model on a table]
@@ -121,13 +121,13 @@ Check 5. Address bar-ல https இருக்கா? அது இல்லன�
 Number 5. AI எங்க தப்பு பண்ணும்? || Where AI Goes Wrong || warn
 AI பொய்யான review எழுதும்! "500 happy customers"-னு போடும். உடனே delete பண்ணுங்க. || Delete Fake Reviews || warn
 உங்க கிட்ட இல்லாத service-ஐயும் சேர்க்கும். ஒவ்வொரு line-ஐயும் படிங்க. || Read Every Line || warn
-Online payment, customer login வேணும்னா, அதை தனியா பண்ணாதீங்க. பணமும் data-வும் இருக்கிற இடம் அது. || Payment, Login: Get Help || warn
+Online payment, customer login வேணும்னா, அதை தனியா பண்ணாதீங்க. பணமும் data-வும் இருக்குற இடம் அது. || Payment, Login: Get Help || warn
 [After | shop owner's hand holding a phone, map pin drawn on paper]
 Website live ஆயிடுச்சு. ஆனா ஒரு உண்மை சொல்றேன். || One Honest Truth || big
 Website போட்ட உடனே customers வர மாட்டாங்க. || Live ≠ Customers || warn
 ஊருக்கு ஒதுக்குப்புறமா ஒரு கடை திறந்த மாதிரி. நீங்க தான் வழி சொல்லணும். || Show People the Way || compare
 அந்த link-ஐ WhatsApp status, Instagram bio, visiting card, எல்லா இடத்துலயும் போடுங்க. || WhatsApp, Instagram, Visiting Card || list
-Google Business Profile-லயும் சேருங்க. அது எப்படினு தனி video-ல பார்க்கலாம். || Google Business Profile || tick
+Google Business Profile-லயும் சேருங்க. அது எப்படினு தனி video-ல பாக்கலாம். || Google Business Profile || tick
 [Summary | finished website on a phone in a hand]
 Summary. முதல்ல details, அப்புறம் AI. || Details First, Then AI || flow
 4 pages, ஒரு பெரிய call button, 5 checks. || 4 Pages, 1 Button, 5 Checks || list

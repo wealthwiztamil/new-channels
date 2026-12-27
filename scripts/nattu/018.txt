@@ -18,16 +18,16 @@ Gas-ஆ மாறினா? 26 into 250, 6,500 litres! || 26 × 250 = 6,500 Litr
 [Boil | cutaway of cylinder: liquid below, gas above, bubbles]
 நீங்க அடுப்பை திறந்ததும் என்ன நடக்குது? || You Turn the Knob... || big
 Cylinder உள்ள, கீழ திரவம். மேல கொஞ்சம் gas. || Liquid Below, Gas on Top || list
-மேல இருக்கிற gas முதல்ல வெளிய போகும். || Top Gas Goes Out || flow
-அழுத்தம் குறையும். உடனே கீழ இருக்கிற திரவம் கொதிச்சு, புது gas கொடுக்கும். || Pressure Drops, Liquid Boils || flow
+மேல இருக்குற gas முதல்ல வெளிய போகும். || Top Gas Goes Out || flow
+அழுத்தம் குறையும். உடனே கீழ இருக்குற திரவம் கொதிச்சு, புது gas கொடுக்கும். || Pressure Drops, Liquid Boils || flow
 அடுப்பு இல்லாமலே கொதிக்குது! ஏன்னா LPG, minus temperature-லயே கொதிக்கும். || It Boils without Fire! || big
 Soda bottle மாதிரி. மூடியை திறந்தா நுரை வருது இல்ல? || Like Opening a Soda || compare
-கொதிக்க சூடு வேணும். அதை cylinder-ஐ சுத்தி இருக்கிற காத்துல இருந்து எடுக்கும். அதனால தான் அதிகமா use பண்ணா, cylinder ஜில்லுனு இருக்கும். || Takes Heat from the Air: Cylinder Feels Cold || flow
+கொதிக்க சூடு வேணும். அதை cylinder-ஐ சுத்தி இருக்குற காத்துல இருந்து எடுக்கும். அதனால தான் அதிகமா use பண்ணா, cylinder ஜில்லுனு இருக்கும். || Takes Heat from the Air: Cylinder Feels Cold || flow
 [Trick | wet cloth line on a cylinder showing dry and wet parts]
 இதை வச்சு ஒரு trick. Gas எவ்வளவு மிச்சம் இருக்கு? || How Much is Left? A Trick! || big
 ஒரு ஈர துணியால cylinder-ஐ மேல இருந்து கீழ வரைக்கும் துடைங்க. || Wipe it with a Wet Cloth || flow
 1 minute காத்திருங்க. மேல் பகுதி சீக்கிரம் காயும். கீழ் பகுதி ஈரமாவே இருக்கும். || Top Dries Fast. Bottom Stays Wet || compare
-அந்த ஈரம் நிக்கிற கோடு தான், திரவம் இருக்கிற அளவு! || That Line = the Liquid Level! || big
+அந்த ஈரம் நிக்கிற கோடு தான், திரவம் இருக்குற அளவு! || That Line = the Liquid Level! || big
 இன்னொரு வழி, எடை. காலி cylinder எடை மேலயே எழுதியிருக்கும். || Or Weigh it: Empty Weight is Printed || list
 Example. மொத்த எடை 21 kilos. காலி எடை 15.8. மிச்ச gas? || 21 − 15.8 = ? || quiz:5.2 kg
 (gap)
@@ -92,7 +92,7 @@ Burner ஓட்டையில அடைப்பு இருக்கும�
 [Composite | steel cylinder beside a see through one]
 இப்போ புதுசா ஒரு cylinder வந்திருக்கு. Composite cylinder. || Composite Cylinder || big
 இரும்பு இல்ல. Fibre-ஆல செஞ்சது. எடை பாதி தான். || Fibre, about Half the Weight || compare
-கொஞ்சம் ஒளி ஊடுருவும். உள்ள gas எவ்வளவு இருக்குனு கண்ணாலயே பார்க்கலாம்! || You can SEE the Level! || tick
+கொஞ்சம் ஒளி ஊடுருவும். உள்ள gas எவ்வளவு இருக்குனு கண்ணாலயே பாக்கலாம்! || You can SEE the Level! || tick
 துரு பிடிக்காது. ஆனா deposit அதிகம். || No Rust, Higher Deposit || compare
 [Pipe | two houses, one with cylinder, one with pipeline]
 Pipe gas வேற, cylinder gas வேற. தெரியுமா? || Pipeline Gas is Different || big
@@ -126,7 +126,7 @@ Cylinder எப்பவும் நின்ன மாதிரி. படு�
 Tube-ல ISI mark, date பாருங்க. வெடிப்பு இருந்தா உடனே மாத்துங்க. || Hose: ISI Mark, No Cracks || list:3
 அடுப்பு, cylinder-ஐ விட உயரமா இருக்கணும். || Stove Higher than the Cylinder || list:4
 [Summary | blue flame under a pot, calm kitchen]
-Summary. உள்ள இருக்கிறது திரவம். வெளிய வரும்போது தான் gas. || Liquid Inside, Gas Outside || compare
+Summary. உள்ள இருக்குறது திரவம். வெளிய வரும்போது தான் gas. || Liquid Inside, Gas Outside || compare
 Leak ஆனா, switch தொடாதே, கதவை திற, 1906. || No Switch, Open Doors, 1906 || flow
 இப்போவே உங்க cylinder code-ஐ பாருங்க. A, B, C, D, எது? Comment பண்ணுங்க! || Your Code? Comment! || big
 அடுத்த video-ல inverter. Battery-ல இருந்து வீட்டுக்கு current எப்படி மாறுது? || Next: The Inverter ||

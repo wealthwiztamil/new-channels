@@ -3,7 +3,7 @@
 # short: 1-7,20-36
 # src: https://www.nism.ac.in/curriculum-mutual-fund-distributors/ ; https://www.amfiindia.com
 [Hook | office lights on at night, calculators and screens]
-Share market 3:30 PM-க்கு மூடிடும். நாம வீட்டுக்கு போய் TV பார்ப்போம். || Market Closes at 3:30 PM || big
+Share market 3:30 PM-க்கு மூடிடும். நாம வீட்டுக்கு போய் TV பாப்போம். || Market Closes at 3:30 PM || big
 ஆனா அப்போ தான், fund office-ல ஒரு race ஆரம்பிக்குது! || But a Race Begins! || big
 லட்சக்கணக்கான பேரோட பணத்தை, இரவுக்குள்ள சரியா கணக்கு போடணும். || Count Everyone's Money by Tonight || flow
 ஒரு paise தப்பினாலும், எல்லாருக்கும் தப்பு! || One Paisa Wrong = Everyone Wrong! || warn
@@ -12,7 +12,7 @@ Share market 3:30 PM-க்கு மூடிடும். நாம வீட�
 This is Jeeva, welcome to Money Mastery Tamil! || Money Mastery Tamil || big
 இது ஒரு educational video மட்டும் தான். எந்த fund-ஐயும் recommend பண்ணல. || Educational Video Only ||
 NISM Series 5A, Unit 7. NAV, expenses, pricing. || Unit 7: NAV, Expenses, Pricing || big
-இன்னைக்கு நாம 5 things பார்க்கப் போறோம். || Today: 5 Things || big
+இன்னைக்கு நாம 5 things பாக்கப் போறோம். || Today: 5 Things || big
 (gap)
 Number 1, NAV formula. || NAV Formula || list:1
 (gap)
@@ -51,8 +51,8 @@ Divided by 4. NAV, 25 rupees 21 paise. || ÷ 4 = ₹25.21 || calc:100.85/4=25.21
 Shares 3% plus ஆச்சு. NAV எத்தனை percent? || Shares +3%. NAV + How Much? || quiz:2.9%
 (gap)
 0.71 divided by 24.50. சுமார் 2.9%. || 0.71 ÷ 24.50 = 2.9% || calc:(25.2125-24.5)/24.5*100=2.9
-ஏன் 3 வரல? ஏன்னா cash-ல இருக்கிற பணம் ஓடல. || Cash didn't Move || flow
-அதனால cash அதிகமா இருக்கிற fund, market ஏறும்போது மெதுவா ஏறும். விழும்போது மெதுவா விழும். || More Cash = Slower Both Ways || compare
+ஏன் 3 வரல? ஏன்னா cash-ல இருக்குற பணம் ஓடல. || Cash didn't Move || flow
+அதனால cash அதிகமா இருக்குற fund, market ஏறும்போது மெதுவா ஏறும். விழும்போது மெதுவா விழும். || More Cash = Slower Both Ways || compare
 [Money in | new friend joining with his own rice bag]
 ஒரு முக்கியமான doubt. புதுசா 10 crore பணம் உள்ள வந்தா, NAV ஏறுமா? || ₹10 Crore New Money: NAV Up? || quiz:No
 (gap)
@@ -67,7 +67,7 @@ Number 2. Mark to market. பெரிய word, சின்ன அர்த்�
 50,000-னு சொல்லுவீங்களா? இன்னைக்கு விலை தானே சொல்லுவீங்க! || You'd Say Today's Price! || tick
 Share-க்கு இது easy. Exchange-ல closing price இருக்கும். || Shares: Exchange Closing Price || list:1
 Bond தினமும் trade ஆகாது. அதனால valuation agencies ஒரு விலை கொடுப்பாங்க. || Bonds: Valuation Agencies || list:2
-ஏன் இவ்வளவு கண்டிப்பு? பழைய விலையில கணக்கு போட்டா, முதல்ல வெளிய போறவர் லாபம் அடைவார், கடைசியா இருக்கிறவர் ஏமாறுவார். || Old Prices Cheat the Last Person || warn
+ஏன் இவ்வளவு கண்டிப்பு? பழைய விலையில கணக்கு போட்டா, முதல்ல வெளிய போறவர் லாபம் அடைவார், கடைசியா இருக்குறவர் ஏமாறுவார். || Old Prices Cheat the Last Person || warn
 [3 Expense | tap dripping into a cup with a calendar]
 Number 3. Fees எப்போ எடுக்கிறாங்க? வருஷ கடைசியிலயா? || When is the Fee Taken? || quiz:Daily
 (gap)
@@ -76,17 +76,17 @@ Calculation. 100 crore fund. வருஷத்துக்கு 1.5%. || ₹10
 வருஷத்துக்கு 1.5 crore. || ₹1.5 Crore a Year || calc:100*0.015=1.5
 365-ஆல வகுத்தா, ஒரு நாளைக்கு சுமார் 41,096 rupees. || ÷ 365 = ₹41,096 a Day || calc:15000000/365=41096
 இது NAV-ல இருந்து ஏற்கனவே கழிச்சது. || Already Cut from the NAV || tick
-அதனால தான், உங்க account-ல fees-னு ஒரு line-ஐ பார்க்கவே மாட்டீங்க. || That's Why You Never See a Fee Line || big
-நீங்க பார்க்கிற return, fees போக மிச்சம். || The Return You See is After Fees || compare
+அதனால தான், உங்க account-ல fees-னு ஒரு line-ஐ பாக்கவே மாட்டீங்க. || That's Why You Never See a Fee Line || big
+நீங்க பாக்கிற return, fees போக மிச்சம். || The Return You See is After Fees || compare
 [Compare two | two pots of different size with equal plates]
 இன்னொரு பெரிய குழப்பத்தை தீர்த்துடலாம். Fund A, NAV 24. Fund B, NAV 480. எது பெரிய fund? || NAV ₹24 vs ₹480: Which Fund is Bigger? || quiz:Can't Say
 (gap)
 NAV-ஐ வச்சு சொல்லவே முடியாது! || NAV doesn't Tell You! || big
 Fund A, 2,000 crore இருக்கலாம். Fund B, 50 crore இருக்கலாம். || A may be ₹2,000 Crore, B ₹50 Crore || compare
-பெரிய அண்டாவா-னு தெரிய, AUM-ஐ பார்க்கணும். ஒரு plate அளவு தான் NAV. || Size of the Pot = AUM. One Plate = NAV || big
+பெரிய அண்டாவா-னு தெரிய, AUM-ஐ பாக்கணும். ஒரு plate அளவு தான் NAV. || Size of the Pot = AUM. One Plate = NAV || big
 அப்போ ஒரு fund-க்கு மட்டும் NAV ஏன் 480? அது பல years-ஆ வளர்ந்திருக்கும். அவ்வளவு தான். || High NAV = Often Just an Older Fund || tick
 எப்படி கண்டுபிடிக்கிறது? 10-ல ஆரம்பிச்சு 480. 48 times. || Started at ₹10: 48 Times || calc:480/10=48
-ஆனா அது 25 years-லயா, 10 years-லயா? அதையும் பார்க்கணும். || In 25 Years or 10? Check || warn
+ஆனா அது 25 years-லயா, 10 years-லயா? அதையும் பாக்கணும். || In 25 Years or 10? Check || warn
 [IDCW NAV | plate with a spoonful taken out]
 அடுத்து, IDCW கொடுத்தா NAV என்ன ஆகும்? || After an IDCW Payout? || big
 NAV 30. 2 rupees IDCW. அடுத்து NAV, 28. || ₹30 − ₹2 = ₹28 || calc:30-2=28
@@ -98,7 +98,7 @@ Plate-ல இருந்து ஒரு ஸ்பூன் எடுத்த�
 NAV-ஐ தப்பா கணக்கு போட்டா என்ன ஆகும்? || What if the NAV is Wrong? || big
 அதிகமா போட்டா? அன்னைக்கு வாங்கினவர் நஷ்டம். வித்தவர் லாபம். || Too High: Buyer Loses, Seller Gains || compare
 கம்மியா போட்டா? அப்படியே தலைகீழ். || Too Low: the Reverse || compare
-அதனால தான், fund accountant, auditor, trustees-னு இத்தனை பேர் பார்க்கிறாங்க. || That's Why So Many People Check it || tick
+அதனால தான், fund accountant, auditor, trustees-னு இத்தனை பேர் பாக்கிறாங்க. || That's Why So Many People Check it || tick
 குறிப்பிட்ட அளவுக்கு மேல தப்பு இருந்தா, AMC பாதிக்கப்பட்டவங்களுக்கு ஈடு கட்டணும். || Big Error? The AMC Must Make Good || big
 [Role | young investor showing a phone to a distributor]
 Role play. நீங்க distributor. || Role Play || big
@@ -130,15 +130,15 @@ NAV 50, load 1%. கையில 49 rupees 50 paise. || ₹50 × 0.99 = ₹49.50
 400 units வித்தா? 19,800. || 400 × ₹49.50 = ₹19,800 || calc:400*49.5=19800
 அந்த exit load பணம் யாருக்கு போகுது? AMC-க்கா? || Who Gets the Exit Load? || quiz:The Scheme
 (gap)
-இல்ல! Fund-க்கே திரும்ப போகுது. இருக்கிறவங்களுக்கு நன்மை. || Back into the Scheme! || big
+இல்ல! Fund-க்கே திரும்ப போகுது. இருக்குறவங்களுக்கு நன்மை. || Back into the Scheme! || big
 Bus-ல நடு வழியில இறங்கினவர் கொடுத்த பணம், மத்த passengers-க்கு tea வாங்க மாதிரி! || The Early Leaver Buys Tea for the Rest! || compare
 [Where | phone showing a list of NAVs at night]
-NAV-ஐ எங்க பார்க்கலாம்? || Where to See it || big
+NAV-ஐ எங்க பாக்கலாம்? || Where to See it || big
 AMFI website, fund house website. பெரும்பாலான funds-க்கு, அன்னைக்கு இரவு 11 PM-க்குள்ள. || AMFI and AMC Sites: by 11 PM for Most Funds || tick
 வெளிநாட்டுல முதலீடு பண்ற funds, fund of funds-க்கு, அடுத்த நாள் வரும். ஏன்னா அங்க market அப்போ தான் நடக்குது! || Overseas Funds, FoFs: Next Day || compare
-தினமும் பார்க்கணுமா? வேண்டாம்! || Check Daily? No! || quiz:No
+தினமும் பாக்கணுமா? வேண்டாம்! || Check Daily? No! || quiz:No
 (gap)
-விதை போட்டு, தினமும் மண்ணை தோண்டி பார்த்தா, செடி வளராது. || Don't Dig Up the Seed Every Day || compare
+விதை போட்டு, தினமும் மண்ணை தோண்டி பாத்தா, செடி வளராது. || Don't Dig Up the Seed Every Day || compare
 [Stale | old price tag on a fresh fruit]
 ஒரு advanced point. வெளிநாட்டு shares வாங்குற fund-க்கு, NAV எப்படி? || NAV of a Fund Holding US Shares? || big
 அமெரிக்க market, நம்ம இரவுல தான் திறக்கும். || US Market Opens at Our Night || flow

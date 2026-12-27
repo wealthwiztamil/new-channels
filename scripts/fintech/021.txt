@@ -23,7 +23,7 @@ Question 2. ARN எத்தனை years-க்கு செல்லும்? 
 (gap)
 3 years. || 3 Years || tick
 (gap)
-Question 3. 12 staff இருக்கிற company-க்கு எத்தனை ARN, எத்தனை EUIN? || Q3. 12 Sales Staff: ARN + EUIN? || quiz:1 + 12
+Question 3. 12 staff இருக்குற company-க்கு எத்தனை ARN, எத்தனை EUIN? || Q3. 12 Sales Staff: ARN + EUIN? || quiz:1 + 12
 (gap)
 1 ARN, 12 EUIN. விக்கிற ஒவ்வொருத்தருக்கும் ஒண்ணு. || 1 ARN, 12 EUINs || tick
 (gap)
@@ -45,11 +45,11 @@ Question 7. மாசம் 4,000 SIP. Extra எவ்வளவு? || Q7. ₹4,
 (gap)
 4,000 into 12, 48,000. 1%, 480 rupees. || 48,000 × 1% = ₹480 || calc:4000*12*0.01=480
 (gap)
-Question 8. சின்ன ஊர்-க்கு ஒண்ணு, பெண்-க்கு ஒண்ணு. 960 கேட்கலாமா? || Q8. Claim Twice, ₹960? || quiz:No
+Question 8. சின்ன ஊர்-க்கு ஒண்ணு, பெண்-க்கு ஒண்ணு. 960 கேக்கலாமா? || Q8. Claim Twice, ₹960? || quiz:No
 (gap)
 இல்ல. ஒரே investor-க்கு ஒரு முறை தான். || Once Only || tick
 (gap)
-Question 9. Priya கேட்கிறாங்க. Direct-ல commission இல்லையாமே, ஏன் உங்க கிட்ட வாங்கணும்? உங்க பதில்? || Q9. "Why not Direct?" || quiz:?
+Question 9. Priya கேக்குறாங்க. Direct-ல commission இல்லையாமே, ஏன் உங்க கிட்ட வாங்கணும்? உங்க பதில்? || Q9. "Why not Direct?" || quiz:?
 (gap)
 உண்மையை சொல்லுங்க. Direct-ல expense கம்மி தான். தானா படிச்சு, தானா முடிவு பண்ண முடிஞ்சா, அது நல்லது. உதவி வேணும்னா, நான் இருக்கேன். || Be Honest: Direct is Cheaper. I Offer Help || tick
 (gap)
@@ -107,7 +107,7 @@ Question 20. கடைசி question. AUM 1.5 crore, trail 0.8%. மாசம�
 (gap)
 1.5 crore-ல 0.8%, 1 lakh 20 thousand. 12-ஆல வகுத்தா, 10,000. || ₹1,20,000 ÷ 12 = ₹10,000 || calc:15000000*0.008/12=10000
 [Explain | teacher at a blackboard with three tricky points]
-இந்த 20-ல, நிறைய பேர் தப்பு பண்ற 3 questions. ஏன்-னு பார்க்கலாம். || 3 Most Missed Questions || big
+இந்த 20-ல, நிறைய பேர் தப்பு பண்ற 3 questions. ஏன்-னு பாக்கலாம். || 3 Most Missed Questions || big
 (gap)
 First, question 4. ARN வாங்கினதும் எல்லாம் விக்கலாம்-னு நினைப்பாங்க. || ARN isn't Enough || list:1
 Driving licence இருக்கு. ஆனா அந்த bus company உங்களை வேலைக்கு எடுக்கணும்ல? அது தான் empanelment. || Licence vs Getting Hired || compare
@@ -124,7 +124,7 @@ Priya தான். Sir, என் SIP minus-ல இருக்கு. 3 months
 எத்தனை percent minus? || What % Down? || quiz:5%
 (gap)
 600 divided by 12,000. 5%. || 600 ÷ 12,000 = 5% || calc:600/12000*100=5
-நிறுத்தட்டுமா-னு கேட்கிறாங்க. உங்க பதில்? || "Shall I Stop?" || quiz:?
+நிறுத்தட்டுமா-னு கேக்குறாங்க. உங்க பதில்? || "Shall I Stop?" || quiz:?
 (gap)
 Priya, உங்க goal எத்தனை years? 10 years. இன்னும் 117 months இருக்கு. || 10 Years = 120 Months, 117 Left || calc:120-3=117
 விலை குறையும்போது, அதே 4,000 rupees-க்கு அதிக units கிடைக்கும். || Lower NAV = More Units for ₹4,000 || flow
@@ -160,10 +160,10 @@ Bonus 4. College-க்கு 2 years முன்னாடி என்ன ச�
 கொஞ்சம் கொஞ்சமா, risk கம்மியான இடத்துக்கு மாத்தலாமா-னு யோசிக்க சொல்லுங்க. || Talk About Moving Slowly to Lower Risk || tick
 ஏன்? College fees கட்டுற மாசம் market 30% decrease ஆனா? || A 30% Fall in the Fee Month? || warn
 20 lakh, 14 lakh ஆகிடும். College காத்திருக்காது! || ₹20 Lakh → ₹14 Lakh || calc:20*0.70=14
-இது தான் goal based வேலை. விக்கிறது ஒரு நாள். கூட இருக்கிறது 16 years! || Selling: 1 Day. Staying with Them: 16 Years! || big
+இது தான் goal based வேலை. விக்கிறது ஒரு நாள். கூட இருக்குறது 16 years! || Selling: 1 Day. Staying with Them: 16 Years! || big
 [Diary | open diary with neat short notes]
 ஒரு நல்ல distributor-ஓட diary எப்படி இருக்கும்? || A Good Distributor's Diary || big
-Priya. Emergency fund முடிஞ்சுதா? April-ல கேட்கணும். || Priya: Emergency Fund? Ask in April || list:1
+Priya. Emergency fund முடிஞ்சுதா? April-ல கேக்கணும். || Priya: Emergency Fund? Ask in April || list:1
 Kumar. Form முழுசா நிரப்பியாச்சு. Copy கொடுத்தாச்சு. || Kumar: Form Complete, Copy Given || list:2
 Retired couple. Small cap வேண்டாம்-னு விளக்கினேன். தேதி போட்டாச்சு. || Couple: Small Cap Explained, Dated || list:3
 Teachers. 2041-ல goal. வருஷா வருஷம் June-ல review. || Teachers: Goal 2041, Review Every June || list:4
@@ -177,7 +177,7 @@ Mail 1. "என் fund 12% decrease ஆகிடுச்சு. நீங்�
 Mail 2. "என் bank account மாத்தணும். புது account number இதோ." || Mail 2: "Change My Bank Account" || list:2
 உடனே மாத்தாதீங்க! முதல்ல phone பண்ணி, அவர் தானா-னு உறுதி பண்ணுங்க. || CALL First. It could be a Thief! || warn
 (gap)
-Mail 3. "உங்க சேவைக்கு நன்றி. என் தம்பியையும் பார்ப்பீங்களா?" || Mail 3: "Will You Meet My Brother?" || list:3
+Mail 3. "உங்க சேவைக்கு நன்றி. என் தம்பியையும் பாப்பீங்களா?" || Mail 3: "Will You Meet My Brother?" || list:3
 இது தான் உங்க உண்மையான சம்பளம்! || Your Real Salary! || big
 [Table | clean chart on a blackboard]
 ஒரே பக்கத்துல Unit 6. Screenshot எடுங்க. || Screenshot This: Unit 6 || big
@@ -187,7 +187,7 @@ Upfront இல்ல, trail மட்டும். || Trail Only || list:3
 Extra, 1%, 2,000 வரைக்கும், 1 year. || Extra 1%, Max ₹2,000, 1 Year || list:4
 No guarantee. No rebate. No blank form. No cash. || 4 NOs: Guarantee, Rebate, Blank, Cash || list:5
 [Scam | fake badge crossed out, phone showing a search page]
-Customer-ஆ இருக்கிறவங்களுக்கு ஒரு tip. || A Tip for Investors || big
+Customer-ஆ இருக்குறவங்களுக்கு ஒரு tip. || A Tip for Investors || big
 உங்க distributor உண்மையானவரா? AMFI website-ல ARN-ஐ type பண்ணி பாருங்க. || Check the ARN on AMFI's Website || tick
 பேர், photo, தேதி எல்லாம் பொருந்துதா? || Name and Validity Match? || flow
 ARN காட்ட மறுத்தா, அங்கேயே கிளம்பிடுங்க. || Won't Show it? Leave || warn
