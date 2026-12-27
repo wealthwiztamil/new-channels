@@ -20,3 +20,4 @@ jobs:
           YT_REFRESH_VAZHI: ${{ secrets.YT_REFRESH_VAZHI }}
           YT_REFRESH_WALLET: ${{ secrets.YT_REFRESH_WALLET }}
           YT_REFRESH_NATTU: ${{ secrets.YT_REFRESH_NATTU }}
+          YT_REFRESH_GTC: ${{ secrets.YT_REFRESH_GTC }}
