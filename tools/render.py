@@ -215,18 +215,37 @@ class Calc:
         return Layer(im,lx,ly-70)
 # ---------------------------------------------------------------- picture and camera
 YY,XX=np.mgrid[0:H,0:W].astype(np.float32)
+@functools.lru_cache(None)
+def walk(seed=11,n=400):
+    g=np.random.default_rng(seed);v=50.;o=[]
+    for i in range(n):
+        a=v;st=g.normal(0,2.6,8)+(50-v)*.012+np.sin(i/9)*.35;p=v+np.cumsum(st)*.62;p=np.clip(p,8,92);v=float(p[-1]);o.append((a,p))
+    return o
+def chart(t,w=1200,h=675):
+    """an invented price chart that keeps moving, one candle every 1.6 s"""
+    f=np.full((h,w,3),(40,22,12),np.uint8);C=walk();k=34+int(t/1.6);u=(t/1.6)%1;n=34;cw=(w-90)/n;vis=C[k-n+1:k+1];lo=min(min(a,p.min()) for a,p in vis)-4;hi=max(max(a,p.max()) for a,p in vis)+4;Y=lambda v:int(90+(hi-v)/(hi-lo)*(h-140))
+    for i in range(6):cv2.line(f,(0,100+i*105),(w,100+i*105),(74,46,30),2)
+    M=[]
+    for i,(a,p) in enumerate(vis):
+        q=p if i<n-1 else p[:max(1,int(u*8)+1)];c=q[-1] if i<n-1 or len(q)<2 else q[-2]+(q[-1]-q[-2])*((u*8)%1);x=int(20+i*cw-(u*cw if k>n else 0));col=(146,204,38) if c>=a else (78,88,240);xm=int(x+cw*.36);cv2.line(f,(xm,Y(max(a,q.max()))),(xm,Y(min(a,q.min()))),col,3,cv2.LINE_AA);y0,y1=sorted((Y(a),Y(c)));cv2.rectangle(f,(x,y0),(int(x+cw*.72),max(y1,y0+3)),col,-1);M.append(c)
+    P=[[int(20+i*cw+cw*.36),Y(np.mean(M[max(0,i-6):i+1]))] for i in range(n)];cv2.polylines(f,[np.array(P)],False,(70,200,255),3,cv2.LINE_AA);y=Y(M[-1]);cv2.line(f,(0,y),(w,y),(190,190,190),1,cv2.LINE_AA);cv2.putText(f,'SAMPLE CHART',(24,52),cv2.FONT_HERSHEY_DUPLEX,1.1,(235,215,190),2,cv2.LINE_AA);return f
 class Photo:
+    live=None
+    def at(s,t):
+        if not s.live:return s.im
+        q=np.float32(s.live);x0,y0=np.floor(q.min(0)).astype(int)-2;x1,y1=np.ceil(q.max(0)).astype(int)+2;x0,y0=max(0,x0),max(0,y0);c=chart(t);h,w=c.shape[:2];M=cv2.getPerspectiveTransform(np.float32([[0,0],[w,0],[w,h],[0,h]]),q-np.float32([x0,y0]))
+        a=cv2.warpPerspective(c,M,(x1-x0,y1-y0),flags=cv2.INTER_AREA);m=cv2.warpPerspective(np.full((h,w,3),255,np.uint8),M,(x1-x0,y1-y0),flags=cv2.INTER_LINEAR);o=s.im.copy();r=o[y0:y1,x0:x1];cv2.add(cv2.multiply(r,255-m,scale=1/255),a,dst=r);return o
     def __init__(s,p):
         s.im=cv2.imread(p+'.jpg')
         if s.im is None:raise SystemExit('no picture '+p)
         s.im=cv2.resize(s.im,(W,H),interpolation=cv2.INTER_AREA) if s.im.shape[1]!=W else s.im;q=cv2.imread(p+'_d.png',0)
         if q is None:s.q=np.full((H,W),.4,np.float32)
         else:q=q.astype(np.float32)/255;q=np.clip(q/(np.percentile(q,99.5)+1e-3),0,1);q=cv2.GaussianBlur(cv2.dilate(q,np.ones((5,5))),(0,0),7);s.q=cv2.resize(q,(W,H))
-    def view(s,z,cx,cy,sx,sy=0):
+    def view(s,z,cx,cy,sx,sy=0,t=0):
         """zoom z round (cx,cy); sx, sy: sideways shift that near things feel more"""
         x=cv2.scaleAdd(s.q,sx,XX*(1/z)+(cx-cx/z)-sx*.4) if sx else XX*(1/z)+(cx-cx/z);y=YY*(1/z)+(cy-cy/z)
         if sy:y=cv2.scaleAdd(s.q,sy,y)
-        return cv2.remap(s.im,x.astype(np.float32),y.astype(np.float32),cv2.INTER_LINEAR if z<1.12 else cv2.INTER_CUBIC,borderMode=cv2.BORDER_REFLECT)
+        return cv2.remap(s.at(t),x.astype(np.float32),y.astype(np.float32),cv2.INTER_LINEAR if z<1.12 else cv2.INTER_CUBIC,borderMode=cv2.BORDER_REFLECT)
 SHOT=[(1.05,1.12,-1,960),(1.19,1.11,1,1000),(1.06,1.16,.6,1100),(1.22,1.14,-1,1060),(1.05,1.12,1,800)]
 class Film:
     def __init__(s,k):
@@ -259,7 +278,7 @@ class Film:
     def photo(s,n):
         if n not in s.ph:
             if len(s.ph)>3:s.ph.pop(next(iter(s.ph)))
-            s.ph[n]=Photo(s.art+n)
+            s.ph[n]=Photo(s.art+n);s.ph[n].live=s.lk.get('screens',{}).get(n)
         return s.ph[n]
     def card(s,l):
         if l['i'] not in s.cards:
@@ -267,7 +286,7 @@ class Film:
             s.cards[l['i']]=Card(l,s.lk,l.get('keep',()))
         return s.cards[l['i']]
     def scene(s,j,t):
-        a,b,n,(z0,z1,d,cx)=s.shots[j];u=(t-a)/max(6,b-a);u=min(1.05,u);return s.photo(n).view(z0+(z1-z0)*u,cx,560,d*30*(2*u-1),5*math.sin(t*.7))
+        a,b,n,(z0,z1,d,cx)=s.shots[j];u=(t-a)/max(6,b-a);u=min(1.05,u);return s.photo(n).view(z0+(z1-z0)*u,cx,560,d*30*(2*u-1),5*math.sin(t*.7),t)
     def frame(s,t):
         L=s.p['lines'];n=max([0]+[i for i,l in enumerate(L) if t>=l['t']-.12]);l=L[n];lt=t-l['t']+.05;c=s.card(l)
         if c.calc:

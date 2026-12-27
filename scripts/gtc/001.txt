@@ -1,0 +1,102 @@
+# title: AI Agent-னா என்ன? டீக்கடை Example-ல புரிஞ்சுக்கோங்க | Chatbot vs AI Agent Tamil
+# desc: Chatbot-க்கும் AI Agent-க்கும் என்ன difference, ஒரு agent-க்கு வேணும்கிற 4 things, உங்க business-ல எங்க ஆரம்பிக்கலாம், என்ன கவனிக்கணும். உங்க business-க்கு automation வேணும்னா galaxytechcorner.com
+# short: 1-3,18-27
+# src: concept lesson, no outside figures; the time sums are examples worked out in the video
+[Hook | phone with unread messages beside an alarm clock at night]
+Night 11 o'clock. நீங்க தூங்கிட்டீங்க. உங்க கடைக்கு ஒரு customer message அனுப்புறார். || 11 PM: New Customer Message || big
+காலைல நீங்க பார்க்கும்போது, அவர் வேற கடைல வாங்கிட்டார். || By Morning: Customer Gone || warn
+அந்த message-க்கு, நீங்க தூங்கும்போதே பதில் சொல்லி, order-ஐயும் எழுதி வச்சா எப்படி இருக்கும்? || Reply + Order, while You Sleep || flow
+அதை பண்றது தான் AI Agent! || AI Agent || big
+This is Jeeva, welcome to Galaxy Tech Corner! || Galaxy Tech Corner || big
+இன்னைக்கு நாம 5 things பார்க்கப் போறோம். || Today: 5 Things || big
+(gap)
+Number 1, chatbot-க்கும் AI agent-க்கும் என்ன difference? || Chatbot vs AI Agent || list:1
+(gap)
+Number 2, ஒரு agent-க்கு என்னென்ன வேணும்? || What an Agent Needs || list:2
+(gap)
+Number 3, இது ஒரு நாள்ல எவ்வளவு time save பண்ணும்? || Time Saved || list:3
+(gap)
+Number 4, என்ன risk இருக்கு? || Risks || list:4
+(gap)
+Number 5, நீங்க எங்க ஆரம்பிக்கணும்? || Where to Start || list:5
+(gap)
+[1 Difference | tea shop counter with a menu board]
+Number 1. ஒரு டீக்கடைக்கு போறீங்க. வெளியே ஒரு menu board இருக்கு. || Tea Shop: Menu Board || big
+Tea 15 rupees, coffee 20 rupees. Board-ஐ பார்த்தா பதில் கிடைக்கும். || Tea ₹15, Coffee ₹20 || list
+ஆனா அந்த board உங்களுக்கு டீ போட்டு கொடுக்குமா? கொடுக்காது. || Board can't Make Tea || warn
+Chatbot-ம் அப்படி தான். கேள்வி கேட்டா பதில் சொல்லும். அவ்வளவு தான். || Chatbot: Question → Answer || flow
+இப்போ டீ மாஸ்டரை பாருங்க. நீங்க "ஒரு டீ, sugar கம்மி"-னு சொல்றீங்க. || Now the Tea Master || big
+அவர் order-ஐ புரிஞ்சுக்குவார். டீ போடுவார். காசு வாங்குவார். பால் தீர்ந்தா, வாங்கிட்டு வர சொல்லுவார். || Order → Tea → Cash → Milk Stock || flow
+யாரும் ஒவ்வொரு step-ஐயும் சொல்லித் தரல. வேலையை முடிக்கிறது தான் அவரோட goal. || One Goal: Finish the Work || tick
+இது தான் AI agent. பதில் மட்டும் இல்ல, வேலையையே முடிக்கும். || Answer vs Work Done || compare
+ஞாபகம் வச்சுக்க ஒரு line. Chatbot பேசும், agent பண்ணும். || Chatbot Talks, Agent Does || compare
+[1 Real shop | small shop counter with a phone and a bill book]
+ஒரு real example பார்க்கலாம். மீனா, ஒரு cake shop வச்சிருக்காங்க. || Example: Meena's Cake Shop || big
+Customer message: "Saturday 1 kg chocolate cake வேணும்." || "1 kg Chocolate Cake, Saturday" || 
+Chatbot-ஆ இருந்தா, "1 kg cake 650 rupees"-னு சொல்லிட்டு நின்னுடும். || Chatbot: "₹650." Stops. || 
+Agent என்ன பண்ணும்? First, Saturday-க்கு எத்தனை orders இருக்குனு பார்க்கும். || Checks Saturday's Orders || tick
+Next, cake-ல என்ன பேர் எழுதணும்னு கேக்கும். || Asks the Name on the Cake || tick
+அப்புறம், Google Sheet-ல order-ஐ எழுதும். || Writes it in Google Sheets || tick
+கடைசியா, மீனாவுக்கு ஒரு message அனுப்பும். "New order வந்திருக்கு, okay-வா?" || Sends Meena: "New Order. OK?" || tick
+மீனா பண்ண வேண்டியது, "okay"-னு ஒரே ஒரு word. || Meena's Work: One Word || big
+[2 Four things | notebook with a list and a pen]
+Number 2. ஒரு AI agent-க்கு 4 things வேணும். || An Agent needs 4 Things || big
+(gap)
+First, goal. என்ன வேலை, எப்போ முடிஞ்சதுனு தெளிவா சொல்லணும். || Goal: Clear Work || list:1
+(gap)
+Second, brain. அதாவது ChatGPT, Claude, Gemini மாதிரி ஒரு AI model. || Brain: AI Model || list:2
+(gap)
+Third, tools. WhatsApp, email, Google Sheet, calendar. Agent-ஓட கை, கால் இது தான். || Tools: WhatsApp, Email, Sheet || list:3
+(gap)
+Fourth, memory. பழைய customer என்ன வாங்கினார், என்ன பிடிக்கும்னு ஞாபகம் வச்சுக்கிறது. || Memory: Old Customers || list:4
+(gap)
+இதுல ஒண்ணு இல்லனாலும் என்ன ஆகும்? || If One is Missing? || big
+Goal இல்லனா, என்ன பண்ணணும்னே தெரியாது. || No Goal = Lost || compare
+Tools இல்லனா, வெறும் பேச்சு தான். அது பழையபடி chatbot ஆகிடும். || No Tools = Just a Chatbot || compare
+Memory இல்லனா, தினமும் வர்ற customer-ஐ கூட, புது ஆள் மாதிரி கேள்வி கேக்கும். || No Memory = Same Questions Daily || compare
+அதனால எந்த software வாங்கினாலும், இந்த 4 things இருக்கானு கேளுங்க. || Goal, Brain, Tools, Memory || list
+[3 Time | calculator and a notebook on a wooden table]
+Number 3. இது எவ்வளவு time save பண்ணும்? Calculate பண்ணி பார்க்கலாம். || How Much Time? || big
+உங்களுக்கு ஒரு நாளைக்கு 40 messages வருதுனு வச்சுப்போம். ஒவ்வொண்ணுக்கும் 3 minutes. || 40 Messages, 3 Minutes Each || 
+40 into 3, equal to 120 minutes. அதாவது 2 hours! || 40 × 3 = 120 Minutes || calc:40*3=120
+ஒரு மாசத்துக்கு, 2 hours into 30 days, 60 hours. || 2 × 30 = 60 Hours a Month || calc:2*30=60
+இதுல பாதி messages ஒரே மாதிரி கேள்வி தான். Price என்ன, address எங்க, open-ஆ இருக்கா? || Same Questions Again and Again || 
+அந்த பாதியை மட்டும் agent பார்த்தா கூட, 60 divided by 2, 30 hours மிச்சம்! || 60 ÷ 2 = 30 Hours Saved || calc:60/2=30
+இது ஒரு example calculation தான். உங்க messages count-ஐ போட்டு, நீங்களே calculate பண்ணி பாருங்க. || Example. Use Your Own Count || 
+அந்த 30 hours-ல, நீங்க புது customers-ஐ பார்க்கலாம். இல்ல, வீட்டுல family-யோட இருக்கலாம். || 30 Hours for You || tick
+[4 Risks | warning sign beside a laptop]
+Number 4. இப்போ risk. இதை யாரும் சொல்ல மாட்டாங்க. || Risks: Know This First || warn
+(gap)
+Risk 1. AI சில நேரம் தப்பா பதில் சொல்லும். அதுவும் ரொம்ப confident-ஆ சொல்லும். || Confident, but Wrong || list:1
+அதனால price list, timing, address, இதை நீங்க எழுதி கொடுக்கணும். அதை மட்டும் வச்சு பதில் சொல்ல சொல்லணும். || Give it Your Own Price List || tick
+(gap)
+Risk 2. பணம். Refund, discount, payment, இதை agent-ஐ தனியா முடிவு பண்ண விடாதீங்க. || Money: You Decide || list:2
+Agent உங்களுக்கு message அனுப்பட்டும். Okay சொல்றது நீங்களா இருக்கட்டும். || Agent Asks → You Approve || flow
+(gap)
+Risk 3. Privacy. Customer-ஓட phone number, address உங்க கிட்ட ஒரு நம்பிக்கைல கொடுத்தது. || Customer Data || list:3
+Password, OTP, bank details, இதை எந்த AI-க்கும் கொடுக்காதீங்க. || Never Share Password, OTP || warn
+ஒரே line-ல சொல்லணும்னா, வேலை AI பண்ணட்டும். பொறுப்பு நம்ம கிட்ட இருக்கட்டும். || Work: AI, Responsibility: You || compare
+[5 Start | desk with a phone, a notebook and a cup of tea]
+Number 5. எங்க ஆரம்பிக்கிறது? 3 steps தான். || Start in 3 Steps || big
+(gap)
+Step 1. இந்த week, நீங்க திரும்ப திரும்ப பண்ற வேலைகளை எழுதுங்க. || Write Your Repeated Work || list:1
+(gap)
+Step 2. அதுல ரொம்ப easy-ஆன ஒண்ணை மட்டும் எடுங்க. முதல்லயே எல்லாத்தையும் மாத்தாதீங்க. || Pick One Easy Job || list:2
+(gap)
+Step 3. முதல் 2 weeks, agent எழுதுற ஒவ்வொரு பதிலையும் நீங்க check பண்ணுங்க. நம்பிக்கை வந்த பிறகு விடுங்க. || Check Every Reply for 2 Weeks || list:3
+(gap)
+எந்த வேலை நல்ல start? "Open-ஆ இருக்கா, price என்ன"-னு வர்ற கேள்விகள். தப்பானாலும் பெரிய loss இல்ல. || Good Start: Common Questions || tick
+எதை முதல்ல தொடக்கூடாது? பணம் சம்பந்தப்பட்டது, complaint, medical மாதிரி விஷயங்கள். || Not First: Money, Complaints || warn
+[Who | hotel, clinic and tuition centre name boards]
+யாருக்கெல்லாம் இது use ஆகும்? || Who can Use It? || big
+Hotel-ல table booking. Clinic-ல appointment. Tuition center-ல fees reminder. || Booking, Appointment, Reminder || list
+Real estate-ல site visit time fix பண்றது. Textile shop-ல "stock இருக்கா"-ங்கிற கேள்வி. || Site Visit, Stock Check || list
+பெரிய company தான் use பண்ணணும்னு இல்ல. ஒரே ஒரு ஆள் நடத்துற கடைக்கு தான் இது ரொம்ப தேவை. || Small Shops need it Most || tick
+[Summary | notebook showing a summary]
+Summary. Chatbot பேசும், agent வேலையை முடிக்கும். || Chatbot Talks, Agent Does || compare
+Goal, brain, tools, memory. இந்த 4 things வேணும். || Goal, Brain, Tools, Memory || list
+பணம், password, இது ரெண்டும் எப்பவும் உங்க கைல. || Money and Password: Yours || warn
+Homework ஒண்ணு. நீங்க தினமும் திரும்ப திரும்ப பண்ற ஒரு வேலையை comment பண்ணுங்க. || Comment One Repeated Job || big
+அதுக்கு agent பண்ண முடியுமானு நான் பதில் சொல்றேன். || I will Reply || 
+உங்க business-க்கு AI automation, website, app, CRM, எந்த service வேணும்னாலும், இல்ல ஒரு project பண்ணணும்னாலும், எங்களை கேளுங்க. || galaxytechcorner.com || big
+Galaxy Tech Corner-ஐ Subscribe and Follow பண்ண மறக்காதீங்க. Thank you! || Subscribe & Follow || big

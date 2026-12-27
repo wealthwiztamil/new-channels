@@ -30,6 +30,26 @@
    "crumpled": "crumple",
    "staircase": "stairs",
    "summary": "summary"
+  },
+  "screens": {
+   "screen": [
+    [
+     670.2,
+     14.7
+    ],
+    [
+     1807.4,
+     7.1
+    ],
+    [
+     1774.1,
+     646.1
+    ],
+    [
+     681,
+     625.4
+    ]
+   ]
   }
  }
 }
