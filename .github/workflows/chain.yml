@@ -23,4 +23,4 @@ jobs:
             gh workflow run make.yml --ref main -R "$GITHUB_REPOSITORY" -f what="$c $n"
           done < /tmp/go
           git config user.name "github-actions[bot]"; git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add state/work.json; git commit -q -m "Making: $(tr '\n' ',' < /tmp/go)"; git pull -q --rebase && git push -q
+          python3 tools/save.py "Making: $(tr '\n' ',' < /tmp/go)" state/work.json

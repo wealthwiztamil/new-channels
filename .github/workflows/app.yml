@@ -17,8 +17,7 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"; git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           python3 tools/app.py
-          git add state; git diff --cached --quiet || git commit -q -m "Order from the app"
-          for i in 1 2 3 4; do git pull -q --rebase && git push -q && exit 0; sleep 3; done; exit 1
+          python3 tools/save.py "Order from the app" state
       - env: {GH_TOKEN: "${{ github.token }}"}
         run: |
           [ "${{ steps.o.outputs.r }}" != post ] || gh workflow run post.yml --ref main -R "$GITHUB_REPOSITORY"

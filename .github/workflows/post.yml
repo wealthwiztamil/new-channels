@@ -40,9 +40,7 @@ jobs:
           TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
         run: |
           python3 -m pip install -q --break-system-packages requests; ls /tmp/stock; r=0; python3 tools/post.py post $WHAT /tmp/stock $MODE || r=1
-          git config user.name "github-actions[bot]"; git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add state/work.json; git commit -q -m "Posted: $WHAT" || exit $r
-          for i in 1 2 3; do git pull -q --rebase && git push -q && exit $r; sleep 5; done; exit 1
+          python3 tools/save.py "Posted: $WHAT" state/work.json || r=1; exit $r
       - name: The Reel of Money Mastery goes through the older Buffer
         if: startsWith(steps.n.outputs.what, 'fintech') && inputs.test == ''
         uses: actions/upload-artifact@v4

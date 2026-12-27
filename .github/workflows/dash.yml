@@ -67,7 +67,7 @@ jobs:
           # numbers change all day; keep one commit a day for them, and one whenever an alert changes
           git diff --cached --quiet -- state/alerts.json state/english.json state/told.json && [ "$(git log -1 --format=%cs -- state/history.json)" = "$(date -u +%F)" ] && exit 0
           git diff --cached --quiet && exit 0
-          git commit -q -m "Numbers and alerts" && git pull -q --rebase && git push -q || echo "kept for the next run"
+          python3 tools/save.py "Numbers and alerts" $(git diff --cached --name-only) || echo "kept for the next run"
       - if: steps.build.outputs.made == 'yes'
         uses: actions/upload-pages-artifact@v4
         with: {path: /tmp/site}
