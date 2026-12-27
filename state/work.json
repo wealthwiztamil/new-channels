@@ -95,10 +95,20 @@
   "voice_running": [],
   "voice_done": [],
   "rendering": [],
-  "ready": [
-   1
-  ],
-  "posted": {},
+  "ready": [],
+  "posted": {
+   "1": {
+    "at": "2026-12-28T05:21+05:30",
+    "shorts": [
+     {
+      "at": "2026-12-28T06:21+05:30",
+      "yt": "8-vVE7SZQgI",
+      "reel": "6b31a49465381f754b6e12f4"
+     }
+    ],
+    "yt": "cBhoObZm8Io"
+   }
+  },
   "failed": []
  },
  "kalam": {
