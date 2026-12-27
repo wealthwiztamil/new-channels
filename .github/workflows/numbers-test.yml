@@ -7,7 +7,7 @@ jobs:
     timeout-minutes: 5
     steps:
       - uses: actions/checkout@v5
-      - run: python3 tools/pub.py
+      - run: python3 tools/find.py "உங்கள் நண்பன் தமிழன்" "Ungal Nanban Tamilan" "Ungal Nanban Tamizhan" "உங்கள் நம்ம தமிழன்"; python3 tools/pub.py
         env:
           YT_API_KEY: ${{ secrets.YT_API_KEY }}
           YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
