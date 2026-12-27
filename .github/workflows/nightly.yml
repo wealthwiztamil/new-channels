@@ -1,0 +1,25 @@
+name: Voices by themselves
+# Twice a day: collects finished voices, then starts the next ones. Nothing starts for a script that is not in state/auto.json.
+on:
+  schedule:
+    - cron: "40 5,18 * * *"   # 11:10 and 00:10 IST
+  workflow_dispatch:
+    inputs:
+      only: {description: "test: only ask for the Reel numbers", default: ""}
+permissions: {contents: write}
+concurrency: {group: nightly, cancel-in-progress: false}
+jobs:
+  go:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    env: {OLD_REPO_READ_TOKEN: "${{ secrets.OLD_REPO_READ_TOKEN }}", GIT_AUTHOR_NAME: "github-actions[bot]", GIT_COMMITTER_NAME: "github-actions[bot]", GIT_AUTHOR_EMAIL: "41898282+github-actions[bot]@users.noreply.github.com", GIT_COMMITTER_EMAIL: "41898282+github-actions[bot]@users.noreply.github.com"}
+    steps:
+      - uses: actions/checkout@v5
+      - if: inputs.only == 'reels'
+        run: python3 tools/nightly.py reels
+      - if: inputs.only != 'reels'
+        run: |
+          put() { git add state voice; git diff --cached --quiet && return 0; git commit -q -m "$1"; for i in 1 2 3; do git pull -q --rebase && git push -q && return 0; sleep 5; done; return 1; }
+          curl -fsS -H "Authorization: Bearer $OLD_REPO_READ_TOKEN" -H "Accept: application/vnd.github.raw" "https://api.github.com/repos/wealthwiztamil/tamil-shorts/contents/index.json?ref=new-channels-voices" -o /tmp/index.json
+          python3 tools/nightly.py tidy /tmp/index.json; python3 tools/nightly.py collect; put "Voices collected"
+          python3 tools/nightly.py start; put "Voices of the next videos"; sleep 20; python3 tools/nightly.py send

@@ -1,0 +1,55 @@
+"""nightly.py start|collect: the voices of the next videos, without anyone. Only processor jobs (newcpu/newen), so the older channel keeps its graphics places.
+state/auto.json: ok {channel: [numbers whose scripts are finished and may be recorded]}, jobs [{f, tail, at, tries}].
+start: per channel one video not begun yet, at most ROOM jobs open; collect: jobs older than 12 h are fetched once in one run, tried again at most twice.
+Kaggle is never asked again and again; a dispatch costs the private repository about one minute."""
+import datetime as D,json,os,re,sys,time,urllib.request
+import control as K,lint,meta,speak,voicejob
+R=K.R;F=R+'/state/auto.json';A=json.load(open(F)) if os.path.exists(F) else dict(ok={},jobs=[]);W=json.load(open(R+'/state/work.json'));NOW=D.datetime.now(D.timezone.utc);ROOM=5;MAX=5600   # letters one 12 hour job can do
+def ask(job):
+    r=urllib.request.Request('https://api.github.com/repos/wealthwiztamil/tamil-shorts/actions/workflows/kaggle-job.yml/dispatches',json.dumps(dict(ref='new-channels-voice',inputs=dict(job=job))).encode(),{'Authorization':'Bearer '+os.environ['OLD_REPO_READ_TOKEN'],'Accept':'application/vnd.github+json','User-Agent':'nightly'},method='POST')
+    urllib.request.urlopen(r,timeout=60).read();print('asked:',job)
+def lines(c,n):
+    o=[]
+    for f in [f'{c}/{n:03d}']+[f'cuts/{os.path.basename(x)[:-4]}' for x in meta.cuts(c,n)]:
+        if c!='wallet':o+=voicejob.lines(f);continue
+        i=0
+        for b in lint.parse(f'{R}/scripts/{f}.txt')[1]:
+            for x in b['lines']:
+                if x and x['vis']!='logo':i+=1;o.append(dict(id=f.replace('/','')+f'_{i:03d}',text=x['say'].replace('...',',')))
+    if speak.miss and c!='wallet':raise SystemExit(f'{c} {n}: the lexicon lacks {sorted(speak.miss)}')
+    return o
+def save():json.dump(A,open(F,'w'),ensure_ascii=False,indent=1);json.dump(W,open(R+'/state/work.json','w'),ensure_ascii=False,indent=1)
+def start():
+    go=[]
+    for c in K.CH:
+        c=c['id'];w=W[c]
+        if K.paused(c) or w.get('voice_running'):continue
+        n=next((n for n in A['ok'].get(c,[]) if not K.skipped(c,n) and str(n) not in w['posted'] and not any(n in w.get(k,[]) for k in('voice_done','rendering','ready'))),None)
+        if n is None:continue
+        P=[[]]
+        for l in lines(c,n):
+            if sum(len(x['text']) for x in P[-1])+len(l['text'])>MAX:P.append([])
+            P[-1].append(l)
+        if len(A['jobs'])+len(go)+len(P)>ROOM:continue
+        for i,L in enumerate(P):
+            f=f'auto-{c}{n:03d}{"abcdef"[i]}';json.dump(dict(name=f,lines=L),open(f'{R}/voice/{f}.json','w'),ensure_ascii=False,indent=0);go.append(dict(f=f,tail=f'{c[0]}{n:03d}{"abcdef"[i]}',en=c=='wallet',at=NOW.isoformat(timespec='minutes'),tries=0))
+        w.setdefault('voice_running',[]).append(n)
+    A['jobs']+=go;save();json.dump(go,open('/tmp/go.json','w'));print('to start:',[g['f'] for g in go] or 'nothing')
+def send():
+    G=json.load(open('/tmp/go.json'));t=[g for g in G if not g['en']]
+    if t:ask('newcpu '+' '.join(g['f']+' '+g['tail'] for g in t))
+    for g in G:
+        if g['en']:ask(f"newen {g['f']} {g['tail']}")
+def collect():
+    d=[j for j in A['jobs'] if NOW-D.datetime.fromisoformat(j['at'])>D.timedelta(hours=12)]
+    if not d:print('nothing to collect');return
+    ask('fetch '+' '.join(j['f']+':'+j['tail'] for j in d))
+    for j in d:j['tries']+=1
+    A['jobs']=[j for j in A['jobs'] if j['tries']<3];save()
+def tidy(index):
+    """jobs whose sentences are all in the store need no further look"""
+    I=json.load(open(index));N=lambda t:re.sub(r'\W','',t);A['jobs']=[j for j in A['jobs'] if not all(N(l['text']) in I for l in json.load(open(f"{R}/voice/{j['f']}.json"))['lines'])];save()
+if __name__=='__main__':
+    a=sys.argv[1]
+    if a=='reels':ask('reels')
+    else:tidy(sys.argv[2]) if a=='tidy' else dict(start=start,send=send,collect=collect)[a]()
