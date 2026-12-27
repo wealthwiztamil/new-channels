@@ -1,0 +1,94 @@
+# title: He Saved $303 a Month and Lost $16,000. The Refinance Trap
+# desc: When refinancing a mortgage pays off and when it quietly costs more. Break-even, the clock reset, no-cost loans and the one trick that flips it. Example numbers. Educational only.
+# short: 1-6,16-30
+# src: https://www.consumerfinance.gov/owning-a-home/
+[Hook | man smiling at a smaller bill, clock behind him turning back]
+Dan refinances his house. His payment drops by three hundred three dollars a month. || Payment: −$303 a Month || big
+He celebrates. He should be worried. || Celebrate? Not Yet || warn
+Because over the life of that loan, he'll pay about sixteen thousand dollars more. || Lifetime: +$16,000 || big
+Lower rate. Lower payment. Higher cost. How? || Lower Rate, Higher Cost? || big
+And there's one simple move that turns it into a hundred thousand dollar win. || One Move: a $100,000 Win || tick
+This is Jeeva, welcome to Wallet and Wall Street. Education only, not financial advice. || Wallet & Wall Street || big
+[Setup | small house with a price tag and a loan paper]
+Here's Dan's loan. Three hundred thousand dollars, seven percent, thirty years. || $300,000 at 7%, 30 Years || big
+His payment is nineteen ninety six a month. || $1,996 a Month || big
+Five years go by. He's paid almost one hundred twenty thousand dollars. || 5 Years: about $120,000 Paid || calc:1996*60=119760
+How much does he still owe? || Still Owes? || quiz:$282,395
+(gap)
+Two hundred eighty two thousand, three hundred ninety five. || $282,395 || big
+Only about seventeen thousand six hundred went to the house. The rest was interest. || Only $17,605 Went to the House || calc:300000-282395=17605
+That's how mortgages work. Interest first, house later. || Interest First, House Later || flow
+[Offer | envelope with a six percent stamp]
+Now rates fall, and he gets an offer. Six percent, new thirty year loan. || New Offer: 6%, 30 Years || big
+The new payment is sixteen ninety three. || $1,693 a Month || compare
+He saves three hundred three a month. || $1,996 − $1,693 = $303 || calc:1996-1693=303
+Closing costs are six thousand dollars. || Closing Costs: $6,000 || big
+[Break even | seesaw with coins and a calendar]
+First test. Break even. || Test 1: Break Even || big
+Divide the cost by the monthly saving. || Cost ÷ Monthly Saving || flow
+Six thousand divided by three hundred three. About twenty months. || $6,000 ÷ $303 = 20 Months || calc:6000/303=19.8
+If he sells the house in a year, he loses. If he stays five years, he passes this test. || Move Soon? Skip it || compare
+Most people stop here. That's the trap. || Most People Stop Here || warn
+[Clock | hourglass being flipped over]
+Second test. The clock. || Test 2: The Clock || big
+Dan had twenty five years left. The new loan has thirty. || 25 Years Left → 30 Years || compare
+He just signed up for sixty extra payments. || 60 Extra Payments || calc:360-300=60
+Old loan, what's left to pay. Three hundred payments of nineteen ninety six. About five hundred ninety nine thousand. || Old: $599,000 Left to Pay || calc:1996*300=598800
+New loan. Three hundred sixty payments of sixteen ninety three. About six hundred nine thousand five hundred. || New: $609,500 || calc:1693*360=609480
+That's ten thousand seven hundred more. Add the six thousand in closing costs. || +$10,700 + $6,000 || calc:609500-598800+6000=16700
+More than sixteen thousand dollars worse. With a lower rate! || $16,000+ Worse || warn
+[Fix | same payment coin placed on a new shorter road]
+Now the move that flips it. || The Move || big
+Take the new loan. And keep paying the old amount. || New Loan, Old Payment || big
+Nineteen ninety six a month, on a six percent loan. The house is paid off in about two hundred forty seven months. || Paid Off in 247 Months || big
+Not three hundred. Four and a half years early. || 53 Months Early || calc:300-247=53
+Fifty three payments he never makes. More than one hundred five thousand dollars. || 53 × $1,996 = $105,788 || calc:53*1996=105788
+Minus the six thousand in costs, he's about a hundred thousand ahead. || About $100,000 Ahead || calc:105788-6000=99788
+And his budget didn't change by a single dollar. || Same Budget || tick
+One check first. Ask if the loan has a prepayment penalty. Most don't. || Ask About Prepayment Penalties || warn
+[Shorter | three roads of different length]
+Not disciplined enough? Ask for a shorter loan. || Or Ask for a Shorter Loan || big
+Many lenders offer twenty year, or even custom terms, like twenty five. || 20 or 25 Years || tick
+At six percent over twenty five years, Dan pays eighteen nineteen. Still one hundred seventy seven less than before. || 25 Years: $1,819 a Month || calc:1996-1819=177
+Same finish line, smaller payment. || Same Finish Line || tick
+[No cost | gift box with a small hook inside]
+What about a no cost refinance? || "No Cost" Refinance || big
+There's always a cost. It's either added to your loan, or hidden in a higher rate. || Added to the Loan, or in the Rate || warn
+That can still be right if you'll move in a few years. Just know where they put it. || Can be Fine if You Move Soon || compare
+[Cash out | wall safe in a house with cash coming out]
+And cash out refinancing? You borrow more than you owe, and take the difference. || Cash Out Refinance || big
+It can beat a credit card rate. But you're turning a dinner into a thirty year debt, backed by your home. || A Dinner, Paid Over 30 Years || warn
+Miss card payments, and your score drops. Miss these, and you can lose the house. || The House is on the Line || warn
+[Shop | three offer letters on a table]
+If you do it, shop it. || Shop it || big
+Get at least three offers, and ask each one for the Loan Estimate. It's a standard three page form. || 3 Loan Estimates || list:1
+Compare the same day. Rates move daily. || Same Day || list:2
+Look at the box called origination charges. That's the part they control. || Origination Charges || list:3
+Several mortgage checks within a short window usually count as one on your credit score. || Checks Close Together Count as One || tick
+[Points | small coins stacked on a rate dial]
+You'll also hear the word points. || Points || big
+One point costs one percent of the loan, and buys a lower rate. Often about a quarter percent. || 1 Point = 1% of the Loan || big
+On two hundred eighty two thousand, that's twenty eight hundred dollars. || 1% of $282,000 = $2,820 || calc:282000*0.01=2820
+At six percent, the payment is about sixteen ninety. At five and three quarters, about sixteen forty six. You save forty five a month. || Saves about $45 a Month || compare
+Twenty eight twenty divided by forty five. Sixty three months to break even. || $2,820 ÷ $45 = 63 Months || calc:2820/45=62.7
+Staying ten years? Maybe. Moving in four? No. || Stay 10 Years: Maybe. 4: No || compare
+[P M I | small insurance tag cut with scissors]
+One bonus. If your home has gone up in value, a refinance can also remove mortgage insurance. || Bonus: Drop Mortgage Insurance || tick
+But check first. At twenty percent equity, you can often ask your current lender to remove it. For free, or the price of an appraisal. || Ask Your Lender First || tick
+[Wait | thermometer beside a rate board]
+How far should rates fall first? People quote a one percent rule. || The 1% Rule? || big
+It's only a shortcut. On a big loan, half a percent can be enough. On a small one, one percent may not be. || Big Loan: 0.5% can Work || compare
+The break even test is better than any rule. || Break Even Beats Any Rule || tick
+[Rule | sticky note with three questions]
+So, three questions before you sign. || 3 Questions || big
+(gap)
+How many months to break even? || Months to Break Even? || list:1
+(gap)
+Will I still be here by then? || Will I Still be Here? || list:2
+(gap)
+Did my finish line move? || Did My Finish Line Move? || list:3
+[Close | house at sunset, paid stamp on the door]
+A lower payment isn't the prize. An earlier finish line is. || The Finish Line is the Prize || big
+How many years are left on yours? Tell me below. || Years Left? || big
+Next time, a stranger opens a credit card in your name. The free ten minute lock that stops it. || Next: The Credit Freeze ||
+Subscribe, and I'll see you there. || Subscribe || big

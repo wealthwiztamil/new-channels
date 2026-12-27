@@ -1,0 +1,93 @@
+# title: 48 or 72 Month Car Loan? The Upside Down Trap
+# desc: Payment vs total cost, negative equity month by month, the 20/4/10 guide, dealer add-ons and how to escape an underwater loan. Example numbers. Educational only.
+# short: 1-6,14-25
+# src: https://www.consumerfinance.gov/consumer-tools/auto-loans/
+[Hook | crashed car on a tow truck, loan paper on the seat]
+Your car is totaled. You're fine. The insurer pays what it's worth. Nineteen thousand dollars. || Insurance Pays: $19,000 || big
+But you still owe twenty four thousand six hundred. || You Still Owe: $24,600 || big
+You have no car. And fifty six hundred dollars of debt for a car that no longer exists. || No Car. $5,600 of Debt || calc:24600-19000=5600
+That's called being upside down. And it often starts with one friendly question at the dealer. || Upside Down || big
+What monthly payment are you looking for? || "What Monthly Payment?" || big
+This is Jeeva, welcome to Wallet and Wall Street. Education only, not financial advice. || Wallet & Wall Street || big
+[Race | two lines on a chart, one curving down quickly, one slowly]
+Every car loan is a race between two lines. || Two Lines in a Race || big
+Line one, what the car is worth. It falls fast at the start. A new car can lose around twenty percent in the first year. || Value: Falls Fast || list:1
+Line two, what you owe. It falls slowly at the start, because interest takes the first bite. || Loan: Falls Slowly || list:2
+When the loan line sits above the value line, you're upside down. || Loan Above Value = Upside Down || big
+The longer the loan, the longer you stay there. || Longer Loan, Longer Under || warn
+[Numbers | calculator beside a toy car]
+Let's race them. A thirty thousand dollar car, nothing down, seven percent. || $30,000 Car, $0 Down, 7% || big
+Forty eight months. The payment is seven hundred eighteen. || 48 Months: $718 || compare
+Seventy two months. Five hundred eleven. || 72 Months: $511 || compare
+Two hundred seven dollars a month feels like freedom. || $718 − $511 = $207 || calc:718-511=207
+Total paid on the forty eight. Thirty four thousand four hundred sixty four. || $718 × 48 = $34,464 || calc:718*48=34464
+Total paid on the seventy two. Thirty six thousand seven hundred ninety two. || $511 × 72 = $36,792 || calc:511*72=36792
+So the smaller payment costs about twenty three hundred dollars more. || Costs $2,328 More || calc:36792-34464=2328
+[Month 18 | odometer and a falling price tag]
+Now look at month eighteen. Say the car is worth twenty two thousand. || Month 18: Worth $22,000 || big
+On the forty eight, you owe about nineteen thousand seven hundred. You're above water. || 48: Owe $19,700 || compare
+On the seventy two, you owe about twenty three thousand six hundred. You're sixteen hundred under. || 72: Owe $23,600 || compare
+Same car. Same day. One of you can sell it. The other has to pay to get rid of it. || One Can Sell. One Must Pay || big
+[Roll | snowball with old car inside it]
+Here's how it gets worse. You trade it in anyway. || The Trade In || big
+The dealer says, don't worry, we'll roll it in. The sixteen hundred joins your next loan. || "We'll Roll it In" || warn
+Now you owe thirty one thousand six hundred on a thirty thousand dollar car. Before you've left the lot. || $31,600 on a $30,000 Car || calc:30000+1600=31600
+Do that twice, and you're paying for three cars, and driving one. || Pay for 3, Drive 1 || big
+[Guide | three numbers on sticky notes: 20, 4, 10]
+A simple guide some people use. Twenty, four, ten. || 20 / 4 / 10 || big
+(gap)
+Twenty percent down. || 20% Down || list:1
+(gap)
+Four years or less. || 4 Years or Less || list:2
+(gap)
+Ten percent of your income, for all car costs together. || 10% of Income, All Car Costs || list:3
+On five thousand a month, that's five hundred. Loan, insurance, and gas. || $5,000 × 10% = $500 || calc:5000*0.10=500
+It's strict, and prices make it hard. So treat it as a direction, not a law. || A Direction, Not a Law || compare
+Can't do four years? Then a bigger down payment, or a two year old car, can keep you above water. || Bigger Down, or a 2 Year Old Car || tick
+[Used | three year old car with a sold tag]
+Let's price that. A three year old version of the same car, for twenty thousand. || 3 Years Old: $20,000 || big
+Four thousand down. Sixteen thousand, at eight percent, for forty eight months. || $16,000 at 8%, 48 Months || 
+Three hundred ninety one a month. Less than the seventy two month payment. And two years sooner. || $391. And Done 2 Years Sooner || big
+[Dealer | finance office with a long form]
+Now the dealer's office. Three moves to protect yourself. || 3 Moves at the Dealer || big
+(gap)
+One. Walk in with a loan offer from your bank or credit union. Let them try to beat it. || Bring Your Own Loan Offer || list:1
+(gap)
+Two. Agree on the price of the car first. Then the trade in. Then the loan. Never all three at once. || Price, Trade In, Loan: Separately || list:2
+(gap)
+Three. Ask, what is the out the door price? Tax, title, and every fee included. || "Out the Door Price?" || list:3
+And read the add ons. A two thousand dollar extended warranty, inside a seventy two month loan, costs you interest too. || Add-Ons Earn Interest Too || warn
+At seven percent, that two thousand becomes about twenty four hundred fifty. || $2,000 → about $2,450 || calc:2000*511.47/30000*72=2455
+[Down | stack of cash beside a steering wheel]
+Why does a down payment matter so much? Watch. || Why Put Money Down? || big
+Six thousand down on that thirty thousand dollar car. You borrow twenty four. || $6,000 Down → Borrow $24,000 || calc:30000-6000=24000
+On day one, the car can drop below thirty, and you're still fine. You bought yourself a cushion. || A Cushion from Day One || tick
+At seven percent for forty eight months, the payment is about five seventy five. || About $575 a Month || 
+And you save roughly nine hundred dollars in interest. || Saves about $900 in Interest || big
+[Zero | zero percent sign beside a cash rebate envelope]
+One more classic. Zero percent, or two thousand dollars cash back? || 0% or $2,000 Back? || big
+Thirty thousand at zero, for forty eight months, is six twenty five a month. || 0%: $625 a Month || calc:30000/48=625
+Twenty eight thousand at five percent is about six forty five. || $28,000 at 5%: $645 || compare
+Here, zero wins by about twenty dollars a month. With a bigger rebate, it can flip. So run both. || Run Both || tick
+[Gap | bridge closing a hole between two cliffs]
+If you do end up under, know about gap coverage. || Gap Coverage || big
+It can pay the difference between the car's value and your loan, if the car is totaled or stolen. || Pays Loan Minus Value || flow
+Your own insurer may offer it for much less than the dealer does. || Ask Your Insurer First || tick
+Drop it once you owe less than the car is worth. || Above Water? Drop it || tick
+[Escape | ladder rising out of water]
+Already upside down? Four ways up. || Already Under? 4 Ways Up || big
+(gap)
+Keep the car longer than you planned. Time fixes this. || Keep it Longer || list:1
+(gap)
+Add a little to principal every month. Even fifty dollars. || +$50 to Principal || list:2
+On our seventy two month loan, that ends it about seven months early. || Ends About 7 Months Early || 
+(gap)
+Refinance, if your credit has improved. But don't stretch the term again. || Refinance, Don't Stretch || list:3
+(gap)
+If you must sell, sell it privately, and get more than one quote. || Get More than One Quote || list:4
+[Close | sunrise road, paid off title in a glovebox]
+So when someone asks what payment you're looking for, smile. || When They Ask About the Payment || 
+Say, I'm looking for a price, a rate, and the fewest months I can afford. || Price, Rate, Fewest Months || big
+How long is your loan, or how long was it? Drop the number. || How Many Months? || big
+Next time, Roth or traditional. Pay tax on the seed, or on the harvest? || Next: Roth vs Traditional || 
+Subscribe, and I'll see you there. || Subscribe || big

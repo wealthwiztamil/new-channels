@@ -1,0 +1,93 @@
+# title: Your Biggest Asset Isn't Your House. It's You
+# desc: Disability insurance in plain English: how likely it is, what Social Security pays, short vs long term, own occupation, waiting periods, tax on benefits, cost and how to check your work coverage. Educational only.
+# short: 1-7,12-26
+# src: https://www.ssa.gov/policy/docs/statcomps/di_asr/2025/di_asr25.pdf ; https://www.nerdwallet.com/blog/insurance/disability-insurance-explained/
+[Hook | machine printing money on a kitchen table]
+Imagine a machine in your kitchen. It prints five thousand dollars, every month. || A Machine: $5,000 a Month || big
+Would you insure it? Of course you would. || Would You Insure it? Of Course || big
+You insure your phone. You insure your car. Maybe even your dog. || Phone, Car, Dog: Insured || list
+But that machine is real. It's you. || The Machine is YOU || big
+Five thousand a month, for thirty years, is one point eight million dollars. || $5,000 × 12 × 30 = $1,800,000 || calc:5000*12*30=1800000
+And most people have never checked what happens if it stops. || What if it Stops? || warn
+This is Jeeva, welcome to Wallet and Wall Street. Education only, not insurance advice. || Wallet & Wall Street || big
+[Odds | four chairs, one empty]
+How likely is it? Social Security's own estimate says about one in four people who are twenty today will become disabled before retirement age. || about 1 in 4 of Today's 20 Year Olds || big
+And it's usually not a dramatic accident. It's a bad back, cancer, a heart problem, or depression. || Usually Illness, not Accidents || compare
+You don't have to be in a wheelchair. You just have to be unable to work. || Just Unable to Work || flow
+[Social | long line at a government counter]
+Won't the government help? Sometimes. Slowly. || Government Help? Sometimes, Slowly || big
+Social Security disability has a strict test. You must be unable to do almost any substantial work, for at least a year. || Strict: Almost Any Work, 12+ Months || list:1
+There's a waiting period of five full months. And many first applications are denied. || 5 Month Wait. Many First Denials || list:2
+And the average check? About sixteen hundred thirty three dollars a month, at the end of twenty twenty five. || Average: $1,633 a Month || list:3
+On a five thousand dollar income, that's a third. || $1,633 ÷ $5,000 = 33% || calc:1633/5000*100=32.7
+[Two | short bridge and a long bridge]
+So there are two kinds of private coverage. Think of two bridges. || 2 Bridges || big
+The short bridge. Short term disability. It usually starts in a week or two, and lasts up to three or six months. || Short Term: Weeks to 6 Months || list:1
+The long bridge. Long term disability. It starts after that, and can last years, or until retirement. || Long Term: Years, or to Retirement || list:2
+The short bridge covers a broken leg. The long bridge covers a broken life. || Broken Leg vs Broken Life || compare
+If you can only pay for one, a good emergency fund can be your short bridge. Buy the long one. || Savings = Short Bridge. Insure the Long One || tick
+[Work | employee handbook with a highlighted page]
+First, check your job. You may already have it. || Check Your Job First || big
+Group plans often pay sixty percent of your salary. || Group Plans: Often 60% || big
+Sixty percent of five thousand is three thousand. || $5,000 × 60% = $3,000 || calc:5000*0.60=3000
+But read three lines. || Read 3 Lines || warn
+(gap)
+One. Is there a monthly cap? High earners hit it. || Monthly Cap? || list:1
+(gap)
+Two. Does it count your bonus? Often not. || Bonus Counted? || list:2
+(gap)
+Three. Do you lose it when you leave? Usually, yes. || Gone When You Leave? || list:3
+[Tax | two checks, one with a tax bite taken]
+And here's a detail that surprises people. The tax. || The Tax Surprise || big
+If your employer paid the premium, the benefit is usually taxed. || Employer Paid → Benefit Taxed || compare
+If you paid it, with money that was already taxed, the benefit usually comes tax free. || You Paid After Tax → Tax Free || compare
+Three thousand taxed at fifteen percent is twenty five hundred fifty. || $3,000 − 15% = $2,550 || calc:3000*0.85=2550
+Some employers let you choose. It can be worth paying the few dollars yourself. || Ask if You Can Choose || tick
+[Own | surgeon's hand with a bandage, teacher's desk behind]
+Now the most important words in the whole policy. Own occupation. || "Own Occupation" || big
+A surgeon hurts her hand. She can't operate. But she could teach. || Can't Operate. Could Teach || compare
+With an own occupation policy, she's paid, because she can't do her job. || Own Occupation: Paid || list:1
+With any occupation, she may get nothing, because she can do some job. || Any Occupation: Maybe Nothing || list:2
+Many group plans start with the first, and switch to the second after two years. || Often Switches After 2 Years || warn
+[Dials | control panel with four dials]
+Buying your own? There are four dials that set the price. || 4 Dials || big
+(gap)
+How much. Aim for the bills, not the whole salary. || How Much: Cover the Bills || list:1
+(gap)
+How long you wait before it starts. Ninety days is common. A longer wait is cheaper. || Waiting Period: 90 Days is Common || list:2
+(gap)
+How long it pays. Two years, five years, or until sixty five. || Benefit Period || list:3
+(gap)
+And whether they can cancel. Look for non cancelable and guaranteed renewable. || Non-Cancelable, Guaranteed Renewable || list:4
+Match the wait to your savings. Three months saved? A ninety day wait is fine. || 3 Months Saved = 90 Day Wait || tick
+[Cost | coffee cup beside a price range]
+So what does it cost? A common estimate is one to three percent of your income. || Cost: about 1% to 3% of Income || big
+On sixty thousand, that's fifty to one hundred fifty dollars a month. || $60,000: $50 to $150 a Month || calc:60000*0.03/12=150
+Younger and healthier is cheaper. And a desk job costs less than a roof. || Young, Healthy, Desk Job = Cheaper || compare
+Get at least three quotes. An independent agent can compare companies for you. || 3 Quotes || tick
+[Claim | folder with doctor's notes and a calendar]
+What makes a claim go smoothly? || A Smooth Claim || big
+Tell your doctor exactly which work tasks you can't do. Not just, I'm in pain. || Say Which TASKS You can't Do || list:1
+Keep every note, every test, every letter. || Keep Every Record || list:2
+Apply early. The waiting clock often starts on the day you stop working. || Apply Early || list:3
+If you're denied, read the deadline for the appeal. Then get help. Many lawyers only charge if you win. || Denied? Mind the Appeal Deadline || warn
+Some policies also pay part, if you can only work part time. Ask for the words, partial, or residual. || Part Time? Ask for "Residual" Cover || tick
+[Self | freelancer at a small desk with no safety net]
+If you work for yourself, listen carefully. || Self-Employed? || warn
+No boss. No sick pay. No group plan. You're the whole company. || You're the Whole Company || big
+Insurers will want proof of income, usually two years of tax returns. || 2 Years of Tax Returns || flow
+A few states run their own short term programs, too. California and New York are two. || Some States Have Programs || tick
+[Not covered | small print under a magnifier]
+Small print to check. || Small Print || warn
+Conditions you already had may be excluded, at least for a while. || Pre-existing Conditions || list:1
+Mental health benefits are often limited to two years. || Mental Health: Often 24 Months || list:2
+And most plans subtract your Social Security from what they pay. || Social Security is Subtracted || list:3
+[Task | phone reminder with one question]
+Your task this week is one email. || One Email This Week || big
+Send this to H R. Do I have long term disability? What percent, for how long, and is it own occupation? || "Percent? How Long? Own Occupation?" || big
+That's it. Four answers, and you'll know more than most of your office. || 4 Answers || tick
+[Close | the machine again, now with a small umbrella]
+Protect the machine first. It buys everything else. || Protect the Machine First || big
+Do you have it? Yes, no, or no idea? Tell me below. || Yes, No, or No Idea? || big
+Next time, your mortgage is fixed. So why did your payment just go up two hundred dollars? || Next: The Escrow Surprise ||
+Subscribe, and I'll see you there. || Subscribe || big

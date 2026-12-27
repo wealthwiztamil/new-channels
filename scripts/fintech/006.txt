@@ -1,0 +1,179 @@
+# title: உங்க பணத்தை திருடுற 7 திருடர்கள்! | Investment Risks | NISM V-A Module 1 Part 3
+# desc: NISM Series V-A Unit 1: Types of risks and measures of risk. Inflation, liquidity, credit, market, interest rate risk, standard deviation calculation, beta, practice questions.
+# short: 1-5,60-74
+# src: https://www.nism.ac.in/curriculum-mutual-fund-distributors/
+[Hook | seven shadows standing around a treasure box]
+உங்க பணப்பெட்டியை சுத்தி, இப்போ 7 திருடர்கள் நிக்கிறாங்க. || 7 Thieves Around Your Money || big
+FD-ல போட்டா, அதுல சில பேர் வருவாங்க. Share-ல போட்டா, வேற சில பேர். || FD or Share: Someone is Always There || 
+எங்க போட்டாலும், யாராவது ஒரு திருடன் இருப்பான். Risk இல்லாத இடமே இல்ல! || No Place without Risk || big
+ஆனா ஒவ்வொரு திருடனோட முகமும் தெரிஞ்சா, நீங்க பூட்டு போட முடியும். || Know the Face, Choose the Lock || 
+இன்னைக்கு 7 பேரையும் பிடிச்சு, அவங்களை அளக்கிற கணக்கையும் கத்துக்கலாம். || Catch All 7 + Measure Them || 
+This is Jeeva, welcome to Tamil Fintech! || Tamil Fintech || big
+இது ஒரு educational video மட்டும் தான். எதையும் recommend பண்ணல. || Educational Video Only || 
+NISM Series 5A, Unit 1, Part 3. Types of risk. || Unit 1, Part 3: Risk || big
+இன்னைக்கு நாம 4 things பார்க்கப் போறோம். || Today: 4 Things || big
+(gap)
+Number 1, 7 risks. || 7 Risks || list:1
+(gap)
+Number 2, standard deviation calculation. || Standard Deviation || list:2
+(gap)
+Number 3, beta. || Beta || list:3
+(gap)
+Number 4, exam questions. || Exam Questions || list:4
+(gap)
+[Meaning | bus timetable and a waiting passenger]
+முதல்ல risk-னா என்ன? நஷ்டம்னு நினைக்கிறோம். ஆனா exam definition வேற. || What is Risk? || big
+எதிர்பார்த்த return-க்கும், உண்மையா கிடைச்ச return-க்கும் difference வர்ற வாய்ப்பு. || Expected Return vs Actual Return || compare
+Bus 9 AM-க்கு வரும்னு சொன்னாங்க. 9.20-க்கு வந்தா? Bus வந்துடுச்சு. ஆனா எதிர்பார்த்த மாதிரி இல்ல. அந்த uncertainty தான் risk. || Late Bus = Uncertainty = Risk || compare
+[1 Inflation | tea glass shrinking with the same coin beside it]
+Number 1. இப்போ திருடர்களை பார்க்கலாம். || The 7 Thieves || big
+(gap)
+First thief, inflation risk. Part 1-ல பிடிச்சோமே, அவன் தான். || Inflation Risk || list:1
+உங்க பணம் அப்படியே இருக்கும். வாங்கும் சக்தி decrease ஆகும். || Purchasing Power Decreases || 
+இவன் அதிகம் வர்ற இடம்? பீரோ, savings account. || Loves: Almirah, Savings Account || warn
+[2 Liquidity | house with a For Sale board covered in dust]
+(gap)
+Second thief, liquidity risk. || Liquidity Risk || list:2
+பணம் இருக்கு, ஆனா வேணும்ங்கிற நேரத்துல எடுக்க முடியாது. Land friend ஞாபகம் இருக்கா? || Money is There, but Stuck || 
+அவசரத்துக்கு விக்கும்போது, 10 lakh land-ஐ 8 lakh-க்கு கொடுக்க வேண்டி வரும். || ₹10 Lakh Land, Sold at ₹8 Lakh || 
+2 divided by 10, 20% loss. அவசரத்தோட விலை அது! || 2 ÷ 10 = 20% Loss || calc:2/10=0.20
+[3 Credit | torn cheque on a table]
+(gap)
+Third thief, credit risk. || Credit Risk || list:3
+கடன் வாங்கின company, interest-ஐயோ, பணத்தையோ திருப்பி கொடுக்க முடியாம போறது. || Borrower can't Pay Back || 
+இவனை கண்டுபிடிக்க credit rating இருக்கு. AAA-னா ரொம்ப safe. கீழ போக போக risk increase. || AAA → AA → A → BBB: Risk Increases || flow
+ஒரு tip. 2 bonds. ஒண்ணு 7.5%, இன்னொண்ணு 12%. அவ்வளவு அதிகமா ஏன் கொடுக்கிறான்? || 7.5% or 12%? Why 12%? || big
+பாசத்துல இல்ல. Risk அதிகம், அதனால தான் அதிக interest. || Higher Interest = Higher Risk || warn
+[4 Market | rainy street with all shops closed]
+(gap)
+Fourth thief, market risk. || Market Risk || list:4
+Full market-ஏ விழும்போது, நல்ல company share-ம் சேர்ந்து விழும். || Whole Market Falls, Good Shares Fall Too || 
+இது தான் நாம பார்த்த systematic risk. Diversification-ஆல இவனை விரட்ட முடியாது. || Systematic: Can't Diversify Away || warn
+பொறுமையும், time-ம் தான் இவனுக்கு பூட்டு. || Lock: Time and Patience || tick
+[5 Interest | seesaw with rate on one side, bond on the other]
+(gap)
+Fifth thief, interest rate risk. இது exam-ல கண்டிப்பா கேப்பாங்க. || Interest Rate Risk || list:5
+Seesaw-வை நினைச்சுக்கோங்க. Interest rate increase ஆனா, பழைய bond price decrease. || Rate Up, Bond Price Down || compare
+ஏன்? உங்ககிட்ட 7% bond இருக்கு. இப்போ புது bond 8% கொடுக்குது. உங்க 7% bond-ஐ அதே விலைக்கு யாரு வாங்குவா? || Old 7%, New 8%: Who Buys the Old One? || big
+விலையை குறைச்சா தான் வாங்குவாங்க. ஒரு rough calculation. || So the Price must Drop || 
+Bond வருஷத்துக்கு 70 rupees கொடுக்குது. 8% வேணும்னா, 70 divided by 0.08, 875 rupees. || ₹70 ÷ 0.08 = ₹875 || calc:70/0.08=875
+1,000 rupees bond, 875-க்கு வந்துடும். இது முடிவு தேதியே இல்லாத bond-க்கான கணக்கு. சாதாரண bond-ல இறக்கம் இதை விட கம்மியா இருக்கும். || ₹1,000 → ₹875 (No-Maturity Bond) || compare
+Shortcut. Rate, price, எப்பவும் எதிர் எதிர் பக்கம். Seesaw! || Rate and Price: Seesaw || big
+[6 Reinvestment | coins returning to a smaller pot]
+(gap)
+Sixth thief, reinvestment risk. || Reinvestment Risk || list:6
+5 years-க்கு முன்னாடி 8% FD போட்டீங்க. இப்போ முடிஞ்சுடுச்சு. மறுபடியும் போடலாம்னா, இப்போ 6.5% தான். || Old FD 8%, New FD 6.5% || compare
+10 lakh-க்கு, 80,000 வந்த இடத்துல, 65,000 தான் வரும். || ₹10 Lakh: ₹80,000 → ₹65,000 || calc:80000-65000=15000
+Retired ஆனவங்களை அதிகம் பாதிக்கிற திருடன் இவன் தான். || Hurts Retired People Most || warn
+[7 Concentration | many eggs in one basket on a cycle]
+(gap)
+Seventh thief, concentration risk. || Concentration Risk || list:7
+எல்லா முட்டையும் ஒரே கூடையில. கூடை விழுந்தா? || All Eggs in One Basket || 
+வேலை பண்ற company-யோட share-லயே எல்லா பணமும் போடுறது, double ஆபத்து. || Job and Savings in the Same Company = Double Risk || warn
+Company விழுந்தா, வேலையும் போகும், சேமிப்பும் போகும். || Lose Both Together || 
+[Memory | seven letters carved on a wooden board]
+7 பேரையும் ஞாபகம் வச்சுக்க ஒரு shortcut. I LIC MRC. I, L, I, C, M, R, C. || I-L-I-C-M-R-C || big
+Inflation, liquidity, interest rate, credit, market, reinvestment, concentration. || Inflation · Liquidity · Interest · Credit · Market || list
+நடுவுல LIC இருக்கு பாருங்க. அதை வச்சே மத்ததை பிடிச்சுக்கலாம். || Find "LIC" in the Middle || tick
+[2 SD | two archery targets, one tight group and one scattered]
+Number 2. Standard deviation. பேரை பார்த்து பயப்படாதீங்க. || Standard Deviation || big
+அம்பு விடுறதை நினைச்சுக்கோங்க. ஒருத்தரோட அம்பு எல்லாம் பக்கத்துல பக்கத்துல. இன்னொருத்தரோடது சிதறி கிடக்கு. || Close Together or Scattered? || compare
+அந்த சிதறலை அளக்கிற number தான் standard deviation. || It Measures the Scatter || 
+Calculator எடுங்க. ஒரு fund-ஓட 3 years return. 8%, 12%, 16%. || Returns: 8, 12, 16 || 
+Step 1, average. 8 plus 12 plus 16, 36. Divided by 3, 12. || (8 + 12 + 16) ÷ 3 = 12 || calc:36/3=12
+Step 2, average-ல இருந்து எவ்வளவு தள்ளி? Minus 4, zero, plus 4. || Distance: −4, 0, +4 || list
+Step 3, square பண்ணுங்க. 16, zero, 16. மொத்தம் 32. || 16 + 0 + 16 = 32 || calc:16+0+16=32
+Step 4, 32 divided by 3, 10.67. || 32 ÷ 3 = 10.67 || calc:32/3=10.67
+Step 5, square root. 3.27. அவ்வளவு தான்! || √10.67 = 3.27 || calc:10.67**0.5=3.27
+சில புத்தகத்துல 3-க்கு பதிலா 2-ஆல divide பண்ணுவாங்க. அது sample method. அப்போ answer 4. Question-ல எதுனு பாருங்க. || ÷ 3 → 3.27, ÷ 2 (Sample) → 4 || compare
+5 steps shortcut. Average, distance, square, average, root. A D S A R. || Average, Distance, Square, Average, Root || flow
+அர்த்தம் என்ன? Return பொதுவா 12-க்கு மேல கீழ, சுமார் 3 points ஆடலாம். || Swings about 3 Points Around 12 || tick
+[3 Beta | big ship and a small boat on the same waves]
+Number 3. Beta. || Beta || big
+Market ஒரு அலை. உங்க fund ஒரு படகு. அலை 1 feet ஏறும்போது, படகு எவ்வளவு ஏறுது? அது தான் beta. || Market = Wave, Fund = Boat || compare
+Beta 1. Market மாதிரியே ஆடும். || Beta 1: Same as Market || list
+Beta 1.5. Market 10% increase ஆனா, 10 into 1.5, சுமார் 15% increase. || 10% × 1.5 = 15% || calc:10*1.5=15
+ஆனா market 10% decrease ஆனா, அதுவும் 15% decrease ஆகலாம். சந்தோஷம் பெருசுனா, வலியும் பெருசு. || Down 10% → Down about 15% || warn
+Beta 0.6. 10 into 0.6, 6%. அமைதியான படகு. || 10% × 0.6 = 6% || calc:10*0.6=6
+ரெண்டுக்கும் difference. Standard deviation, மொத்த ஆட்டம். Beta, market-ஓட ஒப்பிட்டா எவ்வளவு ஆட்டம். || SD = Total Swing, Beta = Swing vs Market || compare
+[Real market | person reading a fund factsheet on a tablet]
+Real life-ல இதை எங்க பார்க்கிறது? Mutual fund factsheet-ல. ஒவ்வொரு fund house website-லயும் free-ஆ இருக்கும். || Fund Factsheet: Free Online || big
+அதுல standard deviation, beta ரெண்டும் போட்டிருப்பாங்க. || SD and Beta are Listed || 
+ஒரே வகை 2 funds. Return ரெண்டும் 12%. SD ஒண்ணு 14, இன்னொண்ணு 20. || Same 12% Return. SD 14 or 20? || compare
+அதே ஊருக்கு போக 2 bus. ஒண்ணு smooth, இன்னொண்ணு குலுக்கி எடுக்கும். எதுல ஏறுவீங்க? || Same Town, Which Bus? || big
+ஆனா பழைய numbers, நாளைக்கும் அப்படியே இருக்கும்னு guarantee இல்ல. || Past Numbers are No Guarantee || warn
+இன்னொரு சின்ன விஷயம். Riskometer. ஒவ்வொரு fund மேலயும், low-ல இருந்து very high வரைக்கும் ஒரு meter இருக்கும். வாங்குறதுக்கு முன்னாடி அதை பாருங்க. || Riskometer: Low to Very High || tick
+[Locks | seven different padlocks on a wooden wall]
+இப்போ ஒவ்வொரு திருடனுக்கும் ஒரு பூட்டு. இதை screenshot எடுத்து வச்சுக்கோங்க. || 7 Locks. Take a Screenshot || big
+(gap)
+Inflation-க்கு பூட்டு, நீண்ட கால goal-ல கொஞ்சம் growth asset. || Inflation → Some Growth Assets || list:1
+(gap)
+Liquidity-க்கு பூட்டு, emergency fund. || Liquidity → Emergency Fund || list:2
+(gap)
+Credit-க்கு பூட்டு, rating பார்க்கிறது. ஒரே company-க்கு எல்லா கடனும் கொடுக்காம இருக்கிறது. || Credit → Check the Rating || list:3
+(gap)
+Market-க்கு பூட்டு, time. || Market → Time || list:4
+(gap)
+Interest rate-க்கு பூட்டு, உங்க goal-ஓட years-க்கு match ஆகிற bond. || Interest Rate → Match the Years || list:5
+4 years கழிச்சு பணம் வேணும்னா, 4 years bond. முடியும் வரைக்கும் வச்சிருந்தா, நடுவுல price ஆடுறது உங்களை பாதிக்காது. || Need in 4 Years? 4 Year Bond || tick
+(gap)
+Reinvestment-க்கு பூட்டு, FD ladder. || Reinvestment → FD Ladder || list:6
+3 lakh-ஐ ஒரே FD-ல போடாம, 1 lakh, 1 lakh, 1 lakh. 1 year, 2 years, 3 years. || ₹3 Lakh = 1 + 1 + 1, for 1, 2, 3 Years || calc:1+1+1=3
+ஒவ்வொரு வருஷமும் ஒண்ணு முடியும். எல்லாமே ஒரே நாள்ல கம்மி rate-ல மாட்டாது. || One Matures Every Year || tick
+(gap)
+Concentration-க்கு பூட்டு, நிறைய கூடை. || Concentration → Many Baskets || list:7
+[Sharpe taste | two bikes with same speed, different shaking]
+கடைசியா ஒரு சின்ன முன்னோட்டம். Risk-ஐயும் return-ஐயும் சேர்த்து பார்க்கிற ஒரு number இருக்கு. Sharpe ratio. || Preview: Sharpe Ratio || big
+Fund return-ல இருந்து risk இல்லாத return-ஐ கழிங்க. அதை standard deviation-ஆல divide பண்ணுங்க. || (Return − Risk Free) ÷ SD || big
+Fund A. 12% return. Risk free 6%. SD 12. 6 divided by 12, 0.5. || A: (12 − 6) ÷ 12 = 0.5 || calc:6/12=0.5
+Fund B. 14% return. Risk free 6%. SD 20. 8 divided by 20, 0.4. || B: (14 − 6) ÷ 20 = 0.4 || calc:8/20=0.4
+B அதிக return கொடுத்துச்சு. ஆனா எடுத்த ஒவ்வொரு risk-க்கும், A தான் நல்ல கூலி கொடுத்துச்சு. || More Return: B. Better Pay for Risk: A || compare
+இதை Unit 10-ல full-ஆ படிப்போம். இப்போதைக்கு பேரு தெரிஞ்சா போதும். || Full Lesson in Unit 10 || 
+[Capacity | person carrying a heavy bag, another carrying a light one]
+ஒரு முக்கியமான difference. Risk எடுக்க முடியுறது வேற. Risk எடுக்க பிடிக்கிறது வேற. || Can Take Risk vs Like Risk || compare
+25 வயசு, குடும்ப பொறுப்பு இல்ல, நல்ல salary. Risk எடுக்க முடியும். ஆனா 5% விழுந்தாலே தூக்கம் வராது. || Can, but Doesn't Like || 
+60 வயசு, pension மட்டும் தான். Risk எடுக்க ரொம்ப பிடிக்கும். ஆனா எடுக்க முடியாது. || Likes, but Can't || 
+Rule simple. ரெண்டுல எது கம்மியோ, அது தான் உங்க limit. || Rule: Take the Lower One || big
+இதை அடுத்த part-ல risk profiling-னு படிப்போம். || Next Part: Risk Profiling ||
+[Two more | globe with coins, government building]
+Bonus. Exam-ல இன்னும் 2 பேரு வரலாம். || Bonus: 2 More Risks || big
+(gap)
+Currency risk. வெளிநாட்டு fund-ல போட்டா, dollar மதிப்பு மாறினாலும் உங்க return மாறும். || Currency Risk: Dollar Moves, Return Moves || list:1
+Example, US fund 10% increase. ஆனா அதே நேரத்துல dollar 4% decrease. || US Fund +10%, Dollar −4% || compare
+1.10 into 0.96, 1.056. உங்க கைக்கு 5.6% தான். || 1.10 × 0.96 = 1.056 → 5.6% || calc:1.10*0.96=1.056
+Dollar increase ஆனா, இதே கணக்கு உங்களுக்கு சாதகமா மாறும். || Dollar Up: Works for You || tick
+(gap)
+Regulatory risk. அரசாங்கம் rule மாத்தினா, ஒரு தொழிலே பாதிக்கப்படலாம். || Regulatory Risk: New Rule, New Problem || list:2
+ஒரு பொருளை தடை பண்ணா, அதை மட்டும் செய்யுற company என்ன ஆகும்? அது தான். || A Ban can Hit One Company Hard || warn
+[Drawdown | hill road with a deep dip, calculator]
+இன்னொரு முக்கியமான கணக்கு. 50% loss ஆனா, திரும்ப வர எவ்வளவு profit வேணும்? || 50% Loss. How Much to Recover? || quiz:?
+(gap)
+50%-னு நினைச்சா தப்பு. 100% வேணும்! || Not 50%. 100%! || big
+100 rupees, 50 ஆச்சு. 50-ல இருந்து 100 வர, இன்னொரு 50 வேணும். 50 divided by 50, 100%. || 50 ÷ 50 = 100% || calc:50/50=1
+20% loss-னா? 100, 80 ஆச்சு. 20 divided by 80, 25% வேணும். || 20 ÷ 80 = 25% || calc:20/80=0.25
+குழி ஆழம் ஆக ஆக, ஏறுறது இன்னும் கஷ்டம். அதனால தான் பெரிய loss-ஐ தவிர்க்கிறது முக்கியம். || Deeper Hole, Harder Climb || big
+[4 Questions | question paper and pencil]
+Number 4. Exam questions. || Exam Questions || big
+(gap)
+Question 1. Interest rate increase ஆனா, bond price? A, Increase. B, Decrease. || Rate Up. Bond Price? A Increase, B Decrease || quiz:B
+(gap)
+Answer B. Seesaw! || Answer: B || tick
+(gap)
+Question 2. Beta 1.2. Market 5% increase. Fund சுமார் எவ்வளவு? || Beta 1.2, Market +5% || quiz:6%
+(gap)
+5 into 1.2, 6%. || 5 × 1.2 = 6% || calc:5*1.2=6
+(gap)
+Question 3. Diversification எதை குறைக்காது? A, Company risk. B, Market risk. || Diversification can't Reduce? A Company, B Market || quiz:B
+(gap)
+Answer B, market risk. || Answer: B || tick
+(gap)
+Question 4. AAA bond, BBB bond. எது அதிக interest கொடுக்க வாய்ப்பு? || AAA or BBB: Higher Interest? || quiz:BBB
+(gap)
+BBB. ஏன்னா risk அதிகம். || BBB: More Risk || tick
+[Summary | seven locks on a treasure box]
+Summary. I, L I C, M R C. 7 திருடர்கள். || I-LIC-MRC: 7 Risks || list:1
+Standard deviation, சிதறல். Beta, market-ஓட ஆட்டம். || SD = Scatter, Beta = Market || list:2
+Rate increase, bond price decrease. || Rate Up, Price Down || list:3
+அடுத்த video-ல Part 4. பணத்தோட பெரிய எதிரி யார் தெரியுமா? நம்ம மூளை தான்! || Next: Your Brain vs Your Money || 
+இந்த 7 திருடர்கள்ல, உங்க பணத்தை அதிகம் எடுத்தவன் யாரு? Comment பண்ணுங்க. || Which Thief Hit You? || big
+இது ஒரு educational video மட்டும் தான். Subscribe and Follow பண்ண மறக்காதீங்க. Thank you! || Subscribe & Follow || big

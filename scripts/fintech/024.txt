@@ -1,0 +1,191 @@
+# title: TER போச்சு, BER வந்துச்சு! 1% Fee உங்க பணத்துல எவ்வளவு? | NISM V-A Unit 7 Part 3
+# desc: NISM Series V-A Unit 7 part 3: Base Expense Ratio from April 2026, slabs, TER split into four lines, slab calculation, what 1% costs over 20 years, direct vs regular, and practice questions.
+# short: 1-7,16-30
+# src: https://upstox.com/learning-center/personal-finance/sebi-mutual-fund-rules-2026/article-1563/ ; https://dhanvantree.com/knowledge-base/expense-ratio/ ; https://krishnavriddhicapital.com/research/expense-ratio-rewritten-2026/
+[Hook | hotel bill showing one total, then splitting into lines]
+Hotel-ல சாப்பிட்டீங்க. Bill வருது. 1,000 rupees. அவ்வளவு தான், விவரம் இல்ல. || Hotel Bill: ₹1,000. No Details || big
+சாப்பாடு எவ்வளவு, tax எவ்வளவு, service எவ்வளவு? தெரியாது! || Food? Tax? Service? || quiz:?
+(gap)
+Mutual fund fees-ம், March 2026 வரைக்கும் இப்படி தான் இருந்துச்சு. || Fund Fees were Like This Until March 2026 || compare
+April 1, 2026-ல இருந்து, bill-ஐ பிரிச்சு காட்டணும்! || From 1 April 2026: Show Each Line! || big
+அது உங்க பணத்துக்கு எவ்வளவு முக்கியம்? 1% fees, 20 years-ல எவ்வளவு சாப்பிடும்? || How Much does 1% Eat in 20 Years? || big
+This is Jeeva, welcome to Tamil Fintech! || Tamil Fintech || big
+இது ஒரு educational video மட்டும் தான். எந்த fund-ஐயும் recommend பண்ணல. || Educational Video Only ||
+NISM Series 5A, Unit 7, part 3. || Unit 7, Part 3 || big
+இன்னைக்கு நாம 5 things பார்க்கப் போறோம். || Today: 5 Things || big
+(gap)
+Number 1, புது bill. BER, TER. || The New Bill: BER, TER || list:1
+(gap)
+Number 2, slab calculation. || Slab Calculation || list:2
+(gap)
+Number 3, 1%-ஓட உண்மையான விலை. || The Real Price of 1% || list:3
+(gap)
+Number 4, எப்படி ஒப்பிடுறது? || How to Compare || list:4
+(gap)
+Number 5, exam questions. || Exam Questions || list:5
+(gap)
+[1 Bill | bill with four separate lines]
+Number 1. புது bill-ல 4 lines. || The New Bill: 4 Lines || big
+(gap)
+Line 1, BER. Base Expense Ratio. Fund house-ஓட சம்பளம், commission, office செலவு. || BER: the Fund House's Own Fee || list:1
+(gap)
+Line 2, brokerage. Shares வாங்க, விக்க broker-க்கு. || Brokerage || list:2
+(gap)
+Line 3, transaction cost. Exchange கட்டணம் மாதிரி. || Transaction Cost || list:3
+(gap)
+Line 4, statutory levies. GST, STT, stamp duty. அரசுக்கு போறது. || Levies: GST, STT, Stamp Duty || list:4
+நாலும் சேர்ந்தா, TER. Total Expense Ratio. || All 4 = TER || big
+Hotel-ல, BER சாப்பாட்டு விலை. TER மொத்த bill. || BER = Food. TER = Full Bill || compare
+SEBI limit போட்டிருக்கிறது எதுக்கு? BER-க்கு. || The Cap is on the BER || tick
+ஏன் பிரிச்சாங்க? அரசு tax ஏறினா, fund house மேல பழி போடாம, உண்மையை பார்க்க. || So You Can See Who Charges What || flow
+[2 Slab | staircase going down with percentage signs]
+Number 2. Slab. Equity fund-க்கு பார்க்கலாம். || Slabs: Equity Funds || big
+முதல் 500 crore-க்கு, அதிகபட்சம் 2.10%. || First ₹500 Crore: 2.10% || list:1
+அடுத்த 250 crore-க்கு, 1.90%. || Next ₹250 Crore: 1.90% || list:2
+இப்படி குறைஞ்சுட்டே போய், 50,000 crore-க்கு மேல, 0.95%. || ... Above ₹50,000 Crore: 0.95% || list:3
+Debt, மத்த funds-க்கு? 1.85%-ல ஆரம்பிச்சு, 0.70% வரைக்கும். || Non Equity: 1.85% Down to 0.70% || compare
+Index fund, ETF? Slab இல்ல. நேரா 0.90%. || Index Funds, ETFs: Flat 0.90% || big
+ஏன் பெரிய fund-க்கு கம்மி? 100 பேருக்கு சமைக்கிறதும், 1,000 பேருக்கு சமைக்கிறதும், master ஒருத்தர் தான்! || Same Cook for 100 or 1,000 || compare
+[Slab maths | calculator with two blocks of money]
+Exam-ல வர்ற calculation. 700 crore equity fund. அதிகபட்ச BER எவ்வளவு? || ₹700 Crore Equity Fund: Max BER? || quiz:?
+(gap)
+தப்பான வழி. மொத்தத்துக்கும் 1.90% போடுறது. || Wrong: 1.90% on Everything || warn
+சரியான வழி. Tax slab மாதிரி, பகுதி பகுதியா. || Right: Slab by Slab, like Income Tax || tick
+முதல் 500-க்கு 2.10%. 10.5 crore. || 500 × 2.10% = ₹10.5 Crore || calc:500*0.021=10.5
+மிச்சம் 200-க்கு 1.90%. 3.8 crore. || 200 × 1.90% = ₹3.8 Crore || calc:200*0.019=3.8
+மொத்தம் 14.3 crore. || Total: ₹14.3 Crore || calc:10.5+3.8=14.3
+Percent-ல? 14.3 divided by 700. 2.04%. || 14.3 ÷ 700 = 2.04% || calc:14.3/700*100=2.04
+இது அதிகபட்சம் மட்டும். பல funds இதை விட கம்மியா தான் வாங்குவாங்க. || That's the Ceiling, not the Actual || compare
+[Old new | old rule book beside a new one]
+பழசு, புதுசு. ஒரே பார்வையில. || Old vs New || big
+Equity முதல் slab, 2.25-ல இருந்து 2.10. || Equity: 2.25% → 2.10% || list:1
+Index fund, 1-ல இருந்து 0.90. || Index: 1.00% → 0.90% || list:2
+Brokerage limit, cash market-ல, 0.12-ல இருந்து 0.06. || Brokerage Cap: 0.12% → 0.06% || list:3
+ஒரு கவனம். பழைய 2.25-ல GST தவிர மத்த சில வரிகளும் சேர்ந்திருந்துச்சு. புது 2.10-ல அது இல்ல. || Not Apples to Apples: Levies are Now Outside || warn
+அதனால, மொத்தமா பார்க்கணும்னா, TER-ஐ ஒப்பிடுங்க. || To Compare Fully, Use TER || tick
+Fees-ஐ ஏத்தினா, 3 working days முன்னாடியே investors-க்கு சொல்லணும். || A Change: 3 Working Days' Notice || big
+[3 Price | tree with one branch missing, growing over years]
+Number 3. 1%-ஓட உண்மையான விலை. || The Real Price of 1% || big
+5 lakh rupees. 20 years. Fees-க்கு முன்னாடி, 12%-னு கற்பனை. || ₹5 Lakh, 20 Years, 12% Before Fees || big
+Fund A, 0.5% fees. 11.5% கிடைக்கும். || Fund A: 0.5% Fee → 11.5% || compare
+Fund B, 1.5% fees. 10.5%. || Fund B: 1.5% Fee → 10.5% || compare
+Fund A, சுமார் 44 lakh 11 thousand. || Fund A: ₹44.1 Lakh || calc:5*1.115**20=44.1
+Fund B, சுமார் 36 lakh 83 thousand. || Fund B: ₹36.8 Lakh || calc:5*1.105**20=36.83
+Difference, சுமார் 7 lakh 27 thousand! || Gap: ₹7.3 Lakh! || calc:44.11-36.83=7.28
+நீங்க போட்டதே 5 lakh தான். 1%, அதை விட அதிகமா சாப்பிட்டுடுச்சு! || 1% Ate More than You Invested! || warn
+ஓட்டை வாளி மாதிரி. சின்ன ஓட்டை, நீண்ட நேரம். || A Tiny Hole, a Long Time || compare
+[But | cheap knife and a good knife on a board]
+அப்போ கம்மி fees தான் எப்பவும் சிறந்ததா? || Is Lowest Fee Always Best? || quiz:Not Always
+(gap)
+Index fund-ல, கிட்டத்தட்ட ஆமா. எல்லாரும் ஒரே பொருளை விக்கிறாங்க. || Index Funds: Mostly Yes, Same Product || list:1
+Active fund-ல, fees-க்கு அப்புறம் கிடைச்ச return-ஐ, benchmark-ஓட ஒப்பிடணும். || Active: Compare Return After Fees with Benchmark || list:2
+Category மாறினா, ஒப்பிடவே கூடாது. Liquid fund 0.2%, small cap 1.8%. ரெண்டும் வேற வேலை. || Never Compare Across Categories || warn
+[4 Compare | phone screen with two fund pages]
+Number 4. உங்க fund-ஓட fees-ஐ, 2 minutes-ல பார்க்கிறது எப்படி? || Find Yours in 2 Minutes || big
+(gap)
+First, fund house website-ல TER-னு தேடுங்க. || AMC Website: "TER" || list:1
+(gap)
+Second, direct, regular, ரெண்டு number இருக்கும். உங்களோடது எது? || Direct or Regular? || list:2
+(gap)
+Third, உங்க மதிப்பால பெருக்குங்க. || Multiply by Your Value || list:3
+3 lakh, 1.2%. வருஷத்துக்கு 3,600 rupees. || ₹3 Lakh × 1.2% = ₹3,600 a Year || calc:300000*0.012=3600
+மாசத்துக்கு 300. ஒரு OTT subscription மாதிரி! || ₹300 a Month: Like an OTT Plan! || calc:3600/12=300
+அந்த 300-க்கு உங்களுக்கு என்ன சேவை கிடைக்குது? இதை கேளுங்க. || What do You Get for ₹300? || big
+Regular plan-ல இருந்தா, உங்க distributor உங்களுக்கு phone பண்றாரா? Review பண்றாரா? || Does Your Distributor Review it? || compare
+[Sip cost | small coins falling from a growing jar]
+SIP-க்கும் இதை பார்த்துடலாம். மாசம் 5,000. 25 years. || SIP ₹5,000 a Month, 25 Years || big
+நீங்க போடுறது மொத்தம் 15 lakh. || You Put In: ₹15 Lakh || calc:5000*12*25=1500000
+Direct, 12%-னு கற்பனை. சுமார் 93 lakh 94 thousand. || At 12%: ₹93.9 Lakh || calc:5000*((1.01)**300-1)/0.01/100000=93.94
+Regular, 11%-னு கற்பனை. சுமார் 78 lakh 81 thousand. || At 11%: ₹78.8 Lakh || calc:5000*((1+0.11/12)**300-1)/(0.11/12)/100000=78.8
+Difference, சுமார் 15 lakh! நீங்க போட்ட மொத்த பணம் அளவுக்கு! || Gap: ₹15 Lakh = All You Ever Put In! || calc:93.94-78.8=15.1
+இது பயமுறுத்த இல்ல. 1% எவ்வளவு பெருசு-னு காட்ட. || Not to Scare You, but to Show the Size || compare
+ஆனா ஒரு உண்மை. தனியா பண்றவர், market விழும்போது பயந்து வித்துட்டா, அந்த 15 lakh-ஐ விட அதிகம் இழக்கலாம். || Panic Selling can Cost Even More || warn
+அதனால கேள்வி, direct-ஆ regular-ஆ-ங்கிறது இல்ல. என்னால தனியா இருக்க முடியுமா-ங்கிறது தான். || Real Question: Can I Stay Calm Alone? || big
+[Turnover | shares moving quickly in and out of a box]
+BER-ல தெரியாத ஒரு செலவு. Portfolio turnover. || A Cost Outside the BER: Turnover || big
+Fund manager அடிக்கடி வாங்கி வித்தா, brokerage-ம், STT-யும் கூடும். || More Buying and Selling = More Brokerage, STT || flow
+முன்னாடி அது உள்ள மறைஞ்சிருந்துச்சு. இப்போ TER-ல தனி line-ஆ தெரியும். || Now You can See it in the TER || tick
+ரெண்டு fund-க்கும் BER 1%. ஒண்ணுக்கு TER 1.15, இன்னொண்ணுக்கு 1.45. என்ன அர்த்தம்? || Same BER, TER 1.15% vs 1.45%: Why? || quiz:More Trading
+(gap)
+ரெண்டாவது அதிகமா வாங்கி விக்குது. || The Second One Trades More || tick
+அது தப்பு இல்ல. ஆனா அதுக்கு ஏத்த return வருதா-னு பாருங்க. || Fine, if the Return Justifies it || compare
+[Slab 2 | bigger staircase with a calculator]
+Slab-ல இன்னொரு practice. 750 crore-ஐ, 500 crore-ஓட ஒப்பிடலாம். || More Slab Practice || big
+500 crore fund. சராசரி, 2.10%. || ₹500 Crore: 2.10% || compare
+750 crore fund. 15.25 divided by 750. 2.03%. || ₹750 Crore: 15.25 ÷ 750 = 2.03% || calc:15.25/750*100=2.03
+Fund பெருசாக ஆக, சராசரி மெதுவா இறங்கும். || Bigger Fund, Lower Average || flow
+அப்போ பெரிய fund தான் நல்லதா? Fees-க்கு ஆமா. ஆனா small cap-ல, ரொம்ப பெருசானா, வாங்கி விக்கிறது கஷ்டம். || Good for Fees. Hard for Small Caps || compare
+யானை, குறுகலான சந்துல திரும்ப கஷ்டப்படுமே, அதே மாதிரி! || An Elephant in a Narrow Street! || big
+[Role | customer pointing at a statement, distributor with a calculator]
+Role play. || Role Play || big
+(gap)
+Customer. என் fund-ல fees-ஏ இல்ல. Statement-ல எங்கயும் காணோம்! || "My Fund has No Fees!" || quiz:Hidden in NAV
+(gap)
+பதில். இருக்கு sir. தினமும் NAV-ல இருந்து போகுது. உங்க 6 lakh-க்கு, 1.4%-னா, வருஷத்துக்கு 8,400. || ₹6 Lakh × 1.4% = ₹8,400 a Year || calc:600000*0.014=8400
+(gap)
+Customer. அதுல உங்களுக்கு எவ்வளவு? || "How Much is Yours?" || quiz:Tell the Truth
+(gap)
+பதில். சுமார் 0.8%. 4,800 rupees. அதுக்கு நான் வருஷத்துக்கு 2 review பண்றேன், உங்க goal-ஐ சரி பார்க்கிறேன். || "0.8% = ₹4,800, and Here's What I do for it" || calc:600000*0.008=4800
+உண்மையை சொன்னா customer ஓடுவாங்க-னு பயப்படாதீங்க. மறைச்சா தான் ஓடுவாங்க. || Truth Keeps Customers. Hiding Loses Them || big
+[Closed | sealed envelope beside a direct counter]
+Exam-க்கு இன்னும் 3 numbers. || 3 More Numbers || big
+Close ended equity fund, BER அதிகபட்சம் 1%. || Close Ended Equity: 1.00% || list:1
+Close ended debt, 0.80%. || Close Ended Debt: 0.80% || list:2
+Direct plan-ல commission இருக்க கூடாது. அதனால எப்பவும் regular-ஐ விட கம்மி. || Direct: Always Lower than Regular || list:3
+[Trap | seller pointing at a zero sign]
+ஒரு sales trap. NFO-ல fees கம்மி, சீக்கிரம் வாங்குங்க! || "NFO Fees are Low, Hurry!" || warn
+முதல் நாள் fees கம்மியா இருக்கலாம். அப்புறம் limit வரைக்கும் ஏத்தலாம். || It can Rise Later, Up to the Cap || warn
+Fees-ஐ வருஷத்துக்கு ஒரு முறையாவது பாருங்க. || Check it at Least Once a Year || tick
+[Doubt | sticky notes with percent signs]
+Doubt round. || Doubt Round || big
+(gap)
+Doubt 1. Return 12%-னு போட்டிருந்தா, அதுல இருந்து fees-ஐ இன்னும் கழிக்கணுமா? || Return Shows 12%: Subtract Fees Again? || quiz:No
+(gap)
+வேண்டாம். NAV-ல ஏற்கனவே கழிச்சாச்சு. || No, Already Cut from the NAV || tick
+(gap)
+Doubt 2. Fund நஷ்டத்துல இருந்தாலும் fees எடுப்பாங்களா? || Fees Even in a Loss Year? || quiz:Yes
+(gap)
+எடுப்பாங்க! Return minus 5% ஆனாலும், fees உண்டு. || Yes, Even at −5% || warn
+Doctor மாதிரி. குணமானாலும், ஆகலனாலும் fees தானே? || Like a Doctor's Fee || compare
+(gap)
+Doubt 3. Regular-ல இருந்து direct-க்கு மாறலாமா? || Switch from Regular to Direct? || quiz:Check First
+(gap)
+மாறலாம். ஆனா அது ஒரு sale. Exit load, tax ரெண்டும் பார்க்கணும். || Yes, but it's a SALE: Load + Tax || warn
+Example. 4 lakh fund, லாபம் 1 lakh, 2 years. Load இல்ல, tax zero. || ₹1 Lakh Gain, 2 Years: Zero Tax || compare
+வருஷத்துக்கு 0.8% மிச்சம். 3,200 rupees. || Saves 0.8% = ₹3,200 a Year || calc:400000*0.008=3200
+ஆனா அதுக்கு அப்புறம், review, paper வேலை எல்லாம் நீங்களே பண்ணணும். || But You Do the Reviews and Papers || compare
+[Scale | tiny fund and big fund on a balance]
+இன்னொரு உண்மை. ஒரே category-ல, direct plans-ஓட fees-ஏ பல மடங்கு வேறுபடும். || Fees Differ a Lot Even Among Direct Plans || big
+Index fund A, 0.10%. Index fund B, 0.50%. ரெண்டும் அதே index! || Index Fund A 0.10%, B 0.50%: Same Index! || compare
+10 lakh-ல, வருஷத்துக்கு 1,000 எதிர் 5,000. || ₹1,000 vs ₹5,000 a Year on ₹10 Lakh || calc:1000000*0.005=5000
+அதே Aavin பால், ஒரு கடையில 5 times அதிக விலை! வாங்குவீங்களா? || Same Milk, 5× the Price! || calc:0.50/0.10=5
+[5 Questions | exam paper with percentage signs]
+Number 5. Exam questions. Pause பண்ணி பதில் சொல்லுங்க. || Exam Time! || big
+(gap)
+Question 1. Index fund-க்கு அதிகபட்ச BER? || Q1. Index Fund: Max BER? || quiz:0.90%
+(gap)
+0.90%. || 0.90% || tick
+(gap)
+Question 2. 500 crore equity fund. அதிகபட்சம் எத்தனை crore? || Q2. ₹500 Crore Equity Fund: Max in Rupees? || quiz:₹10.5 Crore
+(gap)
+500 into 2.10%. 10.5 crore. || ₹10.5 Crore || calc:500*0.021=10.5
+(gap)
+Question 3. GST, STT எதுல வரும்? BER, statutory levies. || Q3. GST and STT are in? || quiz:Levies
+(gap)
+Statutory levies. BER-க்கு வெளிய. || Statutory Levies, Outside BER || tick
+(gap)
+Question 4. 750 crore equity fund-க்கு அதிகபட்சம்? || Q4. ₹750 Crore Equity Fund? || quiz:₹15.25 Crore
+(gap)
+10.5 plus 250 into 1.90%, 4.75. மொத்தம் 15.25 crore. || 10.5 + 4.75 = ₹15.25 Crore || calc:500*0.021+250*0.019=15.25
+(gap)
+Question 5. Fees மாற்றம், எத்தனை working days முன்னாடி சொல்லணும்? || Q5. Notice for a Change? || quiz:3
+(gap)
+3 working days. || 3 Working Days || tick
+[Close | clean bill beside a full bucket]
+Summary. BER சாப்பாடு. TER மொத்த bill. || BER = Food, TER = Full Bill || compare
+2.10, 1.90, slab slab-ஆ. Index 0.90. || 2.10, 1.90 ... Index 0.90 || list
+சின்ன ஓட்டை, பெரிய நஷ்டம். || Tiny Hole, Big Loss || big
+இது educational video மட்டும் தான். முதலீடு பண்றதுக்கு முன்னாடி, SEBI registered adviser கிட்ட கேளுங்க. || Educational Only. Consult a SEBI Registered Adviser ||
+உங்க fund-ஓட TER எவ்வளவு? பார்த்து comment பண்ணுங்க. || Your Fund's TER? || big
+அடுத்த video-ல, exit load, side pocket. ஒரு கெட்டுப்போன தக்காளி கதை! || Next: Side Pocket, a Rotten Tomato Story! ||
+Subscribe and Follow பண்ண மறக்காதீங்க. Thank you! || Subscribe & Follow || big

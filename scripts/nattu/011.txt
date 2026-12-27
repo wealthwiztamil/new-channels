@@ -1,0 +1,123 @@
+# title: Petrol Bunk-ல ஏமாத்துறாங்களா? Meter உள்ள என்ன நடக்குது + உங்க 5 உரிமைகள்
+# desc: Petrol pump meter எப்படி அளக்குது, 5 litre test, filter paper test, density, எப்படி ஏமாறாம இருக்கிறது. Nattu Boltu.
+# short: 1-6,20-34
+# src: https://iocl.com/download/Citizen_Charter_RO.pdf ; https://weightnmeasures.delhi.gov.in/faqs?page=2
+[Hook | petrol pump display with numbers rolling]
+100 rupees-க்கு petrol போட்டீங்க. உண்மையிலயே 100 rupees-க்கு தான் விழுந்துச்சா? || Did You Really Get ₹100 of Petrol? || big
+நீங்க பார்க்கிறது ஒரு number மட்டும் தான். Tank உள்ள என்ன போச்சுனு தெரியாது. || You See Only a Number || 
+அந்த number எங்க இருந்து வருது? யாராவது அதை மாத்த முடியுமா? || Where does the Number Come From? || big
+இன்னைக்கு அந்த machine-ஐ திறந்து பார்க்கலாம். || Let's Open the Machine || 
+கடைசியில, சந்தேகம் வந்தா அங்கயே check பண்ண 5 உரிமைகளும் சொல்றேன். || Your 5 Rights || tick
+Welcome to Nattu Boltu! || Nattu Boltu || big
+[Underground | cutaway of a petrol station with tanks below]
+Bunk-ல petrol எங்க இருக்கு? உங்க காலுக்கு அடியில! || The Petrol is Under Your Feet! || big
+தரைக்கு அடியில பெரிய tanks. ஒவ்வொண்ணும் சுமார் 20,000 litres. || Tanks: about 20,000 Litres Each || 
+ஏன் அடியில? அங்க குளிர்ச்சி. ஆவியா போறது கம்மி. தீ பிடிக்கிற வாய்ப்பும் கம்மி. || Cooler, Less Vapour, Safer || list
+[Parts | cutaway of a dispenser: pump, filter, meter, pulser, display]
+Machine உள்ள 5 parts. || Inside the Machine: 5 Parts || big
+(gap)
+Number 1, pump. அடியில இருக்கிற petrol-ஐ மேல இழுக்கும். || Pump || list:1
+(gap)
+Number 2, filter. தூசியை தடுக்கும். || Filter || list:2
+(gap)
+Number 3, air separator. காத்தை வெளிய விடும். இது ரொம்ப முக்கியம். || Air Separator || list:3
+ஏன்னா காத்தையும் சேர்த்து அளந்தா, நீங்க காத்துக்கும் பணம் கட்டுவீங்க! || Or You'd Pay for Air! || warn
+(gap)
+Number 4, flow meter. இது தான் இதயம். || Flow Meter: the Heart || list:4
+(gap)
+Number 5, display. || Display || list:5
+[Meter | cutaway of four small pistons turning a shaft]
+Flow meter எப்படி அளக்குது? || How does it Measure? || big
+ஒரு tumbler வச்சு தண்ணி எண்ணுறதை நினைச்சுக்கோங்க. ஒண்ணு நிறைஞ்சா, 1. இன்னொண்ணு, 2. || Like Counting Tumblers of Water || compare
+Meter உள்ள, சின்ன சின்ன அறைகள். Petrol ஒவ்வொரு அறையையும் நிரப்பிட்டு, அடுத்ததுக்கு போகும். || Small Chambers Fill One by One || flow
+எத்தனை முறை நிறைஞ்சுதுனு ஒரு shaft சுத்தி எண்ணும். || A Shaft Counts Every Fill || flow
+அந்த சுத்தை, ஒரு சின்ன கருவி மின்சார துடிப்பா மாத்தும். Computer அதை எண்ணி, litre-ஆ காட்டும். || Turns → Pulses → Litres || flow
+Example, 1 litre-க்கு 100 துடிப்பு-னு வச்சுப்போம். 350 துடிப்பு வந்தா? || Example: 100 Pulses = 1 Litre || 
+350 divided by 100, 3.5 litres. || 350 ÷ 100 = 3.5 Litres || calc:350/100=3.5
+விலை 100 rupees-னா, 350 rupees. || 3.5 × ₹100 = ₹350 || calc:3.5*100=350
+[Seal | wire seal with a stamp on a meter]
+இதை யாராவது மாத்தினா? 100-க்கு பதிலா 95 துடிப்புலயே 1 litre-னு காட்ட வச்சா? || What if Someone Cheats? || big
+நீங்க 1 litre-க்கு பணம் கட்டி, 950 ml தான் வாங்குவீங்க. || You Pay 1 Litre, Get 950 ml || warn
+அதனால தான், அரசாங்கத்தோட Legal Metrology துறை, meter-ஐ check பண்ணி, ஒரு seal போடும். || Legal Metrology Checks and Seals it || tick
+அந்த seal-ஐ உடைச்சா குற்றம். || Breaking the Seal is an Offence || warn
+பெரும்பாலான bunk-கள் நேர்மையா தான் நடக்குது. ஆனா check பண்ண தெரிஞ்சிருக்கிறது உங்க பலம். || Most are Honest. But Know How to Check || big
+[Rights | customer pointing at a steel five litre can]
+இப்போ உங்க 5 உரிமைகள். Screenshot எடுங்க! || Your 5 Rights || big
+(gap)
+Number 1, zero. போடுறதுக்கு முன்னாடி, 0.00 இருக்கானு பாருங்க. || Check for 0.00 || list:1
+(gap)
+Number 2, 5 litre can. ஒவ்வொரு bunk-லயும், seal போட்ட 5 litre அளவு can இருக்கணும். சந்தேகம்னா, அதுல அளந்து காட்ட சொல்லுங்க. || Ask for the 5 Litre Test || list:2
+(gap)
+Number 3, filter paper. Nozzle வாயை துடைச்சுட்டு, ஒரு சொட்டு petrol-ஐ paper-ல விடுங்க. சுமார் 2 minutes-ல ஆவியாகணும். || Filter Paper Test: 2 Minutes || list:3
+கறை இருந்தா, கலப்படமா இருக்கலாம். லேசான pink நிறம் மட்டும் இருந்தா, அது petrol-ஓட நிறம். || Stain = Doubt. Light Pink = Normal || compare
+(gap)
+Number 4, density. அன்னைய density-ஐ board-ல, இல்ல bill-ல பார்க்கலாம். || Check the Day's Density || list:4
+(gap)
+Number 5, bill. கேட்டு வாங்குங்க. Bill இல்லாம புகார் கொடுக்கிறது கஷ்டம். || Always Take the Bill || list:5
+[Tricks | attendant distracting a rider, display half covered]
+ஏமாத்துற common tricks-ஐயும் தெரிஞ்சுக்கோங்க. || Common Tricks || big
+(gap)
+Trick 1. 500-க்கு போட சொன்னீங்க. 200-ல நிறுத்திட்டு, தப்பா போட்டுட்டேன், மறுபடியும் போடுறேன்-ம்பார். || "Sorry, I'll Start Again" || list:1
+Zero பண்ணாம, 200-ல இருந்து 500 வரைக்கும் தொடர்ந்து போடுவார். இந்த முறை விழுந்தது 300 தான். || Second Time: only ₹300 || calc:500-200=300
+மொத்தம் விழுந்தது 500. ஆனா முதல்ல 200, அப்புறம் 500-னு சொல்லி, 700 கேப்பார்! || Got ₹500, Asked for ₹700! || warn
+(gap)
+Trick 2. பேச்சு கொடுக்கிறது. Card இருக்கா, app இருக்கா-னு கேட்டு, உங்க கண்ணை display-ல இருந்து திருப்புறது. || Distraction || list:2
+மருந்து ஒண்ணு தான். Bike-ல இருந்து இறங்கி, display-ஐ பார்த்துட்டு நில்லுங்க. || Get Down and Watch the Display || tick
+[Myths | sunrise clock and round number tags crossed out]
+2 நம்பிக்கைகளை check பண்ணலாம். || 2 Beliefs, Checked || big
+(gap)
+First, காலையில போட்டா அதிகம் கிடைக்கும். உண்மையா? || Morning Gives More? || quiz:Barely
+(gap)
+Petrol குளிர்ல சுருங்கும், அது உண்மை. ஆனா tank தரைக்கு அடியில. Temperature பெருசா மாறாது. Difference ரொம்ப ரொம்ப கம்மி. || Underground: Almost No Difference || compare
+(gap)
+Second, 100-க்கு பதிலா 110-க்கு போட்டா ஏமாத்த முடியாது. உண்மையா? || ₹110 instead of ₹100 is Safer? || quiz:No
+(gap)
+Meter-ஐயே மாத்தியிருந்தா, எந்த number போட்டாலும் ஒண்ணு தான். 5 litre can தான் உண்மையான test. || Only the 5 Litre Test Tells the Truth || big
+[Mileage | rider noting numbers in a small notebook]
+வீட்டுலயே பண்ற best check, உங்க mileage note. || Best Check: Your Mileage Note || big
+Tank full பண்ணுங்க. Kilometre எழுதுங்க. அடுத்த முறை full பண்ணும்போது, எத்தனை litre-னு பாருங்க. || Full Tank to Full Tank || flow
+320 kilometres, 6.4 litres. 320 divided by 6.4, 50. || 320 ÷ 6.4 = 50 km/l || calc:320/6.4=50
+திடீர்னு 42 வந்தா? Bike-லயும் பிரச்சனை இருக்கலாம், bunk-லயும் இருக்கலாம். வேற bunk-ல ஒரு முறை try பண்ணுங்க. || Sudden Drop? Try Another Pump || tick
+[Nozzle | cutaway of a nozzle with a small sensing tube]
+இன்னொரு அழகான கண்டுபிடிப்பு. Tank full ஆனதும், nozzle தானா டக்னு நிக்குமே. எப்படி? || The Nozzle Stops by Itself. How? || big
+அங்க camera இல்ல, computer இல்ல! || No Camera, No Computer! || big
+Nozzle நுனியில ஒரு சின்ன ஓட்டை இருக்கும். அது வழியா காத்து உறிஞ்சிட்டே இருக்கும். || A Tiny Hole Keeps Sucking Air || list:1
+Petrol அந்த ஓட்டை வரைக்கும் ஏறினதும், காத்து வர்ற வழி அடைச்சுடும். || Petrol Covers the Hole || list:2
+அந்த அழுத்த மாற்றத்துல, உள்ள இருக்கிற spring டக்னு மூடிடும்! || Pressure Changes → Click! || flow
+Straw-ல juice குடிக்கும்போது, straw வாயை விரலால மூடினா என்ன ஆகும்? அதே idea. || Like a Finger on a Straw || compare
+அதனால, ஒரு முறை click ஆனதும், இன்னும் கொஞ்சம் போடுங்க-னு கேக்காதீங்க. || After the Click, Stop || tick
+[Reserve | fuel gauge near empty]
+Reserve-ல ரொம்ப நாள் ஓட்டாதீங்க. Tank அடியில இருக்கிற தூசி, filter-ஐ அடைக்கும். || Don't Always Ride on Reserve || warn
+[Octane | two fuel cans labelled 91 and 95]
+Normal petrol, premium petrol. எது போடணும்? || Normal or Premium? || big
+இதுல வர்ற number, octane. Petrol எவ்வளவு அழுத்தம் தாங்கும்-ங்கிறது தான் அது. || Octane = How Much Squeezing it Can Take || big
+Engine video ஞாபகம் இருக்கா? Compression stroke-ல நசுக்கும்போது, spark-க்கு முன்னாடியே பத்திக்க கூடாது. || It Must not Burn before the Spark || flow
+உங்க manual-ல 91 போதும்-னு இருந்தா, premium போட்டாலும் பெரிய நன்மை வராது. || Manual Says 91? Premium Won't Help Much || tick
+அதிக compression இருக்கிற sports bike-க்கு மட்டும், manual சொன்னா போடுங்க. || Sports Bikes: Follow the Manual || compare
+[Smell | shimmering air above a fuel nozzle]
+Petrol போடும்போது காத்துல ஒரு அலை மாதிரி தெரியுமே, அது என்ன? || What is That Shimmer? || big
+அது petrol ஆவி. Petrol, குளிர்லயும் ஆவியாகிட்டே இருக்கும். || Petrol Vapour || flow
+எரியறது திரவம் இல்ல, அந்த ஆவி தான்! அதனால தான் சின்ன தீப்பொறி கூட ஆபத்து. || The VAPOUR Burns, not the Liquid || warn
+Tank-ஐ விளிம்பு வரைக்கும் நிரப்பாதீங்க. வெயில்ல petrol விரிய கொஞ்சம் இடம் வேணும். || Don't Fill to the Brim || tick
+[Air | tyre pressure gauge at the free air machine]
+Bunk-ல காத்து அடிக்கிற வசதியும் இருக்கும். அதை use பண்ணுங்க. || Use the Air Machine || big
+Tyre-ல காத்து கம்மியா இருந்தா, mileage குறையும், tyre சீக்கிரம் தேயும். || Low Air: Less Mileage, Faster Wear || warn
+எவ்வளவு அடிக்கணும்னு உங்க bike manual-ல, இல்ல chain cover-ல ஒட்டியிருக்கும். || Pressure: See the Manual or Sticker || tick
+2 weeks-க்கு ஒரு முறை, tyre ஆறி இருக்கும்போது check பண்ணுங்க. || Every 2 Weeks, When Cold || tick
+[Complaint | phone with a call icon beside a receipt]
+உண்மையிலயே குறையா இருந்தா என்ன பண்ணணும்? || Found a Problem? || big
+Bill, date, நேரம், machine number எழுதிக்கோங்க. || Note Bill, Date, Time, Machine Number || list:1
+Bunk-ல complaint book கேளுங்க. || Ask for the Complaint Book || list:2
+அந்த oil company-ஓட customer care-க்கும், உங்க மாநில Legal Metrology துறைக்கும் சொல்லுங்க. || Tell the Oil Company and Legal Metrology || list:3
+சண்டை போட வேண்டாம். ஆதாரம் தான் பேசும். || No Fights. Let Evidence Talk || big
+[Safety | crossed out phone, cigarette and helmet on a handle]
+Bunk-ல safety. Engine off. Cigarette வேண்டவே வேண்டாம். || Engine Off, No Smoking || warn
+Plastic bottle-ல petrol வாங்காதீங்க. உரசல்ல தீப்பொறி வர வாய்ப்பு இருக்கு. || No Petrol in Plastic Bottles || warn
+Tank-ஐ விளிம்பு வரைக்கும் நிரப்பாதீங்க. வெயில்ல petrol விரியும், வழியும். || Don't Fill to the Brim || warn
+[Summary | receipt in hand, bike leaving the pump]
+Summary. Meter, tumbler எண்ணுற மாதிரி எண்ணுது. || The Meter Counts Tumblers || 
+Zero, 5 litre, filter paper, density, bill. 5 உரிமைகள். || Zero, 5 L, Paper, Density, Bill || list
+இதை bike வச்சிருக்கிற ஒரு friend-க்கு அனுப்புங்க. || Share with a Bike Rider || big
+உங்க bike mileage எவ்வளவு? Comment பண்ணுங்க. || Your Mileage? || big
+அடுத்த video-ல, ஒரு அரிசி மணி எப்படி 100 அரிசி ஆகுது? || Next: One Grain of Rice || 
+Subscribe and Follow பண்ண மறக்காதீங்க. Thank you! || Subscribe & Follow || big

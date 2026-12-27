@@ -1,0 +1,95 @@
+# title: The HSA: Three Tax Breaks, and Why Some People Never Spend It
+# desc: How a Health Savings Account works in 2027, contribution limits, the triple tax break in numbers, the receipt strategy, Medicare trap and when an HSA plan is a bad deal. Educational only.
+# short: 1-7,17-30
+# src: https://www.irs.gov/pub/irs-drop/rp-26-24.pdf ; https://www.irs.gov/publications/p969
+[Hook | shoebox full of old medical receipts, warm light]
+Someone paid four hundred dollars for a dental crown, and put the receipt in a shoebox. || $400 Crown, Receipt in a Box || big
+Fifteen years later, they took that four hundred dollars out of an account. Tax free. || 15 Years Later: $400, Tax Free || big
+Except by then, the four hundred had grown to about eleven hundred. And the extra seven hundred is still in there, growing. || It Grew to about $1,100 || calc:400*1.07**15=1104
+That's not a loophole. That's the rulebook. || Not a Loophole || big
+It's called an H S A. And it does something no other account does. || The HSA || big
+This is Jeeva, welcome to Wallet and Wall Street. Education only, not tax advice. || Wallet & Wall Street || big
+[Three | three open gates on a country road]
+Think of your money driving down a road with three tax booths. || 3 Tax Booths on the Road || big
+(gap)
+Booth one, when money goes in. A Roth pays here. || Going In: Roth Pays || list:1
+(gap)
+Booth two, while it grows. A normal brokerage account pays here. || Growing: Brokerage Pays || list:2
+(gap)
+Booth three, when money comes out. A traditional four oh one k pays here. || Coming Out: 401(k) Pays || list:3
+The H S A drives through all three without stopping. As long as you spend it on medical care. || HSA: All 3 Open || tick
+[Worth | calculator beside a stethoscope]
+What is booth one worth? Let's use the twenty twenty seven limit for one person. Forty five hundred dollars. || 2027 Limit, Self Only: $4,500 || big
+In the twenty two percent bracket, that saves nine hundred ninety dollars. || $4,500 × 22% = $990 || calc:4500*0.22=990
+And if it goes in through your paycheck, you usually skip payroll tax too. Another three hundred forty four. || × 7.65% = $344 || calc:4500*0.0765=344.25
+Thirteen hundred thirty four dollars, back in your pocket. In one year. || $1,334 Saved in a Year || calc:990+344=1334
+The family limit is nine thousand. And from age fifty five, you can add one thousand more. || Family $9,000. Age 55+: +$1,000 || list
+[Receipt | phone scanning a receipt into a folder]
+Now, the shoebox trick. || The Shoebox Trick || big
+There's no deadline to pay yourself back. The expense just has to happen after the H S A was opened. || No Deadline to Reimburse || big
+So if you can afford it, you pay the bill from your checking account. || Pay from Checking || flow
+You scan the receipt. || Scan the Receipt || flow
+And you leave the H S A invested. || Leave it Invested || flow
+Three thousand dollars a year, at seven percent, for twenty five years. About one hundred ninety thousand dollars. || $3,000 × 25 Years at 7% ≈ $190,000 || big
+Seventy five thousand of that is what you put in. || You Put In: $75,000 || calc:3000*25=75000
+Returns aren't guaranteed, and most H S A cash sits uninvested, earning almost nothing. So check yours. || Is Yours Even Invested? || warn
+[Sixty five | cake with a sixty five candle beside a wallet]
+What if you stay healthy, and never need it all? || Never Get Sick? || big
+At sixty five, the lock changes. You can spend it on anything, and pay only normal income tax. || Age 65: Spend on Anything, Pay Income Tax || tick
+So in the worst case, it behaves like a traditional I R A. || Worst Case: Like an IRA || compare
+Before sixty five, though, spending it on a vacation costs income tax, plus a twenty percent penalty. || Before 65: Tax + 20% Penalty || warn
+On a thousand dollars, that's two hundred in penalty alone. || $1,000 × 20% = $200 || calc:1000*0.20=200
+[Catch | locked gate with a high step]
+Here's the catch. You need the right kind of health plan. || The Catch || big
+In twenty twenty seven, the deductible has to be at least seventeen fifty for one person. || Deductible at Least $1,750 || list:1
+Thirty five hundred for a family. || Family: $3,500 || list:2
+Your plan documents will say, H S A eligible. If they don't, ask. || Look for "HSA Eligible" || tick
+[Compare | two health plan folders on a scale]
+So is it worth switching plans? Do this math. || Should You Switch? || big
+Say plan A costs three hundred a month, with a five hundred deductible. || Plan A: $300/mo, $500 Deductible || compare
+Plan B costs two hundred a month, with a two thousand deductible, and it's H S A eligible. || Plan B: $200/mo, $2,000 Deductible || compare
+Plan B saves twelve hundred a year in premiums. || Premium Saved: $1,200 || calc:100*12=1200
+In a bad year, you pay up to fifteen hundred more toward the deductible. || Extra Risk: $1,500 || calc:2000-500=1500
+So a bad year costs you three hundred more. And that's before the tax break. || Bad Year: $300 Worse || calc:1500-1200=300
+In a healthy year, you're twelve hundred ahead. || Healthy Year: $1,200 Ahead || tick
+[Not for | pill bottles and a family calendar full of visits]
+Who should be careful? || Be Careful If... || big
+You have regular treatment, or expensive medication. || Regular Treatment || list:1
+You have no savings to cover the deductible. || No Savings for the Deductible || list:2
+A high deductible you can't pay isn't a strategy. It's a reason to skip the doctor. || Don't Skip the Doctor || warn
+[Medicare | calendar with a circle around sixty five]
+One trap for people near sixty five. || The Medicare Trap || warn
+Once you're enrolled in Medicare, you can't add new money. || On Medicare: No New Money || big
+And if you sign up late, Part A can reach back up to six months. So stop contributing six months before. || Part A can Reach Back 6 Months || warn
+[F S A | two jars, one with a leaking bottom]
+Don't mix it up with an F S A. || HSA or FSA? || big
+An F S A is mostly use it or lose it, and it stays with the employer. || FSA: Use it or Lose it || compare
+An H S A is yours. You change jobs, it comes with you. || HSA: Yours Forever || compare
+[Covered | shopping basket with glasses, bandages and sunscreen]
+What counts as medical? More than you'd think. || What Counts? || big
+Dental work, glasses, contact lenses, hearing aids. || Dental, Vision, Hearing || list:1
+Pain relievers, allergy pills, sunscreen, and menstrual products. No prescription needed. || Pain Relief, Allergy, Sunscreen || list:2
+Even some premiums, like Medicare Part B, after sixty five. || Medicare Part B Premiums || list:3
+Not covered? Gym memberships and cosmetic work, in most cases. || Usually Not: Gym, Cosmetic || warn
+[States | map outline with two states shaded]
+Two states don't play along. California and New Jersey still tax H S A money at the state level. || California, New Jersey: State Tax Applies || warn
+You keep the federal break there. Just not the state one. || Federal Break Stays || tick
+[Late | calendar with April circled]
+Missed the year? You usually have until the April tax deadline to add money for last year. || Deadline: Tax Day in April || tick
+And if you add too much, take the extra out before you file. Otherwise it's a six percent penalty, every year. || Too Much? 6% Penalty a Year || warn
+[Heir | envelope with a family name on it]
+And name a beneficiary. A spouse can keep it as an H S A. || Spouse: Stays an HSA || tick
+Anyone else gets it as taxable income, in one year. || Others: Taxed in One Year || warn
+[Steps | short checklist on a fridge door]
+Three moves for this week. || 3 Moves || big
+(gap)
+One. Search your plan for the words H S A eligible. || Check Your Plan || list:1
+(gap)
+Two. Ask if your employer adds money. Many do. || Ask About Employer Money || list:2
+(gap)
+Three. Log in, and see if your balance is invested, or just sitting in cash. || Invested or Cash? || list:3
+[Close | shoebox closed on a shelf, sunlight]
+Three booths. No stopping. || 3 Booths, No Stopping || big
+Do you spend yours, or shoebox it? Tell me below. || Spend it or Shoebox it? || big
+Next time, a fee so small you'd never notice it. One percent. It can cost you more than a house. || Next: The 1% Fee ||
+Subscribe, and I'll see you there. || Subscribe || big

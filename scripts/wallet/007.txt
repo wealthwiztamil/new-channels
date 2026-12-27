@@ -1,0 +1,95 @@
+# title: Renters Insurance: Your Landlord's Policy Covers Everything Except You
+# desc: Personal property, liability, loss of use, replacement cost vs actual cash value, and a 10 minute home inventory. Example prices. Educational only.
+# short: 1-5,20-28
+# src: https://content.naic.org/consumer/renters-insurance
+[Hook | apartment building at night with firefighters outside]
+There's a kitchen fire in your building. Nobody is hurt. The landlord has insurance. || Kitchen Fire. Landlord is Insured || big
+The walls get rebuilt. The roof gets rebuilt. || Walls: Covered. Roof: Covered || tick
+Your laptop, your bed, your clothes? That bill is yours. || Your Things: Not Covered || warn
+The landlord's policy covers the building. Not the life inside it. || Building, Not Your Life Inside || big
+And the fix often costs less than a couple of pizzas a month. || Less than a Few Pizzas || 
+This is Jeeva, welcome to Wallet and Wall Street. Education only, not insurance advice. || Wallet & Wall Street || big
+[Count | empty room slowly filling with furniture]
+People say, I don't own anything worth insuring. Let's test that. || "I Don't Own Much" || big
+Walk through one apartment with me. Phone and laptop, two thousand. || Phone + Laptop: $2,000 || list
+Bed and sofa, two thousand. || Bed + Sofa: $2,000 || list
+Clothes and shoes, three thousand. Yes, all of them. || Clothes + Shoes: $3,000 || list
+Television, kitchen stuff, a bike. Another two thousand. || TV, Kitchen, Bike: $2,000 || list
+That's nine thousand dollars. And we haven't opened a closet. || $2,000 + $2,000 + $3,000 + $2,000 = $9,000 || calc:2+2+3+2=9
+Could you replace all of it next week, in cash? || Replace it All in Cash? || big
+[Three parts | three keys on a ring]
+So what do you get? Three main protections. || 3 Main Protections || big
+(gap)
+Number one, personal property. Your things, after fire, theft, smoke, and certain kinds of water damage. || Personal Property || list:1
+It usually follows you. A bag stolen from a coffee shop can count too. || Often Covers You Away from Home || tick
+(gap)
+Number two, liability. This is the quiet hero. || Liability || list:2
+Your bathtub overflows and ruins the apartment below. Or a guest trips and breaks a wrist. || Overflowing Tub, Injured Guest || 
+Liability can help with their costs, and your legal defense. Many policies start at one hundred thousand dollars. || Often Starts at $100,000 || 
+(gap)
+Number three, loss of use. If your place can't be lived in, it helps with a hotel and extra food costs. || Loss of Use: Hotel, Extra Food || list:3
+Three weeks at one hundred twenty a night is twenty five hundred twenty dollars. || 21 × $120 = $2,520 || calc:21*120=2520
+[Price | receipt and pizza box]
+Now the price. As an example, say fifteen dollars a month. || Example: $15 a Month || big
+That's one hundred eighty a year. || $15 × 12 = $180 || calc:15*12=180
+Our nine thousand dollars of stuff, divided by one eighty, is fifty. || $9,000 ÷ $180 = 50 Years || calc:9000/180=50
+You could pay for fifty years before it cost you what one bad night can. || 50 Years of Premiums = 1 Bad Night || big
+[The word | old television next to a new one]
+But there's one phrase on the policy that decides whether you'll be happy. || One Phrase Decides || big
+Actual cash value, or replacement cost. || Actual Cash Value vs Replacement Cost || compare
+Your television cost eight hundred, five years ago. || TV: $800, 5 Years Old || 
+With actual cash value, they subtract age and wear. You might get two hundred. || Actual Cash Value: maybe $200 || compare
+With replacement cost, you can get what a similar new one costs today. || Replacement Cost: a Similar New One || compare
+Across an apartment, that's the difference between starting over, and starting over with a folding chair. || Starting Over, or a Folding Chair || big
+Replacement cost adds a little to the premium. Always ask for both prices. || Ask for Both Prices || tick
+[Limits | jewelry box and a guitar]
+Now, the limits people miss. || Limits People Miss || big
+(gap)
+One. Valuables. Jewelry often has a low theft limit, sometimes around fifteen hundred dollars. || Jewelry: Low Theft Limit || list:1
+If your ring is worth five thousand, ask about scheduling it separately. || Worth More? Schedule it || tick
+(gap)
+Two. Floods. A standard policy usually excludes them. Same with earthquakes. || Floods, Earthquakes: Usually Excluded || list:2
+If you live low, near water, or in a basement, ask about separate flood coverage. || Basement? Ask About Flood || warn
+(gap)
+Three. Roommates. Your policy doesn't automatically cover them. || Roommates: Not Automatic || list:3
+[Deductible | two jars, small and large]
+And the deductible works the same way as on your car. || Deductible || big
+A nine hundred dollar theft, with a five hundred deductible, pays four hundred. || $900 − $500 = $400 || calc:900-500=400
+With a one thousand deductible, it pays nothing. || $1,000 Deductible → $0 || warn
+Because the premium is already small, a huge deductible may not save you much. Compare the two prices. || Compare Both || tick
+[Inventory | person filming a living room with a phone]
+Now the free part. The ten minute home inventory. || 10 Minute Home Inventory || big
+After a fire, you'll be asked to list everything you owned. From memory. On your worst day. || List it All, from Memory? || warn
+So do it today, the easy way. || Do it Today || 
+(gap)
+Step one. Open your phone camera, and record a slow walk through every room. || Record Every Room || list:1
+(gap)
+Step two. Open the drawers and closets. Say the brands out loud. || Open Drawers, Say Brands || list:2
+(gap)
+Step three. Film the serial numbers on your electronics. || Serial Numbers || list:3
+(gap)
+Step four. Save it somewhere that isn't inside your apartment. Cloud storage, or email it to yourself. || Save it Outside Your Home || list:4
+A video on a laptop that burned is not a backup. || Burned Laptop ≠ Backup || big
+[Claim | phone call beside a notebook with dates]
+And if the bad night does come, the order matters. || If it Happens || big
+(gap)
+First, safety. Then call the police for a theft, or the fire department for a fire. You'll want that report number. || Safety, Then a Report Number || list:1
+(gap)
+Second, take photos before you clean up. || Photos Before Cleanup || list:2
+(gap)
+Third, stop the damage from growing. Move things away from water. Keep receipts for anything you buy. || Stop More Damage, Keep Receipts || list:3
+(gap)
+Fourth, call the insurer quickly, and write down who you spoke to, and when. || Call Fast, Write Names and Dates || list:4
+Don't throw damaged things away until they've been seen, or you've been told it's fine. || Don't Toss it Yet || warn
+And for a small loss, do the math first. A claim that pays one hundred dollars may not be worth having on your record. || Tiny Claim? Think First || compare
+[Bundle | car key and house key on one ring]
+One last money move. If you have car insurance, ask what happens when you add renters to the same company. || Bundle with Your Car || big
+Suppose your car policy is eighteen hundred, and the bundle discount is five percent. || $1,800 × 5% = $90 || calc:1800*0.05=90
+Ninety back, on a policy that costs one eighty. Now it's ninety a year. || $180 − $90 = $90 a Year || calc:180-90=90
+Discounts differ, so get the number in writing. || Get it in Writing || tick
+[Close | warm apartment window at night]
+Let's lock it in. The landlord insures the walls. You insure the life inside. || Walls vs Life Inside || compare
+Ask for replacement cost. Check the limits. Film your home. || Replacement Cost, Limits, Video || list
+Do you rent, and do you have a policy? Yes or no, in the comments. || Renting? Covered? || big
+Next time, A P R and A P Y. One letter apart, and the bank picks whichever looks better. || Next: APR vs APY || 
+Subscribe, and I'll see you there. || Subscribe || big

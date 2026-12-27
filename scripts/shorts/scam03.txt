@@ -1,0 +1,13 @@
+# title: Scam Part 3: Digital arrest
+# note: education only; figures are examples
+[Scene | phone, notebook and coins on a wooden desk]
+Police uniform-ல video call. உங்க பேர்ல case இருக்கு, call-ஐ cut பண்ணாதீங்க! || "You are Under Digital Arrest!" || big
+பயப்படாதீங்க. Digital arrest-னு சட்டத்துல ஒண்ணு இல்லவே இல்ல! || No Such Thing in Law! || warn
+Police video call-ல arrest பண்ண மாட்டாங்க. || Police don't Arrest on Video Call || list:1
+Case-ஐ முடிக்க பணம் கேக்க மாட்டாங்க. || They don't Ask Money to Close a Case || list:2
+யார் கிட்டயும் சொல்லாதீங்க-னு சொல்ல மாட்டாங்க. || They don't Say "Tell No One" || list:3
+இந்த 3-ல ஒண்ணு வந்தாலும், அது scam. || Any One of These = Scam || big
+என்ன பண்ணணும்? Call-ஐ cut பண்ணுங்க. குடும்பத்துல ஒருத்தர் கிட்ட உடனே சொல்லுங்க. || Cut the Call, Tell Your Family || tick
+1930-க்கு call பண்ணுங்க. cybercrime.gov.in-ல complaint கொடுங்க. || Call 1930, cybercrime.gov.in || big
+பெரிய படிப்பு படிச்சவங்களும் இதுல ஏமாந்திருக்காங்க. வெட்கப்பட ஒண்ணும் இல்ல. || Anyone can be Fooled. No Shame || 
+இன்னைக்கே உங்க அப்பா, அம்மாவுக்கு அனுப்புங்க. || Send it to Your Parents Today || big

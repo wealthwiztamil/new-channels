@@ -1,0 +1,134 @@
+# title: Cooker மூடி மேல 300 Kilo! Pressure Cooker உள்ள என்ன நடக்குது?
+# desc: Pressure cooker எப்படி சீக்கிரம் சமைக்குது, 120 degree ரகசியம், whistle உண்மையில என்ன, மூடி மேல எவ்வளவு எடை calculation, வெடிக்காம இருக்க rules, gas மிச்சம், care. Nattu Boltu.
+# short: 1-6,8-24
+[Hook | pressure cooker on a stove, lid glowing with force arrows]
+உங்க அடுப்புல இருக்கிற cooker மூடி மேல, உள்ள இருந்து எவ்வளவு எடை அழுத்துது தெரியுமா? || How Much Force Pushes the Lid? || quiz:?
+(gap)
+சுமார் 300 kilos! 4 persons அந்த மூடி மேல நிக்கிற மாதிரி! || about 300 kg! Like 4 People! || big
+அப்படி இருந்தும் அது பறக்காம எப்படி இருக்கு? || Why doesn't it Fly Off? || big
+அந்த whistle, சாப்பாடு வெந்துடுச்சு-னு சொல்லுதா? இல்ல! || The Whistle doesn't Mean "Cooked"! || big
+Welcome to Nattu Boltu! || Nattu Boltu || big
+[Boil | open pot of water with a thermometer at hundred]
+முதல்ல ஒரு ரகசியம். திறந்த பாத்திரத்துல தண்ணி, 100 degree-ல கொதிக்கும். || Open Pot: Water Boils at 100°C || big
+தீயை இன்னும் அதிகம் வச்சா, 110 ஆகுமா? || Bigger Flame = 110°C? || quiz:No
+(gap)
+ஆகாது! 100-லயே நிக்கும். அதிக தீ, தண்ணியை சீக்கிரம் ஆவியாக்கும், அவ்வளவு தான். || Stays at 100! Just More Steam || flow
+அப்போ சீக்கிரம் வேக வைக்க என்ன வழி? 100-ஐ தாண்டணும்! || To Cook Faster, Beat 100! || big
+[Trap | cutaway of a sealed cooker with steam building]
+அதுக்கு தான் மூடி. ஆவியை வெளிய விடாம பிடிச்சு வை. || The Lid Traps the Steam || big
+ஆவி உள்ள கூட்டமா சேர்ந்து, தண்ணியை மேல இருந்து அழுத்தும். || Steam Pushes Down on the Water || flow
+அழுத்தத்துல தண்ணி கொதிக்க முடியாது. அதனால இன்னும் சூடாகும். || Water can't Boil, so it Gets Hotter || flow
+சுமார் 120 degree வரைக்கும்! || Up to about 120°C! || big
+வெறும் 20 degree தானே அதிகம்-னு நினைக்காதீங்க. || Only 20 More? || compare
+சமையல்ல, ஒவ்வொரு 10 degree-க்கும், வேகுற வேகம் சுமார் double. || Every +10°C: about Twice as Fast || big
+20 degree-னா? 2 into 2. 4 times வேகம்! || 2 × 2 = 4 Times Faster! || calc:2*2=4
+40 minutes வேகுற பருப்பு, 10 minutes-ல! || 40 Minute Dal → 10 Minutes! || calc:40/4=10
+[Maths | round lid with a calculator and arrows]
+இப்போ அந்த 300 kilo calculation. || The 300 kg Maths || big
+மூடி விட்டம் 20 centimetres. பரப்பு, 3.14 into 10 into 10. 314 square centimetres. || 3.14 × 10 × 10 = 314 sq cm || calc:3.14*10*10=314
+Cooker உள்ள, ஒவ்வொரு square centimetre-லயும் சுமார் 1 kilo அழுத்தம். || about 1 kg on Every sq cm || big
+314 into 1. 314 kilos! || 314 × 1 = 314 kg! || calc:314*1=314
+அதனால தான், மூடியை அந்த கைப்பிடிக்கு கீழ பூட்டு மாதிரி மாட்டுறோம். || That's Why the Lid Locks || tick
+உள் மூடி cooker-ல, அழுத்தமே மூடியை இன்னும் இறுக்கி பிடிக்கும். புத்திசாலி design! || Inner Lid: Pressure Itself Holds it! || big
+அதனால தான், அழுத்தம் இருக்கும்போது அதை திறக்கவே முடியாது. || You can't Open it Under Pressure || tick
+[Whistle | cutaway of the weight lifting and steam escaping]
+அடுத்து அந்த whistle. அது ஒரு சின்ன எடை, அவ்வளவு தான். || The Whistle is Just a Small Weight || big
+அழுத்தம் ஒரு அளவை தாண்டினா, அந்த எடையை தூக்கி, ஆவி வெளிய வரும். உஸ்ஸ்! || Too Much Pressure Lifts it: Pssss! || flow
+கொஞ்சம் குறைஞ்சதும், எடை மறுபடியும் உட்காரும். || Pressure Drops, it Sits Again || flow
+அப்போ whistle சொல்றது என்ன? "உள்ள அழுத்தம் போதும், தீயை குறை!" || It Says: "Enough! Lower the Flame" || big
+Whistle எண்ணிக்கை நேரத்தை சொல்லாது. பெரிய தீயில 3 whistle, 4 minutes-ல வரும். சின்ன தீயில 10 minutes-ல. || 3 Whistles: 4 Minutes or 10? || compare
+அதனால சரியான வழி. முதல் whistle வந்ததும், தீயை குறைச்சு, clock-ஐ பாருங்க. || First Whistle → Low Flame → Watch the CLOCK || tick
+[Time | small chart with rice, dal, chickpeas]
+முதல் whistle-க்கு அப்புறம், சின்ன தீயில எவ்வளவு நேரம்? || After the First Whistle, on Low || big
+அரிசி, 3 to 4 minutes. || Rice: 3 to 4 Minutes || list:1
+துவரம் பருப்பு, 8 to 10 minutes. || Toor Dal: 8 to 10 || list:2
+ஊற வச்ச கொண்டைக்கடலை, 15 to 20 minutes. || Soaked Chickpeas: 15 to 20 || list:3
+உங்க cooker, உங்க பருப்பை பொறுத்து கொஞ்சம் மாறும். || Adjust to Your Cooker || compare
+அடுப்பை அணைச்சதும் உடனே திறக்காதீங்க. உள்ள இன்னும் வெந்துட்டே இருக்கும்! || It's Still Cooking After You Switch Off! || tick
+[Gas | gas meter beside two pots]
+Gas எவ்வளவு மிச்சம்? || How Much Gas is Saved? || big
+திறந்த பாத்திரத்துல பருப்பு, 40 minutes. Cooker-ல சுமார் 15 minutes. || 40 Minutes vs 15 || compare
+40 minus 15, 25 minutes மிச்சம். || 25 Minutes Saved || calc:40-15=25
+ஒரு burner, 1 hour-க்கு சுமார் 150 grams gas. 25 minutes-க்கு, 62 grams. || 150 g an Hour → 62 g || calc:150*25/60=62.5
+வருஷத்துக்கு 365 முறை. சுமார் 23 kilos! || × 365 = 23 kg a Year! || calc:0.0625*365=22.8
+ஒன்றரை cylinder, வருஷத்துக்கு! || about One and a Half Cylinders! || calc:22.8/14.2=1.6
+[Safety | cutaway showing rubber ring, small metal valve and weight]
+இப்போ ரொம்ப முக்கியமான பகுதி. வெடிக்குமா? || Can it Explode? || warn
+Cooker-ல 3 காவலர்கள் இருக்காங்க. || 3 Guards || big
+(gap)
+First, whistle எடை. || The Whistle Weight || list:1
+(gap)
+Second, safety valve. Whistle ஓட்டை அடைச்சுட்டா, இது உருகி வழி விடும். || Safety Valve: Melts and Opens || list:2
+(gap)
+Third, gasket. அந்த rubber வளையம். கடைசி நேரத்துல பக்கவாட்டுல வழி விடும். || Gasket: Last Escape || list:3
+மூணும் சேர்ந்து கெட்டா தான் ஆபத்து. அதுக்கு காரணம், பெரும்பாலும் நம்ம அலட்சியம். || Danger = All 3 Ignored || warn
+[Rules | five warning cards on a kitchen wall]
+5 உயிர் காக்கும் rules. || 5 Life Saving Rules || big
+(gap)
+Number 1, ஒவ்வொரு முறையும், whistle ஓட்டை வழியா வெளிச்சம் தெரியுதா-னு பாருங்க. || Look Through the Vent Hole Every Time || list:1
+(gap)
+Number 2, மூணுல ரெண்டு பங்குக்கு மேல நிரப்பாதீங்க. பருப்பு, அரிசினா பாதி மட்டும். || Max Two Thirds. Dal, Rice: Half || list:2
+(gap)
+Number 3, தண்ணி இல்லாம வைக்கவே கூடாது. || Never Without Water || list:3
+(gap)
+Number 4, ஆவி முழுசா போற வரைக்கும் திறக்காதீங்க. பலமா திறக்க முயற்சி பண்ணாதீங்க! || Never Force it Open! || warn
+(gap)
+Number 5, original safety valve, gasket மட்டும் போடுங்க. 10 rupees மிச்சம் பண்ண உயிரை பணயம் வைக்காதீங்க. || Original Parts Only || warn
+[Foam | dal foam rising to the valve]
+பருப்பு வைக்கும்போது ஏன் மஞ்சள் தண்ணி பொங்கி வெளிய வருது? || Why does Dal Water Spray Out? || big
+பருப்புல இருக்கிற புரதம் நுரை ஆகும். அது மேல ஏறி, ஓட்டை வழியா வரும். || Protein Makes Foam || flow
+அந்த நுரை தான் ஓட்டையை அடைக்கிற முதல் எதிரி! || Foam can Block the Vent! || warn
+ஒரு ஸ்பூன் எண்ணெய் விடுங்க. நுரை குறையும். || A Spoon of Oil Cuts the Foam || tick
+[Mountain | cooker on a snowy hill camp]
+மலை மேல சமைக்க cooker இல்லாம முடியாது! ஏன்? || On a Mountain, You Need a Cooker. Why? || big
+மேல போக போக, காத்து அழுத்தம் குறையும். தண்ணி 100-ல இல்ல, 90 degree-லயே கொதிச்சிடும். || Less Air Pressure: Boils at 90°C || flow
+அந்த சூட்டுல அரிசி வேகவே வேகாது. அரை வேக்காடு தான்! || Rice Stays Half Cooked! || warn
+அதனால மலையில இருக்கிற ராணுவ வீரர்களுக்கு, cooker ஒரு உயிர் நண்பன். || A Soldier's Best Friend || compare
+[History | old iron digester with a lever, 1679]
+இதை கண்டுபிடிச்சது எப்போ? 1679! || Invented in 1679! || big
+Denis Papin-ங்கிறவர். எலும்பையே மென்மையாக்கி காட்டினார். || Denis Papin Softened BONES in it || big
+அவரோட அந்த safety valve idea தான், அடுத்து steam engine-க்கும் உதவுச்சு. || His Safety Valve Helped Steam Engines || flow
+அதாவது, உங்க அடுப்படியில ஒரு குட்டி ரயில் engine இருக்கு! || A Tiny Train Engine in Your Kitchen! || compare
+Hospital-ல கருவிகளை சுத்தம் பண்ற autoclave-ம், இதே cooker தான். 121 degree-ல கிருமி சாகும். || Hospital Autoclave = the Same Idea || tick
+[Health | cooked vegetables in a bowl, bright colours]
+Cooker-ல சமைச்சா சத்து போயிடுமா? || Does it Kill Nutrients? || quiz:Often Less
+(gap)
+நேரம் கம்மி, தண்ணி கம்மி. அதனால பல சத்துக்கள், நீண்ட நேரம் கொதிக்க வைக்கிறதை விட நல்லா இருக்கும். || Less Time, Less Water: Often Better than Long Boiling || tick
+காய்கறியை கடைசியா, குறைஞ்ச நேரம் மட்டும் வைங்க. குழைய விடாதீங்க. || Vegetables: Short Time Only || tick
+[Electric | electric pressure cooker with buttons, cutaway of a sensor]
+இப்போ electric pressure cooker வந்திருக்கு. அது எப்படி? || Electric Pressure Cooker || big
+அதுல whistle இல்ல. உள்ள ஒரு sensor, அழுத்தத்தையும், சூட்டையும் பார்த்துட்டே இருக்கும். || No Whistle: Sensors Watch Inside || flow
+போதும்-னா, தானா heater-ஐ நிறுத்தும். ஆறினா, மறுபடியும் போடும். || Turns the Heater Off and On by Itself || flow
+அதனால ஆவி வெளிய போகாது. சத்தமும் இல்ல, gas-ம் வீணாகாது. || No Steam Lost, No Noise || tick
+ஆனா current இல்லனா வேலை செய்யாது. சாதாரண cooker தான் எப்பவும் நம்பிக்கையான நண்பன்! || Power Cut? The Old Cooker Wins! || compare
+[Doubt | three common questions on cards]
+நிறைய பேர் கேட்கிற 3 doubts பார்க்கலாம். || 3 Common Doubts || big
+(gap)
+First, whistle வராம, பக்கவாட்டுல ஆவி வருது. ஏன்? || Steam from the Side: Why? || list:1
+Gasket சரியா உட்காரல, இல்ல தேஞ்சிருக்கு. Off பண்ணி, ஆறின பிறகு சரி பண்ணுங்க. || Gasket Loose or Worn || tick
+(gap)
+Second, சாதம் குழைஞ்சு போகுது. ஏன்? || Rice Too Soft: Why? || list:2
+தண்ணி அதிகம், இல்ல off பண்ண பிறகும் நீண்ட நேரம் உள்ளயே விட்டிருக்கீங்க. || Too Much Water, or Left Too Long || tick
+(gap)
+Third, அடியில கருகுது? || Burnt at the Bottom? || list:3
+தீ அதிகம். முதல் whistle-க்கு அப்புறம் குறைக்கலனா, தண்ணி எல்லாம் ஆவியா போயிடும். || Flame Too High After the First Whistle || warn
+கருகினதுக்கு, தண்ணியும் சோடா உப்பும் போட்டு கொதிக்க வைங்க. தானா உரியும். || Boil Water + Baking Soda to Clean || tick
+[Care | gasket soaking in cold water, brush cleaning the vent]
+Cooker care. 5 things. || Cooker Care: 5 Things || big
+(gap)
+Number 1, gasket-ஐ கழுவி, காய வச்சு, தனியா வைங்க. மூடியிலயே விடாதீங்க. || Store the Gasket Separately || list:1
+(gap)
+Number 2, gasket இறுக்கம் போச்சா? 10 minutes freezer-ல வைங்க. தற்காலிகமா உதவும். வெடிப்பு விழுந்தா மாத்துங்க. || Loose? 10 Minutes in the Freezer || list:2
+(gap)
+Number 3, whistle-ஐ வாரத்துக்கு ஒரு முறை, ஒரு ஊசியால சுத்தம் பண்ணுங்க. || Clean the Whistle Weekly || list:3
+(gap)
+Number 4, காலியா சூடாக்காதீங்க. Safety valve உருகிடும். || Never Heat it Empty || list:4
+(gap)
+Number 5, அடி உப்பி, சமமா உட்காரலனா, புதுசு வாங்குங்க. || Bulging Base? Replace || warn
+[Summary | steam rising softly, family eating]
+Summary. ஆவியை பிடி, 120 degree, 4 times வேகம். || Trap Steam → 120°C → 4× Faster || flow
+Whistle நேரம் இல்ல. அழுத்தம். Clock-ஐ பாருங்க. || Whistle = Pressure. Use the Clock || big
+ஓட்டை வழியா வெளிச்சம் பாருங்க. தினமும்! || Check the Vent Daily || warn
+உங்க வீட்டுல பருப்புக்கு எத்தனை whistle? Comment பண்ணுங்க! || How Many Whistles for Dal? || big
+அடுத்த video-ல AC. அது குளிர்ச்சியை உருவாக்கவே இல்ல. அப்போ என்ன பண்ணுது? || Next: The AC doesn't Make Cold! ||
+Subscribe and Follow பண்ண மறக்காதீங்க. Thank you! || Subscribe & Follow || big

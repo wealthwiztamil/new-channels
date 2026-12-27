@@ -1,0 +1,196 @@
+# title: Mutual Fund-னா உண்மையில என்ன? 10 நண்பர்கள், ஒரு பலாப்பழம்! | NISM V-A Unit 2 Part 1
+# desc: NISM Series V-A Unit 2: Concept and role of a mutual fund. Units, NAV calculation, AUM, advantages, limitations, TER after the 2026 SEBI rules, practice questions.
+# short: 1-7,32-45
+# src: https://www.nism.ac.in/curriculum-mutual-fund-distributors/ ; https://www.tatamutualfund.com/blogs/understanding-sebis-latest-mutual-fund-regulations-circular-updates-planned-2027
+[Hook | giant jackfruit on a cart, ten people around it]
+Market-ல ஒரு பெரிய பலாப்பழம். விலை 1,000 rupees. உங்ககிட்ட 100 தான் இருக்கு. || Jackfruit ₹1,000. You Have ₹100 || big
+தனியா வாங்க முடியாது. வாங்கினாலும், வெட்ட தெரியாது. தனியா சாப்பிடவும் முடியாது! || Can't Buy, Can't Cut, Can't Finish || list
+10 நண்பர்கள் சேர்ந்தீங்க. ஆளுக்கு 100. || 10 Friends × ₹100 = ₹1,000 || calc:10*100=1000
+பலாப்பழம் வெட்ட தெரிஞ்ச ஒரு அண்ணனை கூப்பிட்டீங்க. அவருக்கு 10 rupees கூலி. || An Expert Cuts it. Fee ₹10 || 
+ஆளுக்கு சமமா சுளைகள். அவ்வளவு தான்! || Equal Shares for All || big
+இது தான் mutual fund! || That's a Mutual Fund! || big
+இதுல இருக்கிற ஒவ்வொரு ஆளுக்கும் ஒரு exam பேரு இருக்கு. அதை இன்னைக்கு பார்க்கலாம். || Everyone Here has an Exam Name || 
+This is Jeeva, welcome to Tamil Fintech! || Tamil Fintech || big
+இது ஒரு educational video மட்டும் தான். எந்த fund-ஐயும் recommend பண்ணல. || Educational Video Only || 
+NISM Series 5A, Unit 2, Part 1. Concept and role of a mutual fund. || Unit 2, Part 1 || big
+இன்னைக்கு நாம 5 things பார்க்கப் போறோம். || Today: 5 Things || big
+(gap)
+Number 1, பேர்கள். || The Names || list:1
+(gap)
+Number 2, NAV calculation. || NAV Calculation || list:2
+(gap)
+Number 3, நன்மைகள். || Advantages || list:3
+(gap)
+Number 4, குறைகள். || Limitations || list:4
+(gap)
+Number 5, exam questions. || Exam Questions || list:5
+(gap)
+[1 Names | jackfruit scene with name cards beside each person]
+Number 1. கதையில இருக்கிறவங்களுக்கு பேர் வைக்கலாம். || Give Everyone a Name || big
+(gap)
+10 நண்பர்கள், investors. Exam-ல unit holders-னு சொல்லுவாங்க. || 10 Friends = Unit Holders || list
+(gap)
+வெட்டுற அண்ணன், fund manager. அவர் வேலை செய்யுற company, AMC. Asset Management Company. || Expert = Fund Manager, His Company = AMC || list
+(gap)
+அவருக்கு கொடுத்த 10 rupees, expense. || ₹10 Fee = Expense || list
+(gap)
+பலாப்பழம், portfolio. உண்மையில அது நிறைய shares, bonds. || Jackfruit = Portfolio || list
+(gap)
+சுளைகள், units. || Pieces = Units || list
+(gap)
+எல்லாரும் சேர்ந்து போட்ட மொத்த மதிப்பு, AUM. Assets under management. || Total Value = AUM || list
+Mutual-ங்கிற word-க்கு அர்த்தமே, எல்லாருக்கும் பொதுவானது. லாபமும் பொது, நஷ்டமும் பொது. || Mutual = Shared: Gain and Loss || big
+ஒரு முக்கியமான point. பலாப்பழம் அண்ணனுக்கு சொந்தம் இல்ல. உங்க எல்லாருக்கும் தான் சொந்தம். || The Fund Belongs to Investors || tick
+அதை யார் பாதுகாக்கிறாங்க? Trustee, custodian. அந்த கதை Unit 3-ல வரும். || Who Guards it? Unit 3 || 
+[Objective | road signs with different destinations]
+ஒவ்வொரு fund-க்கும் ஒரு நோக்கம் இருக்கும். Investment objective. || Investment Objective || big
+Bus மாதிரி. பலகையில Madurai-னு போட்டிருந்தா, அது Chennai போக கூடாது. || Like a Bus Board || compare
+Equity fund-னு சொல்லி உங்க பணத்தை வாங்கி, land வாங்க முடியாது. || It Must Follow its Board || tick
+ஆனா objective ஒரு promise இல்ல. Bus Madurai பக்கம் போகும். எப்போ போய் சேரும்னு guarantee இல்ல. || Objective ≠ Guarantee || warn
+[2 NAV | scale with assets on one side, small bills on other]
+Number 2. NAV. Net Asset Value. ஒரு unit-ஓட இன்னைய மதிப்பு. || NAV = Value of 1 Unit Today || big
+Calculator எடுங்க. ஒரு fund-ல இருக்கிற shares மதிப்பு 100 crore. Cash 5 crore. || Shares ₹100 Cr + Cash ₹5 Cr || calc:100+5=105
+கட்ட வேண்டிய செலவு 1 crore. || Expenses to Pay: ₹1 Cr || 
+105 minus 1, 104 crore. இது net assets. || 105 − 1 = ₹104 Crore || calc:105-1=104
+மொத்தம் 4 crore units இருக்கு. || Units: 4 Crore || 
+104 divided by 4, 26 rupees. இது தான் NAV! || NAV = 104 ÷ 4 = ₹26 || calc:104/4=26
+Formula. Assets minus liabilities, divided by units. || (Assets − Liabilities) ÷ Units || big
+Shortcut. A L U. Aloo மாதிரி. Assets, liabilities, units! || A-L-U, like Aloo! || big
+இப்போ நீங்க 5,200 rupees போட்டா, எத்தனை units? || You Invest ₹5,200 || quiz:?
+(gap)
+5,200 divided by 26, 200 units. || 5,200 ÷ 26 = 200 Units || calc:5200/26=200
+ஒரு வருஷம் கழிச்சு NAV 29.90 ஆச்சு. 200 into 29.90, 5,980. || 200 × 29.90 = ₹5,980 || calc:200*29.90=5980
+லாபம் 780. 780 divided by 5,200, 15%. || 780 ÷ 5,200 = 15% || calc:780/5200=0.15
+Stamp duty-னு ஒரு சின்ன தொகை கழியும். கணக்கு easy-ஆ இருக்க, அதை இங்க விட்டுட்டேன். || Small Stamp Duty Ignored Here || 
+[NAV myth | small pizza cut in 4, same pizza cut in 8]
+NAV பத்தி எல்லாரும் பண்ற ஒரு mistake. || Biggest NAV Mistake || big
+Fund A NAV 10. Fund B NAV 500. A சீப், அதனால A-வை வாங்கலாம். சரியா? || A: NAV 10, B: NAV 500. A is Cheaper? || quiz:No
+(gap)
+தப்பு! Pizza-வை 4 துண்டா வெட்டினாலும், 8 துண்டா வெட்டினாலும், pizza அதே தான். || Same Pizza, More Slices || compare
+ரெண்டும் 10% increase ஆனா? 5,000 rupees போட்டா, A-ல 500 units, NAV 11, 5,500. || A: 500 × 11 = ₹5,500 || calc:500*11=5500
+B-ல 10 units, NAV 550, அதுவும் 5,500! || B: 10 × 550 = ₹5,500 || calc:10*550=5500
+அதனால NAV கம்மியா இருக்குனு புது fund வாங்காதீங்க. || Low NAV doesn't Mean Cheap || warn
+[3 Advantages | umbrella, scissors, magnifier and coins on a table]
+Number 3. நன்மைகள். 6 letters. D P L S T C. || Advantages || big
+(gap)
+Diversification. 500 rupees-ல, 50 companies-ல ஒரு துளி பங்கு. || Diversification || list:1
+(gap)
+Professional management. உங்களுக்காக ஒரு team தினமும் பார்க்குது. || Professional Management || list:2
+(gap)
+Liquidity. Open ended fund-னா, எப்போ வேணாலும் எடுக்கலாம். பணம் சில working days-ல வரும். || Liquidity || list:3
+(gap)
+Small amount. மாசம் சின்ன தொகையில ஆரம்பிக்கலாம். || Small Amounts || list:4
+(gap)
+Transparency. எதுல போட்டிருக்காங்கனு மாசா மாசம் சொல்லுவாங்க. || Transparency: Monthly Portfolio || list:5
+(gap)
+Convenience. ஒரு phone-ல இருந்து வாங்கலாம், விக்கலாம். || Convenience || list:6
+[4 Limits | passenger seat with no steering wheel]
+Number 4. குறைகள். இதை சொல்லாம விக்கிறவங்களை நம்பாதீங்க. || Limitations || big
+(gap)
+First, control இல்ல. Bus-ல passenger மாதிரி. வழியை driver முடிவு பண்ணுவார். || No Control over What it Buys || list:1
+(gap)
+Second, choice overload. ஆயிரக்கணக்குல schemes. எதை எடுக்கிறதுனு குழப்பம். || Too Many Choices || list:2
+(gap)
+Third, செலவு. லாபம் வந்தாலும் வராட்டாலும், expense கட்டணும். || Cost, Even in a Bad Year || list:3
+(gap)
+Fourth, return guarantee இல்ல. || No Guaranteed Return || warn
+[SIP | row of small clay pots filling drop by drop]
+Unit 2-ல SIP-யும் வரும். Systematic Investment Plan. || SIP || big
+ஒவ்வொரு மாசமும், அதே date, அதே amount. Milk card மாதிரி. || Same Date, Same Amount || compare
+இதுல ஒரு அழகான கணக்கு இருக்கு. Rupee cost averaging. || Rupee Cost Averaging || big
+மாசம் 1,000 rupees. First month NAV 20. 50 units. || Month 1: 1,000 ÷ 20 = 50 Units || calc:1000/20=50
+Second month market decrease. NAV 10. 100 units! || Month 2: 1,000 ÷ 10 = 100 Units || calc:1000/10=100
+Third month NAV 20. மறுபடியும் 50 units. || Month 3: 50 Units || calc:1000/20=50
+மொத்தம் போட்டது 3,000. கிடைச்சது 200 units. || ₹3,000 → 200 Units || calc:50+100+50=200
+Average விலை? 3,000 divided by 200, 15 rupees. || 3,000 ÷ 200 = ₹15 Each || calc:3000/200=15
+இப்போ NAV 20. 200 into 20, 4,000 rupees! || 200 × 20 = ₹4,000 || calc:200*20=4000
+Market ஆரம்பிச்ச இடத்துலயே தான் நிக்குது. ஆனா உங்களுக்கு profit 1,000 rupees. || Market is Back at 20. You Gained ₹1,000 || big
+காரணம், விலை கம்மியா இருந்தப்போ அதிகமா வாங்கினீங்க. தானா! || You Bought More When it was Cheap || tick
+ஆனா market தொடர்ந்து decrease ஆனா, SIP-லயும் நஷ்டம் வரலாம். SIP ஒரு முறை, magic இல்ல. || SIP can Lose Money Too || warn
+[SWP STP | water tank with three taps]
+SIP-க்கு 2 brothers இருக்காங்க. STP, SWP. || STP and SWP || big
+SIP, bank-ல இருந்து fund-க்கு. || SIP: Bank → Fund || flow
+STP, ஒரு fund-ல இருந்து இன்னொரு fund-க்கு, கொஞ்சம் கொஞ்சமா. || STP: Fund → Fund || flow
+SWP, fund-ல இருந்து bank-க்கு, மாசா மாசம். Retired ஆனவங்களுக்கு salary மாதிரி. || SWP: Fund → Bank || flow
+Shortcut. நடுவுல இருக்கிற letter பாருங்க. I for invest, T for transfer, W for withdraw. || I = Invest, T = Transfer, W = Withdraw || big
+[Real market | person reading a one page fund factsheet]
+இதை real life-ல எப்படி use பண்றது? ஒரு fund-ஐ பார்த்தா, 5 இடம் மட்டும் பாருங்க. || Reading a Fund: 5 Places || big
+(gap)
+Objective. இது எங்க போற bus? || Objective || list:1
+(gap)
+Riskometer. குலுக்கல் எவ்வளவு? || Riskometer || list:2
+(gap)
+Portfolio. உள்ள என்ன companies? || Portfolio || list:3
+(gap)
+Expense. Ticket விலை எவ்வளவு? || Expense || list:4
+(gap)
+Benchmark. யாரோட ஒப்பிடணும்? || Benchmark || list:5
+Past return-ஐ கடைசியா பாருங்க. முதல்ல பார்த்தா, மத்த 4-ஐயும் பார்க்க மாட்டோம்! || Look at Past Return Last! || warn
+[Cost now | bill split into three parts]
+செலவு பத்தி ஒரு புது update. April 1, 2026-ல இருந்து rules மாறிடுச்சு. || New Rules from April 1, 2026 || big
+முன்னாடி எல்லா செலவும் TER-னு ஒரே number-ல இருந்துச்சு. || Before: One Number, TER || 
+இப்போ, BER தனியா தெரியும். Base Expense Ratio. Fund நடத்துற செலவு. || BER = Cost of Running the Fund || big
+அது மேல brokerage, அரசாங்க வரிகள். எல்லாம் சேர்ந்தது TER. || TER = BER + Brokerage + Levies || flow
+Hotel bill மாதிரி. சாப்பாடு விலை தனி, tax தனி, மொத்தம் கீழ. || Like a Hotel Bill || compare
+உங்க workbook பழைய version-ஆ இருந்தா, இந்த இடம் வேற மாதிரி இருக்கலாம். Version date பாருங்க. Unit 7-ல இதை full-ஆ படிப்போம். || Check Your Workbook Version || warn
+[Cost maths | small leak in a water tank]
+செலவு சின்னதா தெரியும். ஆனா 20 years-ல? || Small Leak, 20 Years || big
+1 lakh rupees. Example-க்கு 12% growth. Fund A செலவு 1%, 11% கிடைக்கும். Fund B 2%, 10% கிடைக்கும். || A: 11%, B: 10% || compare
+A, சுமார் 8.06 lakh. B, சுமார் 6.73 lakh. || ₹8.06 Lakh vs ₹6.73 Lakh || calc:1.11**20=8.06
+1% difference, 1.33 lakh! || 1% = ₹1.33 Lakh! || calc:8.06-6.73=1.33
+[Growth IDCW | mango tree, one hand plucking, one leaving fruit]
+இன்னொரு exam topic. Growth option, IDCW option. || Growth vs IDCW || big
+மாமரம் வச்சிருக்கீங்க. பழத்தை பறிக்காம, விதையை நட்டு இன்னும் மரம் வளர்க்கிறது, growth. || Growth: Plant the Seeds Again || compare
+அப்பப்போ பழத்தை பறிச்சு கொடுக்கிறது, IDCW. முன்னாடி dividend option-னு சொல்லுவாங்க. || IDCW: Fruit Now (Old Name: Dividend) || compare
+இங்க ஒரு trap. NAV 50. Fund 5 rupees கொடுத்துச்சு. இப்போ NAV என்ன ஆகும்? || NAV 50, Pays ₹5. New NAV? || quiz:?
+(gap)
+சுமார் 45. உங்க பணத்தையே உங்களுக்கு கொடுத்தாங்க. இனாம் இல்ல! || About ₹45. It's Your Own Money! || calc:50-5=45
+[Role play | first time investor with folded arms, distributor smiling]
+ஒரு role play. நீங்க distributor. நான் முதல் முறை வர்றவர். || Role Play: a First Timer || big
+(gap)
+Customer. என் பணத்தை யாரோ ஒருத்தர் கையில கொடுக்கிறது பயமா இருக்கு! || "I'm Scared to Hand Over My Money!" || quiz:?
+(gap)
+பதில். அந்த பயம் சரி தான் sir. அதனால தான் உங்க பணம், manager கையில இல்ல. தனி காவலாளி கிட்ட இருக்கும். || "It's Not in the Manager's Hands. A Custodian Holds it" || tick
+(gap)
+Customer. 500 rupees வச்சு என்ன பண்ண முடியும்? || "What can ₹500 Do?" || quiz:?
+(gap)
+பதில். ஒரு பலாப்பழம் வாங்க முடியாது. ஆனா ஒரு சுளை வாங்கலாம்! || "Not a Jackfruit. But One Piece, Yes!" || big
+(gap)
+Customer. நஷ்டம் வந்தா நீங்க தருவீங்களா? || "Will You Pay if I Lose?" || quiz:No
+(gap)
+பதில். மாட்டேன் sir, யாராலயும் முடியாது. அதனால தான், தேவைப்படாத பணத்தை மட்டும், நீண்ட காலத்துக்கு போட சொல்றேன். || "No One can. So Only Long Term Money" || tick
+[Units maths | receipt book with three entries]
+SIP-ல units எப்படி சேருது-னு ஒரு practice. மாசம் 3,000. || SIP Units Practice: ₹3,000 a Month || big
+முதல் மாசம் NAV 30. 100 units. || Month 1: ₹30 → 100 Units || calc:3000/30=100
+ரெண்டாவது மாசம் NAV 25. 120 units. || Month 2: ₹25 → 120 Units || calc:3000/25=120
+மூணாவது மாசம் NAV 30. மறுபடியும் 100. || Month 3: ₹30 → 100 Units || calc:3000/30=100
+மொத்தம் 320 units. போட்டது 9,000. || 320 Units for ₹9,000 || calc:100+120+100=320
+சராசரி விலை? 9,000 by 320. 28 rupees 13 paise. || Average Cost: ₹28.13 || calc:9000/320=28.13
+NAV மறுபடியும் 30 தான். ஆனா உங்களுக்கு லாபம், 600 rupees! || NAV Back at ₹30, Yet You're +₹600! || calc:320*30-9000=600
+விலை விழுந்த மாசம் தான், உங்களுக்கு லாபம் கொடுத்தது. || The Bad Month Helped You || big
+ஆனா விலை திரும்ப ஏறலனா, நஷ்டம் தான். Guarantee இல்ல. || If it Doesn't Recover, it's a Loss || warn
+[5 Questions | question paper and pencil]
+Number 5. Exam questions. || Exam Questions || big
+(gap)
+Question 1. Mutual fund-ல இருக்கிற பணம் யாருக்கு சொந்தம்? A, AMC. B, Investors. || Who Owns the Money? A AMC, B Investors || quiz:B
+(gap)
+Answer B. || Answer: B || tick
+(gap)
+Question 2. Assets 210 crore. Liabilities 10 crore. Units 8 crore. NAV? || (210 − 10) ÷ 8 = ? || quiz:25
+(gap)
+200 divided by 8, 25 rupees. || 200 ÷ 8 = ₹25 || calc:200/8=25
+(gap)
+Question 3. NAV 40. 10,000 rupees போட்டா எத்தனை units? || ₹10,000 at NAV 40? || quiz:250
+(gap)
+250 units. || 10,000 ÷ 40 = 250 || calc:10000/40=250
+(gap)
+Question 4. NAV 15 fund, NAV 300 fund-ஐ விட சீப். True or false? || NAV 15 is Cheaper than NAV 300? || quiz:False
+(gap)
+False. Pizza ஞாபகம் வச்சுக்கோங்க. || False. Remember the Pizza || tick
+[Summary | empty jackfruit plate, happy group]
+Summary. 10 நண்பர்கள், ஒரு பலாப்பழம், ஒரு expert. || 10 Friends, 1 Jackfruit, 1 Expert || list:1
+NAV, A L U. || NAV: Assets, Liabilities, Units || list:2
+TER, BER plus brokerage plus levies. || TER = BER + Brokerage + Levies || list:3
+அடுத்த video-ல, open ended, close ended, active, passive. எது எதுக்கு? || Next: Types of Funds || 
+பலாப்பழம் பிடிக்குமா? Yes or No, comment பண்ணுங்க! || Jackfruit: Yes or No? || big
+இது ஒரு educational video மட்டும் தான். Subscribe and Follow பண்ண மறக்காதீங்க. Thank you! || Subscribe & Follow || big

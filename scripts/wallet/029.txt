@@ -1,0 +1,100 @@
+# title: Snowball vs Avalanche: Same Debt, Two Friends, Who Wins?
+# desc: The two debt payoff methods compared month by month with a full simulation: smallest balance first versus highest rate first, a hybrid that suits most people, the rollover rule, and what to do before you start. Educational only.
+# short: 1-6,12-28
+# src: https://www.consumerfinance.gov/about-us/blog/how-reduce-your-debt/
+[Hook | two friends at the same table with identical piles of bills]
+Two friends. The exact same debt. Eighteen thousand four hundred dollars. || Same Debt: $18,400 || big
+Both throw two hundred extra dollars a month at it. || Both Add $200 a Month || big
+Jordan pays the smallest debt first. Taylor pays the most expensive one first. || Smallest First vs Priciest First || compare
+One of them saves thirteen hundred dollars. The other one is more likely to finish. || One Saves $1,310. One is Likelier to Finish || big
+So who really wins? Let's run it. || Who Wins? || quiz:?
+(gap)
+This is Jeeva, welcome to Wallet and Wall Street. Education only, not financial advice. || Wallet & Wall Street || big
+[Debts | four envelopes with amounts]
+Here are the four debts. || The 4 Debts || big
+(gap)
+A store card. Six hundred dollars, twelve percent. || Store Card: $600 at 12% || list:1
+(gap)
+A medical bill. Eighteen hundred, no interest. || Medical Bill: $1,800 at 0% || list:2
+(gap)
+A car loan. Seven thousand, eight percent. || Car: $7,000 at 8% || list:3
+(gap)
+And a credit card. Nine thousand, twenty seven percent. || Credit Card: $9,000 at 27% || list:4
+The minimums add up to six hundred a month. With the extra two hundred, that's eight hundred. || $600 + $200 = $800 a Month || calc:30+75+220+275+200=800
+[Snowball | small snowball rolling and growing]
+Jordan's way is the snowball. || Jordan: the Snowball || big
+Line them up by size. Attack the smallest. Ignore the interest rate. || By SIZE, Smallest First || flow
+Month three. The store card is dead. || Month 3: First One Gone! || tick
+That's a real feeling. One less bill. One less login. || One Less Bill || compare
+And its thirty dollar payment now joins the attack on the next one. That's the roll. || Its Payment Rolls to the Next || flow
+Jordan is debt free in thirty months. Total interest, five thousand seventy two dollars. || 30 Months. Interest: $5,072 || big
+[Avalanche | mountain slope with the top breaking first]
+Taylor's way is the avalanche. || Taylor: the Avalanche || big
+Line them up by rate. Attack the most expensive. || By RATE, Highest First || flow
+That's the nine thousand dollar card at twenty seven percent. It costs two hundred two dollars a month, just to stand still. || $9,000 × 27% ÷ 12 = $202 a Month || calc:9000*0.27/12=202.5
+It's a long, quiet fight. No debt disappears until month twenty three. || First One Gone: Month 23 || warn
+But Taylor finishes in twenty eight months. Interest, three thousand seven hundred sixty two. || 28 Months. Interest: $3,762 || big
+[Compare | two finish lines, one slightly ahead]
+So on paper, Taylor wins. || On Paper: Taylor || big
+Thirteen hundred ten dollars, and two months. || Saves $1,310 and 2 Months || calc:5072-3762=1310
+And what if they'd only paid the minimums, rolling them along? Forty three months, and seven thousand twenty seven in interest. || Minimums Only: 43 Months, $7,027 || compare
+Look at that again. Both friends beat it by a mile. || Both Beat it by a Mile || big
+The extra two hundred did most of the work. The order did the rest. || The Extra $200 Did Most of the Work || big
+[Human | person looking at a long hallway with one door]
+But you're not paper. You're a person. || You're Not Paper || big
+Twenty three months without a single win is hard. A lot of people quit in month nine. || 23 Months without a Win is Hard || warn
+A plan that saves thirteen hundred dollars, and gets abandoned, saves nothing. || An Abandoned Plan Saves $0 || warn
+Studies have found that people who close small accounts first often stay more motivated. || Small Wins Keep People Going || tick
+[Hybrid | snowball sitting on top of a mountain]
+So here's what I'd look at. A mix. || The Mix || big
+Kill one tiny debt first. Just one. Get the win. || 1 Quick Win First || list:1
+Then turn to the highest rate, and stay there. || Then the Highest Rate || list:2
+In our example, that's the store card in month three, then the credit card. Most of the savings. And a party in month three. || Store Card, Then Credit Card || tick
+When does the order hardly matter? When your rates are close to each other. Then go with small wins. || Rates Close? Go for Small Wins || compare
+When does it matter a lot? When one card is above twenty percent, and it's big. || Big Card Over 20%? Avalanche || compare
+[Before | small jar beside the pile of bills]
+Before you start, three things. || Before You Start: 3 Things || big
+(gap)
+One. A small starter fund. Around a thousand dollars. Otherwise, the first flat tire goes right back on the card. || Starter Fund: about $1,000 || list:1
+(gap)
+Two. Get your employer match, if you have one. It's free money. || Take Your Employer Match || list:2
+(gap)
+Three. Stop adding. You can't empty a tub with the tap on. || Turn Off the Tap || list:3
+[Lower | phone call and a transfer envelope]
+Then make the enemy smaller. || Shrink the Enemy || big
+Call the card company, and ask for a lower rate. It takes five minutes. || Ask for a Lower Rate || list:1
+If your credit is decent, look at a balance transfer, or a consolidation loan. || Transfer or Consolidation Loan || list:2
+Drop nine thousand from twenty seven percent to twelve, and you save about thirteen hundred fifty in the first year alone. || $9,000 × 15% = $1,350 || calc:9000*0.15=1350
+And avoid companies that promise to erase your debt for a fee up front. That's a red flag. || Upfront Fee to Erase Debt? Red Flag || warn
+Need help? Look for a nonprofit credit counselor. || Nonprofit Credit Counselor || tick
+[Auto | calendar with payday circled]
+Make it automatic. || Make it Automatic || big
+Send the extra two hundred the morning after payday. Before the weekend finds it. || The Morning After Payday || tick
+Get a raise, a refund, or a birthday check? Send half. Enjoy half. || Extra Money: Half and Half || tick
+Just one six hundred dollar refund, sent in month one, can skip most of a month. || $600 = Most of a Month || compare
+[Tell | paper thermometer on a fridge]
+And make it visible. A paper thermometer on the fridge. Color it in. || Color it In || tick
+It's silly. It also works better than an app you never open. || Silly, and it Works || compare
+[Setback | calendar with one missed square, repaired tire]
+And what if you miss a month? You will. Everyone does. || You'll Miss a Month || big
+The car breaks. A kid gets sick. The extra two hundred goes to zero. || The Extra Goes to $0 || flow
+That's not failure. Pay the minimums, protect your credit, and come back next month. || Pay Minimums. Come Back || tick
+One missed month costs you about one month. Quitting costs you years. || 1 Month vs Years || compare
+[Couple | two people pointing at different envelopes]
+Paying it off as a couple? Agree on the method before you agree on the budget. || Couple? Pick the Method First || big
+One of you will love the math. The other will need the wins. That's why the mix exists. || One Loves Math, One Needs Wins || compare
+Meet for ten minutes on payday. One number only. What's the total now? || 10 Minutes on Payday: 1 Number || tick
+[Student | graduation cap on one envelope]
+A note on federal student loans. Think twice before you attack them first. || Federal Student Loans: Think Twice || warn
+They can have income based payments, and other protections that credit cards don't. || They Have Protections Cards Don't || compare
+[After | same eight hundred flowing into a savings jar]
+Now the best part. The month after your last payment. || The Month After || big
+You've been living without that eight hundred for more than two years. || You're Used to Living without $800 || flow
+So keep sending it. To yourself. || Send it to Yourself || flow
+Eight hundred a month, at seven percent, for ten years. About one hundred thirty eight thousand dollars. || $800 × 10 Years at 7% ≈ $138,000 || calc:800*((1+0.07/12)**120-1)/(0.07/12)=138468
+The same habit that buried your debt can build your freedom. || Same Habit, New Direction || big
+[Close | two friends at the same table, no bills]
+So, who won? They both did. The loser is the one who never picked. || Both Won. The Loser Never Picked || big
+Snowball, avalanche, or the mix? One word below. || Snowball, Avalanche, or Mix? || big
+Next time, thirty videos in one hour a year. The money check-up that catches everything. || Next: The Yearly Money Check-Up ||
+Subscribe, and I'll see you there. || Subscribe || big

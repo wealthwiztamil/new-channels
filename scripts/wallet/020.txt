@@ -1,0 +1,90 @@
+# title: "Don't Take the Raise, You'll Lose Money!" The Tax Bracket Myth
+# desc: How tax brackets really work, with 2027 federal numbers for a single filer. Marginal vs effective rate, deductions vs credits, the refund myth and the real cliffs to watch. Educational only.
+# short: 1-6,16-30
+# src: https://www.irs.gov/newsroom ; https://www.irs.gov/filing/federal-income-tax-rates-and-brackets
+[Hook | worker holding a raise letter, friend shaking his head]
+Marcus gets offered a five thousand dollar raise. || +$5,000 Raise || big
+His friend says, don't take it. It pushes you into the next bracket. You'll take home less. || "You'll Take Home Less!" || warn
+So he hesitates. Over a mistake that millions of people believe. || Millions Believe This || big
+How much of that raise does he actually keep? || How Much does He Keep? || quiz:?
+(gap)
+By the end of this, you'll do it in your head. || You'll Do it in Your Head || big
+This is Jeeva, welcome to Wallet and Wall Street. Education only, not tax advice. || Wallet & Wall Street || big
+[Buckets | row of buckets filling one after another with water]
+Forget ladders. Think buckets. || Think Buckets || big
+Your income is water. It fills the first bucket. Only when that's full does it spill into the second. || Fill One, Then the Next || flow
+Each bucket has its own tax rate. || Each has its Own Rate || big
+A higher bucket never changes the water in the lower ones. || Higher Bucket, Same Lower Water || tick
+[Zero bucket | first bucket with a big zero painted on it]
+The first bucket is my favorite. It's taxed at zero. || Bucket 0: 0% || big
+It's called the standard deduction. In twenty twenty seven, for one person, sixteen thousand six hundred dollars. || Standard Deduction 2027: $16,600 || big
+Married, filing together, it's double. Thirty three thousand two hundred. || Married: $33,200 || calc:16600*2=33200
+Next bucket, ten percent. It holds twelve thousand eight hundred. || 10%: First $12,800 || list:1
+Next, twelve percent, up to fifty two thousand twenty five. || 12%: Up to $52,025 || list:2
+After that, twenty two percent. || 22%: Above That || list:3
+[Marcus | calculator beside three buckets]
+Now Marcus. He earns sixty eight thousand dollars. || Marcus: $68,000 || big
+Take out the zero bucket. Fifty one thousand four hundred is taxable. || $68,000 − $16,600 = $51,400 || calc:68000-16600=51400
+Ten percent of the first twelve thousand eight hundred. Twelve hundred eighty. || 10% Bucket: $1,280 || calc:12800*0.10=1280
+Twelve percent of the remaining thirty eight thousand six hundred. Forty six thirty two. || 12% Bucket: $4,632 || calc:(51400-12800)*0.12=4632
+Total, fifty nine hundred twelve dollars. || Tax: $5,912 || calc:1280+4632=5912
+[Raise | extra cup of water poured into the third bucket]
+Now add the raise. Seventy three thousand. Taxable, fifty six thousand four hundred. || $73,000 → $56,400 Taxable || calc:73000-16600=56400
+The twelve percent bucket had room for just six hundred twenty five more dollars. || Room Left: $625 || calc:52025-51400=625
+Twelve percent of that is seventy five dollars. || $625 × 12% = $75 || calc:625*0.12=75
+The other forty three hundred seventy five spills into the twenty two percent bucket. || Spills Over: $4,375 || calc:5000-625=4375
+That's nine hundred sixty two dollars and fifty cents. || $4,375 × 22% = $962.50 || calc:4375*0.22=962.5
+So the raise costs ten thirty seven fifty in federal income tax. || Extra Tax: $1,037.50 || calc:75+962.5=1037.5
+Payroll tax takes another three eighty two fifty. || Payroll Tax: $382.50 || calc:5000*0.0765=382.5
+He keeps three thousand five hundred eighty dollars. || He Keeps $3,580 || calc:5000-1037.5-382.5=3580
+State tax may take a little more. But less than before? Never. || Less than Before? Never || big
+Take the raise, Marcus. || Take the Raise! || tick
+[Two rates | speedometer beside a trip average]
+You'll hear two rates. Don't mix them up. || 2 Rates || big
+Marginal rate. The tax on your next dollar. For Marcus, twenty two percent. || Marginal: Next Dollar. 22% || compare
+Effective rate. The average on everything. || Effective: the Average || compare
+Sixty nine fifty divided by seventy three thousand. Nine and a half percent! || $6,949.50 ÷ $73,000 = 9.5% || calc:6949.5/73000*100=9.52
+Your marginal rate is your speed right now. Your effective rate is the average speed of the whole trip. || Speed Now vs Average Speed || compare
+So when someone says, I pay twenty two percent, they usually don't. || "I Pay 22%". Usually Not || big
+[Use | dollar bill with a discount tag]
+Why does the marginal rate matter? Because it tells you what a deduction is worth. || Marginal = What a Deduction is Worth || big
+Marcus puts one thousand dollars in a traditional four oh one k. He saves two hundred twenty. || $1,000 × 22% = $220 || calc:1000*0.22=220
+Someone in the twelve percent bucket saves one hundred twenty, for the same thousand. || 12% Bucket: $120 || calc:1000*0.12=120
+[Credit | coupon beside a cash envelope]
+And here's a word that sounds the same, but isn't. Credit. || Deduction vs Credit || big
+A deduction shrinks your income. A credit shrinks your tax. || Deduction: Income. Credit: Tax || compare
+A one thousand dollar deduction saves Marcus two hundred twenty. A one thousand dollar credit saves him one thousand. || $220 vs $1,000 || compare
+So if you hear the word credit, stop and check if you qualify. Children, care, education, low income. || Hear "Credit"? Check || tick
+[Overtime | time card with extra hours circled]
+What about overtime and bonuses? They look like they're taxed more. || Bonus Taxed More? || big
+Your employer often withholds a flat twenty two percent on a bonus. || Often 22% Withheld || flow
+But withheld isn't taxed. It's a deposit. || Withheld ≠ Taxed || big
+If your real rate is twelve, the extra comes back when you file. || Real Rate 12%? The Rest Comes Back || tick
+On a two thousand dollar bonus, that's two hundred dollars back. || $2,000 × (22% − 12%) = $200 || calc:2000*0.10=200
+[Cliffs | road ending at a cliff with a warning sign]
+Now, to be fair to his friend. There are real cliffs. Just not in the brackets. || Real Cliffs Do Exist || warn
+(gap)
+Medicaid, and other benefits, can stop at an income limit. || Benefit Limits || list:1
+(gap)
+Marketplace health insurance help can shrink, or end. || Health Insurance Help || list:2
+(gap)
+On Medicare, crossing a line by one dollar can raise your premium. || Medicare Premiums || list:3
+If you get any of these, check the limit before you accept extra hours. For everyone else, more is more. || On Benefits? Check First || tick
+[Married | two paychecks joining one row of buckets]
+Married, filing together? The first buckets are twice as big. || Married: Buckets Twice as Big || big
+So two people earning sixty eight thousand each usually pay the same as two single people. || Two Similar Incomes: about the Same || compare
+One big income and one small one often pay less together. || One Big, One Small: Often Less || tick
+[Refund | hand giving back the same coins it took]
+One last myth. A big refund is a gift. || "A Big Refund is a Gift" || big
+It's your own money, coming back late. With no interest. || Your Money, Late, No Interest || warn
+Three thousand dollars back means you lent the government two hundred fifty a month. || $3,000 ÷ 12 = $250 a Month || calc:3000/12=250
+Prefer it in your paycheck? Update your W four at work. The I R S has a free calculator. || Update Your W-4 || tick
+But if a refund is the only way you save, that's fine too. Just know what it is. || If it Helps You Save, Fine || compare
+[Rule | card with one line]
+The whole video in one line. || In One Line || big
+A higher bracket only touches the new money. || A Higher Bracket Only Touches the New Money || big
+[Close | full buckets, sunlight on water]
+Send this to the friend who turned down overtime. || Send it to That Friend || big
+And tell me. Did you believe the myth? Yes or no. || Did You Believe it? || big
+Next time, a hospital bill for forty two hundred dollars. One phone call, and it's a different number. || Next: The Hospital Bill Call ||
+Subscribe, and I'll see you there. || Subscribe || big

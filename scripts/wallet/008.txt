@@ -1,0 +1,86 @@
+# title: APR vs APY: The Bank Shows You Whichever Looks Better
+# desc: How compounding turns APR into APY, daily interest math, mortgage APR, teaser rates and a quick shortcut. Example rates. Educational only.
+# short: 1-6,13-22
+# src: https://www.consumerfinance.gov/ask-cfpb/
+[Hook | two bank posters side by side, one for savings, one for a card]
+Walk past a bank window. The savings poster says four percent, A P Y. || Savings: 4% APY || big
+The credit card poster says twenty two percent, A P R. || Card: 22% APR || big
+Why two different labels? Because the bank wants one number to look big, and the other to look small. || One Looks Big, One Looks Small || compare
+In that card's own language, your real yearly cost isn't twenty two. || Is it Really 22%? || quiz:?
+It's about twenty four point six. || About 24.6% || big
+Same card, same math. Just an honest label. || Same Card, Honest Label || 
+This is Jeeva, welcome to Wallet and Wall Street. Education only, not financial advice. || Wallet & Wall Street || big
+[Words | two blank price tags on a table]
+Let's decode the letters. || Decode the Letters || big
+A P R. Annual percentage rate. Think R, for rate. The simple yearly rate. || APR: R for Rate || list:1
+A P Y. Annual percentage yield. Think Y, for what you'd really see at year end. || APY: Y for Year End || list:2
+The difference is one thing. Compounding. || Compounding || big
+Interest, earning interest. Or interest, being charged on interest. || Interest on Interest || flow
+[Math | calculator on a desk with a coin stack growing]
+Let's build it slowly. One hundred dollars, twelve percent a year. || $100 at 12% || big
+If interest is added once a year, you get one hundred twelve. || Once a Year: $112 || calc:100*1.12=112
+Now add it every month. Twelve percent, divided by twelve, is one percent a month. || 12% ÷ 12 = 1% a Month || calc:12/12=1
+Month one, one hundred one. Month two, one hundred two dollars and one cent. || $101.00 → $102.01 || calc:101*1.01=102.01
+See that extra cent? That's interest on your interest. || That Extra Cent || big
+After twelve months, one hundred twelve dollars and sixty eight cents. || After 12 Months: $112.68 || calc:100*1.01**12=112.68
+So twelve percent A P R, compounded monthly, is twelve point six eight percent A P Y. || 12% APR = 12.68% APY || compare
+Now the card. Twenty two percent, divided by three sixty five, added every day. || 22% ÷ 365, Every Day || flow
+After a year, that grows to about twenty four point six percent. || 22% APR → 24.6% APY || big
+On a five thousand dollar balance, that gap is about one hundred thirty dollars a year. || $5,000 × 2.6% = $130 || calc:5000*0.026=130
+That assumes you make no payments at all, so your own number will differ. But the direction never changes. || Assumes No Payments || 
+[Rule | road sign with two arrows]
+Here's the rule to remember. || The Rule || big
+When you save, compare A P Y. Bigger is better. || Saving? Compare APY || list:1
+When you borrow, compare A P R. Smaller is better. || Borrowing? Compare APR || list:2
+And never compare an A P Y from one bank with an A P R from another. || Never Mix Them || warn
+It's like comparing miles with kilometers. The bigger number isn't always farther. || Miles vs Kilometers || compare
+[Savings | three passbooks with different numbers]
+Let's use it. Bank A offers three point nine five percent A P R, compounded daily. || Bank A: 3.95% APR, Daily || compare
+Bank B offers four percent A P Y. || Bank B: 4.00% APY || compare
+Which one pays more? || Which Pays More? || quiz:?
+Convert Bank A. It works out to about four point zero three percent A P Y. || Bank A = 4.03% APY || calc:(1+0.0395/365)**365=1.0403
+Bank A wins, by a hair. On ten thousand dollars, that's three dollars a year. || $10,000 × 0.03% = $3 || calc:10000*0.0003=3
+So don't lose sleep over tiny gaps. A big gap, like four percent against a tenth of a percent, is worth a switch. || Ignore Tiny Gaps, Fix Big Ones || tick
+[Mortgage | house model with a stack of fee papers]
+Now, a twist. On a mortgage, A P R means something extra. || Mortgage APR is Different || big
+It includes the interest rate, plus certain fees, spread over the loan. || Rate + Certain Fees || flow
+Lender one. Six point five percent, with very low fees. || Lender 1: 6.50%, Low Fees || compare
+Lender two. Six point two five percent, with six thousand dollars in fees. || Lender 2: 6.25%, $6,000 Fees || compare
+Lender two's rate looks better. But you have to earn back that six thousand first. || Earn Back $6,000 First || warn
+On three hundred thousand over thirty years, the payment drops by about forty nine dollars. || Saves about $49 a Month || 
+Six thousand, divided by forty nine, is about one hundred twenty two months. Ten years. || $6,000 ÷ $49 = 122 Months || calc:6000/49=122
+Moving in seven years? Lender one was the better deal. || Moving in 7 Years? Lender 1 || big
+[Teaser | calendar page with a price tag that changes]
+Next, the teaser trap. Zero percent for fifteen months. || 0% for 15 Months || big
+That can be a genuinely good tool, if you know the last day. || Good Tool, if You Know the End || compare
+Three thousand dollars, divided by fifteen, is two hundred a month. || $3,000 ÷ 15 = $200 a Month || calc:3000/15=200
+Pay that, and you're done with no interest. || Pay $200: No Interest || tick
+But watch for two words on store cards. Deferred interest. || "Deferred Interest" || warn
+With those, if even one dollar is left on the last day, you may be charged all the interest from day one. || $1 Left = All the Interest || warn
+On three thousand at twenty eight percent for fifteen months, that can reach about a thousand dollars. || $3,000 × 28% × 1.25 = $1,050 || calc:3000*0.28*1.25=1050
+So plan to finish a month early. Fourteen payments of about two hundred fifteen. || Finish a Month Early: $215 || calc:3000/14=214.3
+[Payday | small shop front with a neon sign at night]
+And here's why A P R exists in the first place. || Why APR Matters || big
+A short term lender says, fifteen dollars per hundred, for two weeks. Sounds small. || $15 per $100, 2 Weeks || 
+Fifteen percent, times twenty six two week periods in a year. || 15% × 26 = 390% APR || calc:15*26=390
+Three hundred ninety percent. That's the number the friendly sign didn't mention. || 390% APR || big
+If a loan won't show you an A P R, that silence is an answer. || No APR Shown? Walk Away || warn
+[Auto | car dealership desk with a calculator]
+Car dealers play the same game with a different number. The monthly payment. || Dealers: "What Monthly Payment?" || big
+Twenty five thousand at seven percent. Over forty eight months, about five ninety nine a month. || 48 Months: $599 || compare
+Over seventy two months, about four twenty six. Feels cheaper. || 72 Months: $426 || compare
+Five ninety nine, times forty eight, is about twenty eight thousand seven hundred. || $599 × 48 = $28,752 || calc:599*48=28752
+Four twenty six, times seventy two, is about thirty thousand seven hundred. || $426 × 72 = $30,672 || calc:426*72=30672
+The easier payment costs almost two thousand dollars more. || Easier Payment, $1,920 More || calc:30672-28752=1920
+So ask three things, in this order. The price, the A P R, and the number of months. The payment comes last. || Price, APR, Months. Payment Last || big
+[Shortcut | pocket watch beside a small notebook]
+One shortcut before you go. The Rule of seventy two, on the yearly number. || Rule of 72 || big
+At four percent, savings double in about eighteen years. || 72 ÷ 4 = 18 Years || calc:72/4=18
+At twenty four point six percent, an untouched card balance doubles in about three. || 72 ÷ 24.6 = 2.9 Years || calc:72/24.6=2.93
+Eighteen years for you. Three years for the bank. || 18 Years vs 3 Years || big
+[Close | two posters, now with the same honest label]
+So. R for rate. Y for year end. || R = Rate, Y = Year End || compare
+Saving, look at A P Y. Borrowing, look at A P R, and ask about fees. || Saving: APY. Borrowing: APR + Fees || list
+Go check one account tonight, and tell me which label it shows. A P R, or A P Y? || APR or APY? || big
+Next time, the four oh one k match. The closest thing to free money, and how people leave it behind. || Next: The 401(k) Match || 
+Subscribe, and I'll see you there. || Subscribe || big

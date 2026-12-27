@@ -1,0 +1,190 @@
+# title: இரவு 11 மணிக்குள்ள ஒரு கணக்கு! NAV எப்படி வருது? | NISM V-A Unit 7
+# desc: NISM Series V-A Unit 7 part 1: how a mutual fund NAV is calculated every business day, mark to market, daily expenses, sale and redemption price, stamp duty, with worked examples, shortcuts and practice questions.
+# short: 1-7,20-36
+# src: https://www.nism.ac.in/curriculum-mutual-fund-distributors/ ; https://www.amfiindia.com
+[Hook | office lights on at night, calculators and screens]
+Share market 3:30 PM-க்கு மூடிடும். நாம வீட்டுக்கு போய் TV பார்ப்போம். || Market Closes at 3:30 PM || big
+ஆனா அப்போ தான், fund office-ல ஒரு race ஆரம்பிக்குது! || But a Race Begins! || big
+லட்சக்கணக்கான பேரோட பணத்தை, இரவுக்குள்ள சரியா கணக்கு போடணும். || Count Everyone's Money by Tonight || flow
+ஒரு paise தப்பினாலும், எல்லாருக்கும் தப்பு! || One Paisa Wrong = Everyone Wrong! || warn
+அந்த கணக்கோட பதில் தான், NAV. || The Answer is Called NAV || big
+இன்னைக்கு நீங்களே ஒரு fund-ஓட NAV-ஐ கண்டுபிடிக்க போறீங்க! || Today YOU Will Calculate One! || big
+This is Jeeva, welcome to Tamil Fintech! || Tamil Fintech || big
+இது ஒரு educational video மட்டும் தான். எந்த fund-ஐயும் recommend பண்ணல. || Educational Video Only ||
+NISM Series 5A, Unit 7. NAV, expenses, pricing. || Unit 7: NAV, Expenses, Pricing || big
+இன்னைக்கு நாம 5 things பார்க்கப் போறோம். || Today: 5 Things || big
+(gap)
+Number 1, NAV formula. || NAV Formula || list:1
+(gap)
+Number 2, mark to market. || Mark to Market || list:2
+(gap)
+Number 3, தினசரி செலவு. || Daily Expenses || list:3
+(gap)
+Number 4, வாங்குற விலை, விக்கிற விலை. || Buying and Selling Price || list:4
+(gap)
+Number 5, exam questions. || Exam Questions || list:5
+(gap)
+[1 Formula | biryani pot being shared into equal plates]
+Number 1. ஒரு பெரிய பிரியாணி அண்டா. 10 friends சேர்ந்து செஞ்சாங்க. || A Big Biryani Pot, 10 Friends || big
+ஒருத்தருக்கு எவ்வளவு? மொத்த பிரியாணி divided by 10 plates. || Total ÷ 10 Plates || calc:10/10=1
+NAV-ம் அதே தான். மொத்த பணம் divided by மொத்த units. || NAV = Total Money ÷ Total Units || big
+ஆனா ஒரு சின்ன வேலை இருக்கு. மளிகை கடைக்கு கொடுக்க வேண்டிய கடனை, முதல்ல கழிக்கணும். || First Pay the Grocery Bill! || warn
+அதனால formula. Assets minus liabilities, divided by units. || (Assets − Liabilities) ÷ Units || big
+N A V. Net Asset Value. Net-னா, கடன் போக மிச்சம். || Net = After Paying Dues || tick
+[Work | ledger with four rows and a total]
+இப்போ நீங்க தான் accountant. || You are the Accountant || big
+Shares, இன்னைக்கு market விலையில, 95 crore. || Shares at Today's Price: ₹95 Crore || list:1
+Bank-ல பணம், 4 crore. || Cash: ₹4 Crore || list:2
+வர வேண்டிய dividend, 1 crore. || Dividend to Come: ₹1 Crore || list:3
+மொத்த assets? 95, 4, 1. 100 crore. || 95 + 4 + 1 = ₹100 Crore || calc:95+4+1=100
+கொடுக்க வேண்டியது, fees, share வாங்கின பாக்கி, 2 crore. || Dues: ₹2 Crore || warn
+Net assets, 98 crore. || 100 − 2 = ₹98 Crore || calc:100-2=98
+Units, 4 crore. NAV எவ்வளவு? || 4 Crore Units. NAV? || quiz:₹24.50
+(gap)
+98 divided by 4. 24 rupees 50 paise! || 98 ÷ 4 = ₹24.50 || calc:98/4=24.5
+அவ்வளவு தான்! நீங்க NAV கண்டுபிடிச்சுட்டீங்க. || You Just Calculated an NAV! || tick
+[Next day | same ledger with one number changed]
+அடுத்த நாள். Shares 3% plus. || Next Day: Shares +3% || big
+95 into 1.03. 97.85 crore. || 95 × 1.03 = ₹97.85 Crore || calc:95*1.03=97.85
+மத்தது எல்லாம் அப்படியே. Net assets, 100.85. || Net Assets: ₹100.85 Crore || calc:97.85+4+1-2=100.85
+Divided by 4. NAV, 25 rupees 21 paise. || ÷ 4 = ₹25.21 || calc:100.85/4=25.21
+Shares 3% plus ஆச்சு. NAV எத்தனை percent? || Shares +3%. NAV + How Much? || quiz:2.9%
+(gap)
+0.71 divided by 24.50. சுமார் 2.9%. || 0.71 ÷ 24.50 = 2.9% || calc:(25.2125-24.5)/24.5*100=2.9
+ஏன் 3 வரல? ஏன்னா cash-ல இருக்கிற பணம் ஓடல. || Cash didn't Move || flow
+அதனால cash அதிகமா இருக்கிற fund, market ஏறும்போது மெதுவா ஏறும். விழும்போது மெதுவா விழும். || More Cash = Slower Both Ways || compare
+[Money in | new friend joining with his own rice bag]
+ஒரு முக்கியமான doubt. புதுசா 10 crore பணம் உள்ள வந்தா, NAV ஏறுமா? || ₹10 Crore New Money: NAV Up? || quiz:No
+(gap)
+ஏறாது! பணம் வந்தா, அதுக்கு ஏத்த units-ம் கொடுப்பாங்க. || No! New Units are Created Too || flow
+புது friend வந்து, தன் பங்கு அரிசியை கொண்டு வந்து, தன் plate-ஐயும் கொண்டு வர்றார். மத்தவங்க plate அளவு மாறாது. || New Friend Brings His Own Rice and Plate || compare
+Check பண்ணலாம். 98 plus 24.5 crore பணம். Units, 4 plus 1. || ₹98 Cr + ₹24.5 Cr, 4 + 1 Crore Units || big
+122.5 divided by 5. அதே 24.50! || 122.5 ÷ 5 = ₹24.50 || calc:122.5/5=24.5
+[2 Mark | price tag being changed on a shop shelf]
+Number 2. Mark to market. பெரிய word, சின்ன அர்த்தம். || Mark to Market || big
+வாங்கின விலையில இல்ல, இன்னைக்கு விலையில கணக்கு போடணும். || Today's Price, not the Buying Price || big
+உங்க அம்மாவோட நகை. 20 years முன்னாடி 50,000-க்கு வாங்கினது. இன்னைக்கு மதிப்பு? || Mother's Gold: Bought at ₹50,000. Worth Today? || compare
+50,000-னு சொல்லுவீங்களா? இன்னைக்கு விலை தானே சொல்லுவீங்க! || You'd Say Today's Price! || tick
+Share-க்கு இது easy. Exchange-ல closing price இருக்கும். || Shares: Exchange Closing Price || list:1
+Bond தினமும் trade ஆகாது. அதனால valuation agencies ஒரு விலை கொடுப்பாங்க. || Bonds: Valuation Agencies || list:2
+ஏன் இவ்வளவு கண்டிப்பு? பழைய விலையில கணக்கு போட்டா, முதல்ல வெளிய போறவர் லாபம் அடைவார், கடைசியா இருக்கிறவர் ஏமாறுவார். || Old Prices Cheat the Last Person || warn
+[3 Expense | tap dripping into a cup with a calendar]
+Number 3. Fees எப்போ எடுக்கிறாங்க? வருஷ கடைசியிலயா? || When is the Fee Taken? || quiz:Daily
+(gap)
+இல்ல. தினமும் கொஞ்சம் கொஞ்சமா! || A Little EVERY Day! || big
+Calculation. 100 crore fund. வருஷத்துக்கு 1.5%. || ₹100 Crore at 1.5% a Year || big
+வருஷத்துக்கு 1.5 crore. || ₹1.5 Crore a Year || calc:100*0.015=1.5
+365-ஆல வகுத்தா, ஒரு நாளைக்கு சுமார் 41,096 rupees. || ÷ 365 = ₹41,096 a Day || calc:15000000/365=41096
+இது NAV-ல இருந்து ஏற்கனவே கழிச்சது. || Already Cut from the NAV || tick
+அதனால தான், உங்க account-ல fees-னு ஒரு line-ஐ பார்க்கவே மாட்டீங்க. || That's Why You Never See a Fee Line || big
+நீங்க பார்க்கிற return, fees போக மிச்சம். || The Return You See is After Fees || compare
+[Compare two | two pots of different size with equal plates]
+இன்னொரு பெரிய குழப்பத்தை தீர்த்துடலாம். Fund A, NAV 24. Fund B, NAV 480. எது பெரிய fund? || NAV ₹24 vs ₹480: Which Fund is Bigger? || quiz:Can't Say
+(gap)
+NAV-ஐ வச்சு சொல்லவே முடியாது! || NAV doesn't Tell You! || big
+Fund A, 2,000 crore இருக்கலாம். Fund B, 50 crore இருக்கலாம். || A may be ₹2,000 Crore, B ₹50 Crore || compare
+பெரிய அண்டாவா-னு தெரிய, AUM-ஐ பார்க்கணும். ஒரு plate அளவு தான் NAV. || Size of the Pot = AUM. One Plate = NAV || big
+அப்போ ஒரு fund-க்கு மட்டும் NAV ஏன் 480? அது பல years-ஆ வளர்ந்திருக்கும். அவ்வளவு தான். || High NAV = Often Just an Older Fund || tick
+எப்படி கண்டுபிடிக்கிறது? 10-ல ஆரம்பிச்சு 480. 48 times. || Started at ₹10: 48 Times || calc:480/10=48
+ஆனா அது 25 years-லயா, 10 years-லயா? அதையும் பார்க்கணும். || In 25 Years or 10? Check || warn
+[IDCW NAV | plate with a spoonful taken out]
+அடுத்து, IDCW கொடுத்தா NAV என்ன ஆகும்? || After an IDCW Payout? || big
+NAV 30. 2 rupees IDCW. அடுத்து NAV, 28. || ₹30 − ₹2 = ₹28 || calc:30-2=28
+Plate-ல இருந்து ஒரு ஸ்பூன் எடுத்து, உங்க வாயில வச்சாங்க. Plate குறையும்ல? || One Spoon Out of Your Own Plate || compare
+500 units இருந்தா, கைக்கு 1,000 rupees. ஆனா fund மதிப்பு, 15,000-ல இருந்து 14,000. || ₹15,000 → ₹14,000 + ₹1,000 in Hand || calc:500*28+500*2=15000
+மொத்தம் மாறவே இல்ல! || Total is the Same! || big
+அதனால IDCW வர்ற நேரத்துல வாங்குங்க-னு யாராவது சொன்னா, சிரிச்சுட்டு வந்துடுங்க. || "Buy Just Before IDCW": No Benefit || warn
+[Error | accountant shocked at a wrong number]
+NAV-ஐ தப்பா கணக்கு போட்டா என்ன ஆகும்? || What if the NAV is Wrong? || big
+அதிகமா போட்டா? அன்னைக்கு வாங்கினவர் நஷ்டம். வித்தவர் லாபம். || Too High: Buyer Loses, Seller Gains || compare
+கம்மியா போட்டா? அப்படியே தலைகீழ். || Too Low: the Reverse || compare
+அதனால தான், fund accountant, auditor, trustees-னு இத்தனை பேர் பார்க்கிறாங்க. || That's Why So Many People Check it || tick
+குறிப்பிட்ட அளவுக்கு மேல தப்பு இருந்தா, AMC பாதிக்கப்பட்டவங்களுக்கு ஈடு கட்டணும். || Big Error? The AMC Must Make Good || big
+[Role | young investor showing a phone to a distributor]
+Role play. நீங்க distributor. || Role Play || big
+(gap)
+Customer. என் fund NAV நேத்து 52, இன்னைக்கு 51. விக்கட்டுமா? || "NAV Fell ₹52 → ₹51. Sell?" || quiz:?
+(gap)
+பதில். அது சுமார் 1.9% தான். ஒரு நாள் மழை, காலத்தையே மாத்தாது. || 1 ÷ 52 = 1.9%: One Rainy Day || calc:1/52*100=1.92
+(gap)
+Customer. என் friend fund NAV 200. என்னுது 51. நான் ஏமாந்துட்டேனா? || "His NAV is ₹200. Was I Cheated?" || quiz:No
+(gap)
+பதில். NAV-ஐ ஒப்பிடாதீங்க. ரெண்டு பேரும் போட்ட பணம், எத்தனை percent வளர்ந்துச்சு? அதை ஒப்பிடுங்க. || "Compare Growth %, not NAV" || tick
+உங்க 51, 30-ல இருந்து வந்திருந்தா? 70% plus. || ₹30 → ₹51 = +70% || calc:21/30*100=70
+அவரோட 200, 160-ல இருந்து வந்திருந்தா? 25% தான்! || ₹160 → ₹200 = +25% || calc:40/160*100=25
+அப்போ யார் முன்னாடி இருக்காங்க? நீங்க! || So Who's Ahead? You! || big
+[Decimals | magnifier over numbers after a dot]
+ஒரு சின்ன exam point. NAV-ல புள்ளிக்கு அப்புறம் எத்தனை digits? || How Many Decimals? || big
+Index, liquid, மத்த debt funds-க்கு, 4 digits. || Index, Liquid, Debt: 4 Decimals || list:1
+Equity, balanced funds-க்கு, குறைஞ்சது 2 digits. || Equity, Balanced: at Least 2 || list:2
+ஏன்? Liquid fund ஒரு நாளைக்கு 0.0150 மாதிரி தான் நகரும். 2 digits போட்டா ஒண்ணும் தெரியாது! || Liquid Funds Move in Tiny Steps || compare
+[4 Price | two counters: buy and sell]
+Number 4. வாங்குற விலை, விக்கிற விலை. || Buying and Selling || big
+வாங்கும்போது entry load கிடையாது. SEBI 2009-லயே எடுத்துடுச்சு. || Entry Load: None Since 2009 || tick
+அதனால வாங்குற விலை, NAV தான். || Buying Price = NAV || big
+ஆனா ஒரு குட்டி stamp duty இருக்கு. 0.005%. || Stamp Duty: 0.005% || big
+1 lakh போட்டா, 5 rupees தான். || ₹1,00,000 → ₹5 || calc:100000*0.00005=5
+விக்கும்போது? NAV-ல இருந்து exit load போகும். || Selling: NAV minus Exit Load || flow
+Formula. NAV into, 1 minus load. || NAV × (1 − Load) || big
+NAV 50, load 1%. கையில 49 rupees 50 paise. || ₹50 × 0.99 = ₹49.50 || calc:50*0.99=49.5
+400 units வித்தா? 19,800. || 400 × ₹49.50 = ₹19,800 || calc:400*49.5=19800
+அந்த exit load பணம் யாருக்கு போகுது? AMC-க்கா? || Who Gets the Exit Load? || quiz:The Scheme
+(gap)
+இல்ல! Fund-க்கே திரும்ப போகுது. இருக்கிறவங்களுக்கு நன்மை. || Back into the Scheme! || big
+Bus-ல நடு வழியில இறங்கினவர் கொடுத்த பணம், மத்த passengers-க்கு tea வாங்க மாதிரி! || The Early Leaver Buys Tea for the Rest! || compare
+[Where | phone showing a list of NAVs at night]
+NAV-ஐ எங்க பார்க்கலாம்? || Where to See it || big
+AMFI website, fund house website. பெரும்பாலான funds-க்கு, அன்னைக்கு இரவு 11 PM-க்குள்ள. || AMFI and AMC Sites: by 11 PM for Most Funds || tick
+வெளிநாட்டுல முதலீடு பண்ற funds, fund of funds-க்கு, அடுத்த நாள் வரும். ஏன்னா அங்க market அப்போ தான் நடக்குது! || Overseas Funds, FoFs: Next Day || compare
+தினமும் பார்க்கணுமா? வேண்டாம்! || Check Daily? No! || quiz:No
+(gap)
+விதை போட்டு, தினமும் மண்ணை தோண்டி பார்த்தா, செடி வளராது. || Don't Dig Up the Seed Every Day || compare
+[Stale | old price tag on a fresh fruit]
+ஒரு advanced point. வெளிநாட்டு shares வாங்குற fund-க்கு, NAV எப்படி? || NAV of a Fund Holding US Shares? || big
+அமெரிக்க market, நம்ம இரவுல தான் திறக்கும். || US Market Opens at Our Night || flow
+அதனால அந்த NAV அடுத்த நாள் காலையில தான் வரும். || So Its NAV Comes the Next Day || tick
+அதுல இன்னொரு கணக்கும் இருக்கு. Dollar விலை! || And the DOLLAR Rate! || big
+Shares 2% plus. Dollar 1% குறைஞ்சா? || Shares +2%, Dollar −1%? || quiz:about +1%
+(gap)
+1.02 into 0.99. சுமார் 1% plus தான். || 1.02 × 0.99 = +0.98% || calc:(1.02*0.99-1)*100=0.98
+[Quick four | slate with four short sums]
+மனசுலயே 4 quick sums! || 4 Quick Sums! || big
+(gap)
+90 crore, 3 crore units? || ₹90 Cr ÷ 3 Cr? || quiz:₹30
+(gap)
+NAV 25-ல 2,000 units எவ்வளவு? || 2,000 Units at ₹25? || quiz:₹50,000
+(gap)
+NAV 100-ல இருந்து 97. எத்தனை percent குறைவு? || ₹100 → ₹97? || quiz:3%
+(gap)
+Net assets 48 crore. NAV 12. Units? || ₹48 Cr at ₹12: Units? || quiz:4 Crore
+(gap)
+நாலும் சரியா? அப்போ formula உங்க மூளைல ஒட்டிடுச்சு! || All 4? The Formula has Stuck! || tick
+[5 Questions | exam sheet with a night lamp]
+Number 5. Exam questions. Pause பண்ணி பதில் சொல்லுங்க. || Exam Time! || big
+(gap)
+Question 1. Assets 250 crore. Liabilities 10 crore. Units 8 crore. NAV? || Q1. 250, 10, 8 Crore: NAV? || quiz:₹30
+(gap)
+240 divided by 8, 30 rupees. || (250 − 10) ÷ 8 = ₹30 || calc:(250-10)/8=30
+(gap)
+Question 2. நிறைய புது investors வந்தா, NAV என்ன ஆகும்? || Q2. Many New Investors: NAV? || quiz:No Change
+(gap)
+அதனால மட்டும் மாறாது. || No Change from That || tick
+(gap)
+Question 3. NAV 80. Exit load 0.5%. விக்கிற விலை? || Q3. NAV ₹80, Load 0.5%? || quiz:₹79.60
+(gap)
+80 into 0.995. 79 rupees 60 paise. || ₹79.60 || calc:80*0.995=79.6
+(gap)
+Question 4. NAV 40-ல 60,000 rupees போட்டா, சுமார் எத்தனை units? || Q4. ₹60,000 at ₹40? || quiz:1,500
+(gap)
+1,500 units. Stamp duty-ஆல ரொம்ப கொஞ்சம் குறையும். || about 1,500 || calc:60000/40=1500
+(gap)
+Question 5. 730 crore fund, 1% expense. ஒரு நாளைக்கு எவ்வளவு? || Q5. ₹730 Crore at 1%: a Day? || quiz:₹2 Lakh
+(gap)
+7.3 crore divided by 365. 2 lakh rupees. || ₹7.3 Crore ÷ 365 = ₹2 Lakh || calc:73000000/365=200000
+[Close | lights going off in the office, moon outside]
+Summary. மொத்தம், கடன் கழிச்சு, units-ஆல வகு. || Total − Dues ÷ Units || flow
+இன்னைக்கு விலை. தினமும் fees. புது பணம் NAV-ஐ மாத்தாது. || Today's Price, Daily Fee, New Money = No Change || list
+இது educational video மட்டும் தான். முதலீடு பண்றதுக்கு முன்னாடி, SEBI registered adviser கிட்ட கேளுங்க. || Educational Only. Consult a SEBI Registered Adviser ||
+5-க்கு எத்தனை வந்துச்சு? Comment பண்ணுங்க. || Your Score out of 5? || big
+அடுத்த video-ல, 2:59 PM vs 3:01 PM. 2 minutes-ல எவ்வளவு பணம் மாறும்? || Next: 2:59 PM vs 3:01 PM ||
+Subscribe and Follow பண்ண மறக்காதீங்க. Thank you! || Subscribe & Follow || big

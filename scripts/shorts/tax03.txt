@@ -1,0 +1,13 @@
+# title: Tax Part 3: Old regime or new regime
+# note: education only; figures are examples
+[Scene | phone, notebook and coins on a wooden desk]
+Old regime-ஆ, new regime-ஆ? எல்லாரும் கேக்குற கேள்வி. || Old or New Tax Regime? || big
+2 கடை நினைச்சுக்கோங்க. || Think of 2 Shops || compare
+New regime கடை. விலை கம்மி. ஆனா coupon வேலை செய்யாது. || New: Lower Rates, Few Deductions || list:1
+Old regime கடை. விலை அதிகம். ஆனா PF, insurance, home loan மாதிரி coupons use பண்ணலாம். || Old: Higher Rates, Many Deductions || list:2
+அப்போ question ஒண்ணு தான். உங்க கிட்ட எத்தனை coupon இருக்கு? || How Many Deductions Do You Have? || big
+நிறைய இருந்தா, old ஒரு முறை calculate பண்ணுங்க. || Many? Check the Old || tick
+இல்லனா, பெரும்பாலும் new. || Few? Mostly the New || tick
+Guess பண்ணாதீங்க. incometax.gov.in-ல free calculator இருக்கு. 5 minutes தான். || Free Calculator at incometax.gov.in || big
+ஒரு tip. Tax மிச்சம் பண்றதுக்காக மட்டும், தேவை இல்லாத policy வாங்காதீங்க. || Don't Buy a Policy only for Tax || warn
+நீங்க old-ஆ, new-ஆ? Comment பண்ணுங்க. || Old or New? || big

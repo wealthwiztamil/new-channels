@@ -1,0 +1,89 @@
+# title: The 401(k) Match: Don't Leave Part of Your Salary Behind
+# desc: How employer matching works, the formula math, vesting, 2027 limits, and small steps to capture it. Example plan. Educational only.
+# short: 1-6,12-21
+# src: https://irs.gov/newsroom/401k-limit-increases-to-25500-for-2027-ira-limit-remains-7500
+[Hook | paycheck envelope with a corner torn off]
+Imagine your boss hands you eighteen hundred dollars, and says, just sign here. || $1,800. Just Sign Here || big
+Now imagine saying, no thanks. Every single year. || "No Thanks." Every Year || big
+Nobody would do that, right? || Nobody Would... Right? || 
+But that's what happens when you skip an employer match. || That's Skipping the Match || big
+It's part of your pay. It just hides behind a form. || Part of Your Pay, Behind a Form || 
+This is Jeeva, welcome to Wallet and Wall Street. Education only, not financial advice. || Wallet & Wall Street || big
+[Basics | jar labelled with a lock, small coins dropping in]
+Quick basics. A four oh one k is a retirement account through your job. || 401(k): Retirement Through Work || big
+Money goes in straight from your paycheck, before you can miss it. || Straight from Your Paycheck || flow
+With the traditional kind, you skip income tax now, and pay it when you withdraw. || Traditional: Tax Later || compare
+With the Roth kind, you pay tax now, and qualified withdrawals in retirement are tax free. || Roth: Tax Now || compare
+And many employers add their own money on top. That's the match. || Employer Adds Money = the Match || big
+[Formula | calculator beside a benefits booklet]
+Matches come with a formula that sounds like a riddle. || The Match Riddle || big
+For example, fifty percent of the first six percent of your pay. || "50% of the First 6%" || big
+Let's solve it. Say you earn sixty thousand dollars. || Salary: $60,000 || 
+Six percent of that is thirty six hundred. That's what you put in. || $60,000 × 6% = $3,600 || calc:60000*0.06=3600
+Your employer adds half of it. Eighteen hundred. || $3,600 × 50% = $1,800 || calc:3600*0.5=1800
+That's a fifty percent gain before a single stock moves. || +50% on Day One || big
+Now, what if you only put in three percent? || What if You Put In 3%? || quiz:?
+You put in eighteen hundred, they add nine hundred. You left nine hundred on the table. || Left Behind: $900 a Year || calc:1800-900=900
+And putting in ten percent doesn't raise the match. It stops at six. || The Match Stops at 6% || 
+So your first target is one number. The percent that earns the full match. || Find Your Full Match Percent || tick
+[Real cost | paycheck stub with two lines highlighted]
+But can you afford it? Here's a pleasant surprise. || Can You Afford it? || big
+Thirty six hundred a year is three hundred a month. || $3,600 ÷ 12 = $300 || calc:3600/12=300
+With the traditional kind, if you're in the twenty two percent bracket, you also save about sixty six dollars in federal income tax. || $300 × 22% = $66 || calc:300*0.22=66
+So your take home pay drops by about two hundred thirty four. Not three hundred. || $300 − $66 = $234 || calc:300-66=234
+And four hundred fifty lands in your account, counting the match. || $300 + $150 = $450 || calc:300+150=450
+Two thirty four out. Four fifty in. || $234 Out, $450 In || big
+[Time | small tree growing along a timeline]
+Now let time work. Just the nine hundred you left behind, every year for thirty years. || $900 a Year, 30 Years || big
+At an average of six percent, that's about seventy one thousand dollars. || At 6%: about $71,000 || big
+You'd have put in nothing extra from the employer's side. It's simply money you didn't collect. || Money You Didn't Collect || 
+Returns aren't guaranteed. The missing match is. || Returns: Not Guaranteed. Skipping: Certain Loss || warn
+[Vesting | bridge with planks marked year 1 to year 4]
+Now the word that surprises people on their last day. Vesting. || Vesting || big
+Your own contributions are always yours. The employer's part may become yours slowly. || Yours: Always. Theirs: Slowly || compare
+For example, twenty five percent a year for four years. || Example: 25% a Year || 
+Say the match has added up to six thousand dollars, and you leave after three years. || $6,000 Match, Leave After 3 Years || 
+You keep seventy five percent. Forty five hundred. You lose fifteen hundred. || $6,000 × 75% = $4,500 || calc:6000*0.75=4500
+So before you quit, check your vesting date. A few weeks can be worth a lot. || Check the Date Before You Quit || tick
+[Limits | three stacked bars of different height]
+What's the most you can put in? For 2027, the employee limit is twenty five thousand five hundred dollars. || 2027 Limit: $25,500 || big
+If you're fifty or older, you can add eighty five hundred more. || Age 50+: +$8,500 || calc:25500+8500=34000
+And if you're sixty to sixty three, the extra amount is eleven thousand seven fifty, if your plan allows it. || Age 60 to 63: +$11,750 || calc:25500+11750=37250
+The employer match doesn't count against your own limit. || Match is Separate || tick
+Most people never get near these numbers. That's fine. The match comes first. || Match First, Limits Later || 
+[Mistakes | three crumpled forms]
+Four mistakes to avoid. || 4 Mistakes || big
+(gap)
+One. Assuming you were enrolled. Many plans enroll you automatically, but often at three percent. That may be below the full match. || Auto Enrolled at 3%? Check || list:1
+(gap)
+Two. Going too fast. If you hit the yearly limit by September, some employers stop matching for the rest of the year. || Maxing Out Too Early || list:2
+Ask if your plan has a true up. That's a year end correction. || Ask About a "True-Up" || tick
+(gap)
+Three. Cashing out when you change jobs. You'd usually owe income tax, plus a ten percent penalty if you're under fifty nine and a half. || Cashing Out: Tax + 10% || list:3
+On ten thousand dollars, in the twenty two percent bracket, that's thirty two hundred gone. || $10,000 × 32% = $3,200 || calc:10000*0.32=3200
+A direct rollover to your new plan, or an I R A, avoids that. || Direct Rollover Instead || tick
+(gap)
+Four. Leaving it in cash. In some plans, money sits uninvested until you choose a fund. || Is it Actually Invested? || list:4
+[Fees | two funds side by side with a small leak]
+While you're in there, look at the fund fee. It's called the expense ratio. || Check the Expense Ratio || big
+On fifty thousand dollars, one percent is five hundred a year. A tenth of a percent is fifty. || $500 vs $50 a Year || calc:50000*0.01=500
+Same retirement. One of them pays four hundred fifty dollars more, every year. || $450 More, Every Year || calc:500-50=450
+[No match | freelancer at a kitchen table]
+What if your job has no match, or you work for yourself? || No Match? Self Employed? || big
+You still have options. An I R A allows up to seventy five hundred dollars for 2027, if you qualify. || IRA 2027 Limit: $7,500 || 
+That's six hundred twenty five a month. Even fifty is a start. || $7,500 ÷ 12 = $625 || calc:7500/12=625
+[Action | laptop with a settings page, coffee]
+Your fifteen minute plan. || 15 Minute Plan || big
+(gap)
+Step one. Search your benefits page for the words, employer match. || Find "Employer Match" || list:1
+(gap)
+Step two. Work out the percent that gets all of it. || Find Your Percent || list:2
+(gap)
+Step three. If you can't get there today, go up by one percent now, and one more with each raise. || +1% Now, +1% Each Raise || list:3
+On sixty thousand, one percent is fifty dollars a month. || $60,000 × 1% ÷ 12 = $50 || calc:60000*0.01/12=50
+And if there's high interest card debt, many people take the match first, then attack the debt. || Match, Then Card Debt || flow
+[Close | envelope now whole, sunlight on a desk]
+The match is part of your salary. It just needs a signature. || It's Your Salary. Go Get it || big
+Do you know your match formula? Type it below. Or type, checking tonight. || What's Your Match Formula? || big
+Next time, the balance transfer. When a three percent fee can save you a thousand dollars. || Next: Balance Transfers || 
+Sources are in the description. Subscribe, and I'll see you there. || Subscribe || big

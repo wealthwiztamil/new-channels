@@ -1,0 +1,111 @@
+# title: ஒரு சின்ன விதை எப்படி நூறு தக்காளி தருது? | Seed to Tomato
+# desc: தக்காளி விதை முளைக்கிறதுல இருந்து பழம் வரைக்கும் உள்ள நடக்கிற science, வீட்டுல வளர்க்கிறது எப்படி, பூ உதிர்றது, அடி அழுகல் எப்படி தடுக்கிறது.
+# short: 1-5,14-26
+# src: https://gardening.cals.cornell.edu/ ; https://extension.usu.edu/yardandgarden/research/tomatoes-in-the-garden
+[Hook | one tomato seed on a fingertip, a basket of tomatoes behind]
+இந்த விதையோட எடை, சுமார் 3 milligrams. ஒரு மணல் துகளை விட கொஞ்சம் தான் பெருசு. || One Seed: about 3 mg || big
+இதே விதை, சில மாசத்துல உங்களுக்கு 3 kilos தக்காளி தரலாம். || Can Give 3 kg of Tomatoes || big
+அதாவது அதோட எடையை விட 10 lakh மடங்கு! || 30,00,000 mg ÷ 3 mg = 10 Lakh Times || calc:3000000/3=1000000
+இவ்வளவும் எங்க இருந்து வந்துச்சு? மண்ணுல இருந்தா? இல்ல! || From the Soil? No! || big
+பதில் உங்களுக்கு ஆச்சரியமா இருக்கும். உள்ள போய் பார்க்கலாம். || Let's Look Inside || 
+Welcome to Nattu Boltu! || Nattu Boltu || big
+[Inside seed | giant cutaway of a tomato seed with a curled baby plant]
+முதல்ல விதையை வெட்டி பார்க்கலாம். உள்ள 3 things இருக்கு. || Inside: 3 Things || big
+(gap)
+Number 1, baby plant. சுருண்டு தூங்கிட்டு இருக்கு. ஆமா, விதைக்குள்ள ஏற்கனவே ஒரு குட்டி செடி இருக்கு! || Baby Plant, Asleep || list:1
+(gap)
+Number 2, food. அந்த குட்டி செடிக்கு முதல் சில நாளைக்கு சாப்பாடு. || Food Store || list:2
+(gap)
+Number 3, coat. வெளிய இருக்கிற கவசம். || Seed Coat || list:3
+ஒரு tiffin box எடுத்துட்டு பயணம் போற குழந்தை மாதிரி. || A Child with a Tiffin Box || compare
+[Germination | seed in dark moist soil, white root coming out]
+இப்போ அந்த குழந்தை எப்படி எழுந்திரிக்குது? || How does it Wake Up? || big
+Alarm என்ன தெரியுமா? தண்ணி. || The Alarm = Water || big
+விதை தண்ணியை உறிஞ்சும். உப்பும். கவசம் உடையும். || Water In → Swells → Coat Breaks || flow
+உள்ள இருக்கிற சாப்பாடு sugar-ஆ மாறும். அந்த சக்தியில முதல்ல வேர் வெளிய வரும். || Food → Sugar → First Root || flow
+ஏன் முதல்ல வேர்? ஏன் இலை இல்ல? || Why Root First? || big
+ஏன்னா tiffin box சீக்கிரம் தீர்ந்துடும். தண்ணி குடிக்க முதல்ல ஒரு வழி வேணும். || It Needs Water First || 
+நம்ம ஊர் சூட்டுல, சுமார் 1 week-ல முளைச்சு மேல வந்துடும். || Sprouts in about 1 Week || tick
+ஒரு ஆச்சரியம். விதையை தலைகீழா போட்டாலும், வேர் கீழ தான் போகும். அதுக்கு எப்படி தெரியும்? || Planted Upside Down? Root Still goes Down || big
+வேர் நுனியில சின்ன சின்ன கனமான துகள்கள் இருக்கு. அது கீழ விழுற பக்கம் தான், வேருக்கு கீழ். நம்ம காதுல balance இருக்கிற மாதிரி. || Tiny Weights Show the Way Down || 
+[Leaf factory | sunlit leaf, cutaway with small green rooms]
+முளைச்சதும், முதல் 2 இலை வரும். இப்போ factory open. || First 2 Leaves: Factory Opens || big
+ஆரம்பத்துல கேட்ட கேள்வி ஞாபகம் இருக்கா? 3 kilo எங்க இருந்து வந்துச்சு? || Where did 3 kg Come From? || big
+பெரும்பகுதி தண்ணி. தக்காளியில சுமார் 94% தண்ணி தான். || Tomato: about 94% Water || 
+3,000 grams into 0.94, 2,820 grams தண்ணி! || 3,000 × 0.94 = 2,820 g Water || calc:3000*0.94=2820
+மிச்சம் 180 grams. அதுவும் பெரும்பாலும் காத்துல இருந்து! || Other 180 g: Mostly from Air! || calc:3000-2820=180
+இலை, காத்துல இருக்கிற carbon dioxide-ஐ எடுக்கும். வேர் தண்ணியை அனுப்பும். சூரிய ஒளி சக்தி கொடுக்கும். || CO2 + Water + Sunlight → Sugar || flow
+மண்ணு என்ன கொடுக்குது? உப்பு மாதிரி. கொஞ்சம் தான், ஆனா அது இல்லனா சமையல் இல்ல. || Soil Gives Minerals: Little, but Needed || compare
+[Pump | cutaway of a stem with water rising in thin pipes]
+அடுத்த கேள்வி. Motor இல்லாம, வேர்ல இருக்கிற தண்ணி மேல எப்படி போகுது? || Water Goes Up without a Motor? || big
+இலையில கோடிக்கணக்கான சின்ன ஓட்டைகள் இருக்கு. அது வழியா தண்ணி ஆவியா போகும். || Tiny Holes Let Water Out || 
+மேல ஒரு துளி போனா, அது கீழ இருக்கிற துளியை இழுக்கும். Straw-ல juice குடிக்கிற மாதிரி. || Like Juice in a Straw || big
+அதனால தான், வெயில் அதிகமான நேரத்துல செடி வாடுது. குடிக்கிறதை விட வெளிய போறது அதிகம். || Hot Afternoon: More Out than In || warn
+சாயங்காலம் தானா நிமிர்ந்துடுச்சுனா பயப்பட வேண்டாம். காலையிலயும் வாடி இருந்தா தான் problem. || Droopy in the Morning = Problem || tick
+[Root | cutaway of soil with fine white root hairs]
+மண்ணுக்கு கீழ என்ன நடக்குதுனும் பார்க்கலாம். || Under the Soil || big
+வேர் நுனிக்கு பக்கத்துல, முடி மாதிரி மெல்லிய இழைகள். Root hairs. தண்ணி குடிக்கிறது பெரிய வேர் இல்ல, இது தான். || Root Hairs Drink the Water || 
+அதனால தான், செடியை பிடுங்கி நட்டா சில நாள் வாடுது. அந்த முடிகள் அறுந்துடும். || Pulled Out = Root Hairs Break || warn
+மாத்தி நடும்போது மண்ணோட சேர்த்து எடுங்க. சாயங்கால நேரத்துல நடுங்க. || Move with Soil, in the Evening || tick
+வேருக்கும் மூச்சு விட காத்து வேணும். தண்ணி தேங்கி நின்னா, வேர் மூச்சு முட்டி அழுகிடும். || Roots Need Air Too || big
+Grow bag அடியில ஓட்டை இருக்கானு முதல்ல பாருங்க. || Check the Drain Holes || tick
+[Flower | yellow tomato flower, bee vibrating on it]
+அடுத்து, மஞ்சள் பூ. ஒரு பூ, ஒரு தக்காளி. ஆனா எல்லா பூவும் பழமா மாறாது. || 1 Flower = 1 Tomato || big
+தக்காளி பூவுக்கு ஒரு விசேஷம். அதுக்குள்ளயே ஆண் பாகமும் இருக்கு, பெண் பாகமும் இருக்கு. || Both Parts in One Flower || 
+மகரந்தம் கீழ விழணும். அதுக்கு பூ கொஞ்சம் ஆடணும். காத்து, இல்ல தேனீ. || Pollen Must Fall: Wind or Bee || flow
+வீட்டு balcony-ல காத்து, தேனீ இல்லனா? காலையில பூ காம்பை விரலால மெதுவா தட்டி விடுங்க. || Balcony Trick: Tap the Flower Gently || tick
+ரொம்ப சூடா இருந்தா, மகரந்தம் கெட்டுப் போய் பூ உதிரும். அது உங்க தப்பு இல்ல. மதிய வெயில்ல நிழல் கொடுங்க. || Too Hot: Flowers Fall || warn
+[Fruit | tomato changing from green to orange to red]
+பூ பழமா மாற ஆரம்பிச்சதுல இருந்து, சுமார் 25 to 35 days. || Flower to Ripe: 25 to 35 Days || big
+பச்சை எப்படி சிவப்பு ஆகுது? பச்சை நிறம் மெல்ல உடைஞ்சு போகும். Lycopene-ங்கிற சிவப்பு நிறம் உருவாகும். || Green Fades, Red Lycopene Forms || flow
+பழுக்க சொல்றது ஒரு gas. பேரு ethylene. பழமே அதை வெளிய விடும். || Ripening Gas: Ethylene || 
+அதனால, பச்சை தக்காளியை சீக்கிரம் பழுக்க வைக்கணும்னா, ஒரு வாழைப்பழத்தோட paper bag-ல வைங்க. || Green Tomato + Banana in a Paper Bag || tick
+[Grow | grow bag on a sunny terrace, hand planting a seedling]
+இப்போ நீங்க வீட்டுல வளர்க்க 6 steps. || Grow at Home: 6 Steps || big
+(gap)
+Number 1, seeds. சின்ன tray-ல, அரை centimetre-க்கும் குறைவான ஆழத்துல விதைங்க. || Sow Shallow: under 0.5 cm || list:1
+(gap)
+Number 2, place. குறைஞ்சது 6 hours நேரடி வெயில் வேணும். || 6 Hours of Sun || list:2
+(gap)
+Number 3, மாத்தி நடுறது. செடி ஒரு கை அளவு வந்ததும், தண்டை கொஞ்சம் ஆழமா புதைங்க. தண்டுல இருந்தும் வேர் வரும். || Plant Deep: Stem Grows Roots || list:3
+(gap)
+Number 4, support. ஒரு குச்சி கட்டுங்க. பழம் கனமா இருக்கும். || Tie to a Stick || list:4
+(gap)
+Number 5, water. ஒரு நாள் நிறைய, 3 days இல்லாம, அப்படி பண்ணாதீங்க. மண்ணுல விரலை விட்டு பாருங்க. காஞ்சிருந்தா ஊத்துங்க. || Water Evenly. Finger Test || list:5
+(gap)
+Number 6, இலை மேல தண்ணி ஊத்தாதீங்க. வேர்ல ஊத்துங்க. ஈர இலையில நோய் சீக்கிரம் வரும். || Water the Root, not the Leaf || list:6
+[Food for plant | compost in a hand, vegetable peels in a bucket]
+உரம் எப்போ, என்ன போடணும்? 3 letters ஞாபகம் வச்சுக்கோங்க. N, P, K. || Plant Food: N, P, K || big
+N, nitrogen. இலைக்கு. || N: Leaves || list:N
+P, phosphorus. வேருக்கும் பூவுக்கும். || P: Roots and Flowers || list:P
+K, potassium. பழத்துக்கும், செடியோட பலத்துக்கும். || K: Fruit and Strength || list:K
+செடி பச்சை பசேல்னு இருக்கு, ஆனா பூவே இல்லையா? Nitrogen அதிகமாகிடுச்சுனு அர்த்தமா இருக்கலாம். || All Leaves, No Flowers? Too Much N || warn
+வீட்டுல இருக்கிற மக்கிய காய்கறி கழிவு, மண்புழு உரம், ரெண்டுமே நல்லது. மக்காத கழிவை நேரா போடாதீங்க. வேர் சூடாகிடும். || Use Compost, not Fresh Waste || tick
+[Saving seeds | tomato seeds drying on paper]
+அடுத்த வருஷத்துக்கு விதை எடுக்கலாமா? எடுக்கலாம். || Save Your Own Seeds || big
+நல்லா பழுத்த ஒரு தக்காளி. விதையை தண்ணியில 2 to 3 days ஊற வைங்க. மேல இருக்கிற வழுவழுப்பு போயிடும். || Soak 2 to 3 Days || list:1
+கழுவி, நிழல்ல காய வச்சு, paper cover-ல போட்டு date எழுதுங்க. || Wash, Dry in Shade, Write the Date || list:2
+Hybrid தக்காளியா இருந்தா, அடுத்த செடி அதே மாதிரி வராம போகலாம். நாட்டு ரகத்துல வரும். || Hybrid Seeds may not Match || warn
+[Problem | tomato with a dark sunken patch at the bottom]
+ஒரு common problem. தக்காளியோட அடியில கருப்பா அழுகுது. || Black Patch at the Bottom || big
+நிறைய பேர் பூச்சினு நினைச்சு மருந்து அடிப்பாங்க. ஆனா இது பூச்சி இல்ல. || Not an Insect! || warn
+பழத்தோட அடிக்கு calcium போய் சேரல. அதுக்கு முக்கிய காரணம், தண்ணி ஒழுங்கா ஊத்தாதது. || Uneven Water → Calcium doesn't Reach || flow
+Calcium தண்ணியில தான் பயணம் பண்ணும். தண்ணி bus மாதிரி. Bus ஒழுங்கா வரலனா, calcium stop-லயே நிக்கும். || Water = Bus, Calcium = Passenger || big
+தினமும் ஒரே மாதிரி தண்ணி. மண்ணு மேல காஞ்ச இலை போட்டு மூடுங்க. பெரும்பாலும் அடுத்த பழங்கள் சரியாகிடும். || Even Water + Dry Leaf Cover || tick
+[Taste | sliced tomato with salt on a steel plate]
+கடைசியா ஒரு சின்ன kitchen science. தக்காளியை fridge-ல வைக்கலாமா? || Tomato in the Fridge? || big
+காயா இருக்கும்போது வைக்காதீங்க. குளிர்ல பழுக்கிறது நின்னுடும், வாசனையும் குறையும். || Not Ripe: Keep Outside || warn
+நல்லா பழுத்துடுச்சு, உடனே சமைக்க முடியலனா மட்டும் fridge. சமைக்கிறதுக்கு முன்னாடி கொஞ்ச நேரம் வெளிய வைங்க. || Fully Ripe: Fridge for a Few Days || tick
+தக்காளியை சமைச்சா இன்னொரு நன்மை. அந்த சிவப்பு lycopene-ஐ உடம்பு இன்னும் easy-ஆ எடுத்துக்கும். கொஞ்சம் எண்ணெய் சேர்ந்தா இன்னும் நல்லது. || Cooked + a Little Oil: Lycopene Absorbs Better || tick
+[Pest | tiny white insects under a leaf, spray bottle]
+இலைக்கு அடியில வெள்ளை பூச்சி வந்தா? முதல்ல வேகமான தண்ணி அடிச்சு கழுவுங்க. || White Insects? Wash with Water First || big
+போகலனா, வேப்ப எண்ணெய் கலந்த தண்ணி. சாயங்காலம் மட்டும் அடிங்க. Label-ல சொன்ன அளவு தான். || Neem Oil Mix, Evening Only || tick
+முதல்ல ஒரே ஒரு இலையில test பண்ணி, அடுத்த நாள் பாருங்க. || Test on One Leaf || warn
+[Summary | full terrace garden with ripe tomatoes]
+Summary. விதைக்குள்ள ஒரு குட்டி செடி தூங்குது. தண்ணி அதை எழுப்புது. || Water Wakes the Baby Plant || 
+இலை, காத்தையும் வெளிச்சத்தையும் sugar-ஆ மாத்துது. || Leaf: Air + Light → Sugar || flow
+ஒரே மாதிரி தண்ணி, 6 hours வெயில், ஒரு குச்சி. இது போதும். || Even Water, 6 Hours Sun, a Stick || list
+அடுத்த முறை தக்காளி சட்னி சாப்பிடும்போது, நீங்க சாப்பிடுறது காத்தும் வெளிச்சமும்னு ஞாபகம் வச்சுக்கோங்க! || You're Eating Air and Sunlight! || big
+உங்க வீட்டுல என்ன செடி இருக்கு? Comment பண்ணுங்க. || Which Plant is at Your Home? || big
+அடுத்த video-ல, gear box உள்ள என்ன நடக்குது? Clutch பிடிக்கும்போது என்ன பிரியுது? || Next: Gearbox and Clutch || 
+Subscribe and Follow பண்ண மறக்காதீங்க. Thank you! || Subscribe & Follow || big

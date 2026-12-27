@@ -1,0 +1,12 @@
+# title: Insurance Part 3: Waiting period
+# note: education only; waiting period limit checked at irdai.gov.in/health-dept, 27 Dec 2026
+[Scene | insurance paper, umbrella and calculator on a wooden desk]
+இன்னைக்கு health insurance எடுத்துட்டு, நாளைக்கே operation பண்ணலாமா? || Buy Today, Operation Tomorrow? || big
+முடியாது! 3 waiting periods இருக்கு. || 3 Waiting Periods || big
+First, 30 days. புது policy எடுத்த முதல் மாசம், accident தவிர மத்ததுக்கு பொதுவா claim இல்ல. || First 30 Days: Accidents Only || list:1
+Second, சில operations. Cataract, hernia மாதிரி. பொதுவா 1 to 2 years, சில policy-ல 3 years வரைக்கும். || Listed Operations: 1 to 3 Years || list:2
+Third, ஏற்கனவே இருக்கிற நோய். Policy-யை பொறுத்து, 3 years வரைக்கும். || Existing Illness: Up to 3 Years || list:3
+அதனால தான், நல்லா இருக்கும்போதே எடுக்கணும். || Buy it while You're Healthy || big
+குடை, மழை வர்றதுக்கு முன்னாடி வாங்குறது மாதிரி. || Umbrella before the Rain || compare
+இன்னொண்ணு. இருக்கிற நோயை மறைக்காதீங்க. Claim-ஏ reject ஆகலாம். || Never Hide an Illness || warn
+உங்க policy-ல waiting period எவ்வளவு? பாருங்க. Follow for Part 4. || Check Your Waiting Period || big

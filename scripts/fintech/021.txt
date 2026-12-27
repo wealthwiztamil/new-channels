@@ -1,0 +1,217 @@
+# title: Distributor Exam: 20 Questions, 4 Customers | NISM V-A Unit 6 Practice
+# desc: NISM Series V-A Unit 6 practice test: ARN, EUIN, trail commission sums, 2026 incentive rules, code of conduct and four customer case studies, each answer explained.
+# short: 1-6,10-24
+# src: https://www.nism.ac.in/curriculum-mutual-fund-distributors/ ; https://www.freepressjournal.in/business/sebi-extends-deadline-for-new-mf-distributor-incentives-additional-commission-structure-to-start-from-march-1
+[Hook | shop shutter opening, four people waiting outside]
+இன்னைக்கு உங்க office-ஓட முதல் நாள்! || Day 1 at Your Office! || big
+வெளிய 4 customers காத்திருக்காங்க. ஒவ்வொருத்தருக்கும் ஒரு கேள்வி. || 4 Customers are Waiting || big
+ஒரு தப்பான பதில், உங்க ARN-ஐயே ஆபத்துல போடும்! || One Wrong Answer can Risk Your ARN! || warn
+Ready-யா? 20 questions, 4 customers. || 20 Questions, 4 Customers || calc:4*5=20
+Paper, pen எடுங்க. || Paper, Pen || tick
+This is Jeeva, welcome to Tamil Fintech! || Tamil Fintech || big
+இது ஒரு educational video மட்டும் தான். கதைகள் கற்பனை. || Educational Only. Fictional Stories ||
+NISM Series 5A, Unit 6 practice test. || Unit 6 Practice Test || big
+(gap)
+[Round 1 | wall with a framed certificate and a number plate]
+Customer வர்றதுக்கு முன்னாடி, warm up. 5 quick questions. || Warm Up: 5 Quick Ones || big
+(gap)
+Question 1. Distributor ஆக எந்த exam? || Q1. Which Exam? || quiz:NISM V-A
+(gap)
+NISM Series 5A. || NISM V-A || tick
+(gap)
+Question 2. ARN எத்தனை years-க்கு செல்லும்? 1, 3, 5. || Q2. ARN Valid For? || quiz:3 Years
+(gap)
+3 years. || 3 Years || tick
+(gap)
+Question 3. 12 staff இருக்கிற company-க்கு எத்தனை ARN, எத்தனை EUIN? || Q3. 12 Sales Staff: ARN + EUIN? || quiz:1 + 12
+(gap)
+1 ARN, 12 EUIN. விக்கிற ஒவ்வொருத்தருக்கும் ஒண்ணு. || 1 ARN, 12 EUINs || tick
+(gap)
+Question 4. ARN வாங்கிட்டா, எல்லா fund-ஐயும் உடனே விக்கலாமா? || Q4. ARN = Sell Every Fund? || quiz:No
+(gap)
+இல்ல. ஒவ்வொரு fund house-ஓடயும் empanel ஆகணும். || Empanel with Each AMC First || tick
+(gap)
+Question 5. Direct plan-ல distributor commission எவ்வளவு? || Q5. Commission in a Direct Plan? || quiz:Zero
+(gap)
+Zero. || Zero || tick
+[Customer 1 | young woman with a first salary slip]
+முதல் customer. Priya, 24 years. முதல் சம்பளம் 30,000. || Customer 1: Priya, 24, ₹30,000 || big
+(gap)
+Question 6. அவங்க ஒரு சின்ன ஊர். இதுக்கு முன்னாடி mutual fund வாங்கினதே இல்ல. உங்களுக்கு 2026 extra commission கிடைக்குமா? || Q6. New, Small Town: Extra Commission? || quiz:Yes
+(gap)
+கிடைக்கும். ஆனா அவங்க 1 year இருக்கணும். || Yes, if She Stays 1 Year || tick
+(gap)
+Question 7. மாசம் 4,000 SIP. Extra எவ்வளவு? || Q7. ₹4,000 SIP: How Much Extra? || quiz:₹480
+(gap)
+4,000 into 12, 48,000. 1%, 480 rupees. || 48,000 × 1% = ₹480 || calc:4000*12*0.01=480
+(gap)
+Question 8. சின்ன ஊர்-க்கு ஒண்ணு, பெண்-க்கு ஒண்ணு. 960 கேட்கலாமா? || Q8. Claim Twice, ₹960? || quiz:No
+(gap)
+இல்ல. ஒரே investor-க்கு ஒரு முறை தான். || Once Only || tick
+(gap)
+Question 9. Priya கேட்கிறாங்க. Direct-ல commission இல்லையாமே, ஏன் உங்க கிட்ட வாங்கணும்? உங்க பதில்? || Q9. "Why not Direct?" || quiz:?
+(gap)
+உண்மையை சொல்லுங்க. Direct-ல expense கம்மி தான். தானா படிச்சு, தானா முடிவு பண்ண முடிஞ்சா, அது நல்லது. உதவி வேணும்னா, நான் இருக்கேன். || Be Honest: Direct is Cheaper. I Offer Help || tick
+(gap)
+Question 10. சம்பளம் 30,000. ஆனா emergency பணம் எதுவும் இல்ல. முதல்ல என்ன? || Q10. No Emergency Money. First? || quiz:Emergency Fund
+(gap)
+முதல்ல emergency fund. SIP அப்புறம். || Emergency Fund First || tick
+[Break | tea glass on an office table]
+Tea break! Score எழுதிட்டீங்களா? || Tea Break! Write Your Score || big
+10-க்கு 8 வந்திருந்தா, உங்க office நல்லா ஓடும்! || 8 out of 10? Your Office will Run Well! || tick
+[Customer 2 | businessman with a loud phone and a cheque book]
+ரெண்டாவது customer. Kumar, 45. Business man. கையில 5 lakh cheque. || Customer 2: Kumar, 45, ₹5 Lakh || big
+(gap)
+Question 11. Trail 0.7%. ஒரு வருஷத்துக்கு உங்களுக்கு? || Q11. ₹5 Lakh × 0.7%? || quiz:₹3,500
+(gap)
+3,500 rupees. || ₹3,500 || calc:500000*0.007=3500
+(gap)
+Question 12. Kumar சொல்றார். உங்க commission-ல பாதி கொடுங்க, இல்லனா வேற ஆள் கிட்ட போறேன். || Q12. "Half Your Commission, or I Leave" || quiz:Refuse
+(gap)
+முடியாது sir. Rebating, code-க்கு எதிரானது. || Rebating is Not Allowed || tick
+(gap)
+Question 13. Cheque-ஐ உங்க பேர்ல எழுதி கொடுக்கிறார். வாங்கலாமா? || Q13. Cheque in YOUR Name? || quiz:Never
+(gap)
+கூடவே கூடாது. Cheque, fund பேர்ல தான் இருக்கணும். || Never. Payable to the Fund || warn
+(gap)
+Question 14. Form-ஐ நிரப்பாம கையெழுத்து மட்டும் போட்டு, busy-னு கிளம்புறார். || Q14. Signs a Blank Form and Leaves || quiz:Stop Him
+(gap)
+நிறுத்தி, 5 minutes கேளுங்க. காலி form வேண்டாம். || Stop. Fill it Together || tick
+(gap)
+Question 15. நிச்சயமா 15% வரும்-னு எழுதி தர சொல்றார். || Q15. "Write that it's 15% Guaranteed" || quiz:Refuse
+(gap)
+முடியாது. Guarantee கொடுக்கிறது தப்பு. || No Guarantee, Spoken or Written || warn
+[Customer 3 | retired couple with a passbook]
+மூணாவது. Retired couple. 65 years. 12 lakh. 1 year-ல வீடு repair பண்ணணும். || Customer 3: Couple, 65, Need it in 1 Year || big
+(gap)
+Question 16. அவங்க neighbour சொன்ன small cap fund வேணுமாம். உங்க பதில்? || Q16. They Want a Small Cap Fund || quiz:Unsuitable
+(gap)
+Time 1 year. Risk தாங்க முடியாது. பொருந்தாது. || Unsuitable: 1 Year, Low Risk || tick
+(gap)
+Question 17. அந்த fund 35% விழுந்தா, 12 lakh எவ்வளவு ஆகும்? || Q17. A 35% Fall on ₹12 Lakh? || quiz:₹7.8 Lakh
+(gap)
+7 lakh 80 thousand. Repair நின்னுடும். || ₹7.8 Lakh || calc:12*0.65=7.8
+(gap)
+Question 18. மறுபடியும் 12 lakh ஆக, எவ்வளவு percent ஏறணும்? || Q18. To Recover? || quiz:53.8%
+(gap)
+35 divided by 65. சுமார் 54%! || 35 ÷ 65 = 53.8% || calc:35/65*100=53.8
+இந்த calculation-ஐ அவங்களுக்கு காட்டுங்க. அவங்களே வேண்டாம்-னு சொல்லுவாங்க. || Show Them This. They'll Decide || tick
+[Customer 4 | man in a suit with a folder, looking around]
+நாலாவது. இவர் customer இல்ல. இன்னொரு distributor! || Customer 4: Another Distributor! || big
+(gap)
+Question 19. அவர் சொல்றார். உங்க customers-ஐ என் ARN-க்கு மாத்துங்க. பணம் தர்றேன். அவங்களுக்கு சொல்ல வேண்டாம். || Q19. "Move Them to My ARN. Don't Tell Them" || quiz:Refuse
+(gap)
+கூடவே கூடாது. Customer அனுமதி இல்லாம ARN மாத்துறது, ARN-ஐயே இழக்க வைக்கும். || Can Cost You Your ARN || warn
+(gap)
+Question 20. கடைசி question. AUM 1.5 crore, trail 0.8%. மாசம் எவ்வளவு? || Q20. ₹1.5 Crore, 0.8%: per Month? || quiz:₹10,000
+(gap)
+1.5 crore-ல 0.8%, 1 lakh 20 thousand. 12-ஆல வகுத்தா, 10,000. || ₹1,20,000 ÷ 12 = ₹10,000 || calc:15000000*0.008/12=10000
+[Explain | teacher at a blackboard with three tricky points]
+இந்த 20-ல, நிறைய பேர் தப்பு பண்ற 3 questions. ஏன்-னு பார்க்கலாம். || 3 Most Missed Questions || big
+(gap)
+First, question 4. ARN வாங்கினதும் எல்லாம் விக்கலாம்-னு நினைப்பாங்க. || ARN isn't Enough || list:1
+Driving licence இருக்கு. ஆனா அந்த bus company உங்களை வேலைக்கு எடுக்கணும்ல? அது தான் empanelment. || Licence vs Getting Hired || compare
+(gap)
+Second, question 8. ரெண்டு condition-க்கும் பொருந்தினா, ரெண்டு முறை கிடைக்கும்-னு நினைப்பாங்க. || Two Conditions, One Reward || list:2
+ஒரே ஆளுக்கு ஒரே பரிசு. || One Person, One Reward || tick
+(gap)
+Third, question 18. 35% விழுந்தா, plus 35% போதும்-னு நினைப்பாங்க. || Down 35% ≠ Up 35% || list:3
+சின்னதான பணத்துல இருந்து ஏறணும். அதனால percent பெருசு. || Climbing from a Smaller Base || compare
+Check பண்ணலாம். 7.8 lakh-ல plus 35%, 10.5 lakh தான்! || ₹7.8 Lakh + 35% = ₹10.5 Lakh Only || calc:7.8*1.35=10.53
+[Day end | phone ringing at a desk at six in the evening]
+Office மூடப் போறோம். ஒரு phone வருது! || Closing Time. The Phone Rings! || big
+Priya தான். Sir, என் SIP minus-ல இருக்கு. 3 months ஆச்சு, 12,000 போட்டேன். 11,400 தான் இருக்கு! || Priya: "₹12,000 In, Only ₹11,400!" || warn
+எத்தனை percent minus? || What % Down? || quiz:5%
+(gap)
+600 divided by 12,000. 5%. || 600 ÷ 12,000 = 5% || calc:600/12000*100=5
+நிறுத்தட்டுமா-னு கேட்கிறாங்க. உங்க பதில்? || "Shall I Stop?" || quiz:?
+(gap)
+Priya, உங்க goal எத்தனை years? 10 years. இன்னும் 117 months இருக்கு. || 10 Years = 120 Months, 117 Left || calc:120-3=117
+விலை குறையும்போது, அதே 4,000 rupees-க்கு அதிக units கிடைக்கும். || Lower NAV = More Units for ₹4,000 || flow
+NAV 20-ல, 200 units. NAV 16-ல, 250 units. || ₹20: 200 Units. ₹16: 250 Units || calc:4000/16=250
+Tomato விலை குறைஞ்சா சந்தோஷப்படுவீங்கல்ல? அதே மாதிரி யோசிங்க. || Cheaper Tomatoes: Happy or Sad? || compare
+ஆனா கண்டிப்பா ஏறும்-னு வாக்குறுதி மட்டும் கொடுக்காதீங்க! || But Never Promise it'll Rise! || warn
+[Score | desk lamp over a filled score sheet]
+Score எண்ணுங்க. || Count Your Score || big
+(gap)
+17 to 20. உங்க கிட்ட என் பணத்தையே தரலாம்! || 17-20: I'd Trust You! || list:1
+(gap)
+12 to 16. நல்லா இருக்கு. Rule questions-ஐ மறுபடியும் பாருங்க. || 12-16: Good. Redo the Rules || list:2
+(gap)
+12-க்கு கீழ. முந்தின ரெண்டு videos. அப்புறம் வாங்க. || Under 12: Watch the Last Two Again || list:3
+[Customer 5 | teacher couple with a baby photo]
+கதவை மூடும்போது, இன்னும் ஒரு couple வர்றாங்க. Bonus customer! || Bonus Customer! || big
+ரெண்டு பேரும் teachers. குழந்தைக்கு 2 years. 16 years கழிச்சு college. மாசம் 6,000 முடியும். || Teachers, Child 2, College in 16 Years, ₹6,000 || big
+(gap)
+Bonus 1. நீண்ட காலம். மாச வருமானம் நிலையானது. எந்த வகையை பத்தி பேசலாம்? || B1. Which Type to Discuss? || quiz:Equity
+(gap)
+Equity வகைகளை பத்தி பேசலாம். ஆனா அவங்க risk தாங்குவாங்களா-னு கேட்ட பிறகு. || Equity Types, After Asking About Risk || tick
+(gap)
+Bonus 2. 16 years-ல அவங்க போடுறது மொத்தம் எவ்வளவு? || B2. Total They Put In? || quiz:₹11.52 Lakh
+(gap)
+6,000 into 192 months. 11 lakh 52 thousand. || ₹6,000 × 192 = ₹11,52,000 || calc:6000*16*12=1152000
+(gap)
+Bonus 3. குழந்தை பேர்ல வாங்கலாமா? Form-ல யார் கையெழுத்து? || B3. In the Child's Name: Who Signs? || quiz:Guardian
+(gap)
+Guardian. 18 ஆனதும் KYC மாத்தணும். || Guardian. New KYC at 18 || tick
+(gap)
+Bonus 4. College-க்கு 2 years முன்னாடி என்ன சொல்லுவீங்க? || B4. Two Years Before College? || quiz:Lower Risk
+(gap)
+கொஞ்சம் கொஞ்சமா, risk கம்மியான இடத்துக்கு மாத்தலாமா-னு யோசிக்க சொல்லுங்க. || Talk About Moving Slowly to Lower Risk || tick
+ஏன்? College fees கட்டுற மாசம் market 30% விழுந்தா? || A 30% Fall in the Fee Month? || warn
+20 lakh, 14 lakh ஆகிடும். College காத்திருக்காது! || ₹20 Lakh → ₹14 Lakh || calc:20*0.70=14
+இது தான் goal based வேலை. விக்கிறது ஒரு நாள். கூட இருக்கிறது 16 years! || Selling: 1 Day. Staying with Them: 16 Years! || big
+[Diary | open diary with neat short notes]
+ஒரு நல்ல distributor-ஓட diary எப்படி இருக்கும்? || A Good Distributor's Diary || big
+Priya. Emergency fund முடிஞ்சுதா? April-ல கேட்கணும். || Priya: Emergency Fund? Ask in April || list:1
+Kumar. Form முழுசா நிரப்பியாச்சு. Copy கொடுத்தாச்சு. || Kumar: Form Complete, Copy Given || list:2
+Retired couple. Small cap வேண்டாம்-னு விளக்கினேன். தேதி போட்டாச்சு. || Couple: Small Cap Explained, Dated || list:3
+Teachers. 2041-ல goal. வருஷா வருஷம் June-ல review. || Teachers: Goal 2041, Review Every June || list:4
+இந்த diary இருந்தா, 200 customers-ஐயும் பேர் சொல்லி பேசலாம்! || Know All 200 by Name! || tick
+[Email test | inbox with three unread mails]
+Office inbox-ல 3 mails. எதுக்கு என்ன பதில்? || 3 Mails in Your Inbox || big
+(gap)
+Mail 1. "என் fund 12% விழுந்துடுச்சு. நீங்க தான் காரணம்!" || Mail 1: "Down 12%. Your Fault!" || list:1
+கோபத்துக்கு கோபம் வேண்டாம். Goal date, risk பேசின தேதி, இப்போ என்ன பண்ணலாம். 3 lines. || Reply: Goal, What We Discussed, Next Step || tick
+(gap)
+Mail 2. "என் bank account மாத்தணும். புது account number இதோ." || Mail 2: "Change My Bank Account" || list:2
+உடனே மாத்தாதீங்க! முதல்ல phone பண்ணி, அவர் தானா-னு உறுதி பண்ணுங்க. || CALL First. It could be a Thief! || warn
+(gap)
+Mail 3. "உங்க சேவைக்கு நன்றி. என் தம்பியையும் பார்ப்பீங்களா?" || Mail 3: "Will You Meet My Brother?" || list:3
+இது தான் உங்க உண்மையான சம்பளம்! || Your Real Salary! || big
+[Table | clean chart on a blackboard]
+ஒரே பக்கத்துல Unit 6. Screenshot எடுங்க. || Screenshot This: Unit 6 || big
+ARN, 3 years, AMFI. || ARN: AMFI, 3 Years || list:1
+EUIN, விக்கிற ஆளுக்கு. || EUIN: the Person || list:2
+Upfront இல்ல, trail மட்டும். || Trail Only || list:3
+Extra, 1%, 2,000 வரைக்கும், 1 year. || Extra 1%, Max ₹2,000, 1 Year || list:4
+No guarantee. No rebate. No blank form. No cash. || 4 NOs: Guarantee, Rebate, Blank, Cash || list:5
+[Scam | fake badge crossed out, phone showing a search page]
+Customer-ஆ இருக்கிறவங்களுக்கு ஒரு tip. || A Tip for Investors || big
+உங்க distributor உண்மையானவரா? AMFI website-ல ARN-ஐ type பண்ணி பாருங்க. || Check the ARN on AMFI's Website || tick
+பேர், photo, தேதி எல்லாம் பொருந்துதா? || Name and Validity Match? || flow
+ARN காட்ட மறுத்தா, அங்கேயே கிளம்பிடுங்க. || Won't Show it? Leave || warn
+[Extra maths | four quick sums on a slate]
+இன்னும் 4 quick sums. மனசுலயே போடுங்க! || 4 Quick Sums in Your Head! || big
+(gap)
+50 lakh AUM, 1%. வருஷத்துக்கு? || ₹50 Lakh × 1%? || quiz:₹50,000
+(gap)
+50,000. || ₹50,000 || calc:5000000*0.01=50000
+(gap)
+80 lakh, 0.5%? || ₹80 Lakh × 0.5%? || quiz:₹40,000
+(gap)
+40,000. || ₹40,000 || calc:8000000*0.005=40000
+(gap)
+ஒருத்தர் 1 lakh 50 thousand மொத்தமா போட்டார். புதுசு, சின்ன ஊர். Extra? || New, Small Town, ₹1.5 Lakh Lump Sum? || quiz:₹1,500
+(gap)
+1,500. Limit-க்குள்ள. || ₹1,500: Under the Cap || calc:150000*0.01=1500
+(gap)
+மாசம் 20,000 SIP. புது பெண் investor. Extra? || New Woman Investor, ₹20,000 SIP? || quiz:₹2,000
+(gap)
+2 lakh 40 thousand-ல 1%, 2,400. ஆனா limit 2,000 தான்! || 1% = ₹2,400, Capped at ₹2,000 || calc:20000*12*0.01=2400
+[Close | shutter half closed at evening, tidy desk]
+முதல் நாள் முடிஞ்சது! Unit 6-ம் முடிஞ்சது. 12-ல 6. பாதி தூரம்! || 6 of 12 Units: Halfway! || calc:12-6=6
+இது educational video மட்டும் தான். முதலீடு பண்றதுக்கு முன்னாடி, SEBI registered adviser கிட்ட கேளுங்க. || Educational Only. Consult a SEBI Registered Adviser ||
+எந்த customer உங்களை அதிகம் யோசிக்க வச்சார்? 1, 2, 3, 4? Comment பண்ணுங்க. || Which Customer was Hardest? || big
+அடுத்த video-ல Unit 7. NAV-ஐ தினமும் இரவு எப்படி கணக்கு போடுறாங்க? || Next: How NAV is Calculated Every Night ||
+Subscribe and Follow பண்ண மறக்காதீங்க. Thank you! || Subscribe & Follow || big

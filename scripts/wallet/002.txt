@@ -1,0 +1,85 @@
+# title: The Minimum Payment Trap: $2,000 Can Follow You for 11 Years
+# desc: How credit card interest is really calculated, what the minimum payment does, and avalanche vs snowball. Example rate 22% APR. Educational only.
+# short: 1-5,17-26
+# src: https://www.consumerfinance.gov/ask-cfpb/
+[Hook | credit card on a dark wooden table, long paper receipt]
+A two thousand dollar credit card balance. You stop using the card. You never miss a payment. || $2,000. Never Miss a Payment || big
+You pay exactly what the bank asks for, every month. || You Pay the Minimum || 
+How long until you're free? Two years? Four? || How Long? || quiz:?
+On a typical card, more than eleven years. || More than 11 Years || big
+And it isn't because you did something wrong. It's how the minimum is built. || It's Built That Way || 
+This is Jeeva, welcome to Wallet and Wall Street. || Wallet & Wall Street || big
+This is education, not financial advice. The numbers are examples, so check your own card's terms. || Education Only. Example Numbers || 
+[Interest | calculator beside a card statement]
+Let's start with how interest really works. Say your APR is twenty two percent. || Example APR: 22% || big
+APR is a yearly rate. But most cards charge you daily. || Yearly Rate, Charged Daily || flow
+Twenty two percent, divided by three hundred sixty five, is about six hundredths of one percent a day. || 22% ÷ 365 = 0.06% a Day || calc:22/365=0.0603
+Sounds tiny. On two thousand dollars, that's about a dollar twenty a day. || $2,000 → $1.21 a Day || calc:2000*0.000603=1.21
+You wake up, a dollar twenty. You take a day off, a dollar twenty. || Every Single Day || 
+Over a thirty day month, that's roughly thirty six dollars. || About $36 a Month || calc:1.21*30=36.3
+Keep that number in your head. Thirty six dollars, just to stand still. || $36 to Stand Still || big
+[The minimum | bank envelope with a small coin stack]
+Now the minimum payment. Every bank has its own formula. || The Minimum Payment || big
+A common one is one percent of the balance, plus that month's interest. || 1% of Balance + Interest || 
+One percent of two thousand is twenty dollars. || $2,000 × 1% = $20 || calc:2000*0.01=20
+Add the thirty six in interest. Your minimum is about fifty six dollars. || $20 + $36 = $56 || calc:20+36=56
+You pay fifty six. Your debt falls by only twenty. || Paid $56. Debt Down $20 || big
+Next month, the balance is smaller, so the minimum is smaller too. || Smaller Balance, Smaller Payment || flow
+That feels like a reward. It's actually the trap. || That's the Trap || warn
+Your payment keeps shrinking, so your progress keeps shrinking with it. || Progress Shrinks Too || 
+It's like walking up a down escalator, and slowing down every time you gain a step. || Up a Down Escalator || big
+Many cards add a floor, so the minimum never drops below, say, twenty five dollars. || Floor: $25 || 
+With that floor, our two thousand dollars takes about eleven and a half years. || About 11.5 Years || big
+And the interest adds up to about twenty six hundred dollars. More than you borrowed. || Interest: About $2,600 || warn
+[Fix it | hand writing 100 on a notepad]
+So let's break the trap with one move. Freeze your payment. || Freeze Your Payment || big
+Pick a fixed amount, and never let it drop. Say, one hundred dollars. || Fixed: $100 a Month || 
+First month, thirty six goes to interest. Sixty four goes to your debt. || $100 − $36 = $64 Off Debt || calc:100-36=64
+Sixty four instead of twenty. That's more than three times the progress, in month one. || $64 ÷ $20 = 3.2× Faster || calc:64/20=3.2
+And it speeds up. As the interest falls, more of your hundred attacks the balance. || Interest Falls, Speed Rises || flow
+At one hundred a month, that two thousand is gone in a little over two years. || Debt Free: About 26 Months || big
+Total interest, around five hundred fifteen dollars. || Interest: About $515 || 
+Can you manage one fifty? Then it's about sixteen months, and roughly three hundred fifteen in interest. || $150 a Month: About 16 Months || compare
+Same debt. Same rate. The only thing that changed is one number you chose. || You Choose the Number || tick
+[Shortcut | pocket watch and a coin]
+Here's a shortcut you can do in your head. Take the balance, multiply by the APR, divide by twelve. || Balance × APR ÷ 12 || big
+Two thousand, times twenty two percent, is four hundred forty. || $2,000 × 22% = $440 || calc:2000*0.22=440
+Divide by twelve, and it's about thirty seven dollars a month. || $440 ÷ 12 = $36.67 || calc:440/12=36.67
+That's your stand-still number. Pay less than that, and the debt grows. Pay more, and it shrinks. || Your Stand-Still Number || big
+So before you decide what to pay, find your stand-still number. Then beat it by as much as you can. || Beat Your Stand-Still Number || tick
+[Two cards | two plain cards side by side]
+What if you have more than one card? There are two famous methods. || More than One Card? || big
+(gap)
+Number one, the avalanche. Extra money goes to the card with the highest rate. || Avalanche: Highest Rate First || list:1
+On paper, this one saves the most interest. || Saves the Most Money || tick
+(gap)
+Number two, the snowball. Extra money goes to the smallest balance. || Snowball: Smallest Balance First || list:2
+You close one card quickly, and that win keeps you going. || Quick Win, More Motivation || tick
+Let's compare. Card A, three thousand at twenty six percent. Card B, eight hundred at eighteen percent. || A: $3,000 at 26%. B: $800 at 18% || compare
+Card A costs you sixty five dollars a month in interest. || $3,000 × 26% ÷ 12 = $65 || calc:3000*0.26/12=65
+Card B costs you twelve. || $800 × 18% ÷ 12 = $12 || calc:800*0.18/12=12
+Avalanche says attack A. Snowball says clear B first. || Avalanche: A. Snowball: B || compare
+Which is better? The one you'll actually finish. || The One You'll Finish || big
+Either way, keep paying at least the minimum on every other card. A missed payment can mean a late fee and a hit to your credit. || Never Skip a Minimum || warn
+[Grace period | calendar with a due date]
+Now, how do people use cards and pay zero interest? The grace period. || How to Pay $0 Interest || big
+If you pay your full statement balance by the due date, most cards charge no interest on purchases. || Full Statement Balance = $0 Interest || tick
+But carry even a small balance over, and you can lose that grace period. || Carry a Balance, Lose the Grace || warn
+Then new purchases may start collecting interest from the day you buy. || Interest from Day One || 
+And cash advances usually have no grace period at all. Plus a fee. Avoid them if you can. || Cash Advance: Fee + Interest || warn
+[Action | phone on a table with a bank app style screen]
+Three things to do today. || Do This Today || big
+(gap)
+One. Look at your statement. In the US it must show a minimum payment warning, with how long payoff takes. || Find the Minimum Payment Warning || list:1
+(gap)
+Two. Work out your stand-still number for each card. || Find Your Stand-Still Number || list:2
+(gap)
+Three. Set autopay to a fixed amount above it, not to the minimum. || Autopay a Fixed Amount || list:3
+And call the number on your card and ask for a lower rate. The answer can be no. It costs you nothing to ask. || Ask for a Lower Rate || tick
+If the debt already feels too heavy, a nonprofit credit counselor can help you build a plan. || Need Help? Nonprofit Counselor || 
+[Close | open window, morning light on a clean desk]
+Remember this. The minimum payment keeps the account in good standing. It isn't designed to set you free. || Minimum Isn't Freedom || big
+Balance, times APR, divided by twelve. Then beat it. || Balance × APR ÷ 12. Beat It || big
+What's your stand-still number? You can keep it private. Just write done when you've found it. || Comment "Done" || 
+Next time, the five things inside your credit score, and the one people get wrong. || Next: Your Credit Score || 
+Subscribe, and I'll see you there. || Subscribe || big

@@ -1,0 +1,102 @@
+# title: Umbrella Insurance: $1 Million of Protection, and Who Actually Needs It
+# desc: How umbrella liability works on top of auto and home, the cost per million, required underlying limits, a worked claim, and who may not need one. Example prices. Educational only.
+# short: 1-6,15-26
+# src: https://content.naic.org/consumer/homeowners-insurance ; https://content.naic.org/consumer/auto-insurance.htm
+[Hook | rainy intersection, traffic light turning red]
+You look down at your phone for two seconds. The light turns red. || Two Seconds || big
+Three people are hurt. Their medical bills and lost wages come to nine hundred thousand dollars. || $900,000 in Damages || big
+Your car insurance covers three hundred thousand. And stops. || Car Insurance: $300,000 || compare
+So who pays the other six hundred thousand? || Who Pays $600,000? || calc:900-300=600
+Your savings. Possibly your house. Maybe part of your future paychecks. || Savings, House, Paychecks || warn
+Unless you own a boring little policy called an umbrella. || Unless You Own an Umbrella || big
+This is Jeeva, welcome to Wallet and Wall Street. Education only, not insurance or legal advice. || Wallet & Wall Street || big
+[How | small umbrella under a much larger umbrella]
+Here's how it works. Your car and home policies are the small umbrella. || Car and Home: the Small Umbrella || big
+When a covered claim soaks through them, the big one opens. || The Big One Opens After || flow
+It doesn't pay for your car, or your kitchen. It pays other people, when you're legally responsible. || Pays Others, Not You || compare
+It can also help with lawyers, and sometimes with things basic policies skip, like certain libel claims. || Lawyers, Some Libel Claims || list
+[Claim | stack of coins filling two containers]
+Let's replay that crash with a one million dollar umbrella. || Replay with an Umbrella || big
+Damages, nine hundred thousand. Your auto policy pays the first three hundred. || Auto Pays: $300,000 || list:1
+The umbrella pays the next six hundred. || Umbrella Pays: $600,000 || calc:900-300=600
+You keep your savings. You keep the house. And four hundred thousand of the umbrella is still unused. || $400,000 Still Unused || calc:1000-600=400
+Same crash. Completely different life afterwards. || Same Crash, Different Life || big
+[Price | small coffee cup beside a large umbrella]
+What does that cost? As an example, say two hundred forty dollars a year. || Example: $240 a Year || big
+That's twenty a month. || $240 ÷ 12 = $20 a Month || calc:240/12=20
+For one million dollars of cover. That is about twenty four cents for every thousand dollars. || $240 ÷ 1,000 = 24¢ per $1,000 || calc:240/1000=0.24
+Each extra million is often cheaper than the first. || Extra Millions Often Cost Less || tick
+Why so cheap? Because it rarely has to pay. It's built for the rare, enormous day. || Rare, but Enormous || compare
+[Catch | two steps that must be climbed first]
+Now the catch. You can't just buy the big umbrella. You need a strong small one first. || The Catch || big
+Insurers usually require higher limits on your car and home. For example, two hundred fifty thousand per person, five hundred per accident. || Higher Limits Required First || list
+If you carry fifty, one hundred, you'd have to raise that. Say it costs one hundred eighty more a year. || Raising Limits: +$180 a Year || 
+So the real price is two forty plus one eighty. Four hundred twenty a year. || $240 + $180 = $420 || calc:240+180=420
+Thirty five dollars a month, for all of it. That's the number to judge. || $420 ÷ 12 = $35 a Month || calc:420/12=35
+And if you let the lower policy lapse, there can be a gap that you pay yourself. || Lower Policy Lapses = You Pay the Gap || warn
+[Who | five icons: teen driver, pool, dog, rental, coach whistle]
+Who should at least get a quote? || Who Should Get a Quote? || big
+(gap)
+A teen driver in the house. || Teen Driver || list:1
+(gap)
+A pool, a trampoline, or a treehouse. || Pool or Trampoline || list:2
+(gap)
+A dog. Even a sweet one. || A Dog || list:3
+(gap)
+A rental property, or guests who pay to stay. || Rental Property || list:4
+(gap)
+Someone who coaches, volunteers, or posts opinions online for a big audience. || Coach, Board Member, Big Audience || list:5
+And a simple math test. Add your savings, investments, and home equity. || Savings + Investments + Home Equity || big
+Say fifty, plus one hundred fifty, plus two hundred thousand. Four hundred thousand. || $50k + $150k + $200k = $400k || calc:50+150+200=400
+If your liability limit is lower than that number, you have something to protect. || Limit Below That? Look Closer || warn
+[Income | paycheck with a small slice marked]
+I don't own much, so nobody would sue me. Careful. || "I Don't Own Much" || big
+In many states, a judgment can reach part of your future wages, sometimes for years. || Future Wages can be Reached || warn
+A young nurse with ten thousand dollars saved, and forty years of income ahead, has more at risk than it looks. || Forty Years of Income || compare
+[Who not | person renting with a bus pass]
+And who may not need one today? || Who May Not Need it? || big
+No car, no property, no big exposure. Strong renters liability may be enough for now. || No Car, No Property: Maybe Later || tick
+If you're skipping health insurance, or have no emergency fund, fix those first. || Fix the Bigger Holes First || tick
+[Not covered | crossed out icons: business, own injury, on purpose]
+What it won't do. || What it Won't Do || big
+(gap)
+It won't cover your own injuries. || Your Own Injuries || list:1
+(gap)
+It won't cover business activities. That needs its own policy. || Business Activities || list:2
+(gap)
+It won't cover harm done on purpose. || Intentional Harm || list:3
+(gap)
+And it may not cover certain vehicles, or some dog breeds. Read the exclusions page. || Some Vehicles, Some Breeds || list:4
+[Claim steps | phone, camera and a closed mouth icon]
+If the bad day comes, four rules. || If it Happens: 4 Rules || big
+(gap)
+Help people first, and call emergency services. || Help First, Call 911 || list:1
+(gap)
+Take photos, names, and witness numbers. || Photos, Names, Witnesses || list:2
+(gap)
+Be polite, and stick to the facts. Don't argue about fault at the roadside. || Facts Only, No Arguments || list:3
+(gap)
+Tell your insurers quickly. Both of them. Car first, and umbrella too. || Tell Both Insurers || list:4
+[Stack | price tags growing by one small step each]
+How much should you buy? A common starting point is your net worth, rounded up to the next million. || Net Worth, Rounded Up || big
+House equity, savings, and investments add up to seven hundred thousand? Look at one million. || $700,000 → $1 Million || compare
+[Myths | two crossed sticky notes]
+Two myths. || 2 Myths || big
+(gap)
+Myth one. Umbrellas are for millionaires. No. They're for people who can't afford a million dollar mistake. || For Millionaires? No || list:1
+(gap)
+Myth two. Full coverage includes this. No. As we saw, full coverage is only a nickname. || "Full Coverage" Includes it? No || list:2
+[Action | phone call with a list of three questions]
+One phone call. Three questions. || 1 Call, 3 Questions || big
+(gap)
+One. What are my liability limits today, on car and home? || My Limits Today? || list:1
+(gap)
+Two. What would it cost to raise them, plus add one million on top? || Total Cost, All Together? || list:2
+(gap)
+Three. Does it include uninsured motorist cover, for when the other driver has nothing? || Uninsured Motorist Included? || list:3
+Write the total down. Then decide with a number, not a feeling. || Decide with a Number || tick
+[Close | dry sidewalk, folded umbrella by the door]
+You don't buy an umbrella because it's raining. You buy it because one day, it might pour. || One Day, it Might Pour || big
+Do you know your liability limit without looking? Yes, or no. || Know Your Limit? Yes or No || big
+Next time, a car loan. Forty eight months or seventy two? One of them can leave you owing more than the car is worth. || Next: 48 or 72 Months? || 
+Subscribe, and I'll see you there. || Subscribe || big

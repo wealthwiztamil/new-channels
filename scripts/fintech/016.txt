@@ -1,0 +1,205 @@
+# title: 200 பக்க Document-ஐ 10 Minutes-ல படிக்கிறது எப்படி? | NISM V-A Unit 5
+# desc: NISM Series V-A Unit 5 part 1: SID, SAI and KIM explained with a marriage biodata story, what each contains, update timelines, a 10 minute reading order, red flags, memory tricks and practice questions.
+# short: 1-7,22-36
+# src: https://www.nism.ac.in/curriculum-mutual-fund-distributors/ ; https://www.sebi.gov.in/sebi_data/mutualfundfile/sep-2026/1789024197462.pdf ; https://bullwiser.com/nism-va/chapter-5-scheme-related-information/
+[Hook | thick stack of paper beside a small cup of tea]
+Read all scheme related documents carefully. இந்த line-ஐ எத்தனை times கேட்டிருப்பீங்க? || "Read All Documents Carefully" || big
+உண்மையை சொல்லுங்க. ஒரு முறையாவது படிச்சிருக்கீங்களா? || Ever Read One? Honestly? || quiz:No
+(gap)
+நிறைய பேர் படிக்கிறது இல்ல. ஏன்னா அது 100 pages, 200 pages இருக்கும். || Because it's 200 Pages || big
+ஆனா அதுல நமக்கு வேண்டியது, சுமார் 8 pages தான்! || You Need only about 8 Pages! || big
+அந்த 8 pages எங்க இருக்கு? 10 minutes-ல எப்படி படிக்கிறது? || Where are They? || big
+இதை கத்துக்கிட்டா, exam marks-ம் வரும், பணமும் பத்திரம். || Exam Marks + Safer Money || tick
+This is Jeeva, welcome to Tamil Fintech! || Tamil Fintech || big
+இது ஒரு educational video மட்டும் தான். எந்த fund-ஐயும் recommend பண்ணல. || Educational Video Only ||
+NISM Series 5A, Unit 5. Scheme related information. || Unit 5: Scheme Related Information || big
+இன்னைக்கு நாம 4 things பார்க்கப் போறோம். || Today: 4 Things || big
+(gap)
+Number 1, 3 documents. SID, SAI, KIM. || SID, SAI, KIM || list:1
+(gap)
+Number 2, எப்போ update ஆகும்? || When are They Updated? || list:2
+(gap)
+Number 3, 10 minutes reading trick. || 10 Minute Reading Trick || list:3
+(gap)
+Number 4, exam questions. || Exam Questions || list:4
+(gap)
+[1 Story | marriage broker with folders on a wooden bench]
+Number 1. ஒரு கல்யாண கதை. உங்க வீட்டுக்கு ஒரு வரன் வந்திருக்கு. || A Marriage Proposal || big
+முதல்ல என்ன கேட்பீங்க? மாப்பிள்ளையோட விவரம். படிப்பு, வேலை, குணம், பழக்கம். || First: About the Groom || list:1
+அது தான் SID. Scheme Information Document. || SID = About This Scheme || big
+அடுத்து, குடும்பத்தை பத்தி கேட்பீங்க. அப்பா யார், சொந்த ஊர் எது, வழக்கு ஏதாவது இருக்கா? || Next: About the Family || list:2
+அது தான் SAI. Statement of Additional Information. || SAI = About the Fund House || big
+கடைசியா, broker ஒரு பக்க biodata கொடுப்பார். முக்கியமானது மட்டும். || A One Page Biodata || list:3
+அது தான் KIM. Key Information Memorandum. || KIM = the Short Biodata || big
+மாப்பிள்ளை SID. குடும்பம் SAI. Biodata KIM. முடிஞ்சது! || Groom, Family, Biodata || compare
+[Count | one family tree with many children]
+ஒரு exam trick இங்க இருக்கு. ஒரு fund house-ல 40 schemes இருக்கு. எத்தனை SID? || 40 Schemes: How Many SIDs? || quiz:40
+(gap)
+40. ஒவ்வொரு மாப்பிள்ளைக்கும் தனி விவரம். || 40: One for Each Scheme || tick
+(gap)
+எத்தனை SAI? || How Many SAIs? || quiz:1
+(gap)
+ஒண்ணு தான்! 40 பசங்க இருந்தாலும், குடும்பம் ஒண்ணு தானே. || Just 1: Same Family! || big
+KIM-ம் 40. ஆனா ஒரு விஷயம். Application form கூடவே KIM இருக்கணும். அது கட்டாயம். || KIM Must Go with Every Form || warn
+[SID inside | open document with coloured tabs]
+SID உள்ள என்ன இருக்கும்? 2 sections. || Inside the SID: 2 Sections || big
+(gap)
+Section 1, உங்களுக்கு நேரடியா வேண்டியது. || Section 1: What You Need || list:1
+Fund-ஓட நோக்கம், பணம் எங்க போகும், fund manager யார், risk எவ்வளவு, fees எவ்வளவு. || Goal, Allocation, Manager, Risk, Fees || list
+(gap)
+Section 2, ஆழமான விவரம். || Section 2: Deeper Details || list:2
+Risk factors, investment limits, NAV கணக்கு போடுற முறை, fundamental attributes. || Risks, Limits, NAV Method, Attributes || list
+முதல்ல Section 1. நேரம் இருந்தா Section 2. || Start with Section 1 || tick
+[SAI inside | company registers and a court hammer]
+SAI உள்ள? குடும்ப விவரம். || Inside the SAI || big
+Sponsor யார், trustees யார், AMC directors யார். || Sponsor, Trustees, Directors || list:1
+Custodian, RTA, auditor. || Custodian, RTA, Auditor || list:2
+முதலீட்டாளர் உரிமைகள், வரி விவரம். || Investor Rights, Tax || list:3
+அப்புறம் முக்கியமா, அந்த company மேல வழக்கு, அபராதம் ஏதாவது இருக்கா. || Penalties, Pending Cases || warn
+வரன் நல்லா இருந்தாலும், குடும்பத்தோட பழைய கதையும் தெரியணும்ல? || Check the Family History Too || compare
+[Who approves | official stamp crossed out over a document]
+ஒரு பெரிய தப்பான நம்பிக்கை. SEBI, SID-ஐ approve பண்ணிட்டா, fund safe-ஆ? || SEBI Approved = Safe? || quiz:No
+(gap)
+இல்ல! SID முதல் பக்கத்துலயே எழுதியிருக்கும். SEBI, இதை approve பண்ணலை, இதோட சரி, தவறுக்கு certificate கொடுக்கலை-னு. || SEBI doesn't Approve or Certify it! || warn
+SID-ஐ தயார் பண்ணி, உண்மை-னு கையெழுத்து போடுறது AMC. SEBI கிட்ட file பண்ணுவாங்க. || The AMC Prepares and Vouches || flow
+Exam-ல இது அடிக்கடி வர்ற trap. கவனம்! || A Favourite Exam Trap || warn
+[2 Update | wall calendar with March and September circled]
+Number 2. இந்த documents எப்போ update ஆகும்? || When are They Updated? || big
+SID, KIM. வருஷத்துக்கு ரெண்டு முறை. || SID, KIM: Twice a Year || big
+September முடிஞ்சு 1 month-க்குள்ள. March முடிஞ்சு 1 month-க்குள்ள. || Within 1 Month of September and March End || flow
+அதாவது October 31, April 30. || By 31 October and 30 April || tick
+SAI? வருஷத்துக்கு ஒரு முறை. March முடிஞ்சு 3 months-க்குள்ள. || SAI: Within 3 Months of March End || big
+அதாவது June 30. || By 30 June || tick
+Memory trick. மாப்பிள்ளை அடிக்கடி மாறுவார். Half year. குடும்பம் மெதுவா தான் மாறும். One year. || Groom: Half Yearly. Family: Yearly || compare
+நடுவுல ஏதாவது மாறினா? Addendum. ஒரு சின்ன இணைப்பு பக்கம். || Changes in Between: Addendum || big
+கல்யாண பத்திரிகையில நேரம் மாறினா, ஒரு sticker ஒட்டுவாங்களே. அதே தான்! || Like a Sticker on the Invitation || compare
+[Dates | calendar with question marks]
+ஒரு date calculation. || Date Practice || big
+இன்னைக்கு 15 May. நீங்க பார்க்கிற SID-ல, September data தான் இருக்கு. சரியா? || 15 May, but September Data: OK? || quiz:No
+(gap)
+தப்பு! April 30-க்குள்ள, March data-ஓட புது SID வந்திருக்கணும். || March Data was Due by 30 April || warn
+Website-ல latest version இருக்கும். அதை download பண்ணுங்க. || Get the Latest from the Website || tick
+[3 Reading | stopwatch beside a phone and a pen]
+Number 3. 10 minutes reading trick. Phone-ல stopwatch போடுங்க. || 10 Minutes. Start! || big
+SID, PDF-ஆ இருக்கும். Search box-ல word type பண்ணி தேடுங்க. Scroll பண்ணாதீங்க. || Don't Scroll. SEARCH || tick
+(gap)
+Minute 1, first page. Product label, risk-o-meter. யாருக்கு இந்த fund-னு அங்கயே எழுதியிருக்கும். || Min 1: Product Label, Riskometer || list:1
+(gap)
+Minute 2, 3. Asset allocation-னு search பண்ணுங்க. ஒரு table வரும். || Min 2-3: "Asset Allocation" || list:2
+Equity minimum எவ்வளவு, maximum எவ்வளவு? || Minimum? Maximum? || flow
+(gap)
+Minute 4, benchmark. யாரோட போட்டி போடுறாங்க? || Min 4: "Benchmark" || list:3
+(gap)
+Minute 5, fund manager. எத்தனை years அனுபவம், எப்போ இருந்து இந்த fund-ல இருக்கார்? || Min 5: "Fund Manager" || list:4
+(gap)
+Minute 6, load. சீக்கிரம் வித்தா எவ்வளவு பிடிப்பாங்க? || Min 6: "Exit Load" || list:5
+(gap)
+Minute 7, expense. வருஷத்துக்கு fees எவ்வளவு? || Min 7: "Expenses" || list:6
+(gap)
+Minute 8, 9. Risk factors. Scheme specific-னு இருக்கிறதை மட்டும் படிங்க. || Min 8-9: "Scheme Specific Risk" || list:7
+(gap)
+Minute 10. ஒரு paper-ல, ஒரே line-ல எழுதுங்க. இந்த fund என்ன பண்ணுது? || Min 10: Write it in ONE Line || list:8
+ஒரே line-ல எழுத முடியலனா, உங்களுக்கு புரியல. புரியாததுல பணம் போடாதீங்க! || Can't Write it? Don't Buy it! || warn
+[Words | dictionary open with a magnifying glass]
+SID-ல வர்ற 6 பயமுறுத்துற words. அர்த்தம் ரொம்ப simple. || 6 Scary Words, Made Simple || big
+(gap)
+Open ended. எப்போ வேணாலும் உள்ள வரலாம், வெளிய போகலாம். Bus stand மாதிரி. || Open Ended: a Bus Stand || list:1
+(gap)
+Close ended. ஒரு முறை ஏறினா, கடைசி station வரைக்கும். Non stop train மாதிரி. || Close Ended: a Non Stop Train || list:2
+(gap)
+Direct plan. நீங்களே நேரா வாங்குறது. Commission இல்ல. || Direct Plan: No Commission || list:3
+(gap)
+Regular plan. Distributor உதவியோட வாங்குறது. அவரோட commission, expense-ல இருக்கும். || Regular Plan: with a Distributor || list:4
+(gap)
+Growth option. லாபம் உள்ளயே இருந்து வளரும். || Growth: Profit Stays and Grows || list:5
+(gap)
+IDCW. உங்க பணத்துல இருந்தே, கொஞ்சம் உங்களுக்கு எடுத்து கொடுக்கிறது. || IDCW: Paid Out from Your Own Money || list:6
+IDCW extra வருமானம் இல்ல. NAV அந்த அளவு குறையும்! || NAV Falls by That Much! || warn
+Example. NAV 50, IDCW 3 rupees. அடுத்து NAV 47. || ₹50 − ₹3 = ₹47 || calc:50-3=47
+[Plans | two identical trees, one with a slightly thicker trunk]
+Direct, regular difference எவ்வளவு? Calculation பார்க்கலாம். || Direct vs Regular in Rupees || big
+1 lakh rupees, 10 years. Direct 12%, regular 11%-னு கற்பனை பண்ணுங்க. || ₹1 Lakh, 10 Years: 12% vs 11% || big
+Direct-ல சுமார் 3 lakh 10 thousand. || Direct: ₹3,10,585 || calc:100000*1.12**10=310585
+Regular-ல சுமார் 2 lakh 84 thousand. || Regular: ₹2,83,942 || calc:100000*1.11**10=283942
+Difference சுமார் 26,600 rupees. || Gap: ₹26,643 || calc:310585-283942=26643
+அப்போ regular தப்பா? இல்ல. நல்ல distributor, market விழும்போது உங்களை பயந்து விக்க விடாம காப்பாத்துவார். || Good Advice at a Bad Time is Worth it || compare
+எதுவும் தெரியாம கொடுக்கிறதும், தெரிஞ்சு கொடுக்கிறதும் வேற. || Know What You Pay For || tick
+[Example | hand writing on a notebook page]
+ஒரு example. ஒரு கற்பனை fund. || Example: an Imaginary Fund || big
+Asset allocation, equity 65% to 80%, debt 20% to 35%. || Equity 65-80%, Debt 20-35% || compare
+என்ன category? || Which Category? || quiz:Aggressive Hybrid
+(gap)
+Aggressive hybrid. Unit 2-ல படிச்சோமே! || Aggressive Hybrid Fund || tick
+Exit load, 1 year-க்குள்ள வித்தா 1%. || Exit Load: 1% within 1 Year || big
+50,000 rupees போட்டு, 8 months-ல 54,000 ஆகிடுச்சு. வித்தா கையில எவ்வளவு? || ₹54,000, Sold at 8 Months = ? || quiz:₹53,460
+(gap)
+Load, விக்கிற மதிப்புல தான். 54,000-ல 1%, 540. || 54,000 × 1% = ₹540 || calc:54000*0.01=540
+கையில 53,460. || ₹54,000 − ₹540 = ₹53,460 || calc:54000-540=53460
+Trap. போட்ட 50,000-ல 1% இல்ல. || Not 1% of ₹50,000! || warn
+ஒரே line. பெரும்பாலும் shares, கொஞ்சம் பாதுகாப்பு, 1 year-க்கு மேல இருக்கணும். || Mostly Shares, Some Safety, Stay Over a Year || big
+[Flags | red flags stuck on document pages]
+SID-ல கவனிக்க வேண்டிய 3 red flags. || 3 Red Flags || big
+(gap)
+First, fund பேர் ஒண்ணு, asset allocation வேற. || Name and Allocation don't Match || list:1
+(gap)
+Second, உங்க goal-ஐ விட risk அதிகம். 1 year-ல வேண்டிய பணத்துக்கு, very high risk fund. || Risk Higher than Your Goal || list:2
+(gap)
+Third, agent சொன்னதும், SID-ல இருக்கிறதும் வேற வேற. || Agent Says One, SID Says Another || list:3
+அப்போ யாரை நம்பணும்? SID-ஐ தான். வாய்ல சொன்னது சட்டப்படி நிக்காது. || Trust the SID, not the Talk || big
+[Job | distributor and customer at a table with a printed sheet]
+நீங்க distributor ஆனா, இதை எப்படி use பண்றது? || As a Distributor || big
+Customer வர்றதுக்கு முன்னாடி, அந்த ஒரு line-ஐ தயார் பண்ணுங்க. || Prepare Your One Line || list:1
+Form கொடுக்கும்போது, KIM-ஐயும் கொடுங்க. || Give the KIM with the Form || list:2
+SID, SAI வேணும்னு கேட்டா, free-யா கொடுக்கணும். Link அனுப்பினாலும் போதும். || SID, SAI on Request, Free || list:3
+இப்படி பண்றவர் கிட்ட தான் customer திரும்ப வருவார். || That's How Trust Grows || tick
+[Role play | worried uncle and a young distributor]
+Role play. நீங்க distributor. நான் customer. || Role Play || big
+(gap)
+Customer. தம்பி, SEBI approve பண்ண fund தானே? நஷ்டம் வராதுல்ல? || "SEBI Approved, so No Loss?" || quiz:?
+(gap)
+பதில். SEBI rules போடும் சார். ஆனா fund-க்கு guarantee கொடுக்காது. SID முதல் பக்கத்துலயே இருக்கு, பாருங்க. || "SEBI Sets Rules, not Guarantees" || tick
+(gap)
+Customer. இவ்வளவு பெரிய book-ஐ யார் படிக்கிறது? || "Who Reads All This?" || quiz:?
+(gap)
+பதில். 10 minutes கொடுங்க சார். சேர்ந்து 8 இடம் பார்க்கலாம். || "Give Me 10 Minutes. We'll Read 8 Spots" || tick
+(gap)
+Customer. எனக்கு ஒரே line-ல சொல்லு. || "Tell Me in One Line" || quiz:?
+(gap)
+பதில். நீங்க ஏற்கனவே எழுதி வச்ச அந்த line! || Your One Line! || big
+[Compare two | two documents side by side with coloured markers]
+ரெண்டு fund-ஐ ஒப்பிட, SID எப்படி உதவும்? ஒரு practice. || Comparing 2 Funds with the SID || big
+Fund X. Equity 80 to 100%. Benchmark, Nifty 500. Load, 1 year 1%. || Fund X: Equity 80-100%, Nifty 500 || list:1
+Fund Y. Equity 65 to 100%, வெளிநாட்டு shares 35% வரைக்கும். || Fund Y: Equity 65-100%, Foreign Up to 35% || list:2
+பேர் ரெண்டுக்கும் கிட்டத்தட்ட ஒண்ணு தான். ஆனா Y-ல, rupee, dollar ஏத்த இறக்கமும் சேரும். || Y Also has Currency Risk! || big
+இது advertisement-ல வராது. SID-ல தான் வரும். || Ads Won't Say it. The SID Will || tick
+பாருங்க, 2 lines படிச்சதுக்கே எவ்வளவு பெரிய difference தெரியுது! || 2 Lines, a Big Difference! || big
+[4 Questions | exam sheet with a pencil]
+Number 4. Exam questions. Pause பண்ணி பதில் சொல்லுங்க. || Exam Time! || big
+(gap)
+Question 1. Sponsor, trustees பத்தின முழு விவரம் எதுல இருக்கும்? SID, SAI, KIM. || Q1. Sponsor, Trustee Details? || quiz:SAI
+(gap)
+SAI. குடும்ப விவரம். || SAI || tick
+(gap)
+Question 2. Application form கூட கண்டிப்பா இருக்க வேண்டியது? || Q2. Must Go with the Form? || quiz:KIM
+(gap)
+KIM. || KIM || tick
+(gap)
+Question 3. SAI எப்போ update ஆகணும்? || Q3. SAI Update? || quiz:3 Months
+(gap)
+Financial year முடிஞ்சு 3 months-க்குள்ள. || Within 3 Months of Year End || tick
+(gap)
+Question 4. SID-ல இருக்கிறது உண்மை-னு யார் பொறுப்பு? SEBI, AMFI, AMC. || Q4. Who Vouches for the SID? || quiz:AMC
+(gap)
+AMC. SEBI இல்ல! || The AMC || tick
+(gap)
+Question 5. ஒரு fund house-ல 25 schemes. மொத்தம் எத்தனை SID, SAI? || Q5. 25 Schemes: SIDs + SAIs? || quiz:25 + 1
+(gap)
+25 SID, 1 SAI. || 25 SIDs, 1 SAI || calc:25+1=26
+[Close | small neat page beside the thick stack]
+Summary. SID மாப்பிள்ளை. SAI குடும்பம். KIM biodata. || Groom, Family, Biodata || compare
+SID, KIM half yearly. SAI yearly. || Half Yearly, Half Yearly, Yearly || list
+Scroll இல்ல, search. 10 minutes போதும். || Search, 10 Minutes || tick
+இது educational video மட்டும் தான். முதலீடு பண்றதுக்கு முன்னாடி, SEBI registered adviser கிட்ட கேளுங்க. || Educational Only. Consult a SEBI Registered Adviser ||
+Homework. ஒரு SID-ஐ download பண்ணி, அந்த ஒரு line-ஐ comment-ல எழுதுங்க. || Homework: Your One Line || big
+அடுத்த video-ல, NFO. 10 rupees-க்கு கிடைக்குது-னா, அது cheap-ஆ? || Next: NFO at ₹10. Cheap? ||
+Subscribe and Follow பண்ண மறக்காதீங்க. Thank you! || Subscribe & Follow || big

@@ -1,0 +1,97 @@
+# title: The College Account That Can Become a Retirement Account
+# desc: 529 plans explained with 2026 and 2027 rules: tax free growth in numbers, what counts, the $35,000 Roth IRA rollover, grandparents and FAFSA, state tax breaks and common mistakes. Educational only.
+# short: 1-6,12-26
+# src: https://www.irs.gov/newsroom/529-plans-questions-and-answers ; https://www.fidelity.com/learning-center/wealth-management-insights/529-superfunding
+[Hook | baby shoes beside a graduation cap]
+A baby is born. Grandma skips the giant teddy bear. || Grandma Skips the Teddy Bear || big
+She opens an account with one hundred dollars instead. || She Opens an Account: $100 || big
+Eighteen years later, it pays for college. And if there's no college? Part of it can become a retirement account. || No College? It can Become Retirement || big
+It's called a five twenty nine plan. || The 529 Plan || big
+And one mistake with it costs parents thousands. We'll get there. || One Costly Mistake || warn
+This is Jeeva, welcome to Wallet and Wall Street. Education only, not tax advice. || Wallet & Wall Street || big
+[What | glass jar with a graduation cap lid]
+Think of a jar with a school sticker on it. || A Jar with a School Sticker || compare
+You put in money you've already paid tax on. || After Tax Money In || list:1
+It grows inside, with no tax each year. || Grows without Yearly Tax || list:2
+And if you spend it on education, there's no federal tax coming out. || Out for Education: No Federal Tax || list:3
+Many states add their own tax break on top. || Many States Add a Tax Break || tick
+[Numbers | calculator beside a growing plant]
+Let's put numbers on it. Two hundred dollars a month, from birth. || $200 a Month from Birth || big
+Six percent a year, for eighteen years. || 6%, 18 Years || big
+You put in forty three thousand two hundred. || You Put In: $43,200 || calc:200*12*18=43200
+It grows to about seventy seven thousand five hundred. || Grows to: $77,471 || calc:200*(1.005**216-1)/0.005=77471
+Growth, about thirty four thousand. || Growth: $34,271 || calc:77471-43200=34271
+In a normal account, at fifteen percent, the tax on that could be over five thousand dollars. Here, zero. || Tax Saved: about $5,141 || calc:34271*0.15=5141
+Now, what if you start when the child is ten? || Start at Age 10? || big
+Same two hundred a month gives about twenty four thousand six hundred. || 8 Years: $24,566 || calc:200*(1.005**96-1)/0.005=24566
+The first ten years did most of the work. || The Early Years Do the Work || big
+[Counts | books, laptop, dorm bed, tool belt]
+What counts as education? More than college. || What Counts? || big
+Tuition, fees, books, and a computer. || Tuition, Books, Computer || list:1
+Housing and food, if the student is at least half time. || Housing, Food (Half Time or More) || list:2
+Trade schools and registered apprenticeships. Even the tools. || Trade School, Apprenticeship Tools || list:3
+And since twenty twenty six, up to twenty thousand dollars a year for school before college. || K-12: Up to $20,000 a Year || list:4
+Careful. Not every state follows that last rule. || States may Differ || warn
+Doesn't count? Travel home, health insurance, and the gym. || Not: Travel, Insurance, Gym || warn
+[No college | two paths, one to a campus, one to a workshop]
+The big fear. What if my kid doesn't go? || "What if They Don't Go?" || big
+You have four doors. || 4 Doors || big
+(gap)
+Door one. Change the name to a brother, a sister, a cousin, or yourself. || Change the Beneficiary || list:1
+(gap)
+Door two. Wait. There's no federal deadline. Maybe graduate school. || Wait. No Federal Deadline || list:2
+(gap)
+Door three. The big one. Move some of it to the child's Roth I R A. || Roll into a Roth IRA || list:3
+(gap)
+Door four. Take it out. You pay income tax, plus ten percent. But only on the growth, never on what you put in. || Withdraw: Tax + 10% on Growth Only || list:4
+Take out ten thousand, of which four thousand is growth. The penalty is four hundred. || $4,000 × 10% = $400 || calc:4000*0.10=400
+Plus income tax on that four thousand. Annoying. Not a disaster. || Annoying, not a Disaster || compare
+[Roth | jar pouring into a second jar labelled later]
+Let's open door three. || Door 3: The Roth Move || big
+The lifetime limit is thirty five thousand dollars, per child. || Lifetime Limit: $35,000 || list:1
+The account must be at least fifteen years old. || Account 15+ Years Old || list:2
+Money added in the last five years can't move. || Last 5 Years' Money Must Wait || list:3
+And each year, you can only move up to the normal Roth limit. In twenty twenty seven, seventy five hundred. The child needs earned income too. || Max a Year: $7,500 (2027) || list:4
+Thirty five thousand divided by seventy five hundred. About five years. || $35,000 ÷ $7,500 = 5 Years || calc:35000/7500=4.67
+Say it's done by twenty seven, and grows at seven percent until sixty seven. About five hundred twenty four thousand dollars. || $35,000 at 7% for 40 Years ≈ $524,000 || calc:35000*1.07**40=524106
+From a jar with a school sticker. || From a School Jar! || big
+So open the account early. Even with twenty five dollars. The fifteen year clock starts that day. || Start the 15 Year Clock Early || tick
+[Aid | aid form with parent and grandparent icons]
+Does it hurt financial aid? A little, less than people fear. || Hurts Financial Aid? A Little || big
+A parent's account counts for at most about five point six percent. || Parent's 529: Max 5.64% Counts || big
+Ten thousand dollars saved could lower aid by up to five hundred sixty four. || $10,000 → Up to $564 || calc:10000*0.0564=564
+And a grandparent's account isn't reported on the federal form any more. || Grandparent's: not on the FAFSA || tick
+Some private colleges use a different form that may still ask. || Some Private Colleges may Ask || warn
+[Mistake | child piggy bank ahead of an empty retirement jar]
+Now, the costly mistake. || The Costly Mistake || warn
+Saving for college before your own retirement. || College Before Retirement || big
+There are loans, grants, and scholarships for school. Nobody lends you money to retire. || Nobody Lends You a Retirement || big
+Think of the airplane mask. Yours first, then your child's. || Your Mask First || compare
+So get your employer match. Clear your card debt. Then the jar. || Match → Card Debt → 529 || flow
+[Pick | map with state plans and a price tag]
+Choosing a plan? Check three things. || Choose a Plan: 3 Checks || big
+(gap)
+One. Does your own state give a tax break? If not, you can use almost any state's plan. || Your State's Tax Break || list:1
+(gap)
+Two. The fees. Under a quarter percent is easy to find. || Fees Under 0.25% || list:2
+(gap)
+Three. An age based option. It turns safer as college gets closer. || Age Based Option || list:3
+Investments can fall. So money you need next year shouldn't be in stocks. || Need it Next Year? Not in Stocks || warn
+[Withdraw | calendar year with a matching receipt]
+When it's time to spend, match the year. || Match the Year || big
+If you pay tuition in December, take the money out in December. Not January. || December Bill, December Withdrawal || tick
+Keep the receipts with your tax papers. || Keep the Receipts || tick
+And leave room for the college tax credit. The first four thousand dollars of tuition may be worth up to twenty five hundred in credit. || Leave $4,000 for the Tax Credit || big
+You can't use the same dollar twice. So pay that part from regular savings, if you qualify. || No Double Dipping || warn
+[Trump accounts | two baby jars with different labels]
+You may also hear about the new children's investment accounts that started in twenty twenty six. || New Kids' Accounts, 2026 || compare
+They're a different jar, with different rules. A five twenty nine is still the one built for school. || Different Jar, Different Rules || compare
+[Gift | birthday card with a small code printed inside]
+One lovely trick. Most plans give you a gift link. || Gift Link || tick
+Next birthday, send it to the family. Twenty dollars instead of one more plastic truck. || $20 Beats a Plastic Truck || big
+Ten relatives, twice a year. Four hundred dollars. || 10 × 2 × $20 = $400 a Year || calc:10*2*20=400
+[Close | graduation cap on the jar, evening light]
+Start small. Start the clock. Your retirement first. || Start Small, Start the Clock || list
+Would you rather get a toy, or a five twenty nine, as a baby? Be honest. || Toy or 529? || big
+Next time, a salesman says, guaranteed income for life. Read page nineteen first. || Next: Annuities ||
+Subscribe, and I'll see you there. || Subscribe || big

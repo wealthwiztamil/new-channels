@@ -1,0 +1,113 @@
+# title: Battery உள்ள Current இல்லவே இல்ல! அப்போ எங்க இருந்து வருது?
+# desc: Battery எப்படி work ஆகுது, phone battery ஏன் சீக்கிரம் தேயுது, mAh calculation, bike battery care, safety. Nattu Boltu.
+# short: 1-6,13-27
+[Hook | small battery cut open, no spark inside]
+Battery-ஐ வெட்டி பார்த்தா, உள்ள current-ஏ இருக்காது! || Cut a Battery: No Current Inside! || big
+பசை மாதிரி ஒரு பொருள், 2 உலோகம். அவ்வளவு தான். || Only Paste and 2 Metals || 
+அப்போ torch எப்படி எரியுது? Phone எப்படி ஓடுது? || Then How does a Torch Glow? || big
+அதோட, உங்க phone battery 2 years-ல ஏன் சீக்கிரம் தீருது? || Why does Your Phone Battery Get Weak? || big
+இன்னைக்கு ரெண்டுக்கும் பதில் பார்க்கலாம். || Two Answers Today || 
+Welcome to Nattu Boltu! || Nattu Boltu || big
+[Water tank | two water tanks joined by a pipe with a small wheel]
+2 தண்ணி தொட்டி நினைச்சுக்கோங்க. ஒண்ணு மேல, ஒண்ணு கீழ. நடுவுல ஒரு குழாய். || 2 Tanks, One High, One Low || compare
+குழாயை திறந்தா, தண்ணி மேல இருந்து கீழ ஓடும். நடுவுல ஒரு சின்ன சக்கரம் வச்சா, அது சுத்தும். || Water Flows, Wheel Turns || flow
+Battery-யும் அதே தான். தண்ணிக்கு பதிலா, electron-ங்கிற சின்ன சின்ன துகள்கள். || Electrons instead of Water || big
+மேல தொட்டி, minus பக்கம். கீழ தொட்டி, plus பக்கம். || Minus = Full Tank, Plus = Empty Tank || compare
+அந்த சக்கரம் தான் உங்க torch bulb! || The Wheel = Your Bulb || big
+மேல தொட்டி காலியானா? Battery தீர்ந்துடுச்சு. || Top Tank Empty = Battery Dead || flow
+Charge பண்றதுனா? ஒரு motor வச்சு, தண்ணியை மறுபடியும் மேல ஏத்துறது! || Charging = Pumping it Back Up || big
+[Inside | cutaway cell, two layers with a separator between]
+இப்போ உள்ள 4 things. || Inside: 4 Things || big
+(gap)
+Number 1, anode. Electron கொடுக்கிற பக்கம். || Anode: Gives Electrons || list:1
+(gap)
+Number 2, cathode. Electron வாங்குற பக்கம். || Cathode: Takes Electrons || list:2
+(gap)
+Number 3, electrolyte. நடுவுல இருக்கிற பசை, இல்ல திரவம். || Electrolyte: the Paste Between || list:3
+(gap)
+Number 4, separator. ரெண்டும் தொட்டுக்காம பிரிக்கிற மெல்லிய சுவர். || Separator: a Thin Wall || list:4
+Chemical reaction நடக்கும்போது, electron உருவாகும். உள்ள வழி இல்ல. அதனால வெளிய இருக்கிற கம்பி வழியா தான் போகணும். || Electrons Must Take the Outside Wire || flow
+அந்த பயணம் தான் current! || That Trip = Current! || big
+வீட்டுலயே பண்ணலாம். ஒரு எலுமிச்சை பழத்துல, ஒரு copper கம்பி, ஒரு zinc ஆணி. சின்ன voltage வரும்! || Lemon + Copper + Zinc = a Tiny Battery! || tick
+[Lithium | phone battery layers with small balls moving]
+உங்க phone-ல இருக்கிறது lithium ion battery. || Phone: Lithium Ion || big
+2 apartment நினைச்சுக்கோங்க. Lithium ஆட்கள், charge ஆகும்போது A building-க்கு போவாங்க. Use பண்ணும்போது B building-க்கு திரும்புவாங்க. || Lithium Moves between 2 Buildings || flow
+ஒவ்வொரு முறை மாறும்போதும், சில பேர் வழியில மாட்டிக்குவாங்க. || A Few Get Stuck Each Trip || warn
+அதனால தான் battery பழசு ஆகுது. || That's Battery Ageing || big
+பொதுவா, சுமார் 500 முழு charge-க்கு அப்புறம், 80% தான் பிடிக்கும். || About 500 Full Charges → 80% || 
+[Full cycle | phone screen with percentages adding up]
+ஒரு முழு charge-னா என்ன? 50%-ல இருந்து 100% வரைக்கும், 2 times பண்ணா, அது 1 cycle தான். || 50% + 50% = 1 Cycle || calc:50+50=100
+அதனால அடிக்கடி கொஞ்சம் கொஞ்சம் charge போடுறது தப்பே இல்ல! || Small Top Ups are Fine! || tick
+[Phone care | phone on a pillow at night with heat glow]
+Phone battery-யோட 3 எதிரிகள். || 3 Enemies of a Phone Battery || big
+(gap)
+First, சூடு. இது தான் பெரிய எதிரி. Charge போட்டுட்டு game விளையாடுறது, தலையணைக்கு அடியில வைக்கிறது, வெயில்ல car-ல விடுறது. || Heat: the Biggest Enemy || list:1
+(gap)
+Second, 0% வரைக்கும் விடுறது. || Going to 0% || list:2
+(gap)
+Third, 100%-லயே ரொம்ப நேரம் வைக்கிறது. || Staying at 100% || list:3
+ஞாபகம் வச்சுக்க. 20 to 80. அந்த நடுவுல தான் battery சந்தோஷமா இருக்கும். || Happy Zone: 20 to 80 || big
+மனுஷனும் அப்படி தானே? பட்டினியும் கூடாது, வயிறு முட்டவும் கூடாது! || Not Starving, not Overeating! || compare
+[Fast charge | two pipes filling a tank, one wide one narrow]
+Fast charging கெடுதலா? || Is Fast Charging Bad? || big
+காலி bus-ல ஏறுறது easy. ஓடி போய் உட்காரலாம். || Empty Bus: Rush In || compare
+கூட்டம் ஆன bus-ல? மெதுவா தான் ஏற முடியும். || Full Bus: Slow || compare
+அதனால தான் phone 0-ல இருந்து 50% வேகமாவும், 80%-க்கு மேல மெதுவாவும் charge ஆகுது. || Fast till 50%, Slow after 80% || big
+அந்த மெதுவான வேகம், battery-யை பாதுகாக்க phone பண்ற வேலை. || The Phone is Protecting the Battery || tick
+நல்ல charger, நல்ல cable போதும். விலை ரொம்ப கம்மியான duplicate charger தான் ஆபத்து. || Fake Chargers are the Real Danger || warn
+[Cold | phone on snow, percentage dropping]
+குளிர் நாட்டுல phone திடீர்னு off ஆகும். ஏன்? || Phone Dies in the Cold? || big
+குளிர்ல அந்த lithium ஆட்கள் சோம்பேறி ஆகிடுவாங்க. மெதுவா நடப்பாங்க. || Cold Makes Them Slow || 
+சூடு ஆனதும் மறுபடியும் சரியாகும். ஆனா அதிக சூடு, நிரந்தர நஷ்டம். || Cold: Temporary. Heat: Permanent || compare
+[Voltage | tall thin tank and short wide tank]
+Voltage, capacity. ரெண்டுக்கும் என்ன difference? || Voltage vs Capacity || big
+Voltage, தொட்டியோட உயரம். எவ்வளவு வேகமா தண்ணி வரும். || Voltage = Height of the Tank || compare
+Capacity, தொட்டியோட அளவு. எவ்வளவு நேரம் வரும். || Capacity = Size of the Tank || compare
+Remote battery 1.5 volt. Phone சுமார் 3.7 volt. Bike 12 volt. || Remote 1.5 V, Phone 3.7 V, Bike 12 V || list
+Bike battery-ல உள்ள 6 cells. ஒவ்வொண்ணும் 2 volt. 6 into 2, 12! || 6 Rooms × 2 V = 12 V || calc:6*2=12
+அதனால தான் வேற voltage charger போட கூடாது. உயரமான தொட்டியில இருந்து சின்ன குழாய்க்கு விட்ட மாதிரி, வெடிச்சுடும். || Wrong Voltage = Danger || warn
+[Swollen | phone back slightly bulging, warning sign]
+Battery வீங்கிடுச்சா? Phone பின் பக்கம் மேல தூக்கிட்டு வருதா? || Phone Back Bulging? || warn
+உடனே off பண்ணுங்க. Charge போடாதீங்க. அழுத்தாதீங்க, குத்தாதீங்க! || Switch Off, Don't Charge, Don't Press! || warn
+உள்ள gas சேர்ந்திருக்கு. குத்தினா தீ பிடிக்கும். Service center-க்கு கொண்டு போங்க. || Gas Inside: Fire Risk || warn
+பழைய battery-யை குப்பையில போடாதீங்க. E-waste எடுக்கிற இடத்துல கொடுங்க. || Give Old Batteries to E-Waste || tick
+[mAh | power bank and phone with a calculator]
+Power bank வாங்கும்போது ஒரு calculation. || Power Bank Maths || big
+10,000 mAh power bank. உங்க phone 5,000. 2 times charge ஆகும்னு நினைக்கிறீங்களா? || 10,000 ÷ 5,000 = 2 Charges? || quiz:No
+(gap)
+இல்ல! Voltage மாத்தும்போது, சூடாவும் வீணாகும். பாதிக்கு மேல, சுமார் 65% தான் கைக்கு வரும். || Only about 65% Reaches Your Phone || warn
+10,000 into 0.65, 6,500. || 10,000 × 0.65 = 6,500 || calc:10000*0.65=6500
+6,500 divided by 5,000, 1.3 times தான். || 6,500 ÷ 5,000 = 1.3 Charges || calc:6500/5000=1.3
+Box-ல rated capacity-னு சின்ன எழுத்துல இருக்கும். அதை பாருங்க! || Read the "Rated Capacity" || tick
+[Bike battery | motorcycle battery with clean terminals]
+Bike battery வேற மாதிரி. Lead acid. || Bike Battery: Lead Acid || big
+அது marathon ஓடுறவர் இல்ல. 100 metres ஓடுறவர். Start பண்ற ஒரு second-க்கு மட்டும், பெரிய சக்தி கொடுக்கும். || A Sprinter, not a Marathon Runner || compare
+Start ஆனதும், engine-ஏ battery-யை charge பண்ண ஆரம்பிச்சுடும். || Engine Recharges it While Running || flow
+அதனால, வாரக்கணக்குல bike ஓட்டாம வச்சா, battery தானா தீர்ந்துடும். || Parked for Weeks = Dead Battery || warn
+வாரத்துக்கு ஒரு முறை, 10 to 15 minutes ஓட்டுங்க. Start பண்ணி உடனே off பண்ணா, நஷ்டம் தான். || Ride 10 to 15 Minutes a Week || tick
+Terminal மேல வெள்ளை, இல்ல பச்சை பொடி இருக்கா? அது current-ஐ தடுக்கும். Mechanic கிட்ட clean பண்ண சொல்லுங்க. || White or Green Powder? Get it Cleaned || tick
+Battery பக்கத்துல தீ, cigarette வேண்டாம். Charge ஆகும்போது எரியக்கூடிய gas வரும். || No Flame Near a Charging Battery || warn
+[Electric scooter | many small cells packed under a scooter seat]
+Electric scooter-ல என்ன இருக்கு? உங்க phone மாதிரி நூத்துக்கணக்கான சின்ன battery-கள்! || Electric Scooter: Hundreds of Small Cells || big
+ஒரு charge செலவு பார்க்கலாம். Battery 3 units. ஒரு unit 6 rupees. 18 rupees. || 3 Units × ₹6 = ₹18 || calc:3*6=18
+அதுல சுமார் 100 kilometres போகும்னா, 1 kilometre-க்கு 18 paise. || ₹18 ÷ 100 km = 18 Paise a km || calc:18/100=0.18
+Petrol bike-ல, 1 litre 100 rupees, 50 kilometres. 1 kilometre-க்கு 2 rupees. || Petrol: ₹100 ÷ 50 km = ₹2 a km || calc:100/50=2
+Difference பெருசு. ஆனா சில years-க்கு அப்புறம் battery மாத்துற செலவையும் சேர்த்து பார்க்கணும். || Add the Battery Replacement Cost Too || warn
+[Who | frog leg sketch style lab table, old coins and salt cloth]
+இதை முதல்ல கண்டுபிடிச்சது யாரு? 1800-ல, Volta-ங்கிற Italy விஞ்ஞானி. || 1800: Volta, Italy || big
+வேற வேற உலோக தட்டுகளை மாத்தி மாத்தி அடுக்கினார். நடுவுல உப்பு தண்ணியில நனைச்ச துணி. || Metal Plates + Salty Cloth, in a Pile || flow
+அது தான் உலகத்தோட first battery. அவர் பேரு தான் இன்னைக்கும் volt! || The First Battery. His Name = Volt! || big
+[Inverter | home inverter battery beside a jug of distilled water]
+வீட்டுல inverter battery இருக்கா? மாசத்துக்கு ஒரு முறை தண்ணி level பாருங்க. || Inverter Battery: Check Water Monthly || tick
+Tap தண்ணி ஊத்தாதீங்க. Distilled water மட்டும் தான். || Only Distilled Water || warn
+[Remote | TV remote with two mixed batteries]
+Remote-க்கு ஒரு tip. ஒரு புது battery, ஒரு பழைய battery சேர்த்து போடாதீங்க. || Never Mix Old and New || warn
+வேகமா ஓடுறவரையும், மெதுவா ஓடுறவரையும் காலை கட்டி விட்ட மாதிரி. ரெண்டு பேரும் விழுவாங்க. || Like a Three Legged Race || compare
+பழையதுல இருந்து திரவம் கசிஞ்சு, remote-ஏ போயிடலாம். || Old One can Leak || warn
+ரொம்ப நாள் use பண்ணாத பொருள்ல இருந்து, battery-யை எடுத்து வைங்க. || Not in Use? Take it Out || tick
+[Summary | two tanks, pump working, bulb glowing]
+Summary. 2 தொட்டி. Electron ஓடுது. Charge பண்ணா மேல ஏறுது. || 2 Tanks: Flow Down, Pump Up || flow
+சூடு தான் பெரிய எதிரி. 20 to 80 தான் நண்பன். || Heat = Enemy, 20 to 80 = Friend || compare
+இப்போ உங்க phone எத்தனை percent-ல இருக்கு? Comment பண்ணுங்க! || Your Phone: How Many %? || big
+அடுத்த video-ல lift. கயிறு அறுந்தா, lift கீழ விழுமா? பதில் உங்களுக்கு நிம்மதி தரும். || Next: The Lift || 
+Subscribe and Follow பண்ண மறக்காதீங்க. Thank you! || Subscribe & Follow || big

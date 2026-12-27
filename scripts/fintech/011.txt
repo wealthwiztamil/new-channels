@@ -1,0 +1,207 @@
+# title: 13 Equity Funds ஒரே கதையில்! Large, Mid, Small, Flexi, ELSS | NISM V-A Unit 2 Part 3
+# desc: NISM Series V-A Unit 2: equity scheme categories with minimum allocation as per SEBI's February 26, 2026 circular. Memory story, calculation, practice questions.
+# short: 1-6,17-31
+# src: https://www.sebi.gov.in/legal/circulars/feb-2026/categorization-and-rationalization-of-mutual-fund-schemes_99983.html ; https://www.nism.ac.in/curriculum-mutual-fund-distributors/
+[Hook | cricket ground with players of different sizes]
+நூத்துக்கணக்கான equity funds. பேரை பார்த்தாலே தலை சுத்தும்! || Hundreds of Equity Funds! || big
+ஆனா SEBI, எல்லாத்தையும் 13 பெட்டியில போட்டுடுச்சு. || SEBI Put Them in 13 Boxes || big
+அந்த 13-ஐ மனப்பாடம் பண்ண வேண்டாம். || Don't Memorise || 
+ஒரே ஒரு cricket team கதை போதும். கடைசி வரைக்கும் பாருங்க, 13-ம் தானா வரும்! || One Cricket Story is Enough || big
+அதுவும், February 2026-ல மாறின புது numbers-ஓட. || With the New 2026 Numbers || tick
+பழைய video, பழைய PDF பார்த்து போனா, தப்பான answer போடுவீங்க! || Old PDF = Wrong Answer || warn
+This is Jeeva, welcome to Tamil Fintech! || Tamil Fintech || big
+இது ஒரு educational video மட்டும் தான். எந்த fund-ஐயும் recommend பண்ணல. || Educational Video Only || 
+Unit 2, Part 3. இன்னைக்கு நாம 4 things பார்க்கப் போறோம். || Today: 4 Things || big
+(gap)
+Number 1, large, mid, small-னா என்ன? || Large, Mid, Small || list:1
+(gap)
+Number 2, size-ஐ வச்சு 6 funds. || 6 Funds by Size || list:2
+(gap)
+Number 3, style-ஐ வச்சு 7 funds. || 7 Funds by Style || list:3
+(gap)
+Number 4, exam questions. || Exam Questions || list:4
+(gap)
+[1 Size | height chart with 250 marks]
+Number 1. Company-களோட size எப்படி முடிவு பண்றாங்க? || How is Size Decided? || big
+Market cap. Share விலை into மொத்த shares. || Market Cap = Price × Shares || big
+Example, விலை 500. Shares 20 crore. 500 into 20, 10,000 crore. || ₹500 × 20 Cr = ₹10,000 Crore || calc:500*20=10000
+எல்லா company-யையும், பெருசுல இருந்து சின்னது வரைக்கும் வரிசையா நிக்க வைங்க. School assembly மாதிரி. || Line Them Up, Big to Small || compare
+(gap)
+First 100 companies, large cap. || 1 to 100: Large Cap || list:1
+(gap)
+101-ல இருந்து 250 வரைக்கும், mid cap. || 101 to 250: Mid Cap || list:2
+(gap)
+251-ல இருந்து மீதி எல்லாம், small cap. || 251 Onwards: Small Cap || list:3
+Shortcut. 100, 150, மீதி. || 100, Next 150, the Rest || calc:250-100=150
+இந்த list-ஐ AMFI, 6 months-க்கு ஒரு முறை மாத்துவாங்க. || AMFI Updates it Every 6 Months || tick
+[2 By size | six cricket players with bat, standing in a line]
+Number 2. Size funds. Cricket team-ஐ தேர்ந்தெடுக்கலாம். || 6 Funds by Size || big
+(gap)
+Large cap fund. அனுபவமான seniors மட்டும். குறைஞ்சது 80% large cap-ல. || Large Cap: 80% in Large || list:1
+(gap)
+Mid cap fund. வளர்ந்துட்டு வர்ற players. குறைஞ்சது 65% mid cap-ல. || Mid Cap: 65% in Mid || list:2
+(gap)
+Small cap fund. புது பசங்க. Six-ம் அடிப்பாங்க, zero-லயும் போவாங்க. 65% small cap-ல. || Small Cap: 65% in Small || list:3
+(gap)
+Large and mid cap fund. 35% seniors, 35% வளர்றவங்க. || Large & Mid: 35% + 35% || calc:35+35=70
+(gap)
+Multi cap fund. மூணு வயசுலயும் கட்டாயம் ஆள் வேணும். ஒவ்வொண்ணுலயும் 25%. மொத்தம் 75%. || Multi Cap: 25% + 25% + 25% || calc:25+25+25=75
+(gap)
+Flexi cap fund. Captain இஷ்டம்! யாரை வேணாலும் எடுக்கலாம். 65% equity இருந்தா போதும். || Flexi Cap: Captain's Choice, 65% || list:6
+Multi, flexi. ரெண்டுக்கும் குழப்பம் வரும். Multi-ல rule உண்டு. Flexi-ல freedom உண்டு. || Multi = Rule, Flexi = Freedom || big
+[Numbers trick | three number plates 80, 65, 35]
+Numbers-ஐ ஞாபகம் வச்சுக்க ஒரு trick. || Number Trick || big
+Large, 80. Seniors-க்கு வயசு 80! || Large = 80 || list:1
+Mid, small, flexi, 65. || Mid, Small, Flexi = 65 || list:2
+ரெண்டு பேர் சேர்ந்தா, 35, 35. மூணு பேர் சேர்ந்தா, 25, 25, 25. || Two: 35 Each. Three: 25 Each || list:3
+[3 By style | seven caps of different colours on hooks]
+Number 3. Style funds. இது player-ஓட ஆட்ட style. மொத்தம் 7. || 7 Funds by Style || big
+இங்க ஒரு நல்ல செய்தி. 7-க்கும் ஒரே number, 80%! || All 7: 80%! || big
+முன்னாடி சிலதுக்கு 65% தான் இருந்துச்சு. புது circular-ல 80 ஆக்கிட்டாங்க. || Some were 65% before || compare
+(gap)
+Dividend yield fund. தினமும் ஒரு single எடுக்கிறவர். நிறைய dividend கொடுக்கிற companies. || Dividend Yield: Steady Singles || list:1
+(gap)
+Value fund. திறமை இருக்கு, ஆனா யாரும் கவனிக்கல. சீப்பா கிடைக்கிற நல்ல companies. || Value: Good but Ignored || list:2
+(gap)
+Contra fund. எல்லாரும் வேண்டாம்-னு சொல்ற player-ஐ எடுக்கிறது. ஊர் போற பக்கத்துக்கு எதிர் பக்கம். || Contra: Against the Crowd || list:3
+(gap)
+Focused fund. Playing eleven மாதிரி, சின்ன team. அதிகபட்சம் 30 shares தான். || Focused: Maximum 30 Shares || list:4
+(gap)
+Sectoral fund. ஒரே பள்ளியில படிச்சவங்க மட்டும். Bank fund, pharma fund மாதிரி. || Sectoral: One Sector || list:5
+(gap)
+Thematic fund. ஒரே எண்ணம், பல துறை. Infrastructure theme-னா, cement, steel, power எல்லாம் வரும். || Thematic: One Idea, Many Sectors || list:6
+(gap)
+ELSS. Tax saving. 3 years lock. || ELSS: Tax Saver, 3 Year Lock || list:7
+7-ஐ ஞாபகம் வச்சுக்க. D V C F S T E. Dosa, Vadai, Chutney, Filter coffee, Sambar, Tea, Extra! || D-V-C-F-S-T-E || big
+[Why it matters | tiffin plate with an odd item]
+இந்த numbers உங்களுக்கு ஏன் முக்கியம்? ஒரு calculation. || Why Do These Numbers Matter? || big
+Large cap fund-ல 100 rupees போட்டீங்க. 80 rupees தான் large cap-ல இருக்கணும்னு கட்டாயம். || ₹100: ₹80 Must be Large Cap || calc:100*0.80=80
+மீதி 20 rupees? Fund manager இஷ்டம். Mid, small cap-ல கூட இருக்கலாம். || Other ₹20: Manager's Choice || warn
+இப்போ large cap 10% decrease, small cap 30% decrease-னு வச்சுப்போம். || Large −10%, Small −30% || compare
+80-ல 8 rupees loss. 20-ல 6 rupees loss. மொத்தம் 14. || 8 + 6 = ₹14 Loss || calc:80*0.10+20*0.30=14
+Index 10 தான் விழுந்துச்சு. உங்க fund 14. ஏன்னு இப்போ தெரியுதா? || Index −10, Fund −14. Now You Know || big
+அதனால, factsheet-ல மீதி 20% எங்க இருக்குனு பாருங்க. || Check Where the Other 20% is || tick
+[Overlap | two shopping bags with the same items]
+இன்னொரு புது rule. Overlap. || New Rule: Overlap || big
+ஒரே fund house, value fund, contra fund ரெண்டும் வச்சிருக்கலாம். ஆனா உள்ள இருக்கிற shares 50%-க்கு மேல ஒண்ணா இருக்க கூடாது. || Value + Contra: Max 50% Same || big
+இனி ஒவ்வொரு fund house-ம், மாசா மாசம் overlap எவ்வளவுனு website-ல போடணும். || Overlap Shown Every Month || tick
+2 funds வாங்குறதுக்கு முன்னாடி, இதை ஒரு முறை பாருங்க. Same biryani வேண்டாமே! || Avoid the Same Biryani! || compare
+[Risk ladder | ladder with labels from calm to wild]
+Risk படி ஏணியில வைக்கலாம். || Risk Ladder || big
+கீழ, large cap. அது மேல flexi, multi. அது மேல mid cap. இன்னும் மேல small cap. உச்சியில sectoral, thematic. || Large → Flexi, Multi → Mid → Small → Sectoral || flow
+ஏன் sectoral உச்சியில? அந்த ஒரு துறைக்கு கெட்ட நேரம் வந்தா, ஒளிய இடமே இல்ல. || One Sector Falls: Nowhere to Hide || warn
+இது பொதுவான வரிசை. ஒவ்வொரு fund-க்கும் riskometer பாருங்க. || General Order. Check the Riskometer || tick
+[SIP in small cap | small plant with rain and sun]
+ELSS பத்தி ஒரு extra point. Tax saving-க்காக மட்டும் போடுறவங்க, ஒரு விஷயத்தை மறந்துடுறாங்க. || ELSS: One Thing People Forget || big
+அது ஒரு equity fund. 80% shares-ல இருக்கும். அதனால ஆட்டமும் இருக்கும். || It's 80% Equity: it Swings || warn
+அதோட, tax நன்மை எந்த tax regime-ல கிடைக்கும்னு பார்க்கணும். பழைய regime-ல தான் பொதுவா கிடைக்கும். || Tax Benefit: Usually the Old Regime || tick
+உங்க regime எது-னு தெரியாம, March கடைசியில ஓடி ஓடி ELSS போடுறது வேண்டாம். || Check Your Regime before March || warn
+[NFO names | shop boards with fancy names]
+இன்னொரு புது rule. Fund பேரு, அதோட category-ஓட match ஆகணும். || Fund Name Must Match the Category || big
+Super Wealth Booster, மாதிரி return-ஐ மட்டும் பெருசா காட்டுற பேரு வைக்க கூடாது. || No Names that Only Shout Returns || warn
+Label-ல மாம்பழ juice-னு போட்டா, உள்ள மாம்பழம் இருக்கணும். True to label! || True to Label || compare
+[Index change | school assembly line with students swapping places]
+ஒரு interesting கேள்வி. Mid cap company வளர்ந்து large cap ஆகிடுச்சு. Mid cap fund என்ன பண்ணும்? || A Mid Cap Grows into a Large Cap. Now What? || big
+அது ஒரு நல்ல problem! ஆனா rule படி, 65% mid cap இருக்கணும். || The 65% Rule Still Applies || 
+அதனால manager, அந்த share-ஐ மெதுவா வித்து, இன்னொரு mid cap வாங்க வேண்டி வரலாம். || May Sell and Buy Another Mid Cap || flow
+Student pass ஆகி அடுத்த class-க்கு போனா, அந்த இடத்துக்கு புது student வர்ற மாதிரி. || A Student Moves Up a Class || compare
+Flexi cap-ல இந்த கட்டாயம் இல்ல. வளர்ந்தாலும் வச்சுக்கலாம். இது flexi-ஓட ஒரு நன்மை. || Flexi Cap can Keep it || tick
+[Returns maths | seesaw with percentages]
+இன்னொரு calculation. Small cap-ல ஏற்ற இறக்கம் எவ்வளவு பாதிக்கும்? || Swings Matter || big
+1 lakh rupees. First year plus 50%. 1.5 lakh. || Year 1: +50% → ₹1,50,000 || calc:100000*1.5=150000
+Second year minus 40%. 1,50,000 into 0.6, 90,000! || Year 2: −40% → ₹90,000 || calc:150000*0.6=90000
+50 minus 40, plus 10-னு நினைச்சா, 1.1 lakh இருக்கணும். ஆனா 90,000 தான்! || Not +10%. It's −10%! || big
+Large cap, plus 12%, plus 5%. 1 into 1.12 into 1.05, 1,17,600. || Steady: +12%, +5% → ₹1,17,600 || calc:100000*1.12*1.05=117600
+Average return ரெண்டும் கிட்டத்தட்ட ஒண்ணு. ஆனா முடிவு? அமைதி ஜெயிச்சது. || Similar Average. Steady Won || compare
+Small cap கெட்டதுனு அர்த்தம் இல்ல. நீண்ட வருஷமும், தைரியமும் வேணும்-னு அர்த்தம். || Small Cap Needs Years and Nerves || tick
+[Real market | person with three questions on a sticky note]
+Real life-ல ஒரு equity fund பார்த்தா, 4 questions கேளுங்க. || Before Any Equity Fund: 4 Questions || big
+(gap)
+First, இது 13-ல எந்த பெட்டி? || Which of the 13? || list:1
+(gap)
+Second, இந்த பணம் குறைஞ்சது 5 to 7 years வேண்டாமா? || Can it Stay 5 to 7 Years? || list:2
+(gap)
+Third, ஏற்கனவே இருக்கிற fund-ஓட overlap எவ்வளவு? || Overlap with My Other Funds? || list:3
+(gap)
+Fourth, இதை ஏன் வாங்குறேன்-னு ஒரே line-ல சொல்ல முடியுமா? || Can I Say Why in One Line? || list:4
+நாலாவதுக்கு பதில், போன வருஷம் நல்லா கொடுத்துச்சு-னா, Part 4-ல பார்த்த recency bias-ஐ திரும்ப பாருங்க! || "It Did Well Last Year" = Recency Bias! || warn
+[Name game | five flash cards face down]
+ஒரு speed round. நான் ஒரு வரி சொல்றேன். நீங்க fund பேரு சொல்லுங்க. || Speed Round! || big
+(gap)
+ஊர் எல்லாம் விக்குது, இது வாங்குது. || Everyone Sells, it Buys || quiz:Contra
+(gap)
+Contra. || Contra || tick
+(gap)
+நல்ல பொருள், தள்ளுபடி விலை. || Good Thing, Discount Price || quiz:Value
+(gap)
+Value. || Value || tick
+(gap)
+Captain இஷ்டம். || Captain's Choice || quiz:Flexi Cap
+(gap)
+Flexi cap. || Flexi Cap || tick
+(gap)
+3 years பூட்டு. || 3 Year Lock || quiz:ELSS
+(gap)
+ELSS. || ELSS || tick
+[Case | three customers sitting on a bench with name tags]
+3 customers. எந்த cap பொருந்தும்-னு நீங்க யோசிங்க. பாடத்துக்காக மட்டும். || 3 Customers: Think About the Fit || big
+(gap)
+Customer 1. அருண், 26 years. 20 years-க்கு மேல காத்திருப்பார். விலை பாதியா விழுந்தாலும் தூங்குவார். || Arun, 26: 20+ Years, Sleeps Through Falls || list:1
+எந்த வகைகளை பத்தி பேசலாம்? || Which Types to Discuss? || quiz:Mid, Small, Flexi
+(gap)
+Mid, small, flexi. எல்லாத்தையும் பத்தி பேசலாம். || Mid, Small, Flexi: All Open || tick
+(gap)
+Customer 2. செல்வி, 45. 8 years-ல பொண்ணு college. விழுந்தா கவலைப்படுவாங்க. || Selvi, 45: 8 Years, Worries || list:2
+(gap)
+Large cap, flexi cap மாதிரி, கொஞ்சம் அமைதியான வகைகள். || Calmer: Large, Flexi || tick
+(gap)
+Customer 3. மோகன், 35. 2 years-ல கார் வாங்கணும். || Mohan, 35: a Car in 2 Years || list:3
+எந்த equity fund? || Which Equity Fund? || quiz:None
+(gap)
+எதுவும் இல்ல! 2 years-க்கு equity பொருந்தாது. || None! 2 Years is Too Short || warn
+இந்த மூணாவது தான் exam-ல trap-ஆ வரும். எல்லா கேள்விக்கும் ஒரு fund பதில் இருக்கணும்-னு அவசியம் இல்ல! || "No Equity Fund" can be the Right Answer! || big
+[Read name | fund name being cut into pieces]
+ஒரு fund பேரை எப்படி உடைச்சு படிக்கிறது? || How to Read a Fund's Name || big
+ஒரு கற்பனை பேர். ABC Flexi Cap Fund, Direct Plan, Growth. || "ABC Flexi Cap Fund - Direct - Growth" || big
+ABC, fund house. || ABC: Fund House || list:1
+Flexi cap, வகை. || Flexi Cap: Category || list:2
+Direct, வாங்குற வழி. || Direct: How You Buy || list:3
+Growth, லாபம் உள்ளயே வளரும். || Growth: Profit Stays Inside || list:4
+4 துண்டு. 4 தகவல். App-ல ஒரே மாதிரி 4 names வந்தா, இனிமே குழப்பம் வராது. || 4 Pieces, 4 Facts || tick
+ஒரே fund-க்கு 4 names? Direct, regular. Growth, IDCW. 2 into 2, 4! || 2 Plans × 2 Options = 4 Names || calc:2*2=4
+[Overlap maths | two circles crossing with a number inside]
+Overlap-ஐ ஒரு calculation-ல பார்க்கலாம். || Overlap in Numbers || big
+உங்க கிட்ட 2 funds. ரெண்டுலயும் ஒரே company, 8%, 9%. ஆளுக்கு 50,000. || 2 Funds, ₹50,000 Each: 8% and 9% in One Company || big
+4,000, 4,500. மொத்தம் 8,500. || ₹4,000 + ₹4,500 = ₹8,500 || calc:50000*0.08+50000*0.09=8500
+1 lakh-ல 8.5%, ஒரே company-ல! || 8.5% of ₹1 Lakh in One Company || calc:8500/100000*100=8.5
+2 funds வாங்கினதால risk பாதியாகல. || 2 Funds didn't Halve the Risk || warn
+[4 Questions | question paper and pencil]
+Number 4. Exam questions. || Exam Questions || big
+(gap)
+Question 1. Market cap-ல 180-வது company? || Rank 180? || quiz:Mid Cap
+(gap)
+Mid cap. 101 to 250. || Mid Cap || tick
+(gap)
+Question 2. ஒவ்வொண்ணுலயும் 25% கட்டாயம்? A, Flexi cap. B, Multi cap. || 25% in Each? A Flexi, B Multi || quiz:B
+(gap)
+Answer B. || Answer: B || tick
+(gap)
+Question 3. Focused fund-ல அதிகபட்சம் எத்தனை shares? || Focused: Maximum Shares? || quiz:30
+(gap)
+30. || 30 || tick
+(gap)
+Question 4. Large cap fund, 500 crore. Large cap-ல குறைஞ்சது எவ்வளவு? || ₹500 Cr Large Cap Fund. Minimum? || quiz:₹400 Cr
+(gap)
+500 into 80%, 400 crore. || 500 × 80% = ₹400 Crore || calc:500*0.80=400
+(gap)
+Question 5. Cement, steel, power சேர்ந்த infrastructure fund? A, Sectoral. B, Thematic. || Infrastructure Fund? A Sectoral, B Thematic || quiz:B
+(gap)
+Answer B. ஒரு idea, பல sectors. || Answer: B || tick
+[Summary | cricket team photo with thirteen caps]
+Summary. 100, 150, மீதி. || 100, 150, Rest || list:1
+80, 65, 35, 25. Style-க்கு எல்லாம் 80. || 80, 65, 35, 25. Style = 80 || list:2
+D V C F S T E. || D-V-C-F-S-T-E || list:3
+முக்கியம். Exam எழுதும்போது உங்க workbook-ல இந்த புது numbers வந்துடுச்சானு check பண்ணுங்க. || Check Your Workbook Version || warn
+அடுத்த video-ல, debt funds, hybrid funds, life cycle fund. Unit 2 முடிச்சுடலாம்! || Next: Debt, Hybrid, Life Cycle || 
+உங்களுக்கு பிடிச்ச player யாரு? Large, mid, small, comment பண்ணுங்க. || Large, Mid or Small? || big
+இது ஒரு educational video மட்டும் தான். Subscribe and Follow பண்ண மறக்காதீங்க. Thank you! || Subscribe & Follow || big

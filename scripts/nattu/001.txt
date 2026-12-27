@@ -1,0 +1,109 @@
+# title: உங்க Bike Engine உள்ள என்ன நடக்குது? 4 Strokes + எப்படி Care பண்றது
+# desc: Four stroke engine எப்படி work ஆகுது, engine oil, chain, spark plug care, cost calculation. Nattu Boltu.
+# short: 1-6,16-32
+[Hook | motorcycle at a red signal, engine idling]
+உங்க bike 60 kilometre speed-ல போகும்போது, engine உள்ள ஒவ்வொரு second-க்கும் சுமார் 40 blasts நடக்குது! || About 40 Tiny Blasts a Second! || big
+40 வெடி. ஆனா உங்களுக்கு அது ஒரு smooth சத்தமா மட்டும் தான் கேக்குது. || You Hear only a Smooth Sound || 
+அந்த வெடி எப்படி சக்கரத்தை சுத்த வைக்குது? || How does a Blast Turn a Wheel? || big
+இன்னைக்கு engine-ஐ வெட்டி, உள்ள போய் பார்க்கலாம். || Let's Cut it Open || 
+கடைசியில, engine 10 years நல்லா இருக்க என்ன பண்ணணும்னும் சொல்றேன். || Care Tips at the End || 
+Welcome to Nattu Boltu! || Nattu Boltu || big
+[Parts | cutaway engine with piston, rod, crank, two valves]
+முதல்ல உள்ள இருக்கிற parts-ஐ பார்க்கலாம். மொத்தம் 6 parts போதும். || 6 Main Parts || big
+(gap)
+Number 1, cylinder. ஒரு இரும்பு குழாய் மாதிரி. எல்லா வேலையும் இதுக்குள்ள தான் நடக்கும். || Cylinder || list:1
+(gap)
+Number 2, piston. அந்த குழாய்க்குள்ள மேலயும் கீழயும் ஓடுற ஒரு மூடி. || Piston || list:2
+(gap)
+Number 3, connecting rod. Piston-ஐயும் கீழ இருக்கிற shaft-ஐயும் சேர்க்கிற கை. || Connecting Rod || list:3
+(gap)
+Number 4, crankshaft. மேல கீழ போற அசைவை, வட்டமா சுத்துற அசைவா மாத்துறது இது தான். || Crankshaft || list:4
+Cycle pedal-ஐ நினைச்சு பாருங்க. உங்க கால் மேல கீழ போகுது. ஆனா சக்கரம் வட்டமா சுத்துது. அதே idea. || Like a Cycle Pedal || compare
+(gap)
+Number 5, valves. ரெண்டு கதவு. ஒண்ணு உள்ள விட, ஒண்ணு வெளிய அனுப்ப. || 2 Valves: In and Out || list:5
+(gap)
+Number 6, spark plug. உள்ள தீப்பொறி போடுறது. || Spark Plug || list:6
+[Stroke 1 | piston moving down, intake valve open, blue mist entering]
+இப்போ வேலை ஆரம்பிக்குது. இதுக்கு பேரு 4 stroke engine. ஏன்னா 4 steps. || 4 Strokes || big
+Stroke-னா என்ன? Piston மேல இருந்து கீழ, இல்ல கீழ இருந்து மேல ஒரு முறை போறது. || 1 Stroke = One Trip Up or Down || 
+(gap)
+Number 1, intake. || Intake || list:1
+Inlet valve திறக்குது. Piston கீழ போகுது. || Valve Opens, Piston Goes Down || flow
+Injection-ல மருந்தை இழுக்கிற மாதிரி, air-ம் petrol-ம் கலந்த mixture உள்ள இழுக்கப்படுது. || Air + Petrol || big
+ஒரு ஆச்சரியம் தெரியுமா? உள்ள போறதுல petrol ரொம்ப கொஞ்சம். 1 gram petrol-க்கு, சுமார் 14.7 grams air வேணும். || 1 g Petrol : 14.7 g Air || compare
+அதனால தான் air filter அடைச்சா, bike இழுக்கவே இழுக்காது. || Blocked Filter = Weak Pickup || warn
+[Stroke 2 | piston moving up, both valves shut, mixture glowing brighter]
+(gap)
+Number 2, compression. || Compression || list:2
+ரெண்டு valve-ம் மூடிடுச்சு. Piston மேல வருது. உள்ள இருக்கிற mixture-ஐ நசுக்குது. || Both Valves Shut, Piston Goes Up || flow
+10 rooms-ல இருக்கிற கூட்டத்தை, ஒரே room-ல அடைக்கிற மாதிரி. கிட்டத்தட்ட 10-ல ஒரு பங்கு இடத்துக்கு சுருக்கிடும். || Squeezed to about 1/10 || big
+நசுக்கும்போது அது சூடாகும். Cycle pump அடிக்கும்போது அடியில சூடாகுமே, அதே தான். || Squeezed Air gets Hot || 
+[Stroke 3 | spark and orange flame pushing piston down]
+(gap)
+Number 3, power. இது தான் முக்கியமான stroke. || Power || list:3
+Spark plug ஒரு தீப்பொறி போடுது. Mixture பத்திக்குது. || Spark! || big
+Gas வேகமா விரிவடையும். Piston-ஐ கீழ தள்ளும். || Hot Gas Pushes the Piston || flow
+இந்த ஒரு stroke-ல தான் சக்தி கிடைக்குது. மத்த 3 strokes, சக்தியை செலவு பண்ணுது. || Only this Stroke Gives Power || big
+அப்போ மத்த 3 strokes-க்கு சக்தி எங்க இருந்து வருது? || Power for the Other 3? || big
+அங்க தான் flywheel வருது. கனமான ஒரு சக்கரம். ஒரு முறை வேகமா சுத்த விட்டா, அது நிக்காம சுத்தும். || Flywheel: Stores the Spin || 
+குழந்தைங்க விளையாடுற பம்பரம் மாதிரி. அந்த வேகத்துல தான் மத்த 3 strokes-ம் நடக்குது. || Like a Spinning Top || compare
+[Stroke 4 | piston rising, exhaust valve open, grey smoke leaving]
+(gap)
+Number 4, exhaust. || Exhaust || list:4
+Exhaust valve திறக்குது. Piston மேல வந்து, எரிஞ்ச புகையை வெளிய தள்ளுது. || Burnt Gas Goes Out || flow
+அந்த புகை தான் silencer வழியா வெளிய வருது. உடனே மறுபடியும் intake. || Then Intake Again || flow
+ஞாபகம் வச்சுக்க 4 words. இழு, நசுக்கு, வெடி, வெளியேத்து. || Suck, Squeeze, Bang, Blow || big
+[Maths | speedometer and calculator]
+இப்போ அந்த 40 வெடி கணக்கு சரியானு பார்க்கலாம். || Is 40 Correct? || big
+60 kilometre speed-ல, ஒரு சின்ன bike engine சுமார் 4,800 RPM-ல சுத்துதுனு வச்சுப்போம். || Example: 4,800 RPM || 
+RPM-னா, ஒரு minute-ல எத்தனை சுத்து. Second-க்கு மாத்த, 60-ஆல divide பண்ணுங்க. || 4,800 ÷ 60 = 80 a Second || calc:4800/60=80
+4 strokes முடிய, crankshaft 2 rounds சுத்தணும். 2 rounds-க்கு 1 blast. || 2 Turns = 1 Blast || 
+80 divided by 2, equal to 40. || 80 ÷ 2 = 40 Blasts a Second || calc:80/2=40
+அதாவது 1 hour ride-ல, 40 into 3,600. 1,44,000 வெடிகள்! || 40 × 3,600 = 1,44,000 || calc:40*3600=144000
+[CC | three cylinders of different sizes on a workbench]
+நிறைய பேர் கேக்குற கேள்வி. 100 CC, 150 CC, 350 CC. இந்த CC-னா என்ன? || What is CC? || big
+Cubic centimetre. Piston கீழ போகும்போது, cylinder-ல எவ்வளவு இடம் கிடைக்குதோ, அது தான் CC. || CC = Space the Piston Sweeps || big
+100 CC-னா, 100 ml. ஒரு சின்ன tea glass அளவு தான்! || 100 CC = 100 ml || compare
+பெரிய glass-ல அதிக mixture போகும். அதனால வெடியும் பெருசு. சக்தியும் அதிகம். || Bigger CC → Bigger Blast → More Power || flow
+ஆனா petrol-ம் அதிகம் குடிக்கும். அதனால தான் 100 CC bike-ல mileage அதிகம், 350 CC bike-ல mileage கம்மி. || More Power, Less Mileage || compare
+[Two stroke | old small motorcycle with blue smoke]
+இன்னொரு கேள்வி. பழைய bikes-ல இருந்து நீல புகை வருமே, அது ஏன்? || Why Blue Smoke? || big
+அது 2 stroke engine. ஒவ்வொரு சுத்துக்கும் ஒரு வெடி. அதனால pickup செமயா இருக்கும். || 2 Stroke: 1 Blast every Turn || 
+ஆனா அதுல petrol-ஓடவே oil-ஐயும் கலந்து எரிப்பாங்க. அந்த oil எரிஞ்சு தான் நீல புகை. || Oil Burns with Petrol = Blue Smoke || 
+காத்து மாசு அதிகம் ஆனதால, 4 stroke engine அந்த இடத்தை பிடிச்சுடுச்சு. || So 4 Stroke Took Over || 
+இப்போ உங்க 4 stroke bike-ல நீல புகை வந்தா? அது ஒரு warning. Engine oil உள்ள கசிஞ்சு எரியுதுனு அர்த்தமா இருக்கலாம். Mechanic கிட்ட காட்டுங்க. || Blue Smoke in 4 Stroke? Show a Mechanic || warn
+[Heat | engine fins glowing warm, oil dripping]
+இவ்வளவு வெடி வெடிச்சா, engine ஏன் உருகல? || Why doesn't it Melt? || big
+2 காவலர்கள் இருக்காங்க. || 2 Bodyguards || big
+First, cooling. Engine மேல இருக்கிற மெல்லிய தகடுகள், fins. காத்து பட்டு சூடு வெளிய போகும். சில bikes-ல radiator இருக்கும். || Fins or Radiator: Remove Heat || list:1
+Second, engine oil. Parts ஒண்ணோட ஒண்ணு உரசாம, நடுவுல ஒரு மெல்லிய படலமா நிக்கும். || Engine Oil: Stops the Rubbing || list:2
+Oil இல்லாம engine ஓடினா, சில minutes-லயே piston cylinder-ஓட ஒட்டிக்கும். இதுக்கு பேரு engine seize. || No Oil = Engine Seize || warn
+[Care | mechanic hands checking oil level, clean cloth]
+இப்போ care. உங்க engine நீண்ட நாள் நல்லா இருக்க 5 things. || Engine Care: 5 Things || big
+(gap)
+Number 1, engine oil. உங்க bike manual-ல சொன்ன kilometre-ல மாத்துங்க. பல bikes-ல இது சுமார் 3,000 to 5,000 kilometres. || Change Oil on Time || list:1
+மாசத்துக்கு ஒரு முறை oil level பாருங்க. Bike-ஐ நேரா நிறுத்தி, manual சொல்ற மாதிரி check பண்ணுங்க. || Check the Level Every Month || tick
+(gap)
+Number 2, air filter. தூசி இருக்கிற road-ல போனா, சீக்கிரம் அடைச்சுடும். Service-ல கேட்டு check பண்ணுங்க. || Air Filter || list:2
+(gap)
+Number 3, start பண்ணதும் உடனே full throttle கொடுக்காதீங்க. 20 to 30 seconds விடுங்க. Oil மேல வர நேரம் வேணும். || Wait 20 to 30 Seconds || list:3
+(gap)
+Number 4, chain. Chain loose-ஆ இருந்தா power வீணாகும். Clean பண்ணி, chain lube போடுங்க. Engine off பண்ணிட்டு தான் தொடணும். விரல் மாட்டிக்கும். || Chain: Engine OFF First || warn
+(gap)
+Number 5, புது சத்தம் கேட்டா தள்ளிப் போடாதீங்க. சின்ன சத்தம் தான், பெரிய செலவோட first warning. || New Sound? Check Early || list:5
+[Cost | oil bottle beside a repair bill]
+செலவு கணக்கும் பார்த்துடலாம். Example-க்கு, ஒரு oil change 500 rupees. வருஷத்துக்கு 3 times. || Oil Change: ₹500 × 3 || 
+500 into 3, equal to 1,500 rupees. || 500 × 3 = ₹1,500 a Year || calc:500*3=1500
+அதை விட்டுட்டு engine work வந்தா? Example-க்கு 9,000 rupees. || Engine Work: ₹9,000 || compare
+9,000 divided by 1,500, 6. அதாவது 6 years oil change செலவு, ஒரே நாள்ல போயிடும். || 9,000 ÷ 1,500 = 6 Years || calc:9000/1500=6
+[Petrol tip | traffic signal, rider turning the key off]
+ஒரு bonus tip. Signal-ல 30 seconds-க்கு மேல நிக்கணும்னா, engine-ஐ off பண்ணுங்க. || Long Signal? Engine OFF || tick
+நிக்கிற bike-லயும் அந்த வெடி நடந்துட்டே தான் இருக்கு. Petrol போயிட்டே தான் இருக்கு. || Standing Still, Still Burning || 
+[Summary | engine back together, bike riding away on an open road]
+Summary. Intake, compression, power, exhaust. || Intake → Compression → Power → Exhaust || flow
+4 strokes-ல ஒரு stroke மட்டும் தான் power. மத்ததை flywheel பார்த்துக்கும். || 1 Power Stroke + Flywheel || 
+Oil, filter, chain. இந்த 3-ஐ கவனிச்சா, engine உங்களை கவனிக்கும். || Oil, Filter, Chain || list
+அடுத்த முறை bike start பண்ணும்போது, உள்ள நடக்கிற அந்த 4 steps-ஐ நினைச்சு பாருங்க. || Think of the 4 Steps || 
+உங்க bike எத்தனை kilometres ஓடிருக்கு? Comment பண்ணுங்க. || How Many Kilometres? || big
+அடுத்த video-ல, ஒரு சின்ன தக்காளி விதை எப்படி 100 தக்காளி தருதுனு பார்க்கலாம். || Next: Seed to Tomato || 
+Subscribe and Follow பண்ண மறக்காதீங்க. Thank you! || Subscribe & Follow || big

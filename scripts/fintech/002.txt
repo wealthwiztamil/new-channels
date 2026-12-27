@@ -1,0 +1,154 @@
+# title: NISM Exam Register பண்றது எப்படி? + 30 Days Study Plan | Tamil
+# desc: cert.nism.ac.in-ல register, enrol, slot booking, exam day rules, 30 நாள்ல படிக்கிற plan, 72 seconds formula.
+# short: 1-4,38-49
+# src: https://www.nism.ac.in/wp-content/uploads/2026/10/Registration_Guidelines-NISM-and-CPE.pdf ; https://www.nism.ac.in/frequently-asked-questions-research-analyst/
+[Hook | exam centre gate, person turned away with a photocopy in hand]
+30 days படிச்சாரு. Exam fees கட்டினாரு. ஆனா exam hall-க்குள்ள அவரை விடவே இல்ல! || 30 Days Study. Not Allowed Inside! || big
+காரணம், ஒரே ஒரு சின்ன paper. || One Small Mistake || 
+அது என்னனு கடைசியில சொல்றேன். அதை நீங்க பண்ணாம இருந்தா போதும். || What was it? Wait till the End || 
+அதுக்கு முன்னாடி, register பண்றதுல இருந்து pass ஆகுற வரைக்கும் முழு plan-ஐயும் பார்க்கலாம். || Register → Study → Pass || flow
+This is Jeeva, welcome to Tamil Fintech! || Tamil Fintech || big
+இது ஒரு educational video மட்டும் தான். எந்த share-ஐயும், fund-ஐயும் recommend பண்ணல. || Educational Video Only || 
+இன்னைக்கு நாம 4 things பார்க்கப் போறோம். || Today: 4 Things || big
+(gap)
+Number 1, account create பண்றது. || Create Account || list:1
+(gap)
+Number 2, exam slot book பண்றது. || Book Exam Slot || list:2
+(gap)
+Number 3, 30 days study plan. || 30 Days Study Plan || list:3
+(gap)
+Number 4, exam day rules. || Exam Day Rules || list:4
+(gap)
+[1 Account | laptop with a registration form, PAN card and photo beside it]
+Number 1. Account create பண்ணலாம். Website, cert dot nism dot ac dot in. || cert.nism.ac.in || big
+Google-ல தேடும்போது கவனமா இருங்க. NISM பேர்ல நிறைய coaching websites இருக்கு. Official website-ல ac dot in-னு தான் முடியும். || Official: ends with nism.ac.in || warn
+Register-க்கு 3 things ready-ஆ வச்சுக்கோங்க. || Keep 3 Things Ready || big
+First, PAN card. Second, உங்க photo. Third, address proof. || PAN, Photo, Address Proof || list
+PAN card கட்டாயம். PAN கொடுக்கலனா, pass ஆனாலும் certificate வராது. || No PAN = No Certificate || warn
+இங்க ஒரு முக்கியமான tip. PAN card-ல உங்க பேர் எப்படி இருக்கோ, அதே மாதிரி type பண்ணுங்க. || Name: Same as PAN || tick
+ஒரு எழுத்து மாறினாலும், பின்னாடி certificate-ல problem வரும். || One Letter Wrong = Problem || 
+Details submit பண்ணதும், email-க்கு ஒரு link வரும். அதை click பண்ணி account-ஐ activate பண்ணுங்க. || Email Link → Activate || flow
+NISM உங்க documents-ஐ check பண்ணுவாங்க. அதுக்கு 2 to 3 working days ஆகலாம். || Approval: 2 to 3 Working Days || 
+அதனால, நாளைக்கு exam வேணும்னு இன்னைக்கு register பண்ணாதீங்க. || Don't Wait till the Last Day || 
+[2 Slot | calendar with a date circled]
+Number 2. Approve ஆன பிறகு login பண்ணி, enrol பண்ணணும். || Login → Enrol || flow
+Exam select பண்ணுங்க. Mutual Fund-னா Series V-A. Research Analyst-னா Series XV. Equity Derivatives-னா Series VIII. || V-A, XV, VIII || list
+அப்புறம் city, test centre, date, time. Coimbatore, Chennai, Madurai மாதிரி உங்களுக்கு பக்கத்துல இருக்கிற centre-ஐ பாருங்க. || City → Centre → Date → Time || flow
+கடைசியா fees. 1,500 rupees. UPI, card, net banking, எதுல வேணாலும் கட்டலாம். || Fee ₹1,500 + Charges || 
+Enrol பண்ணதும், workbook soft copy free-ஆ கிடைக்கும். இது தான் உங்க main book. || Workbook: Free Soft Copy || tick
+இப்போ 3 rules ஞாபகம் வச்சுக்கோங்க. || 3 Rules || big
+(gap)
+Rule 1. Exam-க்கு 48 hours முன்னாடியே booking close ஆகிடும். || Booking Closes 48 Hours Before || list:1
+(gap)
+Rule 2. Date மாத்தணும்னா, குறைஞ்சது 4 days முன்னாடி மாத்தணும். || Reschedule: 4 Days Before || list:2
+(gap)
+Rule 3. Enrol பண்ண நாள்ல இருந்து 180 days-க்குள்ள exam எழுதணும். இல்லனா fees போயிடும். || Valid for 180 Days || list:3
+இதுக்கு ஒரு shortcut. 48, 4, 180. Hours, days, days. ஒரு phone number மாதிரி 2 times சொல்லி பாருங்க. || 48 Hours, 4 Days, 180 Days || big
+Rules மாறலாம். அதனால book பண்றதுக்கு முன்னாடி official page-ஐ ஒரு தடவை படிச்சுக்கோங்க. || Check the Official Page || 
+[3 Plan | wall calendar with 30 boxes, coloured pencils]
+Number 3. 30 days study plan. முதல்ல ஒரு calculation. || 30 Days Study Plan || big
+நீங்க job-ல இருக்கீங்கனு வச்சுப்போம். ஒரு நாளைக்கு 1.5 hours தான் கிடைக்கும். || 1.5 Hours a Day || 
+1.5 into 30, equal to 45 hours. || 1.5 × 30 = 45 Hours || calc:1.5*30=45
+Mutual Fund exam-ல 12 units. 45 hours-ஐ எப்படி பிரிக்கிறது? || 45 Hours, 12 Units || 
+First 20 days, படிக்கிறதுக்கு. Next 6 days, calculation-க்கும் revision-க்கும். Last 4 days, mock test-க்கு. || 20 Study + 6 Revision + 4 Mock Tests || calc:20+6+4=30
+இதை 20, 6, 4-னு ஞாபகம் வச்சுக்கோங்க. || Remember: 20-6-4 || big
+12 units-ஐ 20 days-ல முடிக்கணும். அப்போ பெரிய units-க்கு 2 days, சின்ன units-க்கு 1 day. || Big Unit 2 Days, Small Unit 1 Day || 
+ஒவ்வொரு நாளும் அந்த 1.5 hours-ஐ இப்படி பிரிங்க. || Your 90 Minutes || big
+First 50 minutes, புதுசா படிங்க. || 50 min: New Topic || list:1
+Next 25 minutes, அதே topic-ல questions போடுங்க. || 25 min: Questions || list:2
+Last 15 minutes, நேத்து படிச்சதை பார்க்காம எழுதி பாருங்க. || 15 min: Yesterday's Topic || list:3
+அந்த 15 minutes தான் secret. திரும்ப திரும்ப ஞாபகப்படுத்தினா தான் மூளை அதை save பண்ணும். || Recall = Memory Save || tick
+Research Analyst-க்கு 30 days பத்தாது. 15 chapters, நிறைய calculation. 60 days எடுத்துக்கோங்க. || Research Analyst: Take 60 Days || 
+Derivatives, உங்களுக்கு புதுசுனா 45 days. || Derivatives: 45 Days || 
+இது ஒரு guide மட்டும் தான். உங்க speed-க்கு ஏத்த மாதிரி மாத்திக்கோங்க. || Adjust to Your Speed || 
+[Mistakes | crumpled papers around a study desk]
+படிக்கும்போது நிறைய பேர் பண்ற 5 mistakes. இதை மட்டும் தவிர்த்தா, பாதி வேலை முடிஞ்சது. || 5 Study Mistakes || big
+(gap)
+Mistake 1. YouTube video மட்டும் பார்த்துட்டு, workbook-ஐ open பண்ணாம இருக்கிறது. Question, workbook-ல இருந்து தான் வரும். || Video Only, No Workbook || list:1
+நம்ம video-வை பாருங்க, அப்புறம் அதே unit-ஐ workbook-ல படிங்க. ரெண்டும் சேர்ந்தா தான் full marks. || Video + Workbook || tick
+(gap)
+Mistake 2. Calculation-ஐ கண்ணால பார்த்து புரிஞ்சுக்கிறது. Calculator எடுத்து நீங்களே போடுங்க. || Watching Maths, not Doing it || list:2
+(gap)
+Mistake 3. பழைய questions PDF-ஐ மனப்பாடம் பண்றது. Rules மாறிடுச்சுனா, பழைய answer தப்பாகிடும். || Old PDF, Old Rules || list:3
+அதனால, உங்க workbook-ல இருக்கிற version date-ஐ முதல்ல பாருங்க. || Check the Workbook Date || tick
+(gap)
+Mistake 4. புரியாத topic-ல 3 days உட்கார்ந்துடுறது. Mark பண்ணிட்டு அடுத்ததுக்கு போங்க. Revision-ல திரும்ப வாங்க. || Stuck on One Topic || list:4
+(gap)
+Mistake 5. கடைசி நாள் night முழுக்க படிக்கிறது. தூக்கம் இல்லனா, தெரிஞ்ச answer கூட மறந்துடும். || No Sleep before the Exam || list:5
+[Negative | scale with plus and minus weights]
+அடுத்து, negative mark கணக்கு. இது Series 15-லயும் Series 8-லயும் முக்கியம். Series 5A-ல negative mark இல்ல. || Negative Marks: XV and VIII || big
+Mutual Fund exam-ல answer தெரியலனாலும், எதையாவது ஒண்ணை select பண்ணுங்க. விட்டுட்டு வராதீங்க. || V-A: Never Leave a Blank || tick
+ஆனா Derivatives exam-ல, ஒரு தப்பான answer-க்கு 25% mark minus ஆகும். || VIII: Wrong Answer = −25% || warn
+1 mark question தப்பானா, 0.25 minus. அதாவது 4 தப்பு பண்ணா, 1 mark போயிடும். || 4 × 0.25 = 1 Mark Lost || calc:4*0.25=1
+இப்போ ஒரு example. 100 questions. 70 correct, 20 wrong, 10 blank. || 70 Right, 20 Wrong, 10 Blank || 
+20 into 0.25, equal to 5. || 20 × 0.25 = 5 || calc:20*0.25=5
+70 minus 5, equal to 65 marks. || 70 − 5 = 65 Marks || calc:70-5=65
+அப்போ, தெரியாத question-ஐ விடணுமா, guess பண்ணணுமா? || Guess or Leave? || big
+4 options-ல எதுவுமே தெரியலனா, விடுங்க. 2 options-ஐ தப்புனு கண்டுபிடிச்சுட்டா, guess பண்ணலாம். || 2 Options Removed → Guess || tick
+ஏன்னா அப்போ சரியாகிற chance 50%. Average-ஆ, 0.5 minus 0.125, plus 0.375 marks. || 0.5 − 0.125 = +0.375 || calc:0.5-0.125=0.375
+Shortcut, 2 போச்சுனா போடு. 4 இருந்தா விடு. || 2 Left: Mark it. 4 Left: Skip it || big
+[Weekly | four sheets pinned on a wall, week 1 to week 4]
+Study plan-ஐ இன்னும் easy ஆக்கலாம். Mutual Fund exam-க்கு week by week. || Week by Week Plan || big
+(gap)
+Week 1. Unit 1, 2, 3. Goals, mutual fund basics, legal structure. இது கதை மாதிரி இருக்கும். வேகமா முடிச்சுடலாம். || Week 1: Units 1, 2, 3 || list:1
+(gap)
+Week 2. Unit 4, 5, 6. Rules, documents, distribution. இங்க தூக்கம் வரும். அதனால சின்ன சின்ன பகுதியா படிங்க. || Week 2: Units 4, 5, 6 || list:2
+(gap)
+Week 3. Unit 7, 8, 9. NAV, tax, investor services. Calculator கையில இருக்கணும். || Week 3: Units 7, 8, 9 || list:3
+(gap)
+Week 4. Unit 10, 11, 12. Risk, performance, scheme selection. அப்புறம் revision, mock test. || Week 4: Units 10, 11, 12 + Tests || list:4
+ஒவ்வொரு Sunday-ம், அந்த week-ல படிச்சதை ஒரே ஒரு page-ல எழுதுங்க. || Sunday: Write 1 Page || tick
+4 weeks முடிவுல 4 pages. Exam-க்கு முந்தின நாள், அந்த 4 pages மட்டும் போதும். || 4 Weeks = 4 Pages || calc:4*1=4
+[Memory | kitchen, bus and bed as three small models]
+படிச்சது மறக்காம இருக்க ஒரு trick. Place method. || Place Method || big
+ஒரு topic-ஐ உங்க வீட்டுல ஒரு இடத்தோட சேர்த்து வைங்க. || Topic + Place at Home || flow
+Risk types-ஐ kitchen-ல படிங்க. அடுப்பு, கத்தி, gas. எல்லாமே risk தானே! || Risk → Kitchen || compare
+NAV-ஐ fridge-ஓட சேருங்க. உள்ள என்ன இருக்கோ, அது தான் அதோட மதிப்பு. || NAV → Fridge: What's Inside Counts || compare
+Exam hall-ல risk question வந்தா, உங்க kitchen ஞாபகம் வரும். அதோட answer-ம் வரும். || Remember the Place → Remember the Answer || flow
+இன்னொரு method. படிச்சதை வீட்டுல ஒருத்தருக்கு சொல்லிக் கொடுங்க. || Teach Someone at Home || tick
+அவங்களுக்கு புரிஞ்சுடுச்சுனா, உங்களுக்கு முழுசா புரிஞ்சுடுச்சுனு அர்த்தம். || They Understand = You Understand || 
+[Busy | bus seat with earphones and a small notebook]
+ஒரு நாளைக்கு 1.5 hours கூட கிடைக்கலயா? அதை துண்டு துண்டா பிரிங்க. || No 90 Minutes? Split it || big
+Bus-ல 30 minutes, video கேளுங்க. || Bus: 30 min Video || list:1
+Lunch break-ல 20 minutes, questions. || Lunch: 20 min Questions || list:2
+Night 40 minutes, workbook. || Night: 40 min Workbook || list:3
+30 plus 20 plus 40, equal to 90 minutes. || 30 + 20 + 40 = 90 || calc:30+20+40=90
+ஒரு நாள் miss ஆனா பரவாயில்ல. ஆனா தொடர்ந்து 2 days miss பண்ணாதீங்க. அது தான் rule. || Never Miss 2 Days in a Row || warn
+[Mock | person at a desk with a timer and a question paper]
+Mock test எழுதும்போது ஒரு formula. 72 seconds formula. || 72 Seconds Formula || big
+120 minutes-ஐ seconds-ஆ மாத்துங்க. 120 into 60, equal to 7,200 seconds. || 120 × 60 = 7,200 Seconds || calc:120*60=7200
+7,200 divided by 100 questions, equal to 72 seconds. || 7,200 ÷ 100 = 72 Seconds || calc:7200/100=72
+ஒரு theory question-க்கு 40 seconds போதும். அப்போ 32 seconds மிச்சம். || Theory: 40 Seconds, Save 32 || calc:72-40=32
+60 theory questions-ல, 60 into 32, equal to 1,920 seconds. அதாவது 32 minutes மிச்சம்! || 60 × 32 = 1,920 sec = 32 min || calc:60*32=1920
+அந்த 32 minutes-ஐ calculation questions-க்கு use பண்ணுங்க. || Use it for Calculations || tick
+Mock test-ல 50 pass mark-னா, நீங்க 65 வர்ற வரைக்கும் real exam book பண்ணாதீங்க. || Mock Target: Pass Mark + 15 || big
+Real exam-ல பதட்டத்துல 10 marks குறையலாம். 65 minus 10, 55. அப்பவும் pass. || 65 − 10 = 55 → Still Pass || calc:65-10=55
+இந்த 15 marks தான் உங்க safety belt. || 15 Marks = Safety Belt || 
+[4 Exam day | admit card and original PAN card on a table]
+Number 4. Exam day. முதல்ல கேட்ட கேள்விக்கு வருவோம். அவரை ஏன் உள்ள விடல? || Why was he Stopped? || big
+அவர் கொண்டு போனது PAN card photocopy. Original இல்ல! || Photocopy, not Original! || big
+Exam hall-க்கு 2 things கட்டாயம். || Carry 2 Things || big
+First, admit card. Second, original ID proof. PAN card, இல்ல enrol பண்ணும்போது கொடுத்த ID. || Admit Card + Original ID || list
+உங்க enrolment-ல இருக்கிற பேரும், ID-ல இருக்கிற பேரும் ஒண்ணா இருக்கானு check பண்ணுங்க. || Name on Both must Match || tick
+Phone-ல இருக்கிற photo-வை காட்டினா போதும்னு நினைக்காதீங்க. || Phone Photo is not Enough || warn
+முந்தின night-ஏ bag-ல ரெண்டையும் எடுத்து வச்சுடுங்க. || Pack the Night Before || tick
+30 minutes முன்னாடியே centre-ல இருங்க. || Reach 30 Minutes Early || tick
+முந்தின நாளே, centre-க்கு போக எவ்வளவு நேரம் ஆகும்னு map-ல பாருங்க. || Check the Route a Day Before || 
+Exam computer-ல தான். Question-ஐ mark பண்ணி வச்சுட்டு, பின்னாடி திரும்ப வரலாம். || Mark for Review || 
+Answer select பண்ணிட்டு, submit பண்றதுக்கு முன்னாடி, விட்டுப் போன questions இருக்கானு ஒரு முறை list-ஐ பாருங்க. || Check Unanswered before Submit || tick
+ஒரு question தப்பா இருக்குனு தோணினா, அங்கயே அப்பவே சொல்லணும். வீட்டுக்கு வந்து சொன்னா பயன் இல்ல. || Doubt in a Question? Tell them There || 
+Pass ஆனா, 2 weeks-க்குள்ள certificate வரும். 3 years valid. || Certificate in 2 Weeks, Valid 3 Years || 
+Fail ஆனா? பயப்படாதீங்க. மறுபடியும் fees கட்டி எழுதலாம். எந்த topic-ல marks குறைஞ்சதுனு பார்த்து, அதை மட்டும் strong பண்ணுங்க. || Failed? Find the Weak Topic, Try Again || 
+[Real use | person studying and working at a small office]
+இந்த plan exam-க்கு மட்டும் இல்ல. Real life-லயும் use ஆகும். || Use it in Real Life || big
+20, 6, 4. எந்த புது skill கத்துக்கிட்டாலும், 20 days கத்துக்கோங்க, 6 days practice, 4 days test. || Learn 20, Practise 6, Test 4 || flow
+Share market-லயும் அப்படி தான். படிக்காம நேரா பணம் போடுறவங்க, mock test இல்லாம exam எழுதுறவங்க மாதிரி. || No Practice, No Money In || 
+[Summary | checklist with four ticks]
+Summary. Register, cert dot nism dot ac dot in. PAN, photo, address proof. || cert.nism.ac.in || list:1
+Rules, 48 hours, 4 days, 180 days. || 48 → 4 → 180 || list:2
+Study plan, 20, 6, 4. ஒரு question-க்கு 72 seconds. || 20-6-4, 72 Seconds || list:3
+Exam day, admit card, original ID. || Admit Card + Original ID || list:4
+Official links description-ல இருக்கு. || Links in Description || 
+அடுத்த video-ல, 3 exams-லயும் வர்ற common topics. ஒரே ஒரு முறை படிச்சா, 3 exams-க்கும் use ஆகும்! || Next: Common Topics || 
+நீங்க எந்த date-ல exam எழுதப் போறீங்க? Comment-ல date போடுங்க. அது உங்களுக்கே ஒரு promise. || Comment Your Exam Date || big
+இது ஒரு educational video மட்டும் தான். Subscribe and Follow பண்ண மறக்காதீங்க. Thank you! || Subscribe & Follow || big

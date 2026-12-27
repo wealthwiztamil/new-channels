@@ -1,0 +1,138 @@
+# title: மஞ்சள் சிவப்பாகும்! உங்க அடுப்படியில ஒரு Science Lab
+# desc: மஞ்சள் எப்படி வளருது, ஏன் வேக வைக்கிறாங்க, சிவப்பாகுற magic, கலப்படம், விலை, விவசாயி கணக்கு, கறை போக்க, உண்மை எது கட்டுக்கதை எது, வீட்டுல வளர்க்க, care. Nattu Boltu.
+# short: 1-6,8-24
+[Hook | turmeric powder turning red when soap water drops on it]
+மஞ்சள் தூள்ல, ஒரு துளி soap தண்ணி விடுங்க. என்ன ஆகுது? || A Drop of Soap Water on Turmeric... || quiz:Red!
+(gap)
+சிவப்பாகிடும்! || It Turns RED! || big
+மறுபடியும் எலுமிச்சை விடுங்க. மஞ்சள் திரும்ப வந்துடும்! || Add Lemon: Yellow Again! || big
+உங்க அடுப்படியில, ஒரு science lab ஒளிஞ்சிருக்கு! || A Science Lab in Your Kitchen! || big
+இதே trick-ஐ வச்சு தான், கறையையும் புரிஞ்சுக்கலாம். || This Explains the Stains Too || flow
+Welcome to Nattu Boltu! || Nattu Boltu || big
+[Root | turmeric plant with a cutaway of soil showing fingers]
+மஞ்சள் காயா, பூவா, வேரா? || Fruit, Flower or Root? || quiz:Stem!
+(gap)
+எதுவும் இல்ல! அது மண்ணுக்குள்ள வளர்ற தண்டு! || An Underground STEM! || big
+இஞ்சியோட சொந்தக்காரன். || Ginger's Cousin || compare
+மேல வாழை மாதிரி பெரிய இலை. கீழ, கை விரல் மாதிரி மஞ்சள். || Big Leaves Above, "Fingers" Below || list
+நடுவுல இருக்கிற உருண்டை, தாய். சுத்தி வர்றது பசங்க. || Round Mother, Finger Children || compare
+[Grow | calendar with months, farmer planting pieces]
+எப்படி வளர்க்கிறாங்க? விதை இல்ல! || No Seeds! || big
+போன வருஷ மஞ்சள் துண்டையே நடுவாங்க. || Plant a Piece of Last Year's || flow
+May, June-ல நட்டா, January to March-ல அறுவடை. 8 to 9 months! || May-June → Jan-March: 8 to 9 Months || flow
+இலை காய்ஞ்சு சாய்ஞ்சா, ready. || Leaves Dry and Fall = Ready || tick
+நம்ம Erode-ஐ மஞ்சள் நகரம்-னு சொல்லுவாங்க. அதுக்கு புவிசார் குறியீடு, GI tag-ம் இருக்கு! || Erode: the Yellow City, with a GI Tag! || big
+உலகத்துல விளையுற மஞ்சள்ல, பெரும்பங்கு இந்தியாவுல தான். || India Grows Most of the World's Turmeric || big
+[Boil | big drum of boiling turmeric, then drying yard]
+பறிச்சதும் அரைக்கலாமா? முடியாது! || Harvest and Grind? || quiz:No
+(gap)
+முதல்ல வேக வைக்கணும். சுமார் 45 minutes to 1 hour. || First BOIL: about 45 to 60 Minutes || flow
+ஏன்? நிறம் எல்லா இடத்துலயும் சமமா பரவும். முளைக்காது. சீக்கிரம் காயும். || Even Colour, No Sprouting, Dries Faster || list
+அடுத்து வெயில்ல 10 to 15 days. கல் மாதிரி ஆகும். || Then 10 to 15 Days in the Sun: like Stone || flow
+அப்புறம் drum-ல போட்டு உருட்டினா, தோல் போய், பளபளனு வரும். || Rolled in a Drum to Polish || flow
+[Maths | scale with fresh fingers and dry fingers]
+Calculator. 100 kilos பச்சை மஞ்சள், காய்ஞ்சா எவ்வளவு? || 100 kg Fresh → Dry? || quiz:20 kg
+(gap)
+சுமார் 20 kilos தான்! || about 20 kg Only! || big
+மிச்சம் 80 kilos தண்ணி. || 80 kg was Water || calc:100-20=80
+காய்ஞ்சது ஒரு kilo 150 rupees-னு வைங்க. 20 into 150, 3,000. || 20 × ₹150 = ₹3,000 || calc:20*150=3000
+அப்போ பச்சையா விக்கும்போது, ஒரு kilo-வுக்கு 30 rupees-க்கு மேல கிடைச்சா தான் லாபம். || Fresh Must Fetch Over ₹30 a kg || calc:3000/100=30
+அதுலயே 9 months உழைப்பு, விதை, கூலி, விறகு எல்லாம்! || Minus 9 Months of Work, Seed, Labour, Fuel! || warn
+அடுத்த முறை பேரம் பேசும்போது, இதை ஞாபகம் வச்சுக்கோங்க. || Remember This When You Bargain || tick
+[Curcumin | glowing yellow molecule, soap and lemon icons]
+அந்த மஞ்சள் நிறம் எங்க இருந்து வருது? Curcumin. || The Yellow = CURCUMIN || big
+அது ஒரு நடிகர் மாதிரி. பக்கத்துல யார் இருக்காங்களோ, அதுக்கு ஏத்த மாதிரி நிறம் மாறும்! || An Actor that Changes Colour! || compare
+புளிப்பு, சாதாரண பொருள் பக்கத்துல? மஞ்சள். || Acid or Normal: Yellow || list:1
+Soap, சோடா உப்பு, சுண்ணாம்பு பக்கத்துல? சிவப்பு! || Soap, Soda, Lime: RED || list:2
+குங்குமம் எப்படி செய்றாங்க? மஞ்சளும் சுண்ணாம்பும் சேர்த்து தான்! || Kumkum = Turmeric + Lime! || big
+நம்ம பாட்டிங்க, chemistry பட்டம் வாங்காத விஞ்ஞானிங்க! || Our Grandmas were Chemists! || big
+[Paper | strips of yellow paper changing colour in bowls]
+ஒரு home experiment. || Try at Home || big
+மஞ்சள் தண்ணியில, வெள்ளை காகிதத்தை நனைச்சு காய வைங்க. || Soak White Paper in Turmeric Water, Dry || flow
+சின்ன துண்டா வெட்டுங்க. இது உங்க test paper! || Cut Strips: Your Own Test Paper! || flow
+Shampoo, தயிர், சோப்பு, உப்பு தண்ணி. ஒவ்வொண்ணுலயும் தொட்டு பாருங்க. || Shampoo, Curd, Soap, Salt Water: Dip! || list
+சிவப்பானா, அது காரம். மாறலனா, புளிப்பு, இல்ல நடுநிலை. || Red = Alkaline. No Change = Acid or Neutral || compare
+குழந்தைகளோட school project-க்கு சூப்பரா இருக்கும். || Great School Project! || tick
+[Stain | white shirt with a yellow stain in sunlight]
+சட்டையில மஞ்சள் கறை. ஏன் போக மாட்டேங்குது? || Turmeric Stain: Why So Stubborn? || big
+Curcumin தண்ணியில கரையாது. எண்ணெய்ல கரையும். || Doesn't Dissolve in Water, does in Oil || flow
+Soap போட்டா சிவப்பாகும். பயந்து தேய்க்காதீங்க! || Turns Red with Soap: Don't Panic! || tick
+அதோட உண்மையான எதிரி யார் தெரியுமா? சூரியன்! || Its Real Enemy? The SUN! || big
+துவைச்சு, ஈரமாவே வெயில்ல போடுங்க. சில மணி நேரத்துல மங்கிடும். || Wash, then Dry in Sunlight: it Fades || flow
+அதனால தான், மஞ்சள் தூளை கண்ணாடி bottle-ல வெயில்ல வைக்கக்கூடாது! || So Never Store the Powder in Sunlight! || warn
+[Pepper | turmeric, black pepper and ghee on a spoon]
+மஞ்சளோட ஏன் மிளகு சேர்க்கிறோம்? || Why Add Pepper? || big
+Curcumin உடம்புல சேர்றது ரொம்ப கஷ்டம். || Curcumin is Poorly Absorbed || flow
+மிளகுல இருக்கிற piperine, அதை பல மடங்கு கூட்டும்-னு ஆராய்ச்சி சொல்லுது. || Pepper's Piperine Boosts it Many Times || big
+கொஞ்சம் நெய்யும் சேர்த்தா, இன்னும் நல்லது. ஏன்னா அது எண்ணெய்ல கரையும். || A Little Ghee Helps Too || tick
+நம்ம ரசம், பொங்கல், மஞ்சள் பால். எல்லாத்துலயும் இந்த ஜோடி இருக்கே! || Rasam, Pongal, Golden Milk: the Same Pair! || big
+[Truth | scale with claims on one side and a doctor on the other]
+இப்போ உண்மையை பேசலாம். மஞ்சள் எல்லா நோயையும் குணப்படுத்துமா? || Does it Cure Everything? || quiz:No
+(gap)
+இல்ல. வீக்கத்தை கொஞ்சம் குறைக்க உதவலாம்-னு சில ஆராய்ச்சிகள் இருக்கு. ஆனா அது மருந்துக்கு பதில் இல்ல. || May Help a Little. NOT a Replacement for Medicine || warn
+சமையல்ல போடுற அளவு பாதுகாப்பானது. || Cooking Amounts are Safe || tick
+Tablet-ஆ அதிகம் சாப்பிடுறது வேற. கல்லீரல் பிரச்சினை வந்தவங்க இருக்காங்க. Doctor கிட்ட கேட்காம வேண்டாம். || High Dose Tablets: Ask a Doctor (Liver Risk) || warn
+ரத்தத்தை மெலிசாக்குற மருந்து சாப்பிடுறவங்களும் கேட்கணும். || On Blood Thinners? Ask First || warn
+காயத்துல அடுப்படி மஞ்சள் தூளை போடாதீங்க. சுத்தமா இருக்காது. கழுவி, doctor கிட்ட காட்டுங்க. || Don't Put Kitchen Powder on Wounds || warn
+[Fake | two spoons of powder, one too bright]
+கலப்படம் எப்படி கண்டுபிடிக்கிறது? || How to Spot Fakes || big
+ரொம்ப பளிச்சுனு இருந்தா, சந்தேகம். || Too Bright? Suspect it || list:1
+ஒரு glass வெதுவெதுப்பான தண்ணியில ஒரு ஸ்பூன் போடுங்க. கிளறாதீங்க. || A Spoon in Warm Water. Don't Stir || list:2
+நல்ல மஞ்சள் அடியில படியும், தண்ணி லேசான மஞ்சள். உடனே அடர் மஞ்சளா மாறினா, சாயம் இருக்கலாம். || Settles = Good. Water Turns Deep Yellow = Dye? || compare
+இது ஒரு முதல் சோதனை தான். உறுதி பண்ண lab வேணும். || A First Check. Only a Lab can Prove it || warn
+Lead chromate-ங்கிற ஒரு கலப்படம், குழந்தைகளோட மூளைக்கே ஆபத்து. || Lead Chromate Harms Children's Brains || warn
+சிறந்த வழி? முழு மஞ்சள் வாங்கி, காய வச்சு, நீங்களே அரைங்க. || Best: Buy Whole, Grind Yourself || tick
+[Uses | row of small pictures: kitchen, cloth, wedding, farm]
+மஞ்சள், சமையலுக்கு மட்டுமா? || Only for Cooking? || quiz:No
+(gap)
+துணிக்கு சாயம். பழைய காலத்துல புடவைக்கே மஞ்சள் சாயம் தான். || Cloth Dye || list:1
+(gap)
+கல்யாணத்துல, தாலி கயிறு, நலங்கு. || Weddings: Thali Thread, Nalangu || list:2
+(gap)
+உணவுக்கு நிறம். Butter, cheese, noodles பாக்கெட்ல E100-னு பார்த்தா, அது மஞ்சள்! || "E100" on Food Packets = Turmeric! || list:3
+(gap)
+வாசல்ல தண்ணியில கலந்து தெளிப்பாங்க. || Sprinkled at the Doorstep || list:4
+ஒரே செடி. ஊர் முழுக்க வேலை! || One Plant, a Hundred Jobs! || big
+[World case | old court file and a turmeric root with a flag]
+ஒரு பெருமையான கதை. 1995. அமெரிக்காவுல, காயத்துக்கு மஞ்சள் use பண்றது எங்க கண்டுபிடிப்பு-னு patent வாங்கினாங்க! || 1995: a US Patent on Turmeric for Wounds! || warn
+நம்ம நாட்டு விஞ்ஞானிங்க விடல. இது எங்க பாட்டிக்கே தெரியும்-னு சண்டை போட்டாங்க. || Indian Scientists Fought Back || flow
+பழைய சமஸ்கிருத நூல், பழைய பத்திரிகை எல்லாம் ஆதாரமா காட்டினாங்க. || With Old Texts and Journals as Proof || flow
+1997-ல, அந்த patent ரத்து! நம்ம மஞ்சள் ஜெயிச்சது! || 1997: Patent Cancelled! || big
+அப்புறம், நம்ம பாரம்பரிய அறிவை எல்லாம் ஒரு digital நூலகமா சேர்த்து வச்சாங்க. இனிமே யாரும் திருட முடியாது! || Now a Digital Library Protects Our Knowledge! || tick
+[Disease farm | yellow leaf edges and a soggy root in a farmer's hand]
+விவசாயிக்கு பெரிய தலைவலி என்ன? கிழங்கு அழுகல் நோய். || The Farmer's Headache: Rhizome Rot || warn
+தண்ணி தேங்கினா வரும். இலை ஓரத்துல இருந்து மஞ்சளாகும். || From Standing Water. Leaf Edges Turn Yellow || flow
+தடுக்க, மேட்டுப்பாத்தி போடணும். || Fix: Raised Beds || list:1
+விதை மஞ்சளை, Trichoderma-ங்கிற நல்ல பூஞ்சையில நேர்த்தி பண்ணணும். || Treat Seed with Trichoderma || list:2
+ஒரே நிலத்துல தொடர்ந்து மஞ்சள் போடாம, பயிர் மாத்தணும். || Rotate the Crop || list:3
+நல்ல பூஞ்சை, கெட்ட பூஞ்சையை சாப்பிடுது. மண்ணுக்குள்ளயும் ஒரு police! || Good Fungus Eats Bad Fungus: Police in the Soil! || big
+[Milk | small steel tumbler of golden milk with pepper]
+ஒரு simple மஞ்சள் பால். || Simple Turmeric Milk || big
+ஒரு tumbler பால். கால் spoon மஞ்சள். ஒரு pinch மிளகு. || 1 Tumbler Milk, 1/4 Spoon Turmeric, Pinch of Pepper || list
+2 minutes கொதிக்க வைங்க. பச்சை வாசனை போகும். || Boil 2 Minutes || flow
+கொஞ்சம் ஆறின பிறகு, பனங்கற்கண்டு. || Palm Candy After it Cools a Little || tick
+இது இதமான ஒரு பானம். மருந்து இல்ல. இருமல் ஒரு வாரத்துக்கு மேல இருந்தா, doctor கிட்ட போங்க. || A Comfort Drink, not a Medicine || warn
+[Pot | turmeric in a grow bag on a terrace]
+மொட்டை மாடியில வளர்க்கலாமா? சுலபம்! || Grow on Your Terrace? Easy! || big
+(gap)
+Step 1. மொட்டு இருக்கிற பச்சை மஞ்சள் துண்டு எடுங்க. || A Fresh Piece with a Bud || list:1
+(gap)
+Step 2. 12 inch ஆழமான பை. மண், தொழு உரம், தேங்காய் நார். || 12 Inch Deep Bag: Soil, Compost, Coir || list:2
+(gap)
+Step 3. 2 inches ஆழத்துல நடுங்க. மொட்டு மேல் பக்கம். || Plant 2 Inches Deep, Bud Up || list:3
+(gap)
+Step 4. பாதி நிழல் போதும். தண்ணி தேங்க கூடாது, அழுகிடும். || Half Shade. No Standing Water || list:4
+(gap)
+Step 5. 2 months-க்கு ஒரு முறை, மேல கொஞ்சம் மண் சேருங்க. || Add Soil Every 2 Months || list:5
+பொங்கலுக்கு, உங்க வீட்டு மஞ்சள் கொத்து! || Your Own Turmeric Bunch for Pongal! || big
+இலையையும் வீணாக்காதீங்க. கொழுக்கட்டை அதுல வேக வச்சா, வாசனை அள்ளும்! || Steam Kozhukattai in the Leaves! || tick
+[Store | airtight dark jar with a dry spoon]
+எப்படி சேமிக்கிறது? இருட்டான, காத்து போகாத டப்பா. காய்ஞ்ச ஸ்பூன். || Dark, Airtight, Dry Spoon || list
+முழு மஞ்சள் பல years வரும். தூள், 1 year-க்குள்ள use பண்ணுங்க. || Whole: Years. Powder: Within 1 Year || compare
+[Summary | hands holding fresh turmeric with leaves]
+Summary. வேர் இல்ல, தண்டு. || Not a Root: a Stem || big
+Soap-ல சிவப்பு, எலுமிச்சையில மஞ்சள். || Soap: Red. Lemon: Yellow || compare
+சூரியன் தான் கறையோட எதிரி. || Sun Fades the Stain || tick
+அந்த சிவப்பு magic-ஐ செஞ்சு பார்த்து, photo எடுத்து comment பண்ணுங்க! || Try the Red Magic! || big
+அடுத்த video, இந்த மாசத்தோட கடைசி. Jet engine! || Next, the Finale: the Jet Engine! ||
+Subscribe and Follow பண்ண மறக்காதீங்க. Thank you! || Subscribe & Follow || big

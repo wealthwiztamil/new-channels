@@ -1,0 +1,108 @@
+# title: How Much Life Insurance Do You Really Need? Build Your Number
+# desc: A simple four step way to size life insurance: debts, income, mortgage, education, minus savings and coverage you have. Worked family example, stay-at-home parents, laddering, work coverage, and mistakes. Educational only.
+# short: 1-6,12-28
+# src: https://content.naic.org/consumer/life-insurance.htm ; https://www.ssa.gov/survivor
+[Hook | napkin with a big ten written and crossed out]
+Ten times your salary. That's what everyone says. || "10 Times Your Salary" || big
+For one family, that's double what they need. For another, it leaves them broke in six years. || Too Much for One, Too Little for Another || warn
+A rule of thumb doesn't know if you have a mortgage. Or three kids. Or none. || It doesn't Know Your Life || compare
+So let's build your real number. Four letters. One napkin. || 4 Letters, 1 Napkin || big
+This is Jeeva, welcome to Wallet and Wall Street. Education only, not insurance advice. || Wallet & Wall Street || big
+[First | empty chair at a dinner table]
+First question. Do you need any? || Do You Need Any? || big
+Life insurance isn't about you. It answers one thing. If you're gone, who can't pay the bills? || Who can't Pay the Bills? || big
+Nobody? You're single, no kids, no shared debt? You may need little, or none. || Nobody? Maybe None || compare
+Somebody? Keep watching. || Somebody? Keep Watching || tick
+[DIME | four coins labelled D I M E]
+The four letters are D, I, M, E. Like the coin. || D-I-M-E || big
+(gap)
+D. Debts, and final costs. || Debts + Final Costs || list:1
+(gap)
+I. Income your family would miss. || Income || list:2
+(gap)
+M. Mortgage. || Mortgage || list:3
+(gap)
+E. Education. || Education || list:4
+Add the four. Then subtract what you already have. || Add, Then Subtract What You Have || flow
+[Family | couple with two kids, calculator on the table]
+Meet Priya and Sam. Two kids, four and seven. Priya earns seventy thousand. || Priya Earns $70,000, Kids 4 and 7 || big
+D. A car loan and a card, eighteen thousand. Funeral and final bills, twelve thousand. || D: $18,000 + $12,000 = $30,000 || calc:18000+12000=30000
+I. How much of her pay does the family really need? Not all of it. She won't be spending any. || I: Not the Whole Paycheck || compare
+Say forty thousand a year, until the youngest is eighteen. Fourteen years. || $40,000 × 14 Years = $560,000 || calc:40000*14=560000
+M. They owe two hundred forty thousand on the house. || M: $240,000 || big
+E. Fifty thousand for each child. || E: $100,000 || calc:2*50000=100000
+Total, nine hundred thirty thousand. || Total: $930,000 || calc:30000+560000+240000+100000=930000
+[Subtract | stack shrinking as items are removed]
+Now subtract. This is the step salesmen skip. || Now SUBTRACT || big
+Savings and investments, sixty thousand. || Savings: $60,000 || list:1
+Coverage from her job, seventy thousand. || Work Coverage: $70,000 || list:2
+Nine hundred thirty, minus one hundred thirty. Eight hundred thousand dollars. || Need: $800,000 || calc:930000-60000-70000=800000
+Ten times her salary would have said seven hundred. Close, but a hundred thousand short. || 10× Rule: $700,000. $100,000 Short || calc:800000-700000=100000
+[Social | small family receiving a monthly check]
+There's one more thing that can lower it. Social Security survivor benefits. || Survivor Benefits || big
+If you've worked long enough, your children under eighteen may get a monthly check. || Kids Under 18 may Get a Check || tick
+You can see your estimate at S S A dot gov, in your account. || See it at SSA.gov || tick
+Many families forget it. It can be thousands a month. || Can be Large || compare
+[Home | parent with a toddler, laundry and a stove]
+Now the person people forget. The parent who stays home. || The Stay-at-Home Parent || big
+Sam earns nothing on paper. So he needs no coverage? || $0 Salary = $0 Coverage? || quiz:Wrong
+(gap)
+Think about what Priya would have to pay someone else. || What Would it Cost to Replace? || flow
+Childcare for two, two thousand a month. Rides, cooking, sick days, another five hundred. || $2,000 + $500 a Month || calc:2000+500=2500
+Thirty thousand a year. For ten years, that's three hundred thousand. || $2,500 × 12 × 10 = $300,000 || calc:2500*12*10=300000
+Love has no price. But daycare does. || Love has No Price. Daycare does || big
+[Type | simple umbrella beside a complicated machine]
+What type? For most families with a time limited need, term life is the simple tool. || Term Life for Most Families || big
+You pay for twenty or thirty years. If you outlive it, great. It did its job, like car insurance. || It Did its Job || compare
+A healthy person in their thirties can often get five hundred thousand for roughly the price of a streaming bundle. || $500,000 for about a Streaming Bundle || compare
+Health, age, and smoking change that a lot. So get three quotes. || 3 Quotes || tick
+[Ladder | three steps of different lengths]
+Want to pay less? Build a ladder. || Build a Ladder || big
+Your need shrinks every year. The house gets paid, the kids grow up. || Your Need Shrinks || flow
+So instead of eight hundred thousand for thirty years, split it. || Split it || flow
+Three hundred for thirty years. Three hundred for twenty. Two hundred for ten. || $300K for 30, $300K for 20, $200K for 10 || calc:300+300+200=800
+You're fully covered now. And later, you stop paying for what you don't need. || Full Now, Less Later || tick
+[Work | cardboard box leaving an office]
+Careful with coverage from work. || Work Coverage || warn
+It's usually one or two times your salary. And it often leaves when you leave. || 1 to 2× Salary, Ends with the Job || warn
+Get fired and get sick in the same year, and you may not qualify for a new one. || Fired + Sick = No Cover || warn
+Take the free part. Don't build the plan on it. || A Bonus, not the Plan || tick
+[Mistakes | four crossed notes]
+Four mistakes that hurt families. || 4 Mistakes || big
+(gap)
+One. Lying about smoking or health. They can check, and refuse to pay. || Lying on the Form || list:1
+(gap)
+Two. Naming a minor as beneficiary. || Naming a Minor || list:2
+(gap)
+Three. Forgetting to update it after a divorce. || Old Beneficiary || list:3
+(gap)
+Four. Nobody knows the policy exists. || Nobody Knows it Exists || list:4
+Tell two people, and write down the company's name. || Tell 2 People || tick
+[Couple | two napkins side by side]
+Do both of you need a number? Yes. Two napkins, not one. || Two People, Two Napkins || big
+If Sam died, Priya still has her salary. So his number is smaller. But it isn't zero. || Sam's is Smaller, not Zero || compare
+And if you're a single parent, your number is usually the biggest of all. There's no second paycheck. || Single Parent? Often the Biggest Number || warn
+Then name a trusted adult or a trust to manage it, not the child. || Name an Adult or a Trust || tick
+[Inflation | shopping basket getting smaller over years]
+One honest warning. Prices rise. Forty thousand today won't buy the same in ten years. || Prices Rise || warn
+At three percent, you'd need about fifty four thousand. || $40,000 → $53,757 in 10 Years || calc:40000*1.03**10=53757
+But the lump sum can also earn interest while it waits. The two roughly balance out. So the napkin still works. || Interest Helps Balance it || compare
+[Exam | nurse with a small kit at a kitchen table]
+What happens when you apply? || What to Expect || big
+Questions, sometimes a short exam, and a few weeks of waiting. || Questions, Maybe an Exam, Weeks || flow
+Some companies skip the exam. It can cost more, so compare. || No Exam: Compare the Price || compare
+And don't cancel an old policy until the new one is active. || Never Cancel Before the New One Starts || warn
+[When | calendar with four life events]
+Redo your napkin when life changes. || Redo it When Life Changes || big
+A baby. A house. A divorce. A business. Or the day the mortgage is gone. || Baby, House, Divorce, Business || list
+Sometimes the answer is, you need less. Nobody will call to tell you that. || Sometimes You Need LESS || tick
+[Napkin | clean napkin with four lines]
+Here's your napkin. Screenshot it. || Screenshot This || big
+Debts, plus income years, plus mortgage, plus education. || D + I + M + E || flow
+Minus savings, minus coverage you own. || − Savings − Coverage || flow
+That's your number. Not a salesman's. || YOUR Number || big
+[Close | family photo on a fridge, napkin under a magnet]
+It takes ten minutes. And it's one of the kindest things you'll ever write on a napkin. || The Kindest Napkin You'll Write || big
+Was your number bigger or smaller than you thought? Tell me below. || Bigger or Smaller? || big
+Next time, two friends, the same debt. One pays the smallest first, one the most expensive. Who wins? || Next: Snowball vs Avalanche ||
+Subscribe, and I'll see you there. || Subscribe || big

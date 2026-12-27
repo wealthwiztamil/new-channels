@@ -1,0 +1,256 @@
+# title: 8 Units, 30 Questions, ஒரே Video! NISM V-A Grand Test
+# desc: NISM Series V-A revision: a Unit 8 tax test plus a grand quiz across Units 1 to 8, all key numbers for 2026 in one place, a study plan for the remaining units and how to book the exam.
+# short: 1-6,9-24
+# src: https://www.nism.ac.in/curriculum-mutual-fund-distributors/ ; https://files.hdfcfund.com/s3fs-public/2026-06/Tax%20Reckoner%20TY%202026-27_0.pdf
+[Hook | long road with eight milestones, runner near the eighth]
+30 videos. 8 units. ஒரு மாச பயணம்! || 30 Videos, 8 Units, 1 Month! || big
+முதல் நாள், mutual fund-னா என்ன-னு கேட்டோம். இன்னைக்கு, tax கணக்கே போடுறோம்! || From "What is a Fund?" to Tax Sums! || big
+இன்னைக்கு grand test. 30 questions. || Grand Test: 30 Questions || big
+முதல் 10, Unit 8 tax. அடுத்த 20, எல்லா units-ல இருந்தும். || 10 on Tax + 20 on Everything || calc:10+20=30
+24-க்கு மேல வந்தா, நீங்க exam-க்கு நல்ல பாதையில இருக்கீங்க. || 24+ = You're on Track || tick
+This is Jeeva, welcome to Tamil Fintech! || Tamil Fintech || big
+இது ஒரு educational video மட்டும் தான். எந்த fund-ஐயும் recommend பண்ணல. || Educational Video Only ||
+Paper, pen, calculator. ஆரம்பிக்கலாமா? || Ready? || big
+(gap)
+[Round 1 | three boxes labelled A B C on a desk]
+Round 1. Tax. Cess வேண்டாம். || Round 1: Tax (Ignore Cess) || big
+(gap)
+Question 1. Equity, 2 years. லாபம் 2 lakh 5 thousand. || Q1. Equity, 2 Years, ₹2.05 Lakh? || quiz:₹10,000
+(gap)
+80,000 divided by 8. 10,000. || 80,000 ÷ 8 = ₹10,000 || calc:(205000-125000)/8=10000
+(gap)
+Question 2. Equity, 7 months. லாபம் 60,000. || Q2. Equity, 7 Months, ₹60,000? || quiz:₹12,000
+(gap)
+20%. 12,000. || ₹12,000 || calc:60000*0.20=12000
+(gap)
+Question 3. Debt, 2025-ல வாங்கினது, 4 years. லாபம் 40,000. Slab 30%. || Q3. Debt, 4 Years, ₹40,000, 30%? || quiz:₹12,000
+(gap)
+எப்பவும் slab. 12,000. || Always Slab: ₹12,000 || calc:40000*0.30=12000
+(gap)
+Question 4. Gold fund of funds, 3 years. லாபம் 64,000. || Q4. Gold FoF, 3 Years, ₹64,000? || quiz:₹8,000
+(gap)
+64,000 divided by 8. 8,000. || ₹8,000 || calc:64000/8=8000
+(gap)
+Question 5. Arbitrage fund எந்த பெட்டி? || Q5. Arbitrage: Which Tax Box? || quiz:Equity
+(gap)
+Equity. || Equity || tick
+(gap)
+Question 6. Short term நஷ்டத்தை, long term லாபத்துல கழிக்கலாமா? || Q6. Short Loss vs Long Gain? || quiz:Yes
+(gap)
+கழிக்கலாம். சின்ன பையன் எங்க வேணாலும் ஓடுவான். || Yes: Short Runs Anywhere || tick
+(gap)
+Question 7. Switch-க்கு tax உண்டா? || Q7. Is a Switch Taxed? || quiz:Yes
+(gap)
+உண்டு. அது sale. || Yes, it's a Sale || tick
+(gap)
+Question 8. ELSS lock in? || Q8. ELSS Lock-in? || quiz:3 Years
+(gap)
+3 years. || 3 Years || tick
+(gap)
+Question 9. IDCW-க்கு எந்த rate? || Q9. IDCW Tax Rate? || quiz:Slab
+(gap)
+உங்க slab. || Your Slab || tick
+(gap)
+Question 10. Equity fund விக்கும்போது STT? || Q10. STT on Selling Equity Fund? || quiz:0.001%
+(gap)
+0.001%. 1 lakh-க்கு 1 rupee. || 0.001% || calc:100000*0.00001=1
+[Round 2 | quiz show stage with a spotlight]
+Round 2. Units 1 to 4. வேகமா! || Round 2: Units 1 to 4, Fast! || big
+(gap)
+Question 11. Goal, நேரம், risk. முதல்ல எது? || Q11. First: Goal or Fund? || quiz:Goal
+(gap)
+Goal. || Goal || tick
+(gap)
+Question 12. Small cap fund-ல குறைஞ்சது எத்தனை percent small cap shares? || Q12. Small Cap Fund: Minimum? || quiz:65%
+(gap)
+65%. || 65% || tick
+(gap)
+Question 13. Focused fund-ல அதிகபட்சம் எத்தனை shares? || Q13. Focused Fund: Max Stocks? || quiz:30
+(gap)
+30. || 30 || tick
+(gap)
+Question 14. Mutual fund சட்டப்படி என்ன? Company, trust, bank. || Q14. Legally, a Mutual Fund is a? || quiz:Trust
+(gap)
+Trust. || Trust || tick
+(gap)
+Question 15. Shares-ஐ பத்திரமா வச்சிருக்கிறது யார்? || Q15. Who Holds the Shares? || quiz:Custodian
+(gap)
+Custodian. || Custodian || tick
+(gap)
+Question 16. Trustee board-ல independent எவ்வளவு? || Q16. Independent Trustees? || quiz:2/3
+(gap)
+மூணுல ரெண்டு பங்கு. || Two Thirds || tick
+(gap)
+Question 17. Equity fund வித்தா, எத்தனை working days-ல பணம்? || Q17. Redemption Money Within? || quiz:3 Days
+(gap)
+3 working days. || 3 Working Days || tick
+(gap)
+Question 18. ஒரு company share-ல அதிகபட்சம்? || Q18. Max in One Company's Equity? || quiz:10%
+(gap)
+NAV-ல 10%. || 10% of NAV || tick
+(gap)
+Question 19. Double A bond, 400 crore fund. அதிகபட்சம்? || Q19. AA Bond, ₹400 Crore Fund? || quiz:₹32 Crore
+(gap)
+8%. 32 crore. || 400 × 8% = ₹32 Crore || calc:400*0.08=32
+(gap)
+Question 20. Fund கடன் வாங்குற limit, காலம்? || Q20. Borrowing Limit? || quiz:20%, 6 Months
+(gap)
+20%, 6 months. || 20%, 6 Months || tick
+[Breath | glass of water, two thirds of a sheet filled]
+3-ல ரெண்டு பங்கு முடிஞ்சது. இப்போ எத்தனை? || Two Thirds Done. Your Score? || big
+(gap)
+[Round 3 | last lap flag on a running track]
+Round 3. Units 5 to 7. கடைசி 10! || Round 3: Units 5 to 7, Last 10! || big
+(gap)
+Question 21. Application form கூட வர வேண்டியது? || Q21. Goes with the Form? || quiz:KIM
+(gap)
+KIM. || KIM || tick
+(gap)
+Question 22. NFO அதிகபட்சம் எத்தனை days? || Q22. NFO: Max Days? || quiz:15
+(gap)
+15. || 15 Days || tick
+(gap)
+Question 23. ARN எத்தனை years? || Q23. ARN Valid? || quiz:3 Years
+(gap)
+3 years. || 3 Years || tick
+(gap)
+Question 24. AUM 1 crore, trail 0.6%. மாசம் எவ்வளவு? || Q24. ₹1 Crore, 0.6%: a Month? || quiz:₹5,000
+(gap)
+60,000 divided by 12. 5,000. || ₹60,000 ÷ 12 = ₹5,000 || calc:10000000*0.006/12=5000
+(gap)
+Question 25. Assets 330, கடன் 30, units 6. எல்லாம் crore. NAV? || Q25. 330, 30, 6 Crore: NAV? || quiz:₹50
+(gap)
+300 divided by 6. 50 rupees. || (330 − 30) ÷ 6 = ₹50 || calc:(330-30)/6=50
+(gap)
+Question 26. Equity fund cut off? || Q26. Equity Cut-off? || quiz:3 PM
+(gap)
+3 PM. Order-ம், பணமும். || 3 PM: Order AND Money || tick
+(gap)
+Question 27. Liquid fund வாங்க cut off? || Q27. Buying Liquid: Cut-off? || quiz:1:30 PM
+(gap)
+1:30 PM. || 1:30 PM || tick
+(gap)
+Question 28. Index fund-ஓட அதிகபட்ச BER? || Q28. Index Fund Max BER? || quiz:0.90%
+(gap)
+0.90%. || 0.90% || tick
+(gap)
+Question 29. NAV 40% விழுந்தா, பழைய நிலைக்கு எவ்வளவு plus? || Q29. Down 40%: To Recover? || quiz:66.7%
+(gap)
+40 by 60. 66.7%. || 40 ÷ 60 = 66.7% || calc:40/60*100=66.7
+(gap)
+Question 30. கடைசி question! Side pocket எதுக்கு மட்டும்? || Q30. Side Pocket is Only for? || quiz:Debt
+(gap)
+Debt, money market bonds. || Debt Securities || tick
+[Score | trophy with three levels]
+முடிஞ்சது! Score எண்ணுங்க. || Done! Count || big
+(gap)
+27 to 30. நீங்க ஒரு star! || 27-30: a Star! || list:1
+(gap)
+24 to 26. Exam-க்கு நல்ல தயாரிப்பு. || 24-26: Well Prepared || list:2
+(gap)
+18 to 23. எந்த unit-ல தப்பு அதிகம்-னு பாருங்க. அந்த video-ஐ மட்டும் திரும்ப பாருங்க. || 18-23: Redo Your Weak Unit || list:3
+(gap)
+18-க்கு கீழ. பயப்படாதீங்க. Playlist-ஐ முதல்ல இருந்து, நாளைக்கு ஒண்ணு. || Under 18: Restart, One a Day || list:4
+[Trick round | magician's hat with five cards]
+Score கம்மியா இருந்தாலும், அதிகமா இருந்தாலும், இது எல்லாருக்கும். 8 trap questions! || 8 Trap Questions for Everyone! || big
+(gap)
+Trap 1. SEBI registered fund. அப்போ return guarantee? || T1. SEBI Registered = Guaranteed? || quiz:No
+(gap)
+இல்ல. Rules-க்கு தான் SEBI. Return-க்கு இல்ல. || No || tick
+(gap)
+Trap 2. NAV 10 இருக்கிற NFO, NAV 300 fund-ஐ விட cheap-ஆ? || T2. ₹10 NFO Cheaper than ₹300? || quiz:No
+(gap)
+இல்ல. Pizza! || No: Pizza! || tick
+(gap)
+Trap 3. Liquid fund-ல risk-ஏ இல்லயா? || T3. Liquid Fund = Zero Risk? || quiz:Low, not Zero
+(gap)
+ரொம்ப கம்மி. ஆனா zero இல்ல. || Very Low, not Zero || tick
+(gap)
+Trap 4. Growth option-ல fund manager shares வித்தா, உங்களுக்கு tax? || T4. Manager Sells Inside a Growth Fund: Your Tax? || quiz:No
+(gap)
+இல்ல. நீங்க units வித்தா மட்டும். || No, Only When You Sell || tick
+(gap)
+Trap 5. Side pocket வந்தா, புதுசா main fund-ல பணம் போடலாமா? || T5. After a Side Pocket, Can You Invest in the Main Fund? || quiz:Yes
+(gap)
+போடலாம். உங்களுக்கு side units வராது, அவ்வளவு தான். || Yes, but No Side Units for You || tick
+(gap)
+Trap 6. AMFI, distributor-க்கு அபராதம் போட்டு jail-க்கு அனுப்ப முடியுமா? || T6. Can AMFI Send Someone to Jail? || quiz:No
+(gap)
+இல்ல. அது ஒரு சங்கம். ARN-ஐ suspend பண்ணலாம். || No. It can Suspend the ARN || tick
+(gap)
+Trap 7. 65 years ஆனவருக்கு equity fund எப்பவுமே தப்பா? || T7. Equity at 65: Always Wrong? || quiz:No
+(gap)
+எப்பவும் இல்ல. பணத்தோட வேலையை பொறுத்து. || Not Always: Look at the Money's Job || tick
+(gap)
+Trap 8. Trail commission-ஐ customer தனியா கொடுக்கணுமா? || T8. Does the Customer Pay Trail Separately? || quiz:No
+(gap)
+இல்ல. Expense-ல இருந்து போகும். ஆனா அதுவும் customer பணம் தான்! || No, it's Inside the Expense || tick
+[Stories | nine small picture frames on a wall]
+இந்த மாசத்துல பார்த்த கதைகளை, ஒரே மூச்சுல ஞாபகப்படுத்தலாம். || All Our Stories in One Go || big
+கோவில் உண்டியல். Trust. || Temple Box → Trust || list:1
+100 முட்டை, 10 கூடை. Diversification. || 10 Baskets → Diversification || list:2
+மாப்பிள்ளை, குடும்பம், biodata. SID, SAI, KIM. || Groom, Family, Biodata → SID, SAI, KIM || list:3
+தென்னை மரம். Trail commission. || Coconut Tree → Trail || list:4
+பிரியாணி அண்டா. NAV. || Biryani Pot → NAV || list:5
+Post box. Cut off time. || Post Box → Cut-off || list:6
+அழுகின தக்காளி. Side pocket. || Rotten Tomato → Side Pocket || list:7
+ரெண்டு குழாய். IDCW, SWP. || Two Taps → IDCW, SWP || list:8
+Exam hall-ல definition மறந்தா, கதையை யோசிங்க. பதில் தானா வரும்! || Forgot? Think of the Story! || big
+[Case finale | family of four at a table with papers]
+கடைசியா ஒரு பெரிய case. Units 1 to 8, எல்லாம் ஒரே குடும்பத்துல! || One Family, All 8 Units! || big
+செந்தில், 38. மனைவி கவிதா. ஒரு பொண்ணு, 8 years. மாசா மாசம் 15,000 rupees மிச்சம். || Senthil 38, Kavitha, Daughter 8, ₹15,000 a Month || big
+(gap)
+Step 1. Goal, நேரம்? பொண்ணு college, 10 years. Unit 1. || Step 1: Goal in 10 Years (Unit 1) || list:1
+(gap)
+Step 2. எந்த வகை பொருந்தும்? Equity பக்கம் யோசிக்கலாம். Unit 2. || Step 2: Which Type? (Unit 2) || list:2
+(gap)
+Step 3. பணம் யார் கிட்ட இருக்கும்? Custodian. பயம் வேண்டாம். Unit 3. || Step 3: Custodian (Unit 3) || list:3
+(gap)
+Step 4. உரிமைகள், nominee. Unit 4. || Step 4: Rights, Nominee (Unit 4) || list:4
+(gap)
+Step 5. SID-ல அந்த 8 இடம். Unit 5. || Step 5: 8 Spots in the SID (Unit 5) || list:5
+(gap)
+Step 6. Direct-ஆ, distributor-ஆ? Unit 6. || Step 6: Direct or Distributor? (Unit 6) || list:6
+(gap)
+Step 7. SIP date, fees. Unit 7. || Step 7: SIP Date, Fees (Unit 7) || list:7
+(gap)
+Step 8. College வரும்போது, 12 months தாண்டின units-ஐ முதல்ல. Unit 8. || Step 8: Older Units First (Unit 8) || list:8
+மாசம் 15,000. 10 years. அவங்க போடுறது 18 lakh. || They Put In ₹18 Lakh || calc:15000*12*10=1800000
+10%-னு கற்பனை பண்ணா, சுமார் 30 lakh 73 thousand. || At an Assumed 10%: ₹30.7 Lakh || calc:15000*((1+0.1/12)**120-1)/(0.1/12)/100000=30.73
+அது கிடைக்கும்-னு guarantee இல்ல. ஆனா இந்த 8 படிகளும் தெரிஞ்ச குடும்பம், ஏமாறாது. || No Guarantee, but This Family Won't be Fooled || big
+ஒரு மாசம் நீங்க படிச்சது, ஒரு exam மட்டும் இல்ல. ஒரு வாழ்க்கை திறமை! || Not Just an Exam. a Life Skill! || big
+[Plan | wall calendar with a two week plan]
+அடுத்த 2 weeks-க்கு ஒரு revision plan. || A 2 Week Revision Plan || big
+Day 1 to 8. ஒரு நாளைக்கு ஒரு unit. Practice test video-ஐ மட்டும் பாருங்க. || Days 1-8: One Unit a Day, Tests Only || list:1
+Day 9, 10. உங்க weak units. || Days 9-10: Weak Units || list:2
+Day 11. இந்த grand test, மறுபடியும். || Day 11: This Test Again || list:3
+Day 12 to 14. NISM workbook-ல கடைசி summary, sample questions. || Days 12-14: Workbook Summary, Sample Questions || list:4
+ஒரு நாளைக்கு 30 minutes. 14 days-க்கு 7 hours. || 30 Minutes × 14 = 7 Hours || calc:30*14/60=7
+[Numbers | wall chart full of key numbers]
+Exam-க்கு முந்தின நாள் பார்க்க, ஒரே பக்கம். Screenshot! || The Night Before Page: Screenshot! || big
+10, 20, 6. Company, sector, கடன் months. || 10 Company, 20 Sector, 6 Months || list:1
+10, 8, 6. Bond rating. || 10, 8, 6: Ratings || list:2
+15, 5, 30. NFO. || 15, 5, 30: NFO || list:3
+3 PM, 1:30, 7 PM. Cut off. || 3, 1:30, 7: Cut-offs || list:4
+2.10, 0.90. BER. || 2.10, 0.90: BER || list:5
+12, 12.5, 1.25. Equity tax. || 12, 12.5, 1.25: Equity Tax || list:6
+[Left | four milestones still ahead on the road]
+இன்னும் 4 units இருக்கு. 12-ல 8 முடிஞ்சது. || 8 Done, 4 Left || calc:12-8=4
+Unit 9, investor services. Form, KYC, SIP, nominee. || Unit 9: Investor Services || list:1
+Unit 10, risk, return. Standard deviation, beta. பயமுறுத்துற பேர், easy அர்த்தம்! || Unit 10: Risk and Return || list:2
+Unit 11, performance. || Unit 11: Performance || list:3
+Unit 12, scheme selection. || Unit 12: Scheme Selection || list:4
+அது எல்லாம் அடுத்த மாசம், இதே மாதிரி கதையோட! || Next Month, with Stories! || big
+[Book | laptop with a calendar and an ID card]
+Exam book பண்றது எப்படி? || How to Book || big
+NISM official website-ல register பண்ணுங்க. PAN வேணும். || Register on the Official NISM Site: PAN Needed || list:1
+Fees, சுமார் 1,500 rupees. Website-ல சரி பாருங்க. || Fee: about ₹1,500. Check the Site || list:2
+Center, தேதி, நேரம் நீங்களே தேர்ந்தெடுக்கலாம். || Choose Centre, Date, Time || list:3
+12 units-ம் முடிச்ச பிறகு book பண்ணா போதும். || Book After All 12 Units || tick
+புத்தகம் free. NISM website-லயே PDF இருக்கும். யாருக்கும் பணம் கொடுத்து வாங்க வேண்டாம். || Workbook PDF is Free on NISM || tick
+[Close | sunrise over a road, one person walking on]
+ஒரு மாசம் கூட வந்ததுக்கு, ரொம்ப நன்றி! || Thank You for a Full Month! || big
+நீங்க exam எழுதலனாலும், உங்க பணத்தை இனிமே யாரும் ஏமாத்த முடியாது. அது தான் உண்மையான pass! || Nobody can Fool You Now: the Real Pass! || big
+இது educational video மட்டும் தான். முதலீடு பண்றதுக்கு முன்னாடி, SEBI registered adviser கிட்ட கேளுங்க. || Educational Only. Consult a SEBI Registered Adviser ||
+30-க்கு எத்தனை? அதோட, எந்த video உங்களுக்கு ரொம்ப பிடிச்சது? Comment பண்ணுங்க. || Your Score, and Your Favourite Video? || big
+அடுத்த video-ல, Unit 9. Subscribe and Follow பண்ண மறக்காதீங்க. Thank you! || Next: Unit 9. Subscribe & Follow || big

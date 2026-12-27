@@ -1,0 +1,12 @@
+# title: Tax Part 1: What is taxable income
+# note: education only; figures are examples
+[Scene | phone, notebook and coins on a wooden desk]
+Salary 12 lakh. எல்லா பணத்துக்கும் tax-னு நினைக்கிறீங்களா? || Is All Your Salary Taxed? || big
+இல்ல. Tax ஒரு மாடி படி மாதிரி. || Tax is a Staircase || big
+ஒவ்வொரு படிக்கும் ஒரு rate. உங்க income எந்த படியில இருக்கோ, அந்த பகுதிக்கு மட்டும் அந்த rate. || Each Step has its Own Rate || compare
+Example படிகள். First 4 lakh, 0%. Next 4 lakh, 5%. || Example: ₹4 Lakh at 0%, Next ₹4 Lakh at 5% || list
+Income 6 lakh-னா? First 4-க்கு zero. மிச்சம் 2 lakh-க்கு தான் 5%. || ₹2 Lakh × 5% = ₹10,000 || calc:200000*0.05=10000
+மொத்த 6 lakh-க்கும் 5% இல்ல! || Not 5% of ₹6 Lakh! || warn
+அதனால, salary increase ஆனா tax-ல எல்லாம் போயிடும்-னு பயப்படாதீங்க. அந்த extra பகுதிக்கு மட்டும் தான் அதிக rate. || A Raise doesn't Ruin You || tick
+Rate-ம், rebate-ம் ஒவ்வொரு budget-லயும் மாறலாம். incometax.gov.in-ல பாருங்க. || Check incometax.gov.in || 
+Part 2-ல, PF, insurance எப்படி உதவும்னு சொல்றேன். Follow பண்ணுங்க. || Follow for Part 2 || big

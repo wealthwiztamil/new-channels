@@ -1,0 +1,208 @@
+# title: Debt, Gold, Hybrid Fund Tax: ஒரே Lakh லாபம், 3 வேற Tax! | NISM V-A Unit 8 Part 2
+# desc: NISM Series V-A Unit 8 part 2: tax on debt, hybrid, gold and international funds for Tax Year 2026-27, the 1 April 2023 line, 24 month rule, FD vs debt fund timing, worked examples, memory map and practice questions.
+# short: 1-7,14-30
+# src: https://fermor.in/blogs/mutual-fund-taxation-india ; https://files.hdfcfund.com/s3fs-public/2026-06/Tax%20Reckoner%20TY%202026-27_0.pdf ; https://finpulseindia.com/mutual-fund-taxation/
+[Hook | three friends holding equal bags of coins, three different tax slips]
+3 friends. எல்லாருக்கும் 1 lakh லாபம். எல்லாரும் 3 years வச்சிருந்தாங்க. || 3 Friends, ₹1 Lakh Gain Each, 3 Years || big
+ஒருத்தர் tax கட்டினது, zero. || Friend 1: ₹0 || list:1
+இன்னொருத்தர், 12,500. || Friend 2: ₹12,500 || calc:100000*0.125=12500
+மூணாவது friend, 30,000! || Friend 3: ₹30,000! || calc:100000*0.30=30000
+ஒரே லாபம், ஒரே காலம். ஏன் இவ்வளவு வித்தியாசம்? || Same Gain, Same Time. Why? || quiz:?
+(gap)
+அவங்க வாங்கின fund-ஓட வகை வேற! || Different KINDS of Funds! || big
+This is Jeeva, welcome to Tamil Fintech! || Tamil Fintech || big
+இது ஒரு educational video மட்டும் தான். Tax advice இல்ல. உங்க auditor கிட்ட கேளுங்க. || Educational Only, not Tax Advice ||
+NISM Series 5A, Unit 8, part 2. || Unit 8, Part 2 || big
+இன்னைக்கு நாம 5 things பார்க்கப் போறோம். || Today: 5 Things || big
+(gap)
+Number 1, 3 பெட்டிகள். || 3 Boxes || list:1
+(gap)
+Number 2, debt fund tax. || Debt Fund Tax || list:2
+(gap)
+Number 3, gold, hybrid, international. || Gold, Hybrid, International || list:3
+(gap)
+Number 4, FD-யா, debt fund-ஆ? || FD or Debt Fund? || list:4
+(gap)
+Number 5, exam questions. || Exam Questions || list:5
+(gap)
+[1 Boxes | three wooden boxes with colored labels]
+Number 1. Tax department-க்கு fund பேர் முக்கியம் இல்ல. உள்ள என்ன இருக்கு-ங்கிறது தான் முக்கியம். || Tax Looks at What's INSIDE || big
+3 பெட்டி. || 3 Boxes || big
+(gap)
+Box A. இந்திய shares 65%-க்கு மேல. Equity பெட்டி. || Box A: 65%+ Indian Shares || list:1
+(gap)
+Box B. Debt 65%-க்கு மேல. Debt பெட்டி. || Box B: Over 65% Debt || list:2
+(gap)
+Box C. மத்த எல்லாம். Gold, வெளிநாடு, நடுத்தர hybrid. || Box C: Everything Else || list:3
+அடுத்த முறை ஒரு fund பார்த்தா, முதல்ல இதை கேளுங்க. A-வா, B-யா, C-யா? || First Ask: A, B or C? || tick
+Quick test. Small cap fund? || Small Cap Fund? || quiz:A
+(gap)
+A. || Box A || tick
+Liquid fund? || Liquid Fund? || quiz:B
+(gap)
+B. || Box B || tick
+Gold fund? || Gold Fund? || quiz:C
+(gap)
+C. || Box C || tick
+அமெரிக்க shares வாங்குற fund? 100% shares தான். A-வா? || A Fund of US Shares: Box A? || quiz:C
+(gap)
+இல்ல, C! 65% இந்திய shares-ஆ இருக்கணும். || C! Must be INDIAN Shares || warn
+[2 Debt | bank locker with a date line on the floor]
+Number 2. Debt fund. இதுல ஒரு முக்கியமான date. April 1, 2023. || Debt: One Key Date, 1 April 2023 || big
+அன்னைக்கும், அதுக்கு அப்புறமும் வாங்கினதுக்கு, ஒரே rule. || Bought On or After it: One Rule || flow
+எவ்வளவு years வச்சிருந்தாலும், உங்க slab-ல tax! || ANY Period: Your Slab Rate! || big
+1 day-ஆ இருந்தாலும், 10 years-ஆ இருந்தாலும், அதே தான். || 1 Day or 10 Years: Same || compare
+அப்போ long term பரிசு இல்லயா? இல்ல. || No Long Term Benefit || warn
+அந்த 1.25 lakh விலக்கு? அதுவும் இல்ல. || No ₹1.25 Lakh Exemption Either || warn
+Memory trick. Debt, date, D. Date-க்கு அப்புறம், slab தான்! || D for Debt, D for Date || big
+அந்த date-க்கு முன்னாடி வாங்கின பழைய units? || Bought Before That Date? || compare
+2 years-க்கு மேல வச்சிருந்தா, 12.5%. இல்லனா slab. || Over 24 Months: 12.5%. Else Slab || list
+[Slab | staircase of income slabs with a small figure climbing]
+Slab-னா என்ன? புது regime, tax year 2026-27. || The Slabs: New Regime || big
+4 lakh வரைக்கும், zero. || Up to ₹4 Lakh: 0 || list:1
+4 to 8, 5%. 8 to 12, 10%. || 4-8: 5%. 8-12: 10% || list:2
+12 to 16, 15%. 16 to 20, 20%. || 12-16: 15%. 16-20: 20% || list:3
+20 to 24, 25%. அதுக்கு மேல, 30%. || 20-24: 25%. Above: 30% || list:4
+Debt fund லாபம், இந்த படியில உங்க கடைசி படிக்கு மேல போய் உட்காரும். || Your Debt Gain Sits on Your TOP Step || flow
+Example. சம்பளம் 18 lakh. Debt லாபம் 50,000. 20%. || Income ₹18 Lakh, Gain ₹50,000 at 20% || big
+Tax, 10,000 rupees. || ₹10,000 || calc:50000*0.20=10000
+[3 Box C | gold coin, globe, half and half plate]
+Number 3. Box C. Gold, international, நடுத்தர hybrid. || Box C || big
+24 months கோடு. || The 24 Month Line || big
+அதுக்குள்ள வித்தா, உங்க slab. || Within 24 Months: Slab || list:1
+அதுக்கு மேல, 12.5%. || Over 24 Months: 12.5% || list:2
+Indexation இல்ல. பழைய books-ல இருக்கும், மறந்துடுங்க. || No Indexation Now || warn
+ஒரு சின்ன exception. Exchange-ல trade ஆகுற gold ETF-க்கு, 12 months போதும். || Listed Gold ETF: 12 Months || compare
+ஆனா gold fund of funds-க்கு, 24. || Gold Fund of Funds: 24 || compare
+Hybrid எல்லாம் C-யா? இல்ல! உள்ள பார்க்கணும். || All Hybrids in C? || quiz:No
+(gap)
+Aggressive hybrid, 65% to 80% shares. அது A! || Aggressive Hybrid: Box A || list:1
+Balanced, 40% to 60% shares. அது C. || Balanced: Box C || list:2
+Conservative, 10% to 25% shares. மிச்சம் debt. அது B! || Conservative: Box B || list:3
+Arbitrage fund? Risk கம்மி, ஆனா உள்ள shares 65%. அது A! || Arbitrage: Low Risk, but Box A! || big
+அதனால தான், 30% slab-ல இருக்கிறவங்க arbitrage பத்தி அதிகம் கேட்கிறாங்க. || Why High Slab People Ask About it || compare
+[Solve | three friends again, slips now explained]
+இப்போ அந்த 3 friends-ஐ கண்டுபிடிங்க! || Solve the 3 Friends! || big
+முதல் friend, zero tax. எந்த பெட்டி? || Friend 1, ₹0: Which Box? || quiz:A
+(gap)
+A. 1 lakh, 1.25 lakh-க்குள்ள. || A: Under ₹1.25 Lakh || tick
+ரெண்டாவது, 12,500. || Friend 2, ₹12,500? || quiz:C
+(gap)
+C. Gold fund, 3 years. || C: Gold Fund, 3 Years || tick
+மூணாவது, 30,000. || Friend 3, ₹30,000? || quiz:B
+(gap)
+B. Debt fund, 30% slab. || B: Debt Fund, 30% Slab || tick
+[4 FD | FD receipt beside a fund statement with calendars]
+Number 4. ரெண்டுக்கும் slab தான்னா, FD-யும் debt fund-ம் ஒண்ணு தானா? || Same Slab: So FD = Debt Fund? || quiz:Not Quite
+(gap)
+ஒரு difference இருக்கு. எப்போ tax கட்டுறோம்-ங்கிறது! || The Difference: WHEN You Pay || big
+FD-ல, வருஷா வருஷம் வட்டிக்கு tax. கைக்கு வரலனாலும்! || FD: Tax Every Year, Even if Not Received || compare
+Debt fund-ல, விக்கும்போது மட்டும். || Debt Fund: Only When You Sell || compare
+Example. 5 lakh, 10 years, 7%, 30% slab. || ₹5 Lakh, 10 Years, 7%, 30% Slab || big
+FD. ஒவ்வொரு வருஷமும் tax போக, 4.9% தான் வளரும். சுமார் 8 lakh 7 thousand. || FD: 4.9% After Tax → ₹8.07 Lakh || calc:5*1.049**10=8.07
+Fund. 7%-ல முழுசா வளரும். 9 lakh 84 thousand. கடைசியில லாபத்துக்கு 30%. || Fund: ₹9.84 Lakh, Then Tax || calc:5*1.07**10=9.84
+கையில சுமார் 8 lakh 39 thousand. || In Hand: ₹8.39 Lakh || calc:9.836-(9.836-5)*0.30=8.385
+Difference சுமார் 32,000 rupees. || about ₹32,000 More || calc:(8.385-8.067)*100=31.8
+ஆனா fund-ல 7% guarantee இல்ல. FD-ல இருக்கு. அதுக்கு 5 lakh வரைக்கும் insurance-ம் இருக்கு. || But: Fund has No Guarantee. FD does || warn
+அதனால tax மட்டும் பார்த்து முடிவு பண்ணாதீங்க. || Tax is Only One Part || tick
+[Life | calendar with a wedding, a trip and a school icon]
+இப்போ 3 real life கணக்குகள். || 3 Real Life Sums || big
+(gap)
+Case 1. சுரேஷ், 30% slab. 6 months-க்கு 10 lakh வைக்க இடம் தேடுறார். Liquid fund, 6.5%. || Case 1: Suresh, ₹10 Lakh, 6 Months, 30% Slab || list:1
+லாபம், 32,500. Debt பெட்டி. 30%. || Gain ₹32,500 at 30% || calc:1000000*0.065/2=32500
+Tax 9,750. கையில 22,750. || Tax ₹9,750, In Hand ₹22,750 || calc:32500*0.70=22750
+அதே பணம், arbitrage fund-ல 6.3% கொடுத்தா? Equity பெட்டி, 12 months-க்குள்ள. 20%. || Arbitrage at 6.3%: Box A, 20% || compare
+31,500-ல 20%, 6,300. கையில 25,200. || ₹31,500 − 20% = ₹25,200 || calc:1000000*0.063/2*0.80=25200
+Return கம்மி, ஆனா கையில அதிகம்! || Lower Return, More in Hand! || big
+ஆனா arbitrage fund-ல ஒரு மாசத்துல minus வர வாய்ப்பு உண்டு. குறுகிய காலத்துக்கு கவனம். || Arbitrage can Dip in a Month || warn
+(gap)
+Case 2. மாலா madam, வருமானம் ஏதும் இல்ல. Debt லாபம் 2 lakh. || Case 2: Mala, No Income, Debt Gain ₹2 Lakh || list:2
+Slab? 4 lakh வரைக்கும் zero. Tax zero! || Up to ₹4 Lakh: Zero Tax! || tick
+அதனால "debt fund tax அதிகம்"-ங்கிறது, எல்லாருக்கும் உண்மை இல்ல. || "Debt = High Tax" isn't True for Everyone || compare
+(gap)
+Case 3. ரவி, gold fund of funds. 5 lakh போட்டு, 23 months-ல 7 lakh. 30% slab. || Case 3: Ravi, Gold FoF, ₹5 → ₹7 Lakh || list:3
+இப்போ வித்தா, 2 lakh-ல 30%. 60,000. || Now (23 Months): ₹60,000 || calc:200000*0.30=60000
+24 months தாண்டி வித்தா, 25,000. || After 24 Months: ₹25,000 || calc:200000/8=25000
+Difference 35,000. ஆனா அந்த ஒரு மாசத்துல gold விலை 5% விழுந்தா, அதே 35,000 போயிடும்! || ₹35,000 Saved, or Lost in a 5% Fall || calc:700000*0.05=35000
+பாருங்க, tax-ம் risk-ம் ஒரே அளவு. அதனால தான் இது சுலபமான முடிவு இல்ல. || Tax vs Risk: No Easy Answer || big
+[Hybrid look | plate being divided with a marker]
+உங்க hybrid fund எந்த பெட்டி-னு எப்படி கண்டுபிடிக்கிறது? || Which Box is Your Hybrid? || big
+Factsheet-ல tax-னு ஒரு line இருக்கும். "Equity taxation"-னு போட்டிருந்தா A. || Factsheet: "Equity Taxation" = A || list:1
+இல்லனா, SID-ல asset allocation table. Equity குறைஞ்சபட்சம் 65%-ஆ? || SID: Equity Minimum 65%? || list:2
+குறைஞ்சபட்சத்தை பாருங்க, அதிகபட்சத்தை இல்ல! || Look at the MINIMUM, not the Maximum! || warn
+Multi asset fund-ல இது தான் குழப்பம். ஒரே category, ஆனா சில funds A, சிலது C. || Multi Asset: Some A, Some C || compare
+அதனால வாங்குறதுக்கு முன்னாடியே கேளுங்க. || Ask Before You Buy || tick
+[Role | distributor with a small chart, uncle listening]
+Role play. நீங்க distributor. || Role Play || big
+(gap)
+Customer. Debt fund-ல 3 years வச்சா tax கம்மி-னு என் அண்ணன் சொன்னார். || "Debt Fund, 3 Years, Less Tax" || quiz:Old Rule
+(gap)
+பதில். அது பழைய rule sir. 2023 April-ல மாறிடுச்சு. இப்போ slab தான். || "That was Before April 2023, Sir" || tick
+(gap)
+Customer. Gold fund-ஐ 23 months-ல விக்கட்டுமா? || "Sell My Gold Fund at 23 Months?" || quiz:?
+(gap)
+பதில். இன்னும் கொஞ்சம் நாள்ல 24 தாண்டிடும். அவசரம் இல்லனா, auditor கிட்ட கேட்டு காத்திருக்கலாம். || "24 is Near. No Hurry? Ask Your CA" || tick
+[Mistake | statement with a wrong box ticked]
+இதுல அதிகம் பேர் பண்ற தப்பு. பேர்ல gold-னு இருந்தா, எல்லாத்துக்கும் ஒரே rule-னு நினைக்கிறது. || Common Slip: All Gold is Not the Same || warn
+Exchange-ல வாங்குற gold ETF, 12 months. Fund of funds, 24 months. || Gold ETF 12, Gold FoF 24 || compare
+[Map | one page chart with three rows]
+ஒரே பக்கத்துல. Screenshot! || Screenshot This! || big
+A. Equity. 12 months. 20%, 12.5%, 1.25 lakh விலக்கு. || A: 12 Months. 20% / 12.5%, ₹1.25 L Free || list:1
+B. Debt. எப்பவும் slab. || B: Always Slab || list:2
+C. மத்தது. 24 months. Slab, 12.5%. || C: 24 Months. Slab / 12.5% || list:3
+12, எப்பவும், 24. || 12, Always, 24 || big
+[Old units | faded statement with a 2021 date]
+பழைய debt units-ஐ ஒரு example-ல பார்க்கலாம். || Old Debt Units: an Example || big
+ராணி madam, 2021-ல 3 lakh போட்டாங்க. இப்போ 4 lakh 20 thousand. 30% slab. || Rani: 2021, ₹3 L → ₹4.2 L, 30% Slab || flow
+April 2023-க்கு முன்னாடி வாங்கினது. 24 months தாண்டிடுச்சு. || Bought Before April 2023, Over 24 Months || tick
+1 lakh 20 thousand-ல 12.5%. 15,000. || ₹1,20,000 ÷ 8 = ₹15,000 || calc:120000/8=15000
+இதே units 2024-ல வாங்கியிருந்தா? 36,000! || Bought in 2024? ₹36,000! || calc:120000*0.30=36000
+அதனால பழைய debt units இருக்கிறவங்க, அவசரப்பட்டு மாத்தாதீங்க. அது ஒரு சின்ன பொக்கிஷம்! || Don't Switch Old Debt Units in a Hurry || big
+[Loss debt | red and green coins on a scale]
+Debt, gold நஷ்டத்தை எங்க கழிக்கலாம்? || Losses in Box B and C || big
+Debt fund நஷ்டம், short term நஷ்டம் மாதிரி. எந்த capital gain-லயும் கழிக்கலாம். || Debt Loss = Short Term: Against Any Capital Gain || list:1
+Gold fund, 24 months தாண்டின நஷ்டம்? Long term லாபத்துல மட்டும். || Gold Loss Over 24 Months: Long Term Only || list:2
+சம்பளத்துல கழிக்க முடியுமா? முடியாது! || Against Salary? No! || warn
+[Doubt | class with three raised hands]
+Doubt round. || Doubt Round || big
+(gap)
+Doubt 1. Liquid fund-ல 7 days தான் வச்சிருந்தேன். லாபம் 300 rupees. Tax-ஆ? || ₹300 Gain in 7 Days: Taxable? || quiz:Yes
+(gap)
+ஆமா, உங்க slab-ல. சின்னதா இருந்தாலும் return-ல காட்டணும். || Yes. Show it in Your Return || tick
+(gap)
+Doubt 2. Fund house-ஏ tax பிடிச்சிடுமா? || Does the Fund Cut the Tax? || quiz:Not for Residents
+(gap)
+விக்கும்போது, residents-க்கு இல்ல. நீங்களே கட்டணும். NRI-க்கு மட்டும் பிடிப்பாங்க. || Residents Pay it Themselves || warn
+(gap)
+Doubt 3. Gold ETF, 14 months. எந்த rate? || Gold ETF, 14 Months? || quiz:12.5%
+(gap)
+Listed. 12 months தாண்டிடுச்சு. 12.5%. || Listed, Over 12: 12.5% || tick
+[5 Questions | exam room with a fan above]
+Number 5. Exam questions. Cess இல்லாம. || Exam Time! (Ignore Cess) || big
+(gap)
+Question 1. Debt fund, 2024-ல வாங்கினது, 3 years. லாபம் 80,000. Slab 20%. || Q1. Debt, Bought 2024, ₹80,000, 20% Slab? || quiz:₹16,000
+(gap)
+16,000. || ₹16,000 || calc:80000*0.20=16000
+(gap)
+Question 2. Gold fund of funds, 30 months. லாபம் 1 lakh 60 thousand. || Q2. Gold FoF, 30 Months, ₹1.6 Lakh? || quiz:₹20,000
+(gap)
+12.5%. 8-ஆல வகுங்க. 20,000. விலக்கு இல்ல! || ÷ 8 = ₹20,000. No Exemption! || calc:160000/8=20000
+(gap)
+Question 3. Arbitrage fund tax-க்கு எந்த பெட்டி? || Q3. Arbitrage Fund: Box? || quiz:A
+(gap)
+A. Equity. || A: Equity || tick
+(gap)
+Question 4. International fund, 15 months. எந்த rate? || Q4. International Fund, 15 Months? || quiz:Slab
+(gap)
+24 ஆகல. Slab. || Slab Rate || tick
+(gap)
+Question 5. Aggressive hybrid, 2 years. லாபம் 1 lakh 10 thousand. || Q5. Aggressive Hybrid, 2 Years, ₹1.1 Lakh? || quiz:Zero
+(gap)
+A பெட்டி. 1.25 lakh-க்குள்ள. Zero! || Box A: Zero! || tick
+[Close | three boxes closed neatly on a shelf]
+Summary. பேரை பார்க்காதே, உள்ள பாரு. || Look Inside, not at the Name || big
+A 12, B எப்பவும் slab, C 24. || A 12, B Slab, C 24 || list
+இது educational video மட்டும் தான். Tax-க்கு உங்க auditor, முதலீட்டுக்கு SEBI registered adviser. || Educational Only. Ask Your CA and a SEBI Adviser ||
+உங்க கிட்ட இருக்கிற fund எந்த பெட்டி? A, B, C? Comment பண்ணுங்க. || Your Fund: A, B or C? || big
+அடுத்த video-ல, மாசம் 10,000 வேணும். IDCW-ஆ, SWP-யா? Tax-ல பெரிய difference! || Next: IDCW or SWP? ||
+Subscribe and Follow பண்ண மறக்காதீங்க. Thank you! || Subscribe & Follow || big

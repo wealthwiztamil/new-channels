@@ -1,0 +1,114 @@
+# title: Fan காத்தை குளிர வைக்குதா? இல்லவே இல்ல! அப்போ ஏன் குளிருது?
+# desc: Ceiling fan motor எப்படி சுத்துது, wind chill, regulator, capacitor, BLDC fan current bill calculation, fan care. Nattu Boltu.
+# short: 1-6,24-35
+[Hook | ceiling fan spinning over a person on a mat]
+காலியா இருக்கிற room-ல fan ஓடிட்டு இருந்தா, room குளிருமா? || Fan in an Empty Room: Does it Cool? || quiz:?
+குளிராது! உண்மையில room ஒரு துளி சூடாகும்! || No! It gets a Little Hotter! || big
+Fan காத்தை குளிர வைக்கவே இல்ல. || A Fan doesn't Cool the Air || big
+அப்போ நமக்கு மட்டும் ஏன் ஜில்லுனு இருக்கு? || Then Why do We Feel Cool? || big
+அதோட, current கம்பியை தொடாமலே, உள்ள இருக்கிற motor எப்படி சுத்துது? || How does the Motor Spin without Touching? || big
+Welcome to Nattu Boltu! || Nattu Boltu || big
+[Cool | skin close up with tiny sweat drops and moving air]
+நம்ம உடம்பு 37 degree. அது எப்பவும் சூட்டை வெளிய விட்டுட்டே இருக்கும். || Body: 37°C, Always Giving Heat || 
+காத்து அசையாம நின்னா, தோலை சுத்தி ஒரு சூடான போர்வை மாதிரி நிக்கும். || Still Air = a Warm Blanket || compare
+Fan அந்த போர்வையை தள்ளி விடுது. || The Fan Pushes it Away || flow
+இன்னொண்ணு. வேர்வை. அது ஆவியா போகும்போது சூட்டை குடிச்சுட்டு போகும். Fridge video-ல பார்த்த அதே ரகசியம்! || Sweat → Vapour, Takes Heat || flow
+Fan காத்து, அந்த வேலையை வேகமாக்குது. || Fan Makes it Faster || tick
+அதனால fan குளிர வைக்கிறது room-ஐ இல்ல. உங்களை! || It Cools You, not the Room! || big
+அதான், room-ஐ விட்டு போகும்போது fan-ஐ off பண்ணுங்க. || Leaving? Switch it Off || tick
+[Hot day | thermometer showing a very high temperature]
+அப்போ fan எப்பவுமே நல்லதா? ஒரு முக்கியமான எச்சரிக்கை. || Is a Fan Always Good? || big
+Room 40 degree-க்கு மேல போனா, fan சூடான காத்தை உங்க மேல அடிக்கும். Cooker-ல இருந்து வர்ற ஆவி மாதிரி. || Very Hot Room: Fan Blows Hot Air || warn
+அந்த நேரத்துல ஈர துணியால உடம்பை துடைங்க, தண்ணி நிறைய குடிங்க, குளிர்ச்சியான இடத்துக்கு போங்க. || Wet Cloth, Water, Cooler Place || tick
+வயசானவங்களையும், குழந்தைகளையும் கூடுதலா கவனிங்க. || Check on Elders and Children || warn
+[Direction | fan seen from below with air arrows]
+இறக்கை ஏன் சாய்வா இருக்கு? || Why are the Blades Tilted? || big
+நேரா இருந்தா, காத்தை வெட்டிட்டு சுத்தும். காத்து வராது. || Flat Blade: No Air || compare
+சாய்வா இருந்தா, மேல இருக்கிற காத்தை கீழ தள்ளும். || Tilted: Pushes Air Down || flow
+Screw சுத்தும்போது உள்ள இறங்குமே, அதே மாதிரி. Fan காத்துக்குள்ள screw ஆகுது. || Like a Screw in the Air || compare
+இறக்கை 3-ஆ, 4-ஆ? 3 இருந்தா எடை கம்மி, காத்து பலமா வரும். அதனால தான் நம்ம ஊர்ல 3. || 3 Blades: Light and Strong || compare
+[Reverse | fan pushing air up in winter, arrows along walls]
+சில fans-ல ஒரு சின்ன switch இருக்கும். தலைகீழா சுத்த வைக்கும். எதுக்கு? || A Switch to Spin Backwards? || big
+குளிர் நாடுகள்ல, சூடான காத்து மேல கூரை பக்கம் போயிடும். Fan மேல தள்ளினா, அந்த சூடு சுவர் வழியா கீழ வரும். || Cold Countries: Brings Warm Air Down || flow
+நம்ம ஊருக்கு அது தேவை இல்ல. ஆனா fan ஓடியும் காத்து வரலனா, அந்த switch மாறியிருக்கானு பாருங்க! || No Air? Check that Switch! || tick
+[Height | fan close to ceiling vs fan lower on a rod]
+Fan-ஐ எவ்வளவு உயரத்துல மாட்டணும்? || How High? || big
+தரையில இருந்து சுமார் 8 to 9 feet. கூரையில இருந்து குறைஞ்சது 1 foot கீழ. || 8 to 9 Feet from the Floor || list:1
+கூரைக்கு ஒட்டி இருந்தா, மேல இருந்து காத்து எடுக்க இடம் இல்ல. வாயை மூடிட்டு ஊத சொல்ற மாதிரி! || Too Close to the Ceiling: Can't Breathe || compare
+Bunk bed, loft பக்கத்துல மாட்டவே கூடாது. || Never Near a Bunk Bed || warn
+[Motor | cutaway of fan motor, copper coils and rotor]
+இப்போ motor. திறந்தா 2 பகுதி. || Inside the Motor: 2 Parts || big
+(gap)
+Number 1, stator. நடுவுல இருக்கும். சுத்தாது. Copper கம்பி சுருள்கள். || Stator: Still, Copper Coils || list:1
+(gap)
+Number 2, rotor. வெளிய இருக்கும். இறக்கை இதோட சேர்ந்து சுத்தும். || Rotor: Spins with the Blades || list:2
+ரெண்டுக்கும் நடுவுல ஒரு சின்ன இடைவெளி. தொடவே தொடாது! || A Tiny Gap. They Never Touch! || big
+அப்போ எப்படி சுத்துது? காந்தம்! || How? Magnetism! || big
+கம்பியில current போனா, அது காந்தம் ஆகும். நம்ம வீட்டு current ஒரு second-ல 50 times திசை மாறி மாறி வரும். || Current in a Coil = a Magnet || flow
+அதனால அந்த காந்தம், வட்டமா ஓடுற மாதிரி இருக்கும். || The Magnet Seems to Run in a Circle || 
+நாய் வாலுக்கு முன்னாடி biscuit கட்டி ஓட விட்ட மாதிரி. Biscuit ஓடும், நாய் துரத்தும். பிடிக்கவே முடியாது! || Rotor Chases it, Never Catches! || big
+[Bearing | steel balls rolling inside a ring]
+Fan சத்தம் இல்லாம சுத்த காரணம், bearing. || Bearing: the Quiet Hero || big
+2 வளையங்களுக்கு நடுவுல சின்ன இரும்பு குண்டுகள். || Steel Balls Between 2 Rings || 
+தரையில பெட்டியை இழுத்தா கஷ்டம். கீழ கோலி குண்டு போட்டா? உருண்டு ஓடும்! || Box on Marbles: Rolls Easily || compare
+கரகரனு சத்தம் வந்தா, bearing-ல grease காஞ்சுடுச்சு, இல்ல தேஞ்சுடுச்சு. மாத்த பெரிய செலவு இல்ல. || Grinding Sound = Dry or Worn Bearing || warn
+இதே bearing தான் உங்க cycle, bike, mixer, washing machine எல்லாத்துலயும் இருக்கு. || Same Part in Your Cycle and Mixer || big
+[Generator | hand spinning a small motor, bulb glowing]
+ஒரு ஆச்சரியமான விஷயம். Motor-க்கு current கொடுத்தா சுத்தும். Motor-ஐ நீங்க சுத்தினா? || Current Spins a Motor. What if You Spin it? || quiz:?
+Current வரும்! || You Get Current! || big
+காத்தாலை அப்படி தான். அது ஒரு தலைகீழான fan. Fan current-ஐ காத்தா மாத்துது. காத்தாலை, காத்தை current-ஆ மாத்துது. || Windmill = a Fan in Reverse || compare
+நம்ம Coimbatore பக்கம் பல்லடம், உடுமலை போனா, இந்த பெரிய தலைகீழ் fans-ஐ பார்க்கலாம். || Seen near Udumalai || tick
+[Capacitor | small black box beside a slow fan]
+Fan மெதுவா சுத்துதா? இல்ல கையால சுத்தி விட்டா தான் ஓடுதா? || Fan Slow, or Needs a Push? || big
+பெரும்பாலும், ஒரு சின்ன கருப்பு டப்பா தான் காரணம். Capacitor. || Usually the Capacitor || big
+Bike-ஐ தள்ளி start பண்ற மாதிரி, இது motor-க்கு முதல் தள்ளு கொடுக்கும். || It Gives the First Push || compare
+விலை பொதுவா 100 rupees-க்குள்ள. ஆனா current வேலை. Main switch off பண்ணி, electrician வச்சு மாத்துங்க. || Cheap Part, but Call an Electrician || warn
+அதுக்குள்ள, switch off பண்ணாலும் கொஞ்ச நேரம் current தங்கி இருக்கும். தொடாதீங்க! || It Holds a Shock even when OFF! || warn
+[Regulator | old round regulator beside a small new one]
+Fan speed-ஐ குறைச்சா current மிச்சமா? || Slow Speed = Less Bill? || quiz:Depends
+(gap)
+Regulator-ஐ பொறுத்து! பழைய பெரிய regulator, மிச்ச சக்தியை சூடா மாத்தி வீணாக்கும். || Old Regulator: Wastes it as Heat || warn
+புது electronic regulator-ல உண்மையாவே மிச்சம் ஆகும். || Electronic Regulator: Really Saves || tick
+Test பண்ணலாம். Regulator தொட்டா சூடா இருக்கா? அப்போ அது பழைய type. || Warm Regulator? It's the Old Type || compare
+[Bill | electricity bill with a calculator]
+இப்போ bill கணக்கு. சாதாரண fan 75 watts. || Ordinary Fan: 75 Watts || big
+ஒரு நாளைக்கு 15 hours. 75 into 15, 1,125 watt hours. அதாவது 1.125 units. || 75 × 15 = 1.125 Units a Day || calc:75*15/1000=1.125
+வருஷத்துல 300 days. 337 units. || × 300 Days = 337 Units || calc:1.125*300=337.5
+BLDC fan 30 watts. 30 into 15 into 300, 135 units. || BLDC Fan: 30 W → 135 Units || calc:30*15*300/1000=135
+Difference, சுமார் 202 units. Unit 6 rupees-னா, 1,215 rupees ஒரு வருஷத்துக்கு. || 202.5 × ₹6 = ₹1,215 a Year || calc:202.5*6=1215
+BLDC fan 1,500 rupees அதிகம்னா? 1,500 divided by 1,215, சுமார் 15 months-ல அந்த பணம் திரும்ப வந்துடும். || ₹1,500 Extra → Back in 15 Months || calc:1500/1215*12=14.8
+BLDC-னா என்ன? Rotor-ல உண்மையான நிரந்தர காந்தம் இருக்கும். அதனால கம்மி current-ல அதே காத்து. || BLDC: Real Magnets in the Rotor || tick
+ஆனா உங்க fan கொஞ்ச நேரம் தான் ஓடும்னா, மாத்த அவசரம் இல்ல. || Used Rarely? No Hurry || compare
+[AC combo | AC and fan in the same room]
+AC இருக்கிற வீட்டுக்கு ஒரு tip. AC-ஐ 24-க்கு பதிலா 26-ல வைங்க, கூட fan-ஐ மெதுவா ஓட விடுங்க. || AC at 26 + Slow Fan || big
+உடம்புக்கு அதே குளிர்ச்சி தெரியும். Bill மட்டும் குறையும். || Same Comfort, Smaller Bill || tick
+[Table fan | table fan facing a window at night]
+Table fan இருந்தா, ஒரு இலவச trick. Night-ல வெளிய குளிர்ந்தா, fan-ஐ ஜன்னல் பக்கம் வெளிய பார்த்து வைங்க. || Night Trick: Face the Fan Out of the Window || big
+உள்ள இருக்கிற சூடான காத்தை வெளிய தள்ளும். இன்னொரு ஜன்னல் வழியா குளிர்ந்த காத்து உள்ள வரும். || Hot Air Out, Cool Air In || flow
+ஒரு வாளி தண்ணியை வெளிய ஊத்தினா, புது தண்ணிக்கு இடம் கிடைக்கிற மாதிரி. || Empty the Old, Make Room for the New || compare
+[Wobble | fan shaking, coin taped on a blade]
+Fan ஆடுதா? 3 காரணம். || Fan Wobbles? 3 Reasons || big
+(gap)
+First, இறக்கை மேல தூசி. ஒரு பக்கம் எடை அதிகம். || Dust on One Blade || list:1
+(gap)
+Second, இறக்கை வளைஞ்சிருக்கு. || Bent Blade || list:2
+(gap)
+Third, மேல இருக்கிற கொக்கி, இல்ல bolt loose. இது ஆபத்து. உடனே off பண்ணுங்க. || Loose Hook or Bolt: Switch Off Now || warn
+[Speed maths | fan blade tip with a speed label]
+ஒரு fun calculation. Fan இறக்கையோட நுனி எவ்வளவு வேகமா போகுது? || How Fast is the Blade Tip? || big
+Full speed-ல 350 RPM. Fan அகலம் 1.2 metres. || 350 RPM, 1.2 m Wide || 
+ஒரு round-க்கு, 1.2 into 3.14, 3.77 metres. || 1.2 × 3.14 = 3.77 m a Turn || calc:1.2*3.14=3.77
+350 into 3.77, 1,320 metres ஒரு minute-ல. || 350 × 3.77 = 1,320 m a Minute || calc:350*3.77=1320
+அதாவது சுமார் 79 kilometre speed! உங்க தலைக்கு மேல, ஒரு bus ஓடுற வேகம். || About 79 km/h! || calc:1320*60/1000=79
+அதனால ஓடுற fan பக்கத்துல குழந்தையை தூக்கி விளையாடாதீங்க. || Never Lift a Child Near a Running Fan || warn
+[Clean | pillow cover sliding over a fan blade]
+Fan துடைக்க ஒரு easy trick. பழைய தலையணை உறையை இறக்கைக்கு மாட்டி, இழுங்க. தூசி எல்லாம் உறைக்குள்ள. மெத்தை மேல விழாது! || Pillow Cover Trick || tick
+Switch-ஐ off பண்ணி, முழுசா நின்னதுக்கு அப்புறம் தான். Stool கெட்டியா இருக்கணும். || OFF First, Strong Stool || warn
+தூசி இருந்தா காத்தும் குறையும், motor-க்கும் சுமை. மாசத்துக்கு ஒரு முறை போதும். || Once a Month is Enough || tick
+[Summary | fan slowing to a stop in golden light]
+Summary. Fan room-ஐ குளிர வைக்காது. உங்களை குளிர வைக்கும். || Cools You, not the Room || big
+காந்தம் ஓடும், rotor துரத்தும். || Magnet Runs, Rotor Chases || flow
+மெதுவா ஓடினா, முதல்ல capacitor. || Slow Fan? Check the Capacitor || tick
+இப்போ உங்க மேல fan ஓடுதா? மேல பாருங்க, இறக்கை 3-ஆ, 4-ஆ? || Look Up! 3 or 4 Blades? || big
+அடுத்த video-ல battery. ஒரு சின்ன டப்பாக்குள்ள current எப்படி அடைஞ்சிருக்கு? || Next: The Battery || 
+Subscribe and Follow பண்ண மறக்காதீங்க. Thank you! || Subscribe & Follow || big

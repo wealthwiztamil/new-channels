@@ -1,0 +1,88 @@
+# title: 15 vs 30 Year Mortgage: The $241,000 Question
+# desc: Payment and total interest compared, the "30 paid like a 15" strategy, and when each fits. Example rates. Educational only.
+# short: 1-5,16-25
+# src: https://www.consumerfinance.gov/owning-a-home/
+[Hook | two identical front doors, one with 15 and one with 30]
+Same house. Same three hundred thousand dollar loan. Two different clocks. || $300,000 Loan, Two Clocks || big
+On one clock, you pay about one hundred forty one thousand in interest. || 15 Years: $141,000 Interest || compare
+On the other, about three hundred eighty three thousand. || 30 Years: $383,000 Interest || compare
+So the short one wins, right? Case closed? || Case Closed? || quiz:?
+Not so fast. The cheaper loan can be the riskier one. Let me show you why. || Cheaper can be Riskier || big
+This is Jeeva, welcome to Wallet and Wall Street. Education only, not financial advice. || Wallet & Wall Street || big
+[Payments | calculator beside house keys]
+Let's set example rates. Five and a half percent for fifteen years. Six and a half for thirty. || Example: 5.5% vs 6.5% || compare
+Shorter loans usually come with a lower rate, because the bank's money is at risk for less time. || Shorter Loan, Usually Lower Rate || 
+The fifteen year payment is about two thousand four hundred fifty one a month. || 15 Year: $2,451 a Month || big
+The thirty year payment is about eighteen hundred ninety six. || 30 Year: $1,896 a Month || big
+The gap is five hundred fifty five dollars, every month. || $2,451 − $1,896 = $555 || calc:2451-1896=555
+That's before property tax and insurance, which are the same on both. || Before Tax and Insurance || 
+Now the totals. Twenty four fifty one, times one hundred eighty payments. || $2,451 × 180 = $441,180 || calc:2451*180=441180
+Eighteen ninety six, times three hundred sixty. || $1,896 × 360 = $682,560 || calc:1896*360=682560
+That's a difference of about two hundred forty one thousand dollars. || Difference: about $241,000 || calc:682560-441180=241380
+[Catch | heavy backpack beside a light one]
+So why would anyone choose thirty? One word. Flexibility. || Why 30? Flexibility || big
+The fifteen year loan asks for twenty four fifty one every month. When you're healthy, and when you're not. || $2,451. Every Month. No Matter What || warn
+If a job disappears, the bank doesn't care that you were being smart. || Job Gone? Payment Stays || warn
+The thirty year loan asks for less. And you're usually free to pay more. || Pay Less, Allowed to Pay More || tick
+[Third way | road with a fast lane and an exit]
+Which leads to the third option. Take the thirty, and pay it like a fifteen. || Take 30, Pay Like 15 || big
+Add that five hundred fifty five dollars every month, marked for principal. || +$555 a Month to Principal || 
+The loan ends in about seventeen years instead of thirty. || Done in about 17 Years || big
+Total interest falls to roughly one hundred ninety three thousand. || Interest: about $193,000 || 
+Compared with the plain thirty, you save about one hundred ninety thousand. || Saves about $190,000 || big
+Compared with the real fifteen, you pay about fifty two thousand more, because your rate is higher. || $52,000 More than the Real 15 || compare
+Think of that fifty two thousand as the price of an exit door. In a bad month, you drop back to eighteen ninety six. || The Price of an Exit Door || big
+But be honest with yourself. If you won't really send the extra, you'll pay the full thirty year price. || Only Works if You Really Pay || warn
+[Early years | loan statement with interest highlighted]
+Here's something that surprises first time owners. Look at the very first payment. || Your First Payment || big
+Three hundred thousand, times six and a half percent, divided by twelve. || $300,000 × 6.5% ÷ 12 = $1,625 || calc:300000*0.065/12=1625
+Sixteen twenty five is interest. Out of eighteen ninety six, only two seventy one touches your loan. || $1,896 − $1,625 = $271 || calc:1896-1625=271
+That's fourteen cents of every dollar. || $271 ÷ $1,896 = 14% || calc:271/1896=0.143
+On the fifteen year loan, thirteen seventy five is interest, and one thousand seventy six touches the loan. || $2,451 − $1,375 = $1,076 || calc:2451-1375=1076
+Four times more progress, from month one. || $1,076 ÷ $271 = 4× || calc:1076/271=3.97
+It also explains why early extra payments are so powerful. Each one skips years of interest. || Early Extra Payments Work Hardest || tick
+[Extra | single coin placed on top of a tower]
+Even small extras count. One extra payment a year, split across twelve months. || One Extra Payment a Year || big
+Eighteen ninety six, divided by twelve, is one hundred fifty eight dollars a month. || $1,896 ÷ 12 = $158 || calc:1896/12=158
+On our example, that cuts about six years off the loan. || Cuts About 6 Years || big
+Two checks first. Ask if there's a prepayment penalty. And tell the lender it's for principal. || No Penalty? Marked "Principal"? || tick
+[Compare | scale with house on one side, retirement jar on other]
+Now the other side. What if you invest that five fifty five instead? || Invest the $555 Instead? || big
+Paying the loan early earns you a guaranteed six and a half percent, in interest you'll never pay. || Paying Early = 6.5%, Certain || compare
+Investing might earn more, or less. Nobody can promise it. || Investing = Maybe More, Maybe Less || compare
+But an employer match on retirement savings is hard to beat. A fifty percent match is fifty percent on day one. || Employer Match First || tick
+And money inside a house is hard to reach. You can't pay for groceries with a kitchen wall. || You Can't Spend a Kitchen Wall || big
+[Decide | checklist on a clipboard]
+So here's a four question test. || 4 Question Test || big
+(gap)
+One. Is the fifteen year payment comfortably affordable, with one income gone? || Affordable on Less Income? || list:1
+(gap)
+Two. Do you have at least three months of needs saved? || 3 Months Saved? || list:2
+(gap)
+Three. Is your card debt gone? || Card Debt Gone? || list:3
+(gap)
+Four. Are you getting your full employer match? || Full Employer Match? || list:4
+Four yeses, and the fifteen deserves a serious look. || 4 Yes → Look at the 15 || tick
+One no, and the thirty with extra payments may be the calmer path. || Any No → 30 + Extra May Fit || compare
+[Refinance | road sign with a U turn arrow]
+What if you already have a thirty year loan? You have three moves. || Already Have a 30? || big
+(gap)
+Move one. Just pay extra. No paperwork, no fees. || Pay Extra: Free || list:1
+(gap)
+Move two. Refinance to a shorter loan. That can lower your rate, but it comes with closing costs. || Refinance: Costs Money || list:2
+Say closing costs are six thousand, and you save two hundred a month. || $6,000 Cost, $200 Saved a Month || 
+Six thousand divided by two hundred is thirty months. Leave before that, and you lose. || $6,000 ÷ $200 = 30 Months || calc:6000/200=30
+(gap)
+Move three. Ask about a recast. You make one large payment, and the lender recalculates a lower monthly bill. || Recast: One Big Payment, Lower Bill || list:3
+Not every loan allows it. But the fee is usually small, and your rate doesn't change. || Ask if Your Loan Allows it || tick
+[Shop | three loan estimates on a table]
+Either way, get at least three Loan Estimates. It's a standard three page form, so you can compare line by line. || Get 3 Loan Estimates || big
+Compare the rate, the A P R, and the lender fees. Not just the monthly payment. || Rate, APR, Fees || list
+A half percent on this loan is about one hundred dollars a month. || 0.5% = about $100 a Month || 
+Over thirty years, that's more than thirty five thousand dollars for a few phone calls. || $35,000+ for a Few Calls || big
+[Close | family unlocking a door at dusk]
+So, fifteen saves the most. Thirty bends the most. Thirty with extra payments sits in the middle. || Saves Most, Bends Most, Middle || list
+The best mortgage isn't the one with the lowest interest. It's the one you can keep paying in your worst year. || Survive Your Worst Year || big
+Fifteen, thirty, or thirty with extra? Tell me which one fits you. || 15, 30, or 30 + Extra? || big
+Next time, renters insurance. Your landlord's policy covers the building. Guess what it doesn't cover. || Next: Renters Insurance || 
+Subscribe, and I'll see you there. || Subscribe || big

@@ -1,0 +1,218 @@
+# title: 68 வயசு தாத்தாவோட 10 Lakh. யார் தப்பு? | NISM V-A Unit 6 Part 2
+# desc: NISM Series V-A Unit 6 part 2: a fictional mis-selling case, the AMFI code of conduct, what happens to a distributor, suitability in five questions, due diligence, how an investor can complain, and practice questions.
+# short: 1-8,16-32
+# src: https://www.hdfcfund.com/distributor-corner/code-conduct ; https://www.amfiindia.com/locate-distributor/list-of-arn-misselling ; https://cafemutual.com/news/industry/38241-arn-suspensions-and-terminations-rise-over-the-past-year
+[Hook | elderly man on a verandah holding a statement, glasses in hand]
+68 years ஆன ஒரு தாத்தா. Retirement பணம் 10 lakh. || Retired, 68, ₹10 Lakh || big
+Bank-ல இருந்த FD-ஐ எடுத்து, ஒரு fund-ல போட்டார். யாரோ சொன்னாங்கனு. || Moved His FD into a Fund || flow
+8 months கழிச்சு statement வருது. 7 lakh. || 8 Months Later: ₹7 Lakh || warn
+3 lakh குறைஞ்சுடுச்சு! 30%. || ₹3 Lakh Down: 30% || calc:3/10*100=30
+Market விழுந்தது தான் காரணமா? இல்ல, விக்கிறவர் பண்ண தப்பா? || The Market's Fault? Or the Seller's? || quiz:?
+(gap)
+இன்னைக்கு நாம ஒரு நீதிபதி மாதிரி இதை விசாரிக்கலாம். || Today, You are the Judge || big
+This is Jeeva, welcome to Tamil Fintech! || Tamil Fintech || big
+இது ஒரு கற்பனை கதை. Educational video மட்டும் தான். || A Fictional Story. Educational Only ||
+NISM Series 5A, Unit 6, part 2. || Unit 6, Part 2 || big
+இன்னைக்கு நாம 5 things பார்க்கப் போறோம். || Today: 5 Things || big
+(gap)
+Number 1, விசாரணை. || The Case || list:1
+(gap)
+Number 2, code of conduct. || Code of Conduct || list:2
+(gap)
+Number 3, தண்டனை. || The Penalty || list:3
+(gap)
+Number 4, சரியா விக்கிறது எப்படி? || How to Sell Right || list:4
+(gap)
+Number 5, exam questions. || Exam Questions || list:5
+(gap)
+[1 Case | courtroom style desk with three folders of evidence]
+Number 1. விசாரணை ஆரம்பம். || The Case Begins || big
+(gap)
+Evidence 1. தாத்தா கேட்டது என்ன? மாசம் ஒரு வருமானம், பணம் பத்திரமா இருக்கணும். || He Asked for: Safety, Monthly Income || list:1
+(gap)
+Evidence 2. வித்தது என்ன? Small cap fund. Risk-o-meter, very high. || He was Sold: a Small Cap Fund || list:2
+(gap)
+Evidence 3. என்ன சொன்னாங்க? FD மாதிரி தான் sir, ஆனா 18% கிடைக்கும். || "Like an FD, but 18%" || list:3
+(gap)
+Evidence 4. KIM கொடுக்கல. Form-ல கையெழுத்து மட்டும் வாங்கினாங்க. || No KIM. Only a Signature || list:4
+Market விழுந்தது இயற்கை. மழை பெய்யுறது மாதிரி. || Markets Fall, like Rain || compare
+ஆனா மழை வரும்-னு சொல்லாம, குடை வேண்டாம்-னு சொன்னது யார் தப்பு? || Who Said "No Umbrella Needed"? || big
+தீர்ப்பு. Mis-selling! || Verdict: MIS-SELLING || warn
+[Define | two shoes, one too small for the foot]
+Mis-selling-னா என்ன? ஒரே line. || Mis-selling in One Line || big
+பொருந்தாததை விக்கிறது. இல்ல, உண்மையை மறைச்சு விக்கிறது. || Unsuitable, or the Truth was Hidden || big
+9 size காலுக்கு, 6 size shoe-ஐ விக்கிற மாதிரி. Shoe நல்லது தான். ஆனா அந்த காலுக்கு இல்ல! || Good Shoe, Wrong Foot || compare
+முக்கியமான ஒரு point. Fund லாபம் கொடுத்தாலும் அது mis-selling தான்! || Even with a Profit, it's Still Mis-selling! || warn
+ஏன்? முடிவு அதிர்ஷ்டம். முறை தப்பு. || Lucky Result, Wrong Method || compare
+[2 Code | framed rules on an office wall]
+Number 2. AMFI code of conduct. எல்லா distributor-ம் கண்டிப்பா follow பண்ணணும். || AMFI Code of Conduct || big
+முக்கியமான 7 rules. ஒரு கதையா ஞாபகம் வச்சுக்கலாம். || 7 Key Rules || big
+(gap)
+Number 1. Customer நலன் முதல்ல. உங்க commission அப்புறம். || Customer First, Commission Later || list:1
+(gap)
+Number 2. முழு உண்மை. Risk, fees, exit load, எல்லாம். || The Whole Truth || list:2
+(gap)
+Number 3. Commission எவ்வளவு-னு கேட்டா, இல்ல கேட்காமலே, சொல்லணும். || Tell Your Commission || list:3
+(gap)
+Number 4. Guarantee கொடுக்காதே. || No Guarantee || list:4
+(gap)
+Number 5. மத்த fund-ஐ கெட்டதா பேசாதே. || Don't Run Down Others || list:5
+(gap)
+Number 6. Customer விவரத்தை ரகசியமா வை. || Keep Details Private || list:6
+(gap)
+Number 7. Customer சொல்லாம எந்த transaction-ம் பண்ணாதே. || No Transaction without Consent || list:7
+Doctor-க்கு ஒரு சத்தியம் இருக்கும்ல? அதே மாதிரி இது distributor-ஓட சத்தியம். || Like a Doctor's Oath || compare
+[3 Penalty | number plate being removed from a vehicle]
+Number 3. தப்பு பண்ணா என்ன ஆகும்? || What Happens? || big
+(gap)
+Step 1. AMC, விளக்கம் கேட்டு letter அனுப்பும். || AMC Asks for an Explanation || list:1
+(gap)
+Step 2. Commission நிறுத்தப்படும். || Commission Stopped || list:2
+(gap)
+Step 3. Empanelment ரத்து. அந்த fund house-ல இனி விக்க முடியாது. || De-empanelled || list:3
+(gap)
+Step 4. AMFI, ARN-ஐ suspend, இல்ல terminate பண்ணும். || ARN Suspended or Terminated || list:4
+இது வெறும் பயமுறுத்தல் இல்ல. April 2025-ல இருந்து May 2026 வரைக்கும், 15 ARN suspend, 12 ARN terminate ஆகியிருக்கு. || Apr 2025 - May 2026: 15 Suspended, 12 Terminated || big
+மொத்தம் 27. || 15 + 12 = 27 || calc:15+12=27
+3 months-க்கு ஒரு முறை, AMFI website-ல mis-selling report வரும். ARN number-ஓட! || Quarterly Report on the AMFI Website || tick
+அதுல அடிக்கடி வர்ற தப்பு என்ன தெரியுமா? Customer-க்கு தெரியாம ARN code-ஐ மாத்துறது. || Common Case: ARN Code Changed Secretly || warn
+அதாவது, இன்னொருத்தரோட தென்னை மரத்துல, என் பேரை எழுதிக்கிறது! || Writing My Name on Your Coconut Tree! || compare
+[Loss maths | calculator beside a broken ladder]
+ஒரு முக்கியமான calculation. தாத்தா பணம் 30% குறைஞ்சது. பழைய நிலைக்கு வர, எவ்வளவு plus ஆகணும்? || Down 30%. Needs How Much to Recover? || quiz:43%
+(gap)
+30% இல்ல! 7 lakh, 10 lakh ஆகணும். 3 divided by 7, சுமார் 43%! || 3 ÷ 7 = 43%! || calc:3/7*100=42.9
+Shortcut. விழுந்தது divided by மிச்சம். 30 by 70. || Shortcut: Fall ÷ What's Left || big
+50% விழுந்தா? 50 by 50. அதாவது plus 100%! || Down 50% → Up 100% || calc:50/50*100=100
+20% விழுந்தா? 20 by 80, 25%. || Down 20% → Up 25% || calc:20/80*100=25
+அதனால தான், வயசானவங்களுக்கு very high risk fund ஆபத்து. ஏற நேரம் இருக்காது. || Less Time to Climb Back || warn
+[4 Right | notebook with five questions, friendly tea on the table]
+Number 4. அப்போ சரியா விக்கிறது எப்படி? தாத்தாவை மறுபடியும் சந்திக்கலாம். || Do it Right: Meet Him Again || big
+5 questions. G, T, R, I, E. || 5 Questions: G T R I E || big
+(gap)
+G, goal. இந்த பணம் எதுக்கு sir? || Goal: What For? || list:1
+(gap)
+T, time. எப்போ வேணும்? || Time: When? || list:2
+(gap)
+R, risk. 10 lakh, 8 lakh ஆனா என்ன பண்ணுவீங்க? || Risk: ₹10 Lakh Becomes ₹8 Lakh? || list:3
+(gap)
+I, income. மாசம் எவ்வளவு வரவு, செலவு? || Income: In and Out? || list:4
+(gap)
+E, experience. இதுக்கு முன்னாடி fund-ல போட்டிருக்கீங்களா? || Experience: Ever Invested? || list:5
+தாத்தா பதில். மருத்துவ செலவுக்கு. எப்போ வேணாலும் வேணும். 1 rupee கூட குறையக்கூடாது. || Medical, Anytime, Not a Rupee Less || compare
+அப்போ சரியான பதில் என்ன? Sir, இந்த பணத்துக்கு equity fund பொருந்தாது. || "Equity Funds don't Suit This Money" || tick
+வேண்டாம்-னு சொல்ற தைரியம் தான், நல்ல distributor-ஓட அடையாளம்! || Saying NO is the Mark of a Good One || big
+அந்த ஒரு NO-க்காக, தாத்தா தன் 3 பசங்களை உங்க கிட்ட அனுப்புவார். || That NO Brings His 3 Children || tick
+[Record | pen writing on a dated form]
+இன்னொரு பாதுகாப்பு. எழுதி வைங்க. || Write it Down || big
+Date, customer சொன்ன 5 பதில், நீங்க சொன்ன risk. ஒரு பக்கம் போதும். || Date, 5 Answers, Risks Told || list
+Customer பிடிவாதமா, small cap தான் வேணும்-னா? அதையும் எழுதி, கையெழுத்து வாங்குங்க. || He Insists? Record That Too || tick
+நாளைக்கு பிரச்சினை வந்தா, உங்க நோட்டு தான் உங்க வக்கீல். || Your Notebook is Your Lawyer || compare
+[Red words | speech bubbles with crossed out phrases]
+இந்த 5 sentences கேட்டா, உஷார் ஆகிடுங்க! || Hear These 5? Alert! || warn
+(gap)
+First, FD மாதிரி தான் sir. || "It's Just Like an FD" || list:1
+(gap)
+Second, இன்னைக்கு கடைசி நாள். || "Today is the Last Day" || list:2
+(gap)
+Third, கையெழுத்து மட்டும் போடுங்க, மத்ததை நான் பார்த்துக்கிறேன். || "Just Sign. I'll Handle it" || list:3
+(gap)
+Fourth, risk எல்லாம் எழுத்துல தான், நடக்காது. || "Risk is Only on Paper" || list:4
+(gap)
+Fifth, bank manager-ஏ சொல்றார், யோசிக்காதீங்க. || "Even the Manager Says So" || list:5
+பதில் ஒண்ணே ஒண்ணு. Sir, இதை mail-ல அனுப்புங்க. || One Reply: "Please Email That" || tick
+உண்மையா இருந்தா அனுப்புவாங்க. இல்லனா அமைதி ஆகிடுவாங்க! || True? They'll Send it || compare
+[Better plan | three jars labelled now, soon, later]
+தாத்தாவுக்கு, வேற எப்படி யோசிச்சிருக்கலாம்? பாடத்துக்காக மட்டும், 3 jars. || Thinking in 3 Jars (for Learning) || big
+(gap)
+Jar 1, இப்போ. மருத்துவ அவசரம். Savings account, FD மாதிரி. || Jar 1, NOW: Savings, FD || list:1
+(gap)
+Jar 2, சீக்கிரம். 1 to 3 years-ல வேண்டியது. Risk கம்மியான வகைகள். || Jar 2, SOON: Low Risk Types || list:2
+(gap)
+Jar 3, பின்னாடி. 7 years-க்கு மேல தேவைப்படாதது மட்டும். || Jar 3, LATER: 7+ Years Only || list:3
+தாத்தா பணம் முழுக்க எந்த jar? || His Whole ₹10 Lakh: Which Jar? || quiz:1 and 2
+(gap)
+1, 2. மூணாவது jar காலியா இருந்தாலும் தப்பே இல்ல. || Jars 1 and 2. Jar 3 can be Empty || tick
+ஆனா வித்தவர், எல்லாத்தையும் மூணாவது jar-ல கொட்டிட்டார்! || The Seller Poured it All in Jar 3! || warn
+[Age | three people of different ages on a bench]
+வயசு மட்டும் பார்த்தா போதுமா? || Is Age Enough? || quiz:No
+(gap)
+இல்ல. ஒரு 30 years பையன், அடுத்த மாசம் கல்யாணம்னா, அந்த பணத்துக்கு அவரும் தாத்தா மாதிரி தான். || 30, Wedding Next Month: Same as Grandpa || compare
+ஒரு 65 years அம்மா, pension இருக்கு, பேரனுக்காக 15 years சேமிக்கிறாங்க. அவங்க நிலைமை வேற. || 65, Pension, 15 Years for a Grandson: Different || compare
+அதனால வயசை இல்ல, அந்த பணத்தோட வேலையை பாருங்க. || Look at the Money's JOB, not the Age || big
+Exam-ல suitability question வந்தா, இந்த line-ஐ ஞாபகம் வச்சுக்கோங்க. || Remember This for Suitability Questions || tick
+[Due diligence | magnifying glass over a shop signboard]
+Due diligence-னு ஒரு word வரும். பெரிய distributors-ஐ, வருஷா வருஷம் சோதிக்கிறது. || Due Diligence || big
+யாருக்கு? நிறைய ஊர்கள்ல branch இருக்கிறவங்க, அதிக AUM, அதிக commission வாங்குறவங்க. || Many Branches, Big AUM, Big Commission || list
+Traffic police, பெரிய lorry-ஐ அடிக்கடி check பண்ற மாதிரி. || Big Lorries Get Checked More || compare
+[Social | phone screen with a flashy video about doubling money]
+இப்போ mis-selling, WhatsApp-லயும் Instagram-லயும் நடக்குது! || Mis-selling on WhatsApp and Reels! || warn
+"இந்த fund 3 years-ல double. Link-ஐ click பண்ணுங்க." || "Doubles in 3 Years. Click Here" || warn
+எப்படி check பண்றது? 3 questions. || Check with 3 Questions || big
+(gap)
+First, ARN number போட்டிருக்காங்களா? || ARN Shown? || list:1
+(gap)
+Second, benchmark-ஓட சேர்த்து return சொல்றாங்களா? || Return with Benchmark? || list:2
+(gap)
+Third, risk பத்தி ஒரு வார்த்தையாவது இருக்கா? || Any Word About Risk? || list:3
+மூணும் இல்லனா, video-ஐ மூடிடுங்க. || All Missing? Close it || tick
+3 years-ல double-னா, வருஷத்துக்கு எவ்வளவு வேணும்? || Double in 3 Years = What % a Year? || quiz:26%
+(gap)
+சுமார் 26%! யாராலயும் வாக்குறுதி கொடுக்க முடியாத number. || about 26%: Nobody can Promise That || calc:(2**(1/3)-1)*100=26
+Shortcut. 72 divided by years. 72 by 3, 24. கிட்டத்தட்ட சரி! || Rule of 72: 72 ÷ 3 = 24% || calc:72/3=24
+[Recap case | the same courtroom desk, folders closed]
+கடைசியா, தாத்தா case-ஐ மூடலாம். என்ன நடந்திருக்கணும்? || Closing Grandpa's Case || big
+(gap)
+AMC-க்கு எழுதினார். பதில் வரல. || Wrote to the AMC: No Reply || flow
+SCORES-ல complaint போட்டார். KIM கொடுக்காததும், "FD மாதிரி"-னு அனுப்பின message-ம் ஆதாரம். || SCORES Complaint with the Message as Proof || flow
+AMC விசாரிச்சு, commission-ஐ நிறுத்தி, distributor-ஐ நீக்கிட்டாங்க. || Commission Stopped, Distributor Removed || flow
+பணம் முழுசா திரும்ப கிடைச்சுதா? எப்பவும் கிடைக்கும்-னு சொல்ல முடியாது. || Full Money Back? Not Always || warn
+அதனால தான், தப்பு நடந்த பிறகு complaint பண்றதை விட, முன்னாடியே 5 questions கேட்கிறது சிறந்தது. || 5 Questions Before Beat a Complaint After || big
+[Complain | phone, receipt and three steps drawn on paper]
+இப்போ customer பக்கம். உங்களுக்கே இப்படி நடந்தா? || If it Happens to You || big
+(gap)
+First, fund house-க்கு எழுதுங்க. || Write to the Fund House || list:1
+(gap)
+Second, SEBI SCORES website. || SEBI SCORES || list:2
+(gap)
+Third, Smart ODR. || Smart ODR || list:3
+Message, call record, brochure எல்லாம் வச்சிருங்க. வாய் பேச்சு நிக்காது. || Keep Messages and Brochures || tick
+[Consent | two message bubbles, one ticked one crossed]
+இன்னொரு பெரிய தப்பு, customer-க்கே தெரியாம நடக்குது. OTP! || The OTP Trap || warn
+"Madam, ஒரு OTP வரும், சொல்லுங்க." சொன்னீங்க. உங்க fund மாறிடுச்சு! || "Tell Me the OTP" → Your Fund is Switched! || warn
+OTP-ங்கிறது உங்க கையெழுத்து. Phone-ல யாருக்காவது கையெழுத்து போட்டு கொடுப்பீங்களா? || An OTP is Your SIGNATURE || big
+OTP message-ல என்ன எழுதியிருக்கு-னு முழுசா படிங்க. Purchase-ஆ, switch-ஆ, redemption-ஆ? || Read What the OTP is FOR || tick
+Distributor-ஆ இருந்தா, customer கிட்ட OTP கேட்கவே கேட்காதீங்க. அவங்களே போடட்டும். || Distributors: Never Ask. Let Them Type || warn
+(gap)
+இப்போ ஒரு self test. உங்க பெற்றோருக்கு ஒரு fund இருக்கா? இன்னைக்கு அவங்க கிட்ட 3 கேளுங்க. || Ask Your Parents 3 Things Today || big
+எந்த fund-னு தெரியுமா? ஏன் வாங்கினாங்க? எப்போ எடுக்கலாம்-னு தெரியுமா? || Which Fund? Why? When can You Take it? || list
+மூணுக்கும் பதில் இல்லனா, உங்க உதவி அவங்களுக்கு தேவை. || No Answers? They Need Your Help || big
+[5 Questions | quiet exam desk with a glass of water]
+Number 5. Exam questions. Pause பண்ணி பதில் சொல்லுங்க. || Exam Time! || big
+(gap)
+Question 1. Code of conduct-ஐ போட்டது யார்? AMFI, RBI, NISM. || Q1. Who Prescribes the Code? || quiz:AMFI
+(gap)
+AMFI. || AMFI || tick
+(gap)
+Question 2. பொருந்தாத fund வித்தார். ஆனா plus 20% வந்துச்சு. இது mis-selling-ஆ? || Q2. Unsuitable, but +20%. Mis-selling? || quiz:Yes
+(gap)
+ஆமா! முறை தான் முக்கியம். || Yes || tick
+(gap)
+Question 3. NAV 25% விழுந்தா, பழைய நிலைக்கு வர எவ்வளவு ஏறணும்? || Q3. Down 25%: Recover? || quiz:33.3%
+(gap)
+25 by 75. 33.3%. || 25 ÷ 75 = 33.3% || calc:25/75*100=33.3
+(gap)
+Question 4. Commission பத்தி customer-க்கு சொல்லணுமா? || Q4. Must You Disclose Commission? || quiz:Yes
+(gap)
+கண்டிப்பா. || Yes, Always || tick
+(gap)
+Question 5. Customer phone-ல சொன்னார்-னு, form இல்லாம units விக்கலாமா? || Q5. Sell Units without Proper Authorisation? || quiz:No
+(gap)
+கூடாது. சரியான அனுமதி இல்லாம எதுவும் பண்ண கூடாது. || No || tick
+[Close | old man smiling, tea shared on the verandah]
+Summary. நல்ல shoe, சரியான காலுக்கு. || Right Shoe, Right Foot || big
+G, T, R, I, E. 5 questions. || G T R I E || list
+விழுந்தது divided by மிச்சம். || Fall ÷ What's Left || calc:30/70*100=42.9
+இது educational video மட்டும் தான். முதலீடு பண்றதுக்கு முன்னாடி, SEBI registered adviser கிட்ட கேளுங்க. || Educational Only. Consult a SEBI Registered Adviser ||
+உங்களுக்கோ, உங்க வீட்டுல யாருக்கோ இப்படி நடந்திருக்கா? Comment பண்ணுங்க. || Has This Happened at Home? || big
+அடுத்த video-ல, Unit 6 practice test. || Next: Unit 6 Practice Test ||
+Subscribe and Follow பண்ண மறக்காதீங்க. Thank you! || Subscribe & Follow || big

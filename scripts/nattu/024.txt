@@ -1,0 +1,129 @@
+# title: AC குளிர்ச்சியை உருவாக்கவே இல்ல! அப்போ என்ன பண்ணுது?
+# desc: AC எப்படி work ஆகுது, 1 ton னா என்ன, எவ்வளவு AC வேணும் calculation, inverter AC, current bill, 24 degree ஏன், தண்ணி ஏன் சொட்டுது, care, safety. Nattu Boltu.
+# short: 1-6,8-24
+[Hook | hot street outside, cool room inside, wall between them]
+AC குளிர்ச்சியை கொடுக்குது-னு நினைக்கிறீங்களா? இல்ல! || Does an AC Make Cold? || quiz:No
+(gap)
+அது குளிர்ச்சியை உருவாக்கவே இல்ல. உங்க room-ல இருக்கிற சூட்டை திருடிட்டு போகுது! || It STEALS the Heat! || big
+திருடின சூட்டை, வெளிய கொண்டு போய் கொட்டுது. அதனால தான் வெளிய இருக்கிற பெட்டி சூடான காத்தை விடுது. || And Dumps it Outside || flow
+1 ton AC-னு சொல்றாங்களே. AC எடை 1,000 kilo-வா? || 1 Ton AC: Weighs 1,000 kg? || quiz:No
+(gap)
+அந்த ton-க்கு பின்னாடி, ஒரு ஐஸ் கதை இருக்கு! || There's an Ice Story Behind it! || big
+Welcome to Nattu Boltu! || Nattu Boltu || big
+[Sweat | arm with a wet patch, breeze blowing]
+கையில கொஞ்சம் sanitizer விடுங்க. ஜில்லுனு இருக்கா? || Sanitizer on Your Hand: Cold! || big
+ஏன்? அது ஆவியாகும்போது, உங்க கையோட சூட்டை எடுத்துட்டு போகுது. || As it Evaporates, it Takes Your Heat || flow
+AC-யும் இதையே தான் பண்ணுது. திரும்ப திரும்ப. || The AC does This Again and Again || big
+Fridge-ம் அதே தான். உங்க room-ஏ ஒரு பெரிய fridge! || Your Room Becomes a Big Fridge! || compare
+[Loop | pipe loop between indoor and outdoor unit, four stations]
+உள்ள ஒரு திரவம் சுத்திட்டே இருக்கும். Refrigerant. 4 stops. || Refrigerant: 4 Stops || big
+(gap)
+Stop 1, உங்க room உள்ள. திரவம் ஆவியாகும். Room சூட்டை குடிக்கும். || Inside: Evaporates, Drinks Heat || list:1
+(gap)
+Stop 2, compressor. வெளிய இருக்கிற பெட்டியில. அந்த gas-ஐ அழுத்தும். அழுத்தினா ரொம்ப சூடாகும். || Compressor: Squeezes it, Very Hot || list:2
+(gap)
+Stop 3, வெளிய குழாய், fan. சூட்டை காத்துல விட்டுட்டு, மறுபடியும் திரவம் ஆகும். || Outside Coil: Dumps the Heat || list:3
+(gap)
+Stop 4, ஒரு குறுகிய வழி. அழுத்தம் குறையும், ஜில்லுனு ஆகும். || Narrow Path: Pressure Drops, Cold || list:4
+மறுபடியும் room-க்கு. சூட்டை தூக்கிட்டு ஓடுற ஒரு porter மாதிரி! || A Porter Carrying Heat Out! || compare
+இப்போ யோசிங்க. AC-ஐ நடு room-ல வச்சு, முன், பின் ரெண்டும் உள்ளயே இருந்தா? Room குளிராகுமா? || Whole AC Inside the Room: Cooler? || quiz:No
+(gap)
+ஆகாது. இன்னும் சூடாகும்! சூட்டை வெளிய கொட்ட வழி இல்ல. || Hotter! Nowhere to Dump it || warn
+[Ton | giant ice block being pulled by a cart]
+இப்போ அந்த ton கதை. || The Ton Story || big
+AC வர்றதுக்கு முன்னாடி, பெரிய இடங்களை ஐஸ் கட்டி வச்சு தான் குளிராக்கினாங்க. || Before ACs, Buildings Used ICE || big
+1 ton AC-னா, 24 hours-ல 1 ton ஐஸ் உருகினா எவ்வளவு சூட்டை எடுக்குமோ, அவ்வளவு. || 1 Ton = Melting 1 Ton of Ice in 24 Hours || big
+அதாவது, உங்க room-ல தினமும் 900 kilo-வுக்கு மேல ஐஸ் வச்ச மாதிரி! || Over 900 kg of Ice a Day in Your Room! || compare
+Watts-ல சொன்னா, சுமார் 3,500 watts சூட்டை வெளிய தள்ளும். || about 3,500 W of Heat Removed || big
+ஆனா அதுக்கு current, சுமார் 1,000 watts தான் எடுக்கும்! || Using only about 1,000 W! || compare
+3.5 times! எப்படி? அது சூட்டை உருவாக்கல, தூக்கிட்டு தான் போகுது. || 3.5 Times! It Moves Heat, doesn't Make it || calc:3500/1000=3.5
+[Size | room plan with a tape measure]
+உங்க room-க்கு எத்தனை ton? || How Many Tons for You? || big
+ஒரு சுலபமான calculation. Room பரப்பு divided by 120. || Shortcut: Area ÷ 120 || big
+10 into 12 feet. 120 square feet. 1 ton. || 10 × 12 = 120 sq ft → 1 Ton || calc:10*12/120=1
+12 into 15. 180. 1.5 ton. || 12 × 15 = 180 sq ft → 1.5 Ton || calc:12*15/120=1.5
+மேல் மாடி, மேற்கு வெயில், நிறைய பேர் இருந்தா, கொஞ்சம் கூட்டிக்கணும். || Top Floor, West Sun, More People: Add a Bit || warn
+பெருசா வாங்கினா நல்லதா? இல்ல! || Bigger is Better? || quiz:No
+(gap)
+சீக்கிரம் குளிராக்கி நின்னுடும். ஈரத்தை எடுக்க நேரம் இருக்காது. ஜில்லுனு, பிசுபிசுனு இருக்கும். || Too Big: Cold but Sticky || warn
+[Humidity | water drops on a cold bottle]
+AC-ல இருந்து ஏன் தண்ணி சொட்டுது? || Why does Water Drip? || big
+குளிர்ந்த தண்ணி bottle வெளிய வச்சா, மேல துளி துளியா வருமே? அதே தான். || Like Drops on a Cold Bottle || compare
+காத்துல இருக்கிற ஈரம், குளிர்ந்த குழாய் மேல தண்ணி ஆகுது. || Moisture Turns to Water on the Cold Coil || flow
+Chennai மாதிரி ஊர்ல, ஒரு நாளைக்கு 10 litres-க்கு மேல கூட வரும்! || In Humid Cities: 10+ Litres a Day! || big
+அந்த தண்ணியை செடிக்கு ஊத்தலாம், தரை துடைக்கலாம். ஆனா குடிக்க கூடாது! || Good for Plants and Floors. Not to Drink! || warn
+[Bill | electricity meter with a remote beside it]
+Calculator! AC bill எவ்வளவு? || What does it Cost? || big
+1.5 ton inverter AC. Room குளிர்ந்ததும், சராசரியா சுமார் 900 watts. || 1.5 Ton Inverter: Average about 900 W || big
+8 hours. 0.9 into 8. 7.2 units. || 0.9 × 8 = 7.2 Units a Day || calc:0.9*8=7.2
+மாசத்துக்கு 216 units. || × 30 = 216 Units a Month || calc:7.2*30=216
+ஒரு unit 7 rupees-னா, சுமார் 1,500 rupees. || × ₹7 = ₹1,512 || calc:216*7=1512
+Slab ஏறினா, இன்னும் அதிகம் வரும். || Higher Slab = More || warn
+இப்போ ஒரு magic. ஒவ்வொரு 1 degree ஏத்தினாலும், சுமார் 6% மிச்சம். || Each +1°C Saves about 6% || big
+18-ல இருந்து 24-க்கு மாத்தினா? 6 degrees. சுமார் 30% வரைக்கும் மிச்சம்! || 18 → 24°C: about 30% Less! || calc:(1-0.94**6)*100=31
+1,500-ல 30%, 450 rupees. ஒரே button! || 30% of ₹1,500 = ₹450. One Button! || calc:1500*0.30=450
+[Myth | remote set at sixteen, person sweating]
+வெயில்ல இருந்து வந்ததும், 16-ல வச்சா சீக்கிரம் குளிராகுமா? || Set 16 to Cool Faster? || quiz:Mostly No
+(gap)
+பழைய AC-ல, வேகம் ஒண்ணு தான். 16-ஆ இருந்தாலும், 24-ஆ இருந்தாலும், அதே வேகம்! || Old ACs: Same Speed at 16 or 24 || big
+Lift button-ஐ 10 times அழுத்துற மாதிரி. வேகமா வராது! || Like Pressing the Lift Button 10 Times! || compare
+24 வச்சு, கூடவே ceiling fan-ஐ மெதுவா போடுங்க. 22 மாதிரி இருக்கும். || 24 + Slow Fan Feels like 22 || tick
+[Inverter | car stop and go beside a car at steady speed]
+Inverter AC-னா என்ன? || What is an Inverter AC? || big
+சாதாரண AC, on, off, on, off. Traffic-ல car மாதிரி. || Normal: Stop and Go, like Traffic || compare
+Inverter AC, வேகத்தை மட்டும் குறைக்கும். Highway-ல car மாதிரி. || Inverter: Steady, like a Highway || compare
+அதனால current மிச்சம், சத்தம் கம்மி. || Less Power, Less Noise || tick
+தினமும் நீண்ட நேரம் போடுறவங்களுக்கு லாபம். மாசம் 5 days மட்டும் போடுறவங்களுக்கு? அவசியம் இல்ல. || Worth it for Daily Long Use || compare
+[Star | label with five stars and a unit number]
+Star label-ல star மட்டும் பார்க்காதீங்க. கீழ ஒரு unit number இருக்கும். || Read the Units, not Only the Stars || tick
+3 star, வருஷத்துக்கு 1,100 units. 5 star, 800 units-னு வைங்க. || 3 Star 1,100 vs 5 Star 800 Units || compare
+300 units மிச்சம். 7 rupees-னா, வருஷத்துக்கு 2,100. || 300 × ₹7 = ₹2,100 a Year || calc:300*7=2100
+5 star, 8,000 rupees அதிகம்னா? 3.8 years-ல திரும்ப வந்துடும். || ₹8,000 ÷ ₹2,100 = 3.8 Years || calc:8000/2100=3.8
+[Health | closed room with a stuffy air sign, small open window]
+ஒரு health point. AC, புது காத்தை உள்ள கொண்டு வராது! அதே காத்தை தான் சுத்துது. || A Split AC doesn't Bring Fresh Air! || warn
+நிறைய பேர் மூடின room-ல ரொம்ப நேரம் இருந்தா, தலை வலி, தூக்கம் வரும். || Closed Room: Headache, Sleepy || compare
+அப்பப்போ 10 minutes ஜன்னலை திறங்க. || Open a Window for 10 Minutes || tick
+தோல் காய்ஞ்சு போகும். தண்ணி குடிங்க. காத்து நேரா முகத்துல படாம வைங்க. || Drink Water. No Direct Blast || tick
+[Trick | curtains closed, door seal, plant shade outside]
+AC இல்லாமலே room சூட்டை குறைக்க, 5 tricks. || Cool the Room without an AC: 5 Tricks || big
+(gap)
+Number 1, பகல்ல மேற்கு ஜன்னல் curtain-ஐ மூடுங்க. வெயில் உள்ள வந்தா, கண்ணாடி அதை பிடிச்சு வைக்கும். || Close West Curtains by Day || list:1
+(gap)
+Number 2, மொட்டை மாடிக்கு வெள்ளை cool roof paint. சில degree குறையும். || White Roof Paint || list:2
+(gap)
+Number 3, மாலையில எதிர் எதிர் ஜன்னலை திறங்க. சூடான காத்து வெளிய போகும். || Open Opposite Windows in the Evening || list:3
+(gap)
+Number 4, table fan-ஐ ஜன்னல் பக்கத்துல, வெளிய பார்க்க வைங்க. சூட்டை வெளிய தள்ளும்! || Fan Facing OUT Pushes Heat Out! || list:4
+(gap)
+Number 5, மேற்கு பக்கம் ஒரு மரம். 5 years-ல அது உங்க free AC! || A Tree on the West: a Free AC || list:5
+இதெல்லாம் பண்ணா, AC போட்டாலும் current கம்மியா தான் ஆகும். || These Cut Your AC Bill Too || tick
+[Myth cool | air cooler beside an AC with a humidity dial]
+Air cooler-க்கும் AC-க்கும் என்ன difference? || Air Cooler vs AC || big
+Cooler, தண்ணியை ஆவியாக்கி குளிர வைக்கும். மண் பானை மாதிரி. || Cooler: Evaporates Water, like a Clay Pot || compare
+காய்ஞ்ச ஊர்ல சூப்பரா வேலை செய்யும். || Great in Dry Places || tick
+Chennai மாதிரி ஈரமான ஊர்ல? காத்து ஏற்கனவே தண்ணியால நிறைஞ்சிருக்கு. அதனால குளிராகாது, பிசுபிசுப்பு தான்! || Humid City? Just Sticky! || warn
+ஆனா current? AC 900 watts. Cooler 200 watts தான். || AC 900 W, Cooler 200 W || compare
+8 hours-க்கு, 7.2 units எதிர் 1.6 units. || 7.2 Units vs 1.6 Units || calc:0.2*8=1.6
+[Danger | parked car with AC on and windows shut]
+ஒரு முக்கியமான warning. நின்னுட்டு இருக்கிற car-ல, AC போட்டு, மூடிட்டு தூங்கவே கூடாது! || NEVER Sleep in a Parked Car with the AC On! || warn
+Engine புகையில இருக்கிற carbon monoxide உள்ள வரலாம். வாசனையே இருக்காது. உயிர் போகும். || Carbon Monoxide: No Smell, Deadly || warn
+Garage-க்குள்ள engine ஓட்டுறதும் அதே ஆபத்து. || Same in a Closed Garage || warn
+[Care | filter being washed under a tap]
+AC care. 5 things. || AC Care: 5 Things || big
+(gap)
+Number 1, filter. 2 weeks-க்கு ஒரு முறை கழுவி, நிழல்ல காய வைங்க. நீங்களே பண்ணலாம்! || Filter: Every 2 Weeks || list:1
+(gap)
+Number 2, வெளிய இருக்கிற பெட்டிக்கு காத்து வேணும். துணி போட்டு மூடாதீங்க. || Outdoor Unit Needs Air || list:2
+(gap)
+Number 3, வருஷத்துக்கு ஒரு முறை service. வெயில் காலத்துக்கு முன்னாடி. || Service Once a Year, Before Summer || list:3
+(gap)
+Number 4, ஒவ்வொரு வருஷமும் gas fill பண்ணணும்-னு சொன்னா, சந்தேகப்படுங்க. Gas தீராது. குறைஞ்சா, leak இருக்கு! || Gas Every Year? There's a LEAK! || warn
+(gap)
+Number 5, தனி plug, சரியான தடிமன் wire. Extension box-ல போடவே கூடாது! || Own Socket. Never an Extension Box! || warn
+[Summary | family sleeping, remote showing 24]
+Summary. குளிர்ச்சியை உருவாக்கல. சூட்டை திருடுது! || Doesn't Make Cold. Steals Heat! || big
+Ton-னா ஐஸ். பரப்பு divided by 120. || Ton = Ice. Area ÷ 120 || list
+24, கூடவே fan. || 24 + Fan || tick
+உங்க வீட்டு AC எத்தனை degree-ல இருக்கு? உண்மையை சொல்லுங்க! || Your AC's Number? Be Honest! || big
+அடுத்த video-ல கொசு. நம்மளை மட்டும் தேடி வந்து கடிக்குதே, எப்படி கண்டுபிடிக்குது? || Next: How Mosquitoes Find You ||
+Subscribe and Follow பண்ண மறக்காதீங்க. Thank you! || Subscribe & Follow || big

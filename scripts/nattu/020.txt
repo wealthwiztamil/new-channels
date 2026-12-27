@@ -1,0 +1,138 @@
+# title: ஒரு ஸ்பூன் தேன் = 12 தேனீக்களோட மொத்த வாழ்க்கை!
+# desc: தேனீ எப்படி தேன் செய்யுது, கூட்டுக்குள்ள யார் யார், நடனம் ஆடி address சொல்றது, அறுகோணம் ஏன், தேன் ஏன் கெடாது, குழந்தைகளுக்கு warning, தேனீ கொட்டினா என்ன செய்யணும். Nattu Boltu.
+# short: 1-6,8-24
+[Hook | golden honey falling slowly from a spoon]
+Tea-ல ஒரு ஸ்பூன் தேன் போடுறீங்க. || One Spoon of Honey || big
+அந்த ஒரு ஸ்பூனுக்கு பின்னாடி, எத்தனை தேனீ உழைச்சிருக்கு தெரியுமா? || How Many Bees Worked for it? || quiz:12
+(gap)
+சுமார் 12 தேனீ. ஒரு நாள் இல்ல. அதோட மொத்த வாழ்க்கையும்! || about 12 Bees. Their WHOLE Lives! || big
+ஒரு தேனீ, வாழ்நாள் முழுக்க உழைச்சா, ஒரு ஸ்பூன்ல பன்னெண்டுல ஒரு பங்கு தான். || 1 Bee's Life = 1/12 Spoon || calc:1/12=0.083
+Welcome to Nattu Boltu! || Nattu Boltu || big
+[Maths | world map with a flight path around it]
+ஒரு 500 grams தேன் bottle-ஐ எடுங்க. || Take a 500 g Bottle || big
+அதுக்கு, சுமார் 20 lakh பூக்களை பார்க்கணும். || about 20 Lakh Flowers || big
+பறக்கிற தூரம்? சுமார் 88,000 kilometres! || about 88,000 km of Flying! || big
+பூமியை சுத்தி வர 40,000 kilometres. அப்போ 2.2 times! || 2.2 Times Around the Earth! || calc:88000/40000=2.2
+அடுத்த முறை bottle-ஐ காலி-னு தூக்கி போடுறதுக்கு முன்னாடி, யோசிங்க! || Don't Waste the Last Drop! || big
+[Home | cutaway of a hive with queen, workers and drones]
+கூட்டுக்குள்ள போகலாம். 3 types. || Inside the Hive: 3 Kinds || big
+(gap)
+ராணி. ஒண்ணே ஒண்ணு தான். ஒரு நாளைக்கு 1,000-க்கு மேல முட்டை போடும்! || Queen: 1,000+ Eggs a Day || list:1
+(gap)
+ஆண் தேனீ. Drone. கொட்ட தெரியாது, வேலை செய்யாது. ராணியோட சேர மட்டும். || Drones: No Sting, No Work || list:2
+(gap)
+வேலைக்காரி தேனீ. எல்லாமே பெண்கள்! எல்லா வேலையும் இவங்க தான். || Workers: ALL Female! || list:3
+ஒரு கூட்டுல பல ஆயிரம் பேர். ஆனா boss யாரும் கிடையாது! || Thousands of Bees, No Boss! || big
+[Career | one bee shown at five different jobs]
+ஒரு வேலைக்கார தேனீயோட career பாருங்க. || A Worker's Career || big
+முதல் 3 days, cleaning வேலை. || First: Cleaner || list:1
+அடுத்து, குட்டிகளுக்கு சாப்பாடு கொடுக்கிற nurse. || Then: Nurse || list:2
+அடுத்து, மெழுகுல வீடு கட்டுற engineer. || Then: Builder || list:3
+அடுத்து, வாசல்ல security. || Then: Security Guard || list:4
+கடைசியா தான், வெளிய போய் தேன் எடுக்கிற வேலை. || Last: Forager || list:5
+அனுபவம் இல்லாதவங்களை வெளிய அனுப்ப மாட்டாங்க. நம்மளை விட நல்ல HR! || Better HR than Ours! || big
+மொத்த வாழ்க்கை? சுமார் 6 weeks தான். || Whole Life: about 6 Weeks || big
+[Honey | cutaway of a bee with a honey stomach]
+இப்போ, தேன் எப்படி செய்யுது? || How is Honey Made? || big
+பூவுல இருக்கிறது தேன் இல்ல. Nectar. சர்க்கரை தண்ணி மாதிரி. || Flowers Give Nectar, not Honey || compare
+தேனீக்கு ரெண்டு வயிறு! ஒண்ணு சாப்பிட, இன்னொண்ணு tanker lorry. || 2 Stomachs: 1 to Eat, 1 a Tanker! || big
+Tanker-ல நிரப்பிட்டு கூட்டுக்கு வரும். இன்னொரு தேனீக்கு வாயால மாத்தும். || Passed Mouth to Mouth || flow
+அப்படி மாத்தும்போது, ஒரு enzyme கலந்து, சர்க்கரையை மாத்தும். || An Enzyme Changes the Sugar || flow
+Nectar-ல சுமார் 70% தண்ணி. அதை 18% ஆக்கணும். || Water: 70% → 18% || compare
+எப்படி? எல்லாரும் சேர்ந்து, சிறகால விசிறி விடுவாங்க. இரவு முழுக்க! || Fan with Wings, All Night! || big
+தண்ணி வத்தினதும், மெழுகு மூடி போட்டு seal. || Then a Wax Lid || tick
+[Dance | bee walking in a figure eight on a comb]
+இப்போ ரொம்ப ஆச்சரியமான ஒண்ணு. தேனீ address சொல்லும். நடனம் ஆடி! || Bees Give Directions by DANCING! || big
+நல்ல பூ தோட்டம் கண்டுபிடிச்ச தேனீ, கூட்டுக்கு வந்து, எட்டு வடிவத்துல ஆடும். || Dances a Figure 8 || flow
+எந்த பக்கம் ஆடுது? அது தான் திசை. சூரியனை வச்சு சொல்லும். || Angle = Direction from the Sun || list:1
+எவ்வளவு நேரம் வாலை ஆட்டுது? அது தான் தூரம். || Length of the Wiggle = Distance || list:2
+Google Maps வர்றதுக்கு முன்னாடியே, தேனீ கிட்ட GPS இருந்திருக்கு! || GPS Before GPS! || big
+இதை கண்டுபிடிச்ச Karl von Frisch-க்கு, Nobel prize கொடுத்தாங்க. || Karl von Frisch: Nobel Prize 1973 || tick
+[Queen | larva floating in white jelly]
+ராணி எப்படி ராணி ஆகுது? அரச குடும்பத்துல பிறந்ததாலயா? || How does a Bee Become Queen? || quiz:Food
+(gap)
+இல்ல! சாப்பாட்டால! || No! By FOOD! || big
+எல்லா பெண் முட்டையும் ஒண்ணு தான். ஒரு குட்டிக்கு மட்டும், தொடர்ந்து royal jelly கொடுப்பாங்க. || Same Egg. One Gets Royal Jelly || flow
+அது பெருசா வளர்ந்து, ராணி ஆகும். மத்தவங்க 6 weeks வாழ்ந்தா, ராணி 2 to 3 years வாழும்! || Workers: 6 Weeks. Queen: 2 to 3 Years || compare
+நல்ல சாப்பாடு வாழ்க்கையை மாத்தும்-ங்கிறதுக்கு, இதை விட பெரிய உதாரணம் இல்ல! || Food Changes Everything! || big
+[Cooling | bees fanning at the hive entrance with water drops]
+கூட்டுக்குள்ள எப்பவும் சுமார் 35 degree. வெயில்லயும், குளிர்லயும்! || Always about 35°C Inside || big
+வெயில்ல, தண்ணி கொண்டு வந்து தெளிச்சு, சிறகால விசிறுவாங்க. AC! || Hot: Sprinkle Water and Fan = AC! || flow
+குளிர்ல, எல்லாரும் ஒட்டி நின்னு, உடம்பை நடுக்கி சூடு பண்ணுவாங்க. Heater! || Cold: Huddle and Shiver = Heater! || flow
+[Types | four Indian bee nests: rock, tree, box, tiny]
+நம்ம ஊர்ல 4 types முக்கியம். || 4 Common Types in India || big
+(gap)
+மலைத் தேனீ. பெரிய கட்டிடத்துல, பாறையில தொங்கும். கோபம் அதிகம்! || Rock Bee: Big and Angry || list:1
+(gap)
+கொம்புத் தேனீ. சின்ன கூடு, புதர்ல. || Little Bee: Small Nest in Bushes || list:2
+(gap)
+அடுக்குத் தேனீ. பெட்டியில வளர்க்கலாம். || Indian Hive Bee: can be Kept in Boxes || list:3
+(gap)
+கொசுத் தேனீ. கொட்டவே கொட்டாது! || Stingless Bee: No Sting! || list:4
+[Hexagon | circles, squares and hexagons side by side]
+கூடு ஏன் அறுகோணமா இருக்கு? வட்டமா கட்டியிருக்கலாமே? || Why Six Sides? || big
+வட்டம் வச்சா, நடுவுல இடம் வீணாகும். || Circles Leave Gaps || compare
+சதுரம், முக்கோணம் வச்சா இடம் வீணாகாது. ஆனா சுவர் அதிகம் வேணும். || Squares, Triangles: More Wall || compare
+அறுகோணம் தான், குறைஞ்ச மெழுகுல, அதிக தேன் வைக்க முடியும். || Hexagon: Least Wax, Most Honey || big
+மெழுகு செய்ய நிறைய தேன் சாப்பிடணும். அதனால ஒவ்வொரு துளியும் கணக்கு! || Wax is Costly: Bees Know Maths! || tick
+நம்ம விமானத்தோட சில பாகங்கள் உள்ளயும், இதே தேன்கூடு வடிவம் தான் வைக்கிறாங்க! || Aircraft Panels Copy This! || big
+[Season | calendar with flowers in different months]
+தேன் ஏன் ஒவ்வொண்ணும் வேற நிறம்? || Why Different Colours? || big
+பூவை பொறுத்து. முருங்கை, வேம்பு, நாவல், காட்டு பூ. ஒவ்வொண்ணுக்கும் ஒரு நிறம், ஒரு ருசி. || Each Flower: its Own Colour and Taste || list
+இருட்டான தேன் கெட்டுப்போனது இல்ல. பூ வேற, அவ்வளவு தான். || Dark doesn't Mean Bad || tick
+[Spoil | ancient sealed clay pot with honey]
+தேன் ஏன் கெட்டு போறதே இல்ல? || Why doesn't Honey Spoil? || big
+அதுல தண்ணி ரொம்ப கம்மி. Bacteria உள்ள போனா, அதோட உடம்புல இருக்கிற தண்ணியையே தேன் உறிஞ்சிடும்! || Honey Sucks Water Out of Germs! || big
+கூடவே லேசான acid. Bacteria-வுக்கு வாழவே முடியாது. || Slightly Acidic Too || list
+ஆயிரக்கணக்கான வருஷ பழைய கல்லறைகள்லயும் தேன் கிடைச்சிருக்கு-னு சொல்றாங்க. || Found in Ancient Tombs || compare
+ஆனா ஈர ஸ்பூன் போட்டா, கெட்டு போகும்! || Wet Spoon Spoils it! || warn
+[Baby | baby bottle with a red cross over a honey jar]
+ரொம்ப முக்கியமான warning. 1 வயசுக்கு கீழ இருக்கிற குழந்தைக்கு, தேன் கொடுக்கவே கூடாது! || NO Honey Under Age 1! || warn
+அதுல சில நேரம் ஒரு கிருமியோட விதை இருக்கும். நமக்கு ஒண்ணும் பண்ணாது. குழந்தைக்கு ஆபத்து. || Can Carry Botulism Spores || warn
+நாக்குல தேன் தொட்டு வைக்கிற பழக்கம் இருந்தா, பெரியவங்க கிட்ட அன்பா சொல்லுங்க. || Tell Elders Gently || tick
+[Real fake | glass of water, honey and a match]
+தேன் உண்மையா, போலியா-னு வீட்டுலயே test பண்ணலாமா? || Home Tests for Fake Honey? || quiz:Not Reliable
+(gap)
+தண்ணியில போடு, தீக்குச்சி வை-னு சொல்ற tests எல்லாம் நம்ப முடியாது. || Water and Match Tests: Unreliable || warn
+தேன் கெட்டியாகி, சர்க்கரை மாதிரி ஆனா போலியா? இல்ல! உண்மையான தேனும் கெட்டியாகும். || Crystals doesn't Mean Fake || big
+சுடு தண்ணி பாத்திரத்துல bottle-ஐ வச்சா, மறுபடியும் இளகும். || Warm Water Melts it Again || tick
+FSSAI number இருக்கிறதை பார்த்து வாங்குங்க. சந்தேகம்னா lab test மட்டும் தான் உறுதி. || FSSAI Number. Only a Lab can Prove it || tick
+[Food | fruit and vegetable basket, half of it fading]
+தேனீ இல்லனா என்ன ஆகும்? தேன் மட்டும் போகாது. || No Bees: Not Just No Honey || big
+பூவுல இருந்து பூவுக்கு மகரந்தத்தை எடுத்துட்டு போறது இவங்க தான். || They Carry Pollen || flow
+மாங்காய், பூசணி, தர்பூசணி, சூரியகாந்தி. எல்லாம் பூச்சிகளோட உதவியால தான் நல்லா காய்க்குது. || Mango, Pumpkin, Melon, Sunflower || list
+விவசாயி தோட்டத்துல தேனீ பெட்டி வச்சா, விளைச்சலும் கூடும், தேனும் கிடைக்கும். || Bee Box = More Crop + Honey || tick
+அவங்களுக்கு நாம சம்பளமே கொடுக்கிறது இல்ல! || And We Never Pay Them! || big
+[Sting | bee sting on skin, card scraping sideways]
+தேனீ கொட்டினா என்ன பண்ணணும்? || Stung? Do This || big
+(gap)
+First, கொடுக்கை சீக்கிரம் எடுங்க. நகம், இல்ல ஒரு card-ஆல தள்ளி விடுங்க. || Remove the Sting Fast || list:1
+(gap)
+Second, soap தண்ணியில கழுவுங்க. || Wash with Soap || list:2
+(gap)
+Third, ice வைங்க. || Ice || list:3
+முகம், தொண்டை வீங்கினா, மூச்சு திணறினா, உடனே 108! || Swollen Face, Hard to Breathe: Call 108! || warn
+பல தேனீக்கள் ஒண்ணா கொட்டினாலும் உடனே hospital போங்க. || Many Stings: Hospital || warn
+[Attack | person running indoors, bees behind]
+கூட்டமா துரத்தினா? || A Swarm Chases You? || big
+முகத்தை மூடிட்டு, நேரா ஓடுங்க. வீடு, இல்ல car உள்ள போய் கதவை மூடுங்க. || Cover Face, Run Straight, Get Indoors || flow
+கையை வீசி அடிக்காதீங்க. ஒண்ணை நசுக்கினா, அந்த வாசனை மத்தவங்களை கூப்பிடும்! || Don't Swat: the Smell Calls More! || warn
+தண்ணியில குதிக்காதீங்க. மேல காத்திருப்பாங்க. || Don't Jump in Water. They Wait || warn
+தேன்கூட்டு பக்கம் கல் எறியாதீங்க, புகை போடாதீங்க. தேனீ வளர்ப்பவரையோ, 101-ஐயோ கூப்பிடுங்க. || Never Throw Stones. Call an Expert or 101 || tick
+[Help | small water plate with pebbles beside flowers]
+நாம தேனீக்கு 4 உதவி பண்ணலாம். || 4 Ways to Help Bees || big
+(gap)
+Number 1, ஒரு தட்டுல தண்ணி, அதுல கூழாங்கல். அது மேல நின்னு குடிக்கும். || Water Plate with Pebbles || list:1
+(gap)
+Number 2, துளசி, சூரியகாந்தி வளருங்க. || Grow Tulsi, Sunflower || list:2
+(gap)
+Number 3, பூ பூத்திருக்கும்போது, பகல்ல மருந்து அடிக்காதீங்க. || No Spray on Flowers by Day || list:3
+(gap)
+Number 4, ஊர் தேனீ வளர்ப்பவர் கிட்ட தேன் வாங்குங்க. || Buy from Local Beekeepers || list:4
+[Summary | bee on a flower in slow motion, golden light]
+Summary. ஒரு ஸ்பூன், 12 வாழ்க்கை. || 1 Spoon = 12 Lives || big
+நடனம் address. சிறகு fan. அறுகோணம் கணக்கு. || Dance, Wings, Hexagon || list
+குழந்தைக்கு 1 வயசு வரைக்கும் தேன் வேண்டாம். || No Honey Under 1 || warn
+அடுத்த முறை தேன் சாப்பிடும்போது, ஒரு thanks சொல்லுங்க! Comment-லயும் சொல்லலாம். || Say Thanks to the Bees! || big
+அடுத்த video-ல helicopter. இறக்கை இல்லாம, நின்ன இடத்துலயே எப்படி பறக்குது? || Next: The Helicopter ||
+Subscribe and Follow பண்ண மறக்காதீங்க. Thank you! || Subscribe & Follow || big

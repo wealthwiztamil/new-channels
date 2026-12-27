@@ -1,0 +1,13 @@
+# title: Offer Part 3: Unit price trick
+# note: education only; figures are examples
+[Scene | phone, notebook and coins on a wooden desk]
+சின்ன packet 10 rupees. பெரிய packet 95 rupees. எது சீப்? || ₹10 Pack or ₹95 Pack? || big
+பெருசு தான் சீப்-னு நினைப்போம். Check பண்ணலாம்! || Let's Check! || big
+சின்னது, 10 rupees-க்கு 55 grams. || Small: 55 g for ₹10 || compare
+55 divided by 10, ஒரு rupee-க்கு 5.5 grams. || 55 ÷ 10 = 5.5 g per ₹ || calc:55/10=5.5
+பெருசு, 95 rupees-க்கு 450 grams. || Big: 450 g for ₹95 || compare
+450 divided by 95, 4.7 grams தான்! || 450 ÷ 95 = 4.7 g per ₹ || calc:450/95=4.74
+சின்னது தான் சீப்! || The Small One Wins! || big
+Shortcut. Grams-ஐ விலையால divide பண்ணுங்க. பெரிய number ஜெயிக்கும். || Grams ÷ Price: Bigger Wins || big
+இன்னொண்ணு. பழைய விலையே தான், ஆனா உள்ள அளவு குறைஞ்சிருக்கும். அதனால grams-ஐ எப்பவும் பாருங்க. || Same Price, Less Inside? Check Grams || warn
+அடுத்த முறை கடையில இதை try பண்ணி, எது ஜெயிச்சதுனு comment பண்ணுங்க. || Try it and Comment || big

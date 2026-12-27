@@ -1,0 +1,128 @@
+# title: கொசு உங்களை மட்டும் ஏன் கடிக்குது? அது 50 அடி தூரத்துல இருந்தே கண்டுபிடிக்கும்!
+# desc: கொசு நம்மளை எப்படி கண்டுபிடிக்குது, கடிக்கிற ஊசி, ஏன் அரிக்குது, coil, liquid, bat எப்படி வேலை செய்யுது, voltage calculation, கொசு வளராம தடுக்க, dengue warning. Nattu Boltu.
+# short: 1-6,8-24
+[Hook | dark bedroom, tiny mosquito shadow, one of two sleepers scratching]
+ஒரே room. ரெண்டு பேர் தூங்குறாங்க. ஒருத்தரை மட்டும் கொசு கடிச்சு எடுக்குது! || 2 Sleep. Only ONE Gets Bitten! || big
+அவர் ரத்தம் இனிப்பா? இல்ல! || Sweet Blood? || quiz:No
+(gap)
+உண்மையான காரணம், அவர் விடுற மூச்சு, உடம்பு சூடு, வாசனை! || Breath, Body Heat, Smell! || big
+கொசு, இருட்டுலயே 50 feet தூரத்துல இருந்து உங்களை கண்டுபிடிக்கும். எப்படி? || Finds You from 50 Feet in the Dark! || big
+அப்புறம், அந்த bat உள்ள எத்தனை volts இருக்கு தெரியுமா? || How Many Volts in That Bat? || big
+Welcome to Nattu Boltu! || Nattu Boltu || big
+[Hunt | mosquito following a trail of breath, then heat]
+கொசு ஒரு detective மாதிரி. 3 clues வச்சு கண்டுபிடிக்கும். || A Detective with 3 Clues || big
+(gap)
+Clue 1, உங்க மூச்சு. நாம விடுற carbon dioxide. தூரத்துல இருந்தே வாசனை பிடிக்கும். || Clue 1: Your Breath (CO2) || list:1
+(gap)
+Clue 2, உடம்பு வாசனை. வியர்வை, தோல்ல இருக்கிற நல்ல bacteria. || Clue 2: Skin Smell || list:2
+(gap)
+Clue 3, கிட்ட வந்ததும், உடம்பு சூடு. || Clue 3: Body Heat || list:3
+அதனால யாரை அதிகம் கடிக்கும்? பெரிய உடம்பு, கர்ப்பிணிகள், ஓடி விளையாடிட்டு வந்தவங்க. || Bigger, Pregnant, Just Exercised || list
+அதிகமா மூச்சு விடுறாங்க, அதிக சூடு. || More Breath, More Heat || flow
+கருப்பு, சிவப்பு துணியும் கொசுவுக்கு நல்லா தெரியும். வெள்ளை போடுங்க. || Dark Clothes Attract. Wear Light || tick
+[Female | male mosquito on a flower, female on skin]
+கடிக்கிறது ஆண் கொசுவா, பெண் கொசுவா? || Male or Female Bites? || quiz:Female
+(gap)
+பெண் மட்டும் தான்! ஆண், பூக்களோட தேனை குடிச்சு வாழும். || Only the Female! Males Drink Nectar || big
+பெண்ணுக்கும் ரத்தம் சாப்பாடு இல்ல. முட்டை போட புரதம் வேணும். அதுக்கு தான். || Blood is for Her EGGS || flow
+அதாவது, ஒவ்வொரு கடியும், 100-க்கு மேல புது கொசுவுக்கான முதலீடு! || Each Bite = 100+ New Mosquitoes! || warn
+[Needle | extreme close up of the mouth parts, six thin needles]
+அதோட ஊசி ஒண்ணு இல்ல. 6! || Not 1 Needle. 6! || big
+ரெண்டு தோலை அறுக்க. ரெண்டு பிடிச்சுக்க. ஒண்ணு எச்சில் விட. ஒண்ணு ரத்தம் உறிஞ்ச. || Cut, Hold, Spit, Suck || flow
+ஒரு குட்டி operation theatre! || A Tiny Operation Theatre! || compare
+அந்த எச்சில்ல, வலி தெரியாம இருக்க, ரத்தம் உறையாம இருக்க பொருள் இருக்கு. || Its Spit Stops Pain and Clotting || flow
+அதனால தான் கடிக்கும்போது தெரியாது. அப்புறம் தான் அரிக்கும்! || You Notice Only Later! || big
+அரிப்பு ஏன்? நம்ம உடம்பு அந்த எச்சிலை எதிர்த்து சண்டை போடுது. || Itch = Your Body Fighting the Spit || flow
+சொறியாதீங்க. Ice, இல்ல soap தண்ணியில கழுவுங்க. || Don't Scratch: Ice or Soap || tick
+Doctor-ங்க ஊசியையும் வலி இல்லாம செய்ய, கொசு ஊசியை பார்த்து ஆராய்ச்சி பண்றாங்க! || Scientists Copy it for Painless Needles! || big
+[Coil | mosquito coil smoke spiralling, cutaway of powder]
+இப்போ நம்ம ஆயுதங்கள். முதல்ல coil. || Weapon 1: the Coil || big
+ஏன் சுருளா இருக்கு? நேரா இருந்தா, 1 metre நீளம் வேணும். சுருட்டினா, உள்ளங்கை அளவு! || Why a Spiral? 1 Metre in Your Palm! || big
+அதனால 7, 8 hours எரியும். || Burns 7 to 8 Hours || tick
+புகை மெதுவா, அதுல இருக்கிற மருந்தை காத்துல பரப்பும். கொசுவோட நரம்பை முடக்கும். || Heat Spreads a Drug that Stops Its Nerves || flow
+ஆனா அந்த புகை நமக்கும் நல்லது இல்ல! மூடின room-ல எரிக்கவே கூடாது. || Never in a Closed Room! || warn
+ஒரு coil புகை, பல cigarette-க்கு சமமான தூசியை கொடுக்கும்-னு ஆராய்ச்சிகள் சொல்லுது. || Smoke Dust Equal to Many Cigarettes || warn
+குழந்தை, asthma இருக்கிறவங்க பக்கத்துல வேண்டாம். || Not Near Babies or Asthma || warn
+[Liquid | plug in machine cutaway with a wick and heater]
+Weapon 2, liquid machine. || Weapon 2: Liquid Vaporiser || big
+உள்ள ஒரு குச்சி, திரவத்தை மேல இழுக்கும். செடி தண்ணி குடிக்கிற மாதிரி. || Wick Pulls Liquid Up, like a Plant || flow
+மேல ஒரு சின்ன heater. திரவத்தை ஆவியாக்கும். || Tiny Heater Turns it to Vapour || flow
+Current எவ்வளவு? 5 watts, 10 hours. 0.05 unit. || 5 W × 10 h = 0.05 Unit || calc:5*10/1000=0.05
+மாசத்துக்கு 1.5 units. 9 rupees! || 1.5 Units = ₹9 a Month || calc:0.05*30*6=9
+தூங்குறதுக்கு 30 minutes முன்னாடி போடுங்க. ஜன்னல் கொஞ்சம் திறந்து வைங்க. || On 30 Minutes Before Bed, Window Slightly Open || tick
+குழந்தைக்கு எட்டாத இடத்துல வைங்க. அந்த திரவம் விஷம். || Keep Away from Children: Poison || warn
+[Bat | electric bat cutaway: battery, circuit, three wire nets]
+Weapon 3. எல்லாருக்கும் பிடிச்சது, bat! டப்! || Weapon 3: the BAT! || big
+உள்ள வெறும் 4 volts battery. ஆனா வலையில 2,000 volts-க்கு மேல! || 4 V Battery, 2,000+ Volts on the Net! || big
+500 times அதிகம்! எப்படி? || 500 Times! How? || calc:2000/4=500
+Battery-ஓட current-ஐ வேகமா on, off பண்ணி, ஒரு சின்ன transformer வழியா ஏத்துவாங்க. || Fast Switching + a Tiny Transformer || flow
+அதை capacitor-ங்கிற ஒரு குட்டி தொட்டியில சேமிச்சு வைப்பாங்க. || Stored in a Capacitor: a Tiny Tank || flow
+3 வலை இருக்கும். நடுவுல இருக்கிறது ஒண்ணு, வெளிய ரெண்டும் இன்னொண்ணு. || 3 Nets: Middle vs Outer || list
+கொசு நடுவுல வந்தா, அதோட உடம்பு வழியா current பாயும். தீப்பொறி! || Mosquito Bridges the Gap: SPARK! || big
+2,000 volts-னா நாம செத்துட மாட்டோமா? || 2,000 V: Why don't We Die? || big
+Volt அதிகம், ஆனா சேமிச்ச சக்தி ரொம்ப கம்மி. ஒரு துளி தண்ணி, மாடியில இருந்து விழுற மாதிரி. || High Volts, Tiny Energy: One Drop from a Roof || compare
+ஆனா குழந்தை தொடக்கூடாது. Off பண்ண பிறகும், கொஞ்ச நேரம் shock இருக்கும்! || Keep from Kids. Shock Remains After OFF! || warn
+Gas leak, petrol, sanitizer பக்கத்துல use பண்ணவே கூடாது. தீப்பொறி வரும்! || Never Near Gas or Sanitizer! || warn
+[Net | simple white bed net glowing in moonlight]
+ஆனா உண்மையான champion யார்? நம்ம பாட்டி காலத்து கொசு வலை! || The Real Champion: the Bed NET! || big
+Current இல்ல, புகை இல்ல, மருந்து இல்ல. || No Power, No Smoke, No Drug || list
+500 rupees வலை, 5 years. ஒரு நாளைக்கு 27 paise! || ₹500 ÷ 5 Years = 27 Paise a Day! || calc:500/(5*365)*100=27.4
+குழந்தைக்கு இதை விட பாதுகாப்பு எதுவும் இல்ல. || Safest for Babies || tick
+[Birth | flower pot plate with wriggling larvae]
+கொசு எங்க இருந்து வருது? உங்க வீட்டுல இருந்தே! || Born in Your Own House! || warn
+ஒரு bottle மூடி அளவு தண்ணி போதும், முட்டை போட. || A Bottle Cap of Water is Enough || big
+முட்டை, புழு, கூட்டுப்புழு, கொசு. சுமார் 7 to 10 days. || Egg → Larva → Pupa → Mosquito: 7 to 10 Days || flow
+அப்போ, வாரத்துக்கு ஒரு முறை தேங்கின தண்ணியை கொட்டினா? கொசு பிறக்கவே முடியாது! || Empty it WEEKLY: No Mosquito can be Born! || big
+இது தான் கொசுவை ஒழிக்கிற உண்மையான ரகசியம். || The Real Secret || tick
+எங்க பார்க்கணும்? பூந்தொட்டி தட்டு, fridge பின்னாடி தட்டு, பழைய tyre, AC தண்ணி, மொட்டை மாடி. || Pot Plates, Fridge Tray, Tyres, AC Water, Roof || list
+Tank-ஐ இறுக்கமா மூடுங்க. || Close the Tank Tightly || tick
+[Maths | calculator with multiplying mosquito icons]
+ஒரு பயமுறுத்துற calculation. || A Scary Sum || warn
+ஒரு கொசு, 100 முட்டை. பாதி பெண். 50. || 1 → 100 Eggs → 50 Females || calc:100/2=50
+அந்த 50-ம், ஒவ்வொண்ணும் 100. 5,000! || 50 × 100 = 5,000! || calc:50*100=5000
+அதுல பாதி பெண், ஒவ்வொண்ணும் 100. 2 lakh 50 thousand! || 2,500 × 100 = 2,50,000! || calc:2500*100=250000
+சுமார் ஒரு மாசத்துல! நல்ல வேளை, பெரும்பாலானது செத்துடும். || in about a Month! (Most Die, Luckily) || compare
+அதனால முதல் கொசுவை பிறக்க விடாதீங்க. || Stop the FIRST One || big
+[Helpers | dragonfly, small fish, bat bird in evening sky]
+நமக்கு உதவி பண்ற நண்பர்கள். || Our Helpers || big
+தட்டான், ஒரு நாளைக்கு நிறைய கொசுவை சாப்பிடும். || Dragonfly: Eats Them All Day || list:1
+சின்ன மீன், குளத்துல புழுவை சாப்பிடும். || Small Fish: Eat the Larvae || list:2
+வௌவால், தவளை, பல்லி. || Bats, Frogs, Lizards || list:3
+அதனால பல்லியை அடிக்காதீங்க. அது free pest control! || Don't Hit the Lizard: Free Pest Control! || big
+[Plants | pots of marigold, lemongrass and tulsi on a balcony]
+கொசுவை விரட்டுற செடிகள் உண்மையா? || Do Plants Repel Mosquitoes? || quiz:A Little
+(gap)
+செடியை சும்மா வச்சா, பெருசா உதவாது. || Just Sitting There: Not Much || compare
+ஆனா எலுமிச்சை புல், வேப்பிலை, இவங்களோட எண்ணெய்ல கொசுவுக்கு பிடிக்காத வாசனை இருக்கு. || Lemongrass, Neem: the OIL Helps || tick
+அதோட effect கொஞ்ச நேரம் தான். கடையில இருக்கிற cream, நீண்ட நேரம் வேலை செய்யும். || Works Briefly. Creams Last Longer || compare
+2 months-க்கு கீழ இருக்கிற குழந்தைக்கு, எந்த cream-ம் வேண்டாம். வலை மட்டும். || Under 2 Months: Net Only, No Cream || warn
+[Sound | phone app with sound waves and a question mark]
+Phone-ல ஒரு app இருக்கு. சத்தம் வச்சு கொசுவை விரட்டுமாம். உண்மையா? || Apps with a Repelling Sound? || quiz:No
+(gap)
+இல்ல! ஆராய்ச்சிகள்ல இது வேலை செய்யல-னு தான் வந்திருக்கு. Battery தான் வீண்! || Studies Say No. Only Your Battery Dies! || warn
+கொசு ஏன் நம்ம காது பக்கத்துலயே பாடுது? || Why does it Sing in Our Ear? || big
+நம்ம மூச்சு தலை பக்கத்துல இருந்து தானே வருது! அதை தேடி வரும்போது, காதை தாண்டி தான் போகணும். || Your Breath is Near Your Head! || flow
+அந்த சத்தம், அதோட சிறகு. ஒரு second-ல 400 முறைக்கு மேல அடிக்கும்! || Wings Beat Over 400 Times a Second! || big
+[Week plan | weekly chart on a door with small ticks]
+வாரம் ஒரு நாள், 10 minutes. கொசு இல்லாத வீட்டுக்கு ஒரு plan. || 10 Minutes a Week Plan || big
+(gap)
+முதல் 3 minutes, வீட்டுக்குள்ள. Fridge தட்டு, பூ ஜாடி. || 3 Minutes Inside || list:1
+(gap)
+அடுத்த 3 minutes, மொட்டை மாடி. Tank மூடி, பழைய bucket. || 3 Minutes on the Roof || list:2
+(gap)
+அடுத்த 4 minutes, வீட்டை சுத்தி. தேங்காய் ஓடு, tyre, சாக்கடை. || 4 Minutes Around the House || list:3
+கொட்ட முடியாத தண்ணியா? அதுல சின்ன மீன் விடுங்க, இல்ல மேல கொஞ்சம் எண்ணெய் விடுங்க. குடிக்கிற தண்ணியில இல்ல! || Can't Empty it? Small Fish or a Little Oil (Not Drinking Water!) || tick
+தெருவே சேர்ந்து பண்ணா? அங்க கொசுவுக்கு வேலையே இல்ல! || Whole Street Together = No Mosquitoes! || big
+[Disease | thermometer, calendar and a hospital sign]
+ஒரு முக்கியமான warning. Dengue, malaria, chikungunya. || Dengue, Malaria, Chikungunya || warn
+Dengue கொசு பகல்ல கடிக்கும். காலை, மாலை நேரம் அதிகம். கால்ல வெள்ளை கோடு இருக்கும். || Dengue Mosquito Bites by DAY, White Stripes || big
+காய்ச்சல் 2 days-க்கு மேல இருந்தா, blood test பண்ணுங்க. || Fever Over 2 Days: Blood Test || tick
+Doctor கிட்ட கேட்காம aspirin, ibuprofen போடாதீங்க. Dengue-ல ரத்த கசிவு வரலாம். || No Aspirin or Ibuprofen without a Doctor || warn
+காய்ச்சல் குறையும்போது வயித்து வலி, வாந்தி, ரத்தம் வந்தா? உடனே hospital! || Fever Drops but Pain, Vomiting, Bleeding: Hospital! || warn
+[Summary | family emptying water from pots on a sunny morning]
+Summary. மூச்சு, வாசனை, சூடு. அது தான் அதோட map. || Breath, Smell, Heat || list
+Bat ஒரு கொசுவை கொல்லும். தேங்கின தண்ணியை கொட்டினா, ஆயிரத்தை தடுக்கும்! || The Bat Kills One. Emptying Water Stops Thousands! || big
+இந்த ஞாயிறு, 10 minutes. வீட்டை சுத்தி பாருங்க. || This Sunday: 10 Minutes || tick
+உங்க வீட்டுல கொசுவுக்கு பிடிச்சவர் யார்? Tag பண்ணுங்க! || Who's the Mosquito's Favourite? || big
+அடுத்த video-ல concrete. தண்ணி ஊத்தினா கெட்டியாகுற ஒரே கல்! || Next: Concrete ||
+Subscribe and Follow பண்ண மறக்காதீங்க. Thank you! || Subscribe & Follow || big

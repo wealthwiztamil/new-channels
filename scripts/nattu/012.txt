@@ -1,0 +1,115 @@
+# title: ஒரு அரிசி மணி எப்படி ஆயிரம் அரிசி ஆகுது? நெல்லோட 120 நாள் பயணம்
+# desc: நெல் எப்படி வளருது, ஏன் தண்ணியில நிக்குது, அரிசி மில்ல என்ன நடக்குது, வெள்ளை அரிசி vs brown rice, சாதம் ஏன் ஒட்டுது. Nattu Boltu.
+# short: 1-6,18-30
+[Hook | single rice grain on a fingertip, a full field behind]
+உங்க தட்டுல இருக்கிற ஒவ்வொரு அரிசியும், 4 months வெயில்ல நின்னு வந்திருக்கு. || Every Grain Stood 4 Months in the Sun || big
+ஒரு வேளை சாப்பாட்டுல எத்தனை அரிசி இருக்கும்? சுமார் 5,000! || One Meal: about 5,000 Grains! || big
+ஒரே ஒரு விதை நெல், ஆயிரத்துக்கும் மேல நெல் தரும். எப்படி? || One Seed → More than 1,000 Grains. How? || big
+அதோட, மத்த செடி தண்ணியில நின்னா அழுகிடும். நெல் மட்டும் ஏன் அழுகல? || Why doesn't Rice Rot in Water? || big
+இன்னைக்கு வயலுக்குள்ள இறங்கி பார்க்கலாம். || Let's Step into the Field || 
+Welcome to Nattu Boltu! || Nattu Boltu || big
+[Seed | cutaway of a paddy grain with layers]
+முதல்ல ஒரு நெல்லை வெட்டி பார்க்கலாம். வெங்காயம் மாதிரி அடுக்குகள். || Inside a Paddy Grain || big
+(gap)
+Number 1, husk. வெளிய இருக்கிற உமி. நாம சாப்பிட முடியாது. || Husk || list:1
+(gap)
+Number 2, bran. பழுப்பு தோல், தவிடு. சத்து, நார் இதுல தான் அதிகம். || Bran: Fibre and Vitamins || list:2
+(gap)
+Number 3, endosperm. நடுவுல இருக்கிற வெள்ளை பகுதி. நாம சாப்பிடுற அரிசி. || Endosperm: the White Part || list:3
+(gap)
+Number 4, germ. ஓரத்துல ஒரு சின்ன புள்ளி. அது தான் குட்டி செடி! || Germ: the Baby Plant! || list:4
+[Nursery | thick green carpet of seedlings]
+பயணம் ஆரம்பிக்குது. நெல்லை நேரா வயல்ல போட மாட்டாங்க. முதல்ல நாற்றங்கால். || First the Nursery || big
+நெருக்கமா விதைச்சு, சுமார் 25 days வளர்ப்பாங்க. குழந்தைகளுக்கு LKG மாதிரி! || 25 Days, like LKG! || compare
+அப்புறம் பிடுங்கி, பெரிய வயல்ல இடைவெளி விட்டு நடுவாங்க. || Then Moved to the Big Field || flow
+ஏன் இடைவெளி? அங்க தான் ஆயிரம் ஆகுற ரகசியம் இருக்கு. || Why the Gap? That's the Secret || big
+[Tiller | one plant splitting into many stems, side cutaway]
+ஒரு நெல் செடி, ஒரே தண்டா நிக்காது. அடியில இருந்து புது புது தண்டுகள் வரும். பேரு tillers, தூர்கள். || One Plant Makes Many Stems: Tillers || big
+இடம் இருந்தா, 10 to 20 தூர்கள் கூட வரும். || With Space: 10 to 20 Tillers || 
+ஒவ்வொரு தூரிலயும் ஒரு கதிர். ஒவ்வொரு கதிர்லயும் சுமார் 100 நெல். || Each has a Head of about 100 Grains || 
+Calculator! 12 தூர் into 100, 1,200 நெல்! || 12 × 100 = 1,200 Grains || calc:12*100=1200
+ஒரு விதை, 1,200 ஆச்சு! நெருக்கமா நட்டா, தூர் வர இடம் இருக்காது. || Too Close = Fewer Tillers || warn
+கூட்டமான bus-ல கையை விரிக்க முடியாத மாதிரி. || Like a Crowded Bus || compare
+[Water | cutaway of a rice stem with air channels down to roots]
+இப்போ second question. தண்ணியில நின்னும் ஏன் அழுகல? || Why No Rotting? || big
+வேருக்கும் மூச்சு விட காத்து வேணும். தக்காளி video-ல பார்த்தோமே? || Roots Need Air Too || 
+நெல் தண்டுக்குள்ள, இலையில இருந்து வேர் வரைக்கும் காத்து குழாய்கள் இருக்கு! || Air Pipes from Leaf to Root! || big
+தண்ணிக்கு அடியில நீந்துறவர், snorkel குழாய் வழியா மூச்சு விடுற மாதிரி. || Like a Snorkel || compare
+அப்போ தண்ணி எதுக்கு? நெல்லுக்கு மட்டும் இல்ல. களை செடிகளை அமுக்க! || Water Also Drowns the Weeds! || big
+களைக்கு snorkel இல்ல. அதனால அது மூச்சு முட்டிடும். || Weeds have No Snorkel || compare
+[Less water | field with a water tube measuring depth]
+ஆனா 1 kilo அரிசிக்கு எவ்வளவு தண்ணி தெரியுமா? சுமார் 2,500 litres! || 1 kg of Rice: about 2,500 Litres! || big
+500 five-litre can அளவு! || 2,500 ÷ 5 = 500 Cans || calc:2500/5=500
+அதனால இப்போ ஒரு புது முறை. எப்பவும் தண்ணி நிரப்பாம, காய விட்டு, மறுபடியும் பாய்ச்சுறது. || New Way: Wet, Dry, Wet || flow
+இதுல சுமார் 25% தண்ணி மிச்சம் ஆகலாம். விளைச்சலும் பெருசா குறையாது. || Can Save about 25% Water || tick
+[Flower | tiny rice flowers opening in the morning]
+நெல்லுக்கும் பூ இருக்கு! பார்த்திருக்கீங்களா? || Rice has Flowers Too! || big
+ரொம்ப சின்னது. காலையில சில மணி நேரம் மட்டும் திறக்கும். || Tiny, Open for a Few Hours || 
+அந்த நேரத்துல பலத்த மழை, இல்ல அதிக சூடு வந்தா, மகரந்தம் சேராது. உள்ள அரிசி இல்லாத பதர் ஆகிடும். || Rain or Heat Then = Empty Husks || warn
+ஒரு விவசாயி வானத்தை பார்க்கிறது ஏன்னு இப்போ புரியுதா? || Now You Know Why Farmers Watch the Sky || big
+அப்புறம் உள்ள பால் மாதிரி நிரம்பும். மெல்ல கெட்டியாகி, அரிசி ஆகும். || Milky, then Hard || flow
+[Mill | cutaway of a rice mill, paddy going in, rice coming out]
+அறுவடை முடிஞ்சு, மில்லுக்கு போகலாம். || To the Mill || big
+(gap)
+Step 1. உமியை எடுப்பாங்க. இப்போ கிடைக்கிறது brown rice. || Remove the Husk → Brown Rice || list:1
+(gap)
+Step 2. தவிட்டை தேய்ச்சு எடுப்பாங்க. இப்போ வெள்ளை அரிசி. || Polish off the Bran → White Rice || list:2
+100 kilo நெல்லுல இருந்து, சுமார் 65 kilo வெள்ளை அரிசி தான் வரும். || 100 kg Paddy → about 65 kg Rice || calc:100-65=35
+மீதி 35 வீணா? இல்ல! உமி எரிபொருள் ஆகும். தவிட்டுல இருந்து எண்ணெய் வரும். Rice bran oil! || Husk = Fuel, Bran = Oil || tick
+[Boiled | steaming paddy in a large drum]
+புழுங்கல் அரிசி, பச்சரிசி. என்ன difference? || Boiled Rice vs Raw Rice || big
+புழுங்கல்-னா, நெல்லோட சேர்த்தே ஊற வச்சு, ஆவியில வேக வச்சு, காய வச்சு, அப்புறம் அரைக்கிறது. || Soak, Steam, Dry, then Mill || flow
+அப்போ தவிட்டுல இருக்கிற சில சத்துகள், உள்ள அரிசிக்குள்ள போயிடும். || Some Vitamins Move Inside || tick
+அதனால தான் நம்ம முன்னோர் இதை கண்டுபிடிச்சாங்க. ஒரு vitamin tablet-ஐ அரிசிக்குள்ளயே அடைச்ச மாதிரி! || Like a Vitamin Packed Inside! || big
+[Cooking | two bowls, one sticky and one fluffy]
+சில சாதம் ஒட்டுது, சில சாதம் உதிரியா இருக்கு. ஏன்? || Why is Some Rice Sticky? || big
+அரிசிக்குள்ள 2 types மாவு சத்து இருக்கு. ஒண்ணு நேரான சங்கிலி. ஒண்ணு கிளை விட்ட மரம். || 2 Starches: Straight Chain, Branched Tree || compare
+கிளை மரம் அதிகம் இருந்தா, ஒண்ணை ஒண்ணு பிடிச்சு ஒட்டும். இட்லி மாவு பசை ஆகுறது மாதிரி. || More Branches = Sticky || list:1
+நேரான சங்கிலி அதிகம் இருந்தா, உதிரி. பிரியாணி அரிசி! || More Straight = Fluffy: Biryani! || list:2
+சாதம் உதிரியா வேணும்னா, அரிசியை 2 to 3 times கழுவி, மேல இருக்கிற மாவை போக்குங்க. || Rinse 2 to 3 Times for Fluffy Rice || tick
+[Varieties | small bowls of red, black, short and long rice]
+நம்ம நாட்டுல ஆயிரக்கணக்கான நெல் ரகங்கள் இருந்துச்சு. || Thousands of Native Varieties || big
+மாப்பிள்ளை சம்பா, கருப்பு கவுனி, சீரக சம்பா, பூங்கார். || Mappillai Samba, Karuppu Kavuni, Seeraga Samba || list
+சில ரகம் வெள்ளத்தை தாங்கும். சில ரகம் வறட்சியை தாங்கும். சில ரகம் உப்பு மண்ணை தாங்கும். || Some Survive Flood, Drought, Salt || list
+இவை மறைஞ்சா, அந்த திறமையும் மறைஞ்சுடும். அதனால தான் விதை வங்கிகள் இதை பாதுகாக்குது. || Seed Banks Protect Them || tick
+மாசத்துக்கு ஒரு முறை, ஒரு புது நாட்டு ரகம் வாங்கி பாருங்க. ருசியும் வேற, விவசாயிக்கும் ஆதரவு. || Try One New Variety a Month || tick
+[Helpers | duck, frog, spider and dragonfly in a rice field]
+வயல்ல சம்பளம் வாங்காத தொழிலாளிகள் இருக்காங்க. || Unpaid Workers in the Field || big
+தவளை, சிலந்தி, தட்டான். இவங்க பூச்சிகளை சாப்பிடுவாங்க. || Frog, Spider, Dragonfly: Eat Pests || list:1
+சில ஊர்கள்ல வாத்துகளை விடுவாங்க. களையை சாப்பிடும், பூச்சியை சாப்பிடும், போகும்போது உரமும் போடும்! || Ducks: Weed, Hunt and Fertilise! || list:2
+3 வேலை, ஒரே ஆள். Salary, zero! || 3 Jobs, Zero Salary! || big
+அதனால தேவை இல்லாம மருந்து அடிச்சா, பூச்சியோட சேர்ந்து இந்த நண்பர்களும் சாகும். || Needless Spray Kills Friends Too || warn
+[Polish | brown grain and white grain under a lens]
+Brown rice, white rice. ரெண்டும் வேற நெல்லா? || Brown vs White: Different Plants? || quiz:No
+(gap)
+இல்ல, ஒரே நெல் தான்! உமியை மட்டும் எடுத்தா brown. அடுத்த தோல், தவிட்டையும் எடுத்தா white. || Same Grain. White Loses its Bran || compare
+நார்ச்சத்து, vitamins, எல்லாம் அந்த தவிட்டுல தான். || Fibre and Vitamins are in the Bran || big
+அப்போ ஏன் எடுக்கிறோம்? தவிட்டுல எண்ணெய் இருக்கு. அதனால brown rice சீக்கிரம் கெட்டு போகும். || Bran Oil Spoils Faster || flow
+அந்த எண்ணெய் தான் rice bran oil! || That's Rice Bran Oil! || big
+Brown rice வேக நேரம் அதிகம். 30 minutes ஊற வச்சா போதும். || Brown Rice: Soak 30 Minutes || tick
+[Straw | bundles of straw, cow, mushroom bed]
+அறுவடைக்கு அப்புறம் வைக்கோல். அதுவும் வீண் இல்ல. || Straw is not Waste || big
+மாட்டுக்கு சாப்பாடு. காளான் வளர்க்க படுக்கை. பழம் கட்டி அனுப்ப மெத்தை. || Cattle Feed, Mushroom Bed, Packing || list
+எரிச்சா? புகையும் வரும், மண்ணுல இருக்கிற நல்ல உயிர்களும் போகும். || Burning = Smoke + Dead Soil || warn
+[Safety | rice pot with a clock beside it]
+ஒரு health tip. சமைச்ச சாதத்தை ரொம்ப நேரம் வெளிய வைக்காதீங்க. || Don't Leave Cooked Rice Out || warn
+சூட்டுலயும் பிழைக்கிற ஒரு வகை bacteria அரிசியில இருக்கும். வெளிய வச்சா பெருகும். || Some Bacteria Survive Cooking || warn
+1 to 2 hours-க்குள்ள ஆற வச்சு fridge-ல வைங்க, இல்ல நம்ம பழைய முறை மாதிரி தண்ணி ஊத்தி வைங்க, காலையிலயே சாப்பிட்டுடுங்க. || Cool Fast, Fridge, or Eat Soon || tick
+[Storage | rice sack with neem leaves and a tight lid]
+அரிசியில வண்டு வருதா? அது எங்க இருந்து வருது? || Where do Rice Bugs Come From? || big
+வெளிய இருந்து மட்டும் இல்ல. சில நேரம், முட்டையாவே அரிசியோட வந்திருக்கும். || Eggs may Come with the Rice || 
+காய்ஞ்ச வேப்பிலை, இல்ல காய்ஞ்ச மிளகாய் போட்டு, காத்து போகாத டப்பாவுல வைங்க. || Neem Leaves, Dry Chilli, Tight Lid || tick
+கம்மியா வாங்குங்கனா, 1 week freezer-ல வச்சாலும் முட்டை செத்துடும். || Small Pack: 1 Week in the Freezer || tick
+வண்டு வந்த அரிசியை வெயில்ல காய வச்சு, புடைச்சு, கழுவி சமைக்கலாம். ஆனா பூஞ்சை வாசனை வந்தா, தூக்கி போடுங்க. || Bugs: Clean it. Mould Smell: Throw it || warn
+[Waste | plate with a few leftover grains, calculator]
+கடைசியா ஒரு calculation. தினமும் ஒரு கைப்பிடி சாதம் வீணாக்கினா? || A Handful Wasted a Day? || big
+அது சுமார் 20 grams அரிசி. 20 into 365, 7,300 grams. || 20 g × 365 = 7.3 kg a Year || calc:20*365/1000=7.3
+7.3 into 2,500, 18,250 litres தண்ணி! || 7.3 × 2,500 = 18,250 Litres! || calc:7.3*2500=18250
+ஒரு தண்ணி லாரிக்கும் மேல. ஒரே ஒரு கைப்பிடி! || More than a Water Tanker! || big
+[Summary | farmer's hands holding golden grains]
+Summary. ஒரு விதை, 12 தூர், 1,200 நெல். || 1 Seed → 12 Tillers → 1,200 Grains || flow
+நெல்லுக்கு snorkel இருக்கு. களைக்கு இல்ல. || Rice has a Snorkel, Weeds don't || compare
+அடுத்த முறை சாப்பிடும்போது, அந்த 120 days-க்கு ஒரு நொடி நன்றி சொல்லுங்க. || Thank Those 120 Days || big
+உங்க வீட்டுல என்ன அரிசி? Ponni-யா, வேற ரகமா? Comment பண்ணுங்க. || Which Rice at Home? || big
+அடுத்த video-ல washing machine. உள்ள துணி எப்படி தேய்க்கப்படுது, soap எப்படி அழுக்கை பிடிக்குது? || Next: The Washing Machine || 
+Subscribe and Follow பண்ண மறக்காதீங்க. Thank you! || Subscribe & Follow || big

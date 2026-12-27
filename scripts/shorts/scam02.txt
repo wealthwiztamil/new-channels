@@ -1,0 +1,13 @@
+# title: Scam Part 2: UPI collect request
+# note: education only; figures are examples
+[Scene | phone, notebook and coins on a wooden desk]
+பணம் வாங்க, UPI PIN போடணுமா? || Enter Your PIN to Receive Money? || big
+கிடையவே கிடையாது! PIN போட்டா, பணம் போகும். வராது. || PIN = Money Goes OUT || warn
+இப்படி தான் ஏமாத்துவாங்க. நீங்க sofa விக்க ad போட்டிருக்கீங்க. || You Post a Sofa for Sale || 
+ஒருத்தர் call பண்ணி, 5,000 rupees அனுப்புறேன், QR scan பண்ணுங்க-ம்பார். || "Scan this QR to Get ₹5,000" || compare
+Scan பண்ணி PIN போட்டீங்க. உங்க account-ல இருந்து 5,000 போயிடுச்சு! || ₹5,000 Gone! || big
+3 rules ஞாபகம் வச்சுக்கோங்க. || 3 Rules || big
+பணம் வாங்க, PIN வேண்டாம். || To Receive: No PIN || list:1
+பணம் வாங்க, QR scan வேண்டாம். || To Receive: No Scan || list:2
+SMS-ஐ நம்பாதீங்க. Bank app-ஐ open பண்ணி balance பாருங்க. || Check the Balance in Your App || list:3
+கடை வச்சிருக்கிற ஒரு friend-க்கு இதை அனுப்புங்க. || Send to a Shop Owner || big

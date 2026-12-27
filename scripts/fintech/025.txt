@@ -1,0 +1,193 @@
+# title: ஒரு அழுகின தக்காளி, மொத்த கூடையும் போச்சா? Side Pocket | NISM V-A Unit 7 Part 4
+# desc: NISM Series V-A Unit 7 part 4: exit load rules with the 2026 cap, FIFO and SIP units, why loads exist, side pocketing or segregated portfolio explained with numbers, what to do if it happens, practice questions.
+# short: 1-7,34-50
+# src: https://www.tatamutualfund.com/blogs/segregated-portfolios-side-pocketing-debt-funds-explained ; https://www.sebi.gov.in/reports-and-statistics/publications/aug-2026/Chapter%2005.pdf
+[Hook | basket of tomatoes, one rotten, hands reaching]
+ஒரு கூடை தக்காளி. 100 pieces. அதுல 5 அழுகிடுச்சு. || 100 Tomatoes, 5 Rotten || big
+என்ன பண்ணுவீங்க? மொத்த கூடையையும் தூக்கி போடுவீங்களா? || Throw the Whole Basket? || quiz:No
+(gap)
+மாட்டீங்க! அந்த 5-ஐ தனியா எடுத்து வைப்பீங்க. || Keep the 5 Aside! || big
+Mutual fund-லயும், ஒரு company பணத்தை தரலனா, இதையே தான் பண்றாங்க. || Funds do the Same with a Bad Bond || compare
+அதுக்கு பேரு side pocket. உங்க பணம் அதுல மாட்டினா என்ன ஆகும்? || SIDE POCKET: What Happens to You? || big
+அதுக்கு முன்னாடி, சீக்கிரம் கிளம்பினா வாங்குற அந்த exit load-ஐயும் முடிச்சுடலாம். || First, Exit Load || flow
+This is Jeeva, welcome to Tamil Fintech! || Tamil Fintech || big
+இது ஒரு educational video மட்டும் தான். எந்த fund-ஐயும் recommend பண்ணல. || Educational Video Only ||
+NISM Series 5A, Unit 7, part 4. || Unit 7, Part 4 || big
+இன்னைக்கு நாம 5 things பார்க்கப் போறோம். || Today: 5 Things || big
+(gap)
+Number 1, exit load rules. || Exit Load Rules || list:1
+(gap)
+Number 2, SIP-ல எந்த units முதல்ல வெளிய போகும்? || SIP: Which Units Leave First? || list:2
+(gap)
+Number 3, side pocket கதை. || The Side Pocket Story || list:3
+(gap)
+Number 4, உங்களுக்கு நடந்தா என்ன பண்ணணும்? || If it Happens to You || list:4
+(gap)
+Number 5, exam questions. || Exam Questions || list:5
+(gap)
+[1 Load | bus passenger getting off early, conductor's bag]
+Number 1. Exit load ஏன் இருக்கு? || Why an Exit Load? || big
+ஒரு tour bus. 40 persons சேர்ந்து book பண்ணாங்க. ஒருத்தர் பாதி வழியில இறங்கி, பணத்தை திருப்பி கேட்டா? || One Leaves the Tour Halfway || compare
+Bus-க்கு செலவு ஆகிடுச்சு. மத்த 39 persons-ம் அந்த சுமையை தாங்கணுமா? || Should the Other 39 Pay? || quiz:No
+(gap)
+அதனால, இறங்குறவர் ஒரு சின்ன தொகை கொடுத்துட்டு போகணும். அது தான் exit load. || The One Leaving Pays a Little || big
+அந்த பணம் AMC-க்கு இல்ல. Bus-க்கே, அதாவது fund-க்கே. || Goes to the FUND, not the AMC || tick
+அதிகபட்சம் எவ்வளவு? முன்னாடி 5%. இப்போ, SEBI அதை 3%-ஆ குறைச்சிருக்கு. || Maximum: Was 5%, Now 3% || big
+ஆனா பெரும்பாலான equity funds, 1%, அதுவும் 1 year-க்குள்ள மட்டும் தான் வாங்குறாங்க. || Many Equity Funds: 1% within 1 Year || compare
+Overnight fund-ல exit load இல்ல. Liquid fund-ல முதல் 6 days-க்கு ரொம்ப சின்ன load. || Overnight: None. Liquid: Tiny, First 6 Days || list
+Index funds-ல பெரும்பாலும் இல்ல, இல்ல ரொம்ப கம்மி. || Index Funds: Often None || list
+[2 FIFO | queue at a ration shop, first person leaving]
+Number 2. SIP-ல ஒரு சிக்கல். || SIP Puzzle || big
+நீங்க 15 months-ஆ, மாசம் 5,000 போடுறீங்க. இப்போ எல்லாத்தையும் விக்கணும். எல்லாத்துக்கும் 1 year ஆகிடுச்சா? || 15 Month SIP: All Over 1 Year? || quiz:No
+(gap)
+இல்ல! ஒவ்வொரு மாச SIP-க்கும், தனி பிறந்த நாள். || Each SIP has its Own Birthday! || big
+முதல்ல வாங்கினது, முதல்ல வெளிய போகும். First in, first out. FIFO. || FIFO: First In, First Out || big
+Ration கடை வரிசை மாதிரி. முதல்ல வந்தவர், முதல்ல கிளம்புவார். || Like the Ration Shop Queue || compare
+Calculation. 15 months-ல, முதல் 3 months units மட்டும் 1 year தாண்டிடுச்சு-னு வைங்க. || Say 3 Months are Over a Year || flow
+மீதி 12 months units-க்கு load உண்டு. || 12 Months' Units Still Have Load || calc:15-3=12
+அந்த 12 months units மதிப்பு, 63,000 rupees. 1%, 630 rupees. || ₹63,000 × 1% = ₹630 || calc:63000*0.01=630
+அவசரம் இல்லனா, load முடிஞ்ச units-ஐ மட்டும் முதல்ல விக்கலாம். || No Hurry? Sell the Free Units First || tick
+FIFO, tax-க்கும் இதே தான். அடுத்த unit-ல பார்ப்போம். || Same Rule for Tax || compare
+[Compare | two exits: short road with a toll, long road free]
+ஒரு நடைமுறை கேள்வி. 1 year ஆக இன்னும் 5 days இருக்கு. இப்போ விக்கலாமா? || 5 Days Before 1 Year: Sell Now? || big
+2 lakh மதிப்பு. இப்போ வித்தா 2,000 rupees load. || Now: ₹2,000 Load || calc:200000*0.01=2000
+5 days காத்திருந்தா, load இல்ல. || Wait 5 Days: Zero || compare
+ஆனா அந்த 5 days-ல market 2% விழுந்தா? 4,000 போகும். || But a 2% Fall = ₹4,000 || calc:200000*0.02=4000
+அப்போ சரியான பதில்? அவசரம் இல்லனா காத்திருங்க. ஆனா load-ஐ மட்டும் பார்த்து முடிவு பண்ணாதீங்க. || Usually Wait, but Load isn't Everything || big
+[3 Story | company building with a closed gate, bond paper torn]
+Number 3. இப்போ அந்த தக்காளி கதை. || The Tomato Story || big
+ஒரு debt fund. 100 crore. 20 companies-க்கு கடன் கொடுத்திருக்கு. || Debt Fund: ₹100 Crore, 20 Companies || big
+அதுல ஒரு company, 5 crore. அது வட்டி கொடுக்கல. Default! || One Company, ₹5 Crore: DEFAULT! || warn
+இப்போ என்ன நடக்கும்? விவரம் தெரிஞ்ச பெரிய investors, முதல்ல ஓடுவாங்க! || Big Investors Run First! || flow
+அவங்களுக்கு பணம் கொடுக்க, fund நல்ல bonds-ஐ விக்கும். || Good Bonds are Sold to Pay Them || flow
+கடைசியில மிஞ்சுறது? அழுகின தக்காளியும், விவரம் தெரியாத சின்ன investors-ம். || Left: the Rotten Tomato and Small Investors || warn
+இது அநியாயம் தானே? || Unfair! || big
+[Split | basket divided into two, each person gets both]
+அதனால SEBI ஒரு வழி கொடுத்துச்சு. Side pocket. சட்டப்படி பேரு, segregated portfolio. || Segregated Portfolio || big
+அந்த default bond-ஐ மட்டும் தனி பெட்டியில வைப்பாங்க. || The Bad Bond Goes into a Separate Box || flow
+உங்க கிட்ட 1,000 units இருந்தா, main fund-ல 1,000. Side pocket-லயும் 1,000. || 1,000 Units → 1,000 Main + 1,000 Side || big
+அதே எண்ணிக்கை! இது exam-ல வரும். || Same Number of Units! || tick
+Calculation. NAV 20 rupees. Bad bond, fund-ல 5%. || NAV ₹20, Bad Bond 5% || big
+Main NAV, 19. Side pocket, ஆரம்பத்துல 1 rupee மதிப்பு. || Main ₹19, Side ₹1 || calc:20*0.95=19
+ஆனா அந்த 1 rupee-க்கு யாரும் முழு விலை கொடுக்க மாட்டாங்க. 75% குறைச்சு வச்சா, 25 paise தான். || Marked Down 75% → ₹0.25 || calc:1*0.25=0.25
+அப்போ உங்க மொத்தம், 19 rupees 25 paise. || Total: ₹19.25 || calc:19+0.25=19.25
+[Later | company paying part of its dues, coins into a box]
+1 year கழிச்சு, அந்த company பாதி பணத்தை திருப்பி கொடுக்குது. || 1 Year Later: Half is Recovered || big
+Side pocket-ல இருக்கிற எல்லாருக்கும், ஒரு unit-க்கு 50 paise. || ₹0.50 per Side Unit || calc:1*0.50=0.5
+1,000 units-க்கு, 500 rupees. || 1,000 × ₹0.50 = ₹500 || calc:1000*0.5=500
+அந்த 500, default நாள்ல இருந்தவங்களுக்கு தான். அப்புறம் வந்தவங்களுக்கு இல்ல. || Only for Those There on That Day || tick
+முன்னாடியே வித்துட்டு ஓடினவங்களுக்கு? அவங்களுக்கும் side units இருக்கும், default நாள்ல இருந்திருந்தா. || Held on That Day? You Keep the Side Units || compare
+அது தான் நியாயம். || That's Fair || big
+[Rules | checklist with five ticks and a stamp]
+Rules, exam-க்கு. || Rules for the Exam || big
+(gap)
+First, debt, money market bonds-க்கு மட்டும். Share விழுந்ததுக்கு இல்ல! || Only Debt, not Shares! || list:1
+(gap)
+Second, ஒரு credit event நடக்கணும். Rating, investment grade-க்கு கீழ போறது மாதிரி. || Needs a Credit Event || list:2
+(gap)
+Third, trustees அனுமதி வேணும். || Trustee Approval || list:3
+(gap)
+Fourth, side pocket-ல புதுசா வாங்கவும் முடியாது, fund கிட்ட விக்கவும் முடியாது. || No Buying, No Redeeming || list:4
+(gap)
+Fifth, 10 working days-ல exchange-ல list பண்ணணும். வேணும்னா அங்க விக்கலாம். ஆனா விலை கம்மியா தான் கிடைக்கும். || Listed within 10 Working Days || list:5
+இன்னொரு point. இது கட்டாயம் இல்ல. AMC விரும்பினா பண்ணலாம். || Optional for the AMC || compare
+[4 You | person reading a message on a phone, calm]
+Number 4. உங்க fund-ல இப்படி நடந்தா? || If it Happens to You || big
+(gap)
+First, பயந்து main fund-ஐ உடனே விக்காதீங்க. கெட்டது ஏற்கனவே வெளிய போயிடுச்சு. || Don't Panic Sell the Main Fund || list:1
+(gap)
+Second, மிச்சம் இருக்கிற bonds-ஓட rating-ஐ பாருங்க. இன்னும் அழுகல் இருக்கா? || Check the Rest: More Rot? || list:2
+(gap)
+Third, side units-ஐ மறக்காம பாருங்க. Statement-ல தனியா இருக்கும். || Track the Side Units || list:3
+(gap)
+Fourth, ஒரு debt fund ஏன் அதிக return கொடுக்குது-னு இனிமே கேளுங்க. || High Return Debt Fund? Ask WHY || list:4
+மத்த funds 7% கொடுக்கும்போது, ஒண்ணு மட்டும் 10% கொடுத்தா? அது கூடுதல் risk-ஓட விலை. || 7% vs 10%: the Extra is the Price of Risk || warn
+கடைக்காரர் தக்காளியை பாதி விலைக்கு கொடுத்தா, முதல்ல அழுகியிருக்கா-னு பார்ப்பீங்கல்ல? || Half Price Tomatoes? Check for Rot First! || compare
+[Two people | two notebooks, early leaver and one who stayed]
+இப்போ, side pocket இருந்தா, இல்லனா. ரெண்டையும் calculation-ல பார்க்கலாம். || With and Without a Side Pocket || big
+ஒரு fund, 100 crore. Bad bond, 10 crore. மிச்சம் 90, நல்லது. || ₹90 Crore Good + ₹10 Crore Bad || calc:90+10=100
+பெரிய investor, 40 crore வச்சிருக்கார். News வந்ததும் எல்லாத்தையும் எடுக்கிறார். || Big Investor Pulls Out ₹40 Crore || flow
+Side pocket இல்லனா? விலை இன்னும் குறையல-னு வைங்க. அவர் முழு 40 crore-ஐ எடுத்துட்டு போவார். || No Side Pocket: He Takes the Full ₹40 Crore || warn
+நல்ல bonds-ல இருந்து. மிச்சம் 50 நல்லது, 10 கெட்டது. || Left: ₹50 Cr Good + ₹10 Cr Bad || calc:90-40=50
+இப்போ கெட்டது எத்தனை percent? 10 by 60. 16.7%! || 10 ÷ 60 = 16.7% Bad! || calc:10/60*100=16.7
+முன்னாடி 10% தான் இருந்துச்சு. இருக்கிறவங்க சுமை கூடிடுச்சு! || It was 10%. Those Who Stayed Suffer More! || warn
+Side pocket இருந்தா? அவருக்கும் 10% கெட்ட பங்கு உண்டு. || With it: He Carries His 10% Too || tick
+அவர் 36 crore எடுப்பார். 4 crore side pocket-ல தங்கும். || Takes ₹36 Crore, ₹4 Crore Stays in the Side || calc:40*0.90=36
+எல்லாருக்கும் சம நீதி. இது தான் idea. || Equal for All || big
+[Rating | thermometer with letters from AAA to D]
+அந்த credit event எப்படி வரும்? Rating-ஐ ஒரு காய்ச்சல் thermometer மாதிரி பாருங்க. || Rating = a Thermometer || big
+Triple A, double A, single A, triple B. இது வரைக்கும் investment grade. || AAA → AA → A → BBB: Investment Grade || list:1
+Double B, அதுக்கு கீழ. ஆபத்து பகுதி. || BB and Below: Danger Zone || list:2
+D-னா? Default. பணம் தரல. || D = Default || list:3
+BBB minus-ஐ தாண்டி கீழ போனா, side pocket பண்ண அனுமதி உண்டு. || Below Investment Grade: Side Pocket Allowed || tick
+உங்க debt fund factsheet-ல, rating pie chart இருக்கும். Double A-க்கு கீழ எவ்வளவு-னு பாருங்க. || Check Your Factsheet: How Much Below AA? || big
+[Role | anxious woman, distributor drawing two circles]
+Role play. || Role Play || big
+(gap)
+Customer. என் statement-ல புதுசா ஒரு fund பேர் இருக்கு. NAV 20 paise! நான் வாங்கவே இல்லயே? || "A New Fund at ₹0.20? I Never Bought it!" || quiz:Side Pocket
+(gap)
+பதில். அது side pocket madam. உங்க பழைய fund-ல ஒரு company பணம் தரல. அதை தனியா பிரிச்சிருக்காங்க. || "It's the Rotten Tomato, Kept Aside" || tick
+(gap)
+Customer. அதை உடனே வித்துடவா? || "Shall I Sell it Now?" || quiz:?
+(gap)
+பதில். Fund கிட்ட விக்க முடியாது. Exchange-ல விக்கலாம், ஆனா ரொம்ப கம்மி விலை தான் கிடைக்கும். || "Only on the Exchange, at a Low Price" || compare
+காத்திருந்தா, company பணம் கொடுத்தா, உங்களுக்கும் பங்கு வரும். கொடுக்காமலும் போகலாம். || "Wait, and You may Get Something, or Nothing" || compare
+முக்கியம். அது உங்க main fund-ஐ பாதிக்காது. || "Your Main Fund Carries On" || tick
+[Load table | three small signs at different gates]
+Exit load-ஐ factsheet-ல எப்படி படிக்கிறது? ஒரு example. || Reading an Exit Load Line || big
+"10% units வரைக்கும், 1 year-க்குள்ள வித்தாலும் load இல்ல. அதுக்கு மேல 1%." || "10% Free within 1 Year, 1% on the Rest" || compare
+1,000 units இருக்கு. 300 விக்கிறீங்க. 6 months தான் ஆச்சு. || 1,000 Units. Sell 300 at 6 Months || big
+Free, 100 units. மிச்சம் 200-க்கு தான் load. || 100 Free, 200 with Load || calc:300-1000*0.10=200
+NAV 40. 200 into 40, 8,000. 1%, 80 rupees. || 200 × ₹40 × 1% = ₹80 || calc:200*40*0.01=80
+இதை கவனிக்காம, 300-க்கும் கணக்கு போட்டா 120. Exam-ல தப்பு! || Not ₹120! || warn
+[Mistakes | sticky notes with red crosses]
+Exam-ல பண்ற 3 தப்புகள். || 3 Exam Slips || warn
+(gap)
+First, side pocket-னா fund மூடிடுச்சு-னு நினைக்கிறது. இல்ல! Main fund ஓடிட்டே இருக்கும். || Side Pocket ≠ Fund Closed || list:1
+(gap)
+Second, side pocket-ல fees எடுக்கலாம்-னு நினைக்கிறது. Management fee எடுக்க கூடாது. || No Management Fee on the Side || list:2
+(gap)
+Third, exit load-ஐ வாங்கின விலையில கணக்கு போடுறது. விக்கிற மதிப்புல தான். || Load is on the Sale Value || list:3
+[Prevent | shopper checking tomatoes one by one]
+தக்காளி அழுகுறதுக்கு முன்னாடியே, எப்படி கண்டுபிடிக்கிறது? 3 signs. || Spot Trouble Early: 3 Signs || big
+(gap)
+First, ஒரே group companies-ல அதிகம் போட்டிருக்கா? || Too Much in One Group? || list:1
+(gap)
+Second, fund-ஓட அளவு வேகமா குறையுதா? பெரிய ஆட்கள் வெளிய போறாங்களோ? || Fund Size Shrinking Fast? || list:2
+(gap)
+Third, மத்த funds-ஐ விட வட்டி அதிகமா காட்டுதா? || Yield Much Higher than Peers? || list:3
+மூணும் factsheet-லயே இருக்கும். மாசத்துக்கு 5 minutes. || All in the Factsheet: 5 Minutes a Month || tick
+[5 Questions | exam hall desks in a row]
+Number 5. Exam questions. Pause பண்ணி பதில் சொல்லுங்க. || Exam Time! || big
+(gap)
+Question 1. Exit load பணம் யாருக்கு? AMC, distributor, scheme. || Q1. Exit Load Goes to? || quiz:Scheme
+(gap)
+Scheme-க்கே. || The Scheme || tick
+(gap)
+Question 2. அதிகபட்ச exit load, 2026 rules படி? || Q2. Max Exit Load Now? || quiz:3%
+(gap)
+3%. || 3% || tick
+(gap)
+Question 3. 800 units இருக்கிறவருக்கு, side pocket-ல எத்தனை units? || Q3. 800 Units: Side Pocket Units? || quiz:800
+(gap)
+800. அதே எண்ணிக்கை. || 800: the Same || tick
+(gap)
+Question 4. ஒரு share 60% விழுந்துடுச்சு. Side pocket பண்ணலாமா? || Q4. A Share Falls 60%: Side Pocket? || quiz:No
+(gap)
+முடியாது. Debt-க்கு மட்டும். || No, Debt Only || tick
+(gap)
+Question 5. SIP units-ல, முதல்ல எது விக்கப்படும்? || Q5. Which SIP Units are Sold First? || quiz:Oldest
+(gap)
+பழைய units. FIFO. || Oldest First: FIFO || tick
+(gap)
+Question 6. 1 lakh 20 thousand மதிப்பு, 1% load. கையில எவ்வளவு? || Q6. ₹1,20,000 with 1% Load? || quiz:₹1,18,800
+(gap)
+1,200 போகும். 1 lakh 18 thousand 800. || ₹1,18,800 || calc:120000*0.99=118800
+[Close | clean basket of tomatoes, one small bowl beside it]
+Summary. சீக்கிரம் இறங்கினா, bus-க்கு ஒரு தொகை. || Leave Early, Pay the Bus || list:1
+முதல்ல வந்தவர், முதல்ல வெளிய. || FIFO || list:2
+அழுகின தக்காளி தனியா. எல்லாருக்கும் சம பங்கு. || Rotten Tomato Aside, Equal Share || list:3
+இது educational video மட்டும் தான். முதலீடு பண்றதுக்கு முன்னாடி, SEBI registered adviser கிட்ட கேளுங்க. || Educational Only. Consult a SEBI Registered Adviser ||
+Side pocket-ங்கிற word-ஐ இதுக்கு முன்னாடி கேள்விப்பட்டிருக்கீங்களா? Yes, no comment பண்ணுங்க. || Heard of Side Pocket Before? || big
+அடுத்த video-ல, Unit 7 முழுசுக்கும் ஒரு calculation test! || Next: Unit 7 Calculation Test ||
+Subscribe and Follow பண்ண மறக்காதீங்க. Thank you! || Subscribe & Follow || big

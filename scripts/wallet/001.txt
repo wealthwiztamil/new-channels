@@ -1,0 +1,89 @@
+# title: Full Coverage Isn't Full: The Deductible Math on Your Car Insurance
+# desc: Liability, collision, comprehensive, deductibles and the break-even calculation most drivers skip. Educational only.
+# short: 1-4,27-36
+# src: https://www.bankrate.com/insurance/car/average-cost-of-car-insurance/
+[Hook | rainy street, silver sedan with a dented front bumper]
+Your car gets hit in a parking lot. The repair bill is nine hundred dollars. || Repair Bill: $900 || big
+You have full coverage. You call your insurer. And they pay you... nothing. || Insurance Pays: $0 || big
+No trick. No fine print scam. Just one number on your policy that most people never think about. || One Number Decides || 
+Let's find that number, and do the math that could lower your bill. || Let's Do the Math || 
+This is Jeeva, welcome to Wallet and Wall Street. || Wallet & Wall Street || big
+Quick note. This is education, not personal insurance advice. Rules and prices vary by state. || Education Only. Rules Vary by State || 
+[The label | insurance folder open on a kitchen table]
+First, a surprise. Full coverage is not an official product. It's a nickname. || "Full Coverage" is a Nickname || big
+It usually means three separate coverages bundled together. || 3 Coverages in One Bundle || 
+(gap)
+Number one, liability. This pays for the other person, when the crash is your fault. Their car, their injuries. || Liability: Pays the Other Person || list:1
+Notice what's missing. It pays nothing for your own car. || Your Car: Not Covered || warn
+(gap)
+Number two, collision. This one repairs your car after you hit another car, a pole, or a wall. || Collision: Your Car, After a Crash || list:2
+(gap)
+Number three, comprehensive. Think of everything that isn't a crash. Theft, hail, fire, a falling branch, a deer. || Comprehensive: Theft, Hail, Deer || list:3
+Here's a memory trick. Collision is what you hit. Comprehensive is what hits you. || You Hit It vs It Hits You || compare
+It isn't perfect, but it gets you through most cases. Even the deer counts as comprehensive. || Deer = Comprehensive || tick
+[What it costs | calculator beside a car key]
+So what does all this cost? Averages differ by source, because each one uses a different sample driver. || What Does it Cost? || big
+Bankrate's 2026 figure is roughly twenty seven hundred dollars a year for full coverage. || About $2,700 a Year || 
+State minimum coverage is closer to eight hundred dollars. || Minimum: About $800 a Year || compare
+The difference is nineteen hundred dollars a year. || $2,700 − $800 = $1,900 || calc:2700-800=1900
+That sounds like easy savings. But remember what you give up. Your own car. || Cheaper, but Your Car is On You || warn
+[The number | close up of a policy page, one line highlighted]
+Now, the number I promised you. The deductible. || The Deductible || big
+Your deductible is the part of the repair you pay first, before insurance pays a cent. || You Pay First. Then They Pay || flow
+In our parking lot story, the repair was nine hundred. The deductible was one thousand. || Repair $900, Deductible $1,000 || compare
+Nine hundred is smaller than one thousand. So the whole bill lands on you. || You Pay All $900 || 
+Change the story. The repair is four thousand dollars. || Now: a $4,000 Repair || 
+Four thousand, minus one thousand, equals three thousand. That's what insurance pays. || $4,000 − $1,000 = $3,000 || calc:4000-1000=3000
+[Break-even | two jars of coins, one bigger]
+Here's where the money is. A higher deductible usually means a lower premium. || Higher Deductible, Lower Premium || big
+Say you have two quotes. A five hundred dollar deductible costs two thousand a year. || $500 Deductible: $2,000 a Year || compare
+A one thousand dollar deductible costs seventeen fifty a year. || $1,000 Deductible: $1,750 a Year || compare
+You save two hundred fifty dollars every year. || Savings: $250 a Year || calc:2000-1750=250
+But if you crash, you pay five hundred more. || Extra Risk: $500 || calc:1000-500=500
+So divide the extra risk by the savings. Five hundred, divided by two fifty, equals two years. || $500 ÷ $250 = 2 Years || calc:500/250=2
+That's your break-even. Go two years without a claim, and the higher deductible wins. || No Claim for 2 Years = You Win || tick
+One claim in the first year, and the lower deductible wins. || Claim in Year 1 = You Lose || warn
+Remember it as risk over reward. Extra deductible, divided by yearly savings. || Extra Deductible ÷ Yearly Savings || big
+Now try a bad deal. Same extra five hundred of risk, but you only save forty dollars a year. || Only $40 Saved a Year? || 
+Five hundred divided by forty is twelve and a half years. That's a long wait. || $500 ÷ $40 = 12.5 Years || calc:500/40=12.5
+Most people would pass on that one. || Weak Deal || warn
+And one rule beats all the math. Never pick a deductible you couldn't pay tomorrow morning. || Can You Pay it Tomorrow? || big
+[Old car | older hatchback in a driveway]
+Next question. When does it make sense to drop collision and comprehensive? || When to Drop Coverage? || big
+Insurance won't pay more than the car is worth. That's called actual cash value. || Payout Limit = Car's Value || 
+Say your car is worth three thousand dollars, with a one thousand dollar deductible. || Car $3,000, Deductible $1,000 || 
+The most you could ever collect is two thousand dollars. || Maximum Payout: $2,000 || calc:3000-1000=2000
+If those two coverages cost you six hundred a year, you'd pay that maximum in about three years. || $2,000 ÷ $600 = 3.3 Years || calc:2000/600=3.33
+A common rule of thumb says, look closely when the cost passes ten percent of the car's value. || Rule of Thumb: 10% of Car Value || 
+Here, ten percent of three thousand is three hundred. You're paying six hundred. Time to compare. || $300 Limit, You Pay $600 || calc:3000*0.10=300
+It's a guide, not a law. If losing that car would leave you stuck, the coverage may still be worth it. || A Guide, not a Law || 
+And if you have a loan or a lease, the lender almost always requires both. Check before you cut. || Loan or Lease? Check First || warn
+[Liability limits | two cars and a hospital corridor]
+Now the part that can really hurt. Liability limits. || Liability Limits || big
+You'll see three numbers, like fifty, one hundred, fifty. They're in thousands. || 50 / 100 / 50 || big
+First, fifty thousand for each injured person. || $50,000 per Person || list:1
+Second, one hundred thousand for everyone injured in that crash. || $100,000 per Accident || list:2
+Third, fifty thousand for property damage. || $50,000 Property || list:3
+Suppose you injure one person, and their bills reach eighty thousand. || One Person: $80,000 Bills || 
+Your policy pays fifty. The other thirty thousand could come from you. || $80,000 − $50,000 = $30,000 || calc:80000-50000=30000
+That's why cutting liability to the minimum can be the most expensive way to save. || Minimum Can Cost the Most || warn
+Raising your deductible risks hundreds. Lowering your liability limits risks your savings. || Hundreds vs Your Savings || compare
+[Action | person on phone with notebook, coffee]
+So here's your ten minute plan for tonight. Four steps. || 10 Minute Plan || big
+(gap)
+Step one. Open your policy and find the declarations page. It's usually the first page. || Find the Declarations Page || list:1
+(gap)
+Step two. Write down your deductibles and your three liability numbers. || Write Down the Numbers || list:2
+(gap)
+Step three. Ask for the price at two different deductibles, and run the break-even. || Get 2 Prices, Run Break-Even || list:3
+(gap)
+Step four. Get at least three quotes with identical coverage. Same limits, same deductibles. || 3 Quotes, Same Coverage || list:4
+If the coverage isn't identical, you're not comparing prices. You're comparing different products. || Compare Like with Like || tick
+And ask about discounts. Bundling, safe driving, low mileage, good student. They won't always bring them up. || Ask About Discounts || 
+[Close | silver sedan driving at sunset]
+Let's lock it in. Collision is what you hit. Comprehensive is what hits you. || Collision vs Comprehensive || list:1
+The deductible is what you pay first. || Deductible: You Pay First || list:2
+And break-even is the extra deductible, divided by the yearly savings. || Break-Even Formula || list:3
+What's your deductible right now? If you had to look it up, tell me in the comments. No judgment. || Do You Know Your Deductible? || big
+Tomorrow, one line on your credit card statement that can turn two thousand dollars into more than eleven years of payments. || Next: The Minimum Payment Trap || 
+Sources are in the description. Subscribe, and I'll see you in the next one. || Subscribe || big

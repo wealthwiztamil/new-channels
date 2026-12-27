@@ -1,0 +1,221 @@
+# title: Debt, Hybrid, Life Cycle Funds + 12 Practice Questions | NISM V-A Unit 2 Complete
+# desc: NISM Series V-A Unit 2 final part: debt scheme categories, hybrid ranges and life cycle funds as per SEBI's February 26, 2026 circular, with 12 practice questions.
+# short: 1-6,18-31
+# src: https://www.sebi.gov.in/legal/circulars/feb-2026/categorization-and-rationalization-of-mutual-fund-schemes_99983.html ; https://www.nism.ac.in/curriculum-mutual-fund-distributors/
+[Hook | row of loan papers with different calendar pages]
+ஒருத்தர், debt fund-னா safe-னு நம்பி போட்டார். ஒரே மாசத்துல minus காட்டுச்சு! || Debt Fund in Minus! || big
+Debt fund-லயும் நஷ்டம் வருமா? வரும்! || Can a Debt Fund Lose? Yes! || big
+அவர் எடுத்தது, 10 years கடன் கொடுக்கிற fund. அவருக்கு பணம் வேணும்ங்கிறது 6 months-ல. || Needed in 6 Months, Chose a 10 Year Fund || warn
+Debt fund-ல safe-ஆ இல்லையா-ங்கிறது கேள்வி இல்ல. எவ்வளவு நாள்-ங்கிறது தான் கேள்வி. || The Real Question: How Long? || big
+இன்னைக்கு அந்த calendar-ஐ கத்துக்கிட்டு, Unit 2-வை முடிச்சுடலாம். || Learn the Calendar, Finish Unit 2 || 
+This is Jeeva, welcome to Tamil Fintech! || Tamil Fintech || big
+இது ஒரு educational video மட்டும் தான். எந்த fund-ஐயும் recommend பண்ணல. || Educational Video Only || 
+இன்னைக்கு நாம 4 things பார்க்கப் போறோம். || Today: 4 Things || big
+(gap)
+Number 1, debt funds. || Debt Funds || list:1
+(gap)
+Number 2, hybrid funds. || Hybrid Funds || list:2
+(gap)
+Number 3, life cycle funds. || Life Cycle Funds || list:3
+(gap)
+Number 4, 12 practice questions. || 12 Practice Questions || list:4
+(gap)
+[1 Duration | friends lending money for a day, a month, ten years]
+Number 1. Debt fund என்ன பண்ணுது? உங்க பணத்தை கடன் கொடுக்குது. || Debt Fund = Lends Your Money || big
+ஒரு friend-க்கு ஒரே ஒரு நாளைக்கு 1,000 rupees கொடுக்கிறோம். பயம் இல்ல. || 1 Day Loan: No Fear || compare
+10 years-க்கு கொடுக்கிறோம். நடுவுல என்ன வேணாலும் நடக்கலாம். || 10 Year Loan: Anything can Happen || compare
+அதே தான். கடன் நாள் அதிகம் ஆக ஆக, interest rate risk அதிகம். Seesaw ஞாபகம் இருக்கா? || Longer Loan = More Rate Risk || big
+அந்த நாளை அளக்கிற number பேரு, Macaulay duration. || Macaulay Duration = Average Time to Get Money Back || big
+ஒரு rough shortcut. Duration 5 years. Rate 1% increase ஆனா, price சுமார் 5% decrease. || Duration 5, Rate +1% → Price about −5% || calc:5*1=5
+Duration 0.5-னா? அரை percent தான். || Duration 0.5 → −0.5% || calc:0.5*1=0.5
+இப்போ புரியுதா, அவர் fund ஏன் minus ஆச்சுனு? || Now You Know Why || tick
+[1 Ladder | wall calendar ladder from one day to seven years]
+Calendar படி, debt funds. கீழ இருந்து மேல ஏறலாம். || The Calendar Ladder || big
+(gap)
+Overnight fund. ஒரே ஒரு நாள். || Overnight: 1 Day || list:1
+(gap)
+Liquid fund. 91 days வரைக்கும். || Liquid: up to 91 Days || list:2
+(gap)
+Ultra short term. 3 to 6 months. || Ultra Short: 3 to 6 Months || list:3
+(gap)
+Ultra short to short term. 6 to 12 months. முன்னாடி low duration-னு பேரு. || Ultra Short to Short: 6 to 12 Months || list:4
+(gap)
+Money market fund. 1 year வரைக்கும். || Money Market: up to 1 Year || list:5
+(gap)
+Short term. 1 to 3 years. || Short: 1 to 3 Years || list:6
+(gap)
+Medium term. 3 to 4 years. || Medium: 3 to 4 Years || list:7
+(gap)
+Medium to long. 4 to 7 years. || Medium to Long: 4 to 7 Years || list:8
+(gap)
+Long term. 7 years-க்கு மேல. || Long: Above 7 Years || list:9
+(gap)
+Dynamic. Manager இஷ்டம். Flexi cap மாதிரி! || Dynamic: Manager's Choice || list:10
+Shortcut. 1 day, 91 days, 3-6-12 months, 1-3-4-7 years. || 1, 91, 3-6-12, 1-3-4-7 || big
+[1 Quality | sorting tray with three labels: trust, company, government]
+மீதி debt funds, நாளை வச்சு இல்ல. யாருக்கு கடன் கொடுக்கிறோம்-ங்கிறதை வச்சு. || The Rest: Who Gets the Loan? || big
+(gap)
+Corporate bond fund. 80%, AA plus, இல்ல அதுக்கு மேல rating இருக்கிற companies. || Corporate Bond: 80% in AA+ and Above || list:1
+(gap)
+Credit risk fund. 65%, AA, இல்ல அதுக்கு கீழ. அதிக interest, அதிக risk. || Credit Risk: 65% in AA and Below || warn
+(gap)
+Banking and PSU fund. 80% banks, அரசு நிறுவனங்கள். || Banking & PSU: 80% || list:3
+(gap)
+Gilt fund. 80% அரசாங்கத்துக்கே கடன். || Gilt: 80% to the Government || list:4
+(gap)
+Floating rate fund. 65%. Rate மாறினா interest-ம் மாறும். || Floating Rate: 65% || list:5
+(gap)
+Sectoral debt fund. இது புதுசு! ஒரே துறைக்கு, 80%. || Sectoral Debt: New, 80% || list:6
+ஒரு trap question. Gilt fund-ல risk இல்ல. True or false? || Gilt has No Risk? || quiz:False
+(gap)
+False. பணம் திரும்ப வராம போகிற credit risk கிட்டத்தட்ட இல்ல. ஆனா rate risk அதிகம்! || Low Credit Risk, but High Rate Risk! || warn
+[YTM | price tags and a calendar on a bond paper]
+Debt fund factsheet-ல இன்னொரு word. YTM. Yield to maturity. || YTM || big
+Fund-ல இருக்கிற எல்லா கடனும் முடியும் வரைக்கும் வச்சிருந்தா, சுமார் எவ்வளவு கிடைக்கும்-ங்கிறது தான் YTM. || YTM = Approximate Yield if Held to the End || 
+Example, YTM 7.5%. செலவு 0.5%. கைக்கு சுமார் 7%. || 7.5% − 0.5% = about 7% || calc:7.5-0.5=7
+ஆனா இது promise இல்ல. Rate மாறினாலும், யாராவது கட்டலனாலும் மாறும். || Not a Promise || warn
+2 debt funds பார்க்கிறீங்க. ஒண்ணு YTM 7%, இன்னொண்ணு 10%. || Fund A 7%, Fund B 10% || compare
+10% பார்த்ததும் ஓடாதீங்க. ஏன் அதிகம்? உள்ள rating என்னனு பாருங்க. Interest rate-ஓட first rule, இனாம் இல்ல! || Higher YTM = Look for the Risk || warn
+[Match | three envelopes matched with three calendars]
+Practical-ஆ எப்படி use பண்றது? ஒரே rule. || One Rule || big
+உங்க goal நாளும், fund நாளும் match ஆகணும். || Match Your Date with the Fund's Date || big
+(gap)
+அடுத்த வாரம் வேணும்? Overnight, liquid பக்கம். || Next Week → Overnight, Liquid || list:1
+(gap)
+6 months? Ultra short பக்கம். || 6 Months → Ultra Short || list:2
+(gap)
+2 years? Short term பக்கம். || 2 Years → Short Term || list:3
+முதல்ல பார்த்தவர், இந்த ஒரு rule-ஐ தெரிஞ்சிருந்தா, minus பார்த்திருக்க மாட்டார். || This Rule would have Saved Him || tick
+இது பொதுவான வழிகாட்டி. உங்களுக்கு எது சரினு registered adviser கிட்ட கேளுங்க. || General Guide Only || warn
+[Side pocket | one rotten mango moved to a separate basket]
+Exam-ல வர்ற ஒரு புது word. Side pocketing. || Side Pocketing || big
+ஒரு கூடை மாம்பழம். ஒண்ணு அழுகிடுச்சு. அதை தனியா எடுத்து வைக்கிறோம். || One Rotten Mango, Moved Out || compare
+Fund-ல ஒரு company கடன் கட்டலனா, அந்த bond-ஐ மட்டும் தனி பெட்டியில போடுவாங்க. Segregated portfolio. || Bad Bond → Segregated Portfolio || flow
+மீதி fund normal-ஆ ஓடும். அந்த பணம் பின்னாடி வந்தா, அப்போ இருந்தவங்களுக்கே போகும். || If Money Comes Later, Original Investors Get it || tick
+[2 Hybrid | mixing bowl with two colours of batter]
+Number 2. Hybrid. Equity, debt கலந்த சாம்பார் சாதம். || Hybrid = a Mix || big
+(gap)
+Conservative hybrid. Equity 10 to 25% தான். காரம் கம்மி. || Conservative: Equity 10 to 25% || list:1
+(gap)
+Balanced hybrid. 40 to 60%. சரி பாதி. || Balanced: Equity 40 to 60% || list:2
+(gap)
+Aggressive hybrid. 65 to 80%. காரம் அதிகம். || Aggressive: Equity 65 to 80% || list:3
+(gap)
+Dynamic asset allocation. Market-ஐ பார்த்து மாத்துவாங்க. || Dynamic: Changes with the Market || list:4
+(gap)
+Multi asset. குறைஞ்சது 3 asset classes, ஒவ்வொண்ணுலயும் 10%. || Multi Asset: 3 Classes, 10% Each || list:5
+(gap)
+Arbitrage. ஒரே பொருளை ஒரு கடையில வாங்கி, பக்கத்து கடையில உடனே விக்கிற மாதிரி. || Arbitrage: Buy Here, Sell There || list:6
+(gap)
+Equity savings. Equity, arbitrage, debt, மூணும். || Equity Savings: Three in One || list:7
+Shortcut. C B A. 25, 60, 80. காரம் ஏறிட்டே போகுது! || C-B-A: up to 25, 60, 80 || big
+[Arbitrage maths | two shops with price boards]
+Arbitrage calculation. Cash market-ல share 1,000. Futures-ல 1,006. || Cash 1,000, Futures 1,006 || compare
+இங்க வாங்கி, அங்க அப்பவே விக்கிறாங்க. மாச கடைசியில ரெண்டும் ஒரே விலைக்கு வரும். || Both Meet at Month End || flow
+6 divided by 1,000, 0.6% ஒரு மாசத்துக்கு, செலவுக்கு முன்னாடி. || 6 ÷ 1,000 = 0.6% before Costs || calc:6/1000=0.006
+Market increase ஆனாலும், decrease ஆனாலும், அந்த 6 தான். அதனால ஆட்டம் கம்மி. || Up or Down: Still 6 || tick
+[3 Life cycle | aeroplane glide path with years marked]
+Number 3. Life cycle fund. 2026-ஓட புது வரவு. || Life Cycle Fund: New in 2026 || big
+முடியுற வருஷம் fund பேர்லயே இருக்கும். 5 years-ல இருந்து 30 years வரைக்கும். || Ends in 5 to 30 Years || 
+ஆரம்பத்துல equity அதிகம். வருஷம் போக போக, தானா debt-க்கு மாறும். || Equity First, Slowly to Debt || flow
+Goal date-க்கு ஒரு autopilot. ஆனா பொறுப்பு உங்களுக்கும் இருக்கு. வருஷம் ஒரு முறை பாருங்க. || Autopilot, but Check Once a Year || tick
+இது வந்ததால, பழைய solution oriented funds நிறுத்தப்பட்டாச்சு. || Solution Oriented: Stopped || warn
+[Gold silver | gold and silver bars beside a fund paper]
+Equity, debt இல்லாம, gold, silver-க்கும் ETF இருக்கு. || Gold and Silver ETFs || big
+99.5% purity-க்கு மேல இருக்கிற உண்மையான gold-ஐ fund வாங்கி வைக்கும். உங்களுக்கு units. || Fund Holds Real Gold, You Hold Units || flow
+Hybrid funds-லயும் கொஞ்சம் gold, silver ETF வச்சுக்கலாம்-னு புது circular சொல்லுது. || Hybrid Funds can Hold Some Too || tick
+[Compare all | four plates, plain to spicy]
+Unit 2-ஓட எல்லாத்தையும் ஒரே சாப்பாட்டு மேஜையில வைக்கலாம். || All of Unit 2 on One Table || big
+Debt fund, தயிர் சாதம். அமைதி. || Debt = Curd Rice || compare
+Hybrid fund, சாம்பார் சாதம். கொஞ்சம் காரம். || Hybrid = Sambar Rice || compare
+Equity fund, காரமான பிரியாணி. || Equity = Spicy Biryani || compare
+Life cycle fund, வயசுக்கு ஏத்த மாதிரி காரத்தை தானா குறைக்கிற சமையல்காரர்! || Life Cycle = a Cook who Lowers the Spice with Age || big
+[See saw | plank with rate on one end and price on the other]
+Debt fund-ஓட மிக முக்கியமான ஒரு idea. வட்டி ஏறினா, bond விலை குறையும். ஏன்? || Rates Up, Bond Price Down. Why? || big
+நீங்க 7% வட்டி தர்ற bond வாங்கினீங்க. 100 rupees. || You Hold a 7% Bond at ₹100 || flow
+அடுத்த மாசம், புது bonds 8% தருது. || New Bonds Pay 8% || flow
+உங்க 7% bond-ஐ யார் 100-க்கு வாங்குவாங்க? விலையை குறைச்சா தான் வாங்குவாங்க. || Who'd Pay ₹100 for Yours? || compare
+எவ்வளவு குறையும்? Duration into வட்டி மாற்றம். || Fall = Duration × Rate Change || big
+Duration 5 years. வட்டி plus 1%-னா, சுமார் 5% விழும். || 5 × 1% = 5% Fall || calc:5*1=5
+Liquid fund duration, 0.1 year. அதே 1%-க்கு, 0.1% தான்! || Liquid: 0.1 × 1% = 0.1% || calc:0.1*1=0.1
+வட்டி குறைஞ்சா? அப்படியே தலைகீழ். நீண்ட bond-க்கு அதிக லாபம். || Rates Fall: Long Bonds Gain Most || compare
+அதனால "debt fund-ல நஷ்டமே வராது"-ங்கிறது பொய். நீண்ட duration-னா, ஊஞ்சல் பெருசா ஆடும். || Longer Duration = Bigger Swing || warn
+Exam shortcut. வட்டியும் விலையும், ஏத்தம் பலகையோட ரெண்டு பக்கம்! || Rate and Price = Two Ends of a Seesaw! || tick
+[Role | father asking about a hybrid fund]
+Role play. || Role Play || big
+(gap)
+Customer. Hybrid-னா பாதி risk தானே? || "Hybrid = Half the Risk?" || quiz:Depends
+(gap)
+பதில். எவ்வளவு equity இருக்குனு பாருங்க sir. Aggressive hybrid-ல 80% வரைக்கும் shares இருக்கலாம். || "Aggressive Hybrid can Hold 80% Shares" || compare
+Shares 30% விழுந்தா? 0.75 into 30, சுமார் 22% fund-ம் விழலாம். || 75% Equity × 30% = 22.5% Fall || calc:0.75*30=22.5
+(gap)
+Customer. அப்போ நான் எப்படி தேர்ந்தெடுக்கிறது? || "So How do I Choose?" || quiz:?
+(gap)
+பதில். உங்க பணம் எவ்வளவு விழுந்தா உங்களுக்கு தாங்கும்? 10%-ஆ, 20%-ஆ? அதுல இருந்து ஆரம்பிக்கலாம். || "How Big a Fall can You Take? Start There" || tick
+[Trap round | three small traps on a path]
+Practice-க்கு முன்னாடி, Unit 2-ல அடிக்கடி மாட்டிக்கிற 3 traps. || 3 Exam Traps || big
+(gap)
+Trap 1. Liquid fund-ம் overnight fund-ம் ஒண்ணு இல்ல. 91 days, 1 day. || Liquid ≠ Overnight || list:1
+(gap)
+Trap 2. Aggressive hybrid-ஐ equity fund-னு போட்டுடாதீங்க. அது hybrid group. || Aggressive Hybrid = Hybrid Group || list:2
+(gap)
+Trap 3. Corporate bond fund-ல AA plus-க்கு மேல. Credit risk-ல AA-வும், அதுக்கு கீழயும். அந்த ஒரு plus தான் difference! || AA+ or AA: One Plus Sign! || list:3
+Question-ல rating பார்த்ததும், plus இருக்கானு முதல்ல பாருங்க. || Look for the Plus First || tick
+[4 Practice A | question paper, pencil, clock]
+Number 4. Unit 2 practice. 12 questions. Paper எடுங்க! || 12 Questions || big
+(gap)
+Question 1. Assets 520 crore, liabilities 20 crore, units 10 crore. NAV? || (520 − 20) ÷ 10? || quiz:50
+(gap)
+50 rupees. || ₹50 || calc:500/10=50
+(gap)
+Question 2. Liquid fund, அதிகபட்சம் எத்தனை நாள்? || Liquid: Maximum Days? || quiz:91
+(gap)
+91 days. || 91 Days || tick
+(gap)
+Question 3. Large and mid cap, ஒவ்வொண்ணுலயும் குறைஞ்சது? || Large & Mid: Each? || quiz:35%
+(gap)
+35%. || 35% || tick
+(gap)
+Question 4. Duration 6. Rate 0.5% decrease. Price சுமார்? || Duration 6, Rate −0.5%? || quiz:+3%
+(gap)
+6 into 0.5, 3% increase. || 6 × 0.5 = +3% || calc:6*0.5=3
+(gap)
+Question 5. Regular, direct. எதுல NAV அதிகம்? || Higher NAV: Regular or Direct? || quiz:Direct
+(gap)
+Direct. || Direct || tick
+(gap)
+Question 6. எப்போ வேணாலும் வாங்கி விக்கலாம்? || Buy and Sell Any Day? || quiz:Open Ended
+(gap)
+Open ended. || Open Ended || tick
+[4 Practice B | question paper half filled]
+(gap)
+Question 7. AA rating bonds-ல 65% போடுற fund? || 65% in AA and Below? || quiz:Credit Risk
+(gap)
+Credit risk fund. || Credit Risk Fund || tick
+(gap)
+Question 8. Equity 72% இருக்கிற hybrid? || Hybrid with 72% Equity? || quiz:Aggressive
+(gap)
+Aggressive hybrid. || Aggressive Hybrid || tick
+(gap)
+Question 9. SIP 2 months. 1,000 at NAV 25, 1,000 at NAV 20. மொத்த units? || 1,000 at 25 + 1,000 at 20? || quiz:90
+(gap)
+40 plus 50, 90 units. || 40 + 50 = 90 || calc:1000/25+1000/20=90
+(gap)
+Question 10. அதோட average விலை? || Average Cost? || quiz:22.22
+(gap)
+2,000 divided by 90, 22 rupees 22 paise. || 2,000 ÷ 90 = ₹22.22 || calc:2000/90=22.22
+(gap)
+Question 11. Index fund, குறைஞ்சது எவ்வளவு அந்த index-ல? || Index Fund Minimum? || quiz:95%
+(gap)
+95%. || 95% || tick
+(gap)
+Question 12. NFO-ல 10 rupees-க்கு கிடைக்குறதால சீப். True or false? || ₹10 NFO is Cheap? || quiz:False
+(gap)
+False! Pizza! || False || tick
+[Summary | second bookmark placed in a thick book]
+12-ல 9-க்கு மேல? Unit 2 strong! || 9+ = Strong || big
+2 of 12 units முடிஞ்சது. நீங்க இவ்வளவு தூரம் வந்துட்டீங்க. || 2 of 12 Units Done || tick
+Debt, calendar. Hybrid, காரம். Life cycle, autopilot. || Calendar, Spice, Autopilot || list
+அடுத்த video-ல Unit 3. உங்க பணத்தோட AMC ஓடிட்டா என்ன ஆகும்? பயப்படாதீங்க, அங்க 5 காவலர்கள் இருக்காங்க! || Next: Who Guards Your Money? || 
+உங்க score எவ்வளவு? Comment பண்ணுங்க. || Comment Your Score || big
+இது ஒரு educational video மட்டும் தான். Subscribe and Follow பண்ண மறக்காதீங்க. Thank you! || Subscribe & Follow || big

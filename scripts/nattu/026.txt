@@ -1,0 +1,131 @@
+# title: Concrete காய்ஞ்சு கெட்டியாகுதா? தப்பு! தண்ணி குடிச்சு கெட்டியாகுது!
+# desc: Concrete, cement எப்படி வேலை செய்யுது, 1:2:4 mix, ஏன் கம்பி, curing ஏன் முக்கியம், calculation, ஏன் வெடிப்பு வருது, வீடு கட்டும்போது கவனிக்க வேண்டியது, safety. Nattu Boltu.
+# short: 1-6,8-24
+[Hook | grey wet concrete being poured, then a tall building]
+வீடு கட்டும்போது பார்த்திருப்பீங்க. கஞ்சி மாதிரி ஊத்துறாங்க. அடுத்த நாள் கல்! || Poured like Porridge, Next Day: Stone! || big
+அது காய்ஞ்சு தான் கெட்டியாகுது-னு நினைக்கிறீங்களா? || Does it Harden by Drying? || quiz:No
+(gap)
+தப்பு! அது தண்ணியை குடிச்சு கெட்டியாகுது. தண்ணிக்குள்ளயே கூட கெட்டியாகும்! || It Hardens by DRINKING Water, Even Under Water! || big
+அதனால தான், கட்டின வீட்டுக்கு தினமும் தண்ணி ஊத்துறாங்க. || That's Why New Walls are Watered || big
+அந்த தண்ணியை நிறுத்தினா, உங்க வீட்டோட பலம் பாதி போயிடும்! || Stop Too Soon, Lose Much of the Strength! || warn
+Welcome to Nattu Boltu! || Nattu Boltu || big
+[Recipe | four piles: cement, sand, stones, water bucket]
+Concrete-ஐ ஒரு கேக் மாதிரி யோசிங்க. 4 ingredients. || Think of a Cake: 4 Ingredients || big
+(gap)
+Cement. ஒட்டுற பசை. || Cement: the Glue || list:1
+(gap)
+மணல். சின்ன இடைவெளியை நிரப்ப. || Sand: Fills Small Gaps || list:2
+(gap)
+ஜல்லி. உண்மையான எலும்பு. பலம் இதுல தான். || Stones: the Bones || list:3
+(gap)
+தண்ணி. Cement-ஐ எழுப்பி விடுறது. || Water: Wakes Up the Cement || list:4
+Cement மட்டும் போட்டா பலமா இருக்குமா? || Only Cement = Stronger? || quiz:No
+(gap)
+இல்ல! விலை அதிகம், வெடிப்பும் விழும். மாவு மட்டும் வச்சு கேக் செய்ய முடியாது! || No! Costly, and it Cracks || compare
+[Magic | crystals like tiny needles growing between grains]
+தண்ணி பட்டதும் என்ன நடக்குது? || Water Touches Cement... || big
+Cement துகள்ல இருந்து, குட்டி குட்டி ஊசி மாதிரி crystals வளரும். || Tiny Needle Crystals Grow || flow
+அந்த ஊசிகள் ஒண்ணோட ஒண்ணு பின்னி, மணலையும் ஜல்லியையும் இறுக்கி பிடிக்கும். || They Lock Together and Grip the Stones || flow
+Velcro மாதிரி! ஆனா பிரிக்கவே முடியாது. || Like Velcro that Never Opens! || compare
+இதுக்கு பேரு hydration. அது நடக்கும்போது சூடும் வரும். || Hydration: Gives Off Heat || big
+பெரிய அணை கட்டும்போது, அந்த சூட்டை குறைக்க, உள்ள குளிர்ந்த தண்ணி குழாயே போடுவாங்க! || Big Dams Need Cooling Pipes Inside! || big
+[Time | calendar with strength bar growing]
+எவ்வளவு நாள்ல பலம் வரும்? || How Fast does it Get Strong? || big
+1 day-ல, சுமார் 16%. || Day 1: about 16% || list:1
+7 days-ல, சுமார் 65%. || Day 7: about 65% || list:2
+28 days-ல, சுமார் 99%. || Day 28: about 99% || list:3
+அதனால தான் engineer-ங்க எப்பவும் 28 days-னு சொல்லுவாங்க! || That's the Famous 28 Days! || tick
+அப்புறமும் பல years மெதுவா பலம் கூடிட்டே இருக்கும். || Keeps Getting Stronger for Years || compare
+[Curing | man watering a new roof slab, small ponds on it]
+இப்போ curing. தண்ணி ஊத்துறது. || Curing || big
+Cement-ஓட பசி அடங்குற வரைக்கும் தண்ணி வேணும். || Feed it Water Until it's Full || flow
+வெயில்ல தண்ணி ஆவியாகிட்டா? Crystals வளர்றது நின்னுடும். உள்ள பலம் இல்ல, வெளிய வெடிப்பு. || Dries Too Early = Weak and Cracked || warn
+குறைஞ்சது 7 days. 10 to 14 days இருந்தா இன்னும் நல்லது. || At Least 7 Days, Better 10 to 14 || big
+Roof-க்கு ஒரு பழைய trick. சின்ன வரப்பு கட்டி, தண்ணியை குளம் மாதிரி நிறுத்துங்க. || Make Small Ponds on the Roof || tick
+Pillar-க்கு? சாக்கு துணி சுத்தி, ஈரமாவே வைங்க. || Pillars: Wrap Wet Gunny Bags || tick
+இது free. ஆனா இதுல தான் நிறைய பேர் கஞ்சம் பிடிக்கிறாங்க! || Free, Yet Most Skipped! || warn
+[Water trap | mason adding extra water with a bucket, red cross]
+இப்போ ஒரு பெரிய தப்பு. மேஸ்திரி, வேலை சுலபமா இருக்க, தண்ணி அதிகமா ஊத்துவார். || Extra Water for Easy Work? || warn
+ஒரு மூட்டை cement, 50 kilos. தண்ணி சுமார் 25 litres தான். || 50 kg Cement: about 25 Litres || big
+அதாவது பாதி. 25 divided by 50, 0.5. || 25 ÷ 50 = 0.5 || calc:25/50=0.5
+35 litres ஊத்தினா? பலம் சுமார் மூணுல ஒரு பங்கு குறையும்! || 35 Litres: about a Third Weaker! || warn
+ஏன்? அதிக தண்ணி அப்புறம் ஆவியாகி, உள்ள ஓட்டை ஓட்டையா விடும். Sponge மாதிரி. || Extra Water Leaves Holes, like a Sponge || flow
+அப்போ கலவை இறுக்கமா இருந்தா? தண்ணி ஊத்தாம, plasticizer-னு ஒண்ணு இருக்கு. Engineer கிட்ட கேளுங்க. || Too Stiff? Ask About Plasticizer || tick
+[Steel | plain slab bending and cracking, then one with rods]
+உள்ள ஏன் இரும்பு கம்பி? || Why Steel Inside? || big
+Concrete-ஐ அழுத்தினா, யானை நின்னாலும் தாங்கும்! || Push it: Holds an Elephant! || compare
+ஆனா இழுத்தா, இல்ல வளைச்சா? Biscuit மாதிரி உடையும். || Pull or Bend it: Breaks like a Biscuit || compare
+இரும்பு எதிர். இழுத்தா பலமா தாங்கும். || Steel is the Opposite: Great When Pulled || compare
+ரெண்டும் சேர்ந்தா? சரியான ஜோடி! || Together: the Perfect Couple! || big
+Roof மேல நின்னா, மேல் பகுதி அழுத்தப்படும், கீழ் பகுதி இழுக்கப்படும். அதனால கம்பி கீழ் பக்கம். || Roof: Top Pushed, Bottom Pulled. Steel Goes LOW || flow
+Balcony-ல? தலைகீழ்! அங்க கம்பி மேல இருக்கணும். தப்பா வச்சா இடிஞ்சுடும்! || Balcony: Steel Goes on TOP! || warn
+இன்னொரு அதிசயம். சூட்டுல ரெண்டும் கிட்டத்தட்ட ஒரே அளவு விரியும். இல்லனா வெடிச்சுடும். || Both Expand almost Equally in Heat! || big
+[Maths | small room slab drawing with a calculator]
+Calculator! 10 by 12 feet room. Roof slab 5 inches. || Roof: 10 × 12 Feet, 5 Inches || big
+5 inches-ங்கிறது 0.417 feet. 10 into 12 into 0.417. 50 cubic feet. || 10 × 12 × 0.417 = 50 Cubic Feet || calc:10*12*0.417=50
+Metre-ல 1.42 cubic metres. || 1.42 Cubic Metres || calc:50/35.3=1.42
+ஒரு cubic metre concrete எடை, சுமார் 2,400 kilos. || 1 Cubic Metre = 2,400 kg || big
+1.42 into 2,400. 3,400 kilos! || 1.42 × 2,400 = 3,400 kg! || calc:1.42*2400=3408
+உங்க தலைக்கு மேல, ஒரு யானை அளவு எடை இருக்கு! || An ELEPHANT Above Your Head! || big
+அதனால தான், கம்பி, cement, curing-ல கஞ்சம் பிடிக்க கூடாது. || Never Cut Corners Here || warn
+Cement எவ்வளவு? ஒரு cubic metre-க்கு சுமார் 8 மூட்டை, M20-க்கு. 1.42 into 8, 11 to 12. || M20: 8 Bags × 1.42 = 11 to 12 Bags || calc:1.42*8=11.4
+[Grade | cement bags with numbers, cubes being crushed]
+M20-னா என்ன? OPC 43, 53-னா என்ன? || What are M20, OPC 53? || big
+M20, concrete-ஓட பலம். ஒரு சின்ன சதுர millimetre-ல 20 newtons தாங்கும். || M20: Strength of the Concrete || list:1
+வீட்டுக்கு குறைஞ்சது M20 வேணும். || Homes: at Least M20 || tick
+OPC 53, cement-ஓட பலம். || OPC 53: Strength of the Cement || list:2
+PPC, சாம்பல் கலந்த cement. மெதுவா பலம் வரும், ஆனா நீண்ட நாள் நல்லது. வீட்டுக்கு போதும். || PPC: Slower, Long Lasting, Fine for Homes || list:3
+அதிக number-னா எப்பவும் சிறந்தது-னு இல்ல. OPC 53 வேகமா சூடாகும், curing சரியில்லனா வெடிக்கும். || Bigger Number isn't Always Better || compare
+[Crack | wall with thin hairlines and one wide diagonal crack]
+வீட்டுல வெடிப்பு பார்த்தா பயப்படணுமா? || Crack in the Wall: Worry? || big
+தலைமுடி மாதிரி மெலிசா இருந்தா? பூச்சு வெடிப்பு. பெரும்பாலும் ஆபத்து இல்ல. || Hairline: Usually Just Plaster || compare
+சாய்வா, படிக்கட்டு மாதிரி, இல்ல ஒரு coin நுழையற அளவு இருந்தா? உடனே engineer! || Slanted, Stair Shaped, Fits a Coin: ENGINEER! || warn
+வளர்ந்துட்டே இருக்கா? பக்கத்துல pencil-ல கோடு, date போட்டு வைங்க. || Growing? Mark it with a Date || tick
+கம்பி துரு பிடிச்சா, அது பெருசாகி concrete-ஐ வெடிக்க வைக்கும். அதனால தண்ணி கசிவை உடனே சரி பண்ணுங்க. || Rust Swells and Bursts it: Fix Leaks Fast || warn
+[Buy | hand testing cement, site engineer checking rods]
+வீடு கட்டும்போது, நீங்களே பார்க்கலாம். 5 checks. || Building? 5 Checks You can Do || big
+(gap)
+Number 1, cement மூட்டையில week, year இருக்கும். 3 months-க்கு மேல பழசு வேண்டாம். || Cement Date: Under 3 Months || list:1
+(gap)
+Number 2, கையை உள்ள விட்டா ஜில்லுனு இருக்கணும். கட்டி இருந்தா வேண்டாம். || Feels Cool, No Lumps || list:2
+(gap)
+Number 3, மணலை ஒரு bottle தண்ணியில கலக்கி வைங்க. மேல சேறு தடிமனா நின்னா, மணல் மோசம். || Sand in a Bottle: Thick Mud Layer = Bad || list:3
+(gap)
+Number 4, கம்பிக்கும், வெளி சுவருக்கும் நடுவுல இடைவெளி வைக்கிற cover block இருக்கா? || Cover Blocks Under the Rods? || list:4
+(gap)
+Number 5, கலக்கின concrete-ஐ, 45 minutes to 1 hour-க்குள்ள ஊத்தணும். || Use the Mix within an Hour || list:5
+[Test | slump cone being lifted, concrete standing]
+Engineer-ங்க ஒரு சின்ன test பண்ணுவாங்க. Slump test. || The Slump Test || big
+ஒரு இரும்பு கூம்புல concrete-ஐ நிரப்பி, கூம்பை தூக்குவாங்க. || Fill a Cone, Lift the Cone || flow
+இட்லி மாதிரி நின்னா, நல்லது. தோசை மாவு மாதிரி பரவினா? தண்ணி அதிகம்! || Stands like Idli: Good. Spreads like Dosa: Too Wet! || compare
+இதை நீங்களும் உங்க வீட்டு வேலையில கேட்கலாம். 2 minutes தான். || Ask for it at Your Site: 2 Minutes || tick
+இன்னொண்ணு, cube test. 6 inch concrete கட்டியை, 28 days கழிச்சு machine-ல நசுக்கி பார்ப்பாங்க. || Cube Test: Crushed After 28 Days || flow
+M20 cube எவ்வளவு தாங்கும்? 150 into 150 into 20. 4 lakh 50 thousand newtons. || 150 × 150 × 20 = 4,50,000 N || calc:150*150*20=450000
+அதாவது சுமார் 45 tons! ஒரு சின்ன கட்டி மேல, 9 elephants! || about 45 Tons: 9 Elephants on One Small Cube! || calc:450000/9.81/1000/5=9.17
+[Hot cold | labourers pouring at dawn, another under heavy rain with cover]
+Concrete ஊத்த சிறந்த நேரம் எது? || Best Time to Pour? || quiz:Early Morning
+(gap)
+அதிகாலை! கடும் வெயில்ல, தண்ணி உடனே ஆவியாகி வெடிக்கும். || Early Morning. Noon Heat Cracks it || tick
+மழை வந்தா? ஊத்தினதுக்கு அப்புறம் முதல் சில மணி நேரம், plastic sheet போட்டு மூடணும். || Rain in the First Hours? Cover it || warn
+அடுத்த நாள் மழை பெய்ஞ்சா? சந்தோஷப்படுங்க. Free curing! || Rain the Next Day? Free Curing! || big
+[Green | fly ash bricks and broken concrete being recycled]
+ஒரு உண்மை. Cement செய்யும்போது, நிறைய carbon dioxide வருது. || Making Cement Releases a Lot of CO2 || warn
+உலகத்தோட மொத்த புகையில, சுமார் 7 to 8% இதுல இருந்து தான். || about 7 to 8% of the World's || big
+அதனால தான், சாம்பல் கலந்த PPC cement நல்லது. விலையும் கம்மி, பூமிக்கும் நல்லது. || PPC with Fly Ash: Cheaper and Greener || tick
+பழைய கட்டிடத்தை இடிச்ச துண்டுகளையும், மறுபடியும் ஜல்லியா use பண்றாங்க! || Old Buildings Become New Stones! || tick
+[Safety | gloves, boots and eye glasses beside a mixer]
+Safety. Cement தோலை அரிக்கும்! || Wet Cement Burns Skin! || warn
+கையுறை, boots போடுங்க. கண்ல பட்டா, நிறைய தண்ணியில கழுவி, doctor கிட்ட போங்க. || Gloves, Boots. Eyes: Wash, Doctor || tick
+Roof support கம்புகளை அவசரப்பட்டு எடுக்காதீங்க. Engineer சொன்ன நாள் வரைக்கும் இருக்கட்டும். || Never Remove Props Early || warn
+[Old | ancient Roman dome, then a south Indian dam]
+ஒரு history. Roman-ங்க 1,900 years முன்னாடி கட்டின ஒரு கூரை, இன்னைக்கும் நிக்குது! || A Roman Dome: 1,900 Years, Still Standing! || big
+அதுல இரும்பு கம்பியே இல்ல! || No Steel at All! || big
+நம்ம கல்லணை? சுமார் 2,000 years. Cement-ஏ இல்லாம, கல்லையும் களிமண்ணையும் வச்சு! || Our Kallanai: about 2,000 Years, No Cement! || big
+இன்னைக்கும் தண்ணியை திருப்பி விடுது. நம்ம முன்னோர்களுக்கு ஒரு salute! || Still Working. Salute! || tick
+[Summary | finished small house at evening light]
+Summary. காய்ஞ்சு இல்ல, குடிச்சு கெட்டியாகும்! || Drinks to Harden! || big
+தண்ணி அளவா கலக்கு, தாராளமா ஊத்து! || Mix with Little, Cure with Plenty! || big
+28 days பொறுமை. || 28 Days of Patience || list
+உங்க வீட்டுக்கு எத்தனை நாள் தண்ணி ஊத்தினீங்க? Comment பண்ணுங்க! || How Many Days Did You Cure? || big
+அடுத்த video-ல bicycle. ஓடும்போது விழல, நின்னா விழுது. ஏன்? || Next: Why a Moving Bicycle doesn't Fall ||
+Subscribe and Follow பண்ண மறக்காதீங்க. Thank you! || Subscribe & Follow || big

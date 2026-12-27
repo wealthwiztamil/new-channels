@@ -1,0 +1,90 @@
+# title: Your Credit Score: 5 Ingredients, and the One People Get Wrong
+# desc: How the FICO score is weighted, credit utilization math, and habits that help. Educational only.
+# short: 1-4,18-27
+# src: https://www.myfico.com/CreditEducation/WhatsInYourScore.aspx
+[Hook | two identical houses side by side at dusk]
+Two neighbors. Same salary. Same house price. Same bank. || Same Salary, House, Bank || big
+Over thirty years, one of them pays about eighty five thousand dollars more. || $85,000 More || big
+The only difference is a three digit number. || One 3 Digit Number || 
+This is Jeeva, welcome to Wallet and Wall Street. || Wallet & Wall Street || big
+Today, what's inside that number, and which part you can move fastest. Education only, not financial advice. || Education Only || 
+[Proof | mortgage papers and calculator]
+Let me show you that eighty five thousand first. These rates are made up, just to show the effect. || Example Rates || 
+A three hundred thousand dollar loan for thirty years. Neighbor one gets six percent. The payment is about eighteen hundred a month. || 6%: $1,799 a Month || compare
+Neighbor two gets seven point two percent. That's about two thousand thirty six. || 7.2%: $2,036 a Month || compare
+The gap is two hundred thirty seven dollars a month. || $2,036 − $1,799 = $237 || calc:2036-1799=237
+Times three hundred sixty months, and there it is. || $237 × 360 = $85,320 || calc:237*360=85320
+[Five parts | round pie divided in five slices on a wooden table]
+So what builds the score? FICO, the most widely used one, groups it into five parts. || 5 Parts of a FICO Score || big
+(gap)
+Number one, payment history. Thirty five percent. Do you pay on time? || Payment History: 35% || list:1
+(gap)
+Number two, amounts owed. Thirty percent. How much of your available credit are you using? || Amounts Owed: 30% || list:2
+(gap)
+Number three, length of credit history. Fifteen percent. || Length of History: 15% || list:3
+(gap)
+Number four, new credit. Ten percent. How many accounts did you just apply for? || New Credit: 10% || list:4
+(gap)
+Number five, credit mix. Ten percent. Cards, car loans, a mortgage. || Credit Mix: 10% || list:5
+Look at the top two. Thirty five plus thirty is sixty five percent. || 35 + 30 = 65% || calc:35+30=65
+Two habits control about two thirds of your score. || 2 Habits, Two Thirds of the Score || big
+[Utilization | credit card beside a water glass, thirty percent full]
+The part people get wrong is number two. || The One People Get Wrong || big
+They say, I pay my card in full every month, so my usage must be zero. || "I Pay in Full, so it's 0%" || 
+Not always. Card companies usually report the balance on your statement date, not your due date. || Reported on the Statement Date || warn
+Say your limit is five thousand. Your statement closes with two thousand on it. || Limit $5,000, Balance $2,000 || 
+Two thousand divided by five thousand is forty percent. || $2,000 ÷ $5,000 = 40% || calc:2000/5000=0.40
+You pay it all three weeks later. No interest. But forty percent is what the score saw. || The Score Saw 40% || big
+The fix is easy. Pay part of it a few days before the statement closes. || Pay Before the Statement Closes || tick
+Pay seventeen hundred early. Three hundred is left. That's six percent. || $300 ÷ $5,000 = 6% || calc:300/5000=0.06
+Same spending. Same money. Very different picture. || Same Spending, Better Picture || big
+People often quote thirty percent as the magic line. It isn't a cliff. Lower is generally better. || 30% isn't Magic. Lower is Better || 
+And in most scoring models, utilization has a short memory. Bring it down, and the score can recover within a month or two. || Short Memory: It Can Recover Fast || tick
+[Payment | calendar, phone with reminder bell]
+Now the biggest slice. Payment history. || Payment History || big
+A payment usually shows up as late on your report once it's thirty days past due. || 30 Days Late = On Your Report || warn
+Two days late can still cost you a fee. But it normally won't reach your credit report. || 2 Days Late: Fee, not Report || compare
+And a late mark can stay for up to seven years. Its effect fades with time. || Stays up to 7 Years || warn
+So set autopay for at least the minimum on every card. Then pay the rest by hand. || Autopay the Minimum, Then Pay More || tick
+Think of autopay as a seat belt. You still drive carefully. The belt is for the day you forget. || Autopay = Seat Belt || big
+[Myths | three crossed out sticky notes]
+Three myths to throw out today. || 3 Myths || big
+(gap)
+Myth one. Checking your own score hurts it. No. That's a soft inquiry, and it has no effect. || Checking Your Score Hurts it? No || list:1
+(gap)
+Myth two. You need to carry a balance to build credit. No. Pay in full, and you still build history. || Carry a Balance? No || list:2
+(gap)
+Myth three. A higher salary means a higher score. No. Income isn't even in the formula. || Salary Raises it? No || list:3
+[Shopping | person comparing loan papers from two banks]
+What about shopping for a loan? Doesn't every application hurt? || Does Loan Shopping Hurt? || big
+A hard inquiry can cost you a few points. For most people it's small. || Hard Inquiry: Usually a Few Points || 
+And scoring models know people compare. So several mortgage or auto applications close together usually count as one. || Same Loan, Short Window = One Inquiry || tick
+The window depends on the model, from fourteen to forty five days. So keep your comparing inside two weeks. || Finish Within 14 Days || big
+That rule doesn't cover credit cards. Five card applications in a week are five separate inquiries. || Credit Cards: Each One Counts || warn
+[Starter | first credit card beside a small deposit receipt]
+No history at all? You're not stuck. || No Credit Yet? || big
+One route is a secured card. You put down a deposit, say three hundred dollars, and that becomes your limit. || Secured Card: $300 Deposit = $300 Limit || flow
+Use it for one small bill. A streaming plan, or a tank of gas. Pay it in full every month. || One Small Bill, Paid in Full || tick
+Another route is becoming an authorized user on a family member's well managed card. || Authorized User || 
+Just be sure they pay on time. Their late payments could show up on your side too. || Their Habits Can Affect You || warn
+[Old card | worn credit card in a drawer]
+What about that old card you never use? Should you close it? || Close the Old Card? || big
+Let's do the math. Card A, limit four thousand. Card B, limit six thousand. Total, ten thousand. || $4,000 + $6,000 = $10,000 || calc:4000+6000=10000
+You owe two thousand in total. That's twenty percent. || $2,000 ÷ $10,000 = 20% || calc:2000/10000=0.20
+Close card B, and your limit falls to four thousand. Now you're at fifty percent. || $2,000 ÷ $4,000 = 50% || calc:2000/4000=0.50
+You didn't spend a cent, and your usage more than doubled. || 20% → 50% || big
+If the card has no annual fee, keeping it open is often the simpler choice. If it has a fee, ask about switching to a free version. || No Fee? Often Keep it || tick
+[Action | person at a desk reading a printed report]
+Your plan for this week. Three steps. || This Week || big
+(gap)
+Step one. Get your free credit reports at annualcreditreport dot com. That's the official site. || annualcreditreport.com || list:1
+(gap)
+Step two. Look for accounts you don't recognize, and late payments that aren't yours. You can dispute errors for free. || Find Errors, Dispute Free || list:2
+(gap)
+Step three. Find your statement closing date on each card, and pay a chunk before it. || Know Your Closing Date || list:3
+And be careful with anyone who promises to erase accurate information. No one can legally promise that. || "We Erase Bad Credit" = Red Flag || warn
+[Close | keys on a table in front of a sunny window]
+So remember. Pay on time. Keep usage low. That's sixty five percent of the job. || On Time + Low Usage = 65% || big
+Did you know about the statement date? Tell me, yes or no. || Yes or No? || big
+Next time, term life versus whole life. One costs a lot more. We'll find out what you get for it. || Next: Term vs Whole Life || 
+Subscribe, and I'll see you there. || Subscribe || big

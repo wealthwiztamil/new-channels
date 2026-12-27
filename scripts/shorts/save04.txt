@@ -1,0 +1,13 @@
+# title: Savings Part 4: PPF in 60 seconds
+# note: education only; figures are examples
+[Scene | phone, notebook and coins on a wooden desk]
+மாசம் 1,000 rupees. 15 years. அரசாங்கத்தோட திட்டம். PPF. || PPF: ₹1,000 a Month, 15 Years || big
+போட்ட பணம், 1,000 into 180, 1,80,000. || ₹1,000 × 180 = ₹1,80,000 || calc:1000*180=180000
+Example-க்கு 7.1% interest-னா, சுமார் 3.15 lakh ஆகும். || At 7.1%: about ₹3.15 Lakh || big
+நன்மை. அரசாங்கம் பின்னாடி இருக்கு. Interest-க்கு tax இல்ல. || Government Backed, Tax Free Interest || tick
+குறை. 15 years lock. நடுவுல கொஞ்சம் தான் எடுக்க முடியும். || 15 Year Lock, Limited Withdrawal || warn
+Rate-ஐ அரசாங்கம் 3 months-க்கு ஒரு முறை மாத்தலாம். || Rate Reviewed Every 3 Months || 
+ஒரு shortcut. ஒவ்வொரு மாசமும் 5-க்குள்ள போடுங்க. || Deposit Before the 5th || big
+5-க்கு அப்புறம் போட்டா, அந்த மாச interest அந்த பணத்துக்கு வராது. || After the 5th: No Interest that Month || warn
+நீண்ட goal-க்கு யோசிக்கலாம். Emergency-க்கு வேண்டாம். || Long Goals: Yes. Emergency: No || compare
+இதை save பண்ணுங்க. Tamil Fintech-ஐ follow பண்ணுங்க. || Save This || big

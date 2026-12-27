@@ -1,0 +1,158 @@
+# title: ஒரு முறை படிச்சா 3 Exams-க்கும் Use ஆகும்! 5 Common Topics | NISM
+# desc: V-A, XV, VIII மூணு exams-லயும் வர்ற basics: share vs bond, market participants, risk and return, compounding, taxes and investor safety.
+# short: 1-4,41-54
+# src: https://www.nism.ac.in/ ; https://investor.sebi.gov.in/
+[Hook | three books on a desk joined with one thread]
+3 exams. 3 workbooks. நூத்துக்கணக்கான pages. பார்த்தாலே பயமா இருக்கும். || 3 Exams, 3 Workbooks || big
+ஆனா ஒரு secret சொல்லட்டுமா? 3 books-லயும் ஒரே 5 topics திரும்ப திரும்ப வருது. || Same 5 Topics in All 3 || big
+அந்த 5-ஐ முதல்ல படிச்சா, 3 exams-க்கும் foundation ready. || Learn 5, Use in 3 Exams || 
+Building கட்டுறதுக்கு முன்னாடி அடித்தளம் போடுற மாதிரி. || Foundation First || 
+This is Jeeva, welcome to Tamil Fintech! || Tamil Fintech || big
+இது ஒரு educational video மட்டும் தான். எந்த share-ஐயும் recommend பண்ணல. || Educational Video Only || 
+இன்னைக்கு நாம 5 things பார்க்கப் போறோம். || Today: 5 Things || big
+(gap)
+Number 1, share, bond. || Share and Bond || list:1
+(gap)
+Number 2, market-ல யார் யார் இருக்காங்க. || Market People || list:2
+(gap)
+Number 3, risk, return. || Risk and Return || list:3
+(gap)
+Number 4, compounding. || Compounding || list:4
+(gap)
+Number 5, investor safety. || Investor Safety || list:5
+(gap)
+[1 Share bond | tea shop with a partner shaking hands, and a lender with a paper]
+Number 1. Share, bond. ஒரு tea கடை கதையா பார்க்கலாம். || Share and Bond || big
+குமாருக்கு tea கடை போட 1 lakh rupees வேணும். அவர்கிட்ட பணம் இல்ல. 2 வழி இருக்கு. || Kumar Needs ₹1 Lakh || 
+First வழி. நண்பர் 1 lakh கொடுக்கிறார். கடையில பாதி owner ஆகிடுறார். இது தான் share, equity. || Friend Becomes Owner = Share || compare
+Second வழி. பக்கத்து வீட்டுக்காரர் 1 lakh கடன் கொடுக்கிறார். வருஷம் 8% interest. இது தான் bond, debt. || Neighbour Lends at 8% = Bond || compare
+இப்போ கடை லாபம் 1 lakh வந்தா? Bond வச்சவருக்கு 8% தான், 8,000 rupees. || Bond: ₹1,00,000 × 8% = ₹8,000 || calc:100000*0.08=8000
+Interest போக மிச்சம் 92,000. அதுல பாதி, owner நண்பருக்கு 46,000 rupees பங்கு. || (1,00,000 − 8,000) ÷ 2 = ₹46,000 || calc:92000/2=46000
+இந்த example-ல குமார் ரெண்டு வழியும் use பண்ணிருக்கார்னு வச்சுக்கோங்க. || Kumar Used Both Ways || 
+கடை நஷ்டம் ஆனா? கடன் கொடுத்தவருக்கு முதல்ல பணம் கொடுக்கணும். Owner கடைசியா தான் வாங்குவார். || Loss? Lender First, Owner Last || flow
+ஞாபகம் வச்சுக்க. Share, owner. Bond, lender. || Share = Owner, Bond = Lender || big
+Company மூடும்போது பணம் வாங்குற queue-ல, share holder தான் கடைசி ஆள். Exam-ல இந்த order கேட்கலாம். || Shareholder is Last in the Queue || tick
+[Primary secondary | new car showroom and a used car lot]
+இதோட சேர்ந்த இன்னொரு exam favourite. Primary market, secondary market. || Primary vs Secondary Market || big
+Showroom-ல புது car வாங்கினா, பணம் company-க்கு போகும். அது primary market. IPO இந்த மாதிரி தான். || New Car = Primary = IPO || compare
+அதே car-ஐ ஒருத்தர் இன்னொருத்தருக்கு வித்தா? பணம் company-க்கு போகாது, அந்த owner-க்கு தான். அது secondary market. || Used Car = Secondary = Exchange || compare
+தினமும் NSE, BSE-ல நடக்கிறது secondary market. நீங்க வாங்குற பணம் company-க்கு போகுதுனு நினைச்சா, அது தப்பு. || Daily Trading = Secondary || tick
+[Face value | old share certificate and price tag]
+அடுத்து, face value, market value. || Face Value vs Market Value || big
+Face value, share மேல எழுதியிருக்கிற விலை. 10 rupees, 5 rupees, 1 rupee மாதிரி. || Face Value: Printed Price || 
+Market value, இன்னைக்கு அதை வாங்க நீங்க கொடுக்கிற விலை. || Market Value: Today's Price || 
+Dividend percentage எப்பவும் face value மேல தான் சொல்லுவாங்க. இது தான் exam trap. || Dividend % is on Face Value || warn
+Example, face value 10. Market price 500. Dividend 50%. எவ்வளவு கிடைக்கும்? || Face ₹10, Price ₹500, Dividend 50% || quiz:?
+(gap)
+250 இல்ல! 10-ல 50%, 5 rupees தான். || 10 × 50% = ₹5 || calc:10*0.50=5
+5 divided by 500, 1%. இதுக்கு பேரு dividend yield. || Dividend Yield: 5 ÷ 500 = 1% || calc:5/500=0.01
+50% dividend-னு news வந்தா, இப்போ நீங்க ஏமாற மாட்டீங்க. || "50% Dividend" = only 1% Here || big
+[2 Participants | busy market street, seen as a chain of shops]
+Number 2. Market-ல யார் யார் இருக்காங்க? ஒரு காய்கறி market-ஐ நினைச்சுக்கோங்க. || Who is in the Market? || big
+(gap)
+Exchange. NSE, BSE. இது அந்த market building. வாங்குறவங்களும் விக்கிறவங்களும் சந்திக்கிற இடம். || Exchange = Market Building || list
+(gap)
+Broker. உங்க order-ஐ அந்த building உள்ள கொண்டு போறவர். || Broker = Takes Your Order Inside || list
+(gap)
+Depository. NSDL, CDSL. உங்க shares-ஐ பத்திரமா வச்சிருக்கிற locker room. || Depository = Locker Room || list
+(gap)
+Clearing corporation. நீங்க பணம் கொடுத்தா share வரும், share கொடுத்தா பணம் வரும்னு guarantee பண்றவங்க. || Clearing Corporation = Settlement Guarantee || list
+(gap)
+SEBI. எல்லாரும் rules-ஐ follow பண்றாங்களானு பார்க்கிற police மாதிரி. || SEBI = Rule Keeper || list
+இதை ஞாபகம் வச்சுக்க ஒரு trick. பணம் போற வழி. நீங்க, broker, exchange, clearing, depository. || You → Broker → Exchange → Clearing → Depository || flow
+இப்போ share market-ல settlement T plus 1. அதாவது Monday வாங்கினா, Tuesday-ல account-க்கு வரும். நடுவுல holiday இருந்தா ஒரு நாள் தள்ளும். || T+1: Buy Monday, Get Tuesday || tick
+[3 Risk | two roads, one flat, one hilly]
+Number 3. Risk, return. 3 exams-லயும் இது கண்டிப்பா இருக்கும். || Risk and Return || big
+Return கணக்கு simple. கிடைச்ச லாபம் divided by போட்ட பணம். || Return = Gain ÷ Money Put In || big
+100 rupees-க்கு வாங்கி, 110-க்கு வித்துட்டீங்க. நடுவுல dividend 2 rupees. || Buy 100, Sell 110, Dividend 2 || 
+10 plus 2, 12. 12 divided by 100, equal to 12%. || (10 + 2) ÷ 100 = 12% || calc:12/100=0.12
+Dividend-ஐ விட்டுட்டு 10%-னு போடுறது தான் common mistake. || Don't Forget the Dividend || warn
+இப்போ risk. 2 funds. ரெண்டும் average 10% return. || 2 Funds, Both 10% Average || big
+Fund A, 9%, 10%, 11%. Fund B, minus 10%, 10%, plus 30%. || A: 9, 10, 11. B: −10, 10, 30 || compare
+Check பண்ணலாம். Minus 10 plus 10 plus 30, equal to 30. Divided by 3, 10. Average ஒண்ணு தான். || (−10 + 10 + 30) ÷ 3 = 10% || calc:30/3=10
+ஆனா பயணம் ஒண்ணா? A, highway மாதிரி. B, மலை road மாதிரி. || A = Highway, B = Hill Road || compare
+இந்த ஏற்ற இறக்கத்தை அளக்கிற number பேரு standard deviation. அதிகமா இருந்தா, ஆட்டம் அதிகம். || Standard Deviation = How Much it Swings || big
+[Two risks | umbrella seller and ice cream seller side by side]
+Risk-ல 2 types இருக்கு. ஒரு கடை கதை. || 2 Types of Risk || big
+ஒரே தெருவுல 2 கடை. ஒண்ணு குடை கடை. இன்னொண்ணு ice cream கடை. || Umbrella Shop, Ice Cream Shop || compare
+மழை வந்தா, ice cream கடைக்கு மட்டும் நஷ்டம். இது unsystematic risk. ஒரு company-க்கு மட்டும் வர்ற பிரச்சனை. || One Company's Problem = Unsystematic || list:1
+Full lockdown வந்தா? ரெண்டு கடையும் மூடணும். இது systematic risk. எல்லாருக்கும் வர்ற பிரச்சனை. || Everyone's Problem = Systematic || list:2
+ரெண்டு கடையிலயும் பங்கு வச்சிருந்தா, மழையும் பிரச்சனை இல்ல, வெயிலும் பிரச்சனை இல்ல. இது தான் diversification. || Own Both = Diversification || tick
+ஆனா diversification, unsystematic risk-ஐ மட்டும் தான் குறைக்கும். Lockdown-ஐ குறைக்க முடியாது. || Diversification Cuts Unsystematic Only || warn
+Shortcut. S for systematic, S for system. Full system-க்கே வர்றது. || S = Whole System || big
+[4 Compounding | snowball rolling down a hill growing]
+Number 4. Compounding. Interest மேல interest. || Compounding || big
+10,000 rupees. 10%. 3 years. Simple interest-னா, 1,000 into 3, 3,000. || Simple: ₹1,000 × 3 = ₹3,000 || calc:1000*3=3000
+Compound-ல பார்க்கலாம். First year, 11,000. || Year 1: ₹11,000 || calc:10000*1.1=11000
+Second year, 11,000 into 1.1, 12,100. || Year 2: ₹12,100 || calc:11000*1.1=12100
+Third year, 12,100 into 1.1, 13,310. || Year 3: ₹13,310 || calc:12100*1.1=13310
+3,310 minus 3,000, extra 310 rupees. சின்னதா தெரியுதா? || Extra: ₹310 || calc:3310-3000=310
+30 years விடுங்க. Simple-ல மொத்தம் 40,000. Compound-ல சுமார் 1,74,494! || 30 Years: ₹40,000 vs ₹1,74,494 || compare
+பணம் அதே. Rate அதே. Time தான் difference. || Same Money, Same Rate. Time Wins || big
+Simple-ல, உங்க பணம் மட்டும் வேலை செய்யுது. Compound-ல, உங்க பணம் சம்பாதிச்ச பணமும் சேர்ந்து வேலை செய்யுது. || Your Money + Its Earnings Both Work || 
+இதை தலைகீழா பண்ணா, present value. 3 years கழிச்சு வர்ற 13,310, இன்னைக்கு எவ்வளவு மதிப்பு? || Reverse it = Present Value || big
+13,310 divided by 1.331, equal to 10,000. || 13,310 ÷ 1.331 = ₹10,000 || calc:13310/1.331=10000
+Research Analyst exam-ல DCF-னு ஒரு பெரிய topic வரும். அதோட விதை இது தான். || This is the Seed of DCF || tick
+[Tax | rupee coin cut into slices like a cake]
+Bonus topic. Tax. இது 3 exams-லயும் ஏதாவது ஒரு இடத்துல வரும். || Bonus: Tax || big
+Share-ஐ வாங்கின விலையை விட அதிகமா வித்தா, அந்த லாபத்துக்கு பேரு capital gain. || Profit on Sale = Capital Gain || 
+அதை எவ்வளவு நாள் வச்சிருந்தீங்கங்கிறதை பொறுத்து 2 types. || 2 Types by Time || big
+Listed share-ஐ 12 months-க்குள்ள வித்தா, short term. 12 months-க்கு மேல வச்சிருந்து வித்தா, long term. || Listed Share: 12 Months is the Line || compare
+பொதுவா long term-க்கு tax கம்மி. பொறுமையா இருக்கிறவங்களுக்கு ஒரு discount மாதிரி. || Patience = Lower Tax || 
+Tax rate-ஐ அரசாங்கம் மாத்திட்டே இருப்பாங்க. அதனால exam workbook-ல இருக்கிற rate-ஐ மட்டும் follow பண்ணுங்க. || Rates Change. Follow Your Workbook || warn
+Rate-ஐ tax unit வரும்போது, ஒரு தனி video-ல full-ஆ calculate பண்ணலாம். || Full Tax Lesson Later || 
+[Indian market numbers | thermometer beside a basket of vegetables]
+இன்னொரு bonus. Index. Nifty 50, Sensex. News-ல தினமும் கேக்குறோம். || Bonus: Index || big
+Index-னா என்ன? ஒரு class-ஓட average mark மாதிரி. || Index = Class Average || compare
+ஒரு student 90 எடுத்தாலும், class average 60-னா, class சுமாரா தான் படிக்குதுனு அர்த்தம். || One Star, Average Class || 
+Nifty-ல 50 companies. Sensex-ல 30 companies. || Nifty: 50, Sensex: 30 || compare
+ஆனா இது simple average இல்ல. பெரிய company-க்கு அதிக weight. || Bigger Company, More Weight || tick
+Example, 2 companies. A-க்கு 80% weight, B-க்கு 20% weight. A plus 1%, B minus 2%. || A: 80%, +1%. B: 20%, −2% || compare
+A கொடுக்கிறது, 0.8 into 1, plus 0.8%. || 0.8 × 1 = +0.8% || calc:0.8*1=0.8
+B கொடுக்கிறது, 0.2 into minus 2, minus 0.4%. || 0.2 × (−2) = −0.4% || calc:0.2*2=0.4
+மொத்தம், plus 0.4%. B அதிகமா decrease ஆனாலும், index increase ஆகுது! || Index: +0.4% || calc:0.8-0.4=0.4
+அதனால தான் சில நாள், Nifty plus-ல இருக்கும், ஆனா உங்க share minus-ல இருக்கும். || Nifty Plus, Your Share Minus? Now You Know || big
+இந்த weighted average கணக்கு, 3 exams-லயும் வேற வேற பேர்ல வரும். || Weighted Average: Used in All 3 || tick
+[5 Safety | umbrella over a small stack of coins]
+Number 5. Investor safety. || Investor Safety || big
+(gap)
+First, KYC. உங்க அடையாளத்தை verify பண்றது. இது இல்லாம account இல்ல. || KYC: Identity Check || list:1
+(gap)
+Second, registration check. உங்களுக்கு advice கொடுக்கிறவர் SEBI-ல registered-ஆனு SEBI website-ல பாருங்க. || Check SEBI Registration || list:2
+(gap)
+Third, complaint. பிரச்சனைனா முதல்ல company கிட்ட. அவங்க சரி பண்ணலனா, SCORES-ங்கிற SEBI portal. || Company First, then SCORES || flow
+Exam-லயும் real life-லயும் ஒரு line. Guaranteed return-னு யாராவது share market-ல சொன்னா, அது red flag. || "Guaranteed Return" = Red Flag || warn
+[Order types | two shopping lists on a counter]
+கடைசியா ஒரு சின்ன practical topic. Market order, limit order. || Market Order vs Limit Order || big
+Market order-னா, இப்போ என்ன விலையோ அதுக்கு உடனே வாங்குறது. Auto-ல ஏறி, meter போடுங்கனு சொல்ற மாதிரி. || Market Order: Buy Now, Any Price || compare
+Limit order-னா, நான் 100 rupees-க்கு மேல கொடுக்க மாட்டேன்னு சொல்றது. || Limit Order: My Price or Nothing || compare
+Market order-ல வேகம் கிடைக்கும், விலை உறுதி இல்ல. Limit order-ல விலை உறுதி, ஆனா கிடைக்கும்னு உறுதி இல்ல. || Speed or Price: Pick One || big
+Research Analyst, Derivatives, ரெண்டு exam-லயும் இது உதவும். || Useful for XV and VIII || tick
+[Bull bear | bull and bear figures made of clay on a shelf]
+Bull, bear. News-ல தினமும் வரும் 2 words. || Bull and Bear || big
+Bull கொம்பால மேல தூக்கும். Market increase. || Bull Lifts Up = Increase || compare
+Bear கையால கீழ அடிக்கும். Market decrease. || Bear Hits Down = Decrease || compare
+இனி மறக்கவே மறக்காது! || Never Forget Again || tick
+[Quiz | question paper and pencil]
+3 questions. நீங்க முதல்ல பதில் சொல்லுங்க. || 3 Quick Questions || big
+(gap)
+Question 1. Company-ஓட owner யாரு? A, Bond holder. B, Share holder. || Owner? A Bond Holder, B Share Holder || quiz:B
+(gap)
+Answer B. Share holder. || Answer: B || tick
+(gap)
+Question 2. 200 rupees-க்கு வாங்கி, 210-க்கு வித்து, 10 rupees dividend. Return எவ்வளவு? || Buy 200, Sell 210, Dividend 10 || quiz:10%
+(gap)
+10 plus 10, 20. Divided by 200, 10%. || 20 ÷ 200 = 10% || calc:20/200=0.10
+(gap)
+Question 3. Shares-ஐ electronic-ஆ பத்திரமா வச்சிருக்கிறது யாரு? || Who Holds Shares Safely? || quiz:Depository
+(gap)
+Depository. NSDL, CDSL. || Depository: NSDL, CDSL || tick
+[Summary | five building blocks stacked]
+Summary. Share, owner. Bond, lender. || Share = Owner, Bond = Lender || list:1
+Broker, exchange, clearing, depository, SEBI. || Market Chain || list:2
+Return-ல dividend-ஐ சேருங்க. Standard deviation, ஆட்டத்தோட அளவு. || Return + Risk || list:3
+Compounding-ல time தான் hero. || Time = Hero || list:4
+Registration check, SCORES. || Stay Safe || list:5
+அடுத்த video-ல, Mutual Fund exam, Unit 1. பணத்தை சேமிச்சா ஏழை ஆகிடுவீங்களா? Calculator-ஓட பார்க்கலாம். || Next: Mutual Fund Unit 1 || 
+3 questions-ல எத்தனை correct? Comment பண்ணுங்க. || Your Score out of 3? || big
+இது ஒரு educational video மட்டும் தான். Subscribe and Follow பண்ண மறக்காதீங்க. Thank you! || Subscribe & Follow || big

@@ -1,0 +1,12 @@
+# title: Loan Part 4: Loan app warning signs
+# note: education only; rates are examples
+[Scene | loan paper, calculator and coins on a wooden desk]
+5 minutes-ல loan. Documents வேண்டாம். இப்படி message வந்துச்சா? || Loan in 5 Minutes? || big
+நில்லுங்க. 4 danger signs சொல்றேன். || 4 Danger Signs || warn
+Sign 1. Phone contacts, photos-க்கு permission கேக்கும். Loan-க்கு அது எதுக்கு? || Asks for Your Contacts and Photos || list:1
+Sign 2. பணம் கொடுக்கிறதுக்கு முன்னாடியே fees கேக்கும். || Asks for a Fee First || list:2
+Sign 3. எந்த bank, இல்ல NBFC கொடுக்குதுனு பேரே இருக்காது. || No Bank or NBFC Name || list:3
+Sign 4. 7 days-ல திருப்பி கொடுக்கணும். 5,000 கேட்டா, 3,500 தான் கைக்கு வரும். || Get ₹3,500, Repay ₹5,000 || list:4
+1,500 divided by 3,500, 43%. அதுவும் ஒரே வாரத்துல! || 1,500 ÷ 3,500 = 43% in a Week! || calc:1500/3500=0.43
+ஏற்கனவே மாட்டி, மிரட்டுறாங்களா? பயந்து இன்னும் பணம் கட்டாதீங்க. 1930-க்கு call பண்ணுங்க. || Threatened? Call 1930 || big
+இது cyber crime helpline. இதை உங்க family group-க்கு இன்னைக்கே அனுப்புங்க. || Share with Your Family Today || tick

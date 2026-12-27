@@ -1,0 +1,98 @@
+# title: Emergency Fund: Why "3 to 6 Months" Is the Wrong First Question
+# desc: How to size, build and store an emergency fund, with the cost of not having one. Educational only.
+# short: 1-5,17-27
+# src: https://www.consumerfinance.gov/an-essential-guide-to-building-an-emergency-fund/ ; https://www.fdic.gov/resources/deposit-insurance
+[Hook | broken water heater, water spreading on a floor]
+Your water heater dies on a Tuesday. The replacement is twelve hundred dollars. || Water Heater: $1,200 || big
+Neighbor A pays from savings. Total cost, twelve hundred. || Neighbor A: $1,200 || compare
+Neighbor B uses a credit card at twenty two percent, and pays fifty a month. || Neighbor B: Card at 22%, $50 a Month || compare
+Neighbor B needs about thirty two months, and pays roughly four hundred dollars extra. || +$396 and 32 Months || big
+Same heater. Same Tuesday. One of them had a boring little account. || One Boring Account || 
+This is Jeeva, welcome to Wallet and Wall Street. This is education, not financial advice. || Wallet & Wall Street || big
+[The number | sticky note with 3 to 6 crossed out]
+You've heard the rule. Save three to six months of expenses. || "3 to 6 Months" || big
+It's a fine goal. It's a terrible starting point. || Good Goal, Bad Start || compare
+If you spend three thousand a month, six months is eighteen thousand dollars. || $3,000 × 6 = $18,000 || calc:3000*6=18000
+If you save one hundred a month, that's one hundred eighty months. Fifteen years. || $18,000 ÷ $100 = 180 Months || calc:18000/100=180
+No wonder people quit before they start. || No Wonder People Quit || warn
+So let's use a ladder instead. Three rungs. || Use a Ladder || big
+[Ladder | wooden ladder against a wall, three wide rungs]
+(gap)
+Rung one. One surprise. Five hundred to a thousand dollars. || Rung 1: One Surprise, $500 to $1,000 || list:1
+A tire, a tooth, an urgent flight. Small emergencies are the most common ones. || A Tire, a Tooth, a Flight || 
+(gap)
+Rung two. One month of needs. Not one month of spending. || Rung 2: One Month of Needs || list:2
+Needs means rent, food, power, insurance, transport, minimum debt payments. || Rent, Food, Power, Insurance, Transport || list
+Let's say you spend three thousand, but only twenty one hundred of it is needs. || Spend $3,000. Needs $2,100 || compare
+Your target just dropped by nine hundred a month. || $3,000 − $2,100 = $900 Less || calc:3000-2100=900
+Six months is now twelve thousand six hundred. Not eighteen thousand. || $2,100 × 6 = $12,600 || calc:2100*6=12600
+(gap)
+Rung three. Your personal number. And it isn't the same for everyone. || Rung 3: Your Own Number || list:3
+[Your number | scorecard with four rows]
+Start at three months. Then add one month for every yes. || Start at 3. Add 1 for Each Yes || big
+(gap)
+Do you depend on one income? Add one. || One Income? +1 || list:1
+(gap)
+Does your pay change from month to month? Add one. || Irregular Pay? +1 || list:2
+(gap)
+Does anyone depend on you? Kids, parents. Add one. || Dependents? +1 || list:3
+(gap)
+Would your job be hard to replace quickly? Add one. || Hard Job to Replace? +1 || list:4
+A two income couple with steady jobs might land on three. || Two Steady Incomes: 3 Months || compare
+A freelancer with two kids might land on six or seven. || Freelancer with Kids: 6 to 7 || compare
+It's a rough guide. But now the number has a reason behind it. || A Number with a Reason || tick
+[Build | jar with coins and a phone showing a transfer]
+How do you build it without feeling it? Four moves. || Build it in 4 Moves || big
+(gap)
+Move one. Automate a small amount on payday. Twenty five dollars a week is thirteen hundred a year. || $25 × 52 = $1,300 || calc:25*52=1300
+That's rung one, finished in less than a year. || Rung 1 Done in Under a Year || tick
+(gap)
+Move two. Bank the money you didn't plan on. A refund, a bonus, cash gifts. Try half. || Save Half of Any Windfall || list:2
+(gap)
+Move three. When a bill ends, keep paying it, to yourself. || Bill Ended? Pay Yourself || list:3
+Car paid off? If that was three hundred a month, that's thirty six hundred a year. || $300 × 12 = $3,600 || calc:300*12=3600
+(gap)
+Move four. Give the account a boring name. Do not touch works surprisingly well. || Name it "Do Not Touch" || list:4
+[Where | bank building beside a mattress]
+Where should the money live? It has three jobs. Safe, reachable, and not too reachable. || Safe, Reachable, Not Too Reachable || list
+A high yield savings account usually fits. Check for F D I C insurance, or N C U A at a credit union. || FDIC or NCUA Insured || tick
+The standard coverage is two hundred fifty thousand dollars, per depositor, per bank, per ownership category. || Covered up to $250,000 || 
+What about the interest? Ten thousand dollars at four percent earns about four hundred a year. || $10,000 × 4% = $400 || calc:10000*0.04=400
+At a tenth of a percent, it earns ten dollars. || $10,000 × 0.1% = $10 || calc:10000*0.001=10
+Same safety. Same money. Three hundred ninety dollars apart. || $390 Difference || calc:400-10=390
+Rates move, so compare before you open one. || Rates Change. Compare || 
+Why not stocks? Because layoffs and market drops like to arrive together. || Why Not Stocks? || big
+If your ten thousand becomes seven thousand the same month you lose your job, that isn't a safety net. || $10,000 → $7,000 at the Worst Time || warn
+[Debt | scale with a card on one side and a jar on the other]
+Now the big argument. Save first, or pay off the card first? || Save or Pay Debt? || big
+Do the math. Savings earn four. The card charges twenty two. || Earn 4%, Pay 22% || compare
+On paper, the card wins by eighteen points. || 22% − 4% = 18% || calc:22-4=18
+But with zero savings, the next flat tire goes right back on the card. || No Savings = Back on the Card || warn
+So a common middle path is, rung one first. Then attack the expensive debt. Then climb the rest. || Rung 1 → Debt → Rungs 2 and 3 || flow
+And if your job matches retirement contributions, think twice before giving up that match. || Keep the Employer Match || tick
+[Real cost | receipt pile sorted into two stacks]
+Let me show you how to find your needs number in five minutes. || Find Your Needs Number || big
+Open last month's statement. Mark each line with an N or a W. Need, or want. || N = Need, W = Want || compare
+Rent, N. Groceries, N. Streaming, W. Eating out, W. || Rent N, Groceries N, Streaming W || list
+Now add only the N's. That's one month. || Add Only the N's || tick
+Then add the bills that hide. Car insurance twice a year, say six hundred dollars. || Hidden Bills: $600 Twice a Year || 
+Twelve hundred a year, divided by twelve, is one hundred a month. || $1,200 ÷ 12 = $100 || calc:600*2/12=100
+Leave that out, and your fund runs dry a month too early. || Don't Forget the Hidden Bills || warn
+[Tiers | three glass jars, different sizes]
+Once you have a few months saved, you can split it. || Split it into Two || big
+Keep about one month where you can reach it today. || 1 Month: Reach it Today || list:1
+Put the rest where it takes a day or two, and earns more. || The Rest: 1 to 2 Days Away || list:2
+That small delay is a feature. It stops a bad night from becoming a shopping cart. || A Small Delay Protects You || big
+[What counts | concert ticket next to a car battery]
+One more thing. What counts as an emergency? Use three questions. || Is it an Emergency? || big
+Is it unexpected? Is it necessary? Is it urgent? || Unexpected, Necessary, Urgent || list
+A dead car battery, three yeses. || Car Battery: 3 Yes || tick
+Holiday gifts? December comes every year. That's a plan, not an emergency. || Holiday Gifts: Plan for it || warn
+And if you use the fund, don't feel guilty. That's what it's for. Just start refilling it. || Used it? Good. Refill it || big
+[Close | calm kitchen, new water heater]
+So forget six months for today. || Forget 6 Months for Today || big
+Ask one thing. If something broke tonight, could I cover five hundred dollars without a card? || Could You Cover $500 Tonight? || big
+If not, set up one small transfer before you go to bed. Even ten dollars. || One Small Transfer, Tonight || tick
+Which rung are you on? Zero, one, two, or three? No judgment. || Rung 0, 1, 2 or 3? || big
+Next time, a fifteen year mortgage against a thirty. The answer isn't what most people expect. || Next: 15 vs 30 Year Mortgage || 
+Subscribe, and I'll see you there. || Subscribe || big

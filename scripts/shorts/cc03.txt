@@ -1,0 +1,12 @@
+# title: Credit Card Part 3: ATM cash withdrawal
+# note: education only; card rates are examples
+[Scene | credit card and calculator on a wooden desk]
+Credit card வச்சு ATM-ல 10,000 rupees எடுத்தீங்களா? அங்க 3 meters ஓட ஆரம்பிக்கும்! || Credit Card at an ATM? || big
+Meter 1. Cash advance fee. Example-க்கு 2.5%, ஆனா minimum 500 rupees. || Fee: 2.5% or Minimum ₹500 || list:1
+10,000 into 2.5%, 250 தான். ஆனா minimum 500 கட்டணும். || 2.5% = ₹250, but You Pay ₹500 || calc:10000*0.025=250
+Meter 2. Interest. Shopping மாதிரி free days கிடையாது. எடுத்த first day-ல இருந்தே. || Interest from Day 1 || list:2
+1 month-க்கு 3.5%, 350 rupees. || ₹10,000 × 3.5% = ₹350 || calc:10000*0.035=350
+Meter 3. இது ரெண்டுக்கும் 18% GST. 850 into 0.18, 153 rupees. || GST: ₹850 × 18% = ₹153 || calc:850*0.18=153
+மொத்தம் 1,003 rupees. 10,000-க்கு, ஒரே மாசத்துல 10%! || 500 + 350 + 153 = ₹1,003 || calc:500+350+153=1003
+உங்க card-ல rate வேற மாதிரி இருக்கலாம். ஆனா idea ஒண்ணு தான். ATM-க்கு debit card, shopping-க்கு credit card. || ATM = Debit Card || tick
+இதை credit card வச்சிருக்கிற ஒரு friend-க்கு அனுப்புங்க. || Send to a Friend || big

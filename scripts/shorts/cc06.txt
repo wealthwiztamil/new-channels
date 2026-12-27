@@ -1,0 +1,13 @@
+# title: Credit Card Part 6: Reward points value
+# note: education only; figures are examples
+[Scene | phone, notebook and coins on a wooden desk]
+10,000 reward points இருக்கு. அது 10,000 rupees-ஆ? || 10,000 Points = ₹10,000? || big
+இல்ல! ஒரு point-ஓட மதிப்பு card-க்கு card மாறும். || Point Value Differs by Card || warn
+Example-க்கு, 1 point 25 paise. || Example: 1 Point = 25 Paise || 
+10,000 into 0.25, 2,500 rupees. || 10,000 × 0.25 = ₹2,500 || calc:10000*0.25=2500
+இப்போ, 150 rupees செலவுக்கு 2 points-னு வச்சுப்போம். || 2 Points for Every ₹150 || 
+2 into 0.25, 50 paise. 0.50 divided by 150, 0.33%! || ₹0.50 ÷ ₹150 = 0.33% || calc:0.50/150=0.0033
+அதாவது, 1 lakh செலவு பண்ணா, 333 rupees தான் கிடைக்கும். || Spend ₹1 Lakh, Get ₹333 || calc:100000*0.0033=333
+Points-க்காக extra செலவு பண்ணாதீங்க. அது bank-க்கு தான் reward! || Never Spend Extra for Points || warn
+ஆனா இருக்கிற points-ஐ விட்டுடாதீங்க. Expiry date பாருங்க. || Check the Expiry Date || tick
+உங்க card-ல எத்தனை points இருக்கு? இன்னைக்கே பாருங்க. || Check Your Points Today || big

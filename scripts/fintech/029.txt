@@ -1,0 +1,182 @@
+# title: மாசம் 10,000 வேணும். IDCW-ஆ, SWP-யா? | NISM V-A Unit 8 Part 3
+# desc: NISM Series V-A Unit 8 part 3: IDCW versus SWP tax with numbers, ELSS lock-in and deduction, NRI TDS, clubbing for spouse and children, transmission after death, for Tax Year 2026-27, plus practice questions.
+# short: 1-7,14-32
+# src: https://www.tatamutualfund.com/blogs/equity-mutual-fund-taxation-2026-stcg-ltcg-and-dividend-income-explained ; https://www.aaptaxlaw.com/international/nri-mutual-fund-capital-gains-tds-tax.html ; https://fermor.in/blogs/mutual-fund-taxation-india
+[Hook | two water taps on the same tank]
+ஒரு அம்மா. Equity fund-ல 10 lakh. மாசம் 10,000 வேணும். || ₹10 Lakh in a Fund. Needs ₹10,000 a Month || big
+வழி 1, வருஷத்துக்கு 36,000 tax. || Way 1: Tax ₹36,000 a Year || calc:120000*0.30=36000
+வழி 2, வருஷத்துக்கு tax, zero! || Way 2: Tax ₹0! || big
+அதே fund. அதே பணம். அதே மாசம் 10,000. || Same Fund, Same Money || compare
+ரெண்டும் சட்டப்படி சரி. அப்போ difference என்ன? || Both Legal. What's Different? || quiz:?
+(gap)
+குழாய் வேற! IDCW ஒரு குழாய், SWP ஒரு குழாய். || Two Different TAPS! || big
+This is Jeeva, welcome to Tamil Fintech! || Tamil Fintech || big
+இது ஒரு educational video மட்டும் தான். Tax advice இல்ல. || Educational Only, not Tax Advice ||
+NISM Series 5A, Unit 8, part 3. || Unit 8, Part 3 || big
+இன்னைக்கு நாம 5 things பார்க்கப் போறோம். || Today: 5 Things || big
+(gap)
+Number 1, IDCW, SWP. || IDCW vs SWP || list:1
+(gap)
+Number 2, ELSS. || ELSS || list:2
+(gap)
+Number 3, NRI. || NRI || list:3
+(gap)
+Number 4, குடும்பம். மனைவி, குழந்தை, வாரிசு. || Family: Spouse, Child, Heir || list:4
+(gap)
+Number 5, exam questions. || Exam Questions || list:5
+(gap)
+[1 Taps | tank with labels, two taps, one with a tax meter]
+Number 1. முதல் குழாய். IDCW. || Tap 1: IDCW || big
+Fund house எப்போ கொடுக்கணும்னு நினைக்கிறாங்களோ, அப்போ கொடுப்பாங்க. || They Decide When and How Much || list:1
+வந்த பணம் முழுசும், உங்க வருமானம். உங்க slab-ல tax. || The WHOLE Amount is Taxed at Your Slab || list:2
+1 lakh 20 thousand, 30% slab. 36,000. || ₹1,20,000 × 30% = ₹36,000 || calc:120000*0.30=36000
+ஒரு வேடிக்கை. அந்த பணம் உங்க சொந்த முதலா கூட இருக்கலாம். அதுக்கும் tax! || Even if it's Your Own Capital! || warn
+ரெண்டாவது குழாய். SWP. Systematic Withdrawal Plan. || Tap 2: SWP || big
+நீங்க சொல்ற தேதியில, நீங்க சொல்ற பணத்துக்கு, units-ஐ விப்பாங்க. || YOU Choose the Date and Amount || list:1
+Tax, வந்த பணம் முழுசுக்கும் இல்ல. அதுல இருக்கிற லாபத்துக்கு மட்டும்! || Tax Only on the GAIN Inside || list:2
+[Maths | calculator, units being counted]
+Calculation. வாங்கினப்போ NAV 100. இப்போ 110. || Bought at ₹100, Now ₹110 || big
+10,000 rupees வேணும். எத்தனை units விக்கணும்? 90.9. || ₹10,000 ÷ ₹110 = 90.9 Units || calc:10000/110=90.9
+ஒவ்வொரு unit-லயும் லாபம் 10. மொத்தம் 909 rupees. || Gain: 90.9 × ₹10 = ₹909 || calc:90.9*10=909
+அப்போ 10,000-ல, 9,091 உங்க சொந்த முதல். Tax இல்ல! || ₹9,091 is Your Own Capital || calc:10000-909=9091
+வருஷத்துக்கு லாபம், சுமார் 10,900. || A Year's Gain: about ₹10,900 || calc:909*12=10908
+12 months தாண்டின units-னா, 1.25 lakh விலக்குக்குள்ள. Tax zero! || Over 12 Months: Within ₹1.25 L → ₹0! || big
+12 months-க்குள்ள வித்தா? 20%, சுமார் 2,180. || Under 12 Months: 20% = ₹2,182 || calc:10908*0.20=2182
+அப்பவும், 36,000-ஐ விட ரொம்ப கம்மி. || Still Far Less than ₹36,000 || compare
+வருஷங்கள் போக போக, unit-ல லாபம் கூடும். Tax-ம் கொஞ்சம் கூடும். || Later, More Gain per Unit, a Bit More Tax || compare
+[Warn | tank level going down with a red mark]
+ஆனா SWP-ல ஒரு ஆபத்து. || SWP's Danger || warn
+10 lakh-ல இருந்து, வருஷத்துக்கு 1 lakh 20 thousand. அது 12%! || ₹1.2 Lakh of ₹10 Lakh = 12% a Year! || calc:120000/1000000*100=12
+Fund அதை விட கம்மியா வளர்ந்தா, tank காலியாகும். || Grows Slower? The Tank Empties || warn
+Market விழும்போதும் எடுத்துட்டே இருந்தா, இன்னும் சீக்கிரம் காலியாகும். || Falling Market + Withdrawals = Faster || warn
+அதனால எவ்வளவு எடுக்கிறோம்-ங்கிறது தான், tax-ஐ விட முக்கியம்! || HOW MUCH You Take Matters More than Tax || big
+[Year five | calendar flipping five years, small table]
+5 years கழிச்சு SWP எப்படி இருக்கும்-னு பார்க்கலாம். || SWP After 5 Years || big
+Fund 9% வளருது-னு கற்பனை. மாசம் 6,000 தான் எடுக்கிறீங்க. || Fund Grows 9%, You Take ₹6,000 a Month || big
+வருஷத்துக்கு 72,000. 10 lakh-ல 7.2%. || ₹72,000 = 7.2% a Year || calc:72000/1000000*100=7.2
+வளர்ச்சி 9, எடுக்கிறது 7.2. Tank நிரம்பிட்டே இருக்கும்! || Growth 9% > Withdrawal 7.2%: Tank Rises || tick
+அதே மாசம் 10,000 எடுத்தா? 12%. வளர்ச்சியை விட அதிகம். சில வருஷத்துல காலியாகும். || ₹10,000 = 12%: Tank Empties in Years || warn
+அதனால ஒரு பொதுவான பேச்சு. வருஷத்துக்கு 4 to 6%-க்குள்ள எடுத்தா, பணம் நீண்ட நாள் நிக்க வாய்ப்பு அதிகம். || 4 to 6% a Year: Better Chance to Last || compare
+10 lakh-க்கு 5%, மாசம் சுமார் 4,167. || ₹10 Lakh × 5% ÷ 12 = ₹4,167 || calc:1000000*0.05/12=4167
+மாசம் 10,000 வேணும்னா, 5%-ல, 24 lakh வேணும். || ₹10,000 a Month at 5% Needs ₹24 Lakh || calc:10000*12/0.05=2400000
+இது ஒரு guarantee இல்ல. ஒரு கணக்கு மட்டும். || Not a Guarantee, Just Maths || warn
+[Which | two cards side by side with ticks]
+அப்போ IDCW யாருக்கும் வேண்டாமா? || Is IDCW Useless? || quiz:Not Always
+(gap)
+வருமானம் கம்மியா, tax slab zero-ல இருக்கிறவங்களுக்கு, tax difference இல்ல. || Zero Slab? No Tax Difference || compare
+ஆனா எவ்வளவு வரும், எப்போ வரும்-னு தெரியாது. வராமலும் போகலாம். || But Amount and Date aren't Assured || warn
+Milk packet மாதிரி தினமும் வேணும்னா SWP. பக்கத்து வீட்டு மாங்காய் மாதிரி, வரும்போது சந்தோஷம்னா IDCW! || SWP = Daily Milk. IDCW = Neighbour's Mangoes! || compare
+[2 ELSS | locked piggy bank with three on the lock]
+Number 2. ELSS. Tax மிச்சம் பண்ற equity fund. || ELSS: Tax Saving Equity Fund || big
+3 years பூட்டு. எல்லா tax saving வழிகள்லயும் இது தான் குறைஞ்ச lock. || 3 Year Lock || list:1
+வருஷத்துக்கு 1 lakh 50 thousand வரைக்கும் deduction. ஆனா பழைய regime-ல மட்டும்! || Up to ₹1.5 Lakh: OLD Regime Only! || list:2
+புது regime-ல இருந்தா? இந்த பரிசு இல்ல. || New Regime: No Deduction || warn
+பழைய regime, 30% slab. 1.5 lakh-க்கு எவ்வளவு மிச்சம்? || Old Regime, 30%: Saves? || quiz:₹45,000
+(gap)
+45,000. || ₹1,50,000 × 30% = ₹45,000 || calc:150000*0.30=45000
+Exam trap. SIP-ல போட்டா, ஒவ்வொரு மாசத்துக்கும் தனி 3 years பூட்டு! || SIP: Each Instalment Has its Own 3 Years! || warn
+January 2027-ல போட்டது, January 2030-ல தான் திறக்கும். December 2027-ல போட்டது? December 2030. || Dec 2027 SIP → Opens Dec 2030 || flow
+வெளிய வரும்போது tax? Equity rule தான். 12.5%, 1.25 lakh விலக்கு. || Exit: Normal Equity Rules || tick
+பழைய 80C, புது சட்டத்துல section 123. Number மட்டும் மாறியிருக்கு. || Old 80C = New Section 123 || compare
+[ELSS compare | three lockers with different numbers]
+ELSS-ஐ மத்த வழிகளோட ஒப்பிடலாம். || ELSS vs Others || big
+Tax saving FD, 5 years பூட்டு. வட்டி நிலையானது. || Tax Saving FD: 5 Years, Fixed || list:1
+PPF, 15 years. அரசு உத்தரவாதம், வட்டிக்கு tax இல்ல. || PPF: 15 Years, Tax Free Interest || list:2
+ELSS, 3 years. ஆனா market risk. குறையவும் செய்யும்! || ELSS: 3 Years, but Market Risk! || list:3
+Lock கம்மி-ங்கிறதால மட்டும் ELSS-ஐ வாங்காதீங்க. 3 years-ல நஷ்டத்துல கூட இருக்கலாம். || Short Lock isn't Safety || warn
+இன்னொரு கேள்வி. பழைய regime-ஆ, புது regime-ஆ? || Old Regime or New? || big
+பழசுல கழிவுகள் அதிகம். புதுசுல rate கம்மி. || Old: Deductions. New: Lower Rates || compare
+Income tax website-ல ஒரு free calculator இருக்கு. ரெண்டையும் போட்டு பாருங்க. || Use the Free Calculator on the Tax Site || tick
+Tax-ஐ மிச்சம் பண்ண மட்டும் முதலீடு பண்ணாதீங்க. Goal தான் முதல்ல! || Goal First, Tax Second || big
+[3 NRI | passport and a plane beside a fund form]
+Number 3. NRI. வெளிநாட்டுல இருக்கிற நம்ம ஆட்கள். || NRI || big
+Tax rate, நம்மளை மாதிரி தான். ஆனா ஒரு பெரிய difference. TDS! || Same Rates, but TDS! || big
+நாம units-ஐ வித்தா, முழு பணமும் கைக்கு வரும். Tax-ஐ நாம அப்புறம் கட்டுவோம். || Resident: Full Money, Pay Tax Later || compare
+NRI வித்தா, fund house முதல்லயே பிடிச்சிட்டு தான் கொடுக்கும். || NRI: Cut First, Then Paid || compare
+Equity short term, 20%. Long term, 12.5%. || Equity: 20% / 12.5% || list:1
+Debt, 30%. || Debt: 30% || list:2
+கூடவே surcharge, 4% cess. || + Surcharge + 4% Cess || list:3
+Debt லாபம் 1 lakh. 30%, அதுக்கு 4% cess. 31,200. || ₹1 Lakh Debt Gain: ₹31,200 TDS || calc:100000*0.30*1.04=31200
+அதிகமா பிடிச்சிருந்தா? Return file பண்ணி திருப்பி வாங்கலாம். || Too Much Cut? File and Claim || tick
+சில நாடுகளோட ஒப்பந்தம் இருக்கு. DTAA. அதுல இன்னும் குறையலாம். || DTAA may Lower it || tick
+[4 Family | family tree with arrows and rupee signs]
+Number 4. குடும்பம். 3 rules. || Family: 3 Rules || big
+(gap)
+First, மனைவி பேர்ல பணம் கொடுத்து fund வாங்கினா? லாபம் உங்க கணக்குல தான் வரும். Clubbing. || Gift to Spouse, Gain is YOURS: Clubbing || list:1
+(gap)
+Second, சின்ன குழந்தை பேர்ல? அதிக வருமானம் இருக்கிற பெற்றோர் கணக்குல சேரும். || Minor Child: Added to the Higher Earner || list:2
+18 வயசு ஆனதும், அது அவங்க கணக்கு. || After 18: Their Own || compare
+(gap)
+Third, ஒருத்தர் இறந்து, வாரிசுக்கு units போனா? அந்த நேரத்துல tax இல்ல. || Heir Gets Units: No Tax Then || list:3
+வாரிசு அப்புறம் விக்கும்போது? பழைய owner வாங்கின date, விலை தான் கணக்கு. || When Sold: Original Date and Cost || tick
+அப்பா 2020-ல 50-க்கு வாங்கினார். பொண்ணு 2027-ல 120-க்கு விக்கிறாங்க. ஒரு unit லாபம், 70. Long term. || ₹120 − ₹50 = ₹70, Long Term || calc:120-50=70
+அதனால அப்பாவோட பழைய statement-ஐ பத்திரமா வைங்க. || Keep Dad's Old Statements! || tick
+[Heir steps | folder with four papers on a table]
+வாரிசுக்கு units மாத்த என்னென்ன papers வேணும்? || Papers for Transfer to an Heir || big
+(gap)
+First, இறப்பு சான்றிதழ். || Death Certificate || list:1
+(gap)
+Second, வாரிசோட KYC, bank விவரம். || Heir's KYC and Bank Details || list:2
+(gap)
+Third, transmission request form. Nominee இருந்தா, இது போதும். வேலை சீக்கிரம் முடியும். || Transmission Form: Quick if There's a Nominee || list:3
+(gap)
+Nominee இல்லனா? வாரிசு சான்றிதழ், இன்னும் பல papers. மாசக்கணக்குல ஆகலாம். || No Nominee: Legal Heir Papers, Months || warn
+அதனால இன்னைக்கு 2 minutes. உங்க app-ல nominee போட்டிருக்கா-னு பாருங்க. || 2 Minutes Today: Check Your Nominee || big
+[Role | son abroad on a video call with a distributor]
+Role play. || Role Play || big
+(gap)
+Customer. நான் Dubai-ல இருக்கேன். இந்தியாவுல இருக்கும்போது வாங்கின fund-ஐ என்ன பண்றது? || "I Moved to Dubai. My Old Funds?" || quiz:Update KYC
+(gap)
+பதில். முதல்ல KYC-ல உங்க status-ஐ NRI-னு மாத்தணும் sir. Bank account-ம் NRO ஆகணும். || "Change KYC to NRI, Bank to NRO" || tick
+(gap)
+Customer. மாத்தலனா என்ன ஆகும்? || "And if I Don't?" || quiz:Trouble
+(gap)
+பதில். சட்டப்படி தப்பு. விக்கும்போதும் சிக்கல் வரும். Units-ஐ விக்க வேண்டிய அவசியம் இல்ல, தகவலை மாத்தினா போதும். || "No Need to Sell. Just Update" || tick
+[HUF | family sitting around one account book]
+Exam-ல வர்ற இன்னொரு word. HUF. Hindu Undivided Family. || HUF || big
+ஒரு குடும்பத்தையே, சட்டம் ஒரு தனி நபர் மாதிரி பார்க்கும். தனி PAN! || The Family = a Separate Person, Own PAN || flow
+குடும்ப தலைவர், Karta-னு பேர். அவர் தான் கையெழுத்து. || The Head Signs: the "Karta" || list:1
+HUF பேர்லயும் mutual fund வாங்கலாம். || An HUF can Buy Funds Too || tick
+ஆனா HUF folio-வுக்கு nominee போட முடியாது. Exam trap! || No Nominee in an HUF Folio: Exam Trap! || warn
+[SWP mistakes | tank with three small leaks labelled]
+SWP-ல பண்ற 3 தப்புகள். || 3 SWP Mistakes || warn
+(gap)
+First, போட்ட அடுத்த மாசமே ஆரம்பிக்கிறது. Exit load-ம், 20% tax-ம் வரும். || Starting Next Month: Load + 20% Tax || list:1
+12 months காத்திருந்தா, ரெண்டும் தப்பும். || Wait 12 Months: Both Avoided || tick
+(gap)
+Second, முழு பணத்தையும் small cap-ல வச்சு, SWP எடுக்கிறது. || SWP from Small Caps || list:2
+(gap)
+Third, விலைவாசி ஏற்றத்தை மறக்கிறது. இன்னைக்கு 10,000, 12 years-ல 20,000 மாதிரி. || Forgetting Inflation || list:3
+6% விலைவாசியில, double ஆக 12 years. 72 by 6! || 72 ÷ 6 = 12 Years to Double || calc:72/6=12
+அதனால, 2 years செலவுக்கு வேண்டியதை, liquid மாதிரி இடத்துல தனியா வைக்கிறவங்க இருக்காங்க. || Some Keep 2 Years' Needs Aside in Safer Funds || compare
+Market விழுந்தா, அதுல இருந்து எடுப்பாங்க. Equity-ஐ தொட மாட்டாங்க. || In a Fall, They Use That, not Equity || tick
+[5 Questions | bell and exam paper]
+Number 5. Exam questions. || Exam Time! || big
+(gap)
+Question 1. IDCW-க்கு residents-க்கு TDS, எவ்வளவுக்கு மேல? || Q1. IDCW TDS Above? || quiz:₹10,000
+(gap)
+வருஷத்துக்கு 10,000. Rate, 10%. || ₹10,000 a Year, 10% || tick
+(gap)
+Question 2. ELSS SIP. March 2027-ல போட்டது, எப்போ எடுக்கலாம்? || Q2. ELSS SIP of March 2027: When? || quiz:March 2030
+(gap)
+March 2030. || March 2030 || tick
+(gap)
+Question 3. SWP. வாங்கினது 40, இப்போ 50. 20,000 எடுத்தா, லாபம் எவ்வளவு? || Q3. SWP: ₹40 → ₹50, Withdraw ₹20,000. Gain? || quiz:₹4,000
+(gap)
+400 units into 10. 4,000. || 400 Units × ₹10 = ₹4,000 || calc:20000/50*10=4000
+(gap)
+Question 4. NRI, equity, 8 months. TDS rate? || Q4. NRI, Equity, 8 Months: TDS? || quiz:20%
+(gap)
+20%, கூடவே surcharge, cess. || 20% + Surcharge + Cess || tick
+(gap)
+Question 5. கணவர் கொடுத்த பணத்துல, மனைவி fund வாங்கினா, லாபம் யார் கணக்குல? || Q5. Husband's Gift, Wife's Fund: Whose Income? || quiz:Husband
+(gap)
+கணவர். Clubbing. || Husband: Clubbing || tick
+[Close | mother filling a glass from the second tap, smiling]
+Summary. IDCW முழுசுக்கும் tax. SWP லாபத்துக்கு மட்டும். || IDCW: All Taxed. SWP: Only the Gain || compare
+ELSS, ஒவ்வொரு SIP-க்கும் 3 years. || ELSS: 3 Years Each || list
+NRI, முதல்லயே TDS. || NRI: TDS First || list
+இது educational video மட்டும் தான். Tax-க்கு உங்க auditor, முதலீட்டுக்கு SEBI registered adviser. || Educational Only. Ask Your CA and a SEBI Adviser ||
+உங்க fund-ல IDCW-ஆ, Growth-ஆ? Statement-ஐ பார்த்து comment பண்ணுங்க. || IDCW or Growth? || big
+அடுத்த video-ல, Unit 8 test, அதோட 30 videos-ஓட grand finale! || Next: Unit 8 Test and Grand Finale! ||
+Subscribe and Follow பண்ண மறக்காதீங்க. Thank you! || Subscribe & Follow || big

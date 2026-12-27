@@ -1,0 +1,226 @@
+# title: AMC ஓடிட்டா உங்க பணம் என்ன ஆகும்? 5 காவலர்கள்! | NISM V-A Unit 3
+# desc: NISM Series V-A Unit 3: legal structure of mutual funds in India. Sponsor, trust, trustees, AMC, custodian, RTA with the 2026 regulations, a temple festival story, practice questions.
+# short: 1-6,20-34
+# src: https://www.nism.ac.in/curriculum-mutual-fund-distributors/ ; https://elplaw.in/wp-content/uploads/2026/03/SEBI-Revamps-and-Replaces-Its-30-Year-Old-Regulations-for-Mutual-Funds-2.pdf ; https://www.policyedge.in/p/sebi-notifies-mutual-funds-regulations
+[Hook | dark office at night with an empty chair, vault glowing]
+நீங்க 5 lakh rupees, ஒரு mutual fund-ல போட்டிருக்கீங்க. ஒரு நாள் அந்த company-ஏ மூடிட்டாங்க! || Your Fund Company Shuts Down! || big
+உங்க 5 lakh போச்சா? || Is Your ₹5 Lakh Gone? || quiz:?
+(gap)
+இல்ல! ஏன்னா உங்க பணம், அந்த company-ஓட பெட்டியில இருக்கவே இல்ல. || No! It was Never in Their Box || big
+அது வேற ஒருத்தர் கிட்ட பத்திரமா இருக்கு. அவரை இன்னொருத்தர் பார்த்துட்டு இருக்கார். || Someone Else Holds it. Another Watches || flow
+இந்த காவல் system-ஐ இன்னைக்கு ஒரு கோவில் திருவிழா கதையா பார்க்கலாம். || A Temple Festival Story || big
+This is Jeeva, welcome to Tamil Fintech! || Tamil Fintech || big
+இது ஒரு educational video மட்டும் தான். எந்த fund-ஐயும் recommend பண்ணல. || Educational Video Only || 
+NISM Series 5A, Unit 3. Legal structure of mutual funds. || Unit 3: Legal Structure || big
+இன்னைக்கு நாம 4 things பார்க்கப் போறோம். || Today: 4 Things || big
+(gap)
+Number 1, 5 காவலர்கள். || 5 Guards || list:1
+(gap)
+Number 2, AMC உள்ள யார் யார்? || Inside the AMC || list:2
+(gap)
+Number 3, company மாறினா என்ன ஆகும்? || When a Company Changes || list:3
+(gap)
+Number 4, exam questions. || Exam Questions || list:4
+(gap)
+[Story | village temple festival, donation box and committee]
+Number 1. ஒரு ஊர் திருவிழா. ஊர் மக்கள் எல்லாரும் பணம் போடுறாங்க. || A Village Festival Fund || big
+அந்த பணத்தை யார் கையில கொடுக்கிறது? ஒரே ஆள் கிட்ட கொடுத்தா? ஆபத்து! || All with One Person? Risky! || warn
+அதனால, வேலையை அஞ்சு பேருக்கு பிரிச்சு கொடுத்தாங்க. || So They Split the Work || big
+[Sponsor | wealthy elder starting the festival]
+(gap)
+First, sponsor. திருவிழாவை ஆரம்பிச்சு வைக்கிற பெரியவர். || Sponsor: the One who Starts it || list:1
+Mutual fund-ல, fund house-ஐ ஆரம்பிக்கிற company. || The Company that Starts the Fund House || 
+யார் வேணாலும் ஆக முடியாது. SEBI தகுதி பார்க்கும். || SEBI Checks Eligibility || tick
+Financial services-ல குறைஞ்சது 5 years அனுபவம், லாபம், net worth எல்லாம் வேணும். || 5 Years' Experience, Profit, Net Worth || list
+AMC-ஓட net worth-ல குறைஞ்சது 40%, sponsor போடணும். || Sponsor Puts at Least 40% || big
+AMC net worth 50 crore-னா, 50 into 40%, 20 crore. || ₹50 Cr × 40% = ₹20 Crore || calc:50*0.40=20
+2026 rules-ல இன்னொரு வழியும் இருக்கு. அந்த அனுபவம் இல்லனா, AMC-ல 150 crore net worth வைக்கணும். || No Track Record? ₹150 Crore Net Worth || compare
+[Trust | locked box with a public notice]
+(gap)
+Second, trust. பணம் போடுற உண்டியல். || Trust: the Donation Box || list:2
+இது யாரோட சொந்தமும் இல்ல. மக்களுக்காக வச்சிருக்கிறது. || Belongs to the People || big
+Mutual fund, சட்டப்படி ஒரு trust. Indian Trusts Act-ல உருவாக்கப்படுது. || A Mutual Fund is Legally a Trust || tick
+அதனால தான், company-க்கு கடன் இருந்தாலும், அந்த கடன்காரங்க உங்க பணத்தை தொட முடியாது. || The Company's Lenders can't Touch it || big
+[Trustees | five watchful elders seated at a table]
+(gap)
+Third, trustees. உண்டியல் சாவியை கண்காணிக்கிற ஊர் பெரியவங்க. || Trustees: Watch on Your Behalf || list:3
+இவங்க fund-ஐ நடத்த மாட்டாங்க. நடத்துறவங்க ஒழுங்கா நடத்துறாங்களானு பார்ப்பாங்க. || They don't Run it. They Watch it || compare
+இவங்கள்ல மூணுல ரெண்டு பங்கு, வெளி ஆட்களா இருக்கணும். Independent. || Two Thirds Independent || big
+9 trustees இருந்தா, 6 independent. || 9 Trustees → 6 Independent || calc:9*2/3=6
+2026 rule படி, தலைவரும் independent-ஆ தான் இருக்கணும். || Chairperson Independent Too || tick
+[AMC | cook and helpers preparing the festival meal]
+(gap)
+Fourth, AMC. திருவிழாவை உண்மையில நடத்துற குழு. || AMC: Runs the Show || list:4
+Fund manager இவங்க ஆள் தான். எந்த share, எந்த bond-னு முடிவு பண்றது இவங்க. || Fund Managers Work Here || 
+அதுக்கு ஒரு fees வாங்குவாங்க. ஆனா பணம் இவங்க கையில இல்ல! || Gets a Fee, not the Money! || big
+AMC board-ல குறைஞ்சது 50% independent. || AMC Board: at Least 50% Independent || big
+Shortcut. Trustee, 2 by 3. AMC, 1 by 2. || Trustee 2/3, AMC 1/2 || big
+[Custodian | strong room with labelled lockers]
+(gap)
+Fifth, custodian. Locker room காவலாளி. || Custodian: the Locker Guard || list:5
+Fund வாங்கின shares, bonds எல்லாம் இவங்க கிட்ட தான் பத்திரமா இருக்கும். || Holds the Shares and Bonds || 
+பொதுவா பெரிய banks. Sponsor-ஓட சொந்த ஆளா இருக்க கூடாது. || Usually Big Banks, Independent of the Sponsor || tick
+AMC சொன்னாலும், பணமும் share-ம் சரியா வந்தா தான் கொடுப்பாங்க. || Releases only Against Proper Settlement || flow
+[Memory | five festival people holding letters S T T A C]
+5-ஐ ஞாபகம் வச்சுக்க ஒரு shortcut. S T T A C. || S-T-T-A-C || big
+Sponsor ஆரம்பிப்பார். Trust வச்சிருக்கும். Trustee கண்காணிப்பார். AMC நடத்தும். Custodian பாதுகாப்பார். || Starts, Holds, Watches, Runs, Guards || flow
+Sivakasi Thatha Tea Aaththi Coffee கொடுத்தார்! || Sivakasi Thatha Tea Aaththi Coffee! || big
+இப்போ first question-க்கு வாங்க. AMC மூடினா? Trustees வேற AMC-யை நியமிப்பாங்க, இல்ல பணத்தை திருப்பி கொடுப்பாங்க. || AMC Shuts? Trustees Appoint Another or Return the Money || big
+ஆனா ஒண்ணு. Market விழுந்து வர்ற நஷ்டத்தை, இந்த அஞ்சு பேராலயும் தடுக்க முடியாது! || They Stop Theft, not Market Falls! || warn
+[Others | desk with registers, auditor's glasses, bank stamp]
+இன்னும் 3 helpers இருக்காங்க. || 3 More Helpers || big
+(gap)
+RTA. Registrar and transfer agent. யார் எவ்வளவு கொடுத்தாங்க-னு note எழுதுற கணக்குப்பிள்ளை. || RTA: Keeps Your Records || list:1
+உங்க statement, address மாத்துறது, எல்லாம் இவங்க வேலை. CAMS, KFintech-னு கேள்விப்பட்டிருப்பீங்க. || CAMS, KFintech || 
+(gap)
+Auditor. கணக்கு சரியா-னு check பண்றவர். AMC-க்கு ஒரு auditor, fund-க்கு வேற auditor. || Separate Auditors for AMC and Fund || list:2
+(gap)
+Fund accountant. தினமும் NAV கணக்கு போடுறவர். || Fund Accountant: Daily NAV || list:3
+[2 Inside AMC | office cutaway with different rooms]
+Number 2. AMC உள்ள போகலாம். || Inside the AMC || big
+(gap)
+CEO. மொத்த பொறுப்பு. || CEO || list:1
+(gap)
+CIO. Chief Investment Officer. எல்லா fund managers-க்கும் தலைவர். || CIO: Head of Fund Managers || list:2
+(gap)
+Dealer. Fund manager சொன்னதை வாங்குறவர், விக்கிறவர். || Dealer: Places the Orders || list:3
+(gap)
+Research analyst. Series 15 exam எழுதினவங்க இங்க வேலை பார்க்கலாம்! || Research Analysts || list:4
+(gap)
+Compliance officer. Rule மீறலையா-னு பார்க்கிறவர். || Compliance Officer: the Rule Keeper || list:5
+(gap)
+Risk officer. அதிகமா risk எடுக்கலையா-னு பார்க்கிறவர். || Risk Officer || list:6
+[AMFI | association board outside a building]
+ஒரு முக்கியமான குழப்பம். AMFI, SEBI ரெண்டும் ஒண்ணா? || AMFI = SEBI? || quiz:No
+(gap)
+இல்ல. SEBI, சட்டம் போடுற regulator. AMFI, fund companies சேர்ந்த சங்கம். || SEBI = Regulator, AMFI = Association || compare
+ARN number கொடுக்கிறது AMFI. ஆனா சட்ட அதிகாரம் SEBI கிட்ட. || ARN from AMFI, Law from SEBI || tick
+Cricket மாதிரி. Umpire SEBI. Players சங்கம் AMFI. || SEBI = Umpire, AMFI = Players' Body || compare
+[Independent why | referee from another town]
+இந்த independent-ங்கிற word ஏன் இவ்வளவு முக்கியம்? || Why "Independent"? || big
+உங்க ஊர் cricket match-க்கு, எதிர் team captain-ஓட அண்ணன் umpire-ஆ வந்தா ஒத்துப்பீங்களா? || Umpire = the Other Captain's Brother? || compare
+அதே தான். பார்க்கிறவரும், பார்க்கப்படுறவரும் சொந்தக்காரங்களா இருக்க கூடாது. || Watcher and Watched can't be Family || big
+[3 Change | shop board being changed, same kitchen inside]
+Number 3. உங்க fund house-ஐ இன்னொரு company வாங்கிடுச்சு. என்ன ஆகும்? || Your Fund House is Sold || big
+உங்க units அப்படியே இருக்கும். பேரு மாறலாம். || Your Units Stay || tick
+Fund-ஓட அடிப்படை குணம் மாறினா, உங்களுக்கு முன்னாடியே சொல்லணும். || Told in Advance if the Fund's Nature Changes || 
+அப்போ, exit load இல்லாம வெளிய போக ஒரு வாய்ப்பு கொடுப்பாங்க. || A Chance to Leave without Exit Load || big
+Hotel owner மாறி, menu-வும் மாறினா, சாப்பிடலாமா வேண்டாமா-னு நீங்க முடிவு பண்ற மாதிரி. || New Owner, New Menu: You Decide || compare
+[What if | three doors: AMC, custodian, market]
+இப்போ ஒரு what if round. ஒவ்வொரு ஆபத்துக்கும், யார் காவல்? || What If? Who Protects You? || big
+(gap)
+AMC பணத்தை எடுத்துட்டு ஓட நினைச்சா? || AMC Tries to Run with the Money? || quiz:Custodian
+(gap)
+முடியாது. Shares custodian கிட்ட. || Custodian Holds it || tick
+(gap)
+Fund manager, தன் சொந்தக்காரர் company-ல எல்லா பணத்தையும் போட்டா? || Manager Favours a Relative's Company? || quiz:Trustees
+(gap)
+Compliance officer, trustees பிடிப்பாங்க. ஒரு company-ல இவ்வளவு தான் போடலாம்னு limit-ம் இருக்கு. || Compliance, Trustees, Limits || tick
+(gap)
+உங்க units-ஐ வேற பேருக்கு மாத்தினா? || Units Moved to Another Name? || quiz:RTA
+(gap)
+RTA records, SMS, statement. அதனால SMS-ஐ படிக்காம delete பண்ணாதீங்க! || RTA Records + SMS: Read Them! || warn
+(gap)
+Market 20% விழுந்தா? || Market Falls 20%? || quiz:Nobody
+(gap)
+யாரும் இல்ல. அது உங்க risk profile பார்த்துக்க வேண்டியது. || No One. That's Your Risk Profile's Job || warn
+[MF Lite | small shop beside a big supermarket]
+ஒரு புது word. MF Lite. 2025, 2026 rules-ல வந்தது. || MF Lite: New || big
+Index fund, ETF மாதிரி passive funds மட்டும் நடத்துற fund house-க்கு, கொஞ்சம் easy-யான rules. || Only Passive Funds, Lighter Rules || 
+பெரிய supermarket-க்கு இருக்கிற எல்லா license-ம், ஒரு சின்ன பெட்டிக்கடைக்கு வேண்டாம். அதே மாதிரி. || Small Shop, Fewer Licences || compare
+இதனால போட்டி அதிகமாகி, செலவு குறைய வாய்ப்பு இருக்கு. || More Competition, Maybe Lower Costs || tick
+[SIF | three step staircase with labels]
+இன்னொண்ணு. SIF. Specialized Investment Fund. || SIF: Specialized Investment Fund || big
+Mutual fund-க்கும், பெரிய பணக்காரங்களோட PMS-க்கும் நடுவுல ஒரு படி. || Between Mutual Funds and PMS || compare
+குறைஞ்சது 10 lakh rupees போடணும். Strategy-யும் risk-ம் அதிகம். || Minimum ₹10 Lakh, Higher Risk || warn
+இதை விக்க தனி exam இருக்கு. Series 5D. அதை பத்தி பின்னாடி ஒரு video பார்க்கலாம். || Series V-D: a Later Video || tick
+[Story check | festival ground at night, box being counted]
+கதையை ஒரு முறை நீங்களே சொல்லி பாருங்க. நான் வேலையை சொல்றேன், நீங்க பேரை சொல்லுங்க. || I Say the Job, You Say the Name || big
+(gap)
+ஆரம்பிக்கிறவர்? || Starts it? || quiz:Sponsor
+(gap)
+Sponsor. || Sponsor || tick
+(gap)
+கண்காணிக்கிறவர்? || Watches it? || quiz:Trustee
+(gap)
+Trustee. || Trustee || tick
+(gap)
+நடத்துறவர்? || Runs it? || quiz:AMC
+(gap)
+AMC. || AMC || tick
+(gap)
+Locker காவலாளி? || Guards the Locker? || quiz:Custodian
+(gap)
+Custodian. 4-ம் சரியா? Super! || Custodian. All 4 Right? || tick
+[Real life | person checking a statement with a magnifier]
+இதை real life-ல எப்படி use பண்றது? 3 checks. || 3 Checks for You || big
+(gap)
+First, cheque-ஐ, UPI-யை fund பேருக்கு மட்டும் கொடுங்க. Agent பேருக்கு கொடுக்கவே கூடாது! || Pay only the Fund, Never the Agent! || warn
+(gap)
+Second, CAS. Consolidated account statement. எல்லா fund-ம் ஒரே statement-ல வரும். || CAS: All Funds in One Statement || list:2
+(gap)
+Third, nominee போட்டிருக்கீங்களா? இல்லனா இன்னைக்கே. || Nominee Added? || list:3
+[Money trail | arrows from a phone to a bank to a vault]
+உங்க 5,000 rupees போற பாதையை, படிப்படியா பார்க்கலாம். || Follow Your ₹5,000, Step by Step || big
+(gap)
+Step 1. உங்க bank-ல இருந்து, fund-ஓட தனி bank account-க்கு. AMC account-க்கு இல்ல! || To the FUND's Bank Account, not the AMC's || list:1
+(gap)
+Step 2. RTA, உங்க பேர்ல units எழுதுவார். || RTA Records Your Units || list:2
+(gap)
+Step 3. Fund manager, என்ன வாங்கணும்-னு சொல்வார். || Manager Decides What to Buy || list:3
+(gap)
+Step 4. Dealer, broker வழியா வாங்குவார். || Dealer Buys Through a Broker || list:4
+(gap)
+Step 5. Shares, custodian கிட்ட போய் சேரும். பணம் அங்க இருந்து போகும். || Shares to the Custodian, Money Paid Out || list:5
+(gap)
+Step 6. இரவு, fund accountant NAV கணக்கு போடுவார். || Accountant Calculates the NAV at Night || list:6
+இந்த 6 படியில, உங்க பணம் ஒரு முறை கூட fund manager-ஓட சொந்த கைக்கு போகல! || It Never Touches the Manager's Own Hands! || big
+[Role | grandmother asking, granddaughter drawing five people]
+Role play. உங்க பாட்டிக்கு விளக்குங்க! || Explain it to Your Grandma! || big
+(gap)
+பாட்டி. ஏமாத்துக்காரன் ஒருத்தன் போன தடவை chit fund-ல என் பணத்தை எடுத்துட்டு ஓடிட்டான். இதுவும் அப்படி தானே? || "A Chit Fund Man Ran Away. Same Thing?" || quiz:No
+(gap)
+நீங்க. இல்ல பாட்டி. அங்க பணம் ஒரே ஆள் கிட்ட இருந்துச்சு. இங்க, வாங்குறவர் வேற, வச்சிருக்கிறவர் வேற, பார்க்கிறவர் வேற. || "Here the Buyer, the Holder and the Watcher are Different" || tick
+(gap)
+பாட்டி. அப்போ பணம் குறையவே குறையாதா? || "So it Never Falls?" || quiz:It can
+(gap)
+நீங்க. திருட முடியாது பாட்டி. ஆனா சந்தை விழுந்தா குறையும். || "It can't be Stolen, but it can Fall" || compare
+Registered chit funds-ம் இருக்கு. ஆனா அதுக்கு தனி சட்டம். பதிவு பண்ணாததுல போடாதீங்க. || Registered Chits Exist Too. Avoid Unregistered Ones || warn
+[Fake check | phone search with a blue tick question]
+ஒரு app உண்மையான fund house-ஆ-னு எப்படி check பண்றது? || Is That App Real? 3 Checks || big
+(gap)
+First, SEBI website-ல registered mutual funds list-ல பேர் இருக்கா? || On SEBI's List? || list:1
+(gap)
+Second, பணம் யார் பேருக்கு போகுது? தனி நபர் பேரா இருந்தா, நிறுத்துங்க! || Paying a Person's Name? STOP! || list:2
+(gap)
+Third, வாங்கின பிறகு, RTA-ல இருந்து SMS, statement வருதா? || SMS and Statement from the RTA? || list:3
+[4 Questions | question paper and pencil]
+Number 4. Exam questions. || Exam Questions || big
+(gap)
+Question 1. Shares-ஐ பத்திரமா வச்சிருக்கிறது யாரு? || Who Holds the Shares? || quiz:Custodian
+(gap)
+Custodian. || Custodian || tick
+(gap)
+Question 2. Trustee company board-ல independent எவ்வளவு? || Trustee Board Independent? || quiz:2/3
+(gap)
+மூணுல ரெண்டு பங்கு. || Two Thirds || tick
+(gap)
+Question 3. AMC net worth 80 crore-னா, sponsor பங்கு குறைஞ்சது? || AMC ₹80 Cr. Sponsor Minimum? || quiz:₹32 Cr
+(gap)
+80 into 40%, 32 crore. || ₹80 Cr × 40% = ₹32 Crore || calc:80*0.40=32
+(gap)
+Question 4. உங்க address மாத்த யாரு கிட்ட போகணும்? A, Custodian. B, RTA. || Change of Address? A Custodian, B RTA || quiz:B
+(gap)
+Answer B. || Answer: B || tick
+(gap)
+Question 5. AMC சரியா வேலை பண்ணுதானு கண்காணிக்கிறது யாரு? || Who Watches the AMC? || quiz:Trustees
+(gap)
+Trustees. || Trustees || tick
+[Summary | festival ground, five people smiling, box locked]
+Summary. S T T A C. ஆரம்பி, வை, பாரு, நடத்து, காப்பாத்து. || S-T-T-A-C || list:1
+Trustee 2 by 3, AMC 1 by 2, sponsor 40%. || 2/3, 1/2, 40% || list:2
+SEBI umpire, AMFI சங்கம். || SEBI Umpire, AMFI Association || list:3
+Numbers புது 2026 regulations படி. உங்க workbook version-ஐயும் பாருங்க. || 2026 Rules. Check Your Workbook || warn
+அடுத்த video-ல Unit 4. உங்க உரிமைகள், SEBI rules, complaint எப்படி கொடுக்கிறது. || Next: Your Rights || 
+இந்த அஞ்சு பேர்ல முக்கியமானவர் யாரு? Comment பண்ணுங்க. || Most Important Guard? || big
+இது ஒரு educational video மட்டும் தான். Subscribe and Follow பண்ண மறக்காதீங்க. Thank you! || Subscribe & Follow || big

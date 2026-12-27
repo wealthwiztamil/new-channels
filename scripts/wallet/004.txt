@@ -1,0 +1,90 @@
+# title: Term vs Whole Life: What the Extra $4,000 a Year Really Buys
+# desc: How term and whole life insurance work, how much coverage to consider, the invest-the-difference math and its catch. Example prices. Educational only.
+# short: 1-5,28-37
+# src: https://content.naic.org/consumer/life-insurance.htm
+[Hook | two insurance folders on a desk, one thin and one thick]
+Two people, same age, same health, both buy five hundred thousand dollars of life insurance. || $500,000 Coverage Each || big
+One pays thirty dollars a month. The other pays about three hundred sixty. || $30 vs $360 a Month || compare
+Did the second person get ripped off? Not automatically. They bought a completely different machine. || Ripped Off? Or Different? || big
+Let's open both machines and see what's inside. || Let's Open Both || 
+These prices are examples. Yours depend on age, health, and the company. || Example Prices || 
+This is Jeeva, welcome to Wallet and Wall Street. This is education, not insurance advice. || Wallet & Wall Street || big
+[Term | umbrella by a front door]
+Start with term life. You pick a period. Ten, twenty, thirty years. || Term Life: 10, 20 or 30 Years || big
+If you die during that period, your family gets the money. Usually free of income tax. || Dies in the Term → Family is Paid || flow
+If you outlive it, the policy ends. You get nothing back. || Outlive it: Policy Ends || 
+People call that wasted money. But think about an umbrella. || Wasted? Think Umbrella || big
+If it never rains, you didn't waste the umbrella. You were covered. || You Were Covered || tick
+Thirty dollars times twelve is three hundred sixty a year. || $30 × 12 = $360 a Year || calc:30*12=360
+Over twenty years, seventy two hundred dollars. || $360 × 20 = $7,200 || calc:360*20=7200
+[Whole | safe box with a coin slot, inside view]
+Now whole life. It's built to last your entire life, as long as you keep paying. || Whole Life: Your Entire Life || big
+And there are two things inside. A death benefit, and a savings part called cash value. || Death Benefit + Cash Value || list
+Part of your premium pays for insurance. Part pays the company's costs. The rest builds cash value. || Insurance + Costs + Savings || flow
+You can borrow against that cash value. But an unpaid loan, plus interest, shrinks what your family receives. || Borrowing Shrinks the Payout || warn
+And here's what many buyers find out late. With most policies, when you die, the family gets the death benefit, not both. || Usually Not Both || warn
+Cash value also starts slowly. In the first years, it can be close to zero. || Early Years: Near Zero || warn
+If you cancel early, there may be a surrender charge. You could walk away with less than you paid in. || Cancel Early = Possible Loss || warn
+[Difference | two jars, one large pile of coins between them]
+Let's do the famous comparison. Buy term, and invest the difference. || Buy Term, Invest the Difference || big
+Whole life, three hundred sixty a month. Term, thirty. The difference is three hundred thirty. || $360 − $30 = $330 || calc:360-30=330
+Times twelve, that's three thousand nine hundred sixty dollars a year. || $330 × 12 = $3,960 a Year || calc:330*12=3960
+Suppose you invest that every month for twenty years, and average six percent. || 20 Years at 6% (Example) || 
+You'd have about one hundred fifty two thousand dollars. || About $152,000 || big
+You put in seventy nine thousand of that yourself. The rest is growth. || You Put In $79,200 || calc:3960*20=79200
+Sounds like an easy win for term. But there's a catch, and it's you. || The Catch is You || big
+The math only works if you really invest that three thirty. Every month. For twenty years. || Only if You Really Do it || warn
+If it quietly turns into takeout and gadgets, term gave you protection, and nothing else. || Spent it? No Savings || warn
+Also, six percent isn't guaranteed. Markets fall. Whole life grows slower, but parts of it are guaranteed by the insurer. || Not Guaranteed vs Partly Guaranteed || compare
+[Who | family at a table, older man reading papers]
+So who fits which? || Who Fits Which? || big
+(gap)
+Term often fits a need with an end date. Kids at home. Twenty years left on the mortgage. || Term: Need with an End Date || list:1
+(gap)
+Permanent coverage can fit a need that never ends. A child with lifelong disabilities. Certain estate plans. A business agreement. || Permanent: Need with No End || list:2
+Ask one question. When will nobody depend on my income anymore? || When Will Nobody Need My Income? || big
+If you can name a year, look at term first. If the honest answer is never, look at permanent options. || Can Name a Year? Term First || tick
+[How much | notepad with four letters written large]
+Next question. How much coverage? Use one word. DIME. || How Much? D-I-M-E || big
+(gap)
+D, debt. Car loans, cards, student loans. Say, thirty thousand. || Debt: $30,000 || list:D
+(gap)
+I, income. Your salary, times the years your family needs it. Sixty thousand, times ten. || Income: $60,000 × 10 = $600,000 || calc:60000*10=600000
+(gap)
+M, mortgage. What's left. Say, two hundred thousand. || Mortgage: $200,000 || list:M
+(gap)
+E, education. Say, one hundred thousand. || Education: $100,000 || list:E
+Add it up. Nine hundred thirty thousand. || Total: $930,000 || calc:30+600+200+100=930
+Now subtract what you already have. Savings of fifty thousand, and work coverage of one hundred twenty. || Minus $50,000 and $120,000 || 
+That leaves seven hundred sixty thousand. || $930,000 − $170,000 = $760,000 || calc:930-170=760
+It's an estimate, not a rule. But it beats picking a round number because it sounds nice. || Better than a Random Number || tick
+[Work | office badge on a desk]
+What about the free coverage from your job? Nice to have. Risky to rely on. || Coverage from Work || big
+It's often only one or two times your salary. And it usually ends when the job ends. || Ends When the Job Ends || warn
+[Length | calendar pages, child's height marks on a door frame]
+How long should the term be? Match it to the last bill, not to a round number. || How Long a Term? || big
+Your youngest is three. You want coverage until they turn twenty three. That's twenty years. || 23 − 3 = 20 Years || calc:23-3=20
+But the mortgage has twenty six years left. So twenty years leaves a six year hole. || 26 − 20 = 6 Year Gap || calc:26-20=6
+You could buy thirty years. Or stack two policies. || One 30 Year, or Stack Two || compare
+Stacking means, say, five hundred thousand for twenty years, plus two hundred fifty thousand for thirty. || $500,000 for 20 + $250,000 for 30 || 
+You're covered most when your family needs you most, and you stop paying for what you no longer need. || Covered Most When Needed Most || tick
+And buying younger is usually cheaper, because the price is based on your age and health on day one. || Younger = Usually Cheaper || 
+[Convert | bridge between two buildings]
+One feature to look for. Convertible term. || Convertible Term || big
+It lets you switch some or all of your term policy to permanent coverage later, with no new medical exam. || Switch Later, No New Exam || tick
+If your health changes, that option can be worth a lot. Check the deadline for using it. || Check the Deadline || warn
+[Traps | magnifying glass over a contract]
+Three traps before you sign. || 3 Traps || big
+(gap)
+One. Hiding a health condition to get a lower price. In the first two years, the insurer can review the application and may deny the claim. || Don't Hide Health Facts || list:1
+(gap)
+Two. Canceling the old policy before the new one is active. That gap is when life happens. || Never Leave a Gap || list:2
+(gap)
+Three. Not asking about commission. Permanent policies often pay the seller much more. That doesn't make them bad. It makes the question fair. || Ask: How are You Paid? || list:3
+Most states also give you a free look period, often ten days or more, to return a new policy for a refund. || Free Look Period: Return it || tick
+[Close | umbrella and safe side by side in evening light]
+So, term is an umbrella. Whole life is an umbrella attached to a safe. || Umbrella vs Umbrella + Safe || compare
+The safe isn't free. Just know what you're paying for it, and why. || Know What You Pay For || big
+Which one do you have? Term, whole, or not sure? One word in the comments. || Term, Whole, or Not Sure? || big
+Next time, the emergency fund. Is three months really enough? || Next: Emergency Fund || 
+Subscribe, and I'll see you there. || Subscribe || big

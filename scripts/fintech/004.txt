@@ -1,0 +1,168 @@
+# title: பணம் சேமிச்சா ஏழை ஆகிடுவீங்களா? Saving vs Investment | NISM V-A Module 1 Part 1
+# desc: NISM Series V-A Unit 1: Investors and their Financial Goals, Savings or Investments. Inflation calculation, Rule of 72, SMART goals, practice questions.
+# short: 1-5,33-43
+# src: https://www.nism.ac.in/curriculum-mutual-fund-distributors/
+[Hook | old steel almirah with a bundle of notes inside]
+ராஜா, 1 lakh rupees-ஐ பீரோவுல வச்சு பூட்டினார். 10 years-க்கு அப்புறம் திறந்து பார்த்தார். || ₹1 Lakh in the Almirah || big
+பணம் அப்படியே 1 lakh இருக்கு. ஒரு rupee கூட குறையல. || Still ₹1 Lakh || 
+ஆனா, அவர் பாதி பணத்தை இழந்துட்டார்! எப்படி? || He Lost almost Half! || big
+யாரும் திருடல. ஆனா ஒரு திருடன் தினமும் வந்துட்டு போனான். || A Thief came Every Day || 
+அந்த திருடன் யாருனு இன்னைக்கு calculator-ல பிடிக்கலாம். || Let's Catch Him || 
+This is Jeeva, welcome to Tamil Fintech! || Tamil Fintech || big
+இது ஒரு educational video மட்டும் தான். எந்த investment-ஐயும் நாம recommend பண்ணல. || Educational Video Only || 
+NISM Series 5A, Mutual Fund exam. இதுல 12 units இருக்கு. இன்னைக்கு Unit 1, Investment Landscape. Part 1. || Series V-A, Unit 1, Part 1 || big
+இன்னைக்கு நாம 4 things பார்க்கப் போறோம். || Today: 4 Things || big
+(gap)
+Number 1, financial goals. || Financial Goals || list:1
+(gap)
+Number 2, saving-க்கும் investment-க்கும் என்ன difference. || Saving vs Investment || list:2
+(gap)
+Number 3, inflation calculation. || Inflation Calculation || list:3
+(gap)
+Number 4, exam questions. || Exam Questions || list:4
+(gap)
+[1 Goals | family photo, school bag, house model on a table]
+Number 1. Financial goal-னா என்ன? || What is a Financial Goal? || big
+பணம் சேர்க்கணும், இது goal இல்ல. ஆசை. || "Save Money" is a Wish || 
+5 years-ல, பொண்ணோட college-க்கு, 10 lakh rupees வேணும். இது தான் goal. || ₹10 Lakh, 5 Years, College = Goal || tick
+Difference பாருங்க. Goal-ல 3 things இருக்கும். எதுக்கு, எவ்வளவு, எப்போ. || What For, How Much, When || list
+Exam-ல goals-ஐ time வச்சு 3 types-ஆ பிரிப்பாங்க. || 3 Types by Time || big
+Short term goal. சீக்கிரம் வேணும். Emergency fund, அடுத்த வருஷ insurance premium. || Short Term: Emergency Fund, Premium || list:1
+Medium term goal. சில வருஷத்துல. Car, வீட்டுக்கு down payment. || Medium Term: Car, Down Payment || list:2
+Long term goal. நிறைய வருஷம் கழிச்சு. பசங்க higher education, retirement. || Long Term: Education, Retirement || list:3
+இதை ஏன் பிரிக்கிறோம்? ஏன்னா, எப்போ பணம் வேணும்ங்கிறது தான், எங்க போடணும்னு முடிவு பண்ணும். || When You Need it → Where You Put it || flow
+3 months-ல வேணும்ங்கிற பணத்தை share-ல போட்டா என்ன ஆகும்? அந்த நேரத்துல market decrease ஆனா, நஷ்டத்துல எடுக்கணும். || Short Goal + Shares = Danger || warn
+20 years கழிச்சு வேணும்ங்கிற பணத்தை பீரோவுல வச்சா? அது ராஜா கதை தான். || Long Goal + Cash = Loss || warn
+[2 Saving vs investment | clay piggy bank beside a small plant in soil]
+Number 2. Saving, investment. நிறைய பேர் ரெண்டும் ஒண்ணுனு நினைக்கிறாங்க. || Saving ≠ Investment || big
+Saving-னா, சம்பளத்துல செலவு பண்ணாம மிச்சம் வைக்கிறது. || Saving = Money Not Spent || 
+Investment-னா, அந்த மிச்ச பணத்தை வளர வைக்கிறது. || Investment = Money Put to Grow || 
+விதை நெல் கதை தெரியுமா? அறுவடையில கொஞ்சம் நெல்லை சாப்பிடாம எடுத்து வைக்கிறது saving. || Seeds Kept Aside = Saving || compare
+அந்த நெல்லை மண்ணுல விதைக்கிறது investment. || Seeds Planted = Investment || compare
+விதைக்காம வச்சா? எலி சாப்பிடும், பூச்சி சாப்பிடும். பணத்துக்கு அந்த எலி தான் inflation. || The Rat = Inflation || big
+ஆனா விதைச்சா risk இருக்கு. மழை வராம போகலாம். அதனால தான் investment-ல risk-ம் சேர்ந்தே வரும். || Growth comes with Risk || warn
+Exam-க்கு ஒரு line. Saving முதல் step. Investment second step. Saving இல்லாம investment இல்ல. || Saving First, then Investment || flow
+[3 Inflation | tea glass with two price tags, old and new]
+Number 3. Inflation-னா என்ன? பொருட்களோட price, வருஷா வருஷம் increase ஆகுறது. || Inflation = Prices Increase || big
+10 years முன்னாடி ஒரு tea எவ்வளவு? இன்னைக்கு எவ்வளவு? அதே tea தான். அதே glass தான். || Same Tea, New Price || 
+Tea மாறல. உங்க பணத்தோட சக்தி decrease ஆகிடுச்சு. இதுக்கு பேரு purchasing power. || Purchasing Power Decreases || big
+இப்போ calculator எடுங்க. Example-க்கு, inflation வருஷத்துக்கு 6%-னு வச்சுக்கோங்க. || Example: Inflation 6% || 
+இன்னைக்கு 100 rupees-க்கு வாங்குற மளிகை சாமான். First year கழிச்சு எவ்வளவு? || Groceries Today: ₹100 || 
+100 into 1.06, equal to 106 rupees. || 100 × 1.06 = ₹106 || calc:100*1.06=106
+Second year, 106 into 1.06, equal to 112.36 rupees. || 106 × 1.06 = ₹112.36 || calc:106*1.06=112.36
+கவனிங்க. First year 6 rupees increase. Second year 6.36 rupees. Price மேல price ஏறுது. இது தான் compounding. || +6, then +6.36 = Compounding || compare
+இப்படியே 10 years போனா, 100 rupees பொருள் 179 rupees ஆகிடும். || After 10 Years: ₹179 || big
+Formula, present value into, 1 plus rate, power years. || Future = Present × (1 + r)^n || big
+இப்போ ராஜாவோட 1 lakh. 10 years-க்கு அப்புறம் அதோட உண்மையான மதிப்பு என்ன? || Raja's ₹1 Lakh after 10 Years? || 
+1 lakh divided by 1.79, equal to சுமார் 55,866 rupees. || 1,00,000 ÷ 1.79 = ₹55,866 || calc:100000/1.79=55866
+பார்த்தீங்களா? Note-ல 1 lakh. ஆனா அதை வச்சு, இன்னைய கணக்குல 56,000 rupees பொருள் தான் வாங்க முடியும். || Buys only ₹56,000 worth || big
+அந்த திருடன் பேரு தான் inflation. || The Thief = Inflation || big
+[Shortcut | pocket watch and a blackboard with number 72]
+இப்போ ஒரு super shortcut. Rule of 72. இதுக்கு calculator கூட வேண்டாம். || Rule of 72 || big
+72-ஐ rate-ஆல divide பண்ணுங்க. எத்தனை years-ல ரெண்டு மடங்கு ஆகும்னு தெரிஞ்சுடும். || 72 ÷ Rate = Years to Double || big
+Inflation 6%. 72 divided by 6, equal to 12. அதாவது 12 years-ல price double ஆகிடும். || 72 ÷ 6 = 12 Years || calc:72/6=12
+இதே rule பணம் வளர்றதுக்கும் use ஆகும். 8% interest-னா, 72 divided by 8, equal to 9 years. || 72 ÷ 8 = 9 Years || calc:72/8=9
+12% return கிடைச்சா, 72 divided by 12, 6 years. || 72 ÷ 12 = 6 Years || calc:72/12=6
+இது சரியான answer இல்ல, கிட்டத்தட்ட answer. ஆனா exam-ல option தேர்ந்தெடுக்க போதும். || Approximate, but Fast || tick
+ஞாபகம் வச்சுக்க, 72-ஐ ஒரு pizza மாதிரி நினைங்க. Rate எவ்வளவு பெருசோ, அவ்வளவு சீக்கிரம் pizza முடியும். || Bigger Rate, Faster Double || 
+[Real return | bank passbook and a grocery bag]
+அடுத்து, exam-லயும் real life-லயும் ரொம்ப முக்கியமான ஒண்ணு. Real return. || Real Return || big
+Bank FD-ல 7% interest கிடைக்குதுனு வச்சுப்போம். Inflation 6%. உங்களுக்கு உண்மையான லாபம் எவ்வளவு? || FD 7%, Inflation 6%. Real Gain? || 
+Simple-ஆ, 7 minus 6, equal to 1%. || 7 − 6 = About 1% || calc:7-6=1
+Exact formula-ல, 1.07 divided by 1.06, minus 1. அது 0.94%. || (1.07 ÷ 1.06) − 1 = 0.94% || calc:1.07/1.06=1.0094
+இதுல tax-ஐயும் கழிச்சா, சில பேருக்கு real return minus-ல கூட போகலாம். || After Tax: may be Minus || warn
+அதனால, எவ்வளவு interest-னு மட்டும் கேக்காதீங்க. Inflation போக எவ்வளவுனு கேளுங்க. || Ask: How Much After Inflation? || big
+[Goal maths | envelope with money, wall calendar]
+இப்போ goal-க்கு மாசம் எவ்வளவு சேமிக்கணும்னு ஒரு calculation. || How Much Every Month? || big
+ஒரு phone வாங்கணும். 24,000 rupees. 12 months-ல வேணும். || Phone: ₹24,000 in 12 Months || 
+24,000 divided by 12, equal to 2,000 rupees. மாசம் 2,000 எடுத்து வச்சா போதும். || 24,000 ÷ 12 = ₹2,000 a Month || calc:24000/12=2000
+இதே phone-ஐ EMI-ல வாங்கினா? Interest-ம் processing fee-ம் சேரும். முன்னாடியே plan பண்ணா, அந்த extra பணம் உங்களுக்கு மிச்சம். || Plan First, Save the Interest || tick
+பெரிய goal-க்கு இந்த simple division பத்தாது. ஏன்னா பணமும் வளரும், price-ம் வளரும். || Big Goals: Both Grow || 
+அதுக்கு SIP calculation இருக்கு. அதை பின்னாடி வர்ற video-ல full-ஆ பார்க்கலாம். || SIP Maths: Coming Later || 
+[SMART | whiteboard with five blank boxes]
+நல்ல goal எழுத ஒரு memory trick. SMART. 5 letters. || SMART Goal || big
+(gap)
+S, Specific. எதுக்குனு தெளிவா இருக்கணும். || S: Specific || list:S
+(gap)
+M, Measurable. எவ்வளவுனு number இருக்கணும். || M: Measurable || list:M
+(gap)
+A, Achievable. உங்க income-ல முடியணும். Salary 20,000 rupees. அதுல 25,000 rupees save பண்ண முடியாது. || A: Achievable || list:A
+(gap)
+R, Relevant. உங்க குடும்பத்துக்கு உண்மையாவே தேவையா? || R: Relevant || list:R
+(gap)
+T, Time bound. எப்போனு date இருக்கணும். || T: Time Bound || list:T
+இப்போ சொல்லுங்க. வீடு வாங்கணும். இது SMART goal-ஆ? || "Buy a House". SMART? || quiz:No
+(gap)
+இல்ல. 8 years-ல, down payment-க்கு 12 lakh. இது தான் SMART. || ₹12 Lakh Down Payment, 8 Years || tick
+12 lakh divided by 96 months, equal to 12,500 rupees. Return எதுவும் சேர்க்காம, மாசம் இவ்வளவு. || 12,00,000 ÷ 96 = ₹12,500 || calc:1200000/96=12500
+பார்த்தீங்களா? ஆசை ஒரு number ஆகிடுச்சு. Number ஆனா தான் plan பண்ண முடியும். || Wish → Number → Plan || flow
+[Different inflation | school fee receipt, hospital bill, vegetables]
+இன்னொரு முக்கியமான விஷயம். எல்லா price-ம் ஒரே மாதிரி increase ஆகாது. || Not all Prices Rise the Same || big
+Vegetables ஒரு மாதிரி. School fees, hospital செலவு, இது பொதுவா இன்னும் வேகமா increase ஆகலாம். || Education, Medical: may Rise Faster || compare
+Example-க்கு, college fees வருஷத்துக்கு 10% increase ஆகுதுனு வச்சுப்போம். || Example: Fees +10% a Year || 
+Rule of 72 போடுங்க. 72 divided by 10, 7.2 years-ல double. || 72 ÷ 10 = 7.2 Years || calc:72/10=7.2
+இன்னைக்கு 5 lakh course, 7 years கழிச்சு சுமார் 10 lakh. || ₹5 Lakh Today → ₹10 Lakh || big
+அதனால, retirement goal-க்கு ஒரு rate, education goal-க்கு ஒரு rate-னு தனித்தனியா calculate பண்ணணும். || Use a Separate Rate for each Goal || tick
+[Mistakes | three jars, one cracked, one empty, one hidden]
+Saving-லயும் investment-லயும் நிறைய பேர் பண்ற 3 mistakes. || 3 Money Mistakes || big
+(gap)
+Mistake 1. செலவு போக மிச்சத்தை save பண்றது. மிச்சம் எப்பவுமே இருக்காது! || Spend First, Save Later || list:1
+இதை தலைகீழா மாத்துங்க. சம்பளம் வந்ததும் முதல்ல saving. மிச்சம் தான் செலவு. || Income − Saving = Spending || big
+Salary 30,000. Saving 6,000. செலவுக்கு 24,000. || 30,000 − 6,000 = ₹24,000 || calc:30000-6000=24000
+6,000 divided by 30,000, 20%. இது தான் savings rate. || 6,000 ÷ 30,000 = 20% || calc:6000/30000=0.20
+(gap)
+Mistake 2. எல்லா பணத்தையும் ஒரே இடத்துல வைக்கிறது. எல்லாமே FD, இல்ல எல்லாமே தங்கம். || All Money in One Place || list:2
+(gap)
+Mistake 3. நண்பர் சொன்னார்னு invest பண்றது. அவரோட goal வேற, உங்க goal வேற. || Copying a Friend || list:3
+அவருக்கு 25 வயசு, உங்களுக்கு 50 வயசுனா, அதே fund ரெண்டு பேருக்கும் set ஆகுமா? || Age 25 and Age 50: Same Plan? || quiz:No
+(gap)
+ஆகாது. Time வேற, பொறுப்பு வேற, risk எடுக்கிற சக்தியும் வேற. || Different Time, Different Risk || tick
+[Start early | two trees, one tall one small]
+கடைசியா ஒரு கதை. மீனா, ரவி. ரெண்டு பேரும் மாசம் 2,000 rupees போடுறாங்க. || Meena and Ravi: ₹2,000 a Month || big
+மீனா 25 வயசுல ஆரம்பிச்சாங்க. ரவி 35 வயசுல. ரெண்டு பேரும் 55 வரைக்கும். || Meena: 30 Years. Ravi: 20 Years || compare
+மீனா போட்ட பணம், 2,000 into 360 months, 7,20,000 rupees. || Meena Puts In: ₹7,20,000 || calc:2000*360=720000
+ரவி போட்ட பணம், 2,000 into 240 months, 4,80,000 rupees. || Ravi Puts In: ₹4,80,000 || calc:2000*240=480000
+Example-க்கு, ரெண்டு பேருக்கும் வருஷத்துக்கு 10% return-னு வச்சுப்போம். || Example: 10% a Year || 
+ரவிக்கு கிடைக்கிறது, சுமார் 15.3 lakh. || Ravi Gets: about ₹15.3 Lakh || 
+மீனாவுக்கு? சுமார் 45.6 lakh! கிட்டத்தட்ட 3 times. || Meena Gets: about ₹45.6 Lakh || big
+மீனா அதிகமா போட்டது 2.4 lakh மட்டும் தான். ஆனா 30 lakh அதிகமா கிடைச்சது. || ₹2.4 Lakh Extra In, ₹30 Lakh Extra Out || compare
+அந்த first 10 years தான் difference. பணம் இல்ல, time. || The First 10 Years Made it || big
+இது guaranteed இல்ல. Market return மாறிட்டே இருக்கும். கணக்கு புரிய மட்டும் தான் இந்த example. || Not Guaranteed. Example Only || warn
+[Real market | person planning with a notebook at home]
+இதை real life-ல எப்படி use பண்றது? 3 steps. || Use it Today: 3 Steps || big
+(gap)
+Step 1. உங்க 3 goals-ஐ எழுதுங்க. எதுக்கு, எவ்வளவு, எப்போ. || Write 3 Goals || list:1
+(gap)
+Step 2. ஒவ்வொரு goal-க்கும் inflation சேருங்க. 5 years கழிச்சு வர்ற 10 lakh fees, இன்னைக்கு 10 lakh இல்ல. || Add Inflation || list:2
+10 lakh into 1.06 power 5, சுமார் 13.38 lakh. உங்க target இது தான். || ₹10 Lakh → ₹13.38 Lakh || calc:10*1.3382=13.38
+(gap)
+Step 3. Emergency fund முதல்ல. 3 to 6 months செலவை தனியா வச்சுட்டு, அப்புறம் தான் investment. || Emergency Fund First || list:3
+மாசம் 25,000 rupees செலவுனா, 25,000 into 6, 1.5 lakh. || 25,000 × 6 = ₹1,50,000 || calc:25000*6=150000
+இந்த பணம் வளரணும்னு அவசியம் இல்ல. தேவைப்படும்போது உடனே கிடைக்கணும். அது தான் முக்கியம். || Must be Easy to Withdraw || 
+[4 Questions | question paper and pencil]
+Number 4. Exam questions. நீங்க முதல்ல பதில் சொல்லுங்க. || Exam Questions || big
+(gap)
+Question 1. பணத்தோட வாங்கும் சக்தியை குறைக்கிறது எது? A, Interest. B, Inflation. C, Insurance. || Reduces Purchasing Power? A Interest, B Inflation, C Insurance || quiz:B
+(gap)
+Answer B, Inflation. || Answer: B || tick
+(gap)
+Question 2. Investment 9% return. Inflation 5%. Real return சுமார் எவ்வளவு? A, 14%. B, 4%. C, 45%. || 9% Return, 5% Inflation. Real? A 14%, B 4%, C 45% || quiz:B
+(gap)
+Answer B. 9 minus 5, 4%. சேர்த்து 14-னு போட்டு ஏமாறாதீங்க. || Answer: B, 4% || calc:9-5=4
+(gap)
+Question 3. 9% return-ல பணம் double ஆக எத்தனை years? || 9%: Years to Double? || quiz:8
+(gap)
+72 divided by 9, 8 years. 3 seconds-ல answer! || 72 ÷ 9 = 8 Years || calc:72/9=8
+(gap)
+Question 4. 2 months-ல பசங்க school fees கட்டணும். இது என்ன goal? || School Fees in 2 Months? || quiz:Short Term
+(gap)
+Short term goal. இதுக்கு share market வேண்டாம். || Short Term Goal || tick
+[Summary | notebook page with four lines]
+Summary. Goal-னா எதுக்கு, எவ்வளவு, எப்போ. || Goal: What, How Much, When || list:1
+Saving, மிச்சம் வைக்கிறது. Investment, வளர வைக்கிறது. || Saving Keeps, Investment Grows || list:2
+Inflation, வாங்கும் சக்தியை decrease பண்ணும். Real return, return minus inflation. || Real Return = Return − Inflation || list:3
+Rule of 72, 72 divided by rate. || 72 ÷ Rate || list:4
+அடுத்த video-ல Part 2. Gold, land, FD, share. எதுல என்ன கிடைக்கும், calculator-ஓட பார்க்கலாம். || Next: Gold, Land, FD, Share || 
+உங்க first goal என்ன? எவ்வளவு, எப்போ? Comment பண்ணுங்க. || Comment Your First Goal || big
+Official syllabus link description-ல இருக்கு. இது ஒரு educational video மட்டும் தான். || Syllabus Link in Description || 
+Subscribe and Follow பண்ண மறக்காதீங்க. Thank you! || Subscribe & Follow || big

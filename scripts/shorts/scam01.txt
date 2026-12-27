@@ -1,0 +1,13 @@
+# title: Scam Part 1: OTP and fake bank call
+# note: education only; figures are examples
+[Scene | phone, notebook and coins on a wooden desk]
+உங்க account block ஆகிடுச்சு, OTP சொல்லுங்க. இப்படி call வந்தா? || "Your Account is Blocked!" || big
+Cut பண்ணுங்க. Bank உங்க கிட்ட OTP கேக்கவே கேக்காது. || Banks Never Ask for an OTP || warn
+அவங்க 3 tricks use பண்ணுவாங்க. || Their 3 Tricks || big
+Trick 1, பயம். உடனே block ஆகிடும்-னு சொல்லுவாங்க. || Fear || list:1
+Trick 2, அவசரம். 5 minutes தான் இருக்கு-னு சொல்லுவாங்க. || Hurry || list:2
+Trick 3, நம்பிக்கை. உங்க பேரு, card-ஓட கடைசி 4 numbers சொல்லுவாங்க. || Trust: They Know Your Name || list:3
+அது ஏற்கனவே leak ஆன data. அதை சொன்னா, அவர் bank ஆள்-னு அர்த்தம் இல்ல. || Leaked Data ≠ Real Bank || warn
+நீங்க பண்ண வேண்டியது. Cut பண்ணிட்டு, card-க்கு பின்னாடி இருக்கிற number-க்கு நீங்களே call பண்ணுங்க. || Hang Up, Call the Number on Your Card || tick
+பணம் போயிடுச்சா? உடனே 1930. சீக்கிரம் சொன்னா, திரும்ப கிடைக்க வாய்ப்பு அதிகம். || Money Gone? Call 1930 at Once || big
+அப்பா, அம்மாவுக்கு இதை இன்னைக்கே அனுப்புங்க. || Send this to Your Parents || big

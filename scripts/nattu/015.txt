@@ -1,0 +1,126 @@
+# title: உங்க உயிர், ஒரு உள்ளங்கை அளவு Rubber மேல! Tyre ரகசியம்
+# desc: Tyre எப்படி எடையை தாங்குது, contact patch calculation, ஏன் கருப்பு, கோடுகள் எதுக்கு, tyre மேல இருக்கிற எண்களை படிக்கிறது எப்படி, manufacturing date, pressure, care tips. Nattu Boltu.
+# short: 1-7,9-22
+[Hook | motorbike at speed, close on the tyre touching the road]
+60 kilometre speed-ல bike ஓட்டுறீங்க. Road-ஐ தொடுறது எவ்வளவு இடம் தெரியுமா? || How Much Tyre Touches the Road? || big
+உங்க உள்ளங்கை அளவு. அவ்வளவு தான்! || Just Your Palm! || big
+அந்த உள்ளங்கை அளவு rubber தான், உங்களை நிறுத்துது, திருப்புது, காப்பாத்துது. || It Stops, Turns and Saves You || big
+உள்ள இருக்கிறது வெறும் காத்து. அது எப்படி 200 kilo-வை தாங்குது? || Only Air Inside. How does it Hold 200 kg? || big
+அதோட, tyre மேல ஒரு secret date இருக்கு. அதை படிக்கிறது எப்படி-னு கடைசியில சொல்றேன். || A Secret Date on Every Tyre || big
+Welcome to Nattu Boltu! || Nattu Boltu || big
+[Air | cutaway of a tyre with air particles hitting the walls]
+காத்து எப்படி எடையை தாங்கும்? || How can Air Hold Weight? || big
+ஒரு பலூனை ஊதுங்க. மேல ஒரு book வைங்க. பலூன் கொஞ்சம் அமுங்கும், ஆனா தாங்கும். || A Balloon can Hold a Book || compare
+உள்ள கோடிக்கணக்கான காத்து துகள்கள், சுவத்துல மோதிட்டே இருக்கு. அந்த மோதல் தான் pressure. || Air Hits the Walls = Pressure || flow
+Tyre-ம் அதே தான். ஆனா பலூனை விட 20 times பலமான தோல்! || Same Idea, Much Stronger Skin || big
+[Patch maths | palm print next to a tyre print on wet floor]
+Calculator எடுங்க. உள்ளங்கை அளவு-னு எப்படி சொன்னேன்? || Let's Prove it || big
+Car, bike pump-ல 33 PSI-னு வைப்போம். அதாவது, ஒரு square centimetre-க்கு சுமார் 2.3 kilos. || 33 PSI = 2.3 kg per sq cm || calc:33*0.0703=2.32
+Bike-ஓட பின் tyre மேல 200 kilos எடை. || Back Tyre Load: 200 kg || big
+200 divided by 2.3, சுமார் 87 square centimetres. || 200 ÷ 2.3 = 87 sq cm || calc:200/2.3=87
+8 centimetre அகலம், 11 centimetre நீளம். உங்க உள்ளங்கை! || 8 × 11 cm = Your Palm || calc:8*11=88
+Pressure குறைஞ்சா என்ன ஆகும்? 20 PSI-னா, 1.4. 200 divided by 1.4, 143. || 20 PSI → 143 sq cm || calc:200/1.4=143
+இடம் பெருசாகும். Grip அதிகம்-னு நினைக்காதீங்க. Tyre அமுங்கி, சூடாகி, வெடிக்கும்! || Bigger Patch, but it Overheats! || warn
+[Layers | tyre cut open showing rubber, steel and thread layers]
+Tyre-ஐ கேக் மாதிரி வெட்டி பார்க்கலாம். || Cut it like a Cake || big
+(gap)
+மேல் layer, tread. Road-ஐ பிடிக்கிற rubber. || Tread: Grips the Road || list:1
+(gap)
+அடுத்து steel belt. இரும்பு கம்பி வலை. || Steel Belts || list:2
+(gap)
+அடுத்து ply. துணி மாதிரி நூல் layer. எடையை தாங்குறது இது தான். || Ply: Threads that Carry the Load || list:3
+(gap)
+ஓரத்துல bead. இரும்பு வளையம். Tyre-ஐ rim-ல இறுக்கி பிடிக்கும். || Bead: Steel Ring at the Edge || list:4
+அதனால tyre வெறும் rubber இல்ல. Rubber, இரும்பு, நூல், மூணும் சேர்ந்த ஒரு sandwich! || Rubber + Steel + Thread Sandwich || big
+[Black | white rubber sap and black powder mixing]
+Rubber மரத்துல இருந்து வர்ற பால் வெள்ளை. அப்போ tyre ஏன் கருப்பு? || Rubber is White. Why are Tyres Black? || quiz:?
+(gap)
+Carbon black! ஒரு வகை கரி தூள் கலக்குறாங்க. || Carbon Black: a Fine Soot || big
+அழகுக்கு இல்ல. அது rubber-ஐ பல மடங்கு பலமாக்கும். வெயில்ல இருந்தும் காப்பாத்தும். || Stronger, and Sun Proof || tick
+100 years முன்னாடி tyres வெள்ளையா தான் இருந்துச்சு. சீக்கிரம் தேஞ்சு போயிடும்! || Early Tyres were White, and Wore Out Fast || compare
+[Grooves | tyre rolling through water, water shooting out]
+Tyre மேல இருக்கிற கோடுகள், grip-க்கா? || Are Grooves for Grip? || quiz:Not Exactly
+(gap)
+காய்ஞ்ச road-ல, கோடு இல்லாத tyre தான் அதிக grip! அதனால தான் race car tyre வழவழப்பா இருக்கும். || Dry Road: Smooth Grips More! || big
+அப்போ கோடு எதுக்கு? மழைக்கு! || Grooves are for RAIN || big
+தண்ணியை அந்த வாய்க்கால் வழியா வெளிய தள்ளும். || They Push Water Out || flow
+கோடு தேஞ்சு போனா, தண்ணி வெளிய போக வழி இல்ல. Tyre தண்ணி மேல மிதக்கும்! || Worn Tyre Floats on Water! || warn
+அப்போ brake-ம் வேலை செய்யாது, handle-ம் வேலை செய்யாது. Ice மேல போற மாதிரி. || No Brake, No Steering || warn
+[Numbers | close up of the tyre side wall numbers]
+Tyre பக்கத்துல ஏதோ எழுதியிருக்கே. படிக்கலாம். || Read the Side Wall || big
+100, slash, 90, 17-னு வைங்க. || 100 / 90 - 17 || big
+100, tyre-ஓட அகலம், millimetre-ல. || 100 = Width in mm || list:1
+90, உயரம். அகலத்துல 90%. அதாவது 90 millimetres. || 90 = Height, 90% of Width || calc:100*0.90=90
+17, rim-ஓட அளவு, inch-ல. || 17 = Rim Size in Inches || list:3
+Tyre வாங்கும்போது இந்த 3 numbers-ம் அப்படியே இருக்கணும். || Match All 3 When You Buy || tick
+[Date | four digits inside an oval on a tyre, torch light]
+இப்போ அந்த secret date! DOT-னு ஆரம்பிக்கிற இடத்துல, கடைசியா ஒரு வட்டத்துக்குள்ள 4 digits இருக்கும். || The Last 4 Digits near "DOT" || big
+2324-னு இருந்தா என்ன? || 2324 = ? || quiz:Week 23, 2024
+(gap)
+முதல் ரெண்டு, week. அடுத்த ரெண்டு, year. 2024-ல 23rd week. ஜூன் மாசம்! || Week 23 of 2024: June || big
+Tyre வாங்கும்போது இதை பாருங்க. பல years பழசான tyre-ஐ, புதுசு-னு கொடுத்தா வேண்டாம்னு சொல்லுங்க. || Refuse an Old "New" Tyre || warn
+ஏன்னா ஓடலனாலும் rubber வயசாகும். காய்ஞ்ச ரொட்டி மாதிரி வெடிப்பு விழும். || Rubber Ages Even Unused || compare
+பொதுவா 5 to 6 years ஆனா, ஒரு expert கிட்ட காட்டுங்க. || After 5 to 6 Years: Get it Checked || tick
+[Rubber story | rubber tree with white sap dripping into a cup]
+Rubber மரத்தை கீறினா, பால் மாதிரி வரும். அதுல இருந்து தான் ஆரம்பம். || It Starts with Tree Milk || big
+ஆனா வெறும் rubber, வெயில்ல ஒட்டும், குளிர்ல உடையும். || Plain Rubber: Sticky in Heat, Brittle in Cold || compare
+Sulphur கலந்து சூடு பண்ணா, பலமாகவும், வளையவும் செய்யும். இதுக்கு பேரு vulcanisation. || Sulphur + Heat = Strong and Stretchy || flow
+Charles Goodyear-ங்கிறவர், பல வருஷ முயற்சிக்கு அப்புறம் 1839-ல இதை கண்டுபிடிச்சார். || Charles Goodyear, 1839 || big
+[Tube | two wheel cutaways, one with tube, one without]
+Tube tyre, tubeless. எது நல்லது? || Tube or Tubeless? || big
+Tube tyre-ல ஆணி குத்தினா, பலூன் மாதிரி உடனே காத்து போகும். || Tube: Sudden Flat || compare
+Tubeless-ல ஆணி உள்ளயே மாட்டி, ஓட்டையை அடைச்சுக்கும். மெதுவா தான் காத்து போகும். || Tubeless: the Nail Plugs the Hole || compare
+அதனால ஆணியை உடனே பிடுங்காதீங்க! மெதுவா puncture கடை வரைக்கும் போங்க. || Don't Pull the Nail! || warn
+[Nitrogen | green valve cap beside a normal one]
+Petrol bunk-ல nitrogen போடுங்க-னு சொல்றாங்களே, தேவையா? || Nitrogen: Need it? || big
+நாம சுவாசிக்கிற காத்துலயே 78% nitrogen தான்! || Normal Air is Already 78% Nitrogen! || big
+Race car, விமானத்துக்கு முக்கியம். நம்ம bike-க்கு, சரியான pressure தான் முக்கியம். || For Us, Correct Pressure Matters More || tick
+[Pressure | hand holding a gauge on a bike tyre in the morning]
+Pressure எப்போ check பண்ணணும்? || When to Check? || big
+காலையில, வண்டி ஓட்டுறதுக்கு முன்னாடி. Tyre குளிர்ந்து இருக்கும்போது. || Morning, When Cold || tick
+ஓடின tyre சூடாகும். உள்ள காத்து விரியும். அளவு 2 to 4 PSI அதிகமா காட்டும். || Hot Tyre Reads Higher || compare
+எவ்வளவு வைக்கணும்? வண்டியில ஒரு sticker இருக்கும், இல்ல manual-ல இருக்கும். கடைக்காரர் சொல்றது இல்ல! || Follow the Sticker, not a Guess || big
+Pressure குறைஞ்சா, mileage-ம் குறையும். கால் மணல்ல புதையும்போது நடக்கிற மாதிரி. || Low Air = Walking in Sand || compare
+[Brake | tyre stopping on dry road, wet road, sand]
+அந்த உள்ளங்கை இடம், எப்படி உங்களை நிறுத்துது-னு பாருங்க. || How that Palm Stops You || big
+50 kilometre speed-ல, காய்ஞ்ச road-ல brake போட்டா, சுமார் 14 metres-ல நிக்கும். || 50 km/h, Dry: about 14 m || calc:(50/3.6)**2/(2*0.7*9.81)=14.04
+ஈரமான road-ல, சுமார் 25 metres. கிட்டத்தட்ட double! || Wet: about 25 m || calc:(50/3.6)**2/(2*0.4*9.81)=24.6
+மணல் மேல இன்னும் மோசம். அதனால, மழையில வேகத்தை குறைங்க, இடைவெளியை கூட்டுங்க. || Rain: Slow Down, Keep Distance || warn
+இது வெறும் tyre கணக்கு. நீங்க பார்த்து, யோசிச்சு, brake அழுத்துறதுக்குள்ள இன்னும் 14 metres போயிடும்! || Plus 14 m While You React! || calc:50/3.6*1=13.9
+[Spare | puncture shop, strips and patch on a table]
+Puncture போடுறதுல ரெண்டு வகை. || 2 Kinds of Repair || big
+வெளிய இருந்து ஒரு strip குத்துறது. சீக்கிரம் முடியும், ஆனா தற்காலிகம். || Strip from Outside: Quick || compare
+Tyre-ஐ கழட்டி, உள்ள patch ஒட்டுறது. நேரம் ஆகும், ஆனா பலமானது. || Patch from Inside: Stronger || compare
+Sidewall-ல ஆணி குத்தினா, puncture போடவே கூடாது. Tyre மாத்தணும். || Side Wall Hole: Replace || warn
+[Life | odometer, two tyres swapped front to back]
+ஒரு tyre எவ்வளவு தூரம் ஓடும்? || How Long does it Last? || big
+Bike tyre, பொதுவா 20,000 to 40,000 kilometres. ஓட்டுற விதத்தை பொறுத்து. || Bike: 20,000 to 40,000 km || compare
+2,000 rupees tyre, 25,000 kilometres ஓடினா, ஒரு kilometre-க்கு 8 paise! || ₹2,000 ÷ 25,000 km = 8 Paise || calc:2000/25000=0.08
+8 paise மிச்சம் பண்ண, உயிரை பணயம் வைக்க வேண்டாம். தேஞ்சா மாத்துங்க. || Don't Risk Life for 8 Paise a km || warn
+Car-ல, 10,000 kilometres-க்கு ஒரு முறை, முன் பின் tyre-ஐ மாத்தி போடுங்க. சமமா தேயும். || Cars: Rotate Every 10,000 km || tick
+[Wear | three tyre treads worn in different places]
+Tyre-ஐ பார்த்தே நோயை சொல்லலாம்! || Diagnose from the Wear || big
+(gap)
+நடுவுல மட்டும் தேஞ்சிருந்தா, காத்து அதிகம். || Worn in the Middle: Too Much Air || list:1
+(gap)
+ரெண்டு ஓரமும் தேஞ்சிருந்தா, காத்து கம்மி. || Worn on Both Edges: Too Little Air || list:2
+(gap)
+ஒரு பக்கம் மட்டும் தேஞ்சிருந்தா, car-ல wheel alignment பாருங்க. || Worn on One Side: Alignment || list:3
+[Care | hand checking tread, small mirror]
+Tyre care. 5 things. || Tyre Care: 5 Things || big
+(gap)
+Number 1, வாரத்துக்கு ஒரு முறை pressure. || Pressure Weekly || list:1
+(gap)
+Number 2, கோட்டுக்கு நடுவுல ஒரு சின்ன மேடு இருக்கும். Rubber அந்த மேடு வரைக்கும் தேஞ்சா, மாத்துங்க. || Worn to the Small Bar? Change || list:2
+(gap)
+Number 3, sidewall-ல வீக்கம், வெடிப்பு இருந்தா, ஓட்டவே ஓட்டாதீங்க. || Bulge or Crack: Don't Ride || warn
+(gap)
+Number 4, அதிக எடை ஏத்தாதீங்க. || Don't Overload || list:4
+(gap)
+Number 5, திடீர் brake, திடீர் start வேண்டாம். Tyre ஆயுசு கூடும். || Smooth Start, Smooth Stop || list:5
+[Summary | bike parked at sunset, clean tyre in front]
+Summary. ஒரு உள்ளங்கை இடம் தான் உங்களை காப்பாத்துது. || One Palm Keeps You Safe || big
+கோடு மழைக்கு. கருப்பு பலத்துக்கு. 4 digits வயசுக்கு. || Grooves: Rain. Black: Strength. 4 Digits: Age || list
+இப்போவே கீழ போய், உங்க tyre-ஓட அந்த 4 digits-ஐ பாருங்க. Comment பண்ணுங்க! || Your 4 Digits? Comment! || big
+அடுத்த video-ல borewell. பூமிக்குள்ள 500 feet-ல இருக்கிற தண்ணி, மேல எப்படி வருது? || Next: The Borewell ||
+Subscribe and Follow பண்ண மறக்காதீங்க. Thank you! || Subscribe & Follow || big

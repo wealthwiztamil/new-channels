@@ -1,0 +1,213 @@
+# title: 10 Rupees NFO Cheap-ஆ? இந்த Trap-ல மாட்டாதீங்க! | NISM V-A Unit 5 Part 2
+# desc: NISM Series V-A Unit 5 part 2: NFO rules, the ten rupee myth in numbers, fundamental attributes, risk-o-meter levels, factsheet reading and practice questions.
+# short: 1-6,18-32
+# src: https://www.nism.ac.in/curriculum-mutual-fund-distributors/ ; https://www.sebi.gov.in/sebi_data/mutualfundfile/sep-2026/1789024197462.pdf
+[Hook | two pizza boxes, one cut in four, one cut in eight]
+ரெண்டு pizza. ஒரே size, ஒரே விலை. ஒண்ணை 4 pieces-ஆ வெட்டினாங்க. இன்னொண்ணை 8 pieces-ஆ. || Same Pizza: 4 Pieces or 8 Pieces || compare
+8 pieces இருக்கிறது அதிக pizza-வா? || Is 8 Pieces More Pizza? || quiz:No
+(gap)
+இல்லவே இல்ல! ஆனா mutual fund-ல இதே தப்பை, லட்சக்கணக்கான பேர் பண்றாங்க. || Same Mistake in Mutual Funds! || warn
+Sir, புது fund, NAV 10 rupees தான். பழைய fund 200 rupees. இது cheap! || "NAV ₹10 is Cheap, ₹200 is Costly" || big
+இது உண்மையா? Calculator வச்சு இன்னைக்கு பார்த்துடலாம். || True? Let's Calculate || big
+This is Jeeva, welcome to Tamil Fintech! || Tamil Fintech || big
+இது ஒரு educational video மட்டும் தான். எந்த fund-ஐயும் recommend பண்ணல. || Educational Video Only ||
+NISM Series 5A, Unit 5, part 2. || Unit 5, Part 2 || big
+இன்னைக்கு நாம 5 things பார்க்கப் போறோம். || Today: 5 Things || big
+(gap)
+Number 1, NFO. || NFO || list:1
+(gap)
+Number 2, 10 rupees trap. || The ₹10 Trap || list:2
+(gap)
+Number 3, fundamental attributes. || Fundamental Attributes || list:3
+(gap)
+Number 4, risk-o-meter, factsheet. || Riskometer, Factsheet || list:4
+(gap)
+Number 5, exam questions. || Exam Questions || list:5
+(gap)
+[1 NFO | new shop opening with flowers and a ribbon]
+Number 1. NFO-னா New Fund Offer. ஒரு புது fund-ஓட திறப்பு விழா. || NFO = New Fund Offer || big
+புது கடை திறக்கும்போது, தோரணம் கட்டி கூப்பிடுவாங்களே, அதே மாதிரி. || Like a Shop Opening || compare
+Rules பார்க்கலாம். Exam-ல வரும். || The Rules || big
+(gap)
+NFO அதிகபட்சம் 15 days திறந்திருக்கும். || Open: Max 15 Days || list:1
+(gap)
+முடிஞ்சதும், 5 business days-க்குள்ள units கொடுக்கணும். இல்லனா பணத்தை திருப்பணும். || Allot or Refund: 5 Business Days || list:2
+(gap)
+வாங்கின பணத்தை, 30 business days-க்குள்ள முதலீடு பண்ணணும். || Invest it: 30 Business Days || list:3
+இது ஏன்? சில funds, பணத்தை வாங்கி சும்மா வச்சிருந்தாங்க. அதனால வந்த rule. || So Money doesn't Sit Idle || flow
+முதலீடு பண்ணலனா? Exit load இல்லாம நீங்க வெளிய போகலாம். || Late? You can Leave without Exit Load || tick
+Memory trick. 15, 5, 30. பதினஞ்சு நாள் திருவிழா, அஞ்சு நாள்ல பிரசாதம், முப்பது நாள்ல கோவில் வேலை ஆரம்பம்! || 15 → 5 → 30 || big
+[Twenty | group of twenty people, one very large]
+இன்னொரு rule. 20, 25 rule. || The 20-25 Rule || big
+ஒரு scheme-ல குறைஞ்சது 20 investors இருக்கணும். || At Least 20 Investors || list:1
+யாருமே 25%-க்கு மேல வச்சிருக்க கூடாது. || Nobody Holds Over 25% || list:2
+ஏன்? ஒரே ஆள் 60% வச்சிருந்து, திடீர்னு எடுத்துட்டா, மத்தவங்களுக்கு ஆபத்து. || One Big Exit Hurts Everyone || warn
+Calculation. 40 crore fund. ஒருத்தர் அதிகபட்சம்? || ₹40 Crore Fund: Max per Person? || quiz:10 Crore
+(gap)
+40 into 25%, 10 crore. || 40 × 25% = ₹10 Crore || calc:40*0.25=10
+[2 Trap | two fund counters, one with a big ten sign]
+Number 2. 10 rupees trap. || The ₹10 Trap || big
+உங்க கிட்ட 10,000 rupees இருக்கு. || You Have ₹10,000 || big
+புது fund, NAV 10. எத்தனை units? 1,000. || New Fund: 1,000 Units || calc:10000/10=1000
+பழைய fund, NAV 200. எத்தனை units? 50. || Old Fund: 50 Units || calc:10000/200=50
+1,000 units vs 50 units. புது fund தான் நல்லா இருக்கு-னு தோணுதா? || 1,000 vs 50. New One Better? || quiz:Wait
+(gap)
+ரெண்டு fund-ம் அதே shares வச்சிருக்கு. 1 year-ல ரெண்டும் 12% plus. || Both Hold the Same Shares. Both Rise 12% || big
+புது fund NAV, 11 rupees 20 paise. 1,000 units, 11,200 rupees. || 1,000 × ₹11.20 = ₹11,200 || calc:1000*11.20=11200
+பழைய fund NAV, 224. 50 units. 11,200 rupees! || 50 × ₹224 = ₹11,200 || calc:50*224=11200
+ஒரே பணம்! Pizza எத்தனை piece-னு முக்கியம் இல்ல. || Exactly the Same! || big
+NAV-ங்கிறது விலை இல்ல. ஒரு unit-ஓட மதிப்பு மட்டும். || NAV is not "Cheap or Costly" || big
+Share-ல விலை குறைவு-னு யோசிக்கலாம். Fund-ல அது அர்த்தமே இல்ல. || Works for Bargains, not for Funds || compare
+[NFO vs old | new car without a record, old car with logbook]
+அப்போ புது fund, பழைய fund. எதை எப்படி பார்க்கிறது? || New or Old? || big
+பழைய fund-க்கு ஒரு track record இருக்கு. மழை, வெயில், புயல் எல்லாம் பார்த்திருக்கு. || Old: Has a Track Record || compare
+புது fund-க்கு எதுவும் இல்ல. வாக்குறுதி மட்டும். || New: Only a Promise || compare
+அப்போ NFO தப்பா? இல்ல. உங்க கிட்ட இல்லாத புது வகை fund-ஆ இருந்தா, யோசிக்கலாம். || OK if it's Something You Truly Lack || tick
+3 questions கேளுங்க. || Ask 3 Questions || big
+(gap)
+இதே மாதிரி பழைய fund ஏற்கனவே இருக்கா? || Does an Older One Exist? || list:1
+(gap)
+என் goal-க்கு இது தேவையா? || Does My Goal Need it? || list:2
+(gap)
+10 rupees-ங்கிறதால மட்டும் வாங்குறேனா? || Am I Buying Only Because of ₹10? || list:3
+[3 Attributes | house blueprint with foundation marked in red]
+Number 3. Fundamental attributes. ஒரு fund-ஓட அடிப்படை குணம். || Fundamental Attributes || big
+வீட்டுக்கு paint மாத்தலாம். Foundation மாத்தினா? அது வேற வீடு! || Paint vs Foundation || compare
+ஒரு fund-ல foundation எது? 3 things. || The Foundation: 3 Things || big
+(gap)
+First, type of scheme. Open ended-ஆ, close ended-ஆ, எந்த category? || Type of Scheme || list:1
+(gap)
+Second, investment objective. நோக்கமும், பணம் எங்க போகும்-ங்கிற அளவும். || Investment Objective and Pattern || list:2
+(gap)
+Third, terms of issue. விக்கிற விதம், fees, guarantee ஏதாவது இருந்தா அது. || Terms of Issue: Exit, Fees || list:3
+Shortcut. T, O, T. Type, Objective, Terms. TOT! || T-O-T || big
+இதை மாத்தணும்னா, AMC என்ன பண்ணணும்? || To Change These || big
+Trustees அனுமதி. ஒவ்வொரு investor-க்கும் தகவல். Newspaper-ல விளம்பரம். || Trustees, Notice to All, Advertisement || flow
+அப்புறம் 30 days. அந்த நேரத்துல exit load இல்லாம வெளிய போகலாம். || 30 Days to Exit without Load || tick
+Fund manager மாறினா? அது fundamental attribute-ஆ? || Fund Manager Changes? || quiz:No
+(gap)
+இல்ல! Driver மாறினாலும் bus அதே தான். Addendum போதும். || New Driver, Same Bus: Addendum || compare
+[4 Riskometer | car style dial with six coloured zones]
+Number 4. Risk-o-meter. Car speedometer மாதிரி ஒரு dial. || Riskometer || big
+மொத்தம் 6 levels. || 6 Levels || big
+Low. Low to moderate. Moderate. || Low → Low to Moderate → Moderate || list:1
+Moderately high. High. Very high. || Moderately High → High → Very High || list:2
+இதை மாசத்துக்கு ஒரு முறை பார்த்து, மாறினா சொல்லணும். || Checked Every Month || tick
+Liquid fund பொதுவா இடது பக்கம். Small cap fund, வலது பக்க ஓரம். || Liquid: Left Side. Small Cap: Far Right || compare
+Very high-னா கெட்ட fund-ஆ? || Very High = Bad Fund? || quiz:No
+(gap)
+இல்ல. வேகமான road. உங்களுக்கு நேரமும், தைரியமும் இருந்தா மட்டும் போகலாம். || A Fast Road: Need Time and Nerve || compare
+Fund-ஓட dial பக்கத்துல, benchmark-ஓட dial-ம் இருக்கும். ரெண்டையும் ஒப்பிடுங்க. || Compare with the Benchmark's Dial || tick
+[Match | three envelopes: school fees, house, retirement]
+Dial-ஐ உங்க goal-ஓட சேர்க்கலாம். || Match it with Your Goal || big
+6 months-ல school fees. இடது பக்கம் தான். || Fees in 6 Months: Left Side || list:1
+4 years-ல வீட்டுக்கு advance. நடுவுல. || House in 4 Years: Middle || list:2
+20 years-ல retirement. வலது பக்கம் யோசிக்கலாம். || Retirement in 20 Years: Right can be Considered || list:3
+Shortcut. Goal தூரமா இருந்தா, dial வலது பக்கம் போகலாம். கிட்ட வர வர, இடது பக்கம் வரணும். || Far = Right. Near = Left || big
+[Factsheet | monthly report card with highlighted boxes]
+அடுத்து factsheet. Fund-ஓட மாசாந்திர report card. || Factsheet = Monthly Report Card || big
+SID, admission form மாதிரி. Factsheet, progress report மாதிரி. || SID: Admission Form. Factsheet: Progress Report || compare
+அதுல பார்க்க வேண்டிய 5 things. || Look at 5 Things || big
+(gap)
+AUM. Fund எவ்வளவு பெருசு? || AUM: How Big? || list:1
+(gap)
+Top 10 holdings. பணம் எங்க இருக்கு? || Top 10 Holdings || list:2
+(gap)
+Return, benchmark-ஓட சேர்த்து. || Return vs Benchmark || list:3
+(gap)
+Expense ratio. || Expense Ratio || list:4
+(gap)
+Portfolio turnover. எவ்வளவு அடிக்கடி வாங்கி விக்கிறாங்க? || Portfolio Turnover || list:5
+Turnover 100%-னா? ஒரு வருஷத்துல கிட்டத்தட்ட எல்லாத்தையும் மாத்திட்டாங்க-னு அர்த்தம். || 100% = Nearly Everything Changed in a Year || compare
+Example. Fund 500 crore. வாங்கினது 200 crore, வித்தது 150 crore. சின்ன அளவை எடுக்கணும். || ₹500 Cr. Bought 200, Sold 150 || big
+150 divided by 500, 30%. || 150 ÷ 500 = 30% || calc:150/500=0.30
+[Switch | conveyor belt moving coins from one box to another]
+NFO-க்காக பழைய fund-ஐ விக்க சொல்றாங்களா? கணக்கு பாருங்க. || Told to Sell the Old Fund for an NFO? || warn
+பழைய fund மதிப்பு 2 lakh. 1% exit load, 2,000 rupees. || Exit Load: 2,00,000 × 1% = ₹2,000 || calc:200000*0.01=2000
+அதுல லாபம் இருந்தா, வரியும் வரும். || Plus Tax on Any Gain || warn
+புது fund ஒரே நாள்ல அந்த நஷ்டத்தை ஈடு கட்டாது. || The New Fund Starts in Minus || compare
+இப்படி அடிக்கடி மாத்த வைக்கிறதுக்கு பேரு churning. Distributor-ங்க பண்ணவே கூடாது. || Churning: Not Allowed || big
+[Scheme types | row of shops: closed, open, interval]
+NFO-ல 3 types. || 3 Types of NFO || big
+(gap)
+Open ended. NFO முடிஞ்சதும், மறுபடியும் எப்போ வேணாலும் வாங்கலாம். அப்போ அவசரம் எதுக்கு? || Open Ended: Buy Later Too. Why Rush? || list:1
+(gap)
+Close ended. NFO-ல மட்டும் தான் வாங்க முடியும். வெளிய வர exchange-ல விக்கணும். || Close Ended: Only in the NFO || list:2
+(gap)
+Interval. குறிப்பிட்ட நேரத்துல மட்டும் கதவு திறக்கும். || Interval: Opens at Fixed Times || list:3
+அதனால, கடைசி நாள், சீக்கிரம் வாங்குங்க-னு சொன்னா, முதல்ல இதை கேளுங்க. Open ended-ஆ? || "Last Day!" Ask: Is it Open Ended? || tick
+[Biryani | two restaurant boards, one says opening day offer]
+NFO-ல fund manager பணத்தை எப்படி use பண்றார்-னு யோசிச்சிருக்கீங்களா? || What Happens to NFO Money? || big
+500 crore வந்துச்சு. ஒரே நாள்ல shares வாங்க முடியாது. || ₹500 Crore Arrives. can't Buy in a Day || flow
+முதல் சில வாரம், பணம் cash-ஆ இருக்கும். அந்த நேரத்துல market plus 4%-னா, உங்களுக்கு கிடைக்காது. || Early Weeks: Mostly Cash. You Miss a Rise || compare
+விழுந்தா? அது நல்லது. Cash காப்பாத்தும்! || If it Falls, Cash Protects You || compare
+பழைய fund-ல? முதல் நாளே உங்க பணம் முழுசா வேலை செய்யும். || Old Fund: Works from Day One || tick
+அதனால, NFO-ஓட முதல் 3 months return-ஐ வச்சு முடிவு பண்ணாதீங்க. || Don't Judge an NFO by 3 Months || warn
+[Attribute quiz | cards with yes and no]
+Fundamental attribute-ஆ, இல்லயா? வேகமா சொல்லுங்க! || Fundamental or Not? Fast! || big
+(gap)
+Large cap fund, small cap ஆகுது. || Large Cap Becomes Small Cap || quiz:Yes
+(gap)
+Fund house-ஓட logo மாறுது. || New Logo || quiz:No
+(gap)
+Benchmark மாறுது. || New Benchmark || quiz:Usually No
+(gap)
+Exit load கூடுது. || Higher Exit Load || quiz:For New Money
+(gap)
+Load மாற்றம், புதுசா போடுற பணத்துக்கு மட்டும் தான். பழைய பணத்துக்கு இல்ல. || Load Changes Apply Only to New Money || tick
+[Performance | two runners with stopwatches]
+Factsheet-ல return படிக்கிற trick. || Reading Returns || big
+Fund 14%. Benchmark 16%. நல்ல fund-ஆ? || Fund 14%, Benchmark 16%: Good? || quiz:Behind by 2%
+(gap)
+14% பெருசா தெரியலாம். ஆனா போட்டியாளரை விட 2% பின்னாடி. || 14 − 16 = −2% || calc:16-14=2
+இன்னொரு fund minus 5%. Benchmark minus 9%. || Fund −5%, Benchmark −9% || compare
+நஷ்டம் தான். ஆனா market-ஐ விட 4% நல்லா தாங்கியிருக்கு. || Held up 4% Better || calc:9-5=4
+அதனால return-ஐ தனியா பார்க்காதீங்க. எப்பவும் benchmark பக்கத்துல வச்சு பாருங்க. || Never Read a Return Alone || big
+1 year மட்டும் பார்க்காதீங்க. 3 years, 5 years-ம் பாருங்க. || Check 3 and 5 Years Too || tick
+பழைய return, எதிர்காலத்துக்கு guarantee இல்ல. || Past ≠ Future || warn
+[5 Questions | students writing in a quiet hall]
+Number 5. Exam questions. Pause பண்ணி பதில் சொல்லுங்க. || Exam Time! || big
+(gap)
+Question 1. NFO அதிகபட்சம் எத்தனை days? 10, 15, 30. || Q1. NFO Open: Max? || quiz:15 Days
+(gap)
+15 days. || 15 Days || tick
+(gap)
+Question 2. எது fundamental attribute இல்ல? Objective, fund manager, type of scheme. || Q2. NOT a Fundamental Attribute? || quiz:Fund Manager
+(gap)
+Fund manager. || Fund Manager || tick
+(gap)
+Question 3. 25,000 rupees. NAV 50. எத்தனை units? || Q3. ₹25,000 at NAV ₹50? || quiz:500
+(gap)
+500 units. || 25,000 ÷ 50 = 500 || calc:25000/50=500
+(gap)
+Question 4. Risk-o-meter-ல எத்தனை levels? || Q4. Riskometer Levels? || quiz:6
+(gap)
+6. || 6 Levels || tick
+(gap)
+Question 5. 80 crore scheme. ஒருத்தர் 22 crore வச்சிருக்கார். Rule மீறலா? || Q5. ₹80 Cr Scheme, One Holds ₹22 Cr? || quiz:Yes
+(gap)
+22 divided by 80, 27.5%. ஆமா, 25%-ஐ தாண்டிடுச்சு. || 22 ÷ 80 = 27.5%: Breach || calc:22/80*100=27.5
+[Riskometer change | dial needle moving one step to the right]
+ஒரு உண்மையான சூழ்நிலை. உங்க fund-ஓட dial, moderate-ல இருந்து high-க்கு மாறிடுச்சு. Mail வருது. || Your Fund Moved from Moderate to High! || warn
+பயந்து விக்கணுமா? || Sell at Once? || quiz:Ask Why
+(gap)
+முதல்ல ஏன்-னு பாருங்க. Fund manager அதிக risk எடுத்தாரா, இல்ல market-ஏ மாறிடுச்சா? || Did the Manager Change, or the Market? || flow
+உங்க goal-க்கு இன்னும் நேரம் இருந்து, நீங்க தாங்குவீங்கனா, தொடரலாம். || Time Left and You can Bear it? May Continue || compare
+2 months-ல பணம் வேணும்னா? அது ஒரு எச்சரிக்கை மணி! || Need it in 2 Months? That's an Alarm! || warn
+[Role play | customer holding a glossy NFO brochure]
+கடைசியா ஒரு role play. || Role Play || big
+(gap)
+Customer. சார், NAV 10 தான். இப்பவே நிறைய வாங்கி வைக்கிறேன்! || "Only ₹10! I'll Buy Lots!" || quiz:?
+(gap)
+பதில். சார், 10-ஆ, 200-ஆ-ங்கிறது pizza வெட்டின விதம். உள்ள என்ன companies இருக்குனு பார்க்கலாம். || "It's How the Pizza is Cut" || tick
+(gap)
+Customer. என் friend இந்த NFO double ஆகும்னு சொன்னான். || "My Friend Says it'll Double" || quiz:?
+(gap)
+பதில். யாராலயும் அதை சொல்ல முடியாது சார். உங்க goal, உங்க நேரம், உங்க risk. அதை பேசலாம். || "Nobody Knows. Let's Talk Goal, Time, Risk" || tick
+[Close | whole pizza on a table, people smiling]
+Summary. NAV 10-ஆ, 200-ஆ, முக்கியம் இல்ல. உள்ள என்ன இருக்கு-ங்கிறது தான் முக்கியம். || Not the Number of Slices, but What's Inside || big
+15, 5, 30. 20, 25. T, O, T. || 15-5-30, 20-25, T-O-T || list
+இது educational video மட்டும் தான். முதலீடு பண்றதுக்கு முன்னாடி, SEBI registered adviser கிட்ட கேளுங்க. || Educational Only. Consult a SEBI Registered Adviser ||
+உங்களை யாராவது, 10 rupees-னு சொல்லி NFO விக்க வந்திருக்காங்களா? Comment பண்ணுங்க. || Ever Sold an NFO as "Cheap"? || big
+அடுத்த video-ல, Unit 5-ஓட கடைசி பகுதி. Full practice test. || Next: Unit 5 Practice Test ||
+Subscribe and Follow பண்ண மறக்காதீங்க. Thank you! || Subscribe & Follow || big

@@ -1,0 +1,13 @@
+# title: Savings Part 1: 50-30-20 rule
+# note: education only; figures are examples
+[Scene | phone, notebook and coins on a wooden desk]
+Salary வருது. 20th-க்குள்ள காலி. எங்க போகுதுனே தெரியல! || Salary Gone by the 20th? || big
+ஒரு simple rule. 50, 30, 20. || 50-30-20 || big
+Salary 30,000-னு வச்சுப்போம். || Salary: ₹30,000 || 
+50% தேவைகளுக்கு. வாடகை, சாப்பாடு, bus. 15,000. || Needs: ₹15,000 || calc:30000*0.50=15000
+30% ஆசைகளுக்கு. Movie, hotel, புது shirt. 9,000. || Wants: ₹9,000 || calc:30000*0.30=9000
+20% future-க்கு. Saving, loan சீக்கிரம் அடைக்க. 6,000. || Future: ₹6,000 || calc:30000*0.20=6000
+வாடகை அதிகமா? 60, 20, 20 கூட பண்ணலாம். || High Rent? Try 60-20-20 || compare
+முக்கியமான trick. அந்த 20-ஐ, salary வந்த அன்னைக்கே வேற account-க்கு மாத்திடுங்க. || Move the 20 on Salary Day || tick
+கண்ணுக்கு தெரியாத பணம், கைக்கு செலவாகாது! || Out of Sight, Not Spent! || big
+உங்க 20% எவ்வளவு? Calculate பண்ணி comment-ல போடுங்க. || What's Your 20%? || big

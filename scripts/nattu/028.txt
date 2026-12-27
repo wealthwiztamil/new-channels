@@ -1,0 +1,124 @@
+# title: ஒரு ஆணி மூழ்குது, 1 லட்சம் டன் கப்பல் மிதக்குது! எப்படி?
+# desc: கப்பல் எப்படி மிதக்குது, Archimedes, boat calculation, load line, ஏன் கவிழாது, ballast, submarine எப்படி மூழ்கி எழும்புது, propeller, life jacket safety. Nattu Boltu.
+# short: 1-6,8-24
+[Hook | small nail sinking beside a giant ship floating]
+ஒரு சின்ன இரும்பு ஆணி. தண்ணியில போட்டா, உடனே மூழ்கிடும். || A Tiny Nail SINKS || big
+1 lakh tons இரும்பு கப்பல்? மிதக்குது! || A 1,00,000 Ton Ship FLOATS! || big
+ஆணியும் இரும்பு, கப்பலும் இரும்பு. அப்போ எப்படி? || Both are Iron! How? || quiz:?
+(gap)
+ரகசியம், எடையில இல்ல. வடிவத்துல! || Not Weight. SHAPE! || big
+இதை கண்டுபிடிச்சவர், குளிக்கும்போது கண்டுபிடிச்சு, துணி இல்லாம road-ல ஓடினார்-னு ஒரு கதை! || Found in a Bathtub, the Story Says! || big
+Welcome to Nattu Boltu! || Nattu Boltu || big
+[Push | hand pushing a ball under water, ball jumping out]
+ஒரு bucket தண்ணியில, பந்தை அழுத்தி பாருங்க. கையை மேல தள்ளுதா? || Push a Ball into Water: it Pushes Back! || big
+தண்ணி சொல்லுது. என் இடத்தை எடுத்துக்கிட்டியா? அப்போ நான் உன்னை தள்ளுவேன்! || Take My Place? I'll Push You! || compare
+எவ்வளவு பலமா தள்ளும்? நீங்க விலக்கின தண்ணியோட எடை அளவுக்கு. || Push = Weight of the Water Moved || big
+இது தான் Archimedes கண்டுபிடிச்சது. 2,200 years முன்னாடி! || Archimedes, 2,200 Years Ago! || tick
+கிணத்துக்குள்ள bucket லேசா இருக்கும். வெளிய வந்ததும் கனமாகும். கவனிச்சிருக்கீங்களா? அதே தான்! || The Bucket is Light Under Water, Heavy Outside || compare
+[Nail ship | clay ball sinking, same clay shaped as a bowl floating]
+வீட்டுலயே பாருங்க. ஒரு களிமண் உருண்டை. தண்ணியில போட்டா? மூழ்கும். || Clay Ball: Sinks || flow
+அதே களிமண்ணை, கிண்ணம் மாதிரி செய்ங்க. மிதக்கும்! || Same Clay as a Bowl: FLOATS! || big
+எடை மாறல. ஆனா கிண்ணம் அதிக தண்ணியை விலக்குது. || Same Weight, Moves More Water || flow
+ஆணி, கொஞ்சம் தண்ணியை தான் விலக்கும். கப்பல், ஒரு பெரிய கிண்ணம்! || The Ship is a Giant Bowl! || big
+உள்ள பெரும்பாலும் என்ன இருக்கு? காத்து! || Inside: Mostly AIR! || big
+கப்பலை மொத்தமா பார்த்தா, இரும்பும், காத்தும் சேர்ந்து, தண்ணியை விட லேசு. || Iron + Air Together: Lighter than Water || compare
+[Maths | small boat drawing with a calculator]
+Calculator! ஒரு சின்ன boat. 4 metres நீளம், 1.5 அகலம். || Boat: 4 m × 1.5 m || big
+தண்ணிக்குள்ள 20 centimetres மூழ்கினா, எவ்வளவு எடை தாங்கும்? || Sinks 20 cm: Holds How Much? || quiz:?
+(gap)
+4 into 1.5 into 0.2. 1.2 cubic metres தண்ணி விலகும். || 4 × 1.5 × 0.2 = 1.2 Cubic Metres || calc:4*1.5*0.2=1.2
+ஒரு cubic metre தண்ணி, 1,000 kilos. அப்போ 1,200 kilos! || × 1,000 = 1,200 kg! || calc:1.2*1000=1200
+Boat எடை 300. மிச்சம் 900 kilos. || 1,200 − 300 = 900 kg || calc:1200-300=900
+ஒருத்தர் 65 kilos-னா, 13 persons! || 900 ÷ 65 = 13 People || calc:900/65=13.8
+ஆனா அவ்வளவு ஏத்தக்கூடாது! அலை வந்தா? பாதுகாப்புக்கு பாதிக்கும் கம்மி. || But Load LESS than Half: Waves! || warn
+[Line | painted marks on a ship's side]
+கப்பல் பக்கத்துல ஒரு வட்டம், சில கோடுகள் இருக்கும். அது என்ன? || The Circle and Lines on a Ship? || big
+அது தான் load line. இந்த கோடு தண்ணிக்குள்ள போகக்கூடாது. || Load Line: Must Not Go Under || big
+முன்னாடி, பேராசை பிடிச்ச முதலாளிங்க அளவுக்கு மேல சரக்கு ஏத்துவாங்க. கப்பல் மூழ்கும், மனுஷங்க செத்துடுவாங்க. || Greedy Owners Overloaded Ships || warn
+Samuel Plimsoll-ங்கிறவர் போராடி, இந்த கோட்டை சட்டமாக்கினார். 1876-ல. || Samuel Plimsoll Made it Law, 1876 || big
+ஒரு கோடு, இது வரைக்கும் எத்தனையோ உயிரை காப்பாத்தியிருக்கு! || One Line has Saved Countless Lives! || tick
+பல கோடுகள் ஏன்? உப்பு தண்ணி கனமானது, நல்லா தூக்கும். ஆத்து தண்ணி லேசு. || Salt Water Lifts More than River Water || compare
+அதனால கடல்ல இருந்து ஆத்துக்கு வந்தா, கப்பல் கொஞ்சம் கீழ இறங்கும்! || Sea to River: the Ship Sinks a Little Lower! || big
+[Tip | ship leaning in waves and coming back upright]
+பெரிய அலையில கப்பல் ஏன் கவிழல? || Why doesn't it Tip Over? || big
+கனமானதை எல்லாம் அடியில வைப்பாங்க. Engine, எண்ணெய், தண்ணி. || Heavy Things at the Bottom || list:1
+தலையாட்டி பொம்மை தெரியுமா? எப்படி தள்ளினாலும் எழுந்து நிக்கும்! || Like a Thanjavur Doll! || big
+அடியில கனம். அதே தான் கப்பல்ல! || Heavy Base, Always Stands Up || flow
+சரக்கு இல்லாம காலியா போகும்போது? கடல் தண்ணியை உள்ள நிரப்பிக்கும். Ballast. || Empty Ship Fills Itself with Water: Ballast || list:2
+[Sub | cutaway of a submarine tanks filling and emptying]
+Submarine எப்படி மூழ்கி, மறுபடியும் மேல வருது? || How does a Submarine Go Down and Up? || big
+அதோட உடம்புல பெரிய tanks இருக்கு. || Big Tanks in its Body || flow
+மூழ்கணும்னா, tank-ல தண்ணி நிரப்பும். கனமாகும். || Go Down: Fill with Water || flow
+மேல வரணும்னா, அழுத்தின காத்தை விட்டு, தண்ணியை வெளிய தள்ளும். லேசாகும். || Come Up: Air Pushes the Water Out || flow
+மீனும் இதையே தான் பண்ணுது! அதோட வயித்துல ஒரு காத்து பை இருக்கு. || Fish Do it Too: an Air Bag Inside! || big
+[Push it | huge propeller turning slowly under water]
+இவ்வளவு பெரிய கப்பலை எது தள்ளுது? || What Pushes Such a Ship? || big
+அடியில ஒரு propeller. சில கப்பல்ல, 3 மாடி வீடு உயரம்! || A Propeller as Tall as a 3 Storey House! || big
+ஒரு minute-ல 100 முறைக்கும் கம்மியா தான் சுத்தும். மெதுவா, ஆனா பெரிய தள்ளு. || Under 100 Turns a Minute: Slow and Strong || compare
+நிறுத்தணும்னா? Brake இல்ல! Engine-ஐ எதிர் பக்கம் சுத்தணும். || To Stop? No Brakes! Reverse the Engine || warn
+முழு வேகத்துல இருந்து நிக்க, சில kilometres ஆகும்! || Needs Kilometres to Stop! || big
+அதனால தான், boat-ல போகும்போது பெரிய கப்பல் முன்னாடி போகவே கூடாது. || Never Cross in Front of a Big Ship || warn
+[Cheap | containers stacked like toy blocks]
+ஏன் எல்லா பொருளும் கப்பல்ல வருது? || Why Ship Everything by Sea? || big
+1 ton-ஐ 1 kilometre கொண்டு போக, lorry-ஐ விட பல times கம்மி எண்ணெய். || Far Less Fuel per Ton than a Truck || compare
+தண்ணி எடையை தாங்கிக்குது. Engine தள்ளினா மட்டும் போதும். || Water Holds the Weight, Engine Only Pushes || flow
+உங்க கையில இருக்கிற phone-ஓட பாகங்கள், ஏதோ ஒரு கப்பல்ல வந்திருக்கலாம்! || Parts of Your Phone may have Sailed! || big
+நம்ம நாட்டு வெளிநாட்டு வணிகத்துல, எடை கணக்குல சுமார் 95% கப்பல் வழியா தான். || about 95% of India's Trade by Weight is by Sea || big
+[Chola | old wooden sailing ships at sunrise]
+நம்ம பெருமை. 1,000 years முன்னாடியே, சோழர்கள் கப்பல் படையோட கடல் தாண்டி போனாங்க! || 1,000 Years Ago: Chola Fleets Crossed the Sea! || big
+Catamaran-ங்கிற English word, நம்ம கட்டுமரத்துல இருந்து வந்தது! || "Catamaran" Comes from Kattumaram! || big
+ரெண்டு மரத்தை கட்டினா கவிழாது-னு, அப்பவே நம்ம மீனவர்களுக்கு தெரியும். || Tied Logs don't Tip Easily || tick
+[Safety | orange life jacket on a small boat seat]
+இப்போ உயிர் காக்கும் பகுதி. Boat-ல போகும்போது. || On a Boat: Save Your Life || warn
+(gap)
+Number 1, life jacket போடுங்க. நீச்சல் தெரிஞ்சாலும்! || Life Jacket, Even if You Swim! || list:1
+நம்ம உடம்பு, தண்ணியை விட கொஞ்சம் தான் லேசு. மூச்சு விட முகம் வெளிய இருக்க, அந்த jacket தான் உதவும். || It Keeps Your Face Out of the Water || flow
+(gap)
+Number 2, கூட்டமா இருக்கிற boat-ல ஏறாதீங்க. || Never Board an Overcrowded Boat || list:2
+(gap)
+Number 3, selfie-க்காக எல்லாரும் ஒரே பக்கம் போகாதீங்க. பல விபத்துகள் இப்படி தான்! || Don't All Rush to One Side! || warn
+(gap)
+Number 4, boat கவிழ்ந்தா, அதை விட்டு நீந்தி போகாதீங்க. அதை பிடிச்சுட்டே இருங்க. அது மிதக்கும். || Capsized? HOLD the Boat || list:4
+(gap)
+Number 5, மீனவர், கடலோர அவசரத்துக்கு 1554. || Coastal Emergency: 1554 || list:5
+[Suez | satellite style view of a long ship stuck across a canal]
+ஒரு உண்மை கதை. 2021. ஒரு பெரிய கப்பல், Suez canal-ல குறுக்க மாட்டிக்கிச்சு! || 2021: a Ship Blocked the Suez Canal! || big
+400 metres நீளம். 4 football ground மாதிரி! || 400 Metres Long: 4 Football Fields! || compare
+காத்து பலமா அடிச்சு, கப்பல் பக்கவாட்டுல பாய் மாதிரி தள்ளப்பட்டுச்சு. || Strong Wind Pushed it like a Sail || flow
+6 days. நூத்துக்கணக்கான கப்பல்கள் வரிசையில நின்னுச்சு. || 6 Days, Hundreds of Ships Waiting || big
+எப்படி எடுத்தாங்க? மணலை தோண்டி, இழுத்து, கடைசியா உதவினது யார் தெரியுமா? நிலா! || Dug, Pulled, and Finally Helped by... the MOON! || big
+பௌர்ணமி அலை ஏறினதும், தண்ணி மட்டம் உயர்ந்து, கப்பல் மிதந்துச்சு! || The Full Moon Tide Lifted it! || flow
+[Tide | beach at low tide and high tide side by side]
+அலை ஏத்தம், இறக்கம் எப்படி வருது? || Why do Tides Happen? || big
+நிலா, கடல் தண்ணியை தன் பக்கம் இழுக்குது. || The Moon Pulls the Sea || flow
+ஒரு நாளைக்கு பொதுவா 2 முறை ஏறும், 2 முறை இறங்கும். || Usually 2 High, 2 Low Tides a Day || list
+துறைமுகத்துல பெரிய கப்பல், தண்ணி ஏறுற நேரத்துக்கு காத்திருந்து தான் உள்ள வரும். || Big Ships Wait for High Tide || tick
+மீனவர்களுக்கும் இந்த நேரம் மனப்பாடம்! || Fishermen Know it by Heart! || compare
+[Horn | captain on the bridge, fog ahead]
+மூடுபனியில கப்பல் எப்படி மோதாம போகுது? || How do Ships Avoid Crashes in Fog? || big
+Radar, GPS, அப்புறம் அந்த பெரிய horn. || Radar, GPS and a Loud Horn || list
+Road மாதிரி, கடல்லயும் ஒரு rule. எதிர்ல கப்பல் வந்தா, ரெண்டு பேரும் வலது பக்கம் விலகணும்! || Sea Rule: Both Turn RIGHT! || tick
+[Anchor | anchor and long chain lying on sea floor]
+நங்கூரம் கப்பலை எப்படி பிடிச்சு வைக்குது? அதோட எடையாலயா? || Does the Anchor's Weight Hold the Ship? || quiz:The Chain!
+(gap)
+பெரும்பாலும், அந்த நீளமான சங்கிலி தான்! || Mostly the Long CHAIN! || big
+சங்கிலி கடல் தரையில படுத்துக்கும். அதனால நங்கூரம் பக்கவாட்டுல இழுக்கப்பட்டு, மண்ணுல குத்திக்கும். || Chain Lies Flat, Anchor Digs In || flow
+ஆழத்தை விட, 5 to 7 times நீளமா சங்கிலி விடுவாங்க. || Chain = 5 to 7 Times the Depth || big
+20 metres ஆழம்னா? 100 to 140 metres சங்கிலி. || 20 m Deep → 100 to 140 m || calc:20*7=140
+[Try | egg in a glass of plain water and salt water]
+வீட்டுல ஒரு magic. ஒரு முட்டை, ஒரு glass தண்ணி. மூழ்கும். || Egg in Water: Sinks || flow
+4 spoon உப்பு கலக்குங்க. முட்டை மேல வரும்! || Add Salt: it RISES! || big
+உப்பு தண்ணி கனமானது. அதனால நல்லா தள்ளுது. || Salt Water Pushes Harder || flow
+Dead Sea-ல, மனுஷனே மூழ்க முடியாது. படுத்துட்டு newspaper படிக்கலாம்! || In the Dead Sea, You Float and Read! || big
+[Care | worker painting the red bottom of a ship]
+கப்பல் அடியில ஏன் சிவப்பு paint? || Why is the Bottom Red? || big
+அது ஒரு சிறப்பு paint. சிப்பி, பாசி ஒட்டாம தடுக்கும். || Special Paint: Stops Shells and Algae || flow
+அது ஒட்டினா, கப்பல் சொரசொரப்பா ஆகி, எண்ணெய் அதிகம் குடிக்கும். || Rough Bottom = More Fuel || compare
+சில வருஷத்துக்கு ஒரு முறை, கப்பலை தண்ணியில இருந்து வெளிய எடுத்து service பண்ணுவாங்க. Dry dock. || Every Few Years: Dry Dock Service || tick
+[Summary | giant ship sailing into golden light]
+Summary. எவ்வளவு தண்ணியை விலக்குறியோ, அவ்வளவு தூக்கும். || Water Moved = Lift || big
+ஆணி இல்ல, கிண்ணம்! || Not a Nail, a Bowl! || compare
+அடியில கனம், மேல பத்திரம். || Heavy Below, Safe Above || list
+அந்த முட்டை magic-ஐ செஞ்சு பார்த்து comment பண்ணுங்க! || Try the Egg! Comment! || big
+அடுத்த video-ல மஞ்சள். நம்ம அடுப்படியில இருக்கிற தங்கம்! || Next: Turmeric, Our Kitchen Gold ||
+Subscribe and Follow பண்ண மறக்காதீங்க. Thank you! || Subscribe & Follow || big

@@ -1,0 +1,217 @@
+# title: 20 Questions-ல எத்தனை? NISM V-A Unit 5 Full Practice Test
+# desc: NISM Series V-A Unit 5 full practice test: 20 questions on SID, SAI, KIM, NFO, fundamental attributes, riskometer and factsheet, every answer explained with a shortcut.
+# short: 1-6,11-24
+# src: https://www.nism.ac.in/curriculum-mutual-fund-distributors/ ; https://bullwiser.com/nism-va/chapter-5-scheme-related-information/
+[Hook | exam hall clock, one empty chair with your name]
+Exam hall. உங்க முன்னாடி 100 questions. Pass ஆக 50 marks. || 100 Questions, 50 to Pass || big
+படிச்சது எல்லாம் ஞாபகம் இருக்கா? || Do You Remember it All? || big
+இன்னைக்கு பாடம் இல்ல. Test! 20 questions. || No Lesson Today. TEST! || big
+ஒரு paper, ஒரு pen எடுங்க. Score எழுதிட்டே வாங்க. || Paper, Pen, Write Your Score || tick
+15-க்கு மேல வந்தா, Unit 5 உங்க கையில. || 15+ = Unit 5 is Yours || big
+This is Jeeva, welcome to Tamil Fintech! || Tamil Fintech || big
+இது ஒரு educational video மட்டும் தான். எந்த fund-ஐயும் recommend பண்ணல. || Educational Video Only ||
+4 rounds இருக்கு. ஒவ்வொரு round-லயும் 5 questions. || 4 Rounds × 5 = 20 || calc:4*5=20
+Question முடிஞ்சதும் pause பண்ணுங்க. பதில் சொன்னதும் play பண்ணுங்க. || Pause, Answer, Play || flow
+Ready? || Ready? || big
+(gap)
+[Round 1 | three folders labelled one two three]
+Round 1. Documents. || Round 1: Documents || big
+(gap)
+Question 1. ஒரு scheme-ஓட asset allocation எதுல முழுசா இருக்கும்? SID, SAI, factsheet. || Q1. Asset Allocation in Full? || quiz:SID
+(gap)
+SID. மாப்பிள்ளை விவரம். || SID: the Groom || tick
+(gap)
+Question 2. ஒரு fund house-ல 30 schemes. எத்தனை SAI? || Q2. 30 Schemes: How Many SAIs? || quiz:1
+(gap)
+1. குடும்பம் ஒண்ணு தான். || 1: One Family || tick
+(gap)
+Question 3. Application form கூட வர வேண்டிய சுருக்கமான document? || Q3. Comes with the Form? || quiz:KIM
+(gap)
+KIM. || KIM: the Biodata || tick
+(gap)
+Question 4. September half year முடிஞ்சது. SID எப்போதுக்குள்ள update ஆகணும்? October 31, November 30, December 31. || Q4. SID After September: By When? || quiz:31 October
+(gap)
+October 31. 1 month-க்குள்ள. || 31 October || tick
+(gap)
+Question 5. Fund house மேல இருக்கிற வழக்கு, அபராதம் எங்க பார்க்கலாம்? || Q5. Penalties and Cases: Where? || quiz:SAI
+(gap)
+SAI-ல. SID, KIM-லயும் penalty பத்தின குறிப்பு இருக்கும். ஆனா company விவரம்-னு கேட்டா SAI. || Company Details = SAI || tick
+Round 1 score எழுதுங்க. || Write Your Score || big
+[Trick 1 | pencil crossing out two wrong options]
+ஒரு exam trick. பதில் தெரியலனா என்ன பண்ணுவீங்க? || Don't Know the Answer? || big
+Series 5A-ல negative marks இல்ல. அதனால ஒரு question-ஐயும் காலியா விடாதீங்க. || No Negative Marks: Never Leave Blank || tick
+4 options-ல தப்பான ரெண்டை முதல்ல அடிச்சுடுங்க. || Cross Out 2 Wrong Ones || flow
+இப்போ உங்க chance 25%-ல இருந்து 50%. || 25% → 50% || calc:1/2*100=50
+20 questions-ல இப்படி பண்ணா, சுமார் 5 extra marks! || 20 × 25% = 5 Extra Marks || calc:20*0.25=5
+ஆனா இந்த trick, Series 8-க்கும், 15-க்கும் அப்படியே வேலை செய்யாது. அங்க negative marks உண்டு. || Series 8 and 15 have Negative Marks! || warn
+[Round 2 | shop opening ribbon and a stopwatch]
+Round 2. NFO. || Round 2: NFO || big
+(gap)
+Question 6. NFO முடிஞ்சு, எத்தனை business days-ல units கொடுக்கணும்? 3, 5, 10. || Q6. Allotment After an NFO? || quiz:5
+(gap)
+5 business days. || 5 Business Days || tick
+(gap)
+Question 7. 60 crore scheme. ஒரே investor அதிகபட்சம் எவ்வளவு வைக்கலாம்? || Q7. ₹60 Cr Scheme: Max per Investor? || quiz:₹15 Crore
+(gap)
+60 into 25%, 15 crore. || 60 × 25% = ₹15 Crore || calc:60*0.25=15
+(gap)
+Question 8. NAV 10 fund, NAV 100 fund. ரெண்டும் ஒரே portfolio. 1 year-ல எது அதிகம் லாபம்? || Q8. NAV ₹10 vs ₹100, Same Portfolio? || quiz:Same
+(gap)
+ரெண்டும் ஒண்ணு தான். Pizza ஞாபகம் இருக்கா? || Same: Remember the Pizza || tick
+(gap)
+Question 9. 75,000 rupees, NFO-ல 10 rupees NAV. எத்தனை units? || Q9. ₹75,000 at ₹10? || quiz:7,500
+(gap)
+7,500 units. || 75,000 ÷ 10 = 7,500 || calc:75000/10=7500
+(gap)
+Question 10. NFO முடிஞ்சதும் வாங்க முடியாத scheme எது? Open ended, close ended. || Q10. Can't Buy After the NFO? || quiz:Close Ended
+(gap)
+Close ended. Fund house கிட்ட வாங்க முடியாது. Exchange-ல தான் தேடணும். || Close Ended || tick
+[Halfway | person drinking water, half the sheet filled]
+பாதி தூரம் வந்துட்டோம்! தண்ணி குடிங்க. || Halfway! || big
+10-க்கு எத்தனை? 7-க்கு மேல இருந்தா, நல்ல வேகத்துல போறீங்க. || 7 out of 10? Good Pace || tick
+கம்மியா இருந்தா கவலை வேண்டாம். தப்பான பதில் தான் மறக்காது! || Wrong Answers Stay in Memory Longer! || big
+ஒரு time calculation. Exam 2 hours. 100 questions. || 2 Hours, 100 Questions || big
+120 minutes divided by 100, ஒரு question-க்கு 72 seconds. || 120 × 60 ÷ 100 = 72 Seconds Each || calc:120*60/100=72
+30 seconds-ல தெரியலனா, mark பண்ணிட்டு அடுத்ததுக்கு போங்க. கடைசியில வாங்க. || Stuck 30 Seconds? Mark, Move On || flow
+[Round 3 | blueprint and a dial]
+Round 3. Attributes, risk. || Round 3: Attributes, Risk || big
+(gap)
+Question 11. எது மாறினா, investors-க்கு exit load இல்லாம வெளிய போக வாய்ப்பு கொடுக்கணும்? Fund manager, investment objective, office address. || Q11. Which Change Gives a Free Exit? || quiz:Objective
+(gap)
+Investment objective. T, O, T ஞாபகம் இருக்கா? Type, Objective, Terms. || Objective: T-O-T || tick
+(gap)
+Question 12. அந்த exit வாய்ப்பு எத்தனை days? || Q12. How Many Days to Exit? || quiz:30
+(gap)
+30 days. || 30 Days || tick
+(gap)
+Question 13. Risk-o-meter-ல high-க்கு அடுத்த level? || Q13. After "High"? || quiz:Very High
+(gap)
+Very high. அது தான் கடைசி, 6th level. || Very High: Level 6 || tick
+(gap)
+Question 14. Risk-o-meter எவ்வளவு அடிக்கடி பார்க்கப்படும்? Daily, monthly, yearly. || Q14. Riskometer Reviewed? || quiz:Monthly
+(gap)
+Monthly. || Every Month || tick
+(gap)
+Question 15. Overnight fund, liquid fund, small cap fund. எது அதிக risk? || Q15. Highest Risk? || quiz:Small Cap
+(gap)
+Small cap. || Small Cap || tick
+[Trick 2 | highlighted words NOT and EXCEPT on a page]
+இன்னொரு trick. Question-ல 3 words-ஐ தேடுங்க. || Hunt for 3 Words || big
+NOT. EXCEPT. ALWAYS. || NOT, EXCEPT, ALWAYS || list
+NOT இருந்தா, நல்லா தெரிஞ்ச பதிலே தப்பு ஆகிடும். || NOT Flips the Answer || warn
+ALWAYS, NEVER-னு வந்த option, பெரும்பாலும் தப்பா இருக்கும். ஆனா எப்பவும் இல்ல! || ALWAYS is Often Wrong. Not Always! || compare
+அந்த word-ஐ முதல்ல வட்டம் போடுங்க. Computer exam-னா, வாயால சொல்லி பாருங்க. || Circle it, or Whisper it || tick
+[Round 4 | factsheet with numbers and a calculator]
+Round 4. Factsheet calculation. கடைசி round! || Round 4: Calculations || big
+(gap)
+Question 16. Fund return 11%, benchmark 13%. எவ்வளவு பின்னாடி? || Q16. Fund 11%, Benchmark 13%? || quiz:2% Behind
+(gap)
+2% பின்னாடி. || 13 − 11 = 2% || calc:13-11=2
+(gap)
+Question 17. Fund 400 crore. வாங்கினது 100 crore, வித்தது 120 crore. Turnover? || Q17. ₹400 Cr. Bought 100, Sold 120 || quiz:25%
+(gap)
+சின்ன அளவு 100. 100 divided by 400, 25%. || 100 ÷ 400 = 25% || calc:100/400*100=25
+(gap)
+Question 18. 80,000 rupees மதிப்பு units. 1% exit load. கையில எவ்வளவு? || Q18. ₹80,000 with 1% Load? || quiz:₹79,200
+(gap)
+800 போகும். 79,200. || 80,000 − 800 = ₹79,200 || calc:80000-80000*0.01=79200
+(gap)
+Question 19. NAV 40. IDCW 2 rupees கொடுத்தாங்க. அடுத்து NAV? || Q19. NAV ₹40, IDCW ₹2? || quiz:₹38
+(gap)
+38. உங்க பணமே தான் உங்க கைக்கு வந்துச்சு. || ₹40 − ₹2 = ₹38 || calc:40-2=38
+(gap)
+Question 20. கடைசி question. ஒரு share fund-ல 7%. அது 20% விழுந்தா, NAV எவ்வளவு விழும்? || Q20. 7% Weight, 20% Fall? || quiz:1.4%
+(gap)
+7 into 20, divided by 100. 1.4%. || 7 × 20 ÷ 100 = 1.4% || calc:7*20/100=1.4
+இது Unit 4 question! பழசையும் மறக்க கூடாது-னு தான் கேட்டேன். || That was Unit 4! || big
+[Bonus | golden envelope with five cards inside]
+இன்னும் energy இருக்கா? ஒரு bonus round. Case study. || Bonus Round: Case Study || big
+ராஜா அண்ணா, 45 years. 3 years-ல பொண்ணு கல்யாணம். கையில 6 lakh இருக்கு. || Raja, 45: Wedding in 3 Years, ₹6 Lakh || big
+Agent ஒரு புது thematic NFO-ஐ காட்டுறார். NAV 10, இப்போ விட்டா கிடைக்காது-னு சொல்றார். || Agent: "Thematic NFO at ₹10. Hurry!" || warn
+இதுல எத்தனை தப்பு இருக்கு? Pause பண்ணி எண்ணுங்க. || How Many Mistakes? || quiz:4
+(gap)
+4 தப்பு! || 4 Mistakes! || big
+(gap)
+First, NAV 10-ங்கிறது cheap இல்ல. || ₹10 isn't Cheap || list:1
+(gap)
+Second, thematic fund, very high risk. 3 years goal-க்கு பொருந்தாது. || Very High Risk for a 3 Year Goal || list:2
+(gap)
+Third, அவசரப்படுத்துறது. Open ended-னா எப்போ வேணாலும் வாங்கலாம். || False Hurry || list:3
+(gap)
+Fourth, KIM, SID பத்தி பேசவே இல்ல. || No Word About KIM or SID || list:4
+அப்போ என்ன கேட்டிருக்கணும்? உங்க goal எப்போ? எவ்வளவு நஷ்டம் தாங்குவீங்க? இந்த ரெண்டு தான். || Ask: When is the Goal? How Much Fall can You Bear? || tick
+இந்த thematic fund 40% விழுந்தா? 6 lakh, 3 lakh 60 thousand ஆகும். கல்யாணம் காத்திருக்குமா? || 40% Fall: ₹6 Lakh → ₹3.6 Lakh || calc:6*0.60=3.6
+Exam-ல இப்படி case questions-ம் வரும். முதல்ல goal, நேரம், risk. அப்புறம் தான் fund. || Goal → Time → Risk → Fund || flow
+[Formula | blackboard with four short formulas]
+Unit 5-ஓட 4 formulas. ஒரே மூச்சுல பார்த்துடலாம். || 4 Formulas || big
+(gap)
+Units. பணம் divided by NAV. || Units = Money ÷ NAV || list:1
+(gap)
+Exit load. விக்கிற மதிப்பு into load percent. போட்ட பணத்துல இல்ல! || Exit Load = Sale Value × Load % || list:2
+(gap)
+Turnover. வாங்கினது, வித்தது, இதுல சின்னது divided by fund size. || Turnover = Smaller of the Two ÷ Fund Size || list:3
+(gap)
+Investor limit. Fund size into 25%. || One Investor: Fund Size × 25% || list:4
+இதை உங்க mirror-ல ஒட்டி வைங்க. பல் தேய்க்கும்போது படிங்க! || Stick it on Your Mirror! || tick
+[Case 2 | college student with a phone, shiny ad on the screen]
+Case study 2. திவ்யா, 21 years. Part time வேலை. மாசம் 1,000 மிச்சம். || Case 2: Divya, 21, ₹1,000 a Month || big
+Instagram-ல ஒரு ad. "இந்த NFO-ல 1,000 போடுங்க, 5 years-ல 5 lakh!" || Ad: "₹1,000 → ₹5 Lakh in 5 Years!" || warn
+கணக்கு போடலாம். 1,000 into 60. போடுறதே 60,000 தான். || You Put In Only ₹60,000 || calc:1000*60=60000
+12% கிடைச்சா கூட, சுமார் 82,000. 5 lakh-ஆ? || At 12%: about ₹82,000. ₹5 Lakh?! || calc:1000*((1.01)**60-1)/0.01=81670
+அது சாத்தியமே இல்ல. அப்போ அந்த ad-ல என்னென்ன தப்பு? || Impossible! What's Wrong with the Ad? || quiz:3 Things
+(gap)
+First, return வாக்குறுதி. Second, risk line இல்ல. Third, benchmark இல்ல. || Promise, No Risk Line, No Benchmark || list
+இதை SEBI SCORES-லயும், AMFI-லயும் report பண்ணலாம். || Report it to SEBI or AMFI || tick
+அப்போ திவ்யா என்ன பண்ணணும்? முதல்ல ஒரு சின்ன emergency பணம். அப்புறம் SID, KIM படிச்சு, தன் goal-க்கு ஏத்தது. || Emergency Money First, Then Read and Choose || flow
+மாசம் ஆயிரம்-ங்கிறது சின்ன தொகை இல்ல. 40 years-ல, 12%-னு கற்பனை பண்ணா, 1 crore-க்கு மேல! || ₹1,000 for 40 Years at 12% = Over ₹1 Crore! || calc:1000*((1.01)**480-1)/0.01/10000000=1.176
+அவங்க கிட்ட இருக்கிற பெரிய சொத்து பணம் இல்ல. நேரம்! || Her Biggest Asset is TIME! || big
+12%-ங்கிறது கணக்குக்காக மட்டும். Guarantee இல்ல. || 12% is Only an Example || warn
+[Doubts | three hands raised in a small class]
+நிறைய பேர் அனுப்புற 3 doubts. || 3 Common Doubts || big
+(gap)
+Doubt 1. SID படிக்கணுமா, factsheet போதுமா? || SID or Factsheet? || list:1
+வாங்குறதுக்கு முன்னாடி SID. வாங்கின பிறகு, மாசா மாசம் factsheet. || Before Buying: SID. After: Factsheet || tick
+(gap)
+Doubt 2. SAI-ல தேதி பழசா இருந்தா? || Old Date on the SAI? || list:2
+March முடிஞ்சு 3 months-க்குள்ள புதுசு வரணும். July-ல பழசு இருந்தா, கேள்வி கேளுங்க. || Must be Updated by June End || warn
+(gap)
+Doubt 3. Hindi, English தான் இருக்கு. தமிழ்ல? || In Tamil? || list:3
+சில fund houses, KIM-ஐயும் விளக்கத்தையும் தமிழ்லயும் தருவாங்க. கேட்டு வாங்குங்க. || Some Offer Tamil Material: Ask! || tick
+[Match game | two columns of cards joined by strings]
+கடைசியா ஒரு match game. நான் சொல்றதுக்கு, நீங்க பதில். வேகமா! || Fast Match Game! || big
+(gap)
+திறப்பு விழா? || Opening Ceremony? || quiz:NFO
+(gap)
+Sticker? || The Sticker? || quiz:Addendum
+(gap)
+மாசாந்திர report card? || Monthly Report Card? || quiz:Factsheet
+(gap)
+வீட்டோட foundation? || The Foundation? || quiz:Fundamental Attribute
+(gap)
+Speedometer மாதிரி dial? || The Dial? || quiz:Riskometer
+(gap)
+உங்க பணத்துல இருந்தே உங்களுக்கு? || Paid from Your Own Money? || quiz:IDCW
+(gap)
+எல்லாம் சொல்லிட்டீங்களா? கைய தட்டிக்கோங்க! || All 6? Clap for Yourself! || big
+[Score | score sheet with a smile, three doors]
+Score எண்ணுங்க. || Count Your Score || big
+(gap)
+18 to 20. நீங்களே class எடுக்கலாம்! || 18-20: You can Teach This! || list:1
+(gap)
+15 to 17. Pass, சூப்பரா. || 15-17: Strong Pass || list:2
+(gap)
+10 to 14. Pass தான். தப்பானதை மட்டும் மறுபடியும் பாருங்க. || 10-14: Pass. Redo the Wrong Ones || list:3
+(gap)
+10-க்கு கீழ. Unit 5-ஓட முதல் ரெண்டு video-ஐயும் இன்னொரு முறை பாருங்க. அப்புறம் இதே test. || Under 10: Watch Both Again || list:4
+[Revision | calendar with four dates circled]
+இந்த marks மறக்காம இருக்க, ஒரு revision trick. || Revision Trick || big
+இன்னைக்கு ஒரு முறை. 1 day கழிச்சு. 7 days கழிச்சு. 30 days கழிச்சு. || Today, 1 Day, 7 Days, 30 Days || flow
+நாலு முறை, 5 minutes. மொத்தம் 20 minutes. || 4 × 5 = 20 Minutes || calc:4*5=20
+இதுக்கு பேரு spaced repetition. மூளை, மறுபடியும் வர்றதை தான் முக்கியம்-னு நினைக்கும். || Spaced Repetition || big
+நேத்து சாப்பிட்டது மறந்துடும். ஆனா தினமும் போற road மறக்குமா? || You Never Forget the Daily Road || compare
+[Close | bookmark placed in a workbook]
+Unit 5 முடிஞ்சது! 12-ல 5 முடிச்சாச்சு. || 5 of 12 Units Done! || calc:12-5=7
+இது educational video மட்டும் தான். முதலீடு பண்றதுக்கு முன்னாடி, SEBI registered adviser கிட்ட கேளுங்க. || Educational Only. Consult a SEBI Registered Adviser ||
+20-க்கு எத்தனை? உண்மையை comment பண்ணுங்க. || Your Score out of 20? || big
+அடுத்த video-ல Unit 6. Mutual fund distributor-க்கு மாசம் எவ்வளவு வருமானம் வரும்? Calculation-ஓட. || Next: How Much does a Distributor Earn? ||
+Subscribe and Follow பண்ண மறக்காதீங்க. Thank you! || Subscribe & Follow || big

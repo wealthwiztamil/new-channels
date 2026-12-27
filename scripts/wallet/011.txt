@@ -1,0 +1,87 @@
+# title: Home Insurance: The $90,000 Gap Hiding in a "Fully Insured" House
+# desc: Replacement cost vs market value vs actual cash value, the 80% rule, percentage deductibles, and what's excluded. Example numbers. Educational only.
+# short: 1-6,17-27
+# src: https://content.naic.org/consumer/homeowners-insurance
+[Hook | house frame after a storm with blue tarp on the roof]
+A storm takes your roof. You open your policy. It says, insured for three hundred thousand. || Insured: $300,000 || big
+You feel safe. Then the builder's number arrives. Three hundred ninety thousand to rebuild. || Rebuild Cost: $390,000 || big
+That's a ninety thousand dollar hole. And you paid every bill on time. || $390,000 − $300,000 = $90,000 || calc:390-300=90
+How does a fully insured house end up underinsured? Quietly. One year at a time. || Quietly, One Year at a Time || big
+Let's find the hole before the storm does. || Find it Before the Storm || 
+This is Jeeva, welcome to Wallet and Wall Street. Education only, not insurance advice. || Wallet & Wall Street || big
+[Three values | same house with three different price tags]
+Your house has three different prices. People mix them up all the time. || One House, 3 Prices || big
+(gap)
+Number one, market value. What a buyer would pay, including the land. || Market Value: Includes Land || list:1
+(gap)
+Number two, replacement cost. What it costs to build it again, with today's labor and materials. || Replacement Cost: Build it Again || list:2
+(gap)
+Number three, actual cash value. Replacement cost, minus age and wear. || Actual Cash Value: Minus Wear || list:3
+Insurance should follow number two. Fire doesn't burn the land. || Insure the Rebuild, Not the Land || big
+So a house in a famous neighborhood may sell for eight hundred thousand, and cost four hundred to rebuild. || Sells $800,000, Rebuilds $400,000 || compare
+And in a quiet town, it can be the other way around. Cheap to buy, expensive to rebuild. || Or the Other Way Around || compare
+[Roof | old shingles next to new shingles]
+Now the roof. This one word changes everything. || The Roof || big
+A new roof costs twenty thousand. Yours is fifteen years into a twenty year life. || New Roof $20,000. Yours: Year 15 of 20 || 
+With replacement cost, minus a two thousand deductible, you'd get eighteen thousand. || $20,000 − $2,000 = $18,000 || calc:20-2=18
+With actual cash value, three quarters of its life is used up. It's worth five thousand. || $20,000 × 25% = $5,000 || calc:20000*0.25=5000
+Take off the deductible, and you get three. || $5,000 − $2,000 = $3,000 || calc:5-2=3
+Eighteen thousand, or three thousand. Same storm. Same roof. || $18,000 or $3,000 || big
+Some insurers now cover older roofs only at cash value. So read the roof line, not just the house line. || Read the Roof Line || warn
+[80 rule | measuring tape stretched to a mark at 80]
+Next, the rule almost nobody knows. The eighty percent rule. || The 80% Rule || big
+Many policies expect you to insure at least eighty percent of the rebuild cost. || Insure at Least 80% || 
+If you don't, even a small claim can be cut. || Below it: Small Claims Get Cut || warn
+Rebuild cost, four hundred thousand. Eighty percent is three twenty. || $400,000 × 80% = $320,000 || calc:400*0.8=320
+You only carry two forty. That's seventy five percent of what's required. || $240,000 ÷ $320,000 = 75% || calc:240/320=0.75
+A kitchen fire costs forty thousand. They may pay seventy five percent. Thirty thousand, before the deductible. || $40,000 × 75% = $30,000 || calc:40000*0.75=30000
+The house wasn't even close to destroyed. And you're still out ten thousand. || You Pay $10,000 + Deductible || calc:40-30=10
+[Deductible | calculator with a percent sign lit]
+Now look for a percent sign. Wind, hail and hurricane deductibles are often a percentage. || Look for a % Sign || big
+Two percent sounds tiny. On a four hundred thousand dollar house, it's eight thousand. || $400,000 × 2% = $8,000 || calc:400000*0.02=8000
+It's two percent of the insured value. Not two percent of the damage. || % of the House, Not of the Damage || warn
+[Not covered | wet basement, cracked wall, termite wood]
+Here's what a standard policy usually doesn't cover. || Usually Not Covered || big
+(gap)
+Floods. Water that rises from outside needs a separate policy, often with a thirty day wait. || Flood: Separate, Often 30 Day Wait || list:1
+(gap)
+Earthquakes. Also separate. || Earthquake: Separate || list:2
+(gap)
+Sewer backup. Often a small add on, for a very big mess. || Sewer Backup: Ask for the Add-On || list:3
+(gap)
+Wear and neglect. A pipe that bursts is one thing. A pipe that dripped for a year is another. || Slow Leaks, Neglect: No || list:4
+Think sudden against slow. Insurance likes sudden. || Sudden: Maybe Covered. Slow: Usually Not || compare
+[Code | building inspector's checklist on a wall]
+One quiet add on. Ordinance or law coverage. || Ordinance or Law Coverage || big
+If your house is forty years old, today's building rules may demand new wiring, or a different foundation. || Old House, New Building Rules || 
+That extra cost can be ten percent or more, and a basic policy may only cover part of it. || Extra Cost to Meet the Code || warn
+[Fix | person measuring a room with a notebook]
+So let's fix the hole. A twenty minute plan. || 20 Minute Plan || big
+(gap)
+Step one. Find dwelling coverage on your policy. It's often called Coverage A. || Find Coverage A || list:1
+(gap)
+Step two. Divide it by your square feet. || Coverage ÷ Square Feet || list:2
+Three hundred thousand, over two thousand square feet, is one hundred fifty a foot. || $300,000 ÷ 2,000 = $150 || calc:300000/2000=150
+(gap)
+Step three. Call a local builder or your agent. Ask, what does a home like mine cost to rebuild, per foot? || Ask the Local Rebuild Cost || list:3
+If they say one ninety five, you've found the ninety thousand dollar hole. || $195 × 2,000 = $390,000 || calc:195*2000=390000
+(gap)
+Step four. Tell them about upgrades. A new kitchen that isn't on the policy doesn't exist. || Report Your Upgrades || list:4
+(gap)
+Step five. Ask the price of extended replacement cost. It can add twenty five percent on top, if costs jump after a disaster. || Extended Replacement: +25% || list:5
+On three hundred thousand, that's seventy five thousand more room. || $300,000 × 25% = $75,000 || calc:300000*0.25=75000
+[Belongings | open closet with items being counted]
+Don't forget what's inside the walls. Personal property is often set as a percentage of the house. || Your Things: a % of the House || big
+On three hundred thousand, fifty percent is one hundred fifty thousand. || $300,000 × 50% = $150,000 || calc:300000*0.5=150000
+That sounds like plenty. But check whether it's paid at replacement cost, or cash value. || Replacement or Cash Value? || warn
+And check loss of use. If rebuilding takes fourteen months, who pays the rent? || Who Pays Rent for 14 Months? || big
+At twenty five hundred a month, that's thirty five thousand dollars. || $2,500 × 14 = $35,000 || calc:2500*14=35000
+[Save | two coins jars, one labelled repairs]
+Need to save money on the bill? Raise the deductible before you lower the coverage. || Raise the Deductible, Not the Risk || tick
+Losing two thousand hurts. Losing ninety thousand changes your life. || $2,000 Hurts. $90,000 Changes Your Life || compare
+Ask about a new roof discount, alarms, and bundling. And think twice before small claims. || New Roof, Alarm, Bundle || list
+[Close | rebuilt house, porch light on]
+Remember the three prices. Insure the rebuild. Read the roof line. And look for the percent sign. || Rebuild, Roof Line, % Sign || list
+When did you last check your Coverage A? This year, last year, or, what's Coverage A? || When Did You Last Check? || big
+Next time, five health plan words that decide your bill. Premium, deductible, copay, coinsurance, out of pocket max. || Next: 5 Health Plan Words || 
+Subscribe, and I'll see you there. || Subscribe || big

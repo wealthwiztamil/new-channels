@@ -1,0 +1,96 @@
+# title: His Ex-Wife Got Everything. One Forgotten Form
+# desc: Why beneficiary forms beat your will, what probate is, the four papers every adult needs, naming minors, per stirpes, digital accounts and a 20 minute checklist. Educational only, not legal advice.
+# short: 1-7,10-24
+# src: https://www.consumerfinance.gov/consumer-tools/managing-someone-elses-money/ ; https://www.usa.gov/inheritance
+[Hook | two envelopes on a table, one dusty, one new]
+A man divorces in two thousand nine. He remarries. He has two kids. || Divorced 2009, Remarried, 2 Kids || big
+He writes a will. Everything goes to his new wife. || His Will: All to His New Wife || big
+He dies. And his retirement account, three hundred eighty thousand dollars, goes to his ex wife. || $380,000 → His Ex-Wife || warn
+The will was perfect. It just didn't matter. || The Will didn't Matter || big
+Because of one form he filled out in his twenties, and forgot. || One Old Form || big
+This is an example, but stories like it keep ending up in court. || An Example. It Really Happens || compare
+This is Jeeva, welcome to Wallet and Wall Street. Education only, not legal advice. || Wallet & Wall Street || big
+[Why | mail carrier walking past a will to a form]
+Why does this happen? Because some accounts don't read your will. || Some Accounts Don't Read Your Will || big
+Retirement accounts, life insurance, and some bank accounts carry their own address label. || They Carry Their Own Label || flow
+It's called the beneficiary form. Like a mail carrier, they deliver to the name on the label. || Beneficiary Form = the Label || compare
+The will only covers what has no label. The house in your name, the car, the furniture. || Will: Only What has No Label || compare
+Some laws may undo an old label after a divorce. But it depends on the state, and on the account. || Laws Vary. Don't Count on it || warn
+And for most workplace plans, if you're married, your spouse has rights by federal law, unless they sign them away. || Workplace Plans: Spouse Has Rights || tick
+So don't guess. Look. || Don't Guess. Look || big
+[Check | laptop with an account profile page open]
+Here's your ten minute check. || The 10 Minute Check || big
+(gap)
+One. Log in to your four oh one k. Search for the word beneficiary. || 401(k) || list:1
+(gap)
+Two. Your I R As. Each one has its own form. || Every IRA || list:2
+(gap)
+Three. Life insurance. The one from work, and your own. || Life Insurance: Both || list:3
+(gap)
+Four. Bank and brokerage. Ask for payable on death, or transfer on death. || Bank: POD. Brokerage: TOD || list:4
+Changed jobs four times? That's four old accounts, with four old labels. || 4 Old Jobs = 4 Old Labels || warn
+[Two names | family tree with a first and second line]
+Every form has two lines. Primary, and contingent. || 2 Lines || big
+Primary gets it first. Contingent is the backup. || Primary First, Contingent as Backup || compare
+Most people leave the second line empty. || Second Line: Often Empty || warn
+A couple dies in the same accident. No backup named. Now a court gets involved. || No Backup? The Court Decides || warn
+Fill in both lines. It takes thirty seconds. || Fill Both Lines || tick
+[Percent | pie with three slices and names]
+Percentages must add to one hundred. Sounds silly, but forms get rejected. || Must Add to 100% || big
+Three children? Thirty four, thirty three, thirty three. || 34 + 33 + 33 = 100 || calc:34+33+33=100
+And one small phrase matters. Per stirpes. || "Per Stirpes" || big
+It means, if one of your children dies before you, their share goes to their kids. || Their Share Goes to Their Kids || flow
+Without it, that share may go to your other children instead, and your grandchildren get nothing. || Without it: Grandkids may Get Nothing || warn
+[Kids | child with an oversized key]
+Now, the common mistake. Naming a child who's under eighteen. || Naming a Minor || warn
+An insurer won't hand two hundred thousand dollars to a nine year old. || A 9 Year Old can't Get a Check || big
+A court may have to appoint someone. That takes time, and money. || Court, Time, Money || flow
+Ask a lawyer about a simple trust, or a custodian for minors. || Trust, or a Custodian || tick
+And a child with a disability may need a special needs trust, so they don't lose their benefits. || Special Needs Trust || warn
+[Probate | courthouse with a slow clock]
+What if there's no label at all? Then it goes through probate. || No Label? Probate || big
+That's the court process of checking the will, paying debts, and passing on the rest. || Check Will, Pay Debts, Pass On || flow
+It can take months, sometimes over a year. And it's public. || Months, Sometimes Over a Year || warn
+Suppose fees are four percent on three hundred thousand. Twelve thousand dollars. || $300,000 × 4% = $12,000 || calc:300000*0.04=12000
+A correct label skips the whole line. || A Label Skips the Line || tick
+[No will | empty desk with a state seal]
+No will at all? Then your state has already written one for you. || No Will? Your State Wrote One || big
+It picks by family order. Not by who you love, or who took care of you. || By Family Order, not by Love || warn
+An unmarried partner usually gets nothing. A stepchild, usually nothing. || Partner, Stepchild: Usually Nothing || warn
+[Papers | four labelled folders in a row]
+So every adult needs four papers. || 4 Papers || big
+(gap)
+One. A will. If you have kids, this is where you name who raises them. That alone is reason enough. || Will: Who Raises the Kids || list:1
+(gap)
+Two. A financial power of attorney. Who pays your bills if you're in a hospital bed? || Financial Power of Attorney || list:2
+(gap)
+Three. A health care proxy. Who talks to the doctors for you? || Health Care Proxy || list:3
+(gap)
+Four. A living will. What do you want, if you can't speak? || Living Will || list:4
+Simple situation? Many people use a low cost online form, or a legal aid clinic. || Simple: Low Cost Options || compare
+House, business, or a blended family? Pay a lawyer. A thousand dollars now is cheaper than a family fight. || Complicated: See a Lawyer || tick
+[Debt | bills in an envelope addressed to nobody]
+A quick worry. Do your kids inherit your debt? || Do Kids Inherit Debt? || quiz:Usually No
+(gap)
+Usually not. The debt is paid from what you leave. If that runs out, most of it ends there. || Paid from the Estate || tick
+Exceptions? If they co signed, or in some states, between spouses. || Except: Co-signed, Some Spouses || warn
+So if a collector pressures a grieving family to pay, tell them to ask for proof, in writing. || Ask for Proof in Writing || tick
+[Digital | phone, photo cloud and a small notebook]
+And one modern problem. Your phone. || Your Phone || big
+Family photos, the utility bills, the subscriptions. All behind one passcode. || All Behind One Passcode || warn
+Apple and Google both let you name someone for later. Set it today. || Apple, Google: Name Someone || tick
+Write one page. Where the accounts are, not the passwords. And tell one person where the page is. || One Page: Where, not Passwords || list
+[Executor | person holding a ring of keys and a checklist]
+One more name to choose. The executor. || The Executor || big
+That's the person who closes your accounts, pays the bills, and hands out what's left. || Closes Accounts, Pays, Hands Out || flow
+Pick someone organized, not just the oldest child. And ask them first. || Organized, not Just Oldest. Ask First || tick
+Being chosen isn't an honor. It's a part time job for a year. || A Part Time Job for a Year || compare
+[When | calendar with four small icons]
+When should you check again? After four events. || Check After 4 Events || big
+Marriage. Divorce. A birth. A death. || Marriage, Divorce, Birth, Death || list
+Or every January, with your coffee. || Or Every January || tick
+[Close | new envelope on top of the dusty one]
+Twenty minutes tonight can save your family a year. || 20 Minutes Tonight || big
+Go check one account now. Then tell me. Was the name right? || Was the Name Right? || big
+Next time, your most valuable asset isn't your house. It's you. And you've probably never insured it. || Next: Disability Insurance ||
+Subscribe, and I'll see you there. || Subscribe || big

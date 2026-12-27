@@ -1,0 +1,198 @@
+# title: Open, Close, Active, Passive: எந்த Fund எதுக்கு? | NISM V-A Unit 2 Part 2
+# desc: NISM Series V-A Unit 2: classification of mutual funds by structure and by management. Index fund vs ETF, tracking error calculation, 2026 SEBI groups, practice questions.
+# short: 1-6,33-46
+# src: https://www.nism.ac.in/curriculum-mutual-fund-distributors/ ; https://www.sebi.gov.in/legal/circulars/feb-2026/categorization-and-rationalization-of-mutual-fund-schemes_99983.html
+[Hook | train station and bus stop side by side]
+ஒருத்தருக்கு அவசரமா பணம் வேணும். Mutual fund-ல 2 lakh இருக்கு. எடுக்க போனார். || ₹2 Lakh in a Fund. Needs it Today || big
+இன்னும் 3 years கழிச்சு வாங்கனு சொல்லிட்டாங்க! || "Come Back after 3 Years!" || big
+Mutual fund-னா எப்போ வேணாலும் எடுக்கலாம்னு தானே சொன்னாங்க? || Wasn't it "Anytime"? || big
+அவர் பண்ண mistake, ஒரே ஒரு word-ஐ படிக்காதது. || He Missed One Word || 
+அந்த word, close ended. || "Close Ended" || big
+இன்னைக்கு fund-ஓட வகைகளை, bus, train வச்சு புரிஞ்சுக்கலாம். || Fund Types with Bus and Train || 
+This is Jeeva, welcome to Tamil Fintech! || Tamil Fintech || big
+இது ஒரு educational video மட்டும் தான். எந்த fund-ஐயும் recommend பண்ணல. || Educational Video Only || 
+NISM Series 5A, Unit 2, Part 2. || Unit 2, Part 2 || big
+இன்னைக்கு நாம 4 things பார்க்கப் போறோம். || Today: 4 Things || big
+(gap)
+Number 1, open, close, interval. || By Structure || list:1
+(gap)
+Number 2, active, passive. || By Management || list:2
+(gap)
+Number 3, SEBI-யோட புது 5 groups. || SEBI's 5 Groups || list:3
+(gap)
+Number 4, exam questions. || Exam Questions || list:4
+(gap)
+[1 Open | city bus with open doors]
+Number 1. Structure. உள்ள எப்போ ஏறலாம், எப்போ இறங்கலாம்? || Structure: When Can You Get In and Out? || big
+(gap)
+Open ended fund. Town bus மாதிரி. எந்த stop-லயும் ஏறலாம், எந்த stop-லயும் இறங்கலாம். || Open Ended = Town Bus || list:1
+நீங்க வாங்கும்போது, புது units உருவாகும். விக்கும்போது, அந்த units அழிஞ்சுடும். || Buy: New Units. Sell: Units Cancelled || flow
+விலை? அன்னைய NAV. || Price: That Day's NAV || 
+(gap)
+Close ended fund. Flight மாதிரி. கிளம்புறதுக்கு முன்னாடி ஏறணும். போய் சேர்ற வரைக்கும் இறங்க முடியாது! || Close Ended = Flight || list:2
+Fund ஆரம்பிக்கும்போது மட்டும் வாங்கலாம். NFO, New Fund Offer. || Buy only in the NFO || 
+முடியுற date fix. 3 years, 5 years மாதிரி. || Fixed End Date || 
+நடுவுல அவசரம்னா? Stock exchange-ல list ஆகியிருக்கும். அங்க இன்னொருத்தருக்கு விக்கலாம். || Emergency? Sell on the Exchange || flow
+ஆனா அங்க வாங்க ஆள் வேணும். பல நேரம் NAV-ஐ விட கம்மி விலைக்கு தான் போகும். || Often below NAV || warn
+Example, NAV 14. Exchange-ல விலை 12.60. 1.40 divided by 14, 10% discount. || (14 − 12.60) ÷ 14 = 10% Discount || calc:1.4/14=0.10
+(gap)
+Interval fund. ஊர் திருவிழா special train மாதிரி. குறிப்பிட்ட நாட்கள்ல மட்டும் கதவு திறக்கும். || Interval = Festival Special Train || list:3
+[ELSS note | open gate with a three year lock]
+ஒரு குழப்பம். ELSS fund-ல 3 years lock இருக்கு. அது close ended-ஆ? || ELSS: 3 Year Lock. Close Ended? || quiz:No
+(gap)
+இல்ல. ELSS பெரும்பாலும் open ended. எப்போ வேணாலும் வாங்கலாம். ஆனா வாங்கின ஒவ்வொரு unit-ம் 3 years பூட்டு. || Open to Buy, 3 Year Lock on Each Unit || tick
+SIP போட்டா, ஒவ்வொரு மாசத்து பணத்துக்கும் தனித்தனியா 3 years. இது exam-ல அடிக்கடி வரும்! || SIP: Each Month has its Own 3 Years || big
+January 2027 SIP, January 2030-ல தான் free. February SIP, February 2030. || Jan 2027 → Jan 2030, Feb 2027 → Feb 2030 || calc:2027+3=2030
+[2 Active | chef inventing a dish vs cook following a recipe card]
+Number 2. யாரு முடிவு எடுக்கிறாங்க? || Who Decides? || big
+(gap)
+Active fund. Fund manager யோசிச்சு, எந்த share வாங்கணும்னு முடிவு பண்ணுவார். புது dish செய்யுற chef மாதிரி. || Active = Chef Creating a Dish || list:1
+Target, market-ஐ விட அதிகம் கொடுக்கிறது. || Goal: Beat the Market || 
+(gap)
+Passive fund. ஒரு index-ஐ அப்படியே copy பண்ணும். Recipe card-ஐ பார்த்து சமைக்கிற மாதிரி. || Passive = Follow the Recipe Card || list:2
+Target, market கொடுக்கிறதை அப்படியே கொடுக்கிறது. || Goal: Match the Market || 
+யோசிக்க ஆள் வேண்டாம். அதனால செலவு கம்மி. || Less Work, Lower Cost || tick
+எது best? Active-ல market-ஐ ஜெயிக்கிற வாய்ப்பு இருக்கு, தோக்கிற வாய்ப்பும் இருக்கு. || Active may Win or Lose to the Market || compare
+Passive-ல ஜெயிக்கவும் முடியாது, பெருசா தோக்கவும் முடியாது. || Passive: No Big Win, No Big Miss || compare
+[Index ETF | two doors to the same garden]
+Passive-ல 2 வழி. Index fund, ETF. || Index Fund and ETF || big
+தோட்டம் ஒண்ணு தான். கதவு 2. || Same Garden, 2 Doors || compare
+Index fund. Mutual fund மாதிரியே வாங்கலாம். நாள் முடிவுல ஒரே விலை. Demat வேண்டாம். || Index Fund: One Price a Day, No Demat || list:1
+ETF. Share மாதிரி exchange-ல வாங்கணும். Market நேரத்துல விலை மாறிட்டே இருக்கும். Demat வேணும். || ETF: Live Price, Demat Needed || list:2
+புது rule படி, ரெண்டுமே குறைஞ்சது 95% அந்த index-ல போடணும். || At Least 95% in the Index || big
+[Tracking | dog on a leash following its owner]
+இப்போ ஒரு calculation. Tracking difference. || Tracking Difference || big
+நாயை leash-ல கூட்டிட்டு நடக்கிறதை நினைச்சுக்கோங்க. Owner index. நாய் fund. || Owner = Index, Dog = Fund || compare
+Index 12% கொடுத்துச்சு. Fund 11.7%. Difference 0.3%. || 12 − 11.7 = 0.3% || calc:12-11.7=0.3
+ஏன்? Expense, கொஞ்சம் cash, வாங்குற விக்கிற செலவு. || Why? Expense, Cash, Trading Cost || list
+Tracking error-னா? நாய் எவ்வளவு ஒழுங்கா கூட வருது-ங்கிறது. ஒரு நாள் பின்னாடி, ஒரு நாள் முன்னாடி-னு ஆடினா, error அதிகம். || Tracking Error = How Steadily it Follows || big
+Index fund choose பண்ணும்போது, return பார்க்காதீங்க. ரெண்டும் கம்மியா இருக்கானு பாருங்க. || Index Fund: Look for Low Cost, Low Error || tick
+[3 Groups | five labelled boxes on a clean table]
+Number 3. SEBI-யோட புது 5 groups. February 26, 2026-ல circular வந்துச்சு. || SEBI Circular: Feb 26, 2026 || big
+(gap)
+Equity schemes. || Equity || list:1
+(gap)
+Debt schemes. || Debt || list:2
+(gap)
+Hybrid schemes. ரெண்டும் கலந்தது. || Hybrid || list:3
+(gap)
+Life cycle funds. இது புதுசு! || Life Cycle: New! || list:4
+(gap)
+Other schemes. Index fund, ETF, fund of funds. || Other: Index, ETF, Fund of Funds || list:5
+E D H L O. Ellarum Dosai, Hotel-La Order! || E-D-H-L-O || big
+முன்னாடி 4-வது இடத்துல solution oriented-னு இருந்துச்சு. Children's fund, retirement fund. அது இப்போ நிறுத்திட்டாங்க. || Solution Oriented: Discontinued || warn
+Life cycle fund-னா என்ன? போன video-ல பார்த்த glide path ஞாபகம் இருக்கா? Goal date பக்கத்துல வரும்போது, equity தானா குறையும். || Life Cycle = Automatic Glide Path || flow
+Flight தானா இறங்குற மாதிரி. Autopilot! || Like Autopilot Landing || compare
+உங்க workbook-ல இன்னும் பழைய groups இருக்கலாம். Exam-க்கு உங்க workbook version-ஐ பாருங்க. Real life-க்கு இந்த புது list. || Exam: Your Workbook. Real Life: New List || warn
+[Fund of funds | tiffin carrier with other tiffin boxes inside]
+Fund of funds-னா? இது share வாங்காது. மத்த mutual fund-ஐ வாங்கும். || Fund of Funds: Buys Other Funds || big
+Tiffin box-க்குள்ள, இன்னும் 3 tiffin box மாதிரி. || Tiffin Boxes inside a Tiffin Box || compare
+வெளிநாட்டு fund-ல போட இது ஒரு easy வழி. ஆனா உள்ள இருக்கிற fund-ஓட செலவும் சேரும். || Easy Foreign Access, but Two Layers of Cost || warn
+[History | old black and white building turning modern]
+Unit 2-ல ஒரு பகுதி, industry-ஓட வளர்ச்சி கதை. சின்னதா பார்க்கலாம். || Growth of the Industry || big
+(gap)
+1964. UTI வந்துச்சு. நாட்டோட first mutual fund. || 1964: UTI, the First || list:1
+(gap)
+1987. Public sector banks, LIC மாதிரி நிறுவனங்களும் ஆரம்பிச்சாங்க. || 1987: Public Sector Funds || list:2
+(gap)
+1993. Private companies-க்கு கதவு திறந்துச்சு. || 1993: Private Funds || list:3
+(gap)
+1996. SEBI-யோட முழு regulations. || 1996: SEBI Regulations || list:4
+(gap)
+2026. அந்த 1996 rules-க்கு பதிலா, புது regulations. April 1-ல இருந்து. || 2026: New Regulations || list:5
+Shortcut. 64, 87, 93, 96. ஒரு cricketer-ஓட scores மாதிரி. Century அடிக்கவே இல்ல! || 64, 87, 93, 96: No Century! || big
+[Bond passive | ladder of bonds with an end date flag]
+Debt-லயும் passive இருக்கு. Target maturity fund. || Target Maturity Fund || big
+Bond index-ஐ follow பண்ணும். ஒரு முடியுற வருஷம் இருக்கும். || Follows a Bond Index, has an End Year || list
+அந்த வருஷம் வரைக்கும் வச்சிருந்தா, நடுவுல rate மாறினாலும் பாதிப்பு கம்மி. Seesaw ஞாபகம் இருக்கா? || Hold to the End: Less Rate Risk || tick
+ஆனா FD மாதிரி guarantee இல்ல. || Not Guaranteed like an FD || warn
+[Active cost | two runners, one carrying a heavier bag]
+Active, passive செலவு கணக்கு. || Active vs Passive Cost || big
+Example, passive செலவு 0.2%. Active செலவு 1%. || Passive 0.2%, Active 1% (Example) || compare
+5 lakh-க்கு, passive 1,000 rupees. Active 5,000. || ₹1,000 vs ₹5,000 a Year || calc:500000*0.01=5000
+அதாவது active manager, market-ஐ 0.8% தாண்டினா தான், சமம் ஆகவே முடியும். || Active Must Beat the Market by 0.8% to Tie || calc:1-0.2=0.8
+அதிகமான பையை தூக்கிட்டு ஓடுறவர் மாதிரி. ஜெயிக்கலாம், ஆனா கஷ்டம். || Running with a Heavier Bag || compare
+[Benchmark | exam mark sheet beside class average]
+அப்போ ஒரு active fund நல்லா பண்ணுதானு எப்படி பார்க்கிறது? Benchmark. || Check the Benchmark || big
+Fund 14% கொடுத்துச்சு. Super-னு சொல்லலாமா? || Fund Gave 14%. Good? || quiz:Depends
+(gap)
+Benchmark 17%-னா, அது fail! Benchmark 10%-னா, அது super. || vs 17%: Poor. vs 10%: Great || compare
+Extra கிடைச்சதுக்கு பேரு alpha. 14 minus 10, 4%. || Alpha = 14 − 10 = 4% || calc:14-10=4
+ஒரு வருஷத்தை மட்டும் பார்க்காதீங்க. குறைஞ்சது 5 years-ஐ பாருங்க. || Look at 5 Years, not 1 || tick
+[NFO myth | shiny new shop with a big banner]
+கடைசியா ஒரு பெரிய myth. NFO-ல 10 rupees-க்கு கிடைக்குது, சீப்! || "NFO at ₹10 is Cheap!" || big
+Pizza ஞாபகம் இருக்கா? 10 rupees-ங்கிறது ஆரம்ப number மட்டும் தான். || ₹10 is only a Starting Number || compare
+புது fund-க்கு பழைய record இல்ல. அதனால கேட்க வேண்டிய question, இது ஏற்கனவே இருக்கிற fund-ஐ விட எதுல வேற? || Ask: How is it Different from Existing Funds? || tick
+[Real market | three envelopes labelled 1 year, 5 years, 15 years]
+Real life-ல எப்படி use பண்றது? || Use it in Real Life || big
+அவசர பணத்துக்கு, close ended வேண்டவே வேண்டாம். || Emergency Money: Never Close Ended || list:1
+Share படிக்க நேரம் இல்லனா, passive-ஐ பத்தி படிங்க. || No Time to Study? Read about Passive || list:2
+ஒரு fund வாங்குறதுக்கு முன்னாடி, 3 words தேடுங்க. Open-ஆ, active-ஆ, எந்த group? || Find 3 Words: Open? Active? Group? || list:3
+[Buy price | clock showing afternoon and a bank counter]
+இன்னொரு practical விஷயம். எந்த நாள் NAV கிடைக்கும்? || Which Day's NAV Do I Get? || big
+இதுக்கு cut off time இருக்கு. Equity fund-க்கு பொதுவா 3 PM. || Equity Funds: 3 PM Cut Off || 
+3 PM-க்கு முன்னாடி order-ம் பணமும் fund-க்கு போய் சேர்ந்தா, அன்னைய NAV. || Before 3 PM + Money Received = Today's NAV || flow
+அதுக்கு அப்புறம்னா, அடுத்த working day NAV. || After = Next Working Day || flow
+Friday 4 PM-க்கு போட்டா? Monday NAV தான். Monday holiday-னா, Tuesday! || Friday 4 PM → Monday's NAV || tick
+Post office-ல கடைசி post எடுக்கிற நேரம் மாதிரி. || Like the Last Post Collection || compare
+[Regular direct | same fund with two price labels]
+கடைசியா, ஒரே fund-க்கு 2 plans. Regular, direct. || Regular Plan vs Direct Plan || big
+Regular-ல distributor commission உள்ள இருக்கும். Direct-ல இல்ல. || Regular: With Commission. Direct: Without || compare
+அதனால அதே fund-க்கு, direct NAV கொஞ்சம் அதிகமா இருக்கும். || Same Fund, Direct NAV is a Bit Higher || 
+Example, regular 100. Direct 104. அதே manager, அதே shares! || Regular ₹100, Direct ₹104: Same Shares || compare
+Help வேணும்னா regular. நீங்களே பார்த்துக்க முடியும்னா direct. ரெண்டுமே தப்பு இல்ல. || Need Help? Regular. Can Manage? Direct || tick
+[Doubt | three sticky notes with question marks]
+Doubt round. 3 questions, எனக்கு அடிக்கடி வர்றது. || Doubt Round: 3 Questions || big
+(gap)
+Doubt 1. Index fund-ல fund manager இருக்காரா? || Does an Index Fund Have a Manager? || quiz:Yes
+(gap)
+இருக்கார். ஆனா அவர் வேலை தேர்ந்தெடுக்கிறது இல்ல. Copy சரியா அடிக்கிறது! || Yes. His Job is to Copy Well || tick
+(gap)
+Doubt 2. Close ended fund-ல பணம் மாட்டிக்கிச்சு. அவசரம். என்ன வழி? || Money Stuck in a Close Ended Fund? || quiz:Exchange
+(gap)
+Exchange-ல விக்கலாம். ஆனா வாங்க ஆள் கம்மியா இருந்தா, NAV-ஐ விட கம்மியா தான் கிடைக்கும். || Sell on the Exchange, Often Below NAV || compare
+NAV 20 இருக்கும்போது 18-க்கு வித்தா? 10% தள்ளுபடி. || ₹18 for a ₹20 NAV = 10% Discount || calc:(20-18)/20*100=10
+(gap)
+Doubt 3. Active நல்லதா, passive நல்லதா? || Active or Passive? || quiz:Depends
+(gap)
+ஒரே பதில் இல்ல. சந்தையை ஜெயிக்க முயற்சி வேணுமா, சந்தையோட போனா போதுமா? அது உங்க விருப்பம். || Beat the Market, or Match it? Your Choice || compare
+[Role | two brothers arguing over tea]
+ஒரு role play. ரெண்டு அண்ணன் தம்பி சண்டை. நீங்க நடுவர்! || 2 Brothers Argue. You're the Judge! || big
+அண்ணன். Active தான் best. என் fund போன வருஷம் 20% கொடுத்துச்சு! || Elder: "My Active Fund Gave 20%!" || compare
+தம்பி. Index 22% கொடுத்துச்சு! || Younger: "The Index Gave 22%!" || compare
+(gap)
+யார் சொல்றது சரி? || Who's Right? || quiz:Not Enough Data
+(gap)
+ஒரு வருஷத்தை வச்சு சொல்ல முடியாது! 5, 7 years பார்க்கணும். || One Year Proves Nothing! || big
+அதோட fees-க்கு அப்புறம் கிடைச்ச return-ஐ ஒப்பிடணும். || Compare After Fees || tick
+இன்னொண்ணு. போன வருஷம் முதல் இடம் வந்த fund, அடுத்த வருஷமும் வரும்-னு எந்த உத்தரவாதமும் இல்ல. || Last Year's No. 1 may Not Repeat || warn
+Cricket-ல, போன match-ல century அடிச்சவர், இந்த match-ல zero ஆகலாம்ல? || Century Last Match, Zero Today || compare
+[4 Questions | question paper and pencil]
+Number 4. Exam questions. || Exam Questions || big
+(gap)
+Question 1. NFO-க்கு அப்புறம் fund house கிட்ட நேரா வாங்க முடியாதது? || Can't Buy after the NFO? || quiz:Close Ended
+(gap)
+Close ended. || Close Ended || tick
+(gap)
+Question 2. Market நேரத்துல விலை மாறிட்டே இருக்கிறது? A, Index fund. B, ETF. || Price Moves All Day? A Index Fund, B ETF || quiz:B
+(gap)
+Answer B. || Answer: B || tick
+(gap)
+Question 3. Index 15%. Fund 14.6%. Tracking difference? || Index 15%, Fund 14.6%? || quiz:0.4%
+(gap)
+0.4%. || 15 − 14.6 = 0.4% || calc:15-14.6=0.4
+(gap)
+Question 4. June 2027-ல ELSS SIP. எப்போ எடுக்கலாம்? || ELSS SIP in June 2027. Free When? || quiz:June 2030
+(gap)
+June 2030. || June 2030 || tick
+(gap)
+Question 5. மத்த fund-ஐ வாங்குற fund? || A Fund that Buys Funds? || quiz:Fund of Funds
+(gap)
+Fund of funds. Tiffin box! || Fund of Funds || tick
+[Summary | bus, flight and train toys in a row]
+Summary. Open, town bus. Close, flight. Interval, special train. || Bus, Flight, Special Train || list:1
+Active, chef. Passive, recipe card. || Chef or Recipe Card || list:2
+E D H L O, 5 groups. || E-D-H-L-O || list:3
+அடுத்த video-ல, 13 equity funds. Large, mid, small, flexi, focused. எல்லாத்தையும் ஒரே கதையில! || Next: 13 Equity Funds in One Story || 
+நீங்க active-ஆ, passive-ஆ? Comment பண்ணுங்க. || Active or Passive? || big
+இது ஒரு educational video மட்டும் தான். Subscribe and Follow பண்ண மறக்காதீங்க. Thank you! || Subscribe & Follow || big

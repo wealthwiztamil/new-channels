@@ -1,0 +1,92 @@
+# title: Roth vs Traditional: Tax the Seed or the Harvest?
+# desc: The math that shows when they're equal, when Roth wins, when traditional wins, and 2027 limits. Educational only, not tax advice.
+# short: 1-6,9-21
+# src: https://irs.gov/newsroom/401k-limit-increases-to-25500-for-2027-ira-limit-remains-7500 ; https://www.kiplinger.com/retirement/roth-ira-limits
+[Hook | farmer holding a seed in one hand, a full basket in other]
+A farmer gets a choice from the tax man. Pay tax on the seed today. Or pay tax on the harvest later. || Tax the Seed, or the Harvest? || big
+Most people shout, the seed! It's smaller! || "The Seed! It's Smaller!" || big
+But if the tax rate is the same, both farmers end up with exactly the same money. || Same Rate = Same Money || big
+Exactly. To the dollar. I'll prove it. || I'll Prove it || 
+Then I'll show you the one question that actually decides. || One Question Decides || big
+This is Jeeva, welcome to Wallet and Wall Street. Education only, not tax advice. || Wallet & Wall Street || big
+[Names | two jars labelled seed and harvest]
+The seed farmer is Roth. You pay tax now, and qualified withdrawals later are tax free. || Roth: Tax the Seed || compare
+The harvest farmer is traditional. You skip tax now, and pay it when you take the money out. || Traditional: Tax the Harvest || compare
+[Proof | calculator between two plants]
+Now the proof. You have one thousand dollars of income to save. Your tax rate is twenty two percent. || $1,000 to Save, 22% Tax || big
+Roth. You pay two twenty first. Seven hundred eighty goes in. || Roth: $1,000 − $220 = $780 || calc:1000-220=780
+Traditional. All one thousand goes in. || Traditional: $1,000 || 
+Say money grows to four times its size over many years. || Grows 4 Times || 
+Roth becomes three thousand one hundred twenty. All yours. || Roth: $780 × 4 = $3,120 || calc:780*4=3120
+Traditional becomes four thousand. Then tax, at twenty two percent. Eight eighty. || Traditional: $4,000 − $880 || calc:4000*0.22=880
+Which leaves three thousand one hundred twenty. || = $3,120. The Same! || calc:4000-880=3120
+So it was never about the size of the harvest. || Not About the Harvest Size || 
+It's about one question. Will your tax rate be higher now, or later? || Higher Rate Now, or Later? || big
+[Later higher | young worker climbing career steps]
+If later is higher, Roth wins. || Higher Later → Roth || big
+Take a young worker paying twelve percent today, who may pay twenty two later. || 12% Now, 22% Later || compare
+Roth. Eight hundred eighty goes in, times four. Three thousand five hundred twenty. || Roth: $880 × 4 = $3,520 || calc:880*4=3520
+Traditional. Four thousand, minus twenty two percent. Three thousand one hundred twenty. || Traditional: $3,120 || calc:4000*0.78=3120
+Four hundred dollars better, on every thousand saved. || Roth: +$400 || calc:3520-3120=400
+[Now higher | older worker with peak salary]
+If now is higher, traditional wins. || Higher Now → Traditional || big
+Take someone paying thirty two percent today, who expects to pay twelve in retirement. || 32% Now, 12% Later || compare
+Roth. Six eighty, times four. Two thousand seven hundred twenty. || Roth: $680 × 4 = $2,720 || calc:680*4=2720
+Traditional. Four thousand, minus twelve percent. Three thousand five hundred twenty. || Traditional: $3,520 || calc:4000*0.88=3520
+Eight hundred dollars better. || Traditional: +$800 || calc:3520-2720=800
+[Unknown | fog on a road with two lanes]
+But nobody knows their future tax rate. Laws change. Lives change. || Nobody Knows the Future Rate || big
+So many people hold some of each. That's called tax diversification. || Some of Each: Tax Diversification || tick
+In retirement, you could take from the traditional up to a low bracket, and from the Roth after that. || Fill the Low Bracket, Then Roth || flow
+It's like having two water tanks. In a dry month, you choose which tap to open. || Two Tanks, You Choose the Tap || compare
+[Extras | small bonus tags on the Roth jar]
+Roth has a few quiet advantages. || Roth Extras || big
+(gap)
+You can usually take out your own contributions, not the earnings, at any time, without tax or penalty, from a Roth I R A. || Your Contributions: Usually Reachable || list:1
+(gap)
+There are no forced withdrawals during your lifetime. || No Forced Withdrawals for You || list:2
+(gap)
+And a full Roth I R A holds more real money. Seventy five hundred, already taxed, beats seventy five hundred with a tax bill waiting. || $7,500 After Tax Beats $7,500 Before || list:3
+Traditional has its own. A deduction today can be real cash for a family that needs it now. || Traditional: Relief Today || compare
+But only if you actually save that relief, or use it well. || Only if You Use it Well || warn
+[Limits | 2027 calendar with three numbers]
+The numbers for 2027. || 2027 Numbers || big
+You can put up to seventy five hundred into I R As in total. Eighty six hundred if you're fifty or older. || IRA: $7,500, or $8,600 at 50+ || list:1
+Roth I R A eligibility shrinks for single filers between one hundred fifty eight and one hundred seventy three thousand of income. || Single: $158,000 to $173,000 || list:2
+For married couples filing jointly, it's two fifty to two sixty. || Married: $250,000 to $260,000 || list:3
+Above that, you can't contribute directly. But many workplace plans offer a Roth option with no income limit. || Roth 401(k): No Income Limit || tick
+[Convert | seed moving from one jar to another]
+Can you change your mind later? Yes. It's called a Roth conversion. || Roth Conversion || big
+You move traditional money into Roth, and you pay the tax this year. || Move it, Pay Tax This Year || flow
+A gap year, a layoff, or the first years of retirement can be good moments, because your bracket is low. || Best in a Low Income Year || tick
+Convert ten thousand at twelve percent, and the bill is twelve hundred. || $10,000 × 12% = $1,200 || calc:10000*0.12=1200
+But convert too much, and you push yourself into a higher bracket. Fill it like a glass, not a bucket. || Fill a Glass, Not a Bucket || warn
+[State | map outline with two houses]
+Where you live matters too. Some states have no income tax. || Your State Matters || big
+Work in a high tax state, and retire in one with no income tax? That leans traditional. || High Tax Now, None Later → Traditional || compare
+The other way around leans Roth. || The Reverse → Roth || compare
+[Match | employer coin dropping into a jar]
+One reminder. Whichever you choose at work, get the full match first. || Full Match First || big
+The match beats the whole argument. Fifty percent, on day one. || +50% Beats Any Debate || 
+[Kids | teenager with a first paycheck]
+One more use. A teenager with a summer job can have a Roth too. || A Teen's Roth || big
+They can put in up to what they earned. || Up to What They Earned || tick
+Two thousand dollars at sixteen, at seven percent, is about fifty five thousand at sixty five. || $2,000 at 16 → $55,000 at 65 || calc:2000*1.07**49=55059
+[Five year | small lock with a five on it]
+And one trap. The five year rule. || The 5 Year Rule || big
+For Roth earnings to come out tax free, the account generally must be at least five years old, and you must be fifty nine and a half. || 5 Years Old + Age 59½ || warn
+So starting early, even with fifty dollars, starts the clock. || $50 Starts the Clock || tick
+[Decide | card with three simple lines]
+Let's make it simple. || Make it Simple || big
+(gap)
+Early in your career, or in a low income year? Look at Roth. || Low Bracket Now → Roth || list:1
+(gap)
+At your peak salary? Look at traditional. || Peak Salary → Traditional || list:2
+(gap)
+Not sure? Split it. || Not Sure → Split || list:3
+The biggest mistake isn't picking the wrong one. It's waiting three years to pick. || Biggest Mistake: Waiting || big
+[Close | two plants of equal height in one garden]
+Seed or harvest. Same rate, same result. || Same Rate, Same Result || big
+So, are you a seed farmer or a harvest farmer? One word below. || Seed or Harvest? || big
+Next time, the H S A. The only account with three tax breaks, and why some people never spend it. || Next: The HSA || 
+Subscribe, and I'll see you there. || Subscribe || big

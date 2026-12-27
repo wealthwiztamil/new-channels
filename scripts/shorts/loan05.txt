@@ -1,0 +1,12 @@
+# title: Loan Part 5: Gold loan vs personal loan
+# note: education only; rates are examples
+[Scene | loan paper, calculator and coins on a wooden desk]
+அவசரமா 1 lakh வேணும். வீட்டுல gold இருக்கு. Personal loan-ஆ, gold loan-ஆ? || Gold Loan or Personal Loan? || big
+Example-க்கு, personal loan 15%. Gold loan 10%. || Personal 15%, Gold 10% || compare
+1 year-க்கு, 1 lakh into 5%, 5,000 rupees வரைக்கும் மிச்சம். || Difference: up to ₹5,000 || calc:100000*0.05=5000
+ஏன் gold loan-ல rate கம்மி? Bank கிட்ட உங்க gold இருக்கு. அவங்களுக்கு risk கம்மி. || Bank Holds Your Gold = Less Risk || flow
+ஆனா 3 things கவனிங்க. || Watch 3 Things || warn
+First, கட்டலனா gold ஏலத்துக்கு போகும். அம்மாவோட நகைனா யோசிங்க. || Not Repaid = Gold is Auctioned || list:1
+Second, gold விலை ரொம்ப decrease ஆனா, extra பணமோ gold-ஓ கேக்கலாம். || Gold Price Falls: May Ask for More || list:2
+Third, interest மட்டும் கட்டிட்டே இருந்தா, 1 lakh அப்படியே நிக்கும். || Interest Only? Loan Stays the Same || list:3
+அவசரம் முடிஞ்சதும், முதல் வேலை gold-ஐ மீட்குறது. Tamil Fintech-ஐ follow பண்ணுங்க. || First Job: Get Your Gold Back || big

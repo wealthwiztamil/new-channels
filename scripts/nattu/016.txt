@@ -1,0 +1,120 @@
+# title: 500 அடி ஆழத்துல இருந்து தண்ணி எப்படி மேல வருது? Borewell ரகசியம்
+# desc: Borewell, submersible pump எப்படி work ஆகுது, ஏன் மேல இருந்து உறிஞ்ச முடியாது, stages, HP, current bill calculation, மழைநீர் சேமிப்பு, safety. Nattu Boltu.
+# short: 1-6,8-20
+[Hook | straw going from the ground deep into the dark earth]
+ஒரு 500 feet நீளமான straw. மேல இருந்து உறிஞ்சினா, இளநீர் மாதிரி தண்ணி வருமா? || A 500 Feet Straw: Will it Work? || quiz:No
+(gap)
+வராது! உலகத்துலயே பலமான motor-ஐ மேல வச்சாலும் வராது! || Not Even with the Strongest Motor! || big
+அது physics போட்ட ஒரு limit. || Physics Says No || big
+அப்போ நம்ம borewell-ல தண்ணி எப்படி வருது? Motor எங்க இருக்கு? || Then Where is the Motor? || big
+Welcome to Nattu Boltu! || Nattu Boltu || big
+[Suck | glass with a straw, arrows of air pushing down]
+முதல்ல straw ரகசியம். நாம இளநீரை இழுக்கிறோம்-னு நினைக்கிறோம். || Do We Pull the Juice? || big
+உண்மையில, நாம straw உள்ள இருக்கிற காத்தை தான் எடுக்கிறோம். || We Only Remove the Air || flow
+வெளிய இருக்கிற காத்து, இளநீரை அழுத்தி மேல தள்ளுது! || Outside Air PUSHES it Up! || big
+நம்ம தலைக்கு மேல இருக்கிற காத்துக்கு எடை இருக்கு. ஆனா அந்த எடை, தண்ணியை சுமார் 10 metres தான் தள்ளும். || Air can Push Water only about 10 Metres || big
+அதாவது சுமார் 33 feet. அதுக்கு மேல, முடியவே முடியாது. || That's about 33 Feet || calc:10*3.28=32.8
+நடைமுறையில 7 metres தான் வரும். அதனால தான் மேல வைக்கிற motor, கிணத்துக்கு, sump-க்கு மட்டும். || In Practice about 7 Metres || compare
+[Down | long thin pump lowered into a borewell, cutaway]
+இழுக்க முடியாதுனா, என்ன பண்ணலாம்? கீழ இருந்து தள்ளலாம்! || Can't Pull? PUSH from Below! || big
+Motor-ஐயே தண்ணிக்குள்ள இறக்கிட்டாங்க. அது தான் submersible pump. || Submersible: the Motor Goes Down || big
+ஒரு நீளமான கரும்பு மாதிரி இருக்கும். கை அகலம், ஆள் உயரம். || Long and Thin like Sugarcane || compare
+கீழ motor, மேல pump. || Motor Below, Pump Above || list
+[Water electric | motor sealed in a steel tube under water]
+தண்ணிக்குள்ள current! Shock அடிக்காதா? || Electricity Under Water? || big
+Motor-ஐ steel குழாய்க்குள்ள வச்சு, seal பண்ணியிருப்பாங்க. || Sealed in a Steel Tube || tick
+பல motors உள்ள தண்ணி, இல்ல oil நிரப்பியிருப்பாங்க. சூடு குறைய. || Filled with Water or Oil to Stay Cool || tick
+வெளிய ஓடுற borewell தண்ணியும், அதை குளிர வச்சுட்டே இருக்கும். || Well Water Cools it Too || flow
+அதனால தான், தண்ணி இல்லாம ஓடினா, motor சில minutes-ல எரிஞ்சுடும்! || No Water = Burnt Motor! || warn
+[Stages | stack of spinning wheels passing water upwards]
+500 feet மேல தள்ள எவ்வளவு பலம் வேணும்? ஒரே சக்கரத்தால முடியாது. || One Wheel isn't Enough || big
+அதனால ஒண்ணு மேல ஒண்ணா, நிறைய சக்கரங்கள். இதுக்கு பேரு stages. || Many Wheels = Stages || big
+கட்டிட வேலையில செங்கல் மேல போறதை பார்த்திருக்கீங்களா? கீழ இருக்கிறவர், அடுத்தவர் கிட்ட கொடுப்பார். அவர் அதுக்கு மேல. || Like Workers Passing Bricks Up || compare
+ஒவ்வொரு stage-ம் தண்ணியை கொஞ்சம் கொஞ்சமா மேல தள்ளும். || Each Stage Adds a Push || flow
+ஒரு stage 10 metres-னு வைங்க. 150 metres-க்கு 15 stages. || 150 m ÷ 10 = 15 Stages || calc:150/10=15
+Shop-ல stage எத்தனை-னு கேட்டா, இனிமே புரியும்! || Now You Know What "Stage" Means || tick
+[Valve | one way flap inside a pipe]
+Motor நின்னதும், pipe-ல இருக்கிற தண்ணி எல்லாம் கீழ போயிடாதா? || Motor Off: does it All Fall Back? || big
+அங்க ஒரு கதவு இருக்கு. Non return valve. மேல போக விடும், கீழ வர விடாது. || Non Return Valve: One Way Door || big
+நம்ம இதயத்துலயும் இதே மாதிரி 4 valves இருக்கு! || Your Heart has 4 of These! || compare
+[Bill | electricity meter beside a full tank]
+Calculator! 1,000 litre tank நிரப்ப எவ்வளவு current? || 1,000 Litres: How Much Current? || big
+1,000 kilos தண்ணியை, 100 metres மேல தூக்கணும். || Lift 1,000 kg by 100 Metres || big
+1,000 into 9.81 into 100. 9.8 lakh joules. || 1,000 × 9.81 × 100 = 9,81,000 J || calc:1000*9.81*100=981000
+ஒரு unit current-ல 36 lakh joules இருக்கு. || 1 Unit = 36 Lakh Joules || big
+9.8 divided by 36, 0.27 units. || 0.27 Units || calc:981000/3600000=0.2725
+Pump-ல பாதி சக்தி வீணாகும். அதனால double, சுமார் 0.55 units. || Half is Lost: about 0.55 Units || calc:0.2725/0.5=0.545
+ஒரு unit 6 rupees-னா, 3 rupees 30 paise! || 0.55 × ₹6 = ₹3.30 || calc:0.55*6=3.3
+1,000 litres, 100 metres மேல, ஒரு tea விலையை விட கம்மி! || Cheaper than a Tea! || big
+அதே வேலையை 10 litre bucket-ல செஞ்சா? 100 times தூக்கணும். || By Bucket: 100 Trips! || calc:1000/10=100
+[Horse | strong horse pulling a rope over a pulley]
+HP-னா என்ன? Horse power. || What is HP? || big
+ஒரு second-ல, 75 kilos-ஐ 1 metre தூக்குற பலம். || 1 HP ≈ Lift 75 kg by 1 m in a Second || big
+அதிக HP வச்சா அதிக தண்ணி வரும்-னு நினைக்காதீங்க. ஆழத்துக்கு ஏத்த HP தான் வேணும். || Match HP to the Depth || compare
+Borewell-ல ஊறுறதை விட வேகமா எடுத்தா, தண்ணி தீர்ந்து, motor எரியும். || Too Big = Runs Dry || warn
+[Below | layered earth with cracks full of water]
+கீழ தண்ணி எங்க இருக்கு? ஏதோ ஒரு ஆறு ஓடுதா? || Is There a River Below? || quiz:No
+(gap)
+பெரும்பாலும் இல்ல! மண் துகளுக்கு நடுவுலயும், பாறை வெடிப்புலயும் தான் தண்ணி இருக்கும். || Water Sits in Sand Gaps and Rock Cracks || big
+தண்ணியில நனைச்ச sponge மாதிரி. || Like a Wet Sponge || compare
+அந்த வெடிப்பு கிடைச்சா தண்ணி. கிடைக்கலனா, பக்கத்து வீட்டுல வந்தாலும், உங்க வீட்டுல வராது! || Miss the Crack, Miss the Water || warn
+தேங்காய் வச்சு பார்க்கிறது நம்பிக்கை. Resistivity test-னு ஒரு அறிவியல் முறை இருக்கு. அதுவும் 100% guarantee இல்ல. || Resistivity Survey: Scientific, not 100% || compare
+[Rain | rooftop with a pipe going into a gravel pit]
+நம்ம எடுக்கிறோம். திருப்பி கொடுக்கிறோமா? || We Take. Do We Give Back? || big
+1,000 square feet மொட்டை மாடி. அது சுமார் 93 square metres. || 1,000 sq ft = 93 sq m || calc:1000*0.0929=92.9
+100 millimetre மழை பெய்ஞ்சா? 93 into 100, 9,300 litres! || 100 mm Rain = 9,300 Litres! || calc:93*100=9300
+Tamil Nadu-ல வருஷத்துக்கு சுமார் 900 millimetres. அப்போ சுமார் 83,000 litres, உங்க மாடியில இருந்து மட்டும்! || A Year: about 83,000 Litres! || calc:93*900=83700
+7 tanker lorries. சும்மா சாக்கடையில போகுது! || 7 Tankers Down the Drain! || calc:83700/12000=6.98
+மழைநீர் தொட்டி, உங்க borewell-ஓட bank balance. || Rainwater Pit = Bank Deposit || big
+முதல் மழை தண்ணியை மட்டும் விட்டுடுங்க. தூசி, பறவை எச்சம் எல்லாம் போகட்டும். || Let the First Rain Go || tick
+[Quality | glass of borewell water, test kit beside it]
+Borewell தண்ணி குடிக்கலாமா? || Is it Safe to Drink? || big
+பார்க்க தெளிவா இருந்தாலும், உள்ள உப்பு, fluoride, bacteria இருக்கலாம். கண்ணுக்கு தெரியாது! || Clear doesn't Mean Safe || warn
+TDS-னு ஒரு number சொல்லுவாங்க. தண்ணியில கரைஞ்சிருக்கிற உப்போட அளவு. || TDS = Dissolved Salts || big
+இந்திய தரம், 500-க்குள்ள இருந்தா நல்லது. வேற வழி இல்லனா 2,000 வரைக்கும். || Good: under 500. Limit: 2,000 || compare
+ஆனா TDS கம்மியா இருந்தாலும், bacteria இருக்கலாம். அதனால அரசு lab-ல வருஷத்துக்கு ஒரு முறை test பண்ணுங்க. || Lab Test Once a Year || tick
+கொதிக்க வச்சா bacteria சாகும். ஆனா உப்பு போகாது! || Boiling Kills Germs, not Salt || compare
+[Solar | solar panels beside a green field, pump outlet running]
+விவசாயத்துக்கு இப்போ solar pump வந்திருக்கு. || Solar Pumps || big
+வெயில் அதிகம்னா, பயிருக்கு தண்ணி அதிகம் வேணும். அதே நேரம் solar-ம் அதிகமா ஓடும். என்ன ஒரு பொருத்தம்! || More Sun = More Water, Just When Needed! || big
+இரவுல current வர்ற வரைக்கும் காத்திருக்க வேண்டாம். || No Waiting for Night Power || tick
+Battery தேவையில்ல. பகல்ல தண்ணியை தொட்டியில ஏத்தி வச்சா, அந்த தொட்டி தான் battery! || The Tank is the Battery! || compare
+[Choose | pump shop shelf with labels]
+Pump வாங்கும்போது, கடைக்காரர் கிட்ட 4 details சொல்லுங்க. || Tell the Shop 4 Things || big
+Borewell ஆழம், தண்ணி மட்டம், குழாய் அகலம், tank உயரம். || Depth, Water Level, Pipe Width, Tank Height || list
+இந்த 4 தெரியாம HP மட்டும் கேட்டா, தப்பான pump தான் கிடைக்கும். || Only HP = Wrong Pump || warn
+Star rating-ம் பாருங்க. தினமும் ஓடுற motor-ல, அது வருஷா வருஷம் பணம் மிச்சம். || Check the Star Rating || tick
+[Signs | dry tap sputtering air and water]
+Borewell சொல்ற 3 warnings. || 3 Warning Signs || big
+(gap)
+First, தண்ணியோட காத்தும் சேர்ந்து வருது. தண்ணி மட்டம் கீழ போகுது. || Air with Water: Level is Dropping || list:1
+(gap)
+Second, மணல், சேறு வருது. Pump-ஐ தேய்ச்சு கெடுக்கும். || Sand or Mud: Wears the Pump || list:2
+(gap)
+Third, tank நிரம்ப முன்ன விட அதிக நேரம் ஆகுது. Service நேரம்! || Slower Filling: Time for Service || list:3
+அதனால, tank நிரம்ப எத்தனை minutes ஆகுது-னு இன்னைக்கே எழுதி வைங்க. || Note Your Filling Time Today || tick
+[Danger | open borewell mouth covered with a steel cap]
+ரொம்ப முக்கியமான ஒரு விஷயம். மூடாத borewell. || Open Borewells || warn
+நம்ம நாட்டுல பல குழந்தைகள் இதுல விழுந்து உயிர் இழந்திருக்காங்க. || Children have Lost Their Lives || warn
+தண்ணி வரலனா, அன்னைக்கே steel மூடி போட்டு இறுக்கணும், இல்ல மண் போட்டு முழுசா மூடணும். || Cap it or Fill it the Same Day || big
+உங்க ஊர்ல மூடாத borewell பார்த்தா, உடனே ஊராட்சி, இல்ல 112-க்கு சொல்லுங்க. || See One? Call 112 || tick
+[Care | control box with a small meter]
+Motor நீண்ட நாள் வர, 5 things. || Long Life: 5 Things || big
+(gap)
+Number 1, dry run protector. தண்ணி இல்லனா தானா நிறுத்தும். || Dry Run Protector || list:1
+(gap)
+Number 2, voltage கம்மியா இருக்கும்போது போடாதீங்க. || Not on Low Voltage || list:2
+(gap)
+Number 3, on, off, on, off பண்ணாதீங்க. நடுவுல சில minutes இடைவெளி விடுங்க. || Gap Between Starts || list:3
+(gap)
+Number 4, tank-க்கு automatic level switch. தண்ணியும் மிச்சம், current-ம் மிச்சம். || Automatic Level Switch || list:4
+(gap)
+Number 5, வயர், box வேலைக்கு electrician மட்டும். ஈர கையால தொடாதீங்க. || Electrician Only || warn
+Motor ஓடுது, தண்ணி வரல? உடனே off பண்ணுங்க. || Running but No Water? Switch OFF || warn
+[Summary | clear water flowing into a field at sunrise]
+Summary. மேல இருந்து இழுக்க 10 metres தான். அதனால கீழ இருந்து தள்ளுறோம். || Can't Pull, so Push || big
+ஒவ்வொரு stage-ம் ஒரு கை. || Each Stage = One More Hand || compare
+எடுத்த தண்ணியை, மழைநீரா திருப்பி கொடுங்க. || Give it Back with Rainwater || tick
+உங்க ஊர்ல எத்தனை feet-ல தண்ணி வருது? ஊர் பேரோட comment பண்ணுங்க. || Your Town: How Many Feet? || big
+அடுத்த video-ல வெங்காயம். வெட்டுறது அதை, அழுறது நாம. ஏன்? || Next: Why Onions Make Us Cry ||
+Subscribe and Follow பண்ண மறக்காதீங்க. Thank you! || Subscribe & Follow || big

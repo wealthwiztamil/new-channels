@@ -1,0 +1,135 @@
+# title: மணல்ல இருந்து Current! Solar Panel உள்ள என்ன நடக்குது?
+# desc: Solar panel எப்படி work ஆகுது, வெயில் அதிகம்னா அதிக current-ஆ, 3 kW calculation, 2026 subsidy, எத்தனை years-ல பணம் திரும்ப வரும், clean பண்ற முறை, ஏமாறாம இருக்க tips. Nattu Boltu.
+# short: 1-6,8-24
+# src: https://solarquarter.com/2026/09/01/pm-surya-ghar-scheme-mnre-details-rooftop-solar-subsidy-guidelines-for-residential-consumers/ ; https://www.businesstoday.in/india/story/high-power-bills-burning-pockets-claim-up-to-rs78000-under-pm-surya-ghar-scheme-545483-2026-07-28
+[Hook | handful of sand turning into a blue solar panel]
+கையில ஒரு பிடி மணல் எடுங்க. || Take a Handful of Sand || big
+இந்த மணல்ல இருந்து தான், உங்க fan, light, TV ஓடுற current வருது! || This can Run Your Fan and TV! || big
+Solar panel-ல எதுவும் சுத்தாது. சத்தம் இல்ல. புகை இல்ல. || Nothing Moves. No Noise. No Smoke || big
+அப்போ உள்ள என்ன தான் நடக்குது? || So What Happens Inside? || big
+உங்க வீட்டுக்கு வச்சா, எத்தனை years-ல போட்ட பணம் திரும்ப வரும்? Calculation-ஓட பார்க்கலாம். || When does it Pay Back? || big
+Welcome to Nattu Boltu! || Nattu Boltu || big
+[Sand | sand, molten silicon, thin round wafers]
+மணல்ல silicon-னு ஒரு பொருள் இருக்கு. || Sand has SILICON || big
+அதை உருக்கி, சுத்தம் பண்ணி, பெரிய கட்டி ஆக்குவாங்க. || Melt, Purify, Make a Block || flow
+அப்புறம் அதை அப்பளம் மாதிரி மெலிசா வெட்டுவாங்க. || Slice it Thin like Appalam || compare
+அதுல ரெண்டு layer. மேல ஒண்ணுல electrons அதிகம். கீழ ஒண்ணுல electrons கம்மி. || Top: Extra Electrons. Bottom: Missing || compare
+மேல கூட்டமான bus, கீழ காலி bus-னு நினைச்சுக்கோங்க. || Full Bus and Empty Bus || compare
+[Light | tiny balls of light knocking electrons loose]
+இப்போ சூரிய ஒளி வருது. ஒளி, குட்டி குட்டி பந்துகளா வரும். Photons. || Light Comes as Tiny Balls: Photons || big
+அந்த பந்து silicon-ல மோதினதும், ஒரு electron தூக்கி எறியப்படும். || Photon Hits, Electron Jumps Out || flow
+Carrom board-ல striker அடிச்சா coin நகருமே, அதே மாதிரி! || Like a Carrom Striker! || compare
+அந்த electron ஒரே பக்கமா தான் போக முடியும். நடுவுல ஒரு one way கதவு. || One Way Door in the Middle || flow
+எல்லா electrons-ம் ஒரே பக்கம் ஓடினா? அது தான் current! || Electrons Flowing One Way = CURRENT! || big
+ஒளி, electron-ஐ தள்ளும்-னு விளக்கினதுக்கு தான், Einstein-க்கு Nobel prize கிடைச்சது! || Einstein's Nobel: Light can Knock Electrons Out || big
+[Heat | thermometer beside a panel in the sun]
+Solar panel, சூடுல work ஆகுதா, ஒளியிலயா? || Heat or Light? || quiz:Light
+(gap)
+ஒளி மட்டும் தான்! சூடு அதோட எதிரி! || Only LIGHT! Heat is its Enemy! || big
+Panel சூடாக சூடாக, current குறையும். ஒவ்வொரு 10 degree-க்கும், சுமார் 3 to 4% குறையும். || Every 10°C Hotter: about 3 to 4% Less || warn
+அதனால, நல்ல வெயிலும், ஜில்லுனு காத்தும் இருக்கிற நாள் தான் சிறந்தது. || Best: Bright Sun + Cool Wind || tick
+Panel-க்கு கீழ காத்து போக இடம் விடணும். ஒட்டி வைக்க கூடாது. || Leave an Air Gap Below || tick
+[Cloud | cloudy sky over panels, meter at a lower mark]
+மேகம் வந்தா நின்னுடுமா? || Cloudy: Does it Stop? || quiz:No
+(gap)
+இல்ல. ஆனா குறையும். நல்ல மேகமூட்டத்துல, சுமார் கால்வாசி தான் வரும். || Drops to about a Quarter || compare
+இரவுல? Zero. நிலா வெளிச்சம் போதாது! || Night: Zero || warn
+[Maths | calculator, three panels in a row, a small meter]
+Calculator! 3 kilowatt panel. ஒரு நாளைக்கு எவ்வளவு current? || 3 kW: How Much a Day? || big
+Shortcut. ஒரு kilowatt, ஒரு நாளைக்கு சுமார் 4 units. || 1 kW = about 4 Units a Day || big
+3 into 4, 12 units. || 3 × 4 = 12 Units a Day || calc:3*4=12
+மாசத்துக்கு 360 units! || 12 × 30 = 360 Units a Month || calc:12*30=360
+ஒரு சாதாரண வீட்டுக்கு, இது தாராளம். || Plenty for Many Homes || tick
+எவ்வளவு இடம் வேணும்? ஒரு kilowatt-க்கு சுமார் 100 square feet. 3-க்கு 300. || 300 sq ft of Roof || calc:3*100=300
+[Money | rupee notes and a calendar turning years]
+இப்போ பணம். || The Money || big
+3 kilowatt system, சுமார் 1 lakh 80 thousand-னு வைங்க. ஊருக்கு ஊர் மாறும். || about ₹1,80,000 || big
+Central government subsidy, 78,000 rupees. || Central Subsidy: ₹78,000 || big
+மிச்சம் 1 lakh 2 thousand. || ₹1,80,000 − ₹78,000 = ₹1,02,000 || calc:180000-78000=102000
+மாசம் 300 units-ஐ நீங்க use பண்ணி, ஒரு unit 6 rupees மிச்சம்னா, 1,800 rupees. || 300 × ₹6 = ₹1,800 a Month || calc:300*6=1800
+வருஷத்துக்கு 21,600. || ₹21,600 a Year || calc:1800*12=21600
+1 lakh 2 thousand divided by 21,600. சுமார் 4.7 years! || ₹1,02,000 ÷ ₹21,600 = 4.7 Years || calc:102000/21600=4.72
+Panel ஆயுசு 25 years. அதாவது 20 years free current! || Panel Life 25 Years: 20 Years Free! || big
+ஆனா ஒரு உண்மை. உங்க current bill ஏற்கனவே ரொம்ப கம்மினா, திரும்ப வர அதிக years ஆகும். || Small Bill? It Takes Longer || warn
+முதல்ல உங்க பழைய bill-ஐ எடுத்து பாருங்க. || Check Your Old Bills First || tick
+[Subsidy | form being filled on a laptop]
+Subsidy slab ஞாபகம் வச்சுக்க. || Subsidy Slab || big
+1 kilowatt, 30,000. || 1 kW: ₹30,000 || list:1
+2 kilowatt, 60,000. || 2 kW: ₹60,000 || list:2
+3 kilowatt, அதுக்கு மேல, 78,000. || 3 kW and Above: ₹78,000 || list:3
+அதுக்கு மேல எவ்வளவு பெருசு வச்சாலும், 78,000 தான். || That's the Maximum || compare
+PM Surya Ghar-ங்கிற official website-ல மட்டும் apply பண்ணுங்க. யாருக்கும் முன்பணம் கொடுத்து subsidy வாங்க வேண்டாம். || Apply Only on the Official PM Surya Ghar Site || warn
+[Types | three houses: wires to grid, battery box, both]
+3 types இருக்கு. எது உங்களுக்கு? || 3 Types || big
+(gap)
+On grid. பகல்ல அதிகமா வந்தா, EB-க்கு கொடுத்துடும். Meter-ல கழிச்சுப்பாங்க. || On Grid: Extra Goes to EB || list:1
+ஆனா current போனா, இதுவும் நின்னுடும்! Line-ல வேலை செய்ற ஊழியர் பாதுகாப்புக்காக. || Power Cut = it Stops Too! || warn
+(gap)
+Off grid. Battery-ல சேமிக்கும். EB line இல்லாத இடத்துக்கு. || Off Grid: Battery || list:2
+(gap)
+Hybrid. ரெண்டும் சேர்ந்தது. விலை அதிகம். || Hybrid: Both, Costlier || list:3
+[Direction | compass over a roof, panel tilted]
+எந்த பக்கம் பார்க்க வைக்கணும்? || Which Way Should it Face? || quiz:South
+(gap)
+தெற்கு! நம்ம நாட்டுல சூரியன், வருஷத்துல பெரும்பாலும் கொஞ்சம் தெற்கா தான் போகும். || SOUTH || big
+சாய்வு, Tamil Nadu-ல சுமார் 10 to 13 degree. மழை தண்ணியும் வடிஞ்சிடும். || Tilt: about 10 to 13° in Tamil Nadu || tick
+நிழல் தான் பெரிய எதிரி. ஒரு சின்ன நிழல், வரிசை முழுக்க current-ஐ குறைக்கும்! || Small Shade Hurts the Whole Row! || warn
+தண்ணி குழாயில ஒரு இடத்துல அடைச்சா, மொத்த தண்ணியும் நிக்குமே, அதே மாதிரி. || Like One Block in a Pipe || compare
+காலை 9-ல இருந்து மாலை 3 வரைக்கும், மரம், tank நிழல் விழக்கூடாது. || No Shade from 9 AM to 3 PM || tick
+[Clean | soft mop and water on a panel at sunrise]
+தூசி படிஞ்சா, 5 to 20% வரைக்கும் குறையும். || Dust can Cut 5 to 20% || warn
+எப்படி clean பண்றது? 4 rules. || Cleaning: 4 Rules || big
+(gap)
+Number 1, காலையில, இல்ல மாலையில. சூடான panel-ல குளிர்ந்த தண்ணி ஊத்தினா, கண்ணாடி வெடிக்கலாம்! || Morning or Evening Only || list:1
+(gap)
+Number 2, மென்மையான துணி, வெறும் தண்ணி. Soap தூள் கீறும். || Soft Cloth, Plain Water || list:2
+(gap)
+Number 3, panel மேல ஏறவே கூடாது. உள்ள கண்ணுக்கு தெரியாத வெடிப்பு விழும். || Never Step on it || warn
+(gap)
+Number 4, மொட்டை மாடி ஓரத்துல கவனம். தனியா ஏறாதீங்க. || Careful Near the Roof Edge || warn
+[Night | moonlit roof with a small meter running backwards]
+On grid-ல அந்த meter எப்படி கணக்கு போடுது? Net metering. || Net Metering || big
+பகல்ல உங்க panel 12 units கொடுக்குது. வீட்டுக்கு 5 தான் வேணும். மிச்சம் 7, EB-க்கு. || 12 Made, 5 Used, 7 Sent to EB || calc:12-5=7
+இரவுல நீங்க 6 units எடுக்கிறீங்க. || Night: 6 Taken Back || compare
+7 கொடுத்தோம், 6 எடுத்தோம். ஒண்ணு நம்ம கணக்குல மிச்சம்! || 7 − 6 = 1 Unit in Credit || calc:7-6=1
+EB-ஐ ஒரு bank மாதிரி நினைச்சுக்கோங்க. பகல்ல deposit, இரவுல withdrawal. || EB = a Bank: Deposit by Day, Withdraw at Night || compare
+Rules, கட்டணம், மாநிலத்துக்கு மாநிலம் மாறும். உங்க EB office-ல கேளுங்க. || Rules Differ by State. Ask Your EB || warn
+[Panel | label on the back of a panel with a torch]
+Panel எத்தனை வேணும்? || How Many Panels? || big
+இப்போ வர்ற ஒரு panel, சுமார் 540 watts. || One Panel: about 540 W || big
+3,000 divided by 540, 5.6. அதாவது 6 panels. || 3,000 ÷ 540 = 5.6 → 6 Panels || calc:3000/540=5.56
+ஒவ்வொண்ணும் சுமார் 28 kilos. 6-க்கு 168 kilos, அதோட stand எடை. || 6 × 28 = 168 kg + Stand || calc:6*28=168
+பழைய வீடா இருந்தா, முதல்ல ஒரு engineer கிட்ட கூரை பலத்தை காட்டுங்க. || Old House? Check the Roof First || warn
+Stand-ஐ காத்து தூக்காம, கான்கிரீட்ல நல்லா பிடிக்கணும். புயல் காலம் ஞாபகம் இருக்கட்டும். || Fix it Firmly: Think of Cyclones || warn
+[Uses | solar water pump, street light, school bag lamp, satellite]
+Solar எங்கெல்லாம் இருக்கு? || Solar is Everywhere || big
+Calculator-ல, street light-ல, விவசாய pump-ல, ரயில் கூரையில. || Calculator, Street Light, Pump, Train Roof || list
+விண்வெளியில satellite-க்கும் இது தான் சாப்பாடு! அங்க மேகமும் இல்ல, இரவும் கம்மி. || Even Satellites Eat Sunlight! || big
+[Cheat | two quotation papers, one with a red circle]
+வாங்கும்போது ஏமாறாம இருக்க, 4 checks. || Before You Buy: 4 Checks || big
+(gap)
+Subsidy list-ல இருக்கிற vendor தானா? || Registered Vendor? || list:1
+(gap)
+Subsidy-க்கு இந்தியாவுல செஞ்ச cells, panel வேணும். Bill-ல எழுதி வாங்குங்க. || Indian Made Panels for Subsidy || list:2
+(gap)
+Inverter-க்கு தனி warranty எத்தனை years? || Inverter Warranty? || list:3
+(gap)
+5 years service யார் பார்ப்பாங்க? எழுத்துல வாங்குங்க. || 5 Years of Service, in Writing || list:4
+[EV | scooter charging under a small solar roof]
+Solar-ல electric scooter ஓட்டலாமா? || Run an Electric Scooter on Sunlight? || big
+ஒரு scooter, 1 unit-ல சுமார் 30 kilometres. || 1 Unit = about 30 km || big
+3 kilowatt panel, ஒரு நாளைக்கு 12 units. 360 kilometres! || 12 × 30 = 360 km a Day! || calc:12*30=360
+உங்க வேலைக்கு 30 kilometres தான் வேணும்னா, ஒரே ஒரு unit. 2 panels கூட வேண்டாம்! || Your 30 km = Just 1 Unit || tick
+சூரியன் இலவசமா petrol போடுற மாதிரி! || The Sun Fills Your Tank! || big
+[Old | old panel being taken apart, glass and metal separated]
+25 years-க்கு அப்புறம் என்ன ஆகும்? || After 25 Years? || big
+ஒரே நாள்ல நிக்காது. ஒவ்வொரு வருஷமும் சுமார் அரை percent குறையும். || Loses about Half a Percent a Year || compare
+25 years-ல, 100-ல இருந்து சுமார் 88. || After 25 Years: about 88% Left || calc:100*0.995**25=88.2
+அப்போவும் work ஆகும்! கண்ணாடி, aluminium எல்லாம் மறுபடியும் use பண்ணலாம். || Still Works, and can be Recycled || tick
+[Summary | sun rising over a roof of panels]
+Summary. மணல், அப்பளம், carrom board, current! || Sand, Slice, Strike, Current! || flow
+ஒளி நண்பன். சூடு எதிரி. நிழல் பெரிய எதிரி. || Light: Friend. Heat, Shade: Enemies || list
+ஒரு kilowatt, ஒரு நாளைக்கு 4 units. || 1 kW = 4 Units a Day || big
+உங்க மாச current bill எவ்வளவு? Comment பண்ணுங்க. எத்தனை kilowatt வேணும்-னு கணக்கு போடலாம்! || Your Monthly Bill? || big
+அடுத்த video-ல pressure cooker. அந்த whistle உண்மையில என்ன சொல்லுது? || Next: The Pressure Cooker ||
+Subscribe and Follow பண்ண மறக்காதீங்க. Thank you! || Subscribe & Follow || big

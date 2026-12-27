@@ -1,0 +1,114 @@
+# title: கயிறு அறுந்தா Lift கீழ விழுமா? 1853-லயே பதில் கிடைச்சுடுச்சு!
+# desc: Lift எப்படி work ஆகுது, counterweight calculation, safety brake, lift நடுவுல நின்னா என்ன பண்ணணும். Nattu Boltu.
+# short: 1-7,24-37
+[Hook | lift cabin in a dark shaft with one rope snapped]
+10-வது மாடி. Lift-ல நீங்க மட்டும். திடீர்னு ஒரு சத்தம். கயிறு அறுந்துடுச்சு! || 10th Floor. The Rope Snaps! || big
+அடுத்து என்ன ஆகும்? Lift கீழ விழுமா? || Will it Fall? || quiz:?
+படத்துல காட்டுறது மாதிரி நடக்கவே நடக்காது. || Not like the Movies || big
+காரணம், 1853-ல ஒருத்தர் தன் உயிரை வச்சு பண்ண ஒரு demo. || One Man's Demo in 1853 || 
+அது என்னனு பார்த்துட்டு, lift-ஐ வெட்டி உள்ள போகலாம். || Let's Cut the Lift Open || 
+கடைசியில, நடுவுல மாட்டிக்கிட்டா என்ன பண்ணணும்னும் சொல்றேன். || Stuck Inside? I'll Tell You What to Do || 
+Welcome to Nattu Boltu! || Nattu Boltu || big
+[Parts | tall shaft cutaway, cabin, pulley, ropes, counterweight]
+முதல்ல parts. மொத்தம் 5. || 5 Parts || big
+(gap)
+Number 1, cabin. நீங்க நிக்கிற பெட்டி. || Cabin || list:1
+(gap)
+Number 2, ropes. ஒண்ணு இல்ல. பொதுவா 4 to 8 steel கயிறுகள். || Steel Ropes: 4 to 8 || list:2
+ஒவ்வொரு கயிறும் தனியாவே முழு எடையை தாங்கும் அளவுக்கு பலம்! || Each One Alone can Hold the Lift! || big
+(gap)
+Number 3, pulley, motor. மேல இருக்கும். || Motor and Pulley || list:3
+(gap)
+Number 4, counterweight. மறுபக்கம் தொங்குற ஒரு பெரிய எடை. || Counterweight || list:4
+(gap)
+Number 5, guide rails. Train தண்டவாளம் மாதிரி, நேரா நிக்க வைக்கும். || Guide Rails || list:5
+[Counterweight | balance scale with a cabin and iron blocks]
+இந்த counterweight எதுக்கு? இது தான் lift-ஓட பெரிய ரகசியம். || Why the Counterweight? || big
+கிணத்துல தண்ணி இழுக்கிறதை நினைச்சுக்கோங்க. நேரா இழுத்தா கஷ்டம். || Like Drawing Water from a Well || compare
+கயிறோட மறுபக்கம் ஒரு கல்லை கட்டினா? கல் கீழ போகும்போது, வாளி தானா மேல வரும்! || A Stone on the Other Side Helps You || flow
+Calculator எடுங்க. Cabin 1,000 kilos. அதுல 10 people ஏறலாம், சுமார் 700 kilos. || Cabin 1,000 kg + People 700 kg || 
+Counterweight எவ்வளவு வைப்பாங்க? Cabin எடையும், பாதி ஆட்கள் எடையும். 1,000 plus 350, 1,350. || 1,000 + 350 = 1,350 kg || calc:1000+350=1350
+Lift நிறைஞ்சா, 1,700. Counterweight 1,350. Motor தூக்க வேண்டியது 350 மட்டும் தான்! || Full: 1,700 − 1,350 = 350 kg || calc:1700-1350=350
+Counterweight இல்லனா? 1,700-ஐ முழுசா தூக்கணும். கிட்டத்தட்ட 5 times அதிகம்! || Without it: 1,700 kg, about 5 Times More || calc:1700/350=4.86
+இன்னொரு ஆச்சரியம். காலியான lift மேல போகும்போது, motor தூக்கவே வேண்டாம். Counterweight-ஏ இழுத்துட்டு போகும். || Empty Lift Going Up: Weight Pulls it! || big
+[Stop | control panel with floor buttons and a small brain sketch]
+Lift எப்படி சரியா மாடியில நிக்குது? || How does it Stop Exactly? || big
+குழியில ஒவ்வொரு மாடிக்கும் sensor இருக்கும். பக்கத்துல வரும்போது மெதுவாகி, சரியா நிக்கும். || Sensor at Every Floor || flow
+Auto driver, ஆள் கை காட்டினா முன்னாடியே brake பிடிக்கிற மாதிரி. || Like an Auto Slowing for a Passenger || compare
+மேல button, கீழ button. ரெண்டையும் அழுத்தினா சீக்கிரம் வருமா? வராது! ரெண்டு முறை நிக்கும். எல்லாருக்கும் தாமதம். || Pressing Both Buttons = Slower for All || warn
+நீங்க போக வேண்டிய பக்கத்தை மட்டும் அழுத்துங்க. || Press Only Where You're Going || tick
+[1853 | man standing on an open platform, an axe near the rope]
+இப்போ 1853-க்கு போகலாம். New York. ஒரு பெரிய கண்காட்சி. || New York, 1853 || big
+Elisha Otis-ங்கிறவர், ஒரு திறந்த மேடையில ஏறி, உயரத்துக்கு போனார். கீழ மக்கள் கூட்டம். || Elisha Otis Goes Up || 
+கயிறை வெட்ட சொன்னார்! || "Cut the Rope!" || big
+கயிறு அறுந்துச்சு. மக்கள் கத்தினாங்க. மேடை சில inches மட்டும் இறங்கி, நின்னுடுச்சு! || It Dropped a Few Inches, and Stopped! || big
+All safe, gentlemen-னு சொன்னாராம். || Safe! || 
+அந்த நாள்ல இருந்து தான், உயரமான கட்டடங்கள் கட்ட மக்களுக்கு தைரியம் வந்துச்சு. || Tall Buildings Became Possible || tick
+[Safety | cutaway of wedge jaws gripping a rail]
+அந்த ரகசியம் என்ன? Safety brake. || The Secret: Safety Brake || big
+மேல ஒரு சின்ன சக்கரம் இருக்கும். பேரு governor. Lift எவ்வளவு வேகமா போகுதுனு பார்த்துட்டே இருக்கும். || Governor: Watches the Speed || list:1
+வேகம் limit-ஐ தாண்டினா, உடனே அது பூட்டிக்கும். || Too Fast → it Locks || flow
+Cabin-க்கு அடியில இருக்கிற 2 இரும்பு கைகள், rail-ஐ கவ்வி பிடிச்சுக்கும். || Iron Jaws Grip the Rails || flow
+Car seat belt-ஐ மெதுவா இழுத்தா வரும், டக்னு இழுத்தா பூட்டிக்குமே. அதே idea! || Like a Seat Belt Locking || compare
+இதுக்கு current வேண்டாம். Computer வேண்டாம். Power cut-லயும் வேலை செய்யும்! || Needs No Power! || big
+கடைசி பாதுகாப்பு, குழியோட அடியில buffer. பெரிய spring, இல்ல எண்ணெய் தலையணை. || Last Line: Buffer at the Bottom || list:3
+[Speed | tall tower with a lift line and a stopwatch]
+ஒரு சின்ன speed கணக்கு. வீட்டு lift, ஒரு second-ல சுமார் 1 metre போகும். || Home Lift: about 1 m a Second || big
+ஒரு மாடி 3 metres. 10-வது மாடிக்கு, 9 into 3, 27 metres. || 9 Floors × 3 m = 27 m || calc:9*3=27
+அதாவது சுமார் 27 seconds. படியில ஏறினா? 3 minutes, plus மூச்சு வாங்குறது! || 27 Seconds vs 3 Minutes || compare
+உலகத்தோட வேகமான lifts, ஒரு second-ல 20 metres போகும். அது மணிக்கு 72 kilometre speed! || Fastest: 20 m/s = 72 km/h! || calc:20*3.6=72
+காது அடைக்கும். Flight மாதிரி, அழுத்தம் மாறுறதால. || Ears Pop, like in a Flight || 
+[Weight feel | person on a weighing scale inside a lift]
+Lift கிளம்பும்போது கனமா இருக்கிற மாதிரியும், நிக்கும்போது லேசா இருக்கிற மாதிரியும் தோணுமே. உண்மையா? || Feel Heavy, then Light? || big
+ஒரு weighing machine மேல நின்னு பாருங்க. மேல கிளம்பும்போது, 60 kilo, 66-னு காட்டும்! || 60 kg Shows 66! || calc:60*1.1=66
+உங்க எடை மாறல. தரை உங்களை மேல தள்ளுது. அதனால machine அதிகமா காட்டுது. || Your Weight is Same. The Floor Pushes More || flow
+நிக்கப் போகும்போது குறைவா காட்டும். வயித்துல ஒரு மாதிரி இருக்குமே, அது அந்த நொடி தான்! || Slowing Down: Shows Less || compare
+[Types | glass capsule, hospital lift, goods lift]
+Lift-ல வேற வகைகளும் இருக்கு. || Other Types || big
+Hydraulic lift. கயிறே இல்ல. Disc brake-ல பார்த்த அதே எண்ணெய் அழுத்தம், அடியில இருந்து தள்ளும். || Hydraulic: Oil Pushes from Below || list:1
+கம்மி மாடிகளுக்கு, கனமான பொருளுக்கு நல்லது. || For Few Floors, Heavy Loads || 
+Escalator? அது முடிவே இல்லாத ஒரு படி மாலை. மேல போன படி, உள்ள வழியா கீழ வந்து, மறுபடியும் மேல! || Escalator: an Endless Necklace of Steps || list:2
+Escalator-ல புடவை, shoe lace கவனம். ஓரத்துல படாம நில்லுங்க. || Mind Loose Clothes and Laces || warn
+[Jump myth | person jumping in a falling box, crossed out]
+ஒரு பழைய myth. Lift விழும்போது, கடைசி நொடியில குதிச்சா தப்பிக்கலாமா? || Jump at the Last Second? || quiz:No
+(gap)
+முடியாது. நீங்களும் அதே வேகத்துல தான் விழுந்துட்டு இருக்கீங்க. ஒரு குதி அதை நிறுத்தாது. || You're Falling at the Same Speed || warn
+நல்ல செய்தி, மேல சொன்ன பாதுகாப்பு எல்லாம் இருக்கிறதால, இந்த நிலைமை வர்றதே ரொம்ப அரிது. || It's Extremely Rare || tick
+உண்மையான ஆபத்து எங்க தெரியுமா? கதவுல! மூடுற கதவுக்கு நடுவுல கை, கால் விடாதீங்க. || The Real Danger: the Doors || warn
+கதவு திறந்ததும், உள்ள cabin இருக்கானு பார்த்துட்டு தான் கால் வைக்கணும். || Look: Is the Cabin There? || warn
+[Door | two door layers with a small hook lock]
+கதவுக்குள்ள ஒரு பாதுகாப்பு இருக்கு. நிறைய பேருக்கு தெரியாது. || A Hidden Door Safety || big
+மாடியில இருக்கிற கதவு, cabin அங்க வந்தா தான் திறக்கும். ஒரு சின்ன கொக்கி பூட்டி வச்சிருக்கும். || Floor Door Opens only When the Cabin is There || flow
+அதே மாதிரி, கதவு முழுசா மூடலனா, lift நகரவே நகராது. || Door Not Shut = Lift won't Move || tick
+கதவு மூடாம lift நகர்ந்தா? அது பெரிய கோளாறு. உடனே எல்லாரையும் எச்சரிக்கை பண்ணி, use பண்றதை நிறுத்துங்க. || Moves with an Open Door? Stop Using it! || warn
+பழைய grill கதவு lift-ல, குழந்தைகளோட கை வெளிய போகாம பார்த்துக்கோங்க. || Old Grill Doors: Mind Children's Hands || warn
+[Stuck | person inside a stopped lift pressing the alarm]
+இப்போ முக்கியமான பகுதி. Lift நடுவுல நின்னா என்ன பண்ணணும்? || Lift Stopped Midway? || big
+(gap)
+Step 1. அமைதி. காத்து உள்ள வரும். Lift முழுசா அடைச்ச பெட்டி இல்ல. || Stay Calm. Air Comes In || list:1
+(gap)
+Step 2. Alarm button, இல்ல phone button அழுத்துங்க. || Press Alarm or Phone || list:2
+(gap)
+Step 3. உங்க phone-ல watchman-க்கு call பண்ணுங்க. Lift-ல ஒரு helpline number ஒட்டியிருக்கும். || Call the Number on the Wall || list:3
+(gap)
+Step 4. காத்திருங்க. கதவை பலமா திறக்காதீங்க! || Wait. Don't Force the Door! || warn
+ஏன்? நீங்க வெளிய வரும்போது lift நகர ஆரம்பிச்சா, அது தான் பெரிய ஆபத்து. || It May Start Moving || warn
+தீ பிடிச்சா, நிலநடுக்கம் வந்தா? Lift வேண்டவே வேண்டாம். படி தான். || Fire or Earthquake: Use the Stairs || warn
+[Mirror | mirror inside a lift cabin]
+ஒரு fun fact. Lift உள்ள ஏன் கண்ணாடி இருக்கு? || Why is There a Mirror? || big
+அழகு பார்க்க மட்டும் இல்ல. Wheelchair-ல வர்றவங்க, பின்னாடி பார்த்து வெளிய வர உதவும். || Helps Wheelchair Users Back Out || tick
+[Daily | crowded lift with a max weight sign]
+தினமும் ஞாபகம் வச்சுக்க 3 things. || Every Day: 3 Things || big
+(gap)
+First, limit. 8 persons-னு போட்டிருந்தா 8 தான். Beep சத்தம் வந்தா, கடைசியா ஏறினவர் இறங்கணும். || Respect the Limit || list:1
+(gap)
+Second, குழந்தைகள் தனியா போக வேண்டாம். || No Small Children Alone || list:2
+(gap)
+Third, service date. Lift உள்ள, கடைசியா எப்போ service பண்ணாங்கனு கேளுங்க. உங்க உரிமை அது. || Ask About the Last Service || list:3
+[Summary | lift doors opening to a bright floor]
+Summary. மறுபக்கம் எடை இருக்கிறதால, motor-க்கு வேலை கம்மி. || Counterweight = Less Work || 
+வேகம் அதிகமானா, இரும்பு கை பிடிச்சுக்கும். || Too Fast = Jaws Grip || flow
+நின்னுடுச்சுனா, அமைதி, alarm, காத்திரு. || Calm, Alarm, Wait || flow
+உங்க வீட்டுல lift இருக்கா, படியா? Comment பண்ணுங்க. || Lift or Stairs? || big
+அடுத்த video-ல petrol bunk. அந்த meter எப்படி அளக்குது? ஏமாத்துறாங்களானு எப்படி கண்டுபிடிக்கிறது? || Next: The Petrol Pump Meter || 
+Subscribe and Follow பண்ண மறக்காதீங்க. Thank you! || Subscribe & Follow || big

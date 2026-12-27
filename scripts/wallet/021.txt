@@ -1,0 +1,94 @@
+# title: A $4,200 Hospital Bill, One Phone Call, a Different Number
+# desc: How to check, question and lower a US medical bill: itemized bill, explanation of benefits, financial assistance at nonprofit hospitals, the $400 estimate rule, interest free plans and what to say on the call. Educational only.
+# short: 1-7,18-32
+# src: https://www.cms.gov/medical-bill-rights ; https://www.consumerfinance.gov/about-us/blog/are-you-getting-the-help-with-your-medical-bills-you-are-entitled-to
+[Hook | envelope with a red due stamp on a kitchen table]
+Elena opens an envelope. Four thousand two hundred dollars. Due in thirty days. || $4,200. Due in 30 Days || big
+She reaches for her credit card. || She Reaches for Her Card || warn
+Stop. That's the most expensive thing she could do. || Stop! || warn
+Instead, she makes one phone call, and asks for one piece of paper. || One Call. One Paper || big
+A few weeks later, she owes eleven hundred and thirty. || She Owes $1,130 || big
+She's not special. She just knew the order. || She Knew the Order || big
+This is Jeeva, welcome to Wallet and Wall Street. Education only, not legal or financial advice. || Wallet & Wall Street || big
+[First | three papers laid side by side]
+Rule one. The first bill is not the final bill. Don't pay it yet. || First Bill ≠ Final Bill || big
+It's often printed before your insurance has finished. || Often Before Insurance Finishes || flow
+Wait for a paper from your insurer called the Explanation of Benefits. It says, this is not a bill. || Explanation of Benefits (EOB) || list:1
+Find the line that says, you may owe. || Find "You May Owe" || flow
+If the hospital wants more than that line, one of them is wrong. || Don't Match? One is Wrong || warn
+[Itemized | long receipt unrolling from a table]
+Rule two. Ask for the itemized bill. || Ask for the Itemized Bill || big
+Hospitals usually send a summary. Laboratory, nineteen hundred dollars. That tells you nothing. || "Laboratory: $1,900" || compare
+The itemized one lists every pill, every test, with a code. || Every Pill, Every Test || tick
+Now read it like a restaurant check. || Read it Like a Restaurant Check || compare
+Did you order this twice? || Charged Twice? || list:1
+Did you even get this? || Never Received? || list:2
+Is this the right number of days? || Right Number of Days? || list:3
+Elena finds the same scan, listed two times. Six hundred fifty dollars, gone. || Duplicate Scan: −$650 || calc:4200-650=3550
+Now it's thirty five fifty. || $3,550 || big
+[Aid | hospital lobby with a small sign on the wall]
+Rule three. And this is the one people miss. || The One People Miss || big
+Most hospitals in America are nonprofits. In return for paying less tax, they must have a financial assistance policy. || Nonprofit Hospitals MUST Have an Aid Policy || big
+It's sometimes called charity care. And it isn't only for people with no income. || Charity Care: not Only for No Income || compare
+Many working families qualify for a discount. Each hospital sets its own line. || Many Working Families Qualify || tick
+You can often apply even after the bill arrives. At nonprofits, generally for at least two hundred forty days from the first bill. || Apply Up to 240 Days After the First Bill || big
+Elena applies. She gets sixty percent off. || 60% Off || big
+Thirty five fifty, minus twenty one thirty. Fourteen hundred twenty. || $3,550 − $2,130 = $1,420 || calc:3550-3550*0.60=1420
+[Call | phone on speaker, notebook, simple script card]
+Rule four. The call. Here are the words. || The Call: Exact Words || big
+Say, I want to pay this. I can't pay this amount. || "I Want to Pay. I can't Pay This" || list:1
+Say, what's the price if I settle today? || "What if I Settle Today?" || list:2
+Then stop talking. Let the silence work. || Then... Silence || big
+Elena is offered twenty percent off for paying in full, but she asks one more thing. || Offered: 20% Off || compare
+Can you put that in writing? || "Can I Get That in Writing?" || tick
+Fourteen twenty, minus two eighty four. Eleven hundred thirty six. The clerk rounds it down. Eleven thirty. || $1,420 − $284 = $1,136 || calc:1420-1420*0.20=1136
+Not everyone gets a yes. But it costs nothing to ask. || Not Always a Yes. Always Free to Ask || compare
+[Plan | calendar with twelve small equal blocks]
+Can't pay it at once? Ask for an interest free plan. || Interest Free Plan || big
+Eleven thirty over twelve months is about ninety four dollars. || $1,130 ÷ 12 = $94 || calc:1130/12=94.2
+On a credit card at twenty four percent, the same year costs about one hundred fifty dollars more. || Card at 24%: about $152 More || calc:1130*0.02/(1-1.02**-12)*12-1130=152
+And once it's on a card, it's not a medical bill any more. You lose every protection. || On a Card, You Lose the Protections || warn
+Be careful with medical credit cards too. Miss the promo date, and the interest can go back to day one. || Medical Cards: Interest Back to Day 1 || warn
+[Estimate | written estimate beside a bigger bill]
+No insurance? You have a special right. || No Insurance? || big
+If you schedule care at least three business days ahead, they must give you a written estimate. || Scheduled Care: Written Estimate || list:1
+If the final bill is four hundred dollars or more above it, you can dispute it. || $400+ Over the Estimate? Dispute it || big
+Estimate, nine hundred. Bill, fourteen hundred. That's five hundred over. You qualify. || $1,400 − $900 = $500 Over || calc:1400-900=500
+There's a time limit, about four months from the bill. So don't wait. || about 4 Months to Act || warn
+[Surprise | ambulance bay and a doctor's badge with a question mark]
+And with insurance? Surprise bills are limited too. || Surprise Bills || big
+In an emergency, an out of network hospital generally can't charge you more than your in network share. || Emergency: In Network Share Only || tick
+One big gap. Ground ambulances usually aren't covered by that rule. || Gap: Ground Ambulances || warn
+[Denied | stamped letter with an appeal form behind it]
+What if insurance simply says no? || Insurance Said No? || big
+Read the reason code. Sometimes it's just a typing mistake by the office. || Often a Simple Coding Error || compare
+Ask the doctor's office to fix and resend it. || Ask Them to Fix and Resend || flow
+Still no? You have the right to appeal. First inside the company, then to an outside reviewer. || Appeal Inside, Then Outside || flow
+Most people never try. And many who do, win. || Most Never Try. Many Who Do, Win || tick
+[Before | patient asking at a front desk before a test]
+And the cheapest time to argue is before the test. || Cheapest Time: Before || big
+Ask three things. What's the code? What's the cash price? Is there an outside center that does it for less? || Code? Cash Price? Other Center? || list
+The same scan can cost four hundred dollars across the street, and two thousand at the hospital. || $400 vs $2,000 for the Same Scan || compare
+[Credit | credit report page with a small medical note]
+Worried about your credit score? || Your Credit Score? || big
+The three bureaus say they leave out paid medical collections, those under five hundred dollars, and those less than a year old. || Left Out: Paid, Under $500, Under 1 Year || list
+That's bureau policy, not a law, and it can change. Some states protect you more. || Policy, not Law. States Differ || warn
+So you have time. Use it. || You Have Time. Use it || big
+[Order | five numbered cards in a row]
+Here's the order again. Screenshot this. || Screenshot This || big
+(gap)
+One. Wait for the explanation of benefits. || Wait for the EOB || list:1
+(gap)
+Two. Ask for the itemized bill. || Itemized Bill || list:2
+(gap)
+Three. Apply for financial assistance. || Financial Assistance || list:3
+(gap)
+Four. Negotiate what's left. || Negotiate || list:4
+(gap)
+Five. Get it in writing, then pay. || In Writing, then Pay || list:5
+[Close | envelope marked paid, sunlight on the table]
+And please, never skip care because you're afraid of the bill. || Never Skip Care || big
+There's help. You just have to ask in the right order. || Ask in the Right Order || tick
+Has a bill ever dropped after you called? Tell us what you said. || Did a Call Ever Work? || big
+Next time, a college account that can turn into a retirement account. || Next: The 529 Plan ||
+Subscribe, and I'll see you there. || Subscribe || big

@@ -1,0 +1,95 @@
+# title: "Guaranteed Income for Life." Read Page 19 First
+# desc: Annuities explained in plain English: immediate, fixed, indexed and variable. Caps, participation rates, surrender charges in numbers, the free look period, who they fit and the questions to ask. Educational only.
+# short: 1-7,14-28
+# src: https://www.investor.gov/introduction-investing/general-resources/news-alerts/alerts-bulletins/investor-bulletins/updated-13 ; https://www.finra.org/investors/insights/complicated-risks-and-rewards-indexed-annuities
+[Hook | free steak dinner on a table with a contract beside it]
+You get a letter. A free steak dinner, and a talk about retirement. || Free Steak Dinner! || big
+The man on stage says, guaranteed income for life. The market goes up, you win. The market goes down, you lose nothing. || "Market Up, You Win. Down, You Lose Nothing" || big
+The room nods. It sounds perfect. || Sounds Perfect || compare
+Now turn to page nineteen of the contract. || Page 19 || big
+If you need your money back in year two, they keep eight percent. || Leave in Year 2: They Keep 8% || warn
+On one hundred thousand dollars, that's an eight thousand dollar steak. || $100,000 × 8% = an $8,000 Steak || calc:100000*0.08=8000
+This is Jeeva, welcome to Wallet and Wall Street. Education only, not financial advice. || Wallet & Wall Street || big
+[What | two hands exchanging a big coin for many small ones]
+So what's an annuity? You hand an insurance company a pile of money. Later, they hand you back a stream. || A Pile Now, a Stream Later || flow
+Life insurance pays if you die too soon. An annuity pays if you live too long. || Insurance for Living Too Long || compare
+That's a real problem, and a fair idea. The trouble is in the versions. || Fair Idea, Tricky Versions || big
+[Kinds | four doors, simple to complicated]
+There are four doors. || 4 Kinds || big
+(gap)
+Door one. Immediate. You pay today, checks start within a year. The simplest. || Immediate: Checks Start Soon || list:1
+(gap)
+Door two. Fixed. A set interest rate for a set number of years. Like a bank C D, but from an insurer. || Fixed: a Set Rate || list:2
+(gap)
+Door three. Indexed. Linked to the market, with limits. This is the steak dinner one. || Indexed: Market Link, with Limits || list:3
+(gap)
+Door four. Variable. Your money sits in funds. It can fall, and fees are often high. || Variable: can Fall, High Fees || list:4
+[Cap | ruler cutting off the top of a rising line]
+Let's open the steak dinner. How do they promise, you lose nothing? || How can They Promise That? || big
+By keeping part of your good years. || They Keep Part of Your Good Years || big
+First limit, the cap. Say it's seven percent. || Limit 1: the Cap, 7% || list:1
+The market gains twelve. You get seven. || Market +12% → You +7% || compare
+Second limit, the participation rate. Say seventy five percent. || Limit 2: Participation, 75% || list:2
+The market gains ten. You get seven and a half. || 10% × 75% = 7.5% || calc:10*0.75=7.5
+Third limit, the spread. They take three points off the top. || Limit 3: the Spread, 3% || list:3
+Seven and a half, minus three. Four and a half. || 7.5% − 3% = 4.5% || calc:7.5-3=4.5
+And in many contracts, dividends don't count, and the company can change the cap later. || No Dividends. Cap can Change || warn
+[Five years | two staircases side by side]
+Let's run five years. The market goes up twelve, down ten, up fifteen, up eight, up twenty. || Market: +12, −10, +15, +8, +20 || big
+One hundred thousand in the index becomes about one hundred fifty thousand. || Index: $150,232 || calc:100000*1.12*0.90*1.15*1.08*1.20=150232
+With a seven percent cap and a zero floor, the annuity goes up seven, zero, seven, seven, seven. || Annuity: +7, 0, +7, +7, +7 || big
+It becomes about one hundred thirty one thousand. || Annuity: $131,080 || calc:100000*1.07**4=131080
+So the price of never seeing that minus ten was about nineteen thousand dollars. || Cost of the Floor: $19,152 || calc:150232-131080=19152
+In a really bad stretch, the floor wins. That's what you're buying. A seat belt, not a rocket. || A Seat Belt, not a Rocket || compare
+[Surrender | staircase counting down from eight to zero]
+Now page nineteen. The surrender charge. || Surrender Charge || big
+A common pattern starts around eight percent, and drops one point each year. || 8%, 7%, 6%, 5% ... || flow
+Many contracts let you take about ten percent a year without a charge. || Often 10% a Year is Free || tick
+Need fifty thousand in year three? Ten thousand is free. The other forty costs six percent. || $40,000 × 6% = $2,400 || calc:40000*0.06=2400
+So never put in money you might need for a roof, a car, or a doctor. || Not Your Emergency Money || warn
+[Commission | salesman's jacket with a price tag inside]
+Why is the steak free? || Why is the Steak Free? || big
+Some annuities pay the seller a commission of five percent or more. You don't see it on a bill. || Commission: Often 5% or More || warn
+On one hundred thousand, that's five thousand dollars. That's a lot of steak. || $100,000 × 5% = $5,000 || calc:100000*0.05=5000
+It doesn't make him a crook. It makes him a salesman. So ask. || Ask: "What are You Paid?" || tick
+[Good | retired couple on a porch with a small steady tap]
+So are they all bad? No. || All Bad? No || big
+A simple immediate annuity can be a good fit for some people. || Simple Ones can Fit || tick
+Say your bills are three thousand a month, and Social Security pays two thousand. || Bills $3,000, Social Security $2,000 || compare
+You have a gap of one thousand. An annuity can fill exactly that gap, for as long as you live. || Fill the $1,000 Gap || calc:3000-2000=1000
+Your rent is safe, and the rest of your savings can stay flexible. || Rent Safe, Rest Flexible || tick
+Who should usually skip? Anyone young, anyone with card debt, or anyone in poor health. || Usually Skip: Young, in Debt, Poor Health || warn
+[Ladder | small steps built from separate coins]
+Interested, but nervous? You don't have to jump in at once. || Not All at Once || big
+Some people buy a small one at sixty five, another at seventy, another at seventy five. || 65, 70, 75: Small Steps || flow
+Payments are usually higher the older you are when you start. || Older Start = Higher Checks || tick
+And there's a free version most people overlook. Delaying Social Security. || The One You Already Have || big
+Each year you wait past full retirement age, up to seventy, adds about eight percent. || Wait to 70: about +8% a Year || calc:2000*1.08=2160
+It's for life, and it rises with inflation. No salesman. No steak. || For Life, Rises with Inflation || tick
+[Safe | insurance building with a rating card]
+One more truth. The guarantee is only as strong as the company. || Only as Strong as the Company || warn
+It isn't covered by the F D I C. State guaranty funds help, up to a limit. || No FDIC. State Limits Apply || warn
+So check the insurer's rating. And don't put everything in one place. || Check the Rating || tick
+[Inflation | same coin buying fewer groceries]
+And a fixed check shrinks. || A Fixed Check Shrinks || warn
+One thousand a month, with three percent inflation, buys about five hundred fifty four dollars' worth in twenty years. || $1,000 Feels Like $554 in 20 Years || calc:1000/1.03**20=553.7
+Some annuities rise each year. They start lower. Ask to see both. || Ask About Yearly Increases || tick
+[Questions | index card with five questions]
+Before you sign, five questions. || 5 Questions || big
+(gap)
+What's the surrender schedule? || Surrender Schedule? || list:1
+(gap)
+What's the cap, and can you change it? || The Cap, and can it Change? || list:2
+(gap)
+What do all the fees add up to? || Total Fees? || list:3
+(gap)
+What are you paid if I say yes? || What are You Paid? || list:4
+(gap)
+What happens to the money when I die? || What if I Die? || list:5
+Already signed? You usually have a free look period. At least ten days in most states. Read it again, and call. || Free Look: Usually 10+ Days || tick
+And be careful if someone wants you to swap an old annuity for a new one. That can restart the clock, and pay him again. || Swapping can Restart the Clock || warn
+[Close | dinner plate empty, contract closed, reading glasses]
+Eat the steak. Take the contract home. || Eat the Steak. Take the Contract Home || big
+Has anyone in your family been to one of those dinners? Tell me what happened. || Been to That Dinner? || big
+Next time, a man divorced in two thousand nine. In twenty twenty six, his ex wife got everything. One form did it. || Next: The Beneficiary Form ||
+Subscribe, and I'll see you there. || Subscribe || big

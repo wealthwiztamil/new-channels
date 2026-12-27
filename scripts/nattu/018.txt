@@ -1,0 +1,133 @@
+# title: Gas Cylinder-ல இருக்கிறது Gas இல்ல! உள்ள என்ன இருக்கு?
+# desc: LPG cylinder உள்ள திரவமா எப்படி இருக்கு, regulator வேலை, எவ்வளவு மிச்சம்னு கண்டுபிடிக்கிற trick, test due date படிக்கிறது எப்படி, leak ஆனா என்ன செய்யணும், 1906, gas மிச்சம் பண்ணும் tips. Nattu Boltu.
+# short: 1-6,8-22
+[Hook | red cylinder in a kitchen, x-ray view showing liquid]
+உங்க வீட்டு gas cylinder-ஐ ஆட்டி பாருங்க. உள்ள ஏதோ தண்ணி மாதிரி ஆடுதா? || Something Splashes Inside! || big
+Gas cylinder-ல gas இல்ல. பெரும்பாலும் தண்ணி மாதிரி ஒரு திரவம் தான்! || Mostly LIQUID, not Gas! || big
+அந்த திரவம் எப்படி அடுப்புல நெருப்பா வருது? || How does it Become a Flame? || big
+Cylinder மேல ஒரு எழுத்து, ஒரு number இருக்கும். அதை படிக்கலனா ஆபத்து. அதையும் சொல்றேன். || A Secret Code on the Ring || big
+Welcome to Nattu Boltu! || Nattu Boltu || big
+[Squeeze | big balloon being pressed into a small bottle]
+LPG-னா, Liquefied Petroleum Gas. அழுத்தி திரவமாக்கின gas. || LPG = Gas Pressed into Liquid || big
+ஏன் திரவமாக்கணும்? இடம் மிச்சம் பண்ண! || Why? To Save Space! || big
+ஒரு கூட்டமான bus-ஐ யோசிங்க. எல்லாரும் நெருங்கி நின்னா, நிறைய பேர் போகலாம். || Like a Crowded Bus || compare
+1 litre திரவம், வெளிய வந்தா சுமார் 250 litres gas ஆகும்! || 1 Litre Liquid = about 250 Litres Gas! || big
+Cylinder-ல 14.2 kilos. சுமார் 26 litres திரவம். || 14.2 kg = about 26 Litres || calc:14.2/0.55=25.8
+Gas-ஆ மாறினா? 26 into 250, 6,500 litres! || 26 × 250 = 6,500 Litres of Gas! || calc:26*250=6500
+அதாவது, ஆறரை தண்ணி tank அளவு gas, உங்க அடுப்படி மூலையில! || 6.5 Water Tanks in a Corner! || calc:6500/1000=6.5
+[Boil | cutaway of cylinder: liquid below, gas above, bubbles]
+நீங்க அடுப்பை திறந்ததும் என்ன நடக்குது? || You Turn the Knob... || big
+Cylinder உள்ள, கீழ திரவம். மேல கொஞ்சம் gas. || Liquid Below, Gas on Top || list
+மேல இருக்கிற gas முதல்ல வெளிய போகும். || Top Gas Goes Out || flow
+அழுத்தம் குறையும். உடனே கீழ இருக்கிற திரவம் கொதிச்சு, புது gas கொடுக்கும். || Pressure Drops, Liquid Boils || flow
+அடுப்பு இல்லாமலே கொதிக்குது! ஏன்னா LPG, minus temperature-லயே கொதிக்கும். || It Boils without Fire! || big
+Soda bottle மாதிரி. மூடியை திறந்தா நுரை வருது இல்ல? || Like Opening a Soda || compare
+கொதிக்க சூடு வேணும். அதை cylinder-ஐ சுத்தி இருக்கிற காத்துல இருந்து எடுக்கும். அதனால தான் அதிகமா use பண்ணா, cylinder ஜில்லுனு இருக்கும். || Takes Heat from the Air: Cylinder Feels Cold || flow
+[Trick | wet cloth line on a cylinder showing dry and wet parts]
+இதை வச்சு ஒரு trick. Gas எவ்வளவு மிச்சம் இருக்கு? || How Much is Left? A Trick! || big
+ஒரு ஈர துணியால cylinder-ஐ மேல இருந்து கீழ வரைக்கும் துடைங்க. || Wipe it with a Wet Cloth || flow
+1 minute காத்திருங்க. மேல் பகுதி சீக்கிரம் காயும். கீழ் பகுதி ஈரமாவே இருக்கும். || Top Dries Fast. Bottom Stays Wet || compare
+அந்த ஈரம் நிக்கிற கோடு தான், திரவம் இருக்கிற அளவு! || That Line = the Liquid Level! || big
+இன்னொரு வழி, எடை. காலி cylinder எடை மேலயே எழுதியிருக்கும். || Or Weigh it: Empty Weight is Printed || list
+Example. மொத்த எடை 21 kilos. காலி எடை 15.8. மிச்ச gas? || 21 − 15.8 = ? || quiz:5.2 kg
+(gap)
+5.2 kilos. || 5.2 kg Left || calc:21-15.8=5.2
+புது cylinder வாங்கும்போதும் இதை பண்ணுங்க. 15.8 + 14.2, 30 kilos இருக்கணும். || New One: 15.8 + 14.2 = 30 kg || calc:15.8+14.2=30
+[Regulator | cutaway of a regulator with a spring and flap]
+அடுத்து regulator. அந்த cylinder மேல மாட்டுற சின்ன தலை. || The Regulator || big
+Cylinder உள்ள அழுத்தம், tyre-ஐ விட பல times அதிகம். அது நேரா அடுப்புக்கு வந்தா? தீ ஜுவாலை கூரை வரைக்கும்! || Raw Pressure = Flames to the Roof! || warn
+Regulator அதை, ஒரு மெல்லிய மூச்சு அளவுக்கு குறைக்கும். || Regulator Drops it to a Gentle Breath || big
+உள்ள ஒரு spring, ஒரு rubber கதவு. அழுத்தம் ஏறினா கதவு மூடும், குறைஞ்சா திறக்கும். || Spring + Rubber Door || flow
+Dam-ல இருந்து வர்ற தண்ணியை, வீட்டு குழாய் அளவுக்கு மாத்துற மாதிரி. || Dam to Kitchen Tap || compare
+[Smell | nose and a small drop falling into a tank]
+LPG-க்கு இயற்கையில வாசனையே கிடையாது! || LPG has NO Smell! || big
+அப்போ அந்த நாத்தம்? நம்மளை காப்பாத்த, வேணும்னே கலக்குறாங்க. || The Bad Smell is Added on Purpose || tick
+அதுக்கு பேரு ethyl mercaptan. ரொம்ப கொஞ்சம் இருந்தாலே மூக்கு கண்டுபிடிச்சிடும். || Ethyl Mercaptan || big
+அந்த நாத்தம் தான், உங்க வீட்டு free alarm! || Your Free Alarm! || big
+[Heavy | gas flowing along the floor like water]
+ஒரு முக்கியமான விஷயம். LPG, காத்தை விட கனமானது. || LPG is HEAVIER than Air || big
+Leak ஆனா மேல போகாது. தண்ணி மாதிரி தரையில ஓடும். || It Flows on the Floor like Water || flow
+அதனால தான் ஜன்னல் மட்டும் போதாது. கதவையும் திறக்கணும். || Open the DOORS Too || tick
+Cylinder-ஐ குழிக்குள்ள, மூடின cupboard-ல வைக்காதீங்க. Gas தேங்கி நிக்கும். || Never in a Pit or Closed Cupboard || warn
+[Leak | hand opening a door, phone outside, switch crossed out]
+Gas வாசனை வந்தா? இதை மனப்பாடம் பண்ணுங்க. || Smell Gas? Learn This! || warn
+(gap)
+Step 1. எந்த switch-ஐயும் தொடாதீங்க. On-ம் இல்ல, off-ம் இல்ல! || Touch NO Switch. Not Even OFF! || warn
+ஏன்? Switch போடும்போது உள்ள ஒரு குட்டி தீப்பொறி வரும். || A Switch Makes a Tiny Spark || big
+(gap)
+Step 2. Regulator-ஐ off பண்ணுங்க. அடுப்பு knob-ஐயும் மூடுங்க. || Regulator OFF, Knobs OFF || list:2
+(gap)
+Step 3. கதவு, ஜன்னல் எல்லாம் திறங்க. || Open Doors and Windows || list:3
+(gap)
+Step 4. எல்லாரும் வெளிய போங்க. || Everyone Out || list:4
+(gap)
+Step 5. வெளிய போய், 1906-க்கு call பண்ணுங்க. 24 hours helpline. || Outside, Call 1906 (24 Hours) || list:5
+இந்த number-ஐ இப்போவே phone-ல save பண்ணுங்க. 1906. || Save it Now: 1906 || big
+Phone-ஐயும் உள்ள use பண்ணாதீங்க. வெளிய போய் தான். || Don't Use the Phone Inside || warn
+[Code | close up of letters stamped on the cylinder ring]
+இப்போ அந்த secret code! Cylinder மேல வளையத்துல, D 28-னு இருக்குனு வைங்க. || The Code: D 28 || big
+A, January to March. || A = Jan to Mar || list:1
+B, April to June. || B = Apr to Jun || list:2
+C, July to September. || C = Jul to Sep || list:3
+D, October to December. || D = Oct to Dec || list:4
+D 28-னா? December 2028-க்குள்ள, அந்த cylinder-ஐ test பண்ணணும். || D 28 = Test Due by December 2028 || big
+இது gas expiry date இல்ல. இரும்பு பலமா இருக்கா-னு சோதிக்கிற date. || Not Expiry: it's the Test Due Date || compare
+Date தாண்டின cylinder வந்தா, வேண்டாம்னு திருப்பி கொடுங்க. அது உங்க உரிமை. || Past Date? Refuse it || warn
+[Delivery | delivery man, cylinder, soap foam on valve]
+Cylinder வரும்போது, 4 checks. || At Delivery: 4 Checks || big
+(gap)
+Number 1, seal உடையாம இருக்கா? || Seal Intact? || list:1
+(gap)
+Number 2, எடை சரியா? எடை போட்டு காட்ட சொல்லுங்க. || Weight Right? Ask Him to Weigh || list:2
+(gap)
+Number 3, test date. || Test Date? || list:3
+(gap)
+Number 4, valve-ல soap தண்ணி. Bubble வந்தா leak. || Soap Water: Bubbles = Leak || list:4
+தீக்குச்சி பத்த வச்சு leak check பண்றாங்க சிலர். பண்ணவே கூடாது! || NEVER Check with a Match! || warn
+[Flame | two burners, one blue flame one yellow]
+அடுப்பு தீயோட நிறத்தை பாருங்க. || Look at the Flame Colour || big
+நீலம், நல்லா எரியுது. || Blue: Burning Well || compare
+மஞ்சள், காத்து போதல. Gas வீண், பாத்திரம் கரி. || Yellow: Not Enough Air, Wasted Gas || compare
+Burner ஓட்டையில அடைப்பு இருக்கும். ஒரு ஊசியால clean பண்ணுங்க, அடுப்பு off-ல இருக்கும்போது. || Clean the Burner Holes || tick
+[Composite | steel cylinder beside a see through one]
+இப்போ புதுசா ஒரு cylinder வந்திருக்கு. Composite cylinder. || Composite Cylinder || big
+இரும்பு இல்ல. Fibre-ஆல செஞ்சது. எடை பாதி தான். || Fibre, about Half the Weight || compare
+கொஞ்சம் ஒளி ஊடுருவும். உள்ள gas எவ்வளவு இருக்குனு கண்ணாலயே பார்க்கலாம்! || You can SEE the Level! || tick
+துரு பிடிக்காது. ஆனா deposit அதிகம். || No Rust, Higher Deposit || compare
+[Pipe | two houses, one with cylinder, one with pipeline]
+Pipe gas வேற, cylinder gas வேற. தெரியுமா? || Pipeline Gas is Different || big
+Pipe-ல வர்றது natural gas. Methane. அது காத்தை விட லேசு. மேல போகும். || Pipeline: Methane, Rises Up || compare
+Cylinder-ல வர்றது propane, butane. கனமானது. கீழ இறங்கும். || Cylinder: Propane + Butane, Sinks || compare
+அதனால gas detector வாங்கினா, LPG-க்கு தரை பக்கத்துல, pipe gas-க்கு கூரை பக்கத்துல வைங்க. || Detector: LPG Low, Pipeline High || tick
+[Fire | wet cloth over a pan, lid beside it]
+சட்டியில எண்ணெய் தீ பிடிச்சா? || Oil Pan on Fire? || big
+தண்ணி ஊத்தவே கூடாது! தீ பந்து மாதிரி மேல எழும்பும். || NEVER Pour Water! || warn
+அடுப்பை off பண்ணுங்க. மூடியால மூடுங்க. காத்து இல்லனா தீ தானா அணையும். || Turn Off, Cover with a Lid || flow
+மூடி உடனே திறக்காதீங்க. நல்லா ஆறட்டும். || Don't Open it Soon || tick
+[Save | pressure cooker, lid on a pan, flame inside base]
+Gas மிச்சம் பண்ண ஒரு calculation. || Save Gas: a Calculation || big
+Cylinder 900 rupees-னு வைங்க. 14.2 kilos. ஒரு kilo சுமார் 63 rupees. || ₹900 ÷ 14.2 kg = ₹63 a kg || calc:900/14.2=63.4
+45 days வந்தா, ஒரு நாளைக்கு 20 rupees. || 45 Days: ₹20 a Day || calc:900/45=20
+அதே cylinder 55 days வந்தா? 16 rupees 40 paise. || 55 Days: ₹16.40 a Day || calc:900/55=16.36
+ஒரு நாளைக்கு 3 rupees 60 paise. வருஷத்துக்கு சுமார் 1,300 rupees மிச்சம்! || about ₹1,300 a Year Saved || calc:(20-16.36)*365=1328
+எப்படி 10 days extra? 4 habits. || 10 Extra Days: 4 Habits || big
+(gap)
+பாத்திரத்தை மூடி வைங்க. || Lid On || list:1
+(gap)
+தீ, பாத்திரத்தோட அடியை தாண்ட கூடாது. || Flame Inside the Base || list:2
+(gap)
+பருப்பு, அரிசியை ஊற வைங்க. || Soak First || list:3
+(gap)
+கொதி வந்ததும் தீயை குறைங்க. கொதிக்கிற தண்ணி, தீ அதிகம் வச்சாலும் அதிகம் சூடாகாது! || Boiling Water doesn't Get Hotter! || list:4
+[Care | orange hose with a date, hand turning regulator off]
+கடைசியா care. || Care || big
+இரவுல regulator off. || Regulator OFF at Night || list:1
+Cylinder எப்பவும் நின்ன மாதிரி. படுக்க வைக்கவே கூடாது. படுத்தா திரவம் வெளிய வரும்! || Always Upright! || warn
+Tube-ல ISI mark, date பாருங்க. வெடிப்பு இருந்தா உடனே மாத்துங்க. || Hose: ISI Mark, No Cracks || list:3
+அடுப்பு, cylinder-ஐ விட உயரமா இருக்கணும். || Stove Higher than the Cylinder || list:4
+[Summary | blue flame under a pot, calm kitchen]
+Summary. உள்ள இருக்கிறது திரவம். வெளிய வரும்போது தான் gas. || Liquid Inside, Gas Outside || compare
+Leak ஆனா, switch தொடாதே, கதவை திற, 1906. || No Switch, Open Doors, 1906 || flow
+இப்போவே உங்க cylinder code-ஐ பாருங்க. A, B, C, D, எது? Comment பண்ணுங்க! || Your Code? Comment! || big
+அடுத்த video-ல inverter. Battery-ல இருந்து வீட்டுக்கு current எப்படி மாறுது? || Next: The Inverter ||
+Subscribe and Follow பண்ண மறக்காதீங்க. Thank you! || Subscribe & Follow || big

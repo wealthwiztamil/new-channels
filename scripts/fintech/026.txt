@@ -1,0 +1,211 @@
+# title: Calculator எடுங்க! 20 Calculation Test | NISM V-A Unit 7 Practice
+# desc: NISM Series V-A Unit 7 practice test: 20 questions on NAV, applicable NAV, cut-off times, BER slabs, exit load, stamp duty and side pocketing, every answer worked out with a shortcut.
+# short: 1-6,9-24
+# src: https://www.nism.ac.in/curriculum-mutual-fund-distributors/ ; https://dhanvantree.com/knowledge-base/expense-ratio/
+[Hook | calculator, pencil and a timer on a desk]
+NISM exam-ல நிறைய பேர் எங்க marks விடுறாங்க தெரியுமா? || Where do People Lose Marks? || quiz:Sums
+(gap)
+Calculation-ல! கஷ்டம்-ங்கிறதால இல்ல. பயத்தால. || Sums! Not Hard, Just Scary || big
+இன்னைக்கு அந்த பயத்தை 20 questions-ல முடிச்சுடலாம். || Finish That Fear in 20 Questions || big
+முதல் question ரொம்ப easy. கடைசி question, உண்மையான exam level. || Easy to Exam Level || flow
+ஒவ்வொண்ணுக்கும் ஒரு shortcut-ம் சொல்றேன். || A Shortcut for Each || tick
+This is Jeeva, welcome to Tamil Fintech! || Tamil Fintech || big
+இது ஒரு educational video மட்டும் தான். || Educational Video Only ||
+NISM Series 5A, Unit 7 practice test. Paper, pen, calculator, ready? || Unit 7 Practice: Ready? || big
+(gap)
+[Round 1 | biryani pot and plates]
+Round 1. NAV. பிரியாணி அண்டா ஞாபகம் இருக்கா? || Round 1: NAV || big
+(gap)
+Question 1. Net assets 60 crore. Units 3 crore. NAV? || Q1. ₹60 Cr ÷ 3 Cr Units? || quiz:₹20
+(gap)
+20 rupees. || ₹20 || calc:60/3=20
+(gap)
+Question 2. Assets 210 crore. கொடுக்க வேண்டியது 10 crore. Units 5 crore. || Q2. Assets 210, Dues 10, Units 5 Cr? || quiz:₹40
+(gap)
+200 divided by 5. 40 rupees. || (210 − 10) ÷ 5 = ₹40 || calc:(210-10)/5=40
+Shortcut. முதல்ல கழி, அப்புறம் வகு. || Shortcut: Subtract, THEN Divide || tick
+(gap)
+Question 3. NAV 25. Net assets 150 crore. எத்தனை units? || Q3. NAV ₹25, ₹150 Crore: Units? || quiz:6 Crore
+(gap)
+Formula-ஐ திருப்பி போடுங்க. 150 divided by 25, 6 crore. || Flip it: 150 ÷ 25 = 6 Crore || calc:150/25=6
+(gap)
+Question 4. NAV 32-ல இருந்து 34 ஆச்சு. எத்தனை percent plus? || Q4. ₹32 → ₹34: % Up? || quiz:6.25%
+(gap)
+2 divided by 32. 6.25%. || 2 ÷ 32 = 6.25% || calc:2/32*100=6.25
+Shortcut. எப்பவும் பழைய number-ஆல வகுங்க. || Shortcut: Divide by the OLD Number || tick
+(gap)
+Question 5. 500 crore fund-க்கு, expense 1.46%. ஒரு நாளைக்கு? || Q5. ₹500 Crore at 1.46%: a Day? || quiz:₹2 Lakh
+(gap)
+7.3 crore divided by 365. 2 lakh. || ₹7.3 Crore ÷ 365 = ₹2 Lakh || calc:5000000000*0.0146/365=200000
+[Tip 1 | pencil marking an answer in a corner]
+ஒரு tip. Crore-ஐ crore-ஆவே வச்சுக்கோங்க. Zero எழுதாதீங்க. || Tip: Keep Crore as Crore. No Zeros! || big
+200 crore divided by 5 crore. Crore, crore cancel. வெறும் 200 by 5! || 200 Cr ÷ 5 Cr = 40 || calc:200/5=40
+Zero எண்ணும்போது தான் பெரும்பாலான தப்பு நடக்குது. || Most Errors = Counting Zeros || warn
+[Round 2 | wall clock with three red marks]
+Round 2. நேரம். || Round 2: Cut-off || big
+(gap)
+Question 6. Equity fund. Order 2 PM, பணம் 2:30 PM. எந்த NAV? || Q6. Equity: Order 2 PM, Money 2:30? || quiz:Same Day
+(gap)
+அன்னைக்கு NAV. || Same Day || tick
+(gap)
+Question 7. Debt fund. Order Thursday 5 PM, பணமும் Thursday. எந்த NAV? || Q7. Debt: Order Thu 5 PM? || quiz:Friday
+(gap)
+Friday. 3 தாண்டிடுச்சு. || Friday || tick
+(gap)
+Question 8. Liquid fund. Monday 11 AM, பணத்தோட. எந்த NAV? || Q8. Liquid: Mon 11 AM with Money? || quiz:Sunday
+(gap)
+Sunday! முந்தின நாள் NAV. Liquid-க்கு Sunday-யும் NAV உண்டு. || Sunday! || tick
+(gap)
+Question 9. ரெண்டு friends, 90,000 rupees. ஒருத்தருக்கு NAV 45, இன்னொருத்தருக்கு 50. Units difference? || Q9. ₹90,000 at ₹45 vs ₹50? || quiz:200
+(gap)
+2,000, 1,800. 200 units. || 2,000 − 1,800 = 200 || calc:90000/45-90000/50=200
+(gap)
+Question 10. Overnight fund, online-ல 6 PM-க்கு விக்கிறார். Cut off-க்குள்ளயா? || Q10. Overnight, Online Sale 6 PM: in Time? || quiz:Yes
+(gap)
+ஆமா. 7 PM வரைக்கும். || Yes, Until 7 PM || tick
+[Break | person stretching arms at a desk]
+பாதி முடிஞ்சது! கண்ணை மூடி, 3 முறை ஆழமா மூச்சு விடுங்க. || Halfway! 3 Deep Breaths || big
+(gap)
+Exam-லயும் இதை பண்ணுங்க. 10 seconds தான். மூளை புதுசாகும். || Do This in the Exam Too || tick
+[Round 3 | staircase with percentage labels]
+Round 3. Fees. || Round 3: Fees || big
+(gap)
+Question 11. 400 crore equity fund. அதிகபட்ச BER, rupees-ல? || Q11. ₹400 Crore Equity: Max BER? || quiz:₹8.4 Crore
+(gap)
+முதல் slab-க்குள்ள. 400 into 2.10%. 8.4 crore. || 400 × 2.10% = ₹8.4 Crore || calc:400*0.021=8.4
+(gap)
+Question 12. 600 crore equity fund? || Q12. ₹600 Crore Equity? || quiz:₹12.4 Crore
+(gap)
+500-க்கு 10.5. 100-க்கு 1.9. மொத்தம் 12.4. || 10.5 + 1.9 = ₹12.4 Crore || calc:500*0.021+100*0.019=12.4
+(gap)
+Question 13. 600 crore debt fund? முதல் slab 1.85, அடுத்து 1.65. || Q13. ₹600 Crore Debt (1.85%, 1.65%)? || quiz:₹10.9 Crore
+(gap)
+9.25 plus 1.65. 10.9 crore. || 9.25 + 1.65 = ₹10.9 Crore || calc:500*0.0185+100*0.0165=10.9
+(gap)
+Question 14. 1,000 crore index fund? || Q14. ₹1,000 Crore Index Fund? || quiz:₹9 Crore
+(gap)
+Slab இல்ல. 0.90%. 9 crore. || Flat 0.90% = ₹9 Crore || calc:1000*0.009=9
+(gap)
+Question 15. உங்க 4 lakh-ல, TER 1.5%. வருஷத்துக்கு சுமார்? || Q15. Your ₹4 Lakh at 1.5%? || quiz:₹6,000
+(gap)
+6,000 rupees. || ₹6,000 || calc:400000*0.015=6000
+[Tip 2 | index finger covering part of a number]
+இன்னொரு tip. Percent-ஐ மனசுல போட, 1%-ஐ முதல்ல கண்டுபிடிங்க. || Tip: Find 1% First || big
+4 lakh-ல 1%, 4,000. அரை percent, 2,000. கூட்டினா 6,000. || 1% = 4,000, Half = 2,000 → 6,000 || calc:4000+2000=6000
+2.10%-னா? 1% into 2, plus பத்துல ஒண்ணு. || 2.10% = 2 × 1% + a Tenth || calc:2*5+0.5=10.5
+500-ல 1%, 5. Into 2, 10. பத்துல ஒண்ணு, 0.5. 10.5! || 500: 10 + 0.5 = 10.5 || tick
+[Round 4 | exit gate with a small toll]
+Round 4. Exit, side pocket. Exam level! || Round 4: Exam Level! || big
+(gap)
+Question 16. NAV 60. Load 1%. 500 units விக்கிறார். கையில? || Q16. ₹60, 1%, 500 Units? || quiz:₹29,700
+(gap)
+30,000 minus 300. 29,700. || ₹30,000 − ₹300 = ₹29,700 || calc:500*60*0.99=29700
+(gap)
+Question 17. 2,000 units இருக்கு. NAV 15. Bad bond 4%. Side pocket-க்கு அப்புறம் main NAV? || Q17. NAV ₹15, Bad Bond 4%: Main NAV? || quiz:₹14.40
+(gap)
+15 into 0.96. 14 rupees 40 paise. || 15 × 0.96 = ₹14.40 || calc:15*0.96=14.4
+(gap)
+Question 18. அதே ஆளுக்கு side pocket-ல எத்தனை units? || Q18. How Many Side Units? || quiz:2,000
+(gap)
+2,000. அதே எண்ணிக்கை. || 2,000 || tick
+(gap)
+Question 19. 2 lakh rupees போடுறார். Stamp duty 0.005%. எவ்வளவு? || Q19. Stamp Duty on ₹2 Lakh? || quiz:₹10
+(gap)
+10 rupees. || ₹10 || calc:200000*0.00005=10
+(gap)
+Question 20. கடைசி, பெரிய question. கவனமா கேளுங்க. || Q20. The Big One! || big
+ராணி 1 lakh rupees, NAV 40-ல போட்டாங்க. 8 months-ல NAV 46. Exit load 1%. எல்லாத்தையும் வித்தா, லாபம் எவ்வளவு? Tax-ஐ விடுங்க. || ₹1 Lakh at ₹40 → ₹46, 1% Load: Profit? || quiz:₹13,850
+(gap)
+Step 1. Units, 2,500. || Step 1: 1,00,000 ÷ 40 = 2,500 Units || calc:100000/40=2500
+Step 2. மதிப்பு, 2,500 into 46. 1 lakh 15 thousand. || Step 2: 2,500 × 46 = ₹1,15,000 || calc:2500*46=115000
+Step 3. Load, 1,150. கையில 1 lakh 13 thousand 850. || Step 3: − ₹1,150 = ₹1,13,850 || calc:115000*0.99=113850
+Step 4. லாபம், 13,850! || Step 4: Profit ₹13,850! || calc:113850-100000=13850
+4 steps. பெரிய question-னா, சின்ன சின்ன படிகள் தான்! || A Big Sum = Small Steps || big
+[Round 5 | bonus envelope with a star]
+இன்னும் energy இருக்கா? 6 bonus questions. கொஞ்சம் மூளைக்கு வேலை! || Bonus Round: 6 More! || big
+(gap)
+Bonus 1. NAV 80. 25% விழுந்துடுச்சு. அப்புறம் 25% plus. இப்போ NAV எவ்வளவு? || ₹80, −25%, then +25%? || quiz:₹75
+(gap)
+80 இல்ல! 80-ல 25% போனா 60. 60-ல 25% கூடினா, 75. || 80 → 60 → ₹75, not ₹80! || calc:80*0.75*1.25=75
+ஏன்? விழும்போது பெரிய number-ல, ஏறும்போது சின்ன number-ல! || Falls from a Big Base, Rises from a Small One || flow
+(gap)
+Bonus 2. ஒரு fund-ல 8% cash. மிச்சம் shares. Shares 5% plus. NAV எவ்வளவு plus? || 8% Cash, Shares +5%: NAV? || quiz:4.6%
+(gap)
+0.92 into 5. 4.6%. || 0.92 × 5 = 4.6% || calc:0.92*5=4.6
+(gap)
+Bonus 3. IDCW. 1,200 units. ஒரு unit-க்கு 1.50. கைக்கு எவ்வளவு? || 1,200 Units × ₹1.50 IDCW? || quiz:₹1,800
+(gap)
+1,800. 10,000-க்குள்ள இருக்கிறதால, TDS இல்ல. || ₹1,800, No TDS || calc:1200*1.5=1800
+(gap)
+Bonus 4. Regular plan TER 1.7. Direct 0.9. 5 lakh-க்கு வருஷத்துக்கு difference? || TER 1.7% vs 0.9% on ₹5 Lakh? || quiz:₹4,000
+(gap)
+0.8%. 4,000 rupees. || 0.8% × ₹5 Lakh = ₹4,000 || calc:500000*(0.017-0.009)=4000
+(gap)
+Bonus 5. 2,000 units. முதல் 10% free. மிச்சத்துக்கு 1% load. NAV 25. எல்லாத்தையும் வித்தா load எவ்வளவு? || 2,000 Units, 10% Free, 1%, NAV ₹25? || quiz:₹450
+(gap)
+1,800 into 25, 45,000. 1%, 450. || 1,800 × ₹25 × 1% = ₹450 || calc:2000*0.9*25*0.01=450
+(gap)
+Bonus 6. ஒரு fund-ல 3 crore units. NAV 20. புதுசா 40 crore வருது. இப்போ மொத்தம் எத்தனை units? || 3 Crore Units, ₹20, +₹40 Crore: Units? || quiz:5 Crore
+(gap)
+40 divided by 20, 2 crore புது units. 3 plus 2, 5 crore. NAV மாறாது! || 3 + 2 = 5 Crore, NAV Same || calc:3+40/20=5
+[Explain | teacher drawing a pot and plates]
+இதுல அதிகம் பேர் தடுமாறுறது, bonus 1. இன்னொரு முறை பார்க்கலாம். || Let's Look Again at Bonus 1 || big
+உங்க கிட்ட 100 rupees. பாதி போச்சு. 50. || ₹100 − 50% = ₹50 || calc:100*0.5=50
+இப்போ 50% கூடுச்சு. 75 தான்! || ₹50 + 50% = ₹75 || calc:50*1.5=75
+பழைய 100-க்கு வர, 100% கூடணும். || To Reach ₹100: +100% || calc:50*2=100
+இந்த ஒரு idea புரிஞ்சா, risk-ங்கிற unit பாதி முடிஞ்ச மாதிரி. || Understand This, and Half of "Risk" is Done || tick
+[Time plan | exam clock with coloured slices]
+Exam-ல calculation questions-ஐ எப்படி கையாளுறது? || Handling Sums in the Exam || big
+(gap)
+முதல் சுற்று. தெரிஞ்ச theory questions எல்லாத்தையும் முடிங்க. 50 minutes. || Round 1: Theory, 50 Minutes || list:1
+(gap)
+ரெண்டாவது சுற்று. Calculation. ஒவ்வொண்ணுக்கும் 2 minutes வரைக்கும். || Round 2: Sums, Up to 2 Minutes Each || list:2
+(gap)
+மூணாவது சுற்று. சந்தேகம் வந்ததை பாருங்க. காலியா எதையும் விடாதீங்க. || Round 3: Doubts. Leave Nothing Blank || list:3
+2 hours-ல இது எல்லாம் அழகா முடியும். || Fits Easily in 2 Hours || tick
+இன்னொண்ணு. பதில் கிடைச்சதும், options-ல அது இருக்கா-னு மட்டும் பார்க்காதீங்க. || Your Answer is in the Options? Still Check || warn
+நிறைய பேர் பண்ற தப்பான பதிலும் options-ல இருக்கும்! || The Common WRONG Answer is There Too! || warn
+உதாரணத்துக்கு, slab question-ல, மொத்தத்துக்கும் ஒரே rate போட்ட பதில் கண்டிப்பா இருக்கும். || E.g. the One Rate for All Answer || compare
+[Story sum | long paper with a family story and numbers]
+கடைசியா, எல்லாம் சேர்ந்த ஒரு கதை question. || One Story, Many Sums || big
+குமார், NAV 50-ல 2 lakh போட்டார். || Kumar Invests ₹2 Lakh at ₹50 || flow
+எத்தனை units? || Units? || quiz:4,000
+(gap)
+4,000. || 4,000 Units || calc:200000/50=4000
+Fund 3 rupees IDCW கொடுத்துச்சு. கைக்கு எவ்வளவு? || ₹3 IDCW: in Hand? || quiz:₹12,000
+(gap)
+12,000. 10,000-ஐ தாண்டிடுச்சு. 10% TDS! || ₹12,000, so 10% TDS || calc:4000*3=12000
+கையில வர்றது 10,800. || ₹10,800 Received || calc:12000*0.9=10800
+NAV 56 ஆனப்போ, 14 months-ல எல்லாத்தையும் விக்கிறார். Load இல்ல. || Sells All at ₹56 After 14 Months, No Load || flow
+கையில? || Sale Value? || quiz:₹2,24,000
+(gap)
+2 lakh 24 thousand. || ₹2,24,000 || calc:4000*56=224000
+லாபம் 24,000. Equity-னா, tax? || Gain ₹24,000: Tax? || quiz:Zero
+(gap)
+Zero! 1.25 lakh-க்குள்ள. || Zero: Under ₹1.25 Lakh || tick
+ஒரே கதையில, 5 units-ஓட பாடம்! || One Story, 5 Lessons! || big
+[Mistakes | three sticky notes with common slips]
+நிறைய பேர் பண்ற 4 தப்புகள். || 4 Common Slips || warn
+(gap)
+First, கடனை கழிக்க மறக்கிறது. || Forgetting the Dues || list:1
+(gap)
+Second, load-ஐ போட்ட பணத்துல போடுறது. விக்கிற மதிப்புல தான்! || Load on the Wrong Amount || list:2
+(gap)
+Third, slab-ஐ மொத்தத்துக்கும் போடுறது. || One Rate for the Whole Fund || list:3
+(gap)
+Fourth, percent-க்கு புது number-ஆல வகுக்கிறது. || Dividing by the New Number || list:4
+இந்த 4-ஐ தவிர்த்தா, calculation marks முழுசா உங்களுக்கு. || Avoid These, Get Full Marks || tick
+[Score | score card with four bands]
+Score எண்ணுங்க. || Count Your Score || big
+(gap)
+17-க்கு மேல. Calculation-ல நீங்க king! || 17+: King of Sums! || list:1
+(gap)
+12 to 16. Shortcut-ஐ இன்னொரு முறை பாருங்க. || 12-16: Revise the Shortcuts || list:2
+(gap)
+12-க்கு கீழ. கவலை வேண்டாம். நாளைக்கு இதே 20-ஐ மறுபடியும் போடுங்க. நிச்சயம் கூடும். || Under 12: Same 20 Again Tomorrow || list:3
+[Close | calculator switched off, smile]
+Unit 7 முடிஞ்சது! 12-ல 7. || 7 of 12 Units Done! || calc:12-7=5
+இது educational video மட்டும் தான். முதலீடு பண்றதுக்கு முன்னாடி, SEBI registered adviser கிட்ட கேளுங்க. || Educational Only. Consult a SEBI Registered Adviser ||
+கடைசி question சரியா வந்துச்சா? Comment பண்ணுங்க. || Did You Get Q20? || big
+அடுத்த video-ல Unit 8. வரி! 1 year-க்கு முந்தின நாள் வித்தா, எவ்வளவு அதிகம் கட்டணும்? || Next: Tax. One Day can Cost You! ||
+Subscribe and Follow பண்ண மறக்காதீங்க. Thank you! || Subscribe & Follow || big

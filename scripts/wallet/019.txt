@@ -1,0 +1,103 @@
+# title: Someone Opened a Credit Card in My Name. The Free 10 Minute Lock
+# desc: Credit freeze vs fraud alert vs paid lock, how to freeze at Equifax, Experian and TransUnion for free, freezing a child's credit, and what to do in the first day after identity theft. Educational only.
+# short: 1-7,14-28
+# src: https://consumer.ftc.gov/blog/2018/09/free-credit-freezes-are-here ; https://www.consumerfinance.gov/askcfpb/1341/ ; https://www.identitytheft.gov
+[Hook | mailbox with an unfamiliar card statement at dusk]
+A bill arrives. Eleven thousand dollars. A credit card you never opened. || $11,000. Not Your Card || big
+The address on the application is three states away. || 3 States Away || big
+The bank says it's yours. Your name. Your birthday. Your Social Security number. || Your Name. Your Number || warn
+You'll probably get it fixed. It may take months of calls and letters. || Months of Calls || big
+Or, you could have stopped it last Tuesday. For free. In about ten minutes. || Free. About 10 Minutes || tick
+It's called a credit freeze. And most people have never set one. || The Credit Freeze || big
+This is Jeeva, welcome to Wallet and Wall Street. Education only. || Wallet & Wall Street || big
+[How | thief at a bank desk, file cabinet locked behind]
+Here's how the thief does it. || How it Works || big
+He applies for a card in your name. || He Applies as You || flow
+The bank asks a credit bureau, is this person good for it? || Bank Asks the Bureau || flow
+The bureau opens your file, and says yes. || Bureau Says Yes || flow
+A freeze locks that file cabinet. The bank can't look. So the bank usually says no. || Freeze = Locked Cabinet || big
+The thief still has your number. It just doesn't open anything. || He has the Key. You Changed the Lock || compare
+[Myths | sticky notes with question marks]
+Let's clear up the worries. || 4 Worries || big
+(gap)
+Does it hurt your score? No. || Hurts Your Score? No || list:1
+(gap)
+Do your current cards still work? Yes, exactly the same. || Current Cards Still Work? Yes || list:2
+(gap)
+Does it cost money? No. Free by federal law, since twenty eighteen. || Costs Money? No, Free by Law || list:3
+(gap)
+Is it permanent? No. It stays until you lift it. And online, a lift has to happen within one hour. || Permanent? No. Lifts within 1 Hour || list:4
+[Do it | three padlocks on three cabinets]
+Let's do it. There are three big bureaus, and you need all three. || All 3 Bureaus || big
+(gap)
+Equifax. || Equifax || list:1
+(gap)
+Experian. || Experian || list:2
+(gap)
+TransUnion. || TransUnion || list:3
+Lock two, and leave one open? That's a house with two locked doors. And an open window. || 2 Locked Doors, 1 Open Window || warn
+On each site, look for the word freeze. Create a login. Turn it on. || Find "Freeze" → Login → Turn On || flow
+Type the address yourself. Don't click an ad, and don't click a link in an email. || Type the Address Yourself || warn
+Online or by phone, they have to place it within one business day. || Placed within 1 Business Day || tick
+Save the three logins somewhere safe. You'll need them the day you want a loan. || Save the Logins || tick
+[Upsell | shiny paid button next to a small plain free link]
+Now watch for this. || Watch for This || warn
+You may see a big shiny button that says lock. Sometimes with a monthly fee. || "Lock": May Cost Monthly || compare
+A lock is a company product. A freeze is a legal right. || Lock = Product. Freeze = Right || big
+Twenty dollars a month is two hundred forty a year. For something the law gives you at zero. || $20 × 12 = $240 a Year || calc:20*12=240
+[Lift | calendar with a two day window marked]
+What if you're buying a car on Saturday? || Buying a Car Saturday? || big
+Ask the dealer which bureau they use. || Ask Which Bureau || flow
+Lift that one, for two days. || Lift it for 2 Days || flow
+It locks itself again. You don't have to remember. || Locks Itself Again || tick
+[Fourth | small extra drawer beside three cabinets]
+Want to go one step further? || One Step Further || big
+There are smaller bureaus too. One called ChexSystems is used by many banks when you open a checking account. || ChexSystems: Bank Accounts || list:1
+Another, the N C T U E, is used by phone and utility companies. || NCTUE: Phone, Utilities || list:2
+You can freeze those as well. Also free. || Freeze Them Too. Free || tick
+Do the big three today. Do these two on a rainy Sunday. || Big 3 Today, These on Sunday || compare
+[Signs | envelope, phone and denied stamp on a table]
+How do you know it's already happening? Four signs. || 4 Early Signs || big
+Mail for an account you don't know. || Mail You Don't Recognize || list:1
+Bills that suddenly stop coming. Someone may have changed your address. || Bills that Stop Coming || list:2
+Debt collectors asking about a stranger's debt. || Calls About a Strange Debt || list:3
+A loan denied, when your record is clean. || Denied for No Reason || list:4
+[Alert | yellow sticky note on a file saying call first]
+There's a lighter option. A fraud alert. || Fraud Alert: the Lighter Option || big
+It doesn't lock the file. It puts a note on it. Call this person first. || A Note: "Call First" || compare
+It's free, it lasts one year, and you only tell one bureau. That one has to tell the others. || Free, 1 Year, Tell Just 1 Bureau || list
+Already a victim? You can get an extended alert for seven years. || Victims: 7 Years || tick
+Which one is stronger? The freeze. And you can have both. || Stronger: the Freeze || big
+[Renter | rental application on a clipboard]
+Renting a new place, or starting a new job? They may check your file too. || Landlord or New Job? || compare
+Same trick. Ask which bureau, and open it for a day. || Ask Which Bureau, Lift for a Day || tick
+And your own score apps and free reports still work, even when you're frozen. || Your Own Reports Still Work || tick
+[Kids | small piggy bank with a padlock]
+Now, the one nobody thinks about. Your kids. || Your Kids || big
+A child's Social Security number is perfect for a thief. It's clean. And nobody checks it for eighteen years. || Clean, and Unchecked for 18 Years || warn
+You can freeze a child's file too, if they're under sixteen. It's free. || Under 16: Parents can Freeze it. Free || tick
+It takes more paperwork. A birth certificate, and your own I D, usually by mail. || Birth Certificate + Your ID || list
+One afternoon of paperwork, or a teenager with ruined credit at his first job. || 1 Afternoon vs 1 Ruined Start || compare
+[Not stopped | open window beside a locked door]
+Be honest about what it doesn't stop. || What it doesn't Stop || warn
+Someone using a card number you already have. || Your Existing Card Number || list:1
+Someone filing a fake tax return in your name. For that, the I R S gives you a free six digit P I N, every year. || Fake Tax Return: Get an IRS PIN || list:2
+Someone tricking you on the phone. || Phone Tricks || list:3
+So turn on alerts for every card. Every purchase, every dollar. || Alerts on Every Card || tick
+[Victim | phone, notebook and a cup of coffee, calm desk]
+And if it already happened? Do this in the first day. || Already Happened? Day 1 || big
+(gap)
+One. Call the company where the account was opened. Ask them to close it. || Call the Company || list:1
+(gap)
+Two. Freeze all three. || Freeze All 3 || list:2
+(gap)
+Three. Go to identity theft dot gov. It's the government's site. It builds your letters and your plan, step by step. || IdentityTheft.gov || list:3
+(gap)
+Four. Pull your free reports, at annual credit report dot com. Look for anything else. || AnnualCreditReport.com || list:4
+Write down every name, date, and time. Your notebook is your best lawyer. || Write Everything Down || tick
+[Close | three locked cabinets, warm lamp]
+Three sites. Ten minutes. Zero dollars. || 3 Sites. 10 Minutes. $0 || big
+Pause this video, and do the first one now. I'll wait. || Pause. Do One Now || big
+Then tell me below. Frozen, or not yet? || Frozen or Not Yet? || big
+Next time, you got a raise. Your friend says you'll take home less, because of the tax bracket. He's wrong. Here's the math. || Next: The Tax Bracket Myth ||
+Subscribe, and I'll see you there. || Subscribe || big

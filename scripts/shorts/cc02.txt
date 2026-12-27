@@ -1,0 +1,12 @@
+# title: Credit Card Part 2: 45 days free credit
+# note: education only; card rates are examples
+[Scene | credit card and calculator on a wooden desk]
+ஒரே credit card. ஒரே phone. ஒருத்தருக்கு 45 days time கிடைச்சது. இன்னொருத்தருக்கு 18 days தான்! || 45 Days or 18 Days? || big
+Difference, வாங்கின date மட்டும் தான். || Only the Date is Different || 
+Example-க்கு, உங்க bill date ஒவ்வொரு மாசமும் 10. Due date 28. || Bill: 10th, Due: 28th || compare
+Priya, 11th அன்னைக்கு வாங்கினாங்க. அது அடுத்த மாச bill-ல தான் வரும். || Bought on 11th → Next Bill || flow
+கட்ட வேண்டியது அடுத்த மாசம் 28. சுமார் 47 days, interest இல்ல! || About 47 Days Free || big
+Kumar, 10th அன்னைக்கு வாங்கினார். அன்னைக்கே bill. 28-க்குள்ள கட்டணும். 18 days தான். || Bought on 10th → 18 Days || calc:28-10=18
+Shortcut. பெரிய பொருளை, bill date-க்கு அடுத்த நாள் வாங்குங்க. || Buy the Day After the Bill Date || tick
+ஆனா ஒரு condition. பழைய bill-ஐ full-ஆ கட்டியிருக்கணும். இல்லனா இந்த free time கிடைக்காது. || Only if You Paid the Last Bill in Full || warn
+உங்க bill date தெரியுமா? Yes or No, comment பண்ணுங்க. Part 3-க்கு follow பண்ணுங்க. || Know Your Bill Date? || big

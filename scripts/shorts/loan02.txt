@@ -1,0 +1,12 @@
+# title: Loan Part 2: EMI per lakh trick
+# note: education only; rates are examples
+[Scene | loan paper, calculator and coins on a wooden desk]
+Bank போறதுக்கு முன்னாடியே, உங்க EMI எவ்வளவுனு 5 seconds-ல சொல்லலாமா? || Your EMI in 5 Seconds || big
+1 lakh-க்கு எவ்வளவு EMI-னு ஒரு number ஞாபகம் வச்சுக்கோங்க. || Learn the EMI for ₹1 Lakh || big
+Home loan, 8.5%, 20 years. 1 lakh-க்கு 868 rupees. || Home: 8.5%, 20 Years → ₹868 || list
+30 lakh loan-னா? 868 into 30, 26,040 rupees. || ₹868 × 30 = ₹26,040 || calc:868*30=26040
+Car loan, 9%, 5 years. 1 lakh-க்கு 2,076. 6 lakh-னா? || Car: 9%, 5 Years → ₹2,076 || list
+2,076 into 6, 12,456 rupees. || ₹2,076 × 6 = ₹12,456 || calc:2076*6=12456
+Rate மாறினா, இந்த number-ம் கொஞ்சம் மாறும். || Rate Changes, Number Changes || 
+ஒரு safety rule. எல்லா EMI-யும் சேர்த்து, salary-ல 40%-க்குள்ள வச்சுக்கோங்க. || All EMIs Under 40% of Salary || tick
+50,000 salary-னா, 20,000 தான் limit. Save பண்ணி வச்சுக்கோங்க! || ₹50,000 × 40% = ₹20,000 || calc:50000*0.40=20000

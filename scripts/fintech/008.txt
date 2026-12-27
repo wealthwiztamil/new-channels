@@ -1,0 +1,170 @@
+# title: 100 ரூபாயை எப்படி பிரிக்கிறது? Asset Allocation + 12 Practice Questions | NISM V-A Unit 1 Complete
+# desc: NISM Series V-A Unit 1 final part: strategic and tactical asset allocation, rebalancing calculation, do it yourself vs professional help, 12 practice questions.
+# short: 1-5,21-33
+# src: https://www.nism.ac.in/curriculum-mutual-fund-distributors/
+[Hook | two boats, one on a single plank, one on many planks]
+2 நண்பர்கள். ஒருத்தர் best share-ஐ தேடி 10 years ஓடினார். இன்னொருத்தர் ஒரே ஒரு முடிவை எடுத்துட்டு, வருஷத்துக்கு ஒரு நாள் மட்டும் வேலை பார்த்தார். || One Runs 10 Years. One Works 1 Day a Year || big
+Second நண்பர் எடுத்த அந்த முடிவு என்ன? || What was that One Decision? || big
+100 rupees-ஐ எப்படி பிரிக்கிறதுங்கிறது தான்! || How to Split ₹100! || big
+இதுக்கு பேரு asset allocation. ஒரு portfolio-ஓட ஆட்டத்தை அதிகமா முடிவு பண்றது இது தான்னு நிறைய studies சொல்லுது. || Asset Allocation: the Big Decision || 
+இன்னைக்கு இதை calculator-ஓட கத்துக்கிட்டு, Unit 1-ஐ முழுசா முடிக்கலாம். || Let's Finish Unit 1 || 
+This is Jeeva, welcome to Tamil Fintech! || Tamil Fintech || big
+இது ஒரு educational video மட்டும் தான். இங்க வர்ற percentages எல்லாம் example. உங்களுக்கான recommendation இல்ல. || Educational. Percentages are Examples || 
+இன்னைக்கு நாம 4 things பார்க்கப் போறோம். || Today: 4 Things || big
+(gap)
+Number 1, asset allocation types. || Allocation Types || list:1
+(gap)
+Number 2, rebalancing calculation. || Rebalancing || list:2
+(gap)
+Number 3, நாமளே பண்ணலாமா, help வேணுமா? || DIY or Professional? || list:3
+(gap)
+Number 4, 12 practice questions. || 12 Practice Questions || list:4
+(gap)
+[1 Types | cook adding fixed spoons of spice, notebook recipe]
+Number 1. Sambar செய்யுறதை நினைச்சுக்கோங்க. பருப்பு இவ்வளவு, காய் இவ்வளவு, உப்பு இவ்வளவு. ஒரு recipe இருக்கு. || Like a Sambar Recipe || compare
+Strategic asset allocation-னா, அந்த recipe-ஐ எழுதி வச்சு follow பண்றது. || Strategic = Follow the Recipe || big
+Example, equity 60%, debt 30%, gold 10%. Goal-ம் risk profile-ம் பார்த்து ஒரு முறை முடிவு பண்றது. || Example: 60 / 30 / 10 || calc:60+30+10=100
+Tactical asset allocation-னா? இன்னைக்கு தக்காளி விலை கம்மி, கொஞ்சம் அதிகமா போடலாம்-னு மாத்துறது. || Tactical = Change for Today's Price || big
+Market நிலைமையை பார்த்து, 60-ஐ 65 ஆக்குறது, இல்ல 55 ஆக்குறது. || 60 → 65 or 55 || flow
+இதுக்கு அனுபவம் வேணும். தப்பா போனா, sambar கெட்டுடும். || Needs Skill || warn
+Exam shortcut. S for strategic, S for steady. T for tactical, T for temporary. || S = Steady, T = Temporary || big
+[Age rule | ruler with numbers and a birthday cake]
+உங்களுக்கு ஒரு பழைய rule தெரிஞ்சிருக்கும். 100 minus age. || Old Rule: 100 − Age || big
+30 வயசு. 100 minus 30, 70% equity. || 100 − 30 = 70% Equity || calc:100-30=70
+60 வயசு. 100 minus 60, 40%. || 100 − 60 = 40% Equity || calc:100-60=40
+இது ஒரு ஆரம்பம் மட்டும் தான். ஏன் பத்தாது? அதே வயசுல ரெண்டு பேரை பாருங்க. || Only a Starting Point || warn
+ஒருத்தருக்கு government job, loan இல்ல. இன்னொருத்தருக்கு daily wages, 3 lakh loan. Age ஒண்ணு. ஆனா risk எடுக்கிற சக்தி ஒண்ணா? || Same Age, Same Capacity? || quiz:No
+(gap)
+இல்ல. அதனால தான் போன video-ல பார்த்த risk profile முக்கியம். || Risk Profile Matters More than Age || tick
+[2 Rebalance | three jars, one overflowing, one half empty]
+Number 2. Rebalancing. இது தான் அந்த 1 day வேலை. || Rebalancing: the 1 Day Job || big
+1 lakh rupees. Equity 60,000. Debt 40,000. || Start: ₹60,000 + ₹40,000 || calc:60000+40000=100000
+ஒரு வருஷம் ஆச்சு. Equity 30% increase. 60,000 into 1.3, 78,000. || Equity: 60,000 × 1.3 = ₹78,000 || calc:60000*1.3=78000
+Debt 5% increase. 40,000 into 1.05, 42,000. || Debt: 40,000 × 1.05 = ₹42,000 || calc:40000*1.05=42000
+மொத்தம் 1,20,000. || Total: ₹1,20,000 || calc:78000+42000=120000
+இப்போ equity எவ்வளவு percentage? 78,000 divided by 1,20,000, 65%. || 78,000 ÷ 1,20,000 = 65% || calc:78000/120000=0.65
+60 ஆ இருக்க வேண்டியது 65 ஆகிடுச்சு. உங்களுக்கு தெரியாமலே risk increase ஆகிடுச்சு! || Risk Increased without You Knowing! || warn
+சரி பண்ணலாம். 1,20,000-ல 60%, 72,000. || 1,20,000 × 60% = ₹72,000 || calc:120000*0.60=72000
+78,000 minus 72,000, 6,000 rupees. Equity-ல இருந்து எடுத்து, debt-ல போடணும். || Move ₹6,000 to Debt || calc:78000-72000=6000
+கவனிச்சீங்களா? விலை ஏறினதை வித்து, ஏறாததை வாங்குறோம். || Sell High, Buy Low: Automatically || big
+மனசு சொல்றதுக்கு நேர் எதிர். அதனால தான் இது ஒரு rule-ஆ இருக்கணும். || Opposite of What Your Heart Says || compare
+இன்னொரு வழி இருக்கு. விக்காம, புதுசா போடுற SIP பணத்தை debt-க்கு திருப்பி விடலாம். Tax-ம் மிச்சம். || Or: Send New SIP Money to Debt || tick
+எப்போ பண்ணணும்? வருஷத்துக்கு ஒரு முறை, இல்ல 5% தள்ளி போனா. || Once a Year, or When 5% Off || tick
+[Bad year | umbrella and the same three jars in rain]
+கெட்ட வருஷத்துலயும் பார்க்கலாம். Equity 30% decrease. || Bad Year: Equity −30% || big
+60,000 into 0.7, 42,000. Debt 42,000. மொத்தம் 84,000. || 42,000 + 42,000 = ₹84,000 || calc:60000*0.7=42000
+Loss 16%. Equity மட்டும் வச்சிருந்தா 30%. || Loss 16%, not 30% || compare
+இப்போ equity 50% தான். 60% ஆக்க, 84,000 into 0.6, 50,400. || 84,000 × 60% = ₹50,400 || calc:84000*0.6=50400
+8,400 rupees equity வாங்கணும். எல்லாரும் பயந்து விக்கும்போது, உங்க rule வாங்க சொல்லுது! || Rule Says: Buy ₹8,400 || calc:50400-42000=8400
+இது எப்பவும் லாபம் தரும்னு guarantee இல்ல. ஆனா risk-ஐ உங்க அளவுல வச்சிருக்கும். || Not a Profit Guarantee. It Controls Risk || warn
+[Core satellite | big thali plate with small side bowls]
+இன்னொரு practical முறை. Core and satellite. || Core and Satellite || big
+சாப்பாட்டு தட்டை பாருங்க. நடுவுல சாதம். சுத்தி சின்ன கிண்ணத்துல ஊறுகாய், அப்பளம். || Rice in the Middle, Sides Around || compare
+Core-னா, அந்த சாதம். பெரும்பகுதி பணம், பரவலான, எளிமையான funds-ல. || Core = Most of the Money, Simple Funds || list:1
+Satellite-னா, ஊறுகாய். ஒரு சின்ன பகுதி, உங்களுக்கு நம்பிக்கை இருக்கிற ஒரு theme-ல. || Satellite = a Small Part, One Theme || list:2
+Example, 80% core, 20% satellite. || Example: 80% + 20% || calc:80+20=100
+Satellite 50% விழுந்தாலும், மொத்தத்துல 10% தான் பாதிக்கும். || 20% × 50% = 10% || calc:0.2*0.5=0.10
+ஊறுகாய் கெட்டா சாப்பாடு போகாது. சாதம் கெட்டா? அதனால core-ல விளையாடாதீங்க! || Never Gamble with the Rice! || big
+[Too many | overcrowded shelf of fund papers]
+எத்தனை funds வேணும்? 15 funds வச்சிருக்கிறவங்களை பார்த்திருக்கேன். || How Many Funds? || big
+நிறைய fund வச்சா safe-னு நினைப்போம். ஆனா 5 large cap fund வாங்கினா, உள்ள அதே companies தான் இருக்கும். || 5 Large Cap Funds = the Same Companies || warn
+ஒரே hotel-ல இருந்து, 5 வேற வேற bag-ல அதே biryani வாங்குற மாதிரி! || Same Biryani in 5 Bags! || compare
+இதுக்கு பேரு over diversification. பார்க்க நிறைய, உள்ள ஒண்ணு தான். || Over Diversification || big
+[Goal date | staircase going down with a flag at the end]
+இன்னொரு முக்கியமான விஷயம். Goal பக்கத்துல வரும்போது என்ன பண்ணணும்? || Goal is Near. Now What? || big
+பொண்ணோட college-க்கு 15 years இருக்கு. Equity 70%. || 15 Years Left: 70% Equity || list:1
+5 years-ல, 50%. || 5 Years Left: 50% || list:2
+2 years-ல, 20%. || 2 Years Left: 20% || list:3
+Flight இறங்குறதை நினைச்சுக்கோங்க. Runway பக்கத்துல வந்து திடீர்னு இறங்க மாட்டாங்க. மெதுவா உயரத்தை குறைப்பாங்க. || Like a Plane Landing Slowly || compare
+இதுக்கு பேரு glide path. || Glide Path || big
+[Family plan | mother and father planning at a kitchen table]
+இப்போ எல்லாத்தையும் சேர்த்து ஒரு குடும்பத்துக்கு plan போட்டு பார்க்கலாம். இது ஒரு example கதை. || One Family, One Plan (Example) || big
+செல்வம், 35 வயசு. மாசம் 50,000 salary. செலவு 35,000. || Income ₹50,000, Spending ₹35,000 || calc:50000-35000=15000
+மாசம் 15,000 மிச்சம். 3 goals. || ₹15,000 a Month, 3 Goals || 
+(gap)
+Goal 1. Emergency fund. 35,000 into 6, 2.1 lakh. முதல் வேலை இது தான். || 35,000 × 6 = ₹2,10,000 || calc:35000*6=210000
+15,000 into 14, 2.1 lakh. அதாவது 14 months-ல ready. || ₹2,10,000 ÷ 15,000 = 14 Months || calc:210000/15000=14
+(gap)
+Goal 2. 5 years-ல car down payment. இது medium term. Debt அதிகமா. || Car in 5 Years: Mostly Debt || list:2
+(gap)
+Goal 3. 25 years-ல retirement. Long term. Equity-க்கு அதிக இடம். || Retirement in 25 Years: More Equity || list:3
+கவனிங்க. ஒரே மனுஷன். ஆனா 3 goals-க்கும் 3 வேற வேற allocation. || One Person, 3 Different Allocations || big
+அதனால உங்க allocation என்ன-னு கேக்காதீங்க. இந்த goal-க்கு என்ன allocation-னு கேளுங்க. || Ask it for Each Goal || tick
+[3 DIY | home toolbox beside an electrician's van]
+Number 3. நாமளே பண்ணலாமா, இல்ல ஒருத்தர் help வேணுமா? || Do it Yourself or Get Help? || big
+Fan switch-ஐ நாமளே மாத்தலாம். Full வீட்டு wiring-ஐ நாமளே பண்ணுவோமா? || Change a Switch vs Wire a House || compare
+நாமளே பண்ண 3 things வேணும். நேரம், அறிவு, மனசை கட்டுப்படுத்துற திறமை. || DIY Needs: Time, Knowledge, Control || list
+Help எடுத்தா, 2 types இருக்காங்க. || 2 Types of Help || big
+(gap)
+Mutual Fund Distributor. ARN இருக்கும். Fund company கிட்ட இருந்து commission. Regular plan. || Distributor: ARN, Commission, Regular Plan || list:1
+(gap)
+Investment Adviser. SEBI registration இருக்கும். உங்க கிட்ட இருந்து fees. || Adviser: SEBI Registered, Fee from You || list:2
+Direct plan-ல distributor commission இல்ல. அதனால செலவு கம்மி. || Direct Plan: Lower Cost || 
+Example, 10 lakh-க்கு, 0.8% difference. வருஷத்துக்கு 8,000 rupees. || ₹10 Lakh × 0.8% = ₹8,000 || calc:1000000*0.008=8000
+அந்த 8,000-க்கு, நல்ல வழிகாட்டுதலும், பயத்துல விக்காம தடுக்கிற ஆளும் கிடைச்சா, அதுக்கும் மதிப்பு இருக்கு. || Good Guidance has Value Too || compare
+நீங்க என்ன கட்டுறீங்க, அதுக்கு என்ன கிடைக்குது. இது ரெண்டும் தெரிஞ்சா போதும். || Know What You Pay, What You Get || big
+[Cash flow | monthly calendar with money arrows in and out]
+Allocation-க்கு முன்னாடி ஒரு step. உங்க மாச பணம் எங்க போகுது? || Before Allocation: Where does Your Money Go? || big
+சம்பளம் 40,000. வாடகை, சாப்பாடு, பள்ளி. 28,000. || ₹40,000 In, ₹28,000 Needs || compare
+ஆசைகள் 6,000. மிச்சம் 6,000. || Wants ₹6,000, Left ₹6,000 || calc:40000-28000-6000=6000
+அது 15%. || 6,000 ÷ 40,000 = 15% || calc:6000/40000*100=15
+இந்த 6,000-ஐ தான் பிரிக்க போறோம். முதலீடு இல்ல, மிச்சம் தான் முதல் படி! || You can Only Allocate What You SAVE || big
+சம்பளம் ஏறும்போது, ஏறினதுல பாதியை சேமிப்புக்கு மாத்துங்க. வாழ்க்கையும் ஏறும், சேமிப்பும் ஏறும். || Save Half of Every Raise || tick
+[4 Practice A | question paper, pencil, clock]
+Number 4. 12 practice questions. ஒரு paper எடுத்துக்கோங்க. Pause பண்ணி பதில் எழுதுங்க. || 12 Questions. Take a Paper || big
+(gap)
+Question 1. Car வாங்க 3 years-ல 5 lakh. இது என்ன? A, Wish. B, Financial goal. || ₹5 Lakh Car in 3 Years? A Wish, B Goal || quiz:B
+(gap)
+Answer B. || Answer: B || tick
+(gap)
+Question 2. Inflation 8%. Price double ஆக எத்தனை years? || Inflation 8%: Years to Double? || quiz:9
+(gap)
+72 divided by 8, 9 years. || 72 ÷ 8 = 9 || calc:72/8=9
+(gap)
+Question 3. Return 11%, inflation 6%. Real return சுமார்? || Return 11%, Inflation 6%? || quiz:5%
+(gap)
+5%. || 11 − 6 = 5% || calc:11-6=5
+(gap)
+Question 4. Regular income வேணும், risk கம்மியா வேணும். Equity-ஆ, debt-ஆ? || Regular Income, Low Risk? || quiz:Debt
+(gap)
+Debt. || Debt || tick
+(gap)
+Question 5. Rate decrease ஆனா, bond price? || Rate Down. Bond Price? || quiz:Up
+(gap)
+Increase. Seesaw! || Increase || tick
+(gap)
+Question 6. ஒரு company-ஓட factory-ல தீ. Share விழுந்துச்சு. எந்த risk? A, Systematic. B, Unsystematic. || Factory Fire. A Systematic, B Unsystematic || quiz:B
+(gap)
+Answer B. ஒரு company-க்கு மட்டும். || Answer: B || tick
+[4 Practice B | question paper half filled with ticks]
+(gap)
+Question 7. Beta 0.8. Market minus 10%. Fund சுமார்? || Beta 0.8, Market −10%? || quiz:−8%
+(gap)
+10 into 0.8, minus 8%. || 10 × 0.8 = −8% || calc:10*0.8=8
+(gap)
+Question 8. Share 100-க்கு வாங்கினேன், 100 வந்தா தான் விப்பேன். எந்த bias? || "I'll Sell only at 100" || quiz:Anchoring
+(gap)
+Anchoring. Loss aversion-ம் சேர்ந்திருக்கு. || Anchoring || tick
+(gap)
+Question 9. மனசு நஷ்டத்தை தாங்குற அளவு? A, Capacity. B, Tolerance. || Mind's Limit? A Capacity, B Tolerance || quiz:B
+(gap)
+Answer B. || Answer: B || tick
+(gap)
+Question 10. Market பார்த்து தற்காலிகமா percentage மாத்துறது? || Temporary Change by Market View? || quiz:Tactical
+(gap)
+Tactical. T for temporary. || Tactical || tick
+(gap)
+Question 11. Equity 50,000, 20% increase. Debt 50,000, மாற்றம் இல்ல. இப்போ equity எவ்வளவு percentage? || 50,000 (+20%) and 50,000. Equity %? || quiz:54.5%
+(gap)
+60,000 divided by 1,10,000, 54.5%. || 60,000 ÷ 1,10,000 = 54.5% || calc:60000/110000=0.545
+(gap)
+Question 12. Emergency fund-க்கு எது முக்கியம்? A, High return. B, Liquidity. || Emergency Fund? A Return, B Liquidity || quiz:B
+(gap)
+Answer B. || Answer: B || tick
+[Summary | finished first chapter bookmark in a thick book]
+12-ல எத்தனை? 9-க்கு மேல வந்தா, Unit 1 strong. 6-க்கு கீழ வந்தா, Part 1-ல இருந்து ஒரு முறை பாருங்க. || 9+ Strong. Below 6: Watch Again || big
+Full Unit 1 summary. Goal, saving, inflation, 5 asset classes, risks, biases, risk profile, allocation. || Unit 1 Complete! || tick
+12 units-ல ஒண்ணு முடிஞ்சது! || 1 of 12 Done || big
+அடுத்த video-ல Unit 2. Mutual fund-னா உண்மையில என்ன? 10 நண்பர்கள் சேர்ந்து ஒரு பலாப்பழம் வாங்குன கதை! || Next: What is a Mutual Fund? || 
+உங்க score-ஐ 12-க்கு எவ்வளவுனு comment பண்ணுங்க. || Comment Your Score || big
+இது ஒரு educational video மட்டும் தான். Subscribe and Follow பண்ண மறக்காதீங்க. Thank you! || Subscribe & Follow || big

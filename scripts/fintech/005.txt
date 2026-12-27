@@ -1,0 +1,187 @@
+# title: Gold, Land, FD, Share: எது Best? | Asset Classes | NISM V-A Module 1 Part 2
+# desc: NISM Series V-A Unit 1: Asset Classes. Equity, debt, gold, real estate, cash. 5 questions test, liquidity, real return calculation, practice questions.
+# short: 1-6,62-73
+# src: https://www.nism.ac.in/curriculum-mutual-fund-distributors/
+[Hook | gold chain, house model, bank passbook and share chart on one table]
+4 friends. ஆளுக்கு 5 lakh rupees. ஒருத்தர் gold வாங்கினார். ஒருத்தர் land. ஒருத்தர் FD. ஒருத்தர் share. || 4 Friends, ₹5 Lakh Each || big
+ஒரு நாள், நாலு பேருக்கும் அவசரமா 50,000 rupees தேவைப்பட்டது. || All 4 Need ₹50,000 Today || big
+அதுல ஒருத்தரால மட்டும், எதுவுமே பண்ண முடியல. யாருனு guess பண்ணுங்க. || Who is Stuck? || quiz:?
+Land வாங்கினவர்! 5 lakh சொத்து இருக்கு. ஆனா கையில 50,000 இல்ல. || Land: Rich on Paper, No Cash || big
+அப்போ land தப்பா? இல்ல. ஒவ்வொண்ணுக்கும் ஒரு வேலை இருக்கு. || Each One has a Job || 
+எதுக்கு எது-னு இன்னைக்கு தெளிவா பார்க்கலாம். || What is Right for What? || 
+This is Jeeva, welcome to Tamil Fintech! || Tamil Fintech || big
+இது ஒரு educational video மட்டும் தான். எதையும் வாங்க சொல்லியோ, விக்க சொல்லியோ recommend பண்ணல. || Educational Video Only || 
+NISM Series 5A, Unit 1, Part 2. Asset Classes. || Unit 1, Part 2: Asset Classes || big
+இன்னைக்கு நாம 4 things பார்க்கப் போறோம். || Today: 4 Things || big
+(gap)
+Number 1, 5 asset classes. || 5 Asset Classes || list:1
+(gap)
+Number 2, எதையும் எடை போட 5 questions. || 5 Questions Test || list:2
+(gap)
+Number 3, return calculation. || Return Calculation || list:3
+(gap)
+Number 4, exam questions. || Exam Questions || list:4
+(gap)
+[Meaning | kitchen shelf with labelled jars: rice, dal, salt]
+Number 1. Asset class-னா என்ன? || What is an Asset Class? || big
+ஒரே மாதிரி நடந்துக்கிற சொத்துகளோட குடும்பம். || A Family that Behaves Alike || 
+Kitchen-ஐ நினைச்சு பாருங்க. அரிசி, பருப்பு, உப்பு. ஒவ்வொண்ணும் ஒரு வகை. || Rice, Dal, Salt: Different Types || compare
+அரிசியை மட்டும் வச்சு சாப்பாடு முடியாது. உப்பை மட்டும் வச்சும் முடியாது. || You Need a Mix || 
+பணமும் அப்படி தான். ஒரே வகையில எல்லாத்தையும் போட்டா, சாப்பாடு கெட்டுப் போகும். || Money Needs a Mix Too || big
+[Equity | small shop shutter opening, partner sharing keys]
+(gap)
+First, equity. அதாவது share. ஒரு company-ல நீங்க ஒரு சின்ன owner. || Equity: You are a Small Owner || list:1
+Company வளர்ந்தா உங்க பணமும் வளரும். Company விழுந்தா உங்க பணமும் விழும். || Company Up, You Up. Company Down, You Down || compare
+நீண்ட காலத்துக்கு வளர்ச்சி வாய்ப்பு அதிகம். ஆனா நடுவுல ஆட்டமும் அதிகம். || Long Term Growth, High Swings || 
+அதனால, 1 year-ல தேவைப்படுற பணத்துக்கு equity ஆகாது. || Not for Money Needed Soon || warn
+[Debt | handshake over a loan paper with a stamp]
+(gap)
+Second, debt. அதாவது fixed income. FD, bond, PPF எல்லாம் இந்த குடும்பம். || Debt: FD, Bond, PPF || list:2
+இங்க நீங்க owner இல்ல. கடன் கொடுத்தவர். Interest-ம், கொடுத்த பணமும் திரும்ப வரும். || You are a Lender || 
+ஆட்டம் கம்மி. ஆனா வளர்ச்சியும் கம்மி. || Low Swings, Low Growth || compare
+Debt-ல risk-ஏ இல்லனு நினைக்காதீங்க. கடன் வாங்கினவர் திருப்பி கொடுக்கலனா? அது credit risk. || Risk is Still There: Credit Risk || warn
+[Gold | gold coins and a jewel box]
+(gap)
+Third, gold. நம்ம வீட்டு favourite. || Gold || list:3
+Gold உங்களுக்கு interest கொடுக்காது, dividend கொடுக்காது, வாடகை கொடுக்காது. || No Interest, No Dividend, No Rent || 
+விலை increase ஆனா மட்டும் தான் லாபம். || Gain only if the Price Rises || 
+அப்போ ஏன் வைக்கணும்? பல நேரங்கள்ல, share market விழும்போது gold தாங்கி நிக்கும். Cricket-ல night watchman மாதிரி. || Often Holds when Shares Fall || compare
+நகையா வாங்கினா, செய்கூலி, சேதாரம் தனி. Investment-ஆ பார்த்தா, அது முதல் நாளே minus. || Jewellery: Making Charges = Day 1 Loss || warn
+Example. 1 lakh gold நகை. Making charge 12%. 1,00,000 into 12%, 12,000 rupees. || ₹1,00,000 × 12% = ₹12,000 || calc:100000*0.12=12000
+திரும்ப விக்கும்போது அந்த 12,000 பொதுவா கிடைக்காது. || That ₹12,000 Usually doesn't Come Back || 
+[Real estate | half built house and a plot with stones]
+(gap)
+Fourth, real estate. வீடு, land, கடை. || Real Estate || list:4
+2 வழியில பணம் வரலாம். வாடகை, அப்புறம் விலை ஏற்றம். || Rent + Price Rise || 
+ஆனா 3 problems. பெரிய பணம் வேணும். உடனே விக்க முடியாது. கொஞ்சம் மட்டும் விக்க முடியாது. || Big Money, Slow to Sell, Can't Sell a Part || list
+Bathroom-ஐ மட்டும் வித்து hospital bill கட்ட முடியுமா? முடியாது தானே! || You Can't Sell just the Bathroom! || big
+[Cash | wallet and a phone showing a savings account]
+(gap)
+Fifth, cash. Savings account, liquid fund மாதிரி. || Cash: Savings Account, Liquid Fund || list:5
+வளராது. ஆனா கூப்பிட்ட உடனே வரும். வீட்டு வாசல்ல நிக்கிற auto மாதிரி. || Doesn't Grow, but Comes at Once || compare
+Emergency fund-க்கு இது தான் சரியான இடம். || Right Place for the Emergency Fund || tick
+இதை ஞாபகம் வச்சுக்க ஒரு shortcut. EDGRC. E D G R C. Every Day Give Respect to Cash! || E-D-G-R-C || big
+Equity, debt, gold, real estate, cash. || Equity, Debt, Gold, Real Estate, Cash || list
+[Test | checklist with five empty boxes]
+Number 2. யாராவது உங்ககிட்ட ஒரு investment-ஐ கொண்டு வந்தா, இந்த 5 questions கேளுங்க. || 5 Questions Test || big
+(gap)
+Question 1. Safety. போட்ட பணம் திரும்ப வருமா? யாரு guarantee? || Safety: Will it Come Back? || list:1
+(gap)
+Question 2. Liquidity. அவசரத்துக்கு எவ்வளவு சீக்கிரம் எடுக்கலாம்? || Liquidity: How Fast Can I Take it? || list:2
+(gap)
+Question 3. Return. Inflation, tax போக எவ்வளவு? || Return: After Inflation and Tax || list:3
+(gap)
+Question 4. Convenience. சின்ன பணத்துல ஆரம்பிக்க முடியுமா? மாசம் மாசம் போட முடியுமா? || Convenience: Small Amounts OK? || list:4
+(gap)
+Question 5. Tax. எடுக்கும்போது எவ்வளவு tax? || Tax: How Much when I Sell? || list:5
+எந்த investment-க்கும் 5-லயும் full marks கிடைக்காது. இது ரொம்ப முக்கியமான line. || Nothing Scores Full Marks || big
+Safe, high return, எப்போ வேணாலும் எடுக்கலாம். 3-ம் சேர்ந்து யாராவது சொன்னா, ஓடிடுங்க! || Safe + High Return + Anytime? Run! || warn
+[Return | calculator beside a rent agreement]
+Number 3. Return calculation. Exam-ல 2 words வரும். Absolute return, CAGR. || Absolute Return and CAGR || big
+Land-ஐ 5 lakh-க்கு வாங்கி, 8 years கழிச்சு 10 lakh-க்கு வித்துட்டீங்க. || Land: ₹5 Lakh → ₹10 Lakh in 8 Years || 
+Absolute return. லாபம் 5 lakh divided by 5 lakh, 100%. || ₹5 Lakh ÷ ₹5 Lakh = 100% || calc:5/5=1
+100%! கேக்க super-ஆ இருக்கு. ஆனா அது 8 years-க்கு. ஒரு வருஷத்துக்கு எவ்வளவு? || 100% in 8 Years. Per Year? || big
+100 divided by 8, 12.5%-னு போடாதீங்க. அது தப்பு. Compounding-ஐ மறந்துட்டீங்க. || 100 ÷ 8 = 12.5%? Wrong! || warn
+Shortcut, Rule of 72. 8 years-ல double. 72 divided by 8, 9%. || 72 ÷ 8 = 9% a Year || calc:72/8=9
+Formula-ல போட்டா, 10 divided by 5, power 1 by 8, minus 1. 9.05%. || (10 ÷ 5)^(1/8) − 1 = 9.05% || calc:2**0.125=1.0905
+பார்த்தீங்களா, 100%-னு சொன்னது, உண்மையில 9%. || "100% Profit" = 9% a Year || big
+இதுல registration செலவு, வருஷா வருஷம் tax, compound wall செலவு, எல்லாத்தையும் கழிக்கணும். || Minus Registration, Tax, Upkeep || warn
+வாங்கும்போது செலவு 50,000-னு வச்சுப்போம். அப்போ போட்ட பணம் 5.5 lakh. || Buying Cost ₹50,000 → ₹5.5 Lakh || calc:5+0.5=5.5
+10 divided by 5.5, power 1 by 8, minus 1. சுமார் 7.8%. || CAGR: about 7.8% || calc:(10/5.5)**0.125=1.0776
+அடுத்த முறை யாராவது, என் land double ஆகிடுச்சுனு சொன்னா, ஒரே ஒரு question கேளுங்க. எத்தனை years-ல? || Ask: In How Many Years? || big
+[Rental | small house with a To Let board]
+வீட்டு வாடகையையும் calculate பண்ணலாம். Rental yield. || Rental Yield || big
+வீட்டோட விலை 50 lakh. மாச வாடகை 12,500. || House ₹50 Lakh, Rent ₹12,500 || 
+12,500 into 12, 1,50,000 rupees. || 12,500 × 12 = ₹1,50,000 || calc:12500*12=150000
+1.5 lakh divided by 50 lakh, 3%. || ₹1.5 Lakh ÷ ₹50 Lakh = 3% || calc:150000/5000000=0.03
+FD-ஐ விட கம்மி. ஆனா வீட்டோட விலையும் ஏற வாய்ப்பு இருக்கு. ரெண்டையும் சேர்த்து தான் பார்க்கணும். || Rent + Price Rise = Full Picture || tick
+[Real or financial | gold bar on one side, phone screen on the other]
+Exam-ல இன்னொரு பிரிவு கேப்பாங்க. Physical asset, financial asset. || Physical vs Financial || big
+கையால தொட முடிஞ்சா, physical. Gold நகை, land. || Can Touch it = Physical || compare
+Paper, இல்ல phone-ல number-ஆ இருந்தா, financial. Share, bond, FD, mutual fund. || On Paper or Phone = Financial || compare
+Gold ETF என்ன? அது gold தான், ஆனா phone-ல இருக்கு. அதனால financial. || Gold ETF = Financial || tick
+இதுல ஒரு நல்லது. 1,000 rupees-லயும் ஆரம்பிக்கலாம். Locker வேண்டாம். திருட்டு பயமும் இல்ல. || Small Start, No Locker || 
+[Inflation test | grocery bag on one side of a scale, passbook on the other]
+இப்போ ஒரு முக்கியமான test. ஒவ்வொண்ணும் inflation-ஐ ஜெயிக்குமா? || Can it Beat Inflation? || big
+Inflation 6%-னு வச்சுப்போம். இது example தான். || Example: Inflation 6% || 
+Savings account 3%. 3 minus 6, minus 3%. பணம் சுருங்குது. || Savings 3% − 6% = −3% || calc:3-6=-3
+FD 7%. 7 minus 6, plus 1%. Tax போனா கிட்டத்தட்ட zero. || FD 7% − 6% = +1% || calc:7-6=1
+Tax-ஐயும் calculate பண்ணலாம். 7% interest-க்கு 20% tax-னா, 1.4% போயிடும். || 7% × 20% Tax = 1.4% || calc:7*0.20=1.4
+7 minus 1.4, 5.6%. அப்புறம் inflation 6% கழிச்சா, minus 0.4%! || 5.6% − 6% = −0.4% || calc:5.6-6=-0.4
+Safe-னு நினைச்ச பணமும், உள்ளுக்குள்ள கரையலாம். || Safe Money can Shrink Too || warn
+அதனால FD தப்பானு அர்த்தம் இல்ல. FD-யோட வேலை பாதுகாப்பு. வளர்ச்சி இல்ல. || FD's Job: Safety, not Growth || tick
+Goalkeeper கிட்ட போய், ஏன் goal அடிக்கலனு கேக்க கூடாது! || Don't Ask the Goalkeeper to Score || big
+[Cycle | wheel with four seasons]
+அடுத்து ஒரு கேள்வி. எந்த asset எப்பவுமே first வரும்? || Which One Always Wins? || quiz:None
+(gap)
+எதுவுமே இல்ல! ஒரு வருஷம் gold first. இன்னொரு வருஷம் equity first. சில வருஷம் debt first. || No Asset Wins Every Year || big
+சீசன் மாதிரி தான். வெயில் காலத்துல ice cream, மழை காலத்துல குடை. || Like Seasons || compare
+போன வருஷம் first வந்ததை இந்த வருஷம் வாங்குறது, நிறைய பேர் பண்ற mistake. || Buying Last Year's Winner = Mistake || warn
+மழை நின்னதுக்கு அப்புறம் குடை வாங்குற மாதிரி. || Buying an Umbrella after the Rain || compare
+அதனால தான், ஒண்ணை guess பண்றதை விட, எல்லாத்தையும் கொஞ்சம் கொஞ்சம் வச்சுக்கிறாங்க. இதுக்கு பேரு asset allocation. || Asset Allocation: a Bit of Each || tick
+அதை இந்த unit-ஓட கடைசி part-ல full calculation-ஓட பார்க்கலாம். || Full Lesson at the End of Unit 1 || 
+[Friends | the same four friends sitting at a tea shop]
+இப்போ முதல்ல பார்த்த 4 friends-க்கு திரும்பலாம். ஆளுக்கு 50,000 அவசரமா வேணும். || Back to the 4 Friends || big
+(gap)
+FD friend. FD-ஐ உடைச்சார். கொஞ்சம் interest குறைஞ்சது. ஆனா அன்னைக்கே பணம் கிடைச்சது. || FD: Small Penalty, Money Same Day || list:1
+(gap)
+Gold friend. நகையை அடகு வச்சார். கிடைச்சது, ஆனா interest கட்டணும். || Gold: Pledge it, Pay Interest || list:2
+(gap)
+Share friend. வித்தார். அடுத்த working day பணம் வந்தது. ஆனா அன்னைக்கு market minus-ல இருந்தா, நஷ்டத்துல விக்கணும். || Shares: Fast, but Price may be Down || list:3
+(gap)
+Land friend. Buyer தேடணும், document check, registration. மாசக்கணக்குல ஆகும். || Land: Takes Months || list:4
+நாலு பேருமே கொஞ்சம் cash வச்சிருந்தா, யாருக்கும் இந்த பிரச்சனையே வந்திருக்காது. || A Little Cash would Solve it for All || big
+[Real market | person sorting coins into labelled jars]
+இதை real life-ல எப்படி use பண்றது? உங்க goals-ஐ asset class-ஓட match பண்ணுங்க. || Match Goal with Asset || big
+(gap)
+1 year-க்குள்ள தேவை? Cash, FD பக்கம். || Under 1 Year → Cash, FD || list:1
+(gap)
+1 to 3 years? Debt அதிகமா. || 1 to 3 Years → Mostly Debt || list:2
+(gap)
+7 years-க்கு மேல? Equity-க்கு இடம் கொடுக்கலாம், உங்க risk எடுக்கிற சக்தியை பொறுத்து. || Above 7 Years → Room for Equity || list:3
+இது ஒரு பொதுவான குறிப்பு. உங்க நிலைமைக்கு, registered adviser கிட்ட பேசுங்க. || General Guide. Ask a Registered Adviser || warn
+இப்போ ஒரு home work. உங்க வீட்டுல இருக்கிற சொத்து எல்லாத்தையும் இந்த 5 பெட்டியில போட்டு பாருங்க. || Homework: Fill the 5 Boxes || big
+நிறைய குடும்பத்துல 80% land-லயும் gold-லயும் இருக்கும். Cash பெட்டி காலியா இருக்கும். அது தான் ஆபத்து. || Cash Box Empty? That's the Danger || warn
+[Gold ways | gold coin, phone with a gold icon, and a certificate]
+Gold-ஐ வாங்க பல வழி இருக்கு. Exam-லயும் வரும். || Ways to Own Gold || big
+(gap)
+First, நகை, coin. கையில இருக்கும். ஆனா making charge, locker, திருட்டு பயம். || Jewellery, Coin: Charges, Locker || list:1
+(gap)
+Second, Gold ETF. Share மாதிரி demat account-ல வாங்கலாம். || Gold ETF: in a Demat Account || list:2
+(gap)
+Third, gold mutual fund. Demat account இல்லாமலும் SIP போடலாம். || Gold Fund: SIP, No Demat || list:3
+Example, 10,000 rupees-க்கு 12% making charge-ஓட நகை வாங்கினா, உள்ள இருக்கிற gold எவ்வளவு? || ₹10,000 Jewellery at 12% Charge || 
+10,000 divided by 1.12, 8,929 rupees. GST-ஐ இன்னும் சேர்க்கல. || 10,000 ÷ 1.12 = ₹8,929 || calc:10000/1.12=8929
+அணியுறதுக்கு வாங்கினா சந்தோஷம். Investment-னு சொல்லி நகை வாங்கும்போது மட்டும், இந்த கணக்கை பாருங்க. || To Wear: Fine. To Invest: Do the Maths || tick
+[Mix maths | three jars being poured into one]
+கடைசி calculation. Mix பண்ணா return எப்படி மாறும்? || What does a Mix Give? || big
+1 lakh rupees. 50,000 equity, 30,000 debt, 20,000 gold. || ₹50,000 + ₹30,000 + ₹20,000 || calc:50+30+20=100
+ஒரு வருஷம் equity minus 10%, debt plus 7%, gold plus 15%-னு வச்சுப்போம். || −10%, +7%, +15% || compare
+Equity, minus 5,000. Debt, plus 2,100. Gold, plus 3,000. || −5,000 + 2,100 + 3,000 = +₹100 || calc:-5000+2100+3000=100
+மொத்தம் plus 100 rupees. Equity மட்டும் வச்சிருந்தா? 1 lakh-ல 10,000 loss! || Equity Only: −₹10,000 || compare
+Mix பண்ணதால பணக்காரர் ஆகல. ஆனா தூக்கம் கெடல. அது தான் mix-ஓட வேலை. || The Mix Protects Your Sleep || big
+[4 Questions | question paper and pencil]
+Number 4. Exam questions. || Exam Questions || big
+(gap)
+Question 1. இதுல liquidity ரொம்ப கம்மி எது? A, Savings account. B, Listed share. C, Land. || Lowest Liquidity? A Savings, B Share, C Land || quiz:C
+(gap)
+Answer C, land. || Answer: C || tick
+(gap)
+Question 2. Bond வாங்கினவர் company-க்கு யாரு? A, Owner. B, Lender. || Bondholder is? A Owner, B Lender || quiz:B
+(gap)
+Answer B, lender. || Answer: B || tick
+(gap)
+Question 3. 6 years-ல பணம் double. CAGR சுமார் எவ்வளவு? || Double in 6 Years. CAGR? || quiz:12%
+(gap)
+72 divided by 6, 12%. || 72 ÷ 6 = 12% || calc:72/6=12
+(gap)
+Question 4. விலை 40 lakh. வருஷ வாடகை 1.2 lakh. Rental yield? || ₹40 Lakh House, ₹1.2 Lakh Rent || quiz:3%
+(gap)
+1.2 divided by 40, 3%. || 1.2 ÷ 40 = 3% || calc:1.2/40=0.03
+[Summary | five labelled jars on a shelf]
+Summary. E D G R C. Equity, debt, gold, real estate, cash. || E-D-G-R-C || list:1
+Safety, liquidity, return, convenience, tax. 5 questions. || 5 Questions Test || list:2
+Double ஆச்சுனு சொன்னா, எத்தனை years-னு கேளுங்க. 72 divided by years. || 72 ÷ Years = CAGR || list:3
+அடுத்த video-ல Part 3, risk. பணத்தை இழக்க வைக்கிற 7 திருடர்களை பிடிக்கப் போறோம். || Next: 7 Risks || 
+உங்க வீட்டுல எந்த பெட்டி பெருசு? E, D, G, R, C, ஒரு letter மட்டும் comment பண்ணுங்க. || Comment One Letter || big
+இது ஒரு educational video மட்டும் தான். Subscribe and Follow பண்ண மறக்காதீங்க. Thank you! || Subscribe & Follow || big

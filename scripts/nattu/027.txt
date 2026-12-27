@@ -1,0 +1,127 @@
+# title: Cycle ஓடும்போது ஏன் விழல? Scientists-க்கே 100 Years புரியாத Puzzle!
+# desc: Bicycle எப்படி balance ஆகுது, கை விட்டும் ஓடுறது ஏன், gear, pedal calculation, brake எப்படி நிறுத்துது, ஏன் மனுஷனோட சிறந்த machine, care, safety. Nattu Boltu.
+# short: 1-6,8-24
+[Hook | bicycle rolling alone on an empty road without a rider]
+நின்ன cycle விழுந்துடும். ஓடுற cycle விழாது. ஏன்? || Standing: Falls. Moving: Doesn't. Why? || big
+ஆள் இல்லாம ஒரு cycle-ஐ தள்ளி விட்டா கூட, கொஞ்ச தூரம் தானா நேரா போகும்! || Push it Empty: it Steers ITSELF! || big
+இது சின்ன கேள்வி-னு நினைக்காதீங்க. விஞ்ஞானிகளுக்கே 100 years-க்கு மேல குழப்பம்! || Scientists Argued for Over 100 Years! || big
+அதோட, மனுஷன் கண்டுபிடிச்ச machines-லயே, மிகவும் திறமையானது இது தான். || And it's Our Most Efficient Vehicle || big
+Welcome to Nattu Boltu! || Nattu Boltu || big
+[Broom | person balancing a broom on a palm]
+ஒரு துடைப்பத்தை, உள்ளங்கையில நிக்க வைச்சிருக்கீங்களா? || Ever Balanced a Broom on Your Palm? || big
+அது இடது பக்கம் சாய்ஞ்சா, கையை இடது பக்கம் நகர்த்துவீங்க. || It Leans Left, Your Hand Goes Left || flow
+Cycle-ம் அதே தான்! இடது பக்கம் சாய்ஞ்சா, handle இடது பக்கம் திரும்பணும். || Leans Left → Steer Left || flow
+அப்போ சக்கரம், உங்க எடைக்கு கீழ வந்துடும். மறுபடியும் நேரா! || Wheels Come Back Under You || big
+நீங்க இதை ஒரு second-ல பல முறை பண்றீங்க. உங்களுக்கே தெரியாம! || You Do This Constantly, without Knowing! || big
+நின்னுட்டு இருந்தா? Handle-ஐ திருப்பினாலும் சக்கரம் நகராது. அதனால விழுந்துடும். || Standing: Turning does Nothing. You Fall || compare
+[Self | front fork angle drawn with lines]
+ஆனா ஆள் இல்லாத cycle எப்படி? அதுக்கு யார் handle-ஐ திருப்புறது? || No Rider: Who Steers? || quiz:The Cycle
+(gap)
+Cycle-ஏ! முன் சக்கரத்தோட கம்பி நேரா இல்ல, கொஞ்சம் சாய்வா இருக்கும். பாத்திருக்கீங்களா? || The Front Fork is Tilted || big
+அதனால cycle சாய்ஞ்சா, முன் சக்கரம் தானா அந்த பக்கம் திரும்பும். || Lean → the Wheel Turns by Itself || flow
+Supermarket trolley சக்கரம், நீங்க தள்ளுற பக்கம் தானா திரும்புமே, அதே மாதிரி. || Like a Trolley Wheel || compare
+அதனால தான், கை விட்டும் ஓட்ட முடியுது. ஆனா road-ல பண்ணாதீங்க! || That's Why No Hands Works. Not on the Road! || warn
+சக்கரம் சுத்துறதால தான் விழல-னு சொல்லுவாங்க. அது கொஞ்சம் உதவும், ஆனா அது மட்டும் காரணம் இல்ல. || Spinning Wheels Help, but aren't the Whole Reason || compare
+அதை cancel பண்ணி ஒரு cycle செஞ்சு பார்த்தாங்க. அதுவும் விழல! || They Built One without That. Still Stable! || big
+[Turn | cyclist leaning into a curve]
+இன்னொரு ரகசியம். வலது பக்கம் திரும்பணும்னா, முதல்ல handle-ஐ எந்த பக்கம் திருப்புவீங்க? || To Turn Right, First Steer...? || quiz:LEFT!
+(gap)
+இடது பக்கம்! || LEFT! || big
+நம்ப முடியலயா? ஒரு நொடி இடது பக்கம் திருப்பினா, உடம்பு வலது பக்கம் சாயும். அப்புறம் வலது பக்கம் திரும்புவீங்க. || Tiny Left → You Lean Right → You Turn Right || flow
+உங்க மூளை இதை தானா பண்ணுது. நீங்க கவனிச்சதே இல்ல! || Your Brain does it Secretly! || big
+இதுக்கு பேரு counter steering. Bike-லயும் இதே தான். || Counter Steering: Motorbikes Too || tick
+[Gear | big front chainring, small and large rear cogs]
+அடுத்து gear. ஏறும்போது ஏன் gear மாத்துறோம்? || Why Change Gears? || big
+முன்னாடி சக்கரத்துல 44 பற்கள். பின்னாடி 22. || Front 44 Teeth, Rear 22 || big
+ஒரு முறை pedal சுத்தினா, பின் சக்கரம் எத்தனை முறை? || 1 Pedal Turn = ? Wheel Turns || quiz:2
+(gap)
+44 divided by 22. 2 முறை! || 44 ÷ 22 = 2 || calc:44/22=2
+சக்கரம் ஒரு முறை சுத்தினா, சுமார் 2.1 metres. அப்போ ஒரு pedal-க்கு 4.2 metres! || 2 × 2.1 m = 4.2 m a Pedal! || calc:2*2.1=4.2
+ஒரு minute-ல 60 முறை சுத்தினா, 252 metres. ஒரு hour-ல 15 kilometres. || 60 a Minute → 15 km/h || calc:60*4.2*60/1000=15.1
+மேடு ஏறும்போது, பின்னாடி பெரிய பல். 44 by 44. || Uphill: 44 ÷ 44 = 1 || calc:44/44=1
+ஒரு முறை மிதிச்சா, ஒரு முறை தான் சுத்தும். தூரம் கம்மி, ஆனா சுலபம்! || Less Distance, but Easy! || compare
+மூட்டை தூக்கிட்டு படி ஏறும்போது, ஒரு ஒரு படியா ஏறுற மாதிரி. || Like Taking Small Steps with a Load || compare
+Gear சக்தியை உருவாக்கல. உங்க சக்தியை பிரிச்சு கொடுக்குது! || Gears don't Make Power. They Share it Out || big
+[Efficient | walker, cyclist and car with small food plates]
+இப்போ அந்த champion கணக்கு. || The Champion Maths || big
+1 kilometre நடக்க, சுமார் 50 calories. || Walk 1 km: about 50 Calories || compare
+Cycle-ல அதே 1 kilometre, சுமார் 22 calories தான்! || Cycle 1 km: about 22 || compare
+2 idli-ல சுமார் 120 calories. Cycle-ல 5.5 kilometres! || 2 Idlis = 5.5 km by Cycle! || calc:120/22=5.45
+நடந்தா 2.4 kilometres தான். || Walking: 2.4 km || calc:120/50=2.4
+Car? அதே தூரத்துக்கு பல times அதிக சக்தி. ஏன்னா, அது உங்களை மட்டும் இல்ல, 1,000 kilo இரும்பையும் தூக்கிட்டு போகுது! || A Car Carries 1,000 kg of Itself! || compare
+2 idli-ல ஓடுற ஒரே வண்டி! || The Only Vehicle that Runs on Idlis! || big
+[Wheel | wheel with thin spokes, weight hanging from the top]
+அந்த மெல்லிசு கம்பிகள் எப்படி உங்களை தாங்குது? || How do Thin Spokes Hold You? || big
+கீழ இருக்கிற கம்பி தூண் மாதிரி தாங்குதா? இல்ல! || Like Pillars? || quiz:No
+(gap)
+எல்லா கம்பியும் இறுக்கமா இழுத்து கட்டியிருக்கு. கூடாரம் கயிறு மாதிரி. || All are Pulled Tight, like Tent Ropes || flow
+அதனால எடை குறைவு, பலம் அதிகம். ஒரு கம்பி உடைஞ்சா? உடனே மாத்துங்க. மத்ததுக்கு சுமை ஏறும். || One Broken? Fix it Soon || warn
+[Brake | brake pad gripping a rim, warm glow]
+Brake பிடிச்சா, உங்க வேகம் எங்க போகுது? || Where does Your Speed Go? || big
+சூடா மாறுது! Rim-ஐ தொட்டு பார்த்தா லேசா சூடா இருக்கும். || Into HEAT! || flow
+முன் brake-ஆ, பின் brake-ஆ? எது பலம்? || Front or Back: Stronger? || quiz:Front
+(gap)
+முன் brake! நிக்கும்போது எடை முன்னாடி சாயும். || Front! Weight Shifts Forward || big
+ஆனா முன் brake-ஐ மட்டும் திடீர்னு பிடிச்சா? தலைகீழா விழுவீங்க! || Only Front, Suddenly = Over the Handle! || warn
+ரெண்டையும் சேர்த்து, மெதுவா அழுத்துங்க. || Both Together, Smoothly || tick
+[Uphill | rider climbing a slope with a heavy sack]
+மேடு ஏறுறது ஏன் இவ்வளவு கஷ்டம்? Calculation. || Why is Uphill So Hard? || big
+நீங்களும் cycle-ம் சேர்ந்து, 80 kilos. 10 metres உயரம் ஏறணும். || You + Cycle: 80 kg, 10 m Up || big
+80 into 9.81 into 10. 7,848 joules. || 80 × 9.81 × 10 = 7,848 J || calc:80*9.81*10=7848
+1 minute-ல ஏறினா, 131 watts. ஒரு பெரிய bulb அளவு! || In 1 Minute: 131 W || calc:7848/60=130.8
+2 minutes எடுத்துக்கிட்டா? 65 watts தான். || In 2 Minutes: 65 W || calc:7848/120=65.4
+அதனால தான் சின்ன gear, மெதுவா ஏறு. வேலை அதே, ஆனா சுமை பாதி! || Same Work, Half the Effort! || tick
+[Wind | cyclist bending low against wind arrows]
+சமதளத்துல, உங்க பெரிய எதிரி யார்? || On Flat Road, Who's Your Enemy? || quiz:Air!
+(gap)
+காத்து! 20 kilometre speed-க்கு மேல, உங்க பலத்துல பெரும்பாலானது, காத்தை கிழிக்கவே போயிடும். || AIR! Above 20 km/h it Eats Most of Your Power || big
+வேகம் double ஆனா, காத்தோட எதிர்ப்பு 4 times! || Double the Speed = 4× the Air Push || calc:2*2=4
+அதனால தான் race-ல குனிஞ்சு ஓட்டுறாங்க. ஒருத்தர் பின்னாடி ஒருத்தர் ஒளிஞ்சுக்கிறாங்க! || That's Why Racers Bend and Hide Behind Each Other! || compare
+[Health | heart icon beside a cycle, calendar with ticks]
+ஒரு நாளைக்கு 30 minutes cycle ஓட்டினா? || 30 Minutes a Day || big
+இதயத்துக்கு நல்லது. முட்டிக்கு, ஓடுறதை விட சுமை கம்மி. || Good for the Heart, Gentle on Knees || list
+Petrol? 10 kilometres-ஐ bike-ல போனா, 0.2 litre. சுமார் 20 rupees. || 10 km by Bike: 0.2 L = about ₹20 || calc:10/50*100=20
+மாசம் 25 days, 500 rupees மிச்சம். || 25 Days: ₹500 a Month || calc:20*25=500
+6,000 rupees cycle, 1 year-ல திரும்ப வந்துடும்! || A ₹6,000 Cycle Pays Back in a Year! || calc:6000/500=12
+இதய நோய், மூட்டு பிரச்சினை இருந்தா, முதல்ல doctor கிட்ட கேளுங்க. || Heart or Joint Trouble? Ask a Doctor First || warn
+[Road | cyclist signalling with one hand, light blinking]
+Road-ல பாதுகாப்பா ஓட்ட, 5 rules. || Safe on the Road: 5 Rules || big
+(gap)
+Number 1, இடது ஓரமா, ஆனா ரொம்ப ஓரம் வேண்டாம். குழி இருக்கும். || Keep Left, not in the Gutter || list:1
+(gap)
+Number 2, நிக்கிற car பக்கத்துல போகும்போது, ஒரு கதவு அளவு இடைவெளி விடுங்க. || Leave a Car Door's Gap || list:2
+(gap)
+Number 3, திரும்புறதுக்கு முன்னாடி, பின்னாடி பார்த்து, கை காட்டுங்க. || Look Back, Signal, Turn || list:3
+(gap)
+Number 4, headphone வேண்டாம். காது தான் உங்க பின் கண்ணாடி! || No Headphones: Ears are Your Mirror! || warn
+(gap)
+Number 5, lorry-க்கு பக்கத்துல நிக்காதீங்க. Driver-க்கு உங்களை தெரியாது! || Never Stop Beside a Lorry: Blind Spot! || warn
+[Learn | parent running behind a child on a small cycle]
+குழந்தைக்கு cycle கத்து கொடுக்க, ஒரு புது முறை. || Teaching a Child: a Better Way || big
+பக்க சக்கரம் வேண்டாம்! அது balance-ஐ கத்து கொடுக்காது. || Skip Training Wheels || compare
+Pedal-ஐ கழட்டிட்டு, seat-ஐ இறக்குங்க. கால் தரையை தொடணும். || Remove Pedals, Lower the Seat || flow
+கால்ல தள்ளி தள்ளி ஓடட்டும். சில நாள்ல balance வந்துடும். அப்புறம் pedal! || Push, Glide, Balance, Then Pedals! || flow
+ஒரு முறை கத்துக்கிட்டா, வாழ்நாள் முழுக்க மறக்காது. || Once Learnt, Never Forgotten || big
+[History | tall penny farthing and an early wooden running machine]
+முதல் cycle-ல pedal-ஏ இல்ல! 1817. கால்ல தள்ளி ஓடணும். || 1817: the First had No Pedals! || big
+ஏன் கண்டுபிடிச்சாங்க? ஒரு எரிமலை வெடிச்சு, பயிர் நாசமாகி, குதிரைக்கு தீனி இல்ல-னு ஒரு கதை உண்டு. || One Story: Horses had No Food After a Volcano || compare
+அப்புறம் முன் சக்கரம் ஆள் உயர cycle. விழுந்தா அவ்வளவு தான்! || Then a Wheel as Tall as a Man! || compare
+1885-ல தான், இன்னைக்கு இருக்கிற வடிவம். 140 years-ஆ கிட்டத்தட்ட மாறவே இல்ல! || 1885: Today's Shape. Hardly Changed Since! || big
+[Care | drop of oil on a chain, rag beside it]
+Cycle care. 5 things. || Cycle Care: 5 Things || big
+(gap)
+Number 1, chain-ஐ துடைச்சு, 2 weeks-க்கு ஒரு முறை ஒரு துளி oil. || Chain: Wipe, a Little Oil || list:1
+(gap)
+Number 2, tyre-ஐ கட்டை விரலால அழுத்துங்க. உள்ள போனா, காத்து அடிங்க. || Tyre: Press with Your Thumb || list:2
+(gap)
+Number 3, brake கட்டை தேஞ்சிருக்கா-னு பாருங்க. || Check the Brake Pads || list:3
+(gap)
+Number 4, seat உயரம். Pedal கீழ இருக்கும்போது, முழங்கால் லேசா மடங்கியிருக்கணும். முட்டி வலி வராது. || Seat Height: Knee Slightly Bent || list:4
+(gap)
+Number 5, இரவுல light, reflector. தலையில helmet. || Lights, Reflector, Helmet || warn
+[Summary | child riding away freely on a village road]
+Summary. சாயுற பக்கம் திரும்பு. அது தான் balance. || Steer into the Lean || big
+Gear சக்தியை பிரிக்கும். 2 idli, 5 kilometres! || Gears Share Power. 2 Idlis, 5 km! || list
+நீங்க cycle கத்துக்கிட்டப்போ எங்க விழுந்தீங்க? Comment பண்ணுங்க! || Where was Your First Fall? || big
+அடுத்த video-ல கப்பல். ஒரு ஆணி தண்ணியில மூழ்குது. லட்சம் tons கப்பல் மிதக்குது! || Next: A Nail Sinks, a Ship Floats! ||
+Subscribe and Follow பண்ண மறக்காதீங்க. Thank you! || Subscribe & Follow || big

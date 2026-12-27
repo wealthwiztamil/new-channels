@@ -1,0 +1,198 @@
+# title: Mutual Fund Distributor-க்கு எவ்வளவு வருமானம்? | NISM V-A Unit 6
+# desc: NISM Series V-A Unit 6 part 1: distribution channels, ARN and EUIN, trail commission in numbers, the 2026 incentive for new investors, what is not allowed, distributor vs adviser and practice questions.
+# short: 1-7,34-48
+# src: https://www.nism.ac.in/curriculum-mutual-fund-distributors/ ; https://www.freepressjournal.in/business/sebi-extends-deadline-for-new-mf-distributor-incentives-additional-commission-structure-to-start-from-march-1 ; https://www.outlookbusiness.com/news/sebi-scraps-transaction-charges-for-mutual-fund-distributors
+[Hook | coconut tree with one ripe coconut falling each month]
+ஒரு தென்னை மரம் வச்சா, முதல் வருஷம் எதுவும் கிடைக்காது. || Plant a Coconut Tree: Nothing at First || big
+ஆனா அப்புறம்? வருஷா வருஷம் காய்ச்சுட்டே இருக்கும். || Later: Every Year || big
+Mutual fund distributor-ஓட வருமானமும், இதே மாதிரி தான். || A Distributor's Income is Like That || compare
+முதல் மாசம் எவ்வளவு வரும்? 5 years கழிச்சு எவ்வளவு? || Month 1? Year 5? || quiz:?
+(gap)
+உண்மையான calculation போடலாம். மிகைப்படுத்தாம. || Real Numbers, No Hype || big
+This is Jeeva, welcome to Tamil Fintech! || Tamil Fintech || big
+இது ஒரு educational video மட்டும் தான். வருமானத்துக்கு guarantee இல்ல. || Educational Only. No Income Guarantee ||
+NISM Series 5A, Unit 6. Fund distribution. || Unit 6: Distribution || big
+இன்னைக்கு நாம 5 things பார்க்கப் போறோம். || Today: 5 Things || big
+(gap)
+Number 1, யார் யார் விக்கிறாங்க? || Who Sells Funds? || list:1
+(gap)
+Number 2, distributor ஆகுறது எப்படி? || How to Become One || list:2
+(gap)
+Number 3, commission calculation. || Commission Maths || list:3
+(gap)
+Number 4, பண்ண கூடாதது. || What's Not Allowed || list:4
+(gap)
+Number 5, exam questions. || Exam Questions || list:5
+(gap)
+[1 Who | busy street with a bank, a small shop, a phone app]
+Number 1. ஒரு soap வாங்கணும்னா, எங்கெல்லாம் வாங்கலாம்? மளிகை கடை, supermarket, online. || Soap: Shop, Supermarket, Online || compare
+Fund-ம் அதே தான். || Funds are the Same || big
+(gap)
+தனி நபர்கள். உங்க ஊர்ல இருக்கிற distributor. || Individual Distributors || list:1
+(gap)
+Banks. || Banks || list:2
+(gap)
+பெரிய distribution companies. || National Distributors || list:3
+(gap)
+Stock exchange platform, online apps. || Exchange Platforms, Apps || list:4
+(gap)
+அப்புறம் நேரா fund house கிட்டயே. இது direct plan. || Direct from the Fund House || list:5
+Direct plan-ல commission இல்ல. அதனால expense கம்மி. || Direct: No Commission, Lower Expense || tick
+[2 Become | desk with certificate, card and a pen]
+Number 2. Distributor ஆகணும்னா, 4 steps. || Become One: 4 Steps || big
+(gap)
+Step 1, NISM Series 5A exam pass. 100 questions, 50 marks. || Pass NISM V-A || list:1
+(gap)
+Step 2, AMFI-ல register பண்ணி, ARN வாங்கணும். AMFI Registration Number. || Get an ARN from AMFI || list:2
+(gap)
+Step 3, KYD. Know Your Distributor. உங்க அடையாளம், address சரிபார்ப்பு. || KYD Check || list:3
+(gap)
+Step 4, ஒவ்வொரு fund house-ஓடயும் empanel ஆகணும். || Empanel with Fund Houses || list:4
+ARN, ஒரு வண்டி number plate மாதிரி. அது இல்லாம road-ல போக முடியாது. || ARN = Number Plate || compare
+ARN 3 years-க்கு செல்லும். Renew பண்ணும்போது, certificate-ம் செல்லுபடியா இருக்கணும். || Valid 3 Years, then Renew || tick
+[EUIN | office with many staff wearing numbered badges]
+ஒரு company-ல 20 staff விக்கிறாங்க. ARN ஒண்ணு தான். எந்த staff வித்தார்-னு எப்படி தெரியும்? || 1 ARN, 20 Staff. Who Sold it? || quiz:EUIN
+(gap)
+EUIN. ஒவ்வொரு staff-க்கும் தனி number. || EUIN: a Number for Each Person || big
+ARN, bus number. EUIN, driver-ஓட badge. || ARN = Bus, EUIN = Driver's Badge || compare
+தப்பா வித்திருந்தா, EUIN வச்சு அந்த ஆளை கண்டுபிடிச்சிடலாம். || Mis-selling can be Traced || tick
+[3 Commission | coins dripping slowly from a tap into a jar]
+Number 3. Commission. இது ரெண்டு வகைனு முன்னாடி சொல்லுவாங்க. || Commission || big
+Upfront. வித்த உடனே மொத்தமா. இது இப்போ கிடையாது! SEBI தடை பண்ணிடுச்சு. || Upfront: Banned || warn
+Trail. Customer எவ்வளவு நாள் இருக்காரோ, அவ்வளவு நாளும் கொஞ்சம் கொஞ்சமா. || Trail: as Long as the Customer Stays || big
+ஏன் இப்படி? முன்னாடி, commission-க்காக customer-ஐ fund மாத்திட்டே இருந்தாங்க. || Why? To Stop Needless Switching || flow
+இப்போ customer நீண்ட நாள் இருந்தா தான் distributor-க்கும் லாபம். ரெண்டு பேரும் ஒரே படகுல! || Both in the Same Boat! || tick
+[Maths | calculator with a client list]
+Calculator! Trail 0.8%-னு ஒரு உதாரணம். Fund-க்கு fund மாறும். || Example: 0.8% Trail a Year || big
+ஒரு customer, 1 lakh rupees போட்டிருக்கார். ஒரு வருஷத்துக்கு? || ₹1 Lakh × 0.8% = ? || quiz:₹800
+(gap)
+800 rupees. மாசத்துக்கு சுமார் 67 rupees. || ₹800 a Year = ₹67 a Month || calc:100000*0.008=800
+அவ்வளவு தானா-னு தோணும். தென்னை மரம் ஞாபகம் வச்சுக்கோங்க. || Just That? Remember the Tree || compare
+50 customers, ஒவ்வொருத்தரும் மாசம் 3,000 rupees SIP. || 50 Customers × ₹3,000 SIP || big
+மாசம் 1 lakh 50 thousand வருது. வருஷத்துக்கு 18 lakh. || ₹1.5 Lakh a Month, ₹18 Lakh a Year || calc:50*3000*12=1800000
+முதல் வருஷ கடைசியில, 18 lakh. Trail, 14,400. மாசத்துக்கு 1,200 rupees தான்! || End of Year 1: ₹1,200 a Month || calc:1800000*0.008/12=1200
+5 years-ல, வளர்ச்சி இல்லாம பார்த்தாலும், 90 lakh. || Year 5: ₹90 Lakh, No Growth || calc:18*5=90
+90 lakh-ல 0.8%, 72,000. மாசத்துக்கு 6,000 rupees. || ₹72,000 a Year = ₹6,000 a Month || calc:9000000*0.008/12=6000
+1 crore AUM இருந்தா, மாசம் சுமார் 6,667. || ₹1 Crore AUM = ₹6,667 a Month || calc:10000000*0.008/12=6667
+Shortcut. AUM crore into 6,667. 3 crore-னா, 20,000. || ₹3 Crore = ₹20,000 a Month || calc:3*6666.67=20000
+அப்போ, சீக்கிரம் பணக்காரர் ஆகுற வழி இல்ல இது. மெதுவா வளர்ற வேலை. || Not Get Rich Quick. A Slow Tree || big
+இதுல GST, வரி, உங்க செலவு எல்லாம் கழிக்கணும்-ங்கிறதையும் மறக்காதீங்க. || Minus Tax and Expenses || warn
+[New 2026 | small gift box with a two thousand tag]
+2026-ல ஒரு புது விஷயம் வந்திருக்கு. || New in 2026 || big
+முதல் முறையா mutual fund-க்கு வர்றவங்களை கொண்டு வந்தா, extra commission. || Extra for First Time Investors || big
+யாருக்கு? 2 groups. || For Whom? 2 Groups || big
+(gap)
+First, சின்ன ஊர்கள்ல இருந்து வர்ற புது investors. B 30-னு சொல்லுவாங்க. பெரிய 30 cities-ஐ தவிர மத்த ஊர்கள். || New Investors Beyond the Top 30 Cities || list:1
+(gap)
+Second, எந்த ஊரா இருந்தாலும், புது பெண் investors. || New Women Investors, Any City || list:2
+எவ்வளவு? முதல் முதலீட்டுல 1%. அதிகபட்சம் 2,000 rupees. || 1% of the First Investment, Max ₹2,000 || big
+SIP-னா, முதல் வருஷம் போடுற மொத்த தொகையில 1%. || SIP: 1% of the First Year's Total || big
+ஒரு condition. அவங்க குறைஞ்சது 1 year இருக்கணும். || Must Stay at Least 1 Year || warn
+Calculation. ஒரு அக்கா மாசம் 5,000 SIP ஆரம்பிக்கிறாங்க. 60,000-ல 1%, 600 rupees. || 5,000 × 12 × 1% = ₹600 || calc:5000*12*0.01=600
+இன்னொருத்தர் 3 lakh மொத்தமா. 1%, 3,000. ஆனா கிடைக்கிறது? || ₹3 Lakh × 1% = ₹3,000. Paid? || quiz:₹2,000
+(gap)
+2,000 தான். Limit! || Capped at ₹2,000 || tick
+சின்ன ஊர், அதோட பெண். ரெண்டு முறை கிடைக்குமா? கிடைக்காது. ஒரு முறை தான். || Small Town AND Woman: Only Once || warn
+[Gone | old receipt with a line struck through]
+பழைய books-ல இருக்கிற ஒண்ணை மறந்துடுங்க. Transaction charge. || Old Books: Transaction Charge || big
+10,000 rupees-க்கு மேல போட்டா, 100, 150 rupees பிடிப்பாங்க-னு இருக்கும். || ₹100, ₹150 on ₹10,000+ ||
+2025 August-ல அதை SEBI எடுத்துடுச்சு. || Removed in August 2025 || warn
+Exam-க்கு போறதுக்கு முன்னாடி, NISM website-ல latest workbook-ஐ பாருங்க. || Check the Latest NISM Workbook || tick
+[4 Not allowed | three red stop signs on a desk]
+Number 4. பண்ண கூடாத 5 things. || Not Allowed: 5 Things || big
+(gap)
+First, guarantee return-னு சொல்றது. || Promise a Return || warn
+(gap)
+Second, உங்க commission-ல பங்கு கொடுக்கிறேன்-னு சொல்றது. Rebating. || Share Commission (Rebating) || warn
+(gap)
+Third, காலி form-ல கையெழுத்து வாங்குறது. || Blank Signed Forms || warn
+(gap)
+Fourth, customer பணத்தை உங்க account-ல வாங்குறது. பணம் நேரா fund-க்கு தான் போகணும். || Take Money into Your Account || warn
+(gap)
+Fifth, customer-க்கு பொருந்தாத fund-ஐ விக்கிறது. Mis-selling. || Sell an Unsuitable Fund || warn
+[Customers | notebook with fifty small names]
+50 customers எப்படி கிடைப்பாங்க? அது தான் எல்லாருக்கும் பயம். || Where do 50 Customers Come From? || big
+ஒரு வாரத்துக்கு ஒரு புது family. அவ்வளவு தான். || One New Family a Week || flow
+வருஷத்துக்கு 52 weeks. 52 families! || 52 Weeks = 52 Families || calc:52*1=52
+முதல் சந்திப்புல எதுவும் விக்காதீங்க. 3 questions மட்டும் கேளுங்க. || First Meeting: Sell Nothing, Ask 3 || big
+(gap)
+இந்த பணம் எதுக்கு? || What is it For? || list:1
+(gap)
+எப்போ வேணும்? || When Do You Need it? || list:2
+(gap)
+இது பாதியா குறைஞ்சா, தூக்கம் வருமா? || If it Halves, can You Sleep? || list:3
+இந்த 3 பதிலும் தெரிஞ்சா, எந்த வகை fund பொருந்தும்-னு தானா தெரிஞ்சிடும். || The Answers Choose the Type || tick
+[Fall | umbrella held over a worried customer]
+Market 20% விழும்போது, உங்க உண்மையான வேலை ஆரம்பிக்கும். || Market Falls 20%: Your Real Job Starts || big
+Customer phone பண்ணுவார். எல்லாத்தையும் வித்துடவா? || "Shall I Sell Everything?" || quiz:?
+(gap)
+பதில். Sir, உங்க goal எப்போ? இன்னும் 12 years இருக்குல்ல? Goal மாறலனா, plan-ம் மாத்த வேண்டாம். || "Goal Unchanged? Plan Unchanged" || tick
+மழை பெய்யும்போது குடை கொடுக்கிறவர் தான், ஞாபகத்துல நிப்பார். || They Remember Who Held the Umbrella || compare
+Calculation. 200 customers இருந்து, பயத்துல 40 customers வெளிய போனா, உங்க வருமானமும் 20% போகும். || 40 of 200 Leave = 20% of Income Gone || calc:40/200*100=20
+[Growth | small tree growing across three frames]
+அதே 90 lakh உதாரணத்தை, 10% வளர்ச்சியோட பார்த்தா? || With 10% Growth a Year? || big
+மாசம் 1.5 lakh SIP, 5 years, சுமார் 1 crore 16 lakh. || ₹1.5 Lakh a Month, 5 Years ≈ ₹1.16 Crore || calc:1.5*((1+0.1/12)**60-1)/(0.1/12)=116.2
+Trail, மாசம் சுமார் 7,750. || Trail ≈ ₹7,750 a Month || calc:11620000*0.008/12=7747
+10 years-னா? சுமார் 3 crore 7 lakh. மாசம் சுமார் 20,500. || 10 Years: ₹3.07 Crore ≈ ₹20,500 a Month || calc:1.5*((1+0.1/12)**120-1)/(0.1/12)=307.3
+10%-ங்கிறது ஒரு கற்பனை. Market குறையவும் செய்யும். || 10% is Only an Assumption || warn
+பாருங்க, முதல் வருஷம் 1,200. பத்தாவது வருஷம் 20,500. அது தான் தென்னை மரம்! || ₹1,200 → ₹20,500: the Coconut Tree! || big
+[Vs | two desks: a shop counter and a doctor's table]
+Distributor, investment adviser. ரெண்டும் ஒண்ணா? || Distributor = Adviser? || quiz:No
+(gap)
+இல்ல. Distributor, medical shop மாதிரி. பொருளை விளக்கி கொடுப்பார். வருமானம் company கிட்ட இருந்து. || Distributor: Pharmacy, Paid by the Company || compare
+Adviser, doctor மாதிரி. உங்களை பார்த்து, உங்களுக்காக plan போடுவார். Fees நீங்க கொடுப்பீங்க. || Adviser: Doctor, Paid by You || compare
+Adviser ஆக, SEBI registration வேணும். NISM 10A, 10B exams. || Adviser: SEBI Registration, 10A + 10B || big
+ஒரே customer-க்கு, ரெண்டு வேலையும் சேர்த்து பண்ண கூடாது. || Not Both for the Same Customer || warn
+[Day | wall clock with a distributor's daily tasks]
+ஒரு distributor-ஓட ஒரு நாள் எப்படி இருக்கும்? || A Day in the Life || big
+(gap)
+காலை 9 AM. Market news இல்ல. நேத்து வந்த customer mails. || 9 AM: Customer Mails, not Market News || list:1
+(gap)
+11 AM. ஒரு review meeting. Goal எவ்வளவு தூரம் வந்திருக்கு? || 11 AM: a Review Meeting || list:2
+(gap)
+2 PM. Orders. 3 PM cut off-க்கு முன்னாடி எல்லாம் போகணும். || 2 PM: Orders Before the 3 PM Cut-off || list:3
+(gap)
+4 PM. Paper வேலை. KYC, nominee, form. || 4 PM: KYC, Nominee, Forms || list:4
+(gap)
+6 PM. ஒரு புது family-ஐ சந்திக்கிறது. || 6 PM: Meet a New Family || list:5
+பாருங்க. இதுல "எந்த share ஏறும்"-ங்கிற வேலையே இல்ல! || No "Which Share will Rise" Anywhere! || big
+இது பணத்தோட வேலை இல்ல. மனுஷங்களோட வேலை. || It's a People Job || big
+[Cost | small notebook of monthly expenses]
+செலவும் பார்க்கணும். மாசம் எவ்வளவு ஆகும்? || The Costs || big
+Phone, internet, 1,000. பயணம், 2,000. Software, 500. || ₹1,000 + ₹2,000 + ₹500 || calc:1000+2000+500=3500
+மாசம் 3,500. முதல் வருஷ trail 1,200 தான்! || Costs ₹3,500, Trail ₹1,200 in Year 1 || compare
+அதாவது முதல் வருஷம் கையில இருந்து போகும். மாசம் 2,300. || First Year: −₹2,300 a Month || calc:3500-1200=2300
+அதனால, வேலையை விட்டுட்டு இதுல குதிக்காதீங்க. Part time-ஆ ஆரம்பிங்க. || Don't Quit Your Job. Start Part Time || warn
+எப்போ செலவை தாண்டும்? Trail 3,500 வர, AUM சுமார் 52 lakh வேணும். || Break Even AUM: about ₹52.5 Lakh || calc:3500*12/0.008/100000=52.5
+50 customers, மாசம் 3,000-னா, 3 years-ல அங்க வந்துடலாம். || 50 SIPs of ₹3,000: about 3 Years || calc:52.5/18=2.9
+இது தான் யாரும் சொல்லாத உண்மையான கணக்கு! || The Sum Nobody Shows You! || big
+[5 Questions | quiz cards fanned on a table]
+Number 5. Exam questions. Pause பண்ணி பதில் சொல்லுங்க. || Exam Time! || big
+(gap)
+Question 1. ARN யார் கொடுக்கிறாங்க? SEBI, AMFI, NISM. || Q1. Who Issues the ARN? || quiz:AMFI
+(gap)
+AMFI. || AMFI || tick
+(gap)
+Question 2. எந்த commission தடை பண்ணப்பட்டது? || Q2. Which Commission is Banned? || quiz:Upfront
+(gap)
+Upfront. || Upfront || tick
+(gap)
+Question 3. ஒரு staff-ஐ அடையாளம் காட்டுற number? || Q3. Identifies the Employee? || quiz:EUIN
+(gap)
+EUIN. || EUIN || tick
+(gap)
+Question 4. AUM 2 crore, trail 0.6%. ஒரு வருஷத்துக்கு? || Q4. ₹2 Crore, 0.6% Trail? || quiz:₹1.2 Lakh
+(gap)
+1 lakh 20 thousand. மாசத்துக்கு 10,000. || ₹1,20,000 a Year || calc:20000000*0.006=120000
+(gap)
+Question 5. Customer கேட்டார்னு, commission-ல பாதி திருப்பி கொடுக்கலாமா? || Q5. Can You Rebate Half? || quiz:No
+(gap)
+கூடாது. || Not Allowed || tick
+[Close | grown coconut trees at sunset, one person watering a sapling]
+Summary. ARN bus. EUIN badge. Trail தென்னை மரம். || Bus, Badge, Coconut Tree || list
+1 crore, 0.8%. மாசம் சுமார் 6,667. || ₹1 Crore ≈ ₹6,667 a Month || big
+Customer நல்லா இருந்தா தான், மரம் காய்க்கும். || The Customer's Growth is Your Fruit || big
+இது educational video மட்டும் தான். முதலீடு பண்றதுக்கு முன்னாடி, SEBI registered adviser கிட்ட கேளுங்க. || Educational Only. Consult a SEBI Registered Adviser ||
+Part time-ஆ இதை பண்ண யோசிக்கிறீங்களா? Yes, no comment பண்ணுங்க. || Would You Do it Part Time? || big
+அடுத்த video-ல, Unit 6 part 2. தப்பா வித்தா என்ன தண்டனை? ஒரு உண்மையான மாதிரி கதை. || Next: Mis-selling, a Case Story ||
+Subscribe and Follow பண்ண மறக்காதீங்க. Thank you! || Subscribe & Follow || big

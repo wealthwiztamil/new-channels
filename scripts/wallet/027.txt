@@ -1,0 +1,96 @@
+# title: Your Car is Gone, and You Still Owe $4,000. Gap Insurance Explained
+# desc: What gap insurance covers and doesn't, a worked total loss example, dealer price vs insurer price, who needs it, when to cancel for a refund, leases, and how to challenge a low total loss offer. Educational only.
+# short: 1-7,10-24
+# src: https://www.consumerfinance.gov/ask-cfpb/what-is-guaranteed-asset-protection-gap-insurance-en-797/
+[Hook | empty parking space with broken glass on the ground]
+Tuesday, eight A M. Marcus walks out to his car. It's gone. Stolen. || Stolen Overnight || big
+He has full coverage. So he's calm. || Full Coverage. He's Calm || compare
+Insurance pays twenty one thousand dollars. That's what the car was worth. || Insurance Pays: $21,000 || big
+His loan is twenty five thousand. || Loan Balance: $25,000 || big
+So now he has no car. And a four thousand dollar bill for it. || $25,000 − $21,000 = $4,000 || calc:25000-21000=4000
+For about the price of a pizza a month, that could have been zero. || A Pizza a Month Could Fix it || tick
+This is Jeeva, welcome to Wallet and Wall Street. Education only, not insurance advice. || Wallet & Wall Street || big
+[Why | hole between two cliffs]
+Car insurance pays what the car is worth today. Not what you paid. Not what you owe. || Pays Today's Value, not Your Loan || big
+And a new car loses value faster than most loans go down. || Value Falls Faster than the Loan || flow
+That space in between is the gap. || The Space = the GAP || big
+Gap insurance is a small bridge over that hole. That's all it is. || Gap Insurance = a Small Bridge || compare
+[Full | total loss worksheet with four lines]
+Let's do Marcus's paperwork properly, because there's one more number. The deductible. || One More Number: the Deductible || big
+The car is worth twenty one thousand five hundred. His deductible is five hundred. So he gets twenty one thousand. || $21,500 − $500 = $21,000 || calc:21500-500=21000
+Gap pays the loan minus the car's value. Thirty five hundred. || $25,000 − $21,500 = $3,500 || calc:25000-21500=3500
+Some policies also cover the deductible. Some don't. Ask that exact question. || Deductible Covered? ASK || warn
+[Not | list with five red crosses]
+What gap doesn't do. || What it doesn't Do || big
+It doesn't buy you a new car. It pays the lender, not you. || Pays the Lender, not You || list:1
+It doesn't cover payments you missed, or late fees. || No Missed Payments, Late Fees || list:2
+It often doesn't cover old debt you rolled in from your last car. || Often Not Rolled-In Debt || list:3
+It doesn't fix the engine. That's a warranty. || Not a Warranty || list:4
+And it only works if you have comprehensive and collision coverage. || Needs Full Coverage || list:5
+[Who | four car keys with colored tags]
+So who needs it? || Who Needs it? || big
+(gap)
+You put less than twenty percent down. || Under 20% Down || list:1
+(gap)
+Your loan is sixty months or longer. || 60+ Month Loan || list:2
+(gap)
+You drive a lot. Miles kill value. || High Mileage || list:3
+(gap)
+You lease. Though many leases already include it. Check before you pay twice. || Leasing? may be Included || list:4
+Who doesn't? If you owe less than the car is worth, you have no gap. || Owe Less than its Worth? Skip it || tick
+[Price | dealer desk with a finance form, phone with an insurer app]
+Now, the price. This is where people get hurt. || The Price Trap || warn
+At the dealer, gap can cost six hundred to a thousand dollars. And it's often added to the loan. || Dealer: about $600 to $1,000 || compare
+So you pay interest on your insurance. Eight hundred, at seven percent, for seventy two months, is about nine hundred eighty two. || $800 Becomes $982 || calc:800*0.07/12/(1-(1+0.07/12)**-72)*72=982
+From your own car insurer, it's often around fifty to a hundred dollars a year. || Your Insurer: about $50 to $100 a Year || compare
+Need it for three years? Say two hundred twenty five total. || 3 Years × $75 = $225 || calc:3*75=225
+Same bridge. Four times the toll. || Same Bridge, 4× the Toll || calc:982/225=4.4
+Prices vary, so make two calls before you sign. || 2 Calls Before You Sign || tick
+Your credit union may sell it too. Often cheaper than the dealer. || Try a Credit Union || tick
+[Pressure | salesman tapping a line on a form]
+At the dealer, you may hear, the bank requires it. || "The Bank Requires it" || warn
+Ask to see that in writing, in the loan contract. Usually, it's optional. || "Show Me in Writing" || tick
+And check the form before you sign. Gap, paint protection, and tire plans can sit quietly in the total. || Check for Quiet Add-ons || warn
+[Cancel | calendar with a refund stamp]
+Here's a part almost nobody uses. You can cancel. || You can CANCEL || big
+Once your loan drops below the car's value, the bridge has no hole under it. || No Hole? No Bridge Needed || flow
+Bought it from an insurer? Just drop it. || Insurer: Just Drop it || list:1
+Paid the dealer up front? You may get back the unused part. || Dealer: Ask for the Unused Part || list:2
+Eight hundred for seventy two months. Cancel after thirty. Forty two are unused. || 72 − 30 = 42 Months Unused || calc:72-30=42
+About four hundred sixty seven dollars. Minus any fee. || $800 × 42 ÷ 72 = $467 || calc:800*42/72=466.7
+Refinanced, sold the car, or paid it off early? Same thing. Ask. Nobody will call you. || Sold or Refinanced? Ask for it || tick
+[Check | phone showing car value beside a loan statement]
+How do you know when? Twice a year, compare two numbers. || Compare 2 Numbers Twice a Year || big
+Your loan payoff amount, from your lender. || Payoff Amount || list:1
+Your car's trade in value, from two pricing sites. || Trade-in Value, 2 Sites || list:2
+If the second is bigger, you've crossed the bridge. || Value > Loan? You've Crossed || tick
+[Low | adjuster's letter with a low number and photos of similar cars]
+One more tool, even without gap. || One More Tool || big
+If your car is totaled, the first offer isn't always final. || First Offer isn't Always Final || big
+Ask for the report. Check the trim, the miles, the options. || Check Trim, Miles, Options || list:1
+Find three similar cars for sale near you, with prices. || 3 Similar Cars Near You || list:2
+Add receipts for new tires or a new transmission. || Receipts for Big Repairs || list:3
+Marcus finds that they missed his upgraded trim. The offer goes up nine hundred. || +$900 for the Right Trim || compare
+That shrinks the gap for free. || Shrinks the Gap for Free || tick
+And ask if they pay sales tax and title fees. In many states, they should. || Ask About Sales Tax, Title Fees || tick
+[During | car payment calendar still running]
+While you wait for the money, keep making the car payment. || Keep Paying the Loan! || warn
+It feels unfair. But two missed payments can cost your credit more than the car did. || Missed Payments Hurt Your Credit || warn
+[Example two | two buyers with different down payments at the same lot]
+Let's test two buyers. Same car, thirty two thousand dollars. || 2 Buyers, Same $32,000 Car || big
+Ana puts down six thousand four hundred. That's twenty percent. She borrows twenty five six. || Ana: 20% Down → Borrows $25,600 || calc:32000*0.80=25600
+Ben puts down nothing, and rolls in two thousand from his old car. He borrows thirty four thousand. || Ben: $0 Down + $2,000 Old Debt → $34,000 || calc:32000+2000=34000
+A year later, the car is worth about twenty five six. || After a Year: Worth $25,600 || calc:32000*0.80=25600
+Ana still owes about twenty one thousand. No gap. She can skip the insurance. || Ana Owes about $21,000: No Gap || tick
+Ben owes about twenty nine thousand six hundred. His gap is four thousand dollars. || Ben Owes about $29,600: $4,000 Gap || calc:29600-25600=4000
+And two thousand of that may not even be covered, because it came from the old car. || $2,000 May Not be Covered || warn
+Same car. Two completely different risks. || Same Car, Different Risk || compare
+So before you ask, how much is gap insurance, ask, why do I have a gap? || First Ask: WHY Do I Have a Gap? || big
+[Better | bigger down payment closing the hole]
+And the best gap insurance? Not having a gap. || Best: No Gap at All || big
+Twenty percent down. A shorter loan. A car that's two or three years old. || 20% Down, Shorter Loan, Used Car || list
+[Close | Marcus with a used car and a small smile]
+Small bridge. Small price. For a short time. || Small Bridge, Short Time || big
+Go look. Are you above water, or under? Tell me below. || Above Water or Under? || big
+Next time, how much life insurance do you actually need? Not ten times your salary. Let's build the real number. || Next: Your Life Insurance Number ||
+Subscribe, and I'll see you there. || Subscribe || big

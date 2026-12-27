@@ -1,0 +1,13 @@
+# title: Loan Part 6: Guarantor risk
+# note: education only; figures are examples
+[Scene | phone, notebook and coins on a wooden desk]
+Friend loan-க்கு guarantor கையெழுத்து போட்டீங்களா? இதை கேளுங்க. || Signed as a Guarantor? || big
+Friend கட்டலனா, bank உங்க கிட்ட வரும். || Friend doesn't Pay → Bank Comes to You || warn
+முழு பணத்துக்கும் நீங்க பொறுப்பு. பாதிக்கு இல்ல! || Responsible for All of it! || big
+அதோட, உங்க CIBIL score-ம் அடி வாங்கலாம். || Your CIBIL can Fall Too || list:1
+நாளைக்கு நீங்க home loan கேட்டா, இந்த loan-ஐயும் கணக்குல எடுப்பாங்க. || It can Reduce Your Own Loan || list:2
+Example, உங்க EMI limit 20,000. Friend loan EMI 8,000. || Your Limit ₹20,000, Friend's EMI ₹8,000 || 
+Bank உங்களுக்கு 12,000 தான் பார்க்கலாம். || ₹20,000 − ₹8,000 = ₹12,000 || calc:20000-8000=12000
+கையெழுத்து போடுறதுக்கு முன்னாடி ஒரே question. இந்த கடனை நானே கட்ட முடியுமா? || Could I Pay this Loan Myself? || big
+முடியாதுனா, அன்பா மறுத்துடுங்க. நட்பும் பிழைக்கும், பணமும் பிழைக்கும். || Say No Kindly. Save Both || tick
+இதை ஒரு friend-க்கு அனுப்புங்க. Tamil Fintech-ஐ follow பண்ணுங்க. || Follow Tamil Fintech || big

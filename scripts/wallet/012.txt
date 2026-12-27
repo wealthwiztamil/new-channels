@@ -1,0 +1,84 @@
+# title: 5 Health Plan Words That Decide Your Bill
+# desc: Premium, deductible, copay, coinsurance and out-of-pocket maximum, with one hospital bill worked out step by step, and 2027 limits. Educational only.
+# short: 1-6,18-29
+# src: https://www.healthcare.gov/glossary/out-of-pocket-maximum-limit/ ; https://www.insurance.wa.gov/insurance-resources/health-insurance/health-insurance-coverage/out-pocket-costs
+[Hook | hospital wristband beside a stack of bills]
+A broken leg. The hospital bill says, forty thousand dollars. || Hospital Bill: $40,000 || big
+One person pays six thousand. Another, with the same leg, pays two thousand. || Pays $6,000 vs $2,000 || compare
+The difference is five words on a card they never read. || 5 Words on a Card || big
+Learn them once, and no health plan can confuse you again. || Learn Them Once || 
+This is Jeeva, welcome to Wallet and Wall Street. || Wallet & Wall Street || big
+Education only, not medical or insurance advice. Plans differ, so check yours. || Education Only || 
+[Words | five key tags on hooks]
+Let's use one picture. A theme park. || Picture a Theme Park || big
+(gap)
+Word one, premium. The entry ticket. You pay it every month, even if you never ride anything. || Premium = the Entry Ticket || list:1
+(gap)
+Word two, deductible. The amount you pay for rides yourself, before the park starts helping. || Deductible = You Pay First || list:2
+(gap)
+Word three, copay. A small fixed price at certain booths. Thirty dollars for a doctor visit, say. || Copay = a Fixed Price || list:3
+(gap)
+Word four, coinsurance. After the deductible, you split the price. You pay twenty percent, the plan pays eighty. || Coinsurance = You Split it || list:4
+(gap)
+Word five, out of pocket maximum. The most you can spend on covered rides in a year. After that, they're free. || Out-of-Pocket Max = the Ceiling || list:5
+Ticket, first, fixed, split, ceiling. || Ticket → First → Fixed → Split → Ceiling || flow
+[Bill | long hospital bill being folded in sections]
+Now let's shrink that forty thousand dollar bill. Real order, step by step. || Shrink the Bill || big
+Step one. The plan has a negotiated price. Forty thousand becomes twenty five thousand. That's called the allowed amount. || Allowed Amount: $25,000 || compare
+Step two. Your deductible is two thousand. You pay that. || You Pay: $2,000 || 
+Twenty three thousand is left. || $25,000 − $2,000 = $23,000 || calc:25-2=23
+Step three. Coinsurance. Twenty percent of twenty three thousand is forty six hundred. || $23,000 × 20% = $4,600 || calc:23000*0.20=4600
+So you'd owe two thousand, plus forty six hundred. Sixty six hundred. || $2,000 + $4,600 = $6,600 || calc:2000+4600=6600
+Step four. The ceiling. Your plan's maximum is six thousand. So you stop at six. || Ceiling: $6,000. Stop || big
+And for the rest of that year, covered in network care costs you nothing more. || Rest of the Year: $0 || tick
+[Ceiling | glass ceiling with a number on it]
+How high can that ceiling be? There's a federal limit, and it just moved. || How High is the Ceiling? || big
+For 2026, it was ten thousand six hundred for one person. || 2026: $10,600 || compare
+For 2027, it's twelve thousand. For a family, twenty four thousand. || 2027: $12,000, Family $24,000 || big
+That's a fourteen hundred dollar jump in one year. || $12,000 − $10,600 = $1,400 || calc:12000-10600=1400
+Your plan can be lower. And for 2027, some bronze and catastrophic plans are allowed to go higher. So read the number. || Some 2027 Plans can be Higher || warn
+Three things never count toward it. Your premium, care that isn't covered, and most out of network bills. || Doesn't Count: Premium, Uncovered, Out of Network || warn
+[Choose | two plan cards side by side on a table]
+So which plan is cheaper? Don't compare premiums. Compare years. || Compare Years, Not Premiums || big
+Plan A. Two hundred fifty a month, and an eight thousand dollar maximum. || Plan A: $250, Max $8,000 || compare
+Plan B. Four hundred fifty a month, and a three thousand dollar maximum. || Plan B: $450, Max $3,000 || compare
+In a healthy year, A costs three thousand. B costs fifty four hundred. || Good Year: $3,000 vs $5,400 || calc:250*12=3000
+In a terrible year, A costs three thousand plus eight. Eleven thousand. || Bad Year A: $11,000 || calc:3000+8000=11000
+B costs fifty four hundred plus three. Eighty four hundred. || Bad Year B: $8,400 || calc:5400+3000=8400
+So A wins the good year by twenty four hundred. B wins the bad year by twenty six hundred. || A: +$2,400 Good. B: +$2,600 Bad || compare
+That's the whole game. How likely is a bad year, and could you survive it? || Could You Survive the Bad Year? || big
+If you have a surgery planned, a baby coming, or expensive medicine, run the bad year first. || Surgery, Baby, Medicine: Run the Bad Year || tick
+[HSA | small savings jar with a medical cross]
+Some high deductible plans unlock a health savings account. An H S A. || HSA || big
+Money goes in before tax, grows without tax, and comes out without tax for medical costs. || No Tax In, Growing, or Out || list
+For 2027, the limit is forty five hundred for one person, and nine thousand for a family. || 2027 Limit: $4,500 / $9,000 || big
+Put in four thousand, in the twenty two percent bracket, and you save eight hundred eighty in federal income tax. || $4,000 × 22% = $880 || calc:4000*0.22=880
+[Order | calendar pages from January to December]
+Here's a strange trick of timing. Deductibles usually reset every January. || Resets Every January || big
+Say you've already hit your ceiling in October. A knee scan you need costs you nothing in November. || October Ceiling → November Scan: $0 || tick
+Wait until January, and the same scan could cost you two thousand. || January: up to $2,000 || warn
+So once you've met your deductible, ask your doctor what makes sense to do this year. || Deductible Met? Ask What to Do This Year || tick
+[Surprise | emergency room entrance at night]
+What about emergencies? You can't check a network from an ambulance stretcher. || Emergencies || big
+Federal rules protect you from most surprise out of network bills for emergency care. || Protected from Most Surprise Bills || tick
+Ground ambulances are a common gap. So if you get one of those bills, ask questions before you pay. || Ground Ambulance: a Common Gap || warn
+Never delay a real emergency over a bill. Get care first. || Emergency? Get Care First || big
+[Family | family of four at a dinner table]
+One more, for families. There are often two ceilings. One for each person, and one for everyone. || Families: Two Ceilings || big
+So one very sick child doesn't have to use up the whole family limit before the plan pays in full. || One Person's Ceiling Counts Alone || tick
+[Traps | doctor's office door with a small network sign]
+Three expensive mistakes. || 3 Expensive Mistakes || big
+(gap)
+One. Asking, do you take my insurance? The better question is, are you in network for my exact plan? || "In Network for My Exact Plan?" || list:1
+(gap)
+Two. Skipping free care. Most plans cover many preventive visits and screenings at no cost, in network. || Preventive Care: Often $0 || list:2
+(gap)
+Three. Paying the first bill you see. Wait for the explanation of benefits, and match the two. || Match the Bill with the EOB || list:3
+If they don't match, call. Ask for an itemized bill. Mistakes happen. || Ask for an Itemized Bill || tick
+And if you can't pay, ask the hospital about financial assistance before it goes to collections. || Ask About Financial Assistance || tick
+[Close | card with five words circled, calm morning]
+Ticket, first, fixed, split, ceiling. Five words. || Ticket, First, Fixed, Split, Ceiling || big
+Take out your card, and find your ceiling tonight. || Find Your Ceiling Tonight || tick
+Which word confused you most, before today? || Which Word Confused You? || big
+Next time, umbrella insurance. A million dollars of protection, for about the price of a streaming plan. || Next: Umbrella Insurance || 
+Subscribe, and I'll see you there. || Subscribe || big

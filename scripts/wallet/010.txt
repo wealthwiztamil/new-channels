@@ -1,0 +1,88 @@
+# title: Balance Transfers: When a $150 Fee Saves You $700
+# desc: The 0% balance transfer math, fee vs interest, the payoff schedule, and five ways it goes wrong. Example terms. Educational only.
+# short: 1-5,9-19
+# src: https://www.consumerfinance.gov/ask-cfpb/
+[Hook | two credit cards with an arrow between them]
+You owe five thousand dollars at twenty two percent. A new card says, move it here, zero percent. || $5,000 at 22% → 0%? || big
+It sounds like a trick. Sometimes it's a gift. Sometimes it's a trap with a bow on it. || Gift or Trap? || big
+The difference is about four minutes of math. || 4 Minutes of Math || 
+Let's do it. This is Jeeva, welcome to Wallet and Wall Street. || Wallet & Wall Street || big
+Education only. Terms here are examples, so read your own offer. || Education Only. Example Terms || 
+[Idea | water being poured from a leaking bucket to a solid one]
+Here's the idea. You move old debt to a new card with a zero percent period. || Move Old Debt to a 0% Card || flow
+During that window, every dollar you pay goes to the debt. Not to interest. || Every Dollar Hits the Debt || big
+Think of a leaking bucket. You can keep pouring faster, or you can fix the leak first. || Pour Faster, or Fix the Leak || compare
+[Math | calculator on a kitchen counter]
+Old card first. Five thousand, at twenty two percent, paying three hundred fifty a month. || Old Card: $350 a Month || 
+It takes about seventeen months, and costs around eight hundred fifty in interest. || 17 Months, $850 Interest || big
+Now the transfer. A three percent fee on five thousand is one hundred fifty. || $5,000 × 3% = $150 || calc:5000*0.03=150
+Your new balance is fifty one fifty. || $5,000 + $150 = $5,150 || calc:5000+150=5150
+At zero percent, with the same three fifty a month, it's gone in fifteen months. || $5,150 ÷ $350 = 15 Months || calc:5150/350=14.7
+Eight fifty, minus one fifty. You keep about seven hundred dollars. || $850 − $150 = $700 Saved || calc:850-150=700
+Same monthly payment. You just stopped paying rent on old purchases. || Same Payment, $700 Better || big
+And if you were only paying two hundred fifty on the old card, the interest would be about thirteen hundred. The saving is even bigger. || Slower Payer = Bigger Saving || compare
+[Break-even | seesaw with a fee on one side]
+When is it not worth it? Compare the fee with the interest you'd pay anyway. || Fee vs Interest || big
+Say you owe eight hundred, and you'd clear it in three months. || Owe $800, Done in 3 Months || 
+Your interest would be about thirty dollars. The three percent fee is twenty four. || $30 Interest vs $24 Fee || calc:800*0.03=24
+You'd save six dollars, and open a new account. Not worth the trouble. || Saves $6. Skip it || warn
+Shortcut. If you can clear the debt in about two months, the fee eats the benefit. || Clear in 2 Months? Skip || big
+[Plan | wall calendar with fourteen boxes ticked]
+If it is worth it, here's the plan that makes it work. || The Plan || big
+Take the full balance, with the fee. Divide by the zero percent months, minus one. || Balance ÷ (0% Months − 1) || big
+With an eighteen month offer, that's fifty one fifty, divided by seventeen. || $5,150 ÷ 17 = $303 || calc:5150/17=302.9
+Three hundred three a month. Set it on autopay the day the transfer lands. || $303 on Autopay || tick
+That spare month is your cushion, for the month life happens. || One Spare Month || 
+[Traps | five small caution cones on a floor]
+Five ways it goes wrong. || 5 Ways it Goes Wrong || big
+(gap)
+One. Late payment. Some cards end the zero percent offer, or add a penalty rate. || Pay Late, Lose the Deal || list:1
+(gap)
+Two. New shopping on the new card. Purchases may not be at zero, and can start charging interest right away. || Shopping on the New Card || list:2
+(gap)
+Three. Missing the transfer window. The offer often covers transfers made in the first sixty to one hundred twenty days. || Miss the Window || list:3
+(gap)
+Four. Stopping payments on the old card too soon. Transfers can take a couple of weeks. || Keep Paying the Old Card || list:4
+Wait until the old balance shows zero. Then check again next month, for leftover interest. || Check for Leftover Interest || tick
+(gap)
+Five. Running the old card back up. This is the big one. || Refilling the Old Card || list:5
+Now you have two debts, and one of them has a countdown. || Two Debts, One Countdown || warn
+[Timeline | row of dates on a wall]
+Let me walk you through a clean transfer, week by week. || A Clean Transfer || big
+(gap)
+Week one. You're approved. You request the transfer, and you keep paying the old card. || Week 1: Request, Keep Paying || list:1
+(gap)
+Week three. The old card shows the transfer. A few dollars of interest are left. You pay them. || Week 3: Clear the Leftover || list:2
+(gap)
+Week four. First payment on the new card, on autopay. You write the last zero percent date on your calendar. || Week 4: Autopay, Mark the End Date || list:3
+(gap)
+Month ten. You check. You should owe less than half. If not, raise the payment now, not in month seventeen. || Month 10: Halfway Check || list:4
+After ten payments of three hundred three, fifty one fifty becomes twenty one twenty. || $5,150 − $3,030 = $2,120 || calc:5150-303*10=2120
+On track. Boring. Perfect. || On Track. Boring. Perfect || tick
+[Limits | card limit dial set below the need]
+Two surprises to expect. You usually can't transfer between cards from the same bank. || Same Bank? Usually No || warn
+And you may not get a high enough limit. If you owe five thousand, and get three, move the part with the highest rate. || Limit Too Low? Move the Highest Rate || tick
+Applying is a hard inquiry, so your score may dip a little at first. || Small Score Dip || 
+But a new limit can lower your overall usage, which may help over time. || Lower Usage May Help || compare
+[Alternatives | three doors in a hallway]
+No good offer? You have other doors. || Other Doors || big
+(gap)
+A personal loan, at say twelve percent, with a fixed end date. || Personal Loan: Fixed End Date || list:1
+Five thousand at twelve percent over eighteen months costs about four hundred ninety in interest. || About $490 Interest || 
+(gap)
+Call your current card, and ask for a lower rate or a hardship plan. || Ask for a Lower Rate || list:2
+(gap)
+A nonprofit credit counselor, if the numbers don't work anywhere. || Nonprofit Counselor || list:3
+Be careful with companies that tell you to stop paying and send them money instead. || "Stop Paying, Pay Us" = Red Flag || warn
+[Why | mirror beside a stack of receipts]
+One honest question before you sign. What created this balance? || What Created the Balance? || big
+If it was one hospital bill, or one bad month, a transfer can finish the story. || One Time Event: Great Tool || tick
+If it's spending more than you earn every month, a transfer just moves the furniture. || Monthly Gap: Fix the Budget First || warn
+Say you're short one hundred a month. In fifteen months, that's fifteen hundred in new debt. || $100 × 15 = $1,500 New Debt || calc:100*15=1500
+Twice what the transfer saved you. || Bigger than the Savings || big
+[Close | old card cut in half beside a closed book]
+So, three numbers decide it. The fee, the interest you'd pay anyway, and the monthly amount that finishes on time. || Fee, Interest, Monthly Amount || list
+If all three make sense, it's a gift. If not, leave the bow on. || Gift, or Leave it || big
+Would you do it? Tell me yes, no, or, I need my calculator. || Yes, No, or Calculator? || big
+Next time, home insurance. Replacement cost against cash value, on the most expensive thing you own. || Next: Home Insurance || 
+Subscribe, and I'll see you there. || Subscribe || big

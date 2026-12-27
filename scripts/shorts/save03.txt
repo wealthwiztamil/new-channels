@@ -1,0 +1,13 @@
+# title: Savings Part 3: FD ladder
+# note: education only; figures are examples
+[Scene | phone, notebook and coins on a wooden desk]
+3 lakh FD போடணும். ஒரே FD-யா, 3 FD-யா? || ₹3 Lakh: 1 FD or 3 FDs? || big
+ஒரே FD போட்டீங்க. 2 months-ல அவசரம். முழு FD-யையும் உடைக்கணும். || One FD: Break it All || warn
+இப்போ ladder. 1 lakh, 1 year. 1 lakh, 2 years. 1 lakh, 3 years. || 1 Lakh Each: 1, 2, 3 Years || calc:1+1+1=3
+நன்மை 1. அவசரம்னா, ஒரு FD-யை மட்டும் உடைச்சா போதும். || Break Only One || list:1
+நன்மை 2. ஒவ்வொரு வருஷமும் 1 lakh கைக்கு வரும். || ₹1 Lakh Free Every Year || list:2
+நன்மை 3. Rate increase ஆனா, புது FD அந்த நல்ல rate-ல போடலாம். || Catch Better Rates || list:3
+ஒவ்வொரு முறை முடியும்போதும், அதை 3 years-க்கு மறுபடியும் போடுங்க. || Each Time: Renew for 3 Years || flow
+படி ஏணி மாதிரி, நிக்காம போயிட்டே இருக்கும். || The Ladder Keeps Moving || compare
+ஒரு bank-ல, 5 lakh வரைக்கும் insurance இருக்கு. அதுக்கு மேலனா, வேற bank-ல பிரிங்க. || Bank Deposits Insured up to ₹5 Lakh || tick
+இதை save பண்ணுங்க. Tamil Fintech-ஐ follow பண்ணுங்க. || Save This || big

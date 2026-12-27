@@ -1,0 +1,221 @@
+# title: உங்க பணம் வர லேட் ஆனா 15% வட்டி! Mutual Fund-ல உங்க 8 உரிமைகள் | NISM V-A Unit 4 Part 1
+# desc: NISM Series V-A Unit 4: legal and regulatory framework. SEBI, AMFI, investor rights, delay interest calculation, SCORES 2.0 and Smart ODR complaint steps, practice questions.
+# short: 1-6,33-48
+# src: https://scores.sebi.gov.in/faqs ; https://investor.sebi.gov.in/pdf/investor-charter/mf_amc_amfi.pdf ; https://www.nism.ac.in/curriculum-mutual-fund-distributors/
+[Hook | wall clock and an empty bank passbook line]
+Fund-ஐ வித்தீங்க. 1 lakh rupees. ஒரு வாரம் ஆச்சு. பணம் வரல! || Sold ₹1 Lakh. A Week, No Money! || big
+நீங்க என்ன பண்ணுவீங்க? Agent-க்கு phone பண்ணி கெஞ்சுவீங்க. || Beg the Agent? || 
+வேண்டாம்! அவங்க உங்களுக்கு இவ்வளவு லேட்டுக்கு வட்டி கட்டணும். 15%! || They Owe You Interest: 15%! || big
+இது SEBI rule. நிறைய பேருக்கு தெரியாது. || A SEBI Rule Most People Miss || 
+இன்னைக்கு உங்க 8 உரிமைகளையும், complaint கொடுக்கிற 4 படிகளையும் பார்க்கலாம். || 8 Rights + 4 Complaint Steps || big
+இது exam-க்கும் வரும், உங்க பாக்கெட்டுக்கும் உதவும். || For the Exam and Your Pocket || 
+This is Jeeva, welcome to Tamil Fintech! || Tamil Fintech || big
+இது ஒரு educational video மட்டும் தான். எந்த fund-ஐயும் recommend பண்ணல. || Educational Video Only || 
+NISM Series 5A, Unit 4, Part 1. || Unit 4, Part 1 || big
+இன்னைக்கு நாம 4 things பார்க்கப் போறோம். || Today: 4 Things || big
+(gap)
+Number 1, யார் யாரை கட்டுப்படுத்துறாங்க? || Who Controls Whom? || list:1
+(gap)
+Number 2, உங்க 8 உரிமைகள். || Your 8 Rights || list:2
+(gap)
+Number 3, complaint படிகள். || Complaint Steps || list:3
+(gap)
+Number 4, exam questions. || Exam Questions || list:4
+(gap)
+[1 Regulators | school building with five principals' doors]
+Number 1. நம்ம நாட்டு finance உலகத்துல, ஒவ்வொரு துறைக்கும் ஒரு headmaster. || One Headmaster for Each Area || big
+(gap)
+RBI. Banks, பணம், interest rate. || RBI: Banks and Money || list:1
+(gap)
+SEBI. Share market, mutual fund. || SEBI: Shares and Mutual Funds || list:2
+(gap)
+IRDAI. Insurance. || IRDAI: Insurance || list:3
+(gap)
+PFRDA. Pension, NPS. || PFRDA: Pension, NPS || list:4
+(gap)
+MCA. Companies பதிவு. || MCA: Company Registration || list:5
+Shortcut. பணம் R, பங்கு S, பாதுகாப்பு I, பென்ஷன் P. || R-S-I-P || big
+ஒரு trap question. Mutual fund, money market-ல முதலீடு பண்ணா, யாரோட rule? || Mutual Fund in the Money Market? || quiz:SEBI + RBI
+(gap)
+Fund-க்கு SEBI தான். ஆனா அந்த market-க்கு RBI rules-ம் பொருந்தும். || SEBI for the Fund, RBI for that Market || tick
+[SEBI role | umpire with a rule book and a whistle]
+SEBI-க்கு 3 வேலை. || SEBI: 3 Jobs || big
+(gap)
+First, உங்களை பாதுகாக்கிறது. || Protect Investors || list:1
+(gap)
+Second, market-ஐ வளர்க்கிறது. || Develop the Market || list:2
+(gap)
+Third, ஒழுங்குபடுத்துறது. || Regulate it || list:3
+P D R. Pappadam, Dal, Rice! || P-D-R: Pappadam, Dal, Rice! || big
+ஒண்ணு ஞாபகம் வச்சுக்கோங்க. SEBI, fund-ஐ approve பண்ணிடுச்சு-னா, அது லாபம் தரும்-னு அர்த்தம் இல்ல. || SEBI Approval ≠ Profit Guarantee || warn
+Driving licence இருக்கிற எல்லாரும், நல்லா ஓட்டுவாங்க-னு அர்த்தமா? அதே மாதிரி. || Like a Driving Licence || compare
+[2 Rights A | charter paper with ticks]
+Number 2. உங்க 8 உரிமைகள். Screenshot எடுங்க! || Your 8 Rights || big
+(gap)
+Right 1. வித்தா, 3 working days-ல பணம். வெளிநாட்டு fund-னா 5. || Money in 3 Working Days || list:1
+(gap)
+Right 2. லேட் ஆனா, வருஷத்துக்கு 15% வட்டி. || Delay: 15% a Year || list:2
+(gap)
+Right 3. IDCW அறிவிச்சா, record date-ல இருந்து 7 working days-ல பணம். || IDCW: 7 Working Days || list:3
+(gap)
+Right 4. வாங்கினா, 5 working days-ல account statement. || Statement in 5 Working Days || list:4
+[Delay maths | calculator with days circled on a calendar]
+இப்போ அந்த 15%-ஐ calculate பண்ணலாம். || Calculate the 15% || big
+1 lakh rupees. 10 days லேட். || ₹1 Lakh, 10 Days Late || 
+1 lakh into 15%, 15,000. இது ஒரு வருஷத்துக்கு. || ₹1,00,000 × 15% = ₹15,000 a Year || calc:100000*0.15=15000
+15,000 divided by 365, ஒரு நாளைக்கு 41 rupees. || ₹15,000 ÷ 365 = ₹41 a Day || calc:15000/365=41.1
+41 into 10, சுமார் 411 rupees. || × 10 Days = ₹411 || calc:41.1*10=411
+சின்ன தொகை தான். ஆனா இது உங்க உரிமை. அதோட, இந்த பணம் fund-ல இருந்து வராது. AMC-யே கட்டணும்! || AMC Pays it, not the Fund! || big
+Shortcut. 1 lakh-க்கு, ஒரு நாளைக்கு, 41 rupees. || ₹1 Lakh = ₹41 a Day || big
+[2 Rights B | open book with fund details]
+(gap)
+Right 5. தகவல். NAV தினமும். Portfolio மாசா மாசம். || Daily NAV, Monthly Portfolio || list:5
+(gap)
+Right 6. Fund-ஓட அடிப்படை குணம் மாறினா, முன்னாடியே சொல்லணும். 30 days, exit load இல்லாம வெளிய போகலாம். || Big Change: 30 Days to Exit Free || list:6
+(gap)
+Right 7. 75% unit holders ஒண்ணு சேர்ந்தா, AMC-யையே மாத்தலாம்! || 75% can Remove the AMC! || list:7
+(gap)
+Right 8. Nominee போடுற உரிமை. || Right to Nominate || list:8
+75% எப்படி கணக்கு போடுறது? ஆட்களை எண்ணி இல்ல. Units-ஐ எண்ணி. || 75% of Units, not People || warn
+1,000 units இருக்கிற fund-ல, 750 units வச்சிருக்கிறவங்க சம்மதிக்கணும். || 1,000 Units → 750 || calc:1000*0.75=750
+[Not rights | crossed out signs on a board]
+உரிமை இல்லாத 2 things-ஐயும் தெரிஞ்சுக்கோங்க. || 2 Things You Can't Claim || big
+(gap)
+First, நஷ்டம் ஆச்சு, பணத்தை திருப்பி கொடு-னு கேட்க முடியாது. || No Refund for Market Loss || list:1
+(gap)
+Second, இந்த share-ஐ வாங்கு-னு fund manager-க்கு சொல்ல முடியாது. || Can't Tell the Manager What to Buy || list:2
+[Duties | person reading before signing]
+உரிமையோட கூட, கடமையும் இருக்கு. || Duties Too || big
+படிக்காம கையெழுத்து போடாதீங்க. || Read before You Sign || list:1
+Phone number, bank account மாறினா, உடனே update பண்ணுங்க. || Update Phone and Bank || list:2
+KYC உண்மையா கொடுங்க. || Honest KYC || list:3
+[KYC | ID card, photo and a phone selfie]
+Unit 4-ல அடுத்த topic. KYC, PMLA. || KYC and PMLA || big
+ஒரு bus-ல ஏற ticket மாதிரி, market உள்ள வர KYC. || KYC = Your Entry Ticket || compare
+ஒரு முறை பண்ணா, எல்லா fund house-க்கும் போதும். KRA-ங்கிற இடத்துல அது save ஆகும். || Do it Once: Saved at a KRA || tick
+PMLA-னா? கருப்பு பணம் உள்ள வராம தடுக்கிற சட்டம். || PMLA: Stops Dirty Money || big
+அதனால தான், உங்க சொந்த bank account-ல இருந்து மட்டும் பணம் அனுப்பணும். || Pay Only from Your Own Account || warn
+நண்பர் account-ல இருந்து உங்க பேர்ல போட்டா? Third party payment. பொதுவா reject. || Third Party Payment: Rejected || warn
+[Minor NRI | child's hand and a passport on a table]
+குழந்தை பேர்ல fund வாங்கலாமா? வாங்கலாம். Guardian கையெழுத்து. || For a Child: Guardian Signs || big
+18 வயசு ஆனதும், KYC மாத்தி, அவங்க பேர்ல முழுசா கொடுக்கணும். அது வரைக்கும் transaction நின்னுடும். || At 18: New KYC, or it Freezes || warn
+NRI-யும் வாங்கலாம். அதுக்கு NRE, இல்ல NRO account வேணும். || NRI: NRE or NRO Account || tick
+[Nominee | three name cards on a family tree]
+Nominee பத்தி கொஞ்சம் ஆழமா. || More on Nominees || big
+Nominee, பணத்தோட owner இல்ல. பணத்தை வாங்கி, சட்டப்படி உரியவங்க கிட்ட சேர்க்கிற ஆள். || Nominee = Caretaker, not Always Owner || compare
+Will எழுதியிருந்தா, அது தான் முடிவு பண்ணும். || A Will Decides || tick
+ஆனா nominee இல்லனா, குடும்பம் மாசக்கணக்குல அலையணும். 2 minutes வேலை, இன்னைக்கே பண்ணுங்க. || No Nominee = Months of Running || warn
+[3 Complaint | staircase with four doors]
+Number 3. பிரச்சனை வந்தா, 4 படிகள். நேரா மேல குதிக்காதீங்க. || Complaint: 4 Steps in Order || big
+(gap)
+Step 1. AMC, இல்ல RTA-வோட customer care. Mail-ல அனுப்புங்க, number வாங்கிக்கோங்க. || Step 1: AMC or RTA, Get a Number || list:1
+(gap)
+Step 2. SCORES. SEBI-யோட complaint website. scores.sebi.gov.in. || Step 2: scores.sebi.gov.in || list:2
+அவங்களுக்கு 21 days time. || They Get 21 Days || big
+(gap)
+Step 3. பதில் பிடிக்கலயா? 15 days-க்குள்ள review கேளுங்க. முதல்ல AMFI மாதிரி அமைப்பு பார்க்கும். அப்புறமும் பிடிக்கலனா, SEBI-யே பார்க்கும். || Step 3: Review in 15 Days, then SEBI || list:3
+(gap)
+Step 4. Smart ODR. Online-லயே சமரசம், நடுவர் தீர்ப்பு. || Step 4: Smart ODR Online || list:4
+Numbers ஞாபகம் வச்சுக்க. 21, 15, 15. || 21 → 15 → 15 || big
+ஒரு tip. Complaint-ல கோபம் வேண்டாம். Date, folio number, amount, screenshot. இது தான் பேசும். || Facts: Date, Folio, Amount, Screenshot || tick
+[Fake complaint | phishing message on a phone]
+கவனம்! Complaint தீர்க்க, 500 rupees கட்டுங்க-னு யாராவது கேட்டா, அது scam. || "Pay to Solve Your Complaint" = Scam || warn
+SCORES-ல complaint கொடுக்க, fees கிடையாது. || SCORES is Free || big
+[AMFI code | code of conduct poster in an office]
+Distributor-க்கும் AMFI ஒரு நடத்தை விதி வச்சிருக்கு. 3 points போதும். || AMFI Code of Conduct || big
+(gap)
+Customer நலன் முதல்ல. Commission அப்புறம். || Client First, Commission Later || list:1
+(gap)
+Return-க்கு guarantee கொடுக்க கூடாது. || Never Guarantee Returns || list:2
+(gap)
+தன் commission-ல பங்கு கொடுத்து ஆள் பிடிக்க கூடாது. || No Sharing Commission to Win Clients || list:3
+[Ads | poster with a warning line at the bottom]
+Advertisement-க்கும் SEBI rules இருக்கு. TV-ல வேகமா ஒரு line சொல்லுவாங்களே? || Rules for Advertisements || big
+Mutual fund investments are subject to market risks-னு. அது சும்மா இல்ல, கட்டாயம். || The Risk Line is Compulsory || tick
+Celebrity வந்து, இந்த fund-ஐ வாங்குங்க-னு சொல்ல முடியாது. || No Celebrity can Push One Scheme || warn
+பழைய return காட்டினா, benchmark-ஓட சேர்த்து காட்டணும். || Past Return Shown with the Benchmark || tick
+அதனால, benchmark இல்லாம return மட்டும் காட்டுற poster பார்த்தா, சந்தேகப்படுங்க. || Return without Benchmark? Doubt it || warn
+[Unclaimed | dusty envelope in a cupboard]
+ஒரு interesting topic. Unclaimed amount. || Unclaimed Money || big
+Address மாறினதால, பணம் சேராம நிக்கும். அதை fund house தனியா ஒரு safe scheme-ல வைக்கும். || Kept in a Separate Safe Scheme || 
+உங்க அப்பா, தாத்தா பேர்ல பழைய fund ஏதாவது இருக்கா? MITRA-ங்கிற tool-ல தேடலாம். || Search Old Folios on MITRA || tick
+SEBI 2025-ல ஆரம்பிச்ச free platform இது. || Free Platform, Started in 2025 || big
+10 minutes தேடல். யாருக்கு தெரியும், மறந்த பணம் கிடைக்கலாம்! || 10 Minutes: You May Find Forgotten Money! || big
+[Case day | long calendar strip with a complaint letter moving along]
+ஒரு complaint-ஓட முழு பயணத்தை, தேதியோட பார்க்கலாம். || A Complaint's Journey with Dates || big
+கீதா madam, March 2-ல units வித்தாங்க. 3 working days ஆகியும் பணம் வரல. || Geetha Sold on 2 March. No Money in 3 Working Days || flow
+March 9. Fund house-க்கு mail. Folio number, transaction number போட்டு. || 9 March: Mail to the Fund House || list:1
+பதில் வரல. March 20. SCORES-ல complaint. || 20 March: SCORES Complaint || list:2
+21 calendar days-க்குள்ள fund house பதில் சொல்லணும். April 10. || Reply Due in 21 Days: 10 April || calc:20+21-31=10
+திருப்தி இல்லனா? 15 days-க்குள்ள மறுபரிசீலனை கேட்கலாம். April 25. || Not Happy? Ask for Review by 25 April || calc:10+15=25
+அதுக்கு அப்புறமும் இல்லனா, Smart ODR. || Still No? Smart ODR || flow
+முக்கியம். ஒவ்வொரு தேதியையும், பதிலையும் ஒரே file-ல வைங்க. || Keep Every Date and Reply in One File || tick
+கீதா-வுக்கு 2 lakh, 10 days late. 15% வட்டி எவ்வளவு? || ₹2 Lakh, 10 Days Late, 15%? || quiz:₹822
+(gap)
+2 lakh into 15%, into 10 by 365. 822 rupees. || ₹2,00,000 × 15% × 10 ÷ 365 = ₹822 || calc:200000*0.15*10/365=822
+சின்ன தொகை தான். ஆனா அது உங்க உரிமை! || Small, but it's Your RIGHT! || big
+[Mail | simple letter with four highlighted lines]
+Complaint mail எப்படி எழுதுறது? 4 lines போதும். || A Good Complaint: 4 Lines || big
+(gap)
+யார் நான்? பேர், folio number. || Who: Name, Folio || list:1
+(gap)
+என்ன நடந்துச்சு? தேதி, தொகை. || What: Date, Amount || list:2
+(gap)
+என்ன வேணும்? பணமும், வட்டியும். || Want: Money + Interest || list:3
+(gap)
+எப்போதுக்குள்ள? ஒரு தேதி. || By When: a Date || list:4
+கோபமா 4 பக்கம் எழுதுறதை விட, தெளிவா 4 lines தான் வேலை செய்யும். || 4 Clear Lines Beat 4 Angry Pages || big
+[Role play | customer and distributor across a desk]
+இப்போ ஒரு role play. நீங்க distributor. நான் customer. || Role Play: You are the Distributor || big
+(gap)
+Customer. சார், 20% guarantee தர்ற fund ஒண்ணு சொல்லுங்க. || "Give Me 20% Guaranteed" || quiz:Refuse
+(gap)
+பதில். Guarantee யாராலும் தர முடியாது. உங்க goal சொல்லுங்க, risk-ஐ பேசலாம். || "No One can Guarantee. Tell Me Your Goal" || tick
+(gap)
+Customer. Form-ல sign போட்டுட்டேன், மீதியை நீங்களே நிரப்பிக்கோங்க. || "I Signed. You Fill the Rest" || quiz:Refuse
+(gap)
+பதில். வேண்டாம். காலி form-ல கையெழுத்து வாங்கவே கூடாது. || Never Take a Blank Signed Form || warn
+(gap)
+Customer. உங்க commission-ல பாதி எனக்கு தாங்க. || "Share Your Commission" || quiz:Refuse
+(gap)
+பதில். அது AMFI விதிக்கு எதிரானது. || Against the AMFI Code || warn
+இந்த 3 பதிலும் தெரிஞ்சா, exam-லயும் pass, வேலையிலயும் pass. || Know These 3 Answers || big
+[Freeze | mutual fund folio with a padlock icon]
+2026-ல வந்த ஒரு புது பாதுகாப்பு. Folio-வுக்கு பூட்டு! || New in 2026: LOCK Your Folio! || big
+உங்க mutual fund folio-ஐ, நீங்களே lock பண்ணலாம். Voluntary debit freeze. || Voluntary Lock-in / Debit Freeze || big
+Lock-ல இருக்கும்போது, யாரும் units-ஐ விக்க முடியாது. Hacker வந்தாலும்! || Nobody can Sell, Not Even a Hacker! || tick
+Bank card-ஐ app-ல off பண்ணி வைக்கிறோம்ல? அதே மாதிரி. || Like Switching Off Your Card in the App || compare
+வேணும்போது நீங்களே திறக்கலாம். || Unlock When You Need || flow
+நீண்ட கால goal-க்கு பணம் வச்சிருக்கிறவங்களுக்கு, வயசான பெற்றோருக்கு, இது ரொம்ப உதவும். || Useful for Long Goals and Elderly Parents || tick
+MFCentral website-ல login பண்ணி, folio-ஐ தேர்ந்தெடுத்து lock பண்ணலாம். April 30, 2026-ல இருந்து இருக்கு. || On MFCentral, Since 30 April 2026 || flow
+Lock பண்ணதும், 48 hours-க்கு திறக்க முடியாது. அதையும் ஞாபகம் வச்சுக்கோங்க. || can't Unlock for the First 48 Hours || warn
+அவசர தேவைக்கு வச்சிருக்கிற fund-ஐ lock பண்ணாதீங்க! || Don't Lock Your Emergency Fund! || warn
+[4 Questions | question paper and pencil]
+Number 4. Exam questions. || Exam Questions || big
+(gap)
+Question 1. Redemption பணம் எத்தனை working days-ல? || Redemption: Working Days? || quiz:3
+(gap)
+3. || 3 Working Days || tick
+(gap)
+Question 2. 2 lakh, 5 days லேட். வட்டி சுமார்? || ₹2 Lakh, 5 Days Late? || quiz:₹411
+(gap)
+82 into 5, 411 rupees. || ₹82.2 × 5 = ₹411 || calc:200000*0.15/365*5=411
+(gap)
+Question 3. NPS யாரோட கட்டுப்பாடு? || NPS Regulator? || quiz:PFRDA
+(gap)
+PFRDA. || PFRDA || tick
+(gap)
+Question 4. AMC-யை நீக்க எத்தனை percent units? || Remove the AMC? || quiz:75%
+(gap)
+75%. || 75% || tick
+(gap)
+Question 5. SCORES-ல company-க்கு எத்தனை நாள்? || SCORES: Days for the Company? || quiz:21
+(gap)
+21 days. || 21 Days || tick
+[Summary | passbook line now filled with a credit]
+Summary. 3 days, 7 days, 5 days. Redemption, IDCW, statement. || 3, 7, 5 || list:1
+லேட் ஆனா 15%. 1 lakh-க்கு 41 rupees ஒரு நாளைக்கு. || 15% = ₹41 a Day per Lakh || list:2
+Complaint, 21, 15, 15. || 21, 15, 15 || list:3
+அடுத்த video-ல Part 2. Fund manager ஒரே share-ல எல்லா பணத்தையும் போடலாமா? SEBI போட்ட limits! || Next: Investment Limits || 
+இந்த 8 உரிமைல, உங்களுக்கு புதுசா தெரிஞ்சது எது? Number-ஐ comment பண்ணுங்க. || Which Right was New? || big
+இது ஒரு educational video மட்டும் தான். Subscribe and Follow பண்ண மறக்காதீங்க. Thank you! || Subscribe & Follow || big

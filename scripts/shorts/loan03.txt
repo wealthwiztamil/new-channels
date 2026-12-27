@@ -1,0 +1,12 @@
+# title: Loan Part 3: Prepay small, save big
+# note: education only; rates are examples
+[Scene | loan paper, calculator and coins on a wooden desk]
+Home loan-ல வருஷத்துக்கு ஒரே ஒரு EMI extra கட்டினா, எத்தனை years மிச்சம்? || 1 Extra EMI a Year. What Happens? || big
+30 lakh loan. 8.5%. 20 years. EMI 26,035. || ₹30 Lakh, 8.5%, EMI ₹26,035 || 
+Normal-ஆ கட்டினா, interest மட்டும் சுமார் 32.5 lakh! || Interest: ₹32.5 Lakh! || big
+வருஷத்துக்கு ஒரு EMI extra கட்டினா, loan சுமார் 16.8 years-ல முடியும். || Loan Ends in about 16.8 Years || big
+3 years-க்கும் மேல முன்னாடியே! சுமார் 6 lakh interest மிச்சம். || Saves about ₹6 Lakh || big
+காரணம், extra பணம் நேரா loan-ஐ குறைக்குது. || Extra Goes Straight to the Loan || flow
+Bonus வந்தா, first இதை யோசிங்க. || Got a Bonus? Think of This || tick
+கட்டும்போது bank கிட்ட சொல்லுங்க. EMI-ஐ குறைக்க வேண்டாம், years-ஐ குறைங்க. || Say: Reduce the Years, not the EMI || big
+ஆனா emergency fund காலி பண்ணி கட்டாதீங்க. Follow for Part 4. || Keep Your Emergency Fund || warn

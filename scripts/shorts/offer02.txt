@@ -1,0 +1,13 @@
+# title: Offer Part 2: Cashback maths
+# note: education only; figures are examples
+[Scene | phone, notebook and coins on a wooden desk]
+10% cashback, maximum 100 rupees. 5,000-க்கு வாங்கினா எவ்வளவு cashback? || 10% Cashback, Max ₹100. Buy ₹5,000? || quiz:?
+500 இல்ல. 100 தான்! || Not ₹500. ₹100! || big
+100 divided by 5,000, 2%. || ₹100 ÷ ₹5,000 = 2% || calc:100/5000=0.02
+Full 10% கிடைக்க, எவ்வளவுக்கு வாங்கணும்? 100 divided by 10%, 1,000 rupees. || ₹100 ÷ 10% = ₹1,000 || calc:100/0.10=1000
+அதனால 1,000-க்கு மேல வாங்குற ஒவ்வொரு rupee-க்கும், cashback zero. || Above ₹1,000: No Extra Cashback || warn
+இன்னொரு trap. Minimum 999-க்கு வாங்கணும். உங்களுக்கு தேவை 700 தான். || Minimum ₹999, You Need ₹700 || compare
+299 extra செலவு பண்ணி, 100 வாங்குறீங்க! || Spend ₹299 to Get ₹100! || big
+Formula ஞாபகம் வச்சுக்கோங்க. Maximum divided by percentage. || Max ÷ % = Best Amount || big
+20%, maximum 150-னா? 150 divided by 0.20, 750. || ₹150 ÷ 20% = ₹750 || calc:150/0.20=750
+அடுத்த offer-ல இதை try பண்ணுங்க. Follow பண்ணுங்க. || Try it on the Next Offer || big

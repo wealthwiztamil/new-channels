@@ -1,0 +1,181 @@
+# title: பணத்துக்கு பெரிய எதிரி உங்க மூளை தான்! 8 Biases + Risk Profile | NISM V-A Part 4
+# desc: NISM Series V-A Unit 1: Behavioural biases in investment decision making, risk profiling. Examples, score sheet, practice questions.
+# short: 1-6,14-22
+# src: https://www.nism.ac.in/curriculum-mutual-fund-distributors/
+[Hook | brain shaped maze with a coin in the middle]
+100 rupees-க்கு வாங்கின share, 60 rupees ஆகிடுச்சு. விக்க மாட்டோம். ஏன்? 100 வரட்டும்னு காத்திருப்போம். || Bought at 100, Now 60. Wait for 100? || big
+அதே share 110 ஆனா? உடனே வித்துடுவோம்! || At 110? Sell at Once! || big
+கவனிங்க. நஷ்டத்தை பிடிச்சு வச்சுக்கிறோம். லாபத்தை விட்டுடுறோம். தலைகீழ்! || Hold the Loss, Drop the Gain || compare
+இதை பண்ண வைக்கிறது market இல்ல. உங்க மூளை. || Not the Market. Your Brain || big
+இன்னைக்கு அந்த மூளை விளையாடுற 8 விளையாட்டுகளை பிடிக்கலாம். || 8 Tricks Your Brain Plays || 
+This is Jeeva, welcome to Tamil Fintech! || Tamil Fintech || big
+இது ஒரு educational video மட்டும் தான். எதையும் recommend பண்ணல. || Educational Video Only || 
+NISM Series 5A, Unit 1, Part 4. || Unit 1, Part 4 || big
+இன்னைக்கு நாம 3 things பார்க்கப் போறோம். || Today: 3 Things || big
+(gap)
+Number 1, 8 biases. || 8 Biases || list:1
+(gap)
+Number 2, risk profile. || Risk Profile || list:2
+(gap)
+Number 3, exam questions. || Exam Questions || list:3
+(gap)
+[Meaning | spectacles with coloured lenses]
+Number 1. Bias-னா என்ன? மூளை எடுக்கிற குறுக்கு வழி. || Bias = the Brain's Shortcut || big
+பச்சை கண்ணாடி போட்டா, எல்லாமே பச்சையா தெரியும். தெரியுறது உண்மை இல்ல. கண்ணாடி. || Green Glasses: Everything Looks Green || compare
+காட்டுல புலி சத்தம் கேட்டா, யோசிக்காம ஓடணும். அங்க குறுக்கு வழி நல்லது. || Jungle: Shortcut Saves You || 
+ஆனா பண விஷயத்துல, யோசிக்காம ஓடுறது தான் ஆபத்து. || Money: Shortcut Hurts You || warn
+[1 Loss | weighing scale, small loss heavier than big gain]
+(gap)
+First, loss aversion. || Loss Aversion || list:1
+Road-ல 500 rupees கிடைச்சா சந்தோஷம். 500 தொலைஞ்சா? அந்த வலி, சந்தோஷத்தை விட சுமார் double. || Losing Hurts about 2 Times More || big
+அதனால தான் நஷ்டத்துல இருக்கிற share-ஐ விக்க மனசு வராது. || So We Hold Losers || 
+மருந்து. ஒரே ஒரு question. இன்னைக்கு என் கையில பணம் இருந்தா, இதே share-ஐ 60-க்கு வாங்குவேனா? || Cure: Would I Buy it Today? || tick
+இல்லனா, ஏன் வச்சிருக்கீங்கனு யோசிங்க. || If No, Why Hold it? || 
+[2 Anchor | price tag with a crossed out number]
+(gap)
+Second, anchoring. முதல்ல பார்த்த number-ல மாட்டிக்கிறது. || Anchoring: Stuck on the First Number || list:2
+துணி கடையில, 2,000 rupees-ஐ அடிச்சுட்டு 999. சீப்பா தெரியுது! ஆனா அதோட உண்மையான மதிப்பு யாருக்கு தெரியும்? || ₹2,000 Crossed Out, Now ₹999 || compare
+Share-லயும், 500-ல இருந்து 200 வந்துடுச்சு, சீப்-னு வாங்குறோம். || 500 → 200 doesn't Mean Cheap || warn
+[3 Herd | sheep following each other off a path]
+(gap)
+Third, herd mentality. ஊரோட ஒத்து வாழ். || Herd Mentality || list:3
+கூட்டமா இருக்கிற hotel-ல சாப்பாடு நல்லா இருக்கும்னு போறது மாதிரி. Hotel-க்கு சரி. Share-க்கு? || Crowded Hotel: Fine. Crowded Share? || compare
+பக்கத்து வீட்டுக்காரர், auto driver, barber, எல்லாரும் ஒரே share-ஐ சொன்னா, நீங்க கடைசி ஆளா இருக்கலாம். || You may be the Last to Join || warn
+[4 Overconfidence | driver with sunglasses at night]
+(gap)
+Fourth, overconfidence. || Overconfidence || list:4
+10 people கிட்ட, நீங்க நல்லா வண்டி ஓட்டுவீங்களானு கேளுங்க. 9 people, average-ஐ விட நல்லா-னு சொல்லுவாங்க. அது கணக்குலயே வராது! || Everyone Feels Above Average || big
+Market increase ஆகும்போது தொடர்ந்து லாபம் வந்தா, நாம தான் expert-னு தோணும். உண்மையில அலை தான் தூக்கி விட்டுச்சு. || The Wave Lifted You || warn
+[5 Confirmation | person reading only one side of a newspaper]
+(gap)
+Fifth, confirmation bias. || Confirmation Bias || list:5
+ஒரு share வாங்கிட்டோம். அப்புறம் அதை பத்தி நல்ல news மட்டும் தேடுறோம். கெட்ட news வந்தா, அது பொய்-னு சொல்லுவோம். || Reading only the Good News || 
+மருந்து. வாங்குறதுக்கு முன்னாடி, அதை வாங்க கூடாது-னு சொல்ற 3 காரணம் தேடுங்க. || Cure: Find 3 Reasons not to Buy || tick
+[6 Recency | rainy window, umbrella shop crowded]
+(gap)
+Sixth, recency bias. கடைசியா நடந்தது தான் எப்பவும் நடக்கும்னு நினைக்கிறது. || Recency Bias || list:6
+போன வருஷம் 40% கொடுத்த fund, இந்த வருஷமும் கொடுக்கும்னு எல்லா பணத்தையும் போடுறது. || Last Year 40%, so This Year Too? || warn
+நேத்து மழை பெஞ்சதால, இன்னைக்கும் குடை எடுக்கிற மாதிரி. || It Rained Yesterday, so... || compare
+[7 Availability | newspaper with a plane, road full of bikes]
+(gap)
+Seventh, availability bias. சீக்கிரம் ஞாபகம் வர்றதை பெருசா நினைக்கிறது. || Availability Bias || list:7
+Flight விபத்து news பார்த்தா, flight-ல போக பயம். ஆனா தினமும் helmet இல்லாம bike-ல போவோம். || Fear the Flight, Ride without a Helmet || compare
+பணத்துலயும், ஒரு friend-க்கு share-ல நஷ்டம்னு கேட்டதும், share-ஏ சூதாட்டம்-னு முடிவு பண்றது. || One Friend's Loss ≠ Everyone's Story || 
+[8 Status quo | person sleeping on a pile of old passbooks]
+(gap)
+Eighth, status quo bias. இருக்கிறது இருக்கட்டும். || Status Quo Bias || list:8
+Savings account-ல 5 lakh 3 years-ஆ தூங்குது. மாத்தணும்னு தெரியும். நாளைக்கு பார்க்கலாம். || ₹5 Lakh Sleeping for 3 Years || 
+அதோட விலை? Savings 3%, FD 7%. Difference 4%. 5 lakh into 4%, வருஷத்துக்கு 20,000 rupees. || ₹5 Lakh × 4% = ₹20,000 a Year || calc:500000*0.04=20000
+3 years-ல 60,000. சோம்பேறித்தனத்துக்கு கட்டின fees! || ₹60,000: the Fee for Laziness || calc:20000*3=60000
+[Bonus | gambler's dice, sunk boat, small envelope]
+Bonus. Real life-ல அதிகம் வர்ற இன்னும் 3. || Bonus: 3 More || big
+(gap)
+Sunk cost. 300 rupees ticket வாங்கிட்டோம்னு, போர் அடிக்கிற படத்தை முழுசா பார்க்கிறது. || Sunk Cost: Sitting through a Bad Film || list:1
+பணம் ஏற்கனவே போயிடுச்சு. இப்போ நேரமும் போகுது! || Money Gone. Now Time Too! || big
+Share-லயும், இவ்வளவு போட்டுட்டோம், இன்னும் போடலாம்-னு நஷ்டத்துல மேல மேல போடுறது இதே தான். || Adding More only Because You Already Did || warn
+(gap)
+Mental accounting. Bonus பணம்னா ஜாலியா செலவு. Salary பணம்னா யோசிச்சு செலவு. || Mental Accounting: Bonus vs Salary || list:2
+ரெண்டுமே அதே rupee தான்! கடையில எந்த rupee-னு கேக்க மாட்டாங்க. || A Rupee is a Rupee || big
+ஒருத்தர் savings account-ல 1 lakh வச்சுட்டு, credit card-ல 50,000 கடன் வச்சிருந்தார். || ₹1 Lakh Saved, ₹50,000 Card Debt || compare
+Savings 3%, card 42%. 50,000 into 39%, வருஷத்துக்கு 19,500 rupees நஷ்டம்! || ₹50,000 × 39% = ₹19,500 || calc:50000*0.39=19500
+(gap)
+Gambler's fallacy. 5 times தலை விழுந்தாச்சு. அடுத்து பூ தான் விழும்-னு நினைக்கிறது. || Gambler's Fallacy: "Now it Must be Tails" || list:3
+நாணயத்துக்கு ஞாபக சக்தி இல்ல. அடுத்த முறையும் 50% தான். || A Coin has No Memory. Still 50% || big
+Market 5 days decrease ஆச்சு, நாளைக்கு கண்டிப்பா increase ஆகும்-னு நினைக்கிறதும் இது தான். || 5 Red Days doesn't Mean a Green Day || warn
+[Test yourself | mirror with a question mark, pencil]
+இப்போ உங்களுக்கு ஒரு test. 3 situations. எந்த bias-னு சொல்லுங்க. || Test Yourself || big
+(gap)
+Situation 1. Phone-ல ஒரு group. 10,000 members இருக்காங்க, எல்லாரும் ஒரே share-ஐ வாங்க சொல்றாங்க. || A Big Group, One Share || quiz:Herd
+(gap)
+Herd. அதுவும் ஆபத்தான herd. Price-ஐ ஏத்தி, அவங்க வித்துட்டு ஓடிடுவாங்க. இதுக்கு பேரு pump and dump. || Herd, and maybe Pump and Dump || warn
+(gap)
+Situation 2. வீட்டை 60 lakh-க்கு விக்கணும். யாரோ 5 years முன்னாடி 80-னு சொன்னாங்க. அதனால 80-க்கு கீழ தர மாட்டேன். || "Someone Once Said ₹80 Lakh" || quiz:Anchoring
+(gap)
+Anchoring. பழைய number-ல நங்கூரம். || Anchoring || tick
+(gap)
+Situation 3. ஒரே insurance policy-யை 10 years-ஆ, படிக்காமலே renew பண்றது. || Renewing without Reading || quiz:Status Quo
+(gap)
+Status quo. ஒரு முறை எடுத்து படிங்க. || Status Quo: Read it Once || tick
+[Memory | eight letters on wooden tiles]
+8-ஐ ஞாபகம் வச்சுக்க ஒரு கதை. ஒருத்தர் கடலுக்கு போறார். || Memory Story || big
+LOSS பயத்துல ANCHOR போட்டார். ஆட்டு HERD பின்னாடி போச்சு. OVER CONFIDENCE-ல குதிச்சார். || Loss → Anchor → Herd → Overconfidence || flow
+நண்பர் CONFIRM பண்ணார், RECENT-ஆ மீன் இருந்துச்சுனு. AVAILABLE-ஆ எதுவும் இல்ல. கடைசியில STATUS அப்படியே! || Confirm → Recent → Available → Status || flow
+இந்த கதையை 2 times சொல்லி பாருங்க. மறக்காது. || Say it 2 Times || tick
+[Cure | written rule paper pinned on a cupboard]
+இந்த 8-க்கும் ஒரே மருந்து. எழுதி வச்ச rule. || One Cure: Written Rules || big
+எதுக்கு வாங்குறேன், எவ்வளவு நாள் வைப்பேன், எப்போ விப்பேன். வாங்குறதுக்கு முன்னாடியே ஒரு paper-ல. || Why, How Long, When to Sell || list
+SIP-யும் ஒரு rule தான். Market எப்படி இருந்தாலும் அந்த date-ல போகும். மூளைக்கு வேலை இல்ல! || SIP = No Brain Needed || tick
+[2 Risk profile | clipboard with a questionnaire and two people talking]
+Number 2. Risk profile. || Risk Profile || big
+Doctor, மருந்து கொடுக்கிறதுக்கு முன்னாடி, வயசு, எடை, allergy எல்லாம் கேப்பார் இல்ல? || Doctor Asks before Medicine || compare
+அதே மாதிரி, fund சொல்றதுக்கு முன்னாடி, ஒருத்தரோட risk எடுக்கிற அளவை கண்டுபிடிக்கிறது தான் risk profiling. || Risk Profiling: Ask First || big
+இதுல 3 பக்கம் இருக்கு. || 3 Sides || big
+(gap)
+Need. Goal-க்கு எவ்வளவு return தேவை? || Need: What Return is Needed? || list:1
+(gap)
+Capacity. நஷ்டம் வந்தா தாங்க முடியுமா? Income, loan, குடும்பம், வயசு. || Capacity: Can You Bear a Loss? || list:2
+(gap)
+Tolerance. நஷ்டம் வந்தா மனசு தாங்குமா? || Tolerance: Can Your Mind Bear it? || list:3
+Capacity பணப்பை. Tolerance மனசு. || Capacity = Wallet, Tolerance = Heart || big
+[Score | score sheet with ticks, pencil]
+ஒரு simple score sheet போடலாம். இது புரிய ஒரு example மட்டும் தான். || Sample Score Sheet || big
+(gap)
+Age. 35-க்கு கீழ 3, 35 to 50 2, அதுக்கு மேல 1. || Age: 3, 2 or 1 || list:1
+(gap)
+பணம் எப்போ வேணும்? 10 years-க்கு மேல 3, 5 to 10 2, 5-க்குள்ள 1. || When Needed: 3, 2 or 1 || list:2
+(gap)
+Emergency fund? 6 months 3, 3 months 2, இல்லனா 1. || Emergency Fund: 3, 2 or 1 || list:3
+(gap)
+20% நஷ்டம் வந்தா? இன்னும் வாங்குவேன் 3, காத்திருப்பேன் 2, உடனே விப்பேன் 1. || 20% Loss: Buy 3, Wait 2, Sell 1 || list:4
+மீனா. 28 வயசு, 3. 12 years, 3. Emergency fund இல்ல, 1. காத்திருப்பாங்க, 2. || Meena: 3, 3, 1, 2 || 
+மொத்தம் 9. 12-க்கு 9. || 3 + 3 + 1 + 2 = 9 of 12 || calc:3+3+1+2=9
+4 to 6, conservative. 7 to 9, moderate. 10 to 12, aggressive. || 4-6 Conservative, 7-9 Moderate, 10-12 Aggressive || list
+மீனா moderate. ஆனா முதல் வேலை emergency fund. அது வந்தா, score 11 ஆகிடும். || Meena: Moderate. First, Emergency Fund || tick
+வாழ்க்கை மாறினா score-ம் மாறும். கல்யாணம், குழந்தை, வேலை. அதனால வருஷத்துக்கு ஒரு முறை பாருங்க. || Life Changes, Score Changes || tick
+[Behaviour gap | two footprints, one straight and one zigzag]
+இந்த biases-க்கு உண்மையான விலை எவ்வளவு? ஒரு calculation. || What do Biases Cost? || big
+ஒரே fund. Example-க்கு, 20 years-ல வருஷத்துக்கு 12% கொடுத்துச்சு. || Same Fund: 12% for 20 Years (Example) || 
+அமைதியா இருந்த ராமு. 1 lakh, சுமார் 9.65 lakh ஆச்சு. || Calm Ramu: ₹1 Lakh → ₹9.65 Lakh || calc:1.12**20=9.65
+பயந்து வெளிய போய், மேல போனதும் உள்ள வந்த சோமு. அவருக்கு கிடைச்சது 8%. சுமார் 4.66 lakh. || Nervous Somu, 8%: ₹4.66 Lakh || calc:1.08**20=4.66
+அதே fund. அதே years. கிட்டத்தட்ட 5 lakh difference! || Same Fund. ₹5 Lakh Difference! || big
+Fund நல்லதா-னு தேடுறதை விட, நாம நல்லா நடந்துக்கிறோமா-ங்கிறது பெருசு. || Your Behaviour Matters More || tick
+[24 hours | clock and a phone turned face down]
+அதனால 24 hours rule-ஐ இன்னைக்கே ஆரம்பிங்க. || 24 Hours Rule || big
+பெரிய முடிவு எதுவா இருந்தாலும், வாங்கவோ விக்கவோ, ஒரு நாள் காத்திருங்க. || Any Big Decision: Wait a Day || list:1
+அந்த ஒரு நாள்ல, எதுக்கு வாங்குறேன்-னு ஒரு நண்பருக்கு 2 lines-ல சொல்ல முடியுதானு பாருங்க. || Explain it in 2 Lines || list:2
+சொல்ல முடியலனா, அது முடிவு இல்ல. உணர்ச்சி. || Can't Explain? It's Emotion || warn
+[Real market | distributor talking to an old couple]
+Real life-ல இது ஏன் முக்கியம்? நீங்க distributor ஆனா, ஒரு 65 வயசு தாத்தாவுக்கு, small cap fund கொடுத்து, 30% விழுந்தா? || 65 Years Old in Small Cap, Falls 30%? || warn
+2 lakh, 1.4 lakh ஆகிடும். அது அவரோட மருந்து பணம். || ₹2 Lakh × 70% = ₹1.4 Lakh || calc:2*0.7=1.4
+Fund தப்பு இல்ல. ஆளுக்கு பொருத்தம் இல்ல. இதுக்கு பேரு mis-selling. || Wrong Fit = Mis-selling || big
+[3 Questions | question paper and pencil]
+Number 3. Exam questions. || Exam Questions || big
+(gap)
+Question 1. எல்லாரும் வாங்குறாங்கனு வாங்குறது எந்த bias? || Buying Because Everyone Buys? || quiz:Herd
+(gap)
+Herd mentality. || Herd Mentality || tick
+(gap)
+Question 2. நஷ்ட share-ஐ விக்காம வச்சுக்கிறது? || Holding a Losing Share? || quiz:Loss Aversion
+(gap)
+Loss aversion. || Loss Aversion || tick
+(gap)
+Question 3. நல்ல salary, loan இல்ல, ஆனா 5% விழுந்தா தூக்கம் வராது. எது கம்மி? A, Capacity. B, Tolerance. || Low? A Capacity, B Tolerance || quiz:B
+(gap)
+Answer B. பணப்பை பெருசு, மனசு பயப்படுது. || Answer: B, Tolerance || tick
+(gap)
+Question 4. நல்ல news மட்டும் தேடுறது? || Searching only Good News? || quiz:Confirmation
+(gap)
+Confirmation bias. || Confirmation Bias || tick
+[Pause rule | hand hovering over a buy button, clock showing one day]
+பயமோ, பேராசையோ வந்தா, ஒரு simple rule. 24 hours rule. || The 24 Hour Rule || big
+வாங்கணும், விக்கணும்-னு தோணினா, ஒரு paper-ல காரணத்தை எழுதுங்க. || Write the Reason on Paper || flow
+ஒரு நாள் கழிச்சு படிங்க. அப்பவும் சரியா தோணுதா? || Read it a Day Later. Still Right? || flow
+"எல்லாரும் வாங்குறாங்க"-ங்கிறது காரணம் இல்ல. "என் goal-க்கு 10 years இருக்கு"-ங்கிறது காரணம். || "Everyone's Buying" isn't a Reason || compare
+நல்ல முடிவு, நாளைக்கும் நல்ல முடிவா தான் இருக்கும்! || A Good Decision is Still Good Tomorrow || tick
+[Summary | clear glasses placed on a notebook]
+Summary. 8 biases, கடல் கதை. || 8 Biases: the Sea Story || list:1
+மருந்து, எழுதி வச்ச rule. || Cure: Written Rules || list:2
+Need, capacity, tolerance. பணப்பை, மனசு, ரெண்டுல கம்மி எதுவோ அது தான் limit. || Take the Lower One || list:3
+அடுத்த video-ல, Unit 1-ஓட கடைசி part. 100 rupees-ஐ எப்படி பிரிக்கிறது? Asset allocation, 15 practice questions-ஓட. || Next: Asset Allocation + Practice || 
+இந்த 8-ல உங்களை அதிகம் ஏமாத்தினது எது? Comment பண்ணுங்க. || Which One Fooled You? || big
+இது ஒரு educational video மட்டும் தான். Subscribe and Follow பண்ண மறக்காதீங்க. Thank you! || Subscribe & Follow || big

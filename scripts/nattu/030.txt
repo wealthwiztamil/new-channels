@@ -1,0 +1,132 @@
+# title: 400 Ton விமானத்தை காத்து தூக்குது! Jet Engine உள்ள போகலாம்
+# desc: Jet engine எப்படி work ஆகுது, 4 steps, பலூன் trick, fan எவ்வளவு காத்து இழுக்குது calculation, blade உருகாம இருக்க ரகசியம், engine நின்னா, பறவை மோதினா, passenger safety. Nattu Boltu.
+# short: 1-6,8-24
+[Hook | huge jet engine front spinning up, person standing far beside]
+ஒரு விமானம். 400 tons. கிட்டத்தட்ட 80 elephants! || A 400 Ton Plane = 80 Elephants! || calc:400/5=80
+அதை வானத்துல தூக்கிட்டு போறது, வெறும் காத்து! || Lifted by Nothing but AIR! || big
+அதோட engine உள்ள, இரும்பே உருகுற சூடு. ஆனா engine உருகல! ஏன்? || Hot Enough to Melt Metal. It doesn't Melt! || big
+நடு வானத்துல ஒரு engine நின்னா? பறவை மோதினா? || One Engine Stops? A Bird Hits it? || quiz:?
+(gap)
+இந்த மாசத்தோட கடைசி video. பெரிய machine-ஓட முடிக்கலாம்! || The Finale: Our Biggest Machine! || big
+Welcome to Nattu Boltu! || Nattu Boltu || big
+[Balloon | balloon released and flying across a room]
+ஒரு பலூனை ஊதி, கட்டாம விடுங்க. என்ன ஆகும்? || Let Go of an Untied Balloon! || big
+காத்து பின்னாடி போகும். பலூன் முன்னாடி பறக்கும்! || Air Goes Back, Balloon Goes FORWARD! || flow
+அவ்வளவு தான் jet engine! முடிஞ்சது! || That's a Jet Engine! Done! || big
+ஆனா பலூன் 5 seconds-ல காலியாகிடும். Engine நிக்காம ஊதிட்டே இருக்கணும். || But it Must Blow NON STOP || compare
+அதுக்கு தான் 4 steps. || So it Needs 4 Steps || big
+[Four | cutaway of engine with four coloured zones]
+ஞாபகம் வச்சுக்க ஒரு line. இழு, அழுத்து, எரி, தள்ளு! || Suck, Squeeze, Bang, Blow! || big
+(gap)
+Step 1, இழு. முன்னாடி பெரிய fan, காத்தை உள்ள இழுக்கும். || SUCK: the Big Fan Pulls Air In || list:1
+(gap)
+Step 2, அழுத்து. வரிசை வரிசையா blade. காத்தை 40, 50 times அழுத்தும்! || SQUEEZE: 40 to 50 Times! || list:2
+அழுத்தினா சூடாகும். Cycle pump அடிக்கும்போது சூடாகுமே, அதே மாதிரி. || Squeezed Air Gets Hot, like a Cycle Pump || compare
+(gap)
+Step 3, எரி. எண்ணெய் தெளிச்சு, நெருப்பு. ஒரு முறை பத்த வச்சா, நிக்காம எரியும். || BANG: Fuel + Fire, Burning Non Stop || list:3
+(gap)
+Step 4, தள்ளு. சூடான gas, பயங்கர வேகத்துல பின்னாடி போகும். || BLOW: Hot Gas Rushes Out || list:4
+போற வழியில, ஒரு turbine-ஐ சுத்தி விட்டுட்டு போகும். || On the Way, it Spins a TURBINE || flow
+அந்த turbine தான், முன்னாடி இருக்கிற fan-ஐ சுத்த வைக்குது! || The Turbine Turns the Front Fan! || big
+அதாவது, கடைசி ஆள் சம்பாதிச்சு, முதல் ஆளுக்கு சாப்பாடு போடுறார். ஒரு கூட்டு குடும்பம்! || Last One Earns, First One Eats: a Joint Family! || compare
+[Bypass | airflow going around the core in blue]
+ஒரு ஆச்சரியம். உள்ள போற காத்துல, எரியுற இடத்துக்கு எவ்வளவு போகுது? || How Much Air Goes to the Fire? || quiz:Only 10%
+(gap)
+பத்துல ஒரு பங்கு தான்! மிச்சம் 90%, வெளிய சுத்தி போயிடும். || Only about a Tenth! || big
+அந்த வெளி காத்து தான், பெரும்பாலான தள்ளும் சக்தியை கொடுக்குது. || The Outer Air Gives Most of the Push || flow
+அதாவது, இது ஒரு பெரிய table fan. அதை சுத்த ஒரு சின்ன jet! || A Giant Fan, Turned by a Small Jet! || compare
+அதனால சத்தமும் கம்மி, எண்ணெயும் கம்மி. || Quieter, and Saves Fuel || tick
+[Maths | room filling with air, clock counting one second]
+Calculator! ஒரு பெரிய engine, ஒரு second-ல 1,000 kilos காத்தை இழுக்கும். || 1,000 kg of Air a SECOND! || big
+காத்து எடை, ஒரு cubic metre-க்கு 1.2 kilos. || Air: 1.2 kg per Cubic Metre || big
+1,000 divided by 1.2, 833 cubic metres! || 1,000 ÷ 1.2 = 833 Cubic Metres || calc:1000/1.2=833
+உங்க படுக்கை அறை, சுமார் 30 cubic metres. || Your Bedroom: about 30 || compare
+833 divided by 30. ஒரு second-ல 28 அறை காத்தை குடிச்சிடும்! || 28 Bedrooms a Second! || calc:833/30=27.8
+அதனால தான், ஓடுற engine முன்னாடி யாரும் நிக்கவே கூடாது. || Never Stand in Front! || warn
+[Melt | glowing turbine blade with tiny holes, cool air film]
+உள்ள சூடு, சுமார் 1,600 degree-க்கு மேல. Blade செஞ்ச உலோகம், அதுக்கு முன்னாடியே உருகிடும்! || Over 1,600°C. The Blade's Metal Melts Below That! || warn
+அப்போ எப்படி தப்பிக்குது? 3 ரகசியம். || How does it Survive? 3 Secrets || big
+(gap)
+First, blade உள்ள காலியா இருக்கும். குளிர்ந்த காத்து ஓடும். || Hollow, with Cool Air Inside || list:1
+(gap)
+Second, மேல குட்டி குட்டி ஓட்டைகள். அதுல இருந்து வர்ற காத்து, ஒரு போர்வை மாதிரி மூடிக்கும். || Tiny Holes Make an Air Blanket || list:2
+தீ மிதிக்கும்போது ஈர கால் மாதிரி! || Like Wet Feet on Hot Coals || compare
+(gap)
+Third, blade-ஐ ஒரே ஒரு crystal-ஆ வளர்க்கிறாங்க! || Grown as ONE Single Crystal! || list:3
+ஒரு சின்ன blade, உங்க bike-ஐ விட விலை அதிகம். || One Small Blade can Cost More than Your Bike || big
+[Wing | wing cross section with air flowing]
+Engine விமானத்தை தூக்குதா? || Does the Engine Lift the Plane? || quiz:No
+(gap)
+இல்ல! Engine முன்னாடி தள்ளும். தூக்கிறது இறக்கை! || No! Engine PUSHES. The WING Lifts! || big
+வேகமா போகும்போது, இறக்கை காத்தை கீழ தள்ளும். காத்து அதை மேல தள்ளும். || Wing Pushes Air Down, Air Pushes it Up || flow
+அதனால தான் நீளமான runway-ல ஓடி, வேகம் எடுக்கணும். || That's Why it Needs a Runway || tick
+[Stop | plane gliding quietly over mountains]
+இப்போ அந்த பயம். ஒரு engine நின்னா? || One Engine Stops? || big
+ஒண்ணும் ஆகாது! ஒரே engine-ல, பல மணி நேரம் பறக்கிற மாதிரி தான் design. || Built to Fly for HOURS on One! || tick
+ரெண்டும் நின்னா? கல் மாதிரி விழாது. Glider மாதிரி மிதந்து போகும். || Both Stop? It GLIDES || big
+10 kilometres உயரத்துல இருந்து, சுமார் 150 kilometres தூரம் போக முடியும்! || From 10 km Up: about 150 km! || calc:10*15=150
+Chennai மேல engine நின்னா, கிட்டத்தட்ட Puducherry, Vellore வரைக்கும்! || From Above Chennai, Almost to Vellore or Puducherry! || compare
+2009-ல, New York-ல பறவைகள் மோதி ரெண்டு engine-ம் நின்னுச்சு. Pilot ஆத்துல இறக்கினார். 155 persons-ம் பிழைச்சாங்க! || 2009, New York: Landed on a River. All 155 Survived! || big
+[Bird | test lab with a gelatin block fired at an engine]
+பறவை மோதினா என்ன ஆகும்-னு எப்படி சோதிக்கிறாங்க? || How do They Test Bird Hits? || big
+ஓடுற engine உள்ள, பறவை அளவு எடையை வேகமா எறிஞ்சு பார்ப்பாங்க. || Bird Weight Fired into a Running Engine || flow
+தண்ணி, ஐஸ் கட்டியும் கொட்டுவாங்க. || Water and Ice Too || list
+ஒரு blade உடைஞ்சா கூட, துண்டு வெளிய பறக்காம, உறை பிடிச்சு வைக்கணும். || A Broken Blade Must Stay Inside the Case || tick
+இதெல்லாம் pass ஆனா தான், உங்களை ஏத்திக்கும்! || Only Then can it Carry You! || big
+[Fuel | fuel truck beside a plane with a calculator]
+விமானம் எவ்வளவு எண்ணெய் குடிக்கும்? || How Much Fuel? || big
+நடுத்தர விமானம், 1 hour-க்கு சுமார் 2,400 kilos. 3,000 litres. || about 3,000 Litres an Hour || calc:2400/0.8=3000
+வேகம் 800 kilometres. ஒரு kilometre-க்கு 3.75 litres. || 3,000 ÷ 800 = 3.75 Litres a km || calc:3000/800=3.75
+அதிகமா இருக்கா? ஆனா உள்ள 180 persons இருக்காங்க! || But 180 People are on Board! || compare
+3.75 divided by 180. ஒருத்தருக்கு 21 ml தான்! || 21 ml Each per km! || calc:3750/180=20.8
+தனியா bike-ல போனா, ஒரு kilometre-க்கு 20 ml. கிட்டத்தட்ட சமம்! || Alone on a Bike: 20 ml. Almost Equal! || calc:1000/50=20
+[Safest | bar comparing road and air travel]
+இவ்வளவு சிக்கலான machine, பாதுகாப்பானதா? || Is Flying Safe? || big
+ஆமா! ஒரு kilometre-க்கு கணக்கு போட்டா, bike-ஐ விட பல மடங்கு பாதுகாப்பானது. || Per km, Far Safer than a Motorbike || compare
+உண்மையில ஆபத்தான பகுதி, airport-க்கு போற road தான். அங்க helmet, seat belt போடுங்க! || The Risky Part is the Road TO the Airport! || warn
+[White | white lines across a blue sky]
+வானத்துல வெள்ளை கோடு வருதே, அது புகையா? || White Lines in the Sky: Smoke? || quiz:No
+(gap)
+இல்ல! ஐஸ்! Engine-ல இருந்து வர்ற ஈரம், minus 50 degree-ல உடனே உறைஞ்சுடும். || ICE! Moisture Freezes at −50°C || big
+குளிர் நாள்ல வாயில இருந்து வர்ற புகை மாதிரி. || Like Your Breath on a Cold Morning || compare
+[Passenger | seat belt, card and window in a cabin]
+நீங்க விமானத்துல போகும்போது, 5 things. || When You Fly: 5 Things || big
+(gap)
+Number 1, seat belt எப்பவும். திடீர்னு குலுங்கினா, அது தான் காப்பாத்தும். || Seat Belt Always || list:1
+(gap)
+Number 2, உங்க seat-ல இருந்து exit எத்தனை வரிசை? எண்ணி வைங்க. || Count the Rows to the Exit || list:2
+(gap)
+Number 3, oxygen mask வந்தா, முதல்ல உங்களுக்கு. அப்புறம் குழந்தைக்கு. || Mask: Yours FIRST, Then the Child || list:3
+(gap)
+Number 4, power bank கைப்பையில மட்டும். Check in bag-ல போடாதீங்க. || Power Bank: Cabin Bag Only || warn
+(gap)
+Number 5, காது அடைச்சா, கொட்டாவி விடுங்க, இல்ல chocolate சப்புங்க. || Ears Blocked? Yawn or Suck a Sweet || list:5
+குலுக்கல் பயமா இருக்கா? அது காத்துல இருக்கிற மேடு பள்ளம். இறக்கை அதுக்கு மேல வளைஞ்சு கொடுக்கும். || Bumps are Potholes in the Air. Wings Bend || compare
+[Reverse | landing plane with engine doors open, spray on runway]
+விமானம் இறங்கினதும், engine திடீர்னு சத்தம் அதிகமாகுமே, ஏன்? || Why does the Engine Roar After Landing? || big
+இப்போ அது விமானத்தை நிறுத்த உதவுது! Reverse thrust. || It's Helping to STOP: Reverse Thrust || big
+Engine எதிர் பக்கம் சுத்தாது. பக்கவாட்டு கதவு திறந்து, காத்தை முன்னாடி திருப்பி விடும். || Doors Open and Turn the Air Forward || flow
+சக்கரத்துல brake, இறக்கை மேல தூக்குற பலகை, இது. மூணும் சேர்ந்து நிறுத்தும். || Wheel Brakes + Wing Flaps + Reverse Air || list
+மழை பெய்ஞ்ச runway-ல இது ரொம்ப முக்கியம். || Vital on a Wet Runway || tick
+[Power | tail of a plane with a tiny exhaust]
+விமானம் நின்னுட்டு இருக்கும்போது, உள்ள light, AC எப்படி ஓடுது? || Who Runs the Lights at the Gate? || big
+வால்ல ஒரு குட்டி jet engine ஒளிஞ்சிருக்கு! APU. || A Tiny Jet Hidden in the TAIL: APU! || big
+அது தான் முதல்ல ஓடி, பெரிய engine-ஐ சுத்தி விட்டு start பண்ணும். || It Spins the Big Engines to Start Them || flow
+Bike-க்கு self start motor மாதிரி! || Like Your Bike's Self Start! || compare
+[Care | engineer with a torch and a tiny camera inside an engine]
+இதை எப்படி பராமரிக்கிறாங்க? || How is it Cared For? || big
+ஒவ்வொரு பயணத்துக்கு முன்னாடியும், வெளிய சுத்தி பார்ப்பாங்க. || Checked Before Every Flight || list:1
+உள்ள ஒரு குட்டி camera-ஐ விட்டு பார்ப்பாங்க. நமக்கு endoscopy மாதிரி! || Tiny Camera Inside, like an Endoscopy! || list:2
+பறக்கும்போதே, engine தன் health report-ஐ கீழ அனுப்பிட்டே இருக்கும்! || It Sends Its Health Report While Flying! || big
+[Recap | small icons of all thirty topics flying past]
+30 days. 30 machines, செடிகள், உயிர்கள்! || 30 Days: Machines, Plants, Living Things! || big
+Bike engine-ல ஆரம்பிச்சோம். Jet engine-ல முடிக்கிறோம். || From a Bike Engine to a Jet Engine || flow
+நடுவுல தக்காளி, மண்புழு, தேனீ, மஞ்சள்! || With Tomatoes, Worms, Bees and Turmeric! || list
+ஒரு விஷயம் புரிஞ்சுதா? எவ்வளவு பெரிய machine-ஆ இருந்தாலும், உள்ள சின்ன சின்ன easy ideas தான். || Every Big Machine is Small, Easy Ideas || big
+பலூன் தான் jet engine. கிண்ணம் தான் கப்பல்! || A Balloon is a Jet. A Bowl is a Ship! || compare
+[Summary | plane rising into a golden sky]
+Summary. இழு, அழுத்து, எரி, தள்ளு! || Suck, Squeeze, Bang, Blow! || big
+Engine தள்ளும், இறக்கை தூக்கும். || Engine Pushes, Wing Lifts || list
+இந்த 30-ல, உங்களுக்கு ரொம்ப பிடிச்சது எது? Comment பண்ணுங்க! || Your Favourite of the 30? || big
+அடுத்த மாசம், எதை பிரிச்சு பார்க்கலாம்? நீங்க சொல்லுங்க, நான் திறக்கிறேன்! || What Should We Open Next Month? || big
+Subscribe and Follow பண்ண மறக்காதீங்க. Thank you! || Subscribe & Follow || big

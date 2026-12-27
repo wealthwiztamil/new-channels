@@ -1,0 +1,124 @@
+# title: Helicopter நின்ன இடத்துலயே எப்படி பறக்குது? Engine நின்னா என்ன ஆகும்?
+# desc: Helicopter எப்படி மேல எழும்புது, tail rotor எதுக்கு, திரும்புறது எப்படி, engine நின்னா autorotation, blade வேகம் calculation, ஏன் விமானத்தை விட மெதுவா போகுது. Nattu Boltu.
+# short: 1-6,8-24
+[Hook | helicopter hovering over a green field, grass flattening]
+விமானத்துக்கு ஓட ஒரு நீளமான road வேணும். Helicopter-க்கு? உங்க மொட்டை மாடி போதும்! || A Plane Needs a Runway. A Helicopter? Your Roof! || big
+நின்ன இடத்துல மேல போகும். பின்னாடி போகும். காத்துல நிக்கும்! || Up, Backward, or Just Stop in the Air! || big
+ஆனா அதோட வால்ல ஒரு சின்ன fan இருக்கே, அது எதுக்கு? || Why the Tiny Fan on the Tail? || big
+அது இல்லனா, helicopter பம்பரம் மாதிரி சுத்தும்! || Without it, it Spins like a Top! || warn
+நடு வானத்துல engine நின்னா கீழ விழுந்துடுமா? பதில் ஆச்சரியமா இருக்கும். || Engine Stops Mid Air? Surprise! || big
+Welcome to Nattu Boltu! || Nattu Boltu || big
+[Wing | hand out of a moving car window tilting up]
+முதல்ல ஒரு experiment. Car-ல போகும்போது கையை வெளிய நீட்டினா? ஆபத்து, பண்ணாதீங்க! கற்பனை மட்டும். || Imagine Your Hand in the Wind || compare
+கையை கொஞ்சம் மேல சாய்ச்சா, காத்து கையை மேல தூக்கும். || Tilt it: the Wind Lifts it || flow
+அது தான் lift. விமான இறக்கையும் இதே தான். || That's LIFT || big
+விமானம் முன்னாடி ஓடுது, அதனால இறக்கைக்கு காத்து கிடைக்குது. || Plane: the Whole Body Runs || compare
+Helicopter நிக்குது. ஆனா இறக்கையை மட்டும் ஓட விடுது. வட்டமா! || Helicopter: Only the WINGS Run, in a Circle! || big
+அந்த மேல சுத்துற நீளமான பட்டைகள் fan இல்ல. ஒவ்வொண்ணும் ஒரு இறக்கை! || Each Blade is a Wing! || big
+அது காத்தை கீழ தள்ளுது. காத்து, helicopter-ஐ மேல தள்ளுது. || Pushes Air Down, Gets Pushed Up || flow
+[Maths | calculator over a spinning rotor from above]
+Calculator! அந்த இறக்கை நுனி எவ்வளவு வேகம்? || How Fast is the Blade Tip? || big
+ஒரு சின்ன helicopter. Blade நீளம் 5 metres. 1 minute-ல 400 rounds. || Blade 5 m, 400 Rounds a Minute || big
+ஒரு round-ல நுனி போற தூரம், 2 into 3.14 into 5. 31.4 metres. || One Round: 31.4 m || calc:2*3.14*5=31.4
+ஒரு second-ல 400 divided by 60, 6.67 rounds. || 400 ÷ 60 = 6.67 a Second || calc:400/60=6.67
+31.4 into 6.67, 209 metres. ஒரு second-ல! || 209 Metres a Second! || calc:31.4*6.667=209.3
+அதாவது சுமார் 750 kilometre speed! || about 750 km/h! || calc:209.3*3.6=753.5
+Helicopter நிக்குது. ஆனா அதோட இறக்கை, passenger விமான வேகத்துல பறக்குது! || Standing Still, Wings at Jet Speed! || big
+[Tail | helicopter body spinning like a top]
+இப்போ அந்த வால் fan. ஒரு rotating chair-ல உட்காருங்க. || Sit on a Rotating Chair || compare
+கையில ஒரு கனமான சக்கரத்தை வலது பக்கம் சுத்தினா, நீங்க இடது பக்கம் சுத்துவீங்க. || Turn a Wheel Right, You Turn Left || flow
+Helicopter-ம் அதே. மேல இறக்கை ஒரு பக்கம் சுத்தினா, உடம்பு எதிர் பக்கம் சுத்த பார்க்கும். || Rotor One Way, Body the Other || flow
+அதை தடுக்க தான் வால் fan. பக்கவாட்டுல தள்ளி, உடம்பை நேரா பிடிக்கும். || Tail Fan Pushes Sideways to Hold it || big
+யாரோ உங்க chair-ஐ பிடிச்சிருக்கிற மாதிரி. || Like a Friend Holding Your Chair || compare
+இன்னொரு வழியும் இருக்கு. மேல 2 rotors. எதிர் எதிர் பக்கம். அப்போ வால் fan தேவையில்ல! || Or 2 Rotors, Opposite Ways: No Tail Fan || tick
+[Controls | pilot's two hands and two feet on four controls]
+Helicopter ஓட்ட, ரெண்டு கை, ரெண்டு கால், எல்லாம் வேணும்! || Needs Both Hands AND Both Feet! || big
+(gap)
+இடது கை, collective. மேல தூக்கினா, மேல போகும். || Left Hand: Up and Down || list:1
+(gap)
+வலது கை, cyclic. எந்த பக்கம் சாய்க்கிறீங்களோ, அந்த பக்கம் போகும். || Right Hand: Any Direction || list:2
+(gap)
+கால், pedals. மூக்கை இடது, வலது திருப்ப. || Feet: Turn the Nose || list:3
+ஒண்ணை மாத்தினா, மத்த எல்லாத்தையும் சரி பண்ணணும். || Move One, Fix All || warn
+ஒரு கையில தலையை தட்டி, இன்னொரு கையில வயித்தை தடவுற மாதிரி. அதுவும் கயிறு மேல நின்னுட்டு! || Pat Your Head, Rub Your Belly, on a Rope! || compare
+[Tilt | rotor disc tilting forward, helicopter moving]
+முன்னாடி எப்படி போகுது? பின்னாடி jet எதுவும் இல்லையே? || How does it Go Forward? || big
+மேல சுத்துற வட்டத்தையே, கொஞ்சம் முன்னாடி சாய்ப்பாங்க. || Tilt the Whole Disc Forward || flow
+அப்போ காத்தை கீழயும், பின்னாடியும் தள்ளும். Helicopter முன்னாடி போகும். || Air Goes Down and Back → it Moves Ahead || flow
+அதனால தான் helicopter கிளம்பும்போது மூக்கை கீழ சாய்க்குது. பாத்திருப்பீங்க! || That's Why the Nose Dips! || tick
+[Pitch | close up of blade changing its angle]
+மேல போக, blade-ஐ வேகமா சுத்துவாங்களா? || To Go Up, Spin Faster? || quiz:No
+(gap)
+இல்ல! வேகம் எப்பவும் கிட்டத்தட்ட ஒண்ணு தான். || No! Speed Stays about the Same || big
+Blade-ஓட சாய்வை மட்டும் மாத்துவாங்க. அதிகம் சாய்ச்சா, அதிக காத்து, மேல. || Change the ANGLE: More Bite, More Lift || flow
+Ceiling fan blade-ஐ கொஞ்சம் திருப்பி விட்டா காத்து அதிகம் வருமே, அதே மாதிரி. || Like Twisting a Fan Blade || compare
+[Engine fail | helicopter gliding down, rotor turning by the wind]
+இப்போ அந்த பெரிய கேள்வி. நடு வானத்துல engine நின்னா? கல் மாதிரி விழுமா? || Engine Stops: Falls like a Stone? || quiz:No
+(gap)
+இல்ல! ஒரு மரத்துல இருந்து, சுத்திட்டே மெதுவா விழுற விதையை பார்த்திருக்கீங்களா? || Seen a Spinning Seed Fall Slowly? || compare
+அதே தான்! Pilot உடனே blade சாய்வை குறைப்பார். || Pilot Lowers the Blade Angle || flow
+கீழ இருந்து வர்ற காத்து, rotor-ஐ தானா சுத்த வைக்கும். காத்தாடி மாதிரி! || Rising Air Spins the Rotor || flow
+தரை கிட்ட வரும்போது, சேர்த்து வச்ச அந்த வேகத்தை, ஒரே தடவை use பண்ணி மெதுவா இறங்குவார். || Near the Ground, Use the Stored Spin to Land || flow
+இதுக்கு பேரு autorotation. ஒவ்வொரு helicopter pilot-ம் இதை practice பண்ணியே ஆகணும்! || Autorotation: Every Pilot Practises it! || big
+ஆனா உயரம் போதலனா கஷ்டம். அதனால ரொம்ப தாழ்வா, மெதுவா பறக்கிறது ஆபத்து. || Too Low and Slow = Danger || warn
+[Speed | race between plane and helicopter]
+Helicopter ஏன் விமானம் மாதிரி வேகமா போக முடியாது? || Why Not as Fast as a Plane? || big
+முன்னாடி போகும்போது, ஒரு பக்க blade காத்தை எதிர்த்து வேகமா போகும். இன்னொரு பக்கம், காத்தோட சேர்ந்து மெதுவா. || One Side Faster, One Side Slower || compare
+வேகம் ரொம்ப அதிகமானா, மெதுவான பக்கம் தூக்கும் சக்தியை இழக்கும். சாய்ஞ்சுடும். || Too Fast: One Side Loses Lift || warn
+அதனால பெரும்பாலும் 250 to 300 kilometre speed தான். || Usually 250 to 300 km/h || big
+[Noise | sound rings spreading from rotor]
+அந்த டப டப டப சத்தம் எங்க இருந்து வருது? || That Chop Chop Sound? || big
+ஒரு blade கிளப்பின காத்து சுழலை, அடுத்த blade அடிக்குது. அது தான்! || Each Blade Slaps the Last One's Swirl || flow
+[Uses | rescue basket lowered from a helicopter over water]
+எதுக்கெல்லாம் use ஆகுது? || Where is it Used? || big
+வெள்ளத்துல மாட்டினவங்களை காப்பாத்த. || Flood Rescue || list:1
+மலை மேல ராணுவத்துக்கு சாப்பாடு. || Food for Mountain Soldiers || list:2
+காட்டு தீயை அணைக்க. || Forest Fires || list:3
+கடல் நடுவுல oil கிணறுக்கு போக. || Offshore Oil Rigs || list:4
+Accident ஆனவங்களை hospital-க்கு. Air ambulance. || Air Ambulance || list:5
+[Drone | small drone beside a big helicopter]
+Drone-ம் helicopter-ம் ஒண்ணா? || Is a Drone a Helicopter? || big
+சொந்தக்காரங்க! Drone-ல 4 rotors. ரெண்டு இடது பக்கம், ரெண்டு வலது பக்கம் சுத்தும். || Cousins! 4 Rotors, 2 Each Way || compare
+அதனால வால் fan வேண்டாம். திரும்ப, சில rotors-ஓட வேகத்தை மாத்தும். || No Tail. Turns by Changing Speeds || flow
+Drone-ல blade சாய்வு மாறாது, வேகம் மாறும். Helicopter-ல வேகம் மாறாது, சாய்வு மாறும்! || Drone: Speed. Helicopter: Angle || big
+[History | old sketch of a spiral air screw, then a modern helicopter]
+இந்த idea எவ்வளவு பழசு தெரியுமா? || How Old is This Idea? || big
+500 years முன்னாடியே, Leonardo da Vinci ஒரு சுருள் வடிவ இயந்திரத்தை வரைஞ்சார். || Leonardo da Vinci Drew One 500 Years Ago || big
+ஆனா அப்போ engine இல்ல. மனுஷ பலம் போதல. || No Engine Then || compare
+நம்ம ஊர் பனை ஓலை காத்தாடி, மூங்கில் பறவை பொம்மை. கையால சுத்தி விட்டா பறக்குமே, அதுவும் ஒரு குட்டி helicopter தான்! || The Bamboo Flying Toy is a Tiny Helicopter! || big
+1939-ல தான், Igor Sikorsky இன்னைக்கு நாம பார்க்கிற வடிவத்தை பறக்க வச்சார். || 1939: Sikorsky Flew Today's Shape || tick
+[Try | paper strip helicopter falling from a chair]
+வீட்டுலயே ஒரு helicopter செய்யலாமா? 1 minute போதும். || Make One in 1 Minute! || big
+ஒரு நீளமான paper துண்டு எடுங்க. மேல் பாதியை நடுவுல வெட்டுங்க. || Cut the Top Half Down the Middle || flow
+ஒரு பக்கத்தை முன்னாடியும், இன்னொண்ணை பின்னாடியும் மடிங்க. || Fold One Front, One Back || flow
+அடியில ஒரு paper clip மாட்டுங்க. மேல இருந்து விடுங்க. || Clip at the Bottom. Drop it || flow
+சுத்திட்டே மெதுவா இறங்கும். அது தான் autorotation, உங்க வீட்டுலயே! || Autorotation at Home! || big
+குழந்தைகளோட செஞ்சு பாருங்க. || Try it with Kids || tick
+[Height | helicopter struggling near a snowy mountain]
+Mount Everest மேல helicopter போக முடியுமா? || Can it Land on Everest? || quiz:Once!
+(gap)
+ரொம்ப கஷ்டம். அங்க காத்து மூணுல ஒரு பங்கு தான். தள்ள காத்தே இல்ல! || Air is Only One Third: Little to Push || warn
+ஆனா 2005-ல, ஒரு French pilot அதை செஞ்சு காட்டினார். Didier Delsalle! || 2005: Didier Delsalle Did it! || big
+[Cost | fuel pump beside a helicopter with a calculator]
+ஒரு hour பறக்க எவ்வளவு petrol? || Fuel for 1 Hour || big
+நடுத்தர helicopter, சுமார் 200 litres. 1 hour-ல 220 kilometres. || about 200 Litres for 220 km || big
+220 divided by 200, ஒரு litre-க்கு 1.1 kilometre தான்! || 220 ÷ 200 = 1.1 km a Litre! || calc:220/200=1.1
+உங்க bike 50 தருது. அதனால தான் helicopter எல்லாருக்கும் இல்ல! || Your Bike Gives 50! || compare
+காத்துல நிக்கிறது தான் அதிக பசி. முன்னாடி போகும்போது கொஞ்சம் கம்மி. || Hovering is the Hungriest || compare
+[Care | mechanic checking a blade with a torch, safety line on ground]
+Helicopter care, ரொம்ப கண்டிப்பு. || Helicopter Care || big
+(gap)
+ஒவ்வொரு முறை பறக்கிறதுக்கு முன்னாடியும், blade-ல சின்ன வெடிப்பு கூட இருக்கானு பார்ப்பாங்க. || Blades Checked Before Every Flight || list:1
+(gap)
+சில parts-க்கு ஆயுசு நேரம் இருக்கும். நல்லா இருந்தாலும், அந்த hours முடிஞ்சா மாத்தணும். || Parts Changed by Hours, Even if Good || list:2
+(gap)
+Helicopter பக்கத்துல போனா? குனிஞ்சு, pilot பார்க்கிற மாதிரி முன்னாடி இருந்து மட்டும் போகணும். || Approach from the Front, Bend Low || list:3
+(gap)
+வால் பக்கம் போகவே கூடாது. அந்த சின்ன fan சுத்துறது கண்ணுக்கே தெரியாது! || NEVER Near the Tail! || warn
+[Summary | helicopter silhouette at sunset]
+Summary. Fan இல்ல, சுத்துற இறக்கை. || Not a Fan: Spinning Wings || big
+வால் fan இல்லனா பம்பரம். || No Tail = a Top || compare
+Engine நின்னாலும், விதை மாதிரி சுத்தி இறங்கும். || Engine Stops? Lands like a Seed || flow
+Helicopter-ல போக ஆசையா, பயமா? Comment பண்ணுங்க! || Excited or Scared? || big
+அடுத்த video-ல solar panel. வெறும் மணல்ல செஞ்ச ஒரு தகடு, current எப்படி தருது? || Next: The Solar Panel ||
+Subscribe and Follow பண்ண மறக்காதீங்க. Thank you! || Subscribe & Follow || big

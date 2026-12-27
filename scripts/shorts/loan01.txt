@@ -1,0 +1,12 @@
+# title: Loan Part 1: Flat rate vs reducing rate
+# note: education only; rates are examples
+[Scene | loan paper, calculator and coins on a wooden desk]
+ஒருத்தர் 10% loan-னு சொல்றார். இன்னொருத்தர் 15% loan-னு சொல்றார். எது சீப்? || 10% Loan or 15% Loan? || big
+நிறைய பேர் 10%-னு சொல்லுவாங்க. நில்லுங்க! || Wait! || warn
+First ஒண்ணு flat rate. Second ஒண்ணு reducing rate. || Flat Rate vs Reducing Rate || compare
+1 lakh rupees, 3 years. Flat 10%-னா, interest 30,000. || ₹1 Lakh × 10% × 3 = ₹30,000 || calc:100000*0.10*3=30000
+EMI, 1,30,000 divided by 36, 3,611 rupees. || ₹1,30,000 ÷ 36 = ₹3,611 || calc:130000/36=3611
+Reducing 15%-ல, EMI சுமார் 3,467 rupees தான்! || Reducing 15%: EMI ₹3,467 || big
+காரணம், flat-ல நீங்க கட்டி முடிச்ச பணத்துக்கும் interest போடுறாங்க. || Flat: Interest on Money You Already Repaid || warn
+Shortcut. Flat rate-ஐ சுமார் 1.8-ஆல multiply பண்ணுங்க. 10 into 1.8, 18%. || Flat 10% ≈ 18% Real || calc:10*1.8=18
+Loan எடுக்கும்போது ஒரே question. Flat-ஆ, reducing-ஆ? Follow for Part 2. || Ask: Flat or Reducing? || big

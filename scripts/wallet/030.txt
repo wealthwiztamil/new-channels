@@ -1,0 +1,101 @@
+# title: One Hour a Year: The Money Check-Up That Catches Everything
+# desc: A 12 step yearly money check-up in one hour: credit freeze and reports, insurance, beneficiaries, retirement limits for 2027, fees, debt, emergency fund and subscriptions, with a worked example of what it can save. Educational only.
+# short: 1-6,9-26
+# src: https://www.annualcreditreport.com ; https://www.consumerfinance.gov ; https://www.irs.gov/retirement-plans
+[Hook | car getting an oil change beside a neglected wallet]
+You change your car's oil. You see a dentist. || Oil Change, Dentist || big
+When did you last check your money? || Your Money? || quiz:?
+(gap)
+One hour. Once a year. Last year, this list found one couple twenty six hundred dollars. || 1 Hour: Found $2,600 || big
+That's an example, and I'll show you every line of it. || I'll Show Every Line || compare
+Twelve steps. Five minutes each. Grab a coffee. || 12 Steps × 5 Minutes = 1 Hour || calc:12*5=60
+This is Jeeva, welcome to Wallet and Wall Street. Education only, not financial advice. || Wallet & Wall Street || big
+[Quarter 1 | padlock, report and magnifier on a desk]
+First fifteen minutes. Protect. || Minutes 1 to 15: PROTECT || big
+(gap)
+Step one. Is your credit frozen at all three bureaus? If not, do it now. It's free. || 1. Credit Freeze: All 3 || list:1
+(gap)
+Step two. Read your credit reports. Look for one thing. An account you don't know. || 2. Read Your Credit Reports || list:2
+Use annual credit report dot com. Not a lookalike. || AnnualCreditReport.com || warn
+(gap)
+Step three. Beneficiaries. Every retirement account, every policy. Is the name still right? || 3. Beneficiaries Still Right? || list:3
+Marriage, divorce, baby, or a death this year? Then this is your most important five minutes. || A Big Year? Do This First || warn
+[Quarter 2 | umbrella, car key and small house]
+Minutes fifteen to thirty. Insure. || Minutes 15 to 30: INSURE || big
+(gap)
+Step four. Car insurance. Get two new quotes, same coverage. || 4. Car: 2 New Quotes || list:4
+Our couple saves four hundred eighty a year. || Saves $480 || big
+(gap)
+Step five. Home or renters. Has your coverage kept up with rebuilding costs? || 5. Home or Renters || list:5
+Raising the deductible from five hundred to fifteen hundred saves them two hundred ten. And their emergency fund can cover it. || Higher Deductible: $210 || big
+(gap)
+Step six. The big two. Life, and disability. Do you have them? Is the number still right? || 6. Life and Disability || list:6
+[Quarter 3 | plant growing from a small coin pot]
+Minutes thirty to forty five. Grow. || Minutes 30 to 45: GROW || big
+(gap)
+Step seven. Retirement. In twenty twenty seven, the four oh one k limit is twenty five thousand five hundred. || 7. 401(k) Limit 2027: $25,500 || list:7
+You don't need to hit it. Just go up by one percent. || Just +1% || tick
+On seventy thousand, that's fifty eight dollars a month, before tax. || $70,000 × 1% ÷ 12 = $58 || calc:70000*0.01/12=58.3
+And make sure you're getting the full match. Our couple was missing six hundred dollars of it. || Missed Match: $600 || big
+(gap)
+Step eight. Fees. Find your fund's expense ratio. || 8. Fund Fees || list:8
+Theirs was point nine percent, on eighty thousand. They moved to one that charges a tenth of a percent. || $80,000 × 0.8% = $640 a Year || calc:80000*0.008=640
+(gap)
+Step nine. H S A or I R A. Is the money invested, or sleeping in cash? || 9. HSA, IRA: Invested? || list:9
+[Quarter 4 | broom sweeping small bills off a table]
+Last fifteen. Clean. || Minutes 45 to 60: CLEAN || big
+(gap)
+Step ten. Debt. Write down every rate. Is anything above ten percent? That's your target for the year. || 10. Debt Over 10%? Target it || list:10
+(gap)
+Step eleven. Emergency fund. Monthly bills, times three. Do you have it? And is it earning interest? || 11. Emergency Fund: 3 × Bills || list:11
+Twelve thousand at four percent earns four hundred eighty a year. In an old savings account, about five dollars. || $12,000 × 4% = $480 || calc:12000*0.04=480
+Rates change, so check what yours pays today. || Rates Change. Check Yours || warn
+(gap)
+Step twelve. Subscriptions. Scroll through one month of your card. || 12. Subscriptions || list:12
+Did you use it in the last thirty days? No? Cancel it today, not later. || Unused 30 Days? Cancel Now || tick
+Two forgotten ones, at eight dollars each. One hundred ninety two a year. || 2 × $8 × 12 = $192 || calc:2*8*12=192
+[Total | receipt printing backwards, money returning]
+Now add up their hour. || Add it Up || big
+Four eighty, two ten, six hundred, six forty, four seventy five, one ninety two. || 480 + 210 + 600 + 640 + 475 + 192 || flow
+Twenty five hundred ninety seven dollars. In one hour. || $2,597 for 1 Hour! || calc:480+210+600+640+475+192=2597
+Your number will be different. It could be fifty. It's almost never zero. || Yours will Differ. Rarely Zero || compare
+[Ages | three desks: twenty five, forty five, sixty five]
+Your check-up changes with age. || It Changes with Age || big
+In your twenties, one thing matters most. Start. Even fifty dollars a month. || 20s: Start || list:1
+Fifty a month from twenty five to sixty five, at seven percent, is about one hundred thirty one thousand. || $50 a Month for 40 Years ≈ $131,000 || calc:50*((1+0.07/12)**480-1)/(0.07/12)=131241
+In your forties, look at protection. Life, disability, and a will. || 40s: Protect || list:2
+In your sixties, look at timing. When to claim Social Security, and when to sign up for Medicare. || 60s: Timing || list:3
+Miss the Medicare window, and the penalty can last for life. So put your sixty fifth birthday on the calendar now. || Medicare Late Penalty can Last for Life || warn
+[Scam | phone with a warning sign beside the checklist]
+Add one bonus step. A family code word. || Bonus Step: a Family Code Word || big
+Scammers can copy a voice now. If your grandson calls, crying, and needs cash, ask for the word. || Voices can be Faked. Ask for the Word || warn
+No word, no money. Hang up, and call him back on his own number. || No Word, No Money || tick
+It costs nothing. It could save everything on this list. || Free, and Priceless || big
+[Two | couple at a table with two cups]
+Do it with your partner. || Do it Together || big
+Not to judge. To know. If one of you was in the hospital tomorrow, could the other find everything? || Could the Other Find Everything? || big
+Single? Pick one person you trust, and tell them where the list is. || Single? Tell 1 Person || tick
+[List | one sheet of paper with twelve boxes]
+And keep one sheet of paper. || 1 Sheet of Paper || big
+The names of your accounts. The phone numbers. The renewal dates. Never the passwords. || Accounts, Phones, Dates. No Passwords || list
+For passwords, use a password manager, with an emergency contact. || Password Manager + Emergency Contact || tick
+[Net worth | simple scale with own on one side and owe on the other]
+Before you close the notebook, write one number. Your net worth. || One Number: Net Worth || big
+What you own, minus what you owe. || Own − Owe || flow
+House and savings, three hundred ten thousand. Loans, two hundred thirty five. || $310,000 − $235,000 = $75,000 || calc:310000-235000=75000
+Seventy five thousand. Good? Bad? Doesn't matter. || Good or Bad? Doesn't Matter || compare
+What matters is next year's number. || Next Year's Number Matters || big
+A minus sign isn't a grade. It's a starting line. || A Minus is a Starting Line || tick
+[Three | three sticky notes on a mirror]
+And don't leave with twelve tasks. Pick three. || Pick 3 || big
+One to protect. One to save. One to grow. || Protect, Save, Grow || list
+Put a date next to each. A goal without a date is a wish. || Add a Date || tick
+[When | calendar with one day circled in red]
+When should you do it? Pick a day you'll never forget. || Pick a Day || big
+Your birthday. New Year's week. The day the clocks change. || Birthday, New Year, Clock Change || list
+Put it in your phone right now. Repeat yearly. || Set it Now. Repeat Yearly || tick
+[Close | clean desk, coffee cup, morning light]
+That's thirty videos. Insurance, credit, homes, taxes, debt, and now this. || 30 Videos! || big
+If you do just one thing from this whole month, do this hour. || Just One Thing? This Hour || big
+Thank you for spending the month with me. What should we cover next? Your questions pick the next thirty. || Your Questions Pick the Next 30 || big
+Subscribe, set the reminder, and I'll see you there. || Subscribe & Set the Reminder || big

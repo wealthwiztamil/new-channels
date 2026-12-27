@@ -1,0 +1,198 @@
+# title: 2:59 PM vs 3:01 PM. 2 Minutes-ல விலை மாறும்! | NISM V-A Unit 7 Part 2
+# desc: NISM Series V-A Unit 7 part 2: applicable NAV and cut-off times in 2026 for equity, debt, liquid and overnight funds, when money must reach, SIP dates, holidays, switches, with timelines, memory trick and practice questions.
+# short: 1-7,18-32
+# src: https://www.bajajamc.com/knowledge-centre/articles/mutual-fund-cut-off-time-and-its-significance ; https://www.tatamutualfund.com/blogs/what-mutual-fund-cut-time-and-why-it-important
+[Hook | two friends at phones, wall clock near three]
+ரெண்டு friends. ஒரே fund, ஒரே நாள், ஒரே பணம். || 2 Friends, Same Fund, Same Day || big
+ஒருத்தர் 2:59 PM-க்கு வாங்கினார். இன்னொருத்தர் 3:01 PM-க்கு. || 2:59 PM vs 3:01 PM || compare
+அடுத்த நாள் பார்த்தா, units வேற வேற! || Next Day: Different Units! || big
+ஏன்? அந்த 2 minutes-ல என்ன நடந்துச்சு? || What Happened in 2 Minutes? || big
+இதுக்கு பேரு cut off time. Exam-ல கண்டிப்பா வரும். || Cut-off Time: a Sure Exam Topic || warn
+This is Jeeva, welcome to Tamil Fintech! || Tamil Fintech || big
+இது ஒரு educational video மட்டும் தான். எந்த fund-ஐயும் recommend பண்ணல. || Educational Video Only ||
+NISM Series 5A, Unit 7, part 2. || Unit 7, Part 2 || big
+இன்னைக்கு நாம 5 things பார்க்கப் போறோம். || Today: 5 Things || big
+(gap)
+Number 1, 3 PM rule. || The 3 PM Rule || list:1
+(gap)
+Number 2, பணம் எப்போ போய் சேரணும்? || When Must Money Reach? || list:2
+(gap)
+Number 3, liquid fund rule. || The Liquid Fund Rule || list:3
+(gap)
+Number 4, SIP, switch, holidays. || SIP, Switch, Holidays || list:4
+(gap)
+Number 5, exam questions. || Exam Questions || list:5
+(gap)
+[1 Three | post box with collection time written on it]
+Number 1. பழைய post box ஞாபகம் இருக்கா? மேல ஒரு time எழுதியிருக்கும். || Remember the Post Box Time? || big
+அந்த time-க்குள்ள letter போட்டா, இன்னைக்கே போகும். அப்புறம் போட்டா, நாளைக்கு தான். || Before: Goes Today. After: Tomorrow || compare
+Mutual fund-ம் அப்படி தான். Cut off 3 PM. || Mutual Fund Cut-off: 3 PM || big
+3 PM-க்குள்ள வந்தா, இன்னைக்கு NAV. || By 3 PM → TODAY's NAV || list:1
+3 PM தாண்டினா, அடுத்த business day NAV. || After 3 PM → NEXT Business Day's NAV || list:2
+இது equity, debt, hybrid எல்லாத்துக்கும். Liquid, overnight மட்டும் வேற. || Equity, Debt, Hybrid. Not Liquid, Overnight || tick
+வாங்குறதுக்கும் 3, விக்கிறதுக்கும் 3. || Buying 3 PM. Selling 3 PM || big
+[Maths | two unit statements side by side]
+அந்த ரெண்டு friends-க்கு calculation. ரெண்டு பேரும் 1 lakh. || Both Invest ₹1 Lakh || big
+இன்னைக்கு NAV, 50. நாளைக்கு NAV, 51. || Today ₹50, Tomorrow ₹51 || compare
+2:59 friend. 1 lakh divided by 50. 2,000 units. || 2:59 → 2,000 Units || calc:100000/50=2000
+3:01 friend. 1 lakh divided by 51. சுமார் 1,960.8 units. || 3:01 → 1,960.8 Units || calc:100000/51=1960.8
+39 units குறைவு! || 39 Units Fewer! || calc:2000-1960.8=39.2
+ஆனா அடுத்த நாள் market விழுந்திருந்தா? 3:01 friend-க்கு லாபம்! || If the Market had Fallen? 3:01 Wins! || compare
+அதனால இது நல்லது, கெட்டது இல்ல. விதி மட்டும். || Not Good or Bad. Just a Rule || big
+ஒரு சின்ன ரகசியம். 20 years SIP-க்கு, இந்த 2 minutes ஒண்ணுமே இல்ல. || Over 20 Years, it doesn't Matter || tick
+[Why | man holding tomorrow's newspaper crossed out]
+ஏன் இந்த rule? || Why This Rule? || big
+Market 3:30-க்கு மூடும். 4 PM-க்கு இன்னைக்கு விலை எல்லாருக்கும் தெரிஞ்சிடும். || By 4 PM, Everyone Knows Today's Price || flow
+அப்போ பழைய விலையில வாங்க விட்டா? நேத்து விடைத்தாளை பார்த்துட்டு, இன்னைக்கு exam எழுதுற மாதிரி! || Like Writing the Exam After Seeing the Answers! || warn
+மத்த investors ஏமாறுவாங்க. இதை late trading-னு சொல்லுவாங்க. || Late Trading: Cheats the Others || big
+அதனால எல்லாருக்கும் ஒரே நேரம். || One Time for All = Fair || tick
+[2 Money | coin racing a clock to a bank gate]
+Number 2. இங்க தான் நிறைய பேர் தப்பு பண்றாங்க! || Most People Slip Here! || warn
+2:30-க்கு order போட்டாச்சு. ஆனா பணம், 4 PM-க்கு தான் fund account-க்கு போச்சு. எந்த NAV? || Order 2:30, Money Reaches 4 PM? || quiz:Next Day
+(gap)
+அடுத்த நாள் NAV! || Next Day's NAV! || big
+Order மட்டும் போதாது. பணமும் 3 PM-க்குள்ள fund-க்கு போய் சேரணும். || Order AND Money by 3 PM || big
+Letter-ஐ மட்டும் போட்டா போதாது. Stamp-ம் ஒட்டணும்! || Letter Needs a Stamp Too! || compare
+ரெண்டுல எது கடைசியா வருதோ, அது தான் கணக்கு. || Whichever Comes LAST Counts || tick
+இது சின்ன amount-க்கும் உண்டா? ஆமா. எல்லா amount-க்கும். || Any Amount? Yes || big
+Tip. UPI, net banking பண்றவங்க, 2 PM-க்குள்ள முடிச்சுடுங்க. || Tip: Finish by 2 PM || tick
+[3 Liquid | milk packet delivered at dawn, clock at one thirty]
+Number 3. Liquid, overnight funds. இது வித்தியாசமானது! || Liquid, Overnight: Different! || big
+Cut off, 1:30 PM. || Cut-off: 1:30 PM || list:1
+அதுக்குள்ள order, பணம் ரெண்டும் வந்தா, எந்த NAV? || By 1:30, with Money: Which NAV? || quiz:Yesterday's
+(gap)
+நேத்து NAV! || YESTERDAY's NAV! || big
+என்னது, நேத்தா? ஆமா. ஏன்னா இன்னைக்கே அந்த பணம் வேலைக்கு போயிடும். || Because Your Money Works from TODAY || flow
+இன்னைக்கு வட்டியும் உங்களுக்கு வேணும்ல? அதனால ஆரம்பம், நேத்து NAV-ல இருந்து. || So You Earn Today's Interest Too || tick
+1:30 தாண்டினா? அடுத்த business day-க்கு முந்தின நாள் NAV. || After 1:30: NAV of the Day Before the Next Business Day || big
+குழப்பமா இருக்கா? Example. || Confusing? An Example || big
+Friday 2 PM-க்கு liquid fund வாங்குறீங்க. அடுத்த business day, Monday. || Friday 2 PM. Next Business Day: Monday || flow
+Monday-க்கு முந்தின நாள், Sunday. அப்போ Sunday NAV! || Day Before Monday = SUNDAY's NAV! || big
+ஆமா, liquid fund-க்கு Sunday-யும் NAV உண்டு. வட்டி Sunday-யும் தூங்காது! || Interest doesn't Sleep on Sundays! || compare
+[Liquid sell | exit door with two clocks]
+Liquid fund விக்கும்போது? 3 PM. || Selling Liquid: 3 PM || big
+3 PM-க்குள்ள வித்தா, அடுத்த business day-க்கு முந்தின நாள் NAV. || By 3 PM: NAV of the Day Before the Next Business Day || list:1
+Overnight fund-ஐ online-ல வித்தா, 7 PM வரைக்கும் time! || Overnight, Online: Until 7 PM! || list:2
+இந்த 7 PM, June 2025-ல வந்த மாற்றம். பழைய புத்தகத்துல இருக்காது. || New Since June 2025 || warn
+Memory trick. வாங்க ஒன்றரை, விக்க மூணு, overnight online ஏழு. || Buy 1:30, Sell 3, Overnight Online 7 || big
+[4 SIP | calendar with a holiday circled]
+Number 4. SIP date, holiday-ல வந்தா? || SIP on a Holiday? || quiz:Next Business Day
+(gap)
+அடுத்த business day-ல போகும். || Goes on the Next Business Day || tick
+SIP-க்கும் பணம் போய் சேர்ற நாள் தான் கணக்கு. Bank-ல இருந்து எடுத்து, fund-க்கு சேர 1 to 2 days ஆகலாம். || SIP Too: the Day Money Reaches || flow
+அதனால தான், 5th SIP-னா, சில நேரம் 6th, 7th NAV வரும். தப்பு இல்ல. || 5th SIP, 6th's NAV: Normal || compare
+அடுத்து switch. Fund A-ல இருந்து fund B. || Switch: Fund A to Fund B || big
+இது ரெண்டு வேலை. A-ஐ விக்கிறது, B-ஐ வாங்குறது. || Two Jobs: Sell A, Buy B || list
+A-ல இருந்து பணம் வந்த பிறகு தான், B-ல NAV கிடைக்கும். || B's NAV Comes After A's Money Arrives || flow
+Switch-ம் விக்கிறது மாதிரி தான். Exit load-ம் உண்டு, வரியும் உண்டு! || Switch = a Sale: Load and Tax Apply! || warn
+[Real | phone app screen with a confirmation message]
+App-ல வாங்கும்போது இன்னொண்ணு கவனிங்க. || Using an App? || big
+சில apps, 3 PM-க்கு முன்னாடியே தங்களோட cut off வைப்பாங்க. 2 PM, 1 PM கூட இருக்கலாம். || Some Apps Close Earlier || warn
+ஏன்? அவங்க பணத்தை fund-க்கு அனுப்ப நேரம் வேணும். || They Need Time to Send the Money || flow
+App-ல cut off time எங்க இருக்குனு, ஒரு முறை தேடி பாருங்க. || Find Your App's Cut-off || tick
+Statement-ல NAV date-ம் பாருங்க. Order date-ம், NAV date-ம் வேறயா இருக்கலாம். || Order Date ≠ NAV Date || compare
+[Timeline | long rope with days marked on it, clips at different points]
+இப்போ 4 உண்மையான சூழ்நிலைகள். Timeline போட்டு பார்க்கலாம். || 4 Real Situations || big
+(gap)
+Case 1. Kumar, Friday இரவு 10 PM-க்கு, app-ல equity fund வாங்குறார். UPI-ல பணமும் உடனே போச்சு. || Case 1: Kumar, Friday 10 PM || list:1
+Saturday, Sunday market இல்ல. Monday NAV தான். || → MONDAY's NAV || tick
+அப்போ Monday காலையில வாங்கினவருக்கும், அவருக்கும் ஒரே விலை! || Same Price as a Monday Morning Buyer! || compare
+(gap)
+Case 2. Meena, cheque கொடுக்கிறாங்க. Tuesday 11 AM. Cheque clear ஆனது Thursday. || Case 2: Meena, Cheque Tue, Cleared Thu || list:2
+Thursday, 3 PM-க்குள்ள பணம் வந்திருந்தா, Thursday NAV. || → THURSDAY's NAV || tick
+அதனால தான், இப்போ எல்லாரும் UPI, net banking use பண்றாங்க. || That's Why UPI is Better || big
+(gap)
+Case 3. Ravi, liquid fund-ஐ Tuesday 2 PM-க்கு விக்கிறார். || Case 3: Ravi Sells Liquid, Tue 2 PM || list:3
+அடுத்த business day, Wednesday. அதுக்கு முந்தின நாள், Tuesday NAV. || → TUESDAY's NAV || tick
+பணம்? பொதுவா அடுத்த working day-ல account-க்கு வந்துடும். || Money Usually Next Working Day || compare
+(gap)
+Case 4. Latha, equity fund-ஐ Wednesday 3:10 PM-க்கு விக்கிறாங்க. || Case 4: Latha Sells Equity, Wed 3:10 PM || list:4
+10 minutes late. Thursday NAV! || → THURSDAY's NAV || tick
+அடுத்த நாள் market 2% விழுந்தா? 3 lakh-ல 6,000 rupees, அந்த 10 minutes-க்கு! || 2% of ₹3 Lakh = ₹6,000 for 10 Minutes! || calc:300000*0.02=6000
+ஆனா ஏறியிருந்தா, லாபம். அதனால இதை யாரும் கணிக்க முடியாது. || It could Go Either Way || compare
+[Instant | phone with a fast cash icon, small limit label]
+Liquid fund-ல ஒரு வசதி இருக்கு. Instant redemption. || Instant Redemption || big
+Bank ATM மாதிரி, உடனே பணம். Sunday இரவும்! || Money at Once, Even on Sunday Night! || tick
+ஆனா limit உண்டு. ஒரு நாளைக்கு 50,000 rupees, இல்ல உங்க மதிப்புல 90%. எது கம்மியோ அது. || Limit: ₹50,000 or 90%, Whichever is Lower || big
+உங்க கிட்ட 40,000 இருந்தா? 90%, 36,000 தான். || ₹40,000 → ₹36,000 || calc:40000*0.90=36000
+2 lakh இருந்தா? 50,000 தான். || ₹2 Lakh → ₹50,000 || calc:min(200000*0.9,50000)=50000
+எல்லா funds-லயும் இந்த வசதி இருக்காது. முதல்லயே பார்த்து வைங்க. || Not in Every Fund: Check First || warn
+[Mistakes | crumpled paper with clock doodles]
+நிறைய பேர் பண்ற 4 தப்புகள். || 4 Common Mistakes || warn
+(gap)
+First, இன்னைக்கு market விழுதுனு 3:20-க்கு ஓடி வந்து வாங்குறது. அது நாளைக்கு விலை! || Rushing at 3:20 for Today's Dip || list:1
+(gap)
+Second, 2:55-க்கு பணம் அனுப்புறது. Bank-ல இருந்து fund-க்கு நேரம் ஆகும். || Paying at 2:55 || list:2
+(gap)
+Third, app-ல order success-னு வந்ததும், NAV கிடைச்சுடுச்சு-னு நினைக்கிறது. || "Order Success" isn't the NAV || list:3
+(gap)
+Fourth, SIP நாள்ல account-ல பணம் இல்லாம விடுறது. SIP bounce ஆகும், bank charge-ம் வரும்! || No Balance on SIP Day: Bank Charge! || list:4
+SIP-க்கு 2 days முன்னாடியே பணத்தை வச்சிடுங்க. || Keep the Money 2 Days Early || tick
+[Role | worried customer calling a distributor]
+Role play. || Role Play || big
+(gap)
+Customer. சார், நேத்து 2 PM-க்கு வாங்கினேன். ஆனா இன்னைக்கு NAV போட்டிருக்காங்க. ஏமாத்துறாங்களா? || "Bought at 2 PM, Got the Next Day's NAV!" || quiz:?
+(gap)
+பதில். பணம் எத்தனை மணிக்கு போச்சு-னு பார்க்கலாம் sir. Bank message-ஐ காட்டுங்க. || "Let's See When the Money Reached" || tick
+(gap)
+Customer. 3:40 PM-னு இருக்கு. || "It Says 3:40 PM" ||
+(gap)
+பதில். அது தான் காரணம். Order-ம் பணமும், ரெண்டுமே 3-க்குள்ள வரணும். || "Both Must Arrive by 3" || tick
+கோபமா வந்தவர், புரிஞ்சுட்டு போவார். அது தான் உங்க வேலையோட மதிப்பு. || He Came Angry, Left Informed || big
+[SIP date | calendar with five dates circled, coins on each]
+எந்த தேதியில SIP போட்டா நல்லது? 1-ஆ, 10-ஆ, 25-ஆ? || Best SIP Date? || quiz:Any
+(gap)
+நீண்ட காலத்துல, கிட்டத்தட்ட எல்லா தேதியும் ஒண்ணு தான்! || Over the Long Run, almost No Difference! || big
+சிறந்த தேதி எது தெரியுமா? சம்பளம் வந்ததுக்கு அடுத்த 2, 3 days. || Best: 2 to 3 Days After Your Salary || tick
+ஏன்? பணம் செலவாகுறதுக்கு முன்னாடி போயிடும்! || Before You Spend it! || big
+மாசத்துல நாலு தேதியில பிரிச்சு போடணுமா? தேவை இல்ல. கணக்கு தான் குழம்பும். || 4 Dates a Month? Just More Confusion || compare
+[STP day | two calendars joined by an arrow]
+STP பண்ணும்போது cut off எப்படி? || Cut-off in an STP? || big
+Liquid fund-ல இருந்து equity fund-க்கு, மாசம் 10,000. || Liquid → Equity, ₹10,000 a Month || flow
+ஒவ்வொரு முறையும், liquid-ல விக்கிறது, equity-ல வாங்குறது. ரெண்டு NAV. || Each Time: 2 Jobs, 2 NAVs || list
+நீங்க நேரத்தை கவனிக்க வேண்டாம். Fund house தானா பார்த்துக்கும். || The Fund House Handles the Timing || tick
+ஆனா ஒவ்வொரு மாச liquid விற்பனைக்கும், tax கணக்கு உண்டு. || Each Liquid Sale has a Tax Entry || warn
+[Myth | rumour bubbles above two people in a tea shop]
+Tea கடை பேச்சு. உண்மையா, பொய்யா? || Tea Shop Talk: True or False? || big
+(gap)
+"3 PM-க்கு முன்னாடி NAV பார்த்துட்டு வாங்கலாம்." || "See the NAV, then Buy by 3" || quiz:False
+(gap)
+பொய்! இன்னைக்கு NAV, இரவு தான் வரும். யாருக்கும் முன்னாடி தெரியாது. || False! It Comes at Night || tick
+(gap)
+"Sunday-ல வாங்கினா கம்மி விலை." || "Sunday Prices are Lower" || quiz:False
+(gap)
+பொய்! Equity-க்கு Monday விலை தான். || False! You Get Monday's || tick
+(gap)
+"பெரிய investors-க்கு வேற cut off." || "Big Investors Get a Later Cut-off" || quiz:False
+(gap)
+பொய்! எல்லாருக்கும் ஒரே நேரம். அது தான் சட்டத்தோட அழகு. || False! Same for Everyone || big
+[5 Questions | exam desk with a small clock]
+Number 5. Exam questions. Timeline-ஐ மனசுல வரைஞ்சு பதில் சொல்லுங்க. || Exam Time! || big
+(gap)
+Question 1. Equity fund. Order, பணம், ரெண்டும் 2:45 PM. எந்த NAV? || Q1. Equity, Both by 2:45 PM? || quiz:Same Day
+(gap)
+இன்னைக்கு NAV. || Same Day || tick
+(gap)
+Question 2. Equity fund. Order Monday 1 PM. பணம் Tuesday 11 AM. எந்த NAV? || Q2. Order Mon 1 PM, Money Tue 11 AM? || quiz:Tuesday
+(gap)
+Tuesday. கடைசியா வந்தது பணம். || Tuesday || tick
+(gap)
+Question 3. Liquid fund. Wednesday 12 PM, பணத்தோட. எந்த NAV? || Q3. Liquid, Wed 12 PM with Money? || quiz:Tuesday
+(gap)
+Tuesday. முந்தின நாள். || Tuesday || tick
+(gap)
+Question 4. Equity fund-ஐ Friday 4 PM-க்கு விக்கிறார். Monday holiday. எந்த NAV? || Q4. Sell Equity Fri 4 PM, Monday Holiday? || quiz:Tuesday
+(gap)
+Tuesday! 3 தாண்டிடுச்சு, Monday-யும் இல்ல. || Tuesday! || tick
+(gap)
+Question 5. Overnight fund-ஐ online-ல விக்க கடைசி நேரம்? || Q5. Overnight, Online Sale Cut-off? || quiz:7 PM
+(gap)
+7 PM. || 7 PM || tick
+[Close | friends laughing, clock at three]
+Summary. மத்த எல்லா fund-க்கும், 3 PM. Order-ம், பணமும். || Others: 3 PM, Order + Money || list:1
+Liquid வாங்க, 1:30. நேத்து NAV. || Liquid Buy: 1:30, Yesterday's NAV || list:2
+Overnight online விக்க, 7 PM. || Overnight Online Sell: 7 PM || list:3
+இது educational video மட்டும் தான். முதலீடு பண்றதுக்கு முன்னாடி, SEBI registered adviser கிட்ட கேளுங்க. || Educational Only. Consult a SEBI Registered Adviser ||
+நாலாவது question சரியா சொன்னீங்களா? உண்மையை comment பண்ணுங்க! || Did You Get Q4? || big
+அடுத்த video-ல, expense ratio. 2026-ல புதுசா வந்த BER-னா என்ன? || Next: Expense Ratio and the New BER ||
+Subscribe and Follow பண்ண மறக்காதீங்க. Thank you! || Subscribe & Follow || big

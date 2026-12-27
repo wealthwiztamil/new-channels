@@ -1,0 +1,13 @@
+# title: Tax Part 2: Form 16 and refund
+# note: education only; figures are examples
+[Scene | phone, notebook and coins on a wooden desk]
+Company tax பிடிச்சுட்டாங்க. அந்த பணம் திரும்ப வருமா? || Tax Cut from Salary. Can You Get it Back? || big
+வரலாம்! 3 steps. || Maybe! 3 Steps || big
+Step 1. Form 16. Company கொடுக்கும். வருஷம் முழுக்க எவ்வளவு பிடிச்சாங்கனு அதுல இருக்கும். || Form 16: Total Tax Cut || list:1
+Step 2. Return file பண்ணுங்க. உண்மையில கட்ட வேண்டியது எவ்வளவுனு தெரியும். || File Your Return || list:2
+Step 3. அதிகமா பிடிச்சிருந்தா, மிச்சம் உங்க bank account-க்கு வரும். || Extra Comes to Your Account || list:3
+Example, பிடிச்சது 18,000. கட்ட வேண்டியது 11,000. || Cut ₹18,000, Actual ₹11,000 || 
+18,000 minus 11,000, 7,000 rupees refund! || ₹18,000 − ₹11,000 = ₹7,000 || calc:18000-11000=7000
+Return file பண்ணலனா, அந்த 7,000 வராது. || No Return = No Refund || warn
+ஒரு எச்சரிக்கை. Refund ready, link click பண்ணுங்க-னு SMS வந்தா, scam! || "Refund Ready" SMS Link = Scam || warn
+incometax.gov.in-ல மட்டும் பாருங்க. Follow for Part 3. || Only incometax.gov.in || big

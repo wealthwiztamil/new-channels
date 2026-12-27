@@ -1,0 +1,197 @@
+# title: ஒரே Share-ல எல்லா பணமும் போட முடியாது! ஏன்? | NISM V-A Unit 4 Part 2
+# desc: NISM Series V-A Unit 4 part 2: investment limits for mutual fund schemes under the 2026 regulations. 10% rule, debt rating limits, sector limit, borrowing limit, bank deposits, with calculations, a memory trick and practice questions.
+# short: 1-7,20-36
+# src: https://www.nism.ac.in/curriculum-mutual-fund-distributors/ ; https://www.sebi.gov.in/sebi_data/attachdocs/mar-2026/1773399435433.pdf ; https://www.sebi.gov.in/sebi_data/mutualfundfile/sep-2026/1789024197462.pdf
+[Hook | egg basket falling from a bicycle in slow motion]
+ஒரு கூடையில 100 eggs. Cycle-ல போகும்போது கூடை விழுந்துடுச்சு! || 100 Eggs, One Basket, One Fall || big
+எல்லாமே போச்சு. || All Gone || warn
+இதே 100 eggs, 10 baskets-ல இருந்திருந்தா? ஒரு கூடை விழுந்தாலும், 90 மிச்சம். || 10 Baskets: 90 Saved || calc:100-10=90
+Mutual fund-ல இந்த கூடை rule-ஐ, சட்டமாவே எழுதி வச்சிருக்காங்க! || In Mutual Funds, This is Law! || big
+ஒரு fund manager எவ்வளவு ஆசைப்பட்டாலும், ஒரே company-ல எல்லாத்தையும் போட முடியாது. || No Manager can Bet it All || big
+எவ்வளவு வரைக்கும் போடலாம்? அதை calculation-ஓட பார்க்கலாம். || How Much is Allowed? || big
+This is Jeeva, welcome to Tamil Fintech! || Tamil Fintech || big
+இது ஒரு educational video மட்டும் தான். எந்த fund-ஐயும் recommend பண்ணல. || Educational Video Only ||
+NISM Series 5A, Unit 4, part 2. Investment limits. || Unit 4, Part 2: Investment Limits || big
+இன்னைக்கு நாம 5 things பார்க்கப் போறோம். || Today: 5 Things || big
+(gap)
+Number 1, share limit. || Share Limit || list:1
+(gap)
+Number 2, bond limit. || Bond Limit || list:2
+(gap)
+Number 3, sector limit. || Sector Limit || list:3
+(gap)
+Number 4, கடன் வாங்குற limit. || Borrowing Limit || list:4
+(gap)
+Number 5, exam questions. || Exam Questions || list:5
+(gap)
+[1 Share | pie chart cut into ten slices on a wooden table]
+Number 1. ஒரு company-ஓட share-ல, ஒரு fund எவ்வளவு போடலாம்? || One Company's Shares: How Much? || big
+அதிகபட்சம் 10%. NAV-ல 10%. || Maximum 10% of NAV || big
+இங்க NAV-னா, fund-ல இருக்கிற மொத்த net assets. || NAV here = Total Net Assets ||
+Calculation பார்க்கலாம். Fund size 1,000 crore. 10%-னா? || ₹1,000 Crore Fund × 10% = ? || quiz:100 Crore
+(gap)
+100 crore. அதுக்கு மேல ஒரே company share வாங்க முடியாது. || ₹100 Crore Maximum || calc:1000*0.10=100
+[Crash | one slice of the pie turning grey]
+இப்போ இதோட power-ஐ பாருங்க. அந்த company ஒரே நாள்ல பாதியா விழுந்துடுச்சு. || That Company Falls 50% || warn
+100 crore, 50 crore ஆகிடும். நஷ்டம் 50 crore. || Loss: ₹50 Crore || calc:100*0.50=50
+ஆனா மொத்த fund-க்கு எவ்வளவு? 50 divided by 1,000, 5% தான்! || 50 ÷ 1,000 = 5% Only || calc:50/1000=0.05
+நீங்க 10,000 rupees போட்டிருந்தா, 9,500 ஆகும். || ₹10,000 → ₹9,500 || calc:10000*0.95=9500
+அதே 10,000 rupees-ஐ, நேரடியா அந்த ஒரு share-ல போட்டிருந்தா? 5,000 தான் மிச்சம். || Direct in That Share: ₹5,000 || calc:10000*0.50=5000
+இது தான் diversification. கூடை rule. || Diversification = the Basket Rule || big
+Shortcut formula. Fund-ல பங்கு into விழுந்த percent. 10% into 50%, 5%. || Shortcut: Weight × Fall = Hit || calc:0.10*0.50=0.05
+இன்னொன்னு. 6% இருக்கிற share, 30% விழுந்தா? || 6% Weight, 30% Fall = ? || quiz:1.8%
+(gap)
+6 into 30, divided by 100. 1.8%. மனசுலயே போடலாம்! || 6 × 30 ÷ 100 = 1.8% || calc:6*30/100=1.8
+[Exceptions | index chart and a factory gate]
+இந்த 10% rule-க்கு exception இருக்கா? இருக்கு. || Any Exception? Yes || big
+Index fund, ETF. ஏன்? Index-ல ஒரு company 13% இருந்தா, fund-ம் அப்படியே follow பண்ணணும். || Index Funds, ETFs: Follow the Index || list:1
+Sector, thematic funds. அந்த துறையில companies கம்மியா இருக்கும். அதனால benchmark-ஓட அளவை follow பண்ணலாம். || Sector and Thematic: Follow the Benchmark || list:2
+அதனால தான், sector fund-ல risk அதிகம். கூடை கம்மி! || Fewer Baskets = More Risk || warn
+[Voting | shareholders raising hands in a meeting hall]
+அடுத்த 10%. இது கொஞ்சம் குழப்பும். கவனமா கேளுங்க. || The Second 10%. Careful! || warn
+ஒரு fund house-ஓட எல்லா schemes-ம் சேர்ந்து, ஒரு company-ல 10%-க்கு மேல voting power வச்சிருக்க கூடாது. || All Schemes Together: Max 10% of Voting Rights || big
+முதல் 10%, உங்க fund-ஓட பணத்துல. ரெண்டாவது 10%, அந்த company-ஓட ownership-ல. || 1st: % of the Fund. 2nd: % of the Company || compare
+ஏன் இந்த rule? Mutual fund, company-ஐ நடத்த வரல. முதலீடு பண்ண தான் வந்திருக்கு. || Here to Invest, not to Rule || big
+ஊர் hotel-ல தினமும் சாப்பிடலாம். ஆனா kitchen-ஐ நீங்க நடத்த முடியாது! || Eat There Daily, but Don't Run the Kitchen! || compare
+Company-ஓட மொத்த votes 5 crore. எல்லா schemes-ம் சேர்ந்து அதிகபட்சம்? || 5 Crore Votes: Max for the Fund House? || quiz:50 Lakh
+(gap)
+5 crore-ல 10%, 50 lakh. || 10% = 50 Lakh Votes || calc:50000000*0.10=5000000
+[2 Bond | three friends asking for a loan at a doorstep]
+Number 2. Bond limit. Bond-னா என்ன? Company-க்கு நாம கொடுக்கிற கடன். || Bond = a Loan to a Company || big
+உங்க கிட்ட 3 friends கடன் கேட்கிறாங்கனு வைங்க. || 3 Friends Ask for a Loan || big
+First friend, சொன்ன தேதியில கொடுப்பார். Second friend, பெரும்பாலும் கொடுப்பார். Third friend, கொஞ்சம் இழுப்பார். || On Time, Mostly, Slow || compare
+எல்லாருக்கும் ஒரே அளவு கடன் கொடுப்பீங்களா? மாட்டீங்க! || Same Amount for All? No! || quiz:No
+Mutual fund-ம் அப்படி தான். Rating பார்த்து limit. || The Limit Depends on Rating || big
+(gap)
+Triple A rating, 10%. || AAA: 10% || list:1
+(gap)
+Double A, 8%. || AA: 8% || list:2
+(gap)
+Single A, அதுக்கு கீழ, 6%. || A and Below: 6% || list:3
+Trustee board, AMC board, ரெண்டும் ஒத்துக்கிட்டா, இன்னும் 2% extra போடலாம். || Both Boards Approve: +2% || tick
+அப்போ 12, 10, 8. ஆனா 12%-ஐ தாண்டவே கூடாது. || With Approval: 12 / 10 / 8 || big
+Memory trick. 10, 8, 6. Lift கீழ இறங்குது. ஒவ்வொரு படிக்கும் 2 குறையும்! || 10, 8, 6: Minus 2 Every Step || big
+[Bond maths | calculator with 500 crore written on paper]
+Calculation. Debt fund size 500 crore. || Debt Fund: ₹500 Crore || big
+Triple A company-ல? 500 into 10%, 50 crore. || AAA: ₹50 Crore || calc:500*0.10=50
+Double A? 40 crore. || AA: ₹40 Crore || calc:500*0.08=40
+Single A? 30 crore. || A: ₹30 Crore || calc:500*0.06=30
+அந்த single A company பணத்தை திருப்பி தரல. மொத்தமும் போச்சுனு வைங்க. || The A Rated Company Defaults || warn
+30 divided by 500, 6%. ஒரே நாள்ல fund 6% விழும். || 30 ÷ 500 = 6% Fall || calc:30/500=0.06
+Debt fund-ல 6%-ங்கிறது, கிட்டத்தட்ட ஒரு வருஷ return. || 6% = Nearly a Year's Return || warn
+அதனால, debt fund safe-னு மட்டும் நினைக்காதீங்க. உள்ள இருக்கிற rating-ஐ பாருங்க. || Check the Ratings Inside || tick
+[Govt | treasury building with a green tick]
+Government bond-க்கு இந்த limit இருக்கா? || Same Limit for Government Bonds? || quiz:No
+(gap)
+இல்ல. G Sec, T bill, ரெண்டுக்கும் இந்த issuer limit கிடையாது. || G-Secs, T-Bills: Exempt || tick
+அதனால தான் gilt fund, 80%-க்கு மேல government bond-லயே போட முடியுது. || That's How Gilt Funds Work || big
+[3 Sector | row of shops, all selling the same thing]
+Number 3. Sector limit. || Sector Limit || big
+10 different companies-ல bond வாங்குறோம். ஆனா பத்தும் real estate companies. இது diversification-ஆ? || 10 Companies, All Real Estate. Diversified? || quiz:No
+(gap)
+இல்ல! 10 baskets-ம் ஒரே cycle-ல இருக்கு. Cycle விழுந்தா எல்லாம் போச்சு. || 10 Baskets on One Cycle! || warn
+அதனால debt fund, ஒரே sector-ல அதிகபட்சம் 20%. || Debt Fund: Max 20% in One Sector || big
+500 crore fund-னா, ஒரு sector-ல 100 crore. || ₹500 Cr × 20% = ₹100 Crore || calc:500*0.20=100
+Housing finance companies-க்கு மட்டும் கொஞ்சம் extra இடம் உண்டு. || Housing Finance: a Little Extra ||
+[4 Borrow | shopkeeper borrowing change from the next shop]
+Number 4. Mutual fund கடன் வாங்கலாமா? || Can a Fund Borrow? || quiz:Yes, but
+(gap)
+வாங்கலாம். ஆனா share வாங்க இல்ல! || Yes, but not to Buy Shares! || warn
+ஒரே நாள்ல நிறைய பேர் பணத்தை திருப்பி கேட்டா, அவங்களுக்கு கொடுக்க மட்டும். || Mainly to Pay Investors Who Redeem || big
+பக்கத்து கடையில சில்லறை வாங்குற மாதிரி. வியாபாரம் பண்ண இல்ல, customer-ஐ காக்க வைக்காம இருக்க. || Like Borrowing Change Next Door || compare
+2 limits. || 2 Limits || big
+(gap)
+அளவு, net assets-ல 20%. || 20% of Net Assets || list:1
+(gap)
+காலம், 6 months. || 6 Months || list:2
+Fund size 800 crore. எவ்வளவு கடன் வாங்கலாம்? || ₹800 Crore Fund: Borrow How Much? || quiz:160 Crore
+(gap)
+800 into 20%, 160 crore. || 800 × 20% = ₹160 Crore || calc:800*0.20=160
+அதே நாள்ல வாங்கி, அதே நாள்ல திருப்பி கொடுக்கிற intraday கடனுக்கு, இந்த 20% limit கிடையாது. ஆனா தனி conditions இருக்கு. 2026-ல வந்த புது rule. || Intraday Borrowing: Separate 2026 Rules || compare
+[Deposit | bank counter with a 91 day calendar]
+Fund கிட்ட வாங்கின பணம், share வாங்குற வரைக்கும் எங்க இருக்கும்? || Money Waiting to be Invested? || big
+Bank deposit-ல வைக்கலாம். ஆனா அங்கயும் limit! || Bank Deposits, with Limits || big
+அதிகபட்சம் 91 days. || Max 91 Days || list:1
+எல்லா banks-ம் சேர்ந்து 15%. ஒரே bank-ல 10%. || All Banks 15%, One Bank 10% || list:2
+ஏன்? FD-ல போடுறதுக்கு நீங்க mutual fund வரல. அதுக்கு fees கொடுக்க கூடாது! || You Didn't Pay Fees for an FD! || big
+[Never | red stamp over three papers]
+Fund எப்பவுமே செய்ய கூடாத 3 things. || 3 Things a Fund can Never Do || big
+(gap)
+First, யாருக்கும் loan கொடுக்க கூடாது. || Give a Loan || warn
+(gap)
+Second, sponsor group-ஓட unlisted shares வாங்க கூடாது. || Buy the Sponsor Group's Unlisted Shares || warn
+(gap)
+Third, ஒரு fund of funds, இன்னொரு fund of funds-ல போட கூடாது. || FoF into another FoF || warn
+Sponsor group-ஓட listed shares வாங்கலாம். ஆனா மொத்தமா 25% தான் limit. || Sponsor Group Listed: Max 25% || compare
+[Memory | staircase with numbers on each step]
+இப்போ எல்லாத்தையும் ஒரே கதையா மாத்தலாம். || One Story for All || big
+10 வயசு பையன், 20 வயசு அண்ணன் கிட்ட, 6 months-க்கு cycle கடன் வாங்கினான்! || Age 10, Brother 20, 6 Months! || big
+10, ஒரு company. 20, ஒரு sector, கடன். 6, கடன் months. || 10 Company, 20 Sector & Loan, 6 Months || list
+Rating-க்கு lift. 10, 8, 6. || Rating Lift: 10, 8, 6 || big
+[Market use | person reading a monthly factsheet on a phone]
+Real life-ல இதை எப்படி use பண்றது? || Use it in Real Life || big
+எந்த fund-ஓட factsheet-ஐயும் திறங்க. Top 10 holdings-னு ஒரு table இருக்கும். || Open the Factsheet: Top 10 Holdings || flow
+முதல் share எத்தனை percent? அந்த பத்தும் சேர்த்து எத்தனை? || Top 1? Top 10 Total? || big
+Top 10 holdings மொத்தம் 60%-னா, அது கொஞ்சம் துணிச்சலான fund. 30%-னா, நல்லா பரவி இருக்கு. || 60% = Bold. 30% = Spread Out || compare
+எது நல்லது, எது கெட்டது-னு இல்ல. உங்களுக்கு எவ்வளவு தாங்கும்-ங்கிறது தான் கேள்வி. || Not Good or Bad. What Can You Bear? || big
+உங்க கிட்ட 4 funds இருந்தா, எல்லாத்துலயும் அதே top 5 companies இருக்கா-னு பாருங்க. || 4 Funds, Same Top 5? || warn
+இருந்தா, கூடை நாலு. ஆனா cycle ஒண்ணு தான்! || 4 Baskets, One Cycle! || big
+[Passive | scale tipping slowly as one plant grows]
+ஒரு சூப்பர் doubt. Fund manager 9%-க்கு தான் share வாங்கினார். அந்த share double ஆகிடுச்சு. இப்போ என்ன? || Bought at 9%. It Doubles. Now? || big
+Calculation. 100 crore fund-ல 9 crore அந்த share. மீதி 91. || ₹9 Cr + ₹91 Cr = ₹100 Cr || calc:9+91=100
+9, 18 ஆச்சு. மொத்தம் 109. || ₹18 Cr + ₹91 Cr = ₹109 Cr || calc:18+91=109
+18 divided by 109, 16.5%! || 18 ÷ 109 = 16.5% || calc:18/109*100=16.5
+Limit 10%. இது அவர் பண்ணின தப்பா? இல்ல. விலை ஏறினதால வந்தது. || Not a Mistake: the Price Rose || compare
+இதுக்கு பேரு passive breach. வாங்கி மீறினா, active breach. || Passive vs Active Breach || big
+Passive-னா, புதுசா வாங்க முடியாது. மெதுவா சரி பண்ணணும். || Can't Buy More. Bring it Back || tick
+உங்க portfolio-லயும் இதே நடக்கும். வருஷத்துக்கு ஒரு முறை பாருங்க. || Check Your Own Once a Year || tick
+[Role play | customer worried, distributor calm with a factsheet]
+ஒரு role play. நீங்க distributor. || Role Play || big
+(gap)
+Customer. சார், நான் நம்புற ஒரே company இருக்கு. ஒரு fund அதுல மட்டும் போடாதா? || "Why not One Company Only?" || quiz:?
+(gap)
+பதில். சட்டப்படி 10% தான் சார். அது உங்களை கட்டுப்படுத்த இல்ல, காப்பாத்த. || "The 10% Rule Protects You" || tick
+(gap)
+Customer. Debt fund-னா நஷ்டமே வராதே? || "Debt Funds Never Lose?" || quiz:?
+(gap)
+பதில். வரலாம் சார். Rating குறைஞ்சாலும், வட்டி விகிதம் ஏறினாலும், NAV குறையும். || "They can. Rating and Rates Matter" || warn
+(gap)
+Customer. Fund கடன் வாங்குதாமே, ஆபத்தா? || "The Fund Borrows? Risky?" || quiz:?
+(gap)
+பதில். உங்க பணத்தை சொன்ன நேரத்துல கொடுக்க தான். 20%, 6 months, limit இருக்கு. || "To Pay You on Time. 20%, 6 Months" || tick
+இந்த 3 பதிலையும் உங்க வார்த்தையில சொல்லி பாருங்க. || Say These in Your Own Words || big
+[Own limit | home notebook with a pie chart drawn by hand]
+இந்த rules-ஐ, உங்க சொந்த பணத்துக்கும் use பண்ணலாமா? || Use These Rules at Home? || big
+Fund-க்கு ஒரு company 10%. உங்களுக்கும் அதே மாதிரி ஒரு limit வைங்க. || Set Your Own One Company Limit || tick
+முக்கியமா, நீங்க வேலை பார்க்கிற company-ஓட share. || Especially Your Own Employer's Shares || warn
+ஏன்? Company-க்கு பிரச்சினை வந்தா, சம்பளமும் போகும், share-ம் விழும். ரெண்டு அடி! || Job AND Shares Lost Together: Double Hit! || warn
+[5 Questions | exam hall with a wall clock]
+Number 5. Exam questions. Pause பண்ணி பதில் சொல்லுங்க. || Exam Time! || big
+(gap)
+Question 1. ஒரு scheme, ஒரு company share-ல அதிகபட்சம்? 5%, 10%, 15%. || Q1. One Company's Equity: Max? || quiz:10%
+(gap)
+10%. || 10% of NAV || tick
+(gap)
+Question 2. 700 crore debt fund, double A company bond-ல எவ்வளவு? || Q2. ₹700 Cr Fund, AA Bond? || quiz:56 Crore
+(gap)
+700 into 8%, 56 crore. || ₹56 Crore || calc:700*0.08=56
+(gap)
+Question 3. Fund கடன் வாங்குற காலம் அதிகபட்சம்? 3 months, 6 months, 1 year. || Q3. Longest Borrowing? || quiz:6 Months
+(gap)
+6 months. || 6 Months || tick
+(gap)
+Question 4. ஒரு share fund-ல 8%. அது 25% விழுந்தா, NAV எவ்வளவு விழும்? || Q4. 8% Weight, 25% Fall? || quiz:2%
+(gap)
+8 into 25, divided by 100. 2%. || 2% || calc:8*25/100=2
+(gap)
+Question 5. Issuer limit எதுக்கு பொருந்தாது? Triple A bond, T bill, commercial paper. || Q5. Which is Exempt? || quiz:T Bill
+(gap)
+T bill. Government கொடுக்கிறது. || T-Bill || tick
+5-க்கு 5 வந்தா, Unit 4 முடிஞ்சது! || 5 out of 5? Unit 4 Done! || big
+[Close | ten small baskets safely on a shelf]
+Summary. ஒரு company 10%. ஒரு sector 20%. கடன் 20%, 6 months. || 10% Company, 20% Sector, 20% Loan || list
+Rating limit, 10, 8, 6. || Bonds: 10, 8, 6 || big
+இது educational video மட்டும் தான். முதலீடு பண்றதுக்கு முன்னாடி, SEBI registered adviser கிட்ட கேளுங்க. || Educational Only. Consult a SEBI Registered Adviser ||
+உங்க fund-ஓட முதல் share எத்தனை percent? Factsheet பார்த்து comment பண்ணுங்க. || Your Fund's No. 1 Holding: What %? || big
+அடுத்த video-ல Unit 5. 200 பக்க document-ஐ, 10 minutes-ல படிக்கிறது எப்படி? || Next: Read a 200 Page Document in 10 Minutes ||
+Subscribe and Follow பண்ண மறக்காதீங்க. Thank you! || Subscribe & Follow || big

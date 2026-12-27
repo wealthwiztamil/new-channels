@@ -1,0 +1,98 @@
+# title: Fixed Mortgage, But the Payment Went Up $200. Why?
+# desc: Escrow explained with numbers: property tax and insurance, the yearly analysis, shortage vs deficiency, the cushion rule, options when it jumps, appeals and mistakes to check. Educational only.
+# short: 1-6,10-24
+# src: https://www.consumerfinance.gov/ask-cfpb/what-is-an-escrow-or-impound-account-en-140/ ; https://www.consumerfinance.gov/rules-policy/regulations/1024/17/
+[Hook | letter from a mortgage company opened at breakfast]
+Rosa has a fixed rate mortgage. Fixed. For thirty years. || Fixed for 30 Years || big
+Then a letter comes. Her payment is going up two hundred dollars a month. || +$200 a Month || warn
+She calls, angry. Isn't it fixed? || "Isn't it Fixed?" || big
+The answer is yes. And also, no. || Yes. And No || big
+One part of her payment never moves. The other part is a stranger she's never met. || Half Fixed, Half Stranger || compare
+This is Jeeva, welcome to Wallet and Wall Street. Education only, not financial advice. || Wallet & Wall Street || big
+[Four | payment envelope split into four]
+Open the envelope. There are four letters inside. P, I, T, I. || P-I-T-I || big
+Principal. Interest. Those two are fixed. || Principal + Interest: Fixed || list:1
+Taxes. Insurance. Those two are not. || Taxes + Insurance: Not Fixed || list:2
+Your city sets one. Your insurer sets the other. Your lender just collects them. || City and Insurer Decide. Lender Collects || flow
+That collecting jar is called escrow. || The Jar = Escrow || big
+[Jar | glass jar filling monthly, emptied twice a year]
+Here's how the jar works. || How the Jar Works || big
+Rosa's property tax is forty two hundred a year. Insurance is eighteen hundred. || Tax $4,200 + Insurance $1,800 || big
+Six thousand dollars. Divided by twelve, that's five hundred a month into the jar. || $6,000 ÷ 12 = $500 a Month || calc:(4200+1800)/12=500
+When the bills come, the lender pays them from the jar. || Lender Pays from the Jar || flow
+It's helpful. Nobody likes a four thousand dollar surprise in December. || No December Surprise || tick
+[Jump | same jar, water line below a mark]
+Now this year. The city raised her tax to forty eight hundred. Insurance jumped to twenty four hundred. || Tax $4,800 + Insurance $2,400 || warn
+The new total is seventy two hundred. The lender still paid both bills. || New Total: $7,200 || calc:4800+2400=7200
+But the jar only had six thousand. It's twelve hundred short. || $1,200 Short || calc:7200-6000=1200
+So two things happen at once. || 2 Things at Once || big
+First, the new monthly amount. Seventy two hundred over twelve is six hundred. That's one hundred more. || New Monthly: $600 (+$100) || calc:7200/12=600
+Second, she repays the hole. Twelve hundred over twelve months. Another hundred. || Repay the Hole: +$100 || calc:1200/12=100
+One hundred, plus one hundred. There's the two hundred. || $100 + $100 = $200 || calc:100+100=200
+And here's the good news. Next year, the second hundred goes away. || Next Year, One $100 Goes Away || tick
+[Cushion | small pillow beside the jar]
+There's one more part. The cushion. || The Cushion || big
+Lenders may keep a little extra, in case bills rise. Federal rules limit it to about two months of payments. || Max Cushion: about 2 Months || big
+At six hundred a month, that's twelve hundred dollars. || $600 × 2 = $1,200 || calc:600*2=1200
+So your statement may ask for a bit more than our simple math. || Your Letter may be a Little Higher || compare
+Asking for more than two months? Question it. || More than 2 Months? Question it || warn
+[Options | fork in the road with two signs]
+Rosa has choices. || Rosa's Choices || big
+(gap)
+Pay the twelve hundred now, and her payment only rises by one hundred. || Pay $1,200 Now: +$100 Only || list:1
+(gap)
+Or spread it over the year, at no interest. || Spread it, No Interest || list:2
+If the cash is in a savings account doing nothing special, either is fine. If it's your emergency fund, spread it. || Don't Drain Your Emergency Fund || tick
+[Check | letter with three circled numbers]
+But before you pay, check for mistakes. They happen. || Check for Mistakes || warn
+(gap)
+One. Does the tax match your county's website? || Tax = County Website? || list:1
+(gap)
+Two. Does the insurance match your actual policy? || Insurance = Your Policy? || list:2
+(gap)
+Three. Did they pay the bills on time? If they paid late, the penalty is theirs, not yours. || Late Fees are Theirs || list:3
+(gap)
+And if you switched insurers, make sure they didn't pay both. || Switched? Not Paid Twice? || list:4
+[Fight | small house with a magnifying glass on its value]
+Now shrink the stranger. Start with the tax. || Shrink the Tax || big
+Your tax is based on what the city thinks your house is worth. Sometimes, they're wrong. || Based on the City's Guess || compare
+Look up your record. Does it say four bedrooms, when you have three? || 4 Bedrooms? You Have 3 || warn
+Compare with three similar homes nearby. If yours is higher, appeal. It's usually free, or close to it. || Compare 3 Homes, Then Appeal || tick
+There's a deadline, often thirty to sixty days after the notice. || Often 30 to 60 Days || warn
+Lower the value by thirty thousand, at a one point two percent rate, and you save three hundred sixty a year. || $30,000 × 1.2% = $360 a Year || calc:30000*0.012=360
+Ask about exemptions, too. Homestead, senior, veteran, disability. || Exemptions: Homestead, Senior, Veteran || list
+[Insurance | three quotes on a table]
+Then the insurance. || Shrink the Insurance || big
+Get three quotes, with the same coverage. || 3 Quotes, Same Coverage || list:1
+Ask about a higher deductible. || Higher Deductible || list:2
+Ask what a new roof, or a leak sensor, would do. || Roof, Leak Sensor Discounts || list:3
+Save five hundred, and the jar needs forty two dollars less a month. || $500 ÷ 12 = $42 a Month || calc:500/12=41.7
+One warning. Never let it lapse. Your lender will buy a policy for you, and it's usually expensive. || Lapse = Forced, Costly Policy || warn
+[New home | new house, bare land on last year's tax bill]
+A special warning if you bought a brand new house. || New Construction? || warn
+The first tax bill may be for the empty land. Then the city notices there's a house on it. || First Bill: Empty Land || flow
+Say the land bill was eight hundred. The real one is six thousand. || $800 → $6,000 || compare
+That's a jump of four hundred thirty three dollars a month, before you even repay the shortage. || +$433 a Month || calc:(6000-800)/12=433
+Ask before you buy. What will the tax be, once the house is counted? || Ask Before You Buy || tick
+[Self | person paying two bills from a savings jar]
+Can you skip escrow, and pay the bills yourself? || Skip Escrow? || big
+Sometimes. Often you need at least twenty percent equity, and some lenders charge a fee. || Often Needs 20% Equity || compare
+It suits people who really will save six hundred a month, every month. || Only if You Really Save || compare
+Miss a property tax bill, and you can lose the house. So be honest with yourself. || Miss the Tax, Risk the House || warn
+[Good | refund check in an envelope]
+And sometimes the letter is good news. || Sometimes, Good News || tick
+If there's fifty dollars or more too much in the jar, they generally have to send it back. || Surplus of $50+: Refunded || big
+[Sold loan | two envelopes from two different lenders]
+One more surprise. Your loan can be sold to another company. || Your Loan can be SOLD || big
+Your rate and your terms stay the same. But the jar moves house, and mistakes happen. || Same Terms, New Company || compare
+For sixty days after the switch, a payment sent to the old company generally can't be counted as late. || 60 Day Grace After a Transfer || tick
+Save your last statement from the old one, and check that the escrow balance matches. || Check the Escrow Balance Moved || tick
+[Budget | calendar with one square circled each year]
+So plan for it. Once a year, expect the letter. || Expect the Letter Every Year || big
+When you budget for a home, add two to three percent a year to the tax and insurance part. || Budget +2 to 3% a Year || tick
+In some places it's much more. Ask your neighbors what theirs did. || Ask Your Neighbors || compare
+[Close | Rosa filing the letter, calm]
+Your loan is fixed. Your house isn't. || The Loan is Fixed. The House isn't || big
+How much did yours go up this year? Tell me the state and the number. || Your State and Number? || big
+Next time, your car is totaled, insurance pays, and you still owe four thousand. The cheap fix nobody explains. || Next: Gap Insurance ||
+Subscribe, and I'll see you there. || Subscribe || big

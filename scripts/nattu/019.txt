@@ -1,0 +1,119 @@
+# title: Current போனாலும் Fan எப்படி ஓடுது? Inverter-க்குள்ள ஒரு நடனம்
+# desc: Inverter எப்படி work ஆகுது, DC, AC difference, battery Ah calculation, எத்தனை மணி நேரம் வரும், sine wave, battery care, distilled water, safety, solar. Nattu Boltu.
+# short: 1-6,9-24
+[Hook | street goes dark, one house stays lit]
+இரவு 10 PM. Current போச்சு! ஊரே இருட்டு. || 10 PM. Power Cut! || big
+ஆனா உங்க வீட்டு fan மட்டும் சுத்திட்டே இருக்கு. || But Your Fan Keeps Spinning || big
+ஒரு பெட்டி, ஒரு battery. ஒரு second-க்குள்ள வேலையை எடுத்துக்குது. || One Box, One Battery || big
+ஆனா ஒரு பிரச்சினை. Battery கொடுக்கிற current-ல உங்க fan ஓடவே ஓடாது! || Battery Current can't Run Your Fan! || warn
+அப்போ எப்படி ஓடுது? உள்ள ஒரு நடனம் நடக்குது! || A Dance Happens Inside! || big
+Welcome to Nattu Boltu! || Nattu Boltu || big
+[DC AC | one way river beside waves on a beach]
+Current-ல 2 types இருக்கு. || 2 Types of Current || big
+Battery-ல வர்றது DC. ஆறு மாதிரி, ஒரே பக்கமா ஓடும். || DC: a River, One Way || compare
+வீட்டுக்கு வர்றது AC. ஊஞ்சல் மாதிரி, முன்னாடி, பின்னாடி போயிட்டு வரும். || AC: a Swing, Back and Forth || compare
+எவ்வளவு வேகமா? ஒரு second-ல 50 முறை போயிட்டு வரும். || 50 Times a Second || big
+அதாவது திசை மட்டும், ஒரு second-ல 100 முறை மாறும்! || Direction Changes 100 Times a Second! || calc:50*2=100
+Fan motor-க்கு இந்த ஊஞ்சல் தான் வேணும். ஆறு கொடுத்தா சுத்தாது, சூடாகி கெட்டுடும். || Fan Needs the Swing, not the River || warn
+[Dance | four switches opening and closing in pairs]
+அப்போ ஆறை, ஊஞ்சலா எப்படி மாத்துறது? || How to Turn a River into a Swing? || big
+உள்ள 4 electronic switches இருக்கு. ரெண்டு, ரெண்டா ஜோடி. || 4 Electronic Switches, in Pairs || list
+முதல் ஜோடி திறந்தா, current இடது பக்கம் இருந்து வலது பக்கம். || Pair 1: Left to Right || flow
+அடுத்த ஜோடி திறந்தா, வலது பக்கம் இருந்து இடது பக்கம். || Pair 2: Right to Left || flow
+இப்படி மாறி மாறி. கும்மி அடிக்கிற மாதிரி, ஆனா ஒரு second-ல 100 முறை! || Like a Kummi Dance, 100 Times a Second! || big
+Switch-ஆல ஒரு மனுஷன் இதை பண்ண முடியுமா? அதனால தான் transistor. || Too Fast for Fingers: Transistors || tick
+[Transform | small coil and big coil on an iron core]
+ஆனா battery வெறும் 12 volts. Fan-க்கு 230 volts வேணும். || Battery 12 V, Fan 230 V || compare
+அதுக்கு ஒரு transformer. 2 கம்பி சுருள். || Transformer: 2 Coils || big
+சின்ன சுருள்ல 12 கொடுத்தா, பெரிய சுருள்ல 230 வரும். || Small Coil In, Big Coil Out || flow
+எத்தனை times? 230 divided by 12, சுமார் 19 times. || 230 ÷ 12 = 19 Times || calc:230/12=19.2
+Free-யா கிடைக்குமா? இல்ல. Volt 19 times ஏறினா, battery-ல இருந்து current 19 times அதிகம் இழுக்கும். || Volts Up, Battery Current Up || compare
+அதனால தான் battery wire அவ்வளவு தடிமனா இருக்கு! || That's Why Battery Wires are So Thick! || big
+[Hum | inverter box with sound waves]
+Inverter-ல ஒரு ம்ம்ம்-னு சத்தம் வருதே, அது என்ன? || What is That Hum? || big
+Transformer-ஓட இரும்பு, ஒரு second-ல 100 முறை நடுங்குது. அது தான் அந்த பாட்டு! || Iron Shaking 100 Times a Second || big
+லேசான சத்தம் normal. திடீர்னு அதிகமானா, service. || Soft: Normal. Loud: Service || compare
+[Maths | battery with 150 Ah label and a clock]
+Calculator! உங்க battery எத்தனை மணி நேரம் வரும்? || How Many Hours? || big
+Battery மேல 150 Ah-னு எழுதியிருக்கும். || 150 Ah on the Label || big
+150 into 12 volts. 1,800 watt hours. இது தான் மொத்த சாப்பாடு. || 150 × 12 = 1,800 Wh || calc:150*12=1800
+ஆனா முழுசா காலி பண்ண கூடாது. 80% தான். 1,440. || Use 80%: 1,440 Wh || calc:1800*0.80=1440
+Inverter உள்ளயும் கொஞ்சம் வீணாகும். மிச்சம் 80%. 1,152. || Inverter Loss: 1,152 Wh Left || calc:1440*0.80=1152
+இப்போ உங்க சாப்பாடு. 3 fans, 75 watts. 225. || 3 Fans × 75 W = 225 W || calc:3*75=225
+4 LED bulbs, 10 watts. 40. Wifi 10. || 4 LEDs + Wifi = 50 W || calc:4*10+10=50
+மொத்தம் 275 watts. || Total: 275 W || calc:225+50=275
+1,152 divided by 275, சுமார் 4 hours 10 minutes! || 1,152 ÷ 275 = 4.2 Hours || calc:1152/275=4.19
+BLDC fan-னா, 30 watts தான். 3 fans, 90. மொத்தம் 140. || BLDC Fans: 140 W Total || calc:3*30+50=140
+8 hours வரும்! Battery மாத்தல, fan மட்டும் தான் மாத்தினோம். || 1,152 ÷ 140 = 8.2 Hours! || calc:1152/140=8.23
+[VA | label showing 900 VA beside a watt meter]
+Shop-ல 900 VA-னு சொல்லுவாங்க. 900 watts ஓடுமா? || 900 VA = 900 Watts? || quiz:No
+(gap)
+இல்ல! சுமார் 70 to 80% தான். 900 VA-னா, சுமார் 650 watts. || about 70-80%: 650 W || calc:900*0.72=648
+VA, பாத்திரத்தோட அளவு. Watts, உள்ள இருக்கிற பால். மேல நுரை இருக்கும்ல! || VA = Glass with Foam. Watts = the Milk || compare
+Watts தாண்டினா, inverter beep அடிச்சு நின்னுடும். || Over the Limit = Beep, Stop || warn
+[Switch | relay flipping inside the box as street light goes out]
+Current போன உடனே inverter-க்கு எப்படி தெரியும்? || How does it Know? || big
+அது எப்பவும் வீட்டு current-ஐ கவனிச்சுட்டே இருக்கும். தூங்காத watchman! || It Watches All the Time || flow
+போனதும், ஒரு relay switch-ஐ தட்டி, battery பக்கம் மாத்தும். || A Relay Flips to Battery || flow
+கண் இமைக்கிற நேரம் கூட ஆகாது. அதனால fan நிக்கவே நிக்காது. || Faster than a Blink || compare
+Computer-க்கு அதுவும் அதிகம். அதனால UPS mode-ல போடணும். || Computer: Use UPS Mode || tick
+[Lithium | small light battery beside a big heavy one]
+இப்போ புதுசா lithium battery வருது. || Lithium Battery || big
+எடை கம்மி. தண்ணி ஊத்த வேண்டாம். சீக்கிரம் charge ஆகும். || Light, No Water, Fast Charge || list
+விலை கிட்டத்தட்ட double. ஆனா ஆயுசும் double-க்கு மேல. || Costs More, Lives Longer || compare
+Calculation. Lead battery 15,000 rupees, 4 years. வருஷத்துக்கு 3,750. || Lead: ₹15,000 ÷ 4 = ₹3,750 a Year || calc:15000/4=3750
+Lithium 35,000 rupees, 10 years. வருஷத்துக்கு 3,500. || Lithium: ₹35,000 ÷ 10 = ₹3,500 a Year || calc:35000/10=3500
+முதல்ல அதிகம், மொத்தத்துல கிட்டத்தட்ட சமம்! விலை ஊருக்கு ஊர் மாறும். || Costs More Now, about Equal Later || tick
+[Heavy | iron box, geyser, AC with a cross]
+Inverter-ல என்னெல்லாம் போட கூடாது? || What NOT to Run || big
+Iron box, 1,000 watts. Geyser, 2,000 watts. AC, சுமார் 1,500 watts. || Iron, Geyser, AC || warn
+சூடாக்குற, குளிராக்குற சாதனம் எல்லாம் பெரிய பசிக்காரங்க. || Heating and Cooling are Hungry || compare
+Fridge? சின்ன fridge ஓடும். ஆனா start ஆகும்போது பல times அதிகமா இழுக்கும். Electrician கிட்ட கேளுங்க. || Fridge: Big Pull at Start, Ask First || compare
+[Sine | smooth wave beside a square block wave]
+Square wave, sine wave. எது வாங்கலாம்? || Square or Sine Wave? || big
+Sine wave, ஊஞ்சல் அழகா ஆடுற மாதிரி. வீட்டு current மாதிரியே. || Sine: a Smooth Swing || compare
+Square wave, யாரோ ஊஞ்சலை பிடிச்சு இழுத்து தள்ளுற மாதிரி. வெட்டு வெட்டா. || Square: Jerky || compare
+Fan சத்தம் வரும், motor சூடாகும். Computer, TV-க்கு நல்லது இல்ல. || Noisy Fan, Hot Motor || warn
+விலை கொஞ்சம் அதிகம்னாலும், sine wave தான் நல்லது. || Sine Wave is Worth it || tick
+[Battery | cutaway of a lead acid battery with plates]
+Battery உள்ள என்ன இருக்கு? || Inside the Battery || big
+ஈயத் தகடு, அதுக்கு நடுவுல acid கலந்த தண்ணி. || Lead Plates in Acid Water || list
+Charge ஆகும்போது, கொஞ்சம் தண்ணி gas-ஆ மாறி போயிடும். அதனால தான் தண்ணி குறையுது. || Charging Turns Some Water to Gas || flow
+அப்போ எந்த தண்ணி ஊத்தணும்? Distilled water மட்டும்! || Only DISTILLED Water! || big
+குழாய் தண்ணில உப்பு இருக்கு. அது தகடு மேல படிஞ்சு, battery-ஐ கொன்னுடும். RO தண்ணியும் வேண்டாம். || Tap or RO Water Kills it || warn
+Acid ஊத்தவே கூடாது. குறைஞ்சது தண்ணி தான், acid இல்ல. || Never Add Acid || warn
+[Danger | open window beside a battery, candle crossed out]
+இப்போ ஒரு முக்கியமான warning. || Important Warning || warn
+Charge ஆகும்போது வர்ற gas, hydrogen. தீ பிடிக்கும். || Hydrogen Gas: Burns! || warn
+அதனால battery-ஐ காத்து வர்ற இடத்துல வைங்க. மூடின cupboard, படுக்கை அறை வேண்டாம். || Airy Place, not the Bedroom || tick
+பக்கத்துல விளக்கு, ஊதுபத்தி வைக்காதீங்க. || No Lamp or Incense Near it || warn
+Acid கையில பட்டா, நிறைய தண்ணியில 15 minutes கழுவுங்க. கண்ல பட்டா, கழுவிட்டே உடனே doctor. || Acid on Skin or Eye: Water, then Doctor || warn
+[Bill | electricity bill with a small part marked]
+Inverter current bill-ஐ ஏத்துமா? || Does it Raise the Bill? || big
+Battery நிரம்பினதும், சும்மா நிக்கும்போது கூட சுமார் 15 watts சாப்பிடும். || Idle: about 15 W || big
+15 into 24, 360. ஒரு நாளைக்கு 0.36 units. || 15 W × 24 h = 0.36 Units || calc:15*24/1000=0.36
+மாசத்துக்கு சுமார் 11 units. 6 rupees-னா, 65 rupees. || 11 Units = ₹65 a Month || calc:0.36*30*6=64.8
+ஊருக்கு போகும்போது off பண்ணிடலாம். ஆனா மாச கணக்குல off-ல விட்டா battery வீணாகும். || Off for a Trip, not for Months || compare
+[Solar | solar panel wire joining an inverter box]
+இதே inverter-ல solar சேர்க்கலாமா? || Add Solar? || big
+சேர்க்கலாம். Solar panel கொடுக்கிறதும் DC தான். Battery-க்கு நேரா பொருந்தும். || Solar Gives DC too || tick
+அதுக்கு நடுவுல ஒரு charge controller வேணும். அதிகமா charge ஆகாம காப்பாத்தும். || Needs a Charge Controller || list
+பகல்ல சூரியன், இரவுல battery. || Sun by Day, Battery by Night || compare
+[Care | gloves, water bottle and terminal brush]
+Care. 5 things. || Care: 5 Things || big
+(gap)
+Number 1, 2 months-க்கு ஒரு முறை தண்ணி அளவு பாருங்க. || Check Water Every 2 Months || list:1
+(gap)
+Number 2, terminal-ல வெள்ளை தூள் வந்தா, சுடு தண்ணியில துடைச்சு, vaseline தடவுங்க. Inverter off-ல இருக்கும்போது. || White Powder: Wipe, then Vaseline || list:2
+(gap)
+Number 3, மாசத்துக்கு ஒரு முறை inverter-ல ஓட்டி பாருங்க. Battery சோம்பேறி ஆகாது. || Use it Once a Month || list:3
+(gap)
+Number 4, முழுசா காலி பண்ணாதீங்க. || Don't Drain Fully || list:4
+(gap)
+Number 5, பழைய battery-ஐ குப்பையில போடாதீங்க. ஈயம் விஷம். கடையில கொடுத்தா பணமும் தருவாங்க. || Old Battery: Sell it Back || warn
+[Summary | family playing under a lit bulb during a power cut]
+Summary. Battery ஆறு. Inverter அதை ஊஞ்சல் ஆக்கும். || River → Swing || flow
+Ah into 12, அப்புறம் 0.64, divided by watts. அது தான் hours. || Ah × 12 × 0.64 ÷ Watts = Hours || big
+உங்க battery எத்தனை Ah? எத்தனை மணி நேரம் வரும்? Calculate பண்ணி comment பண்ணுங்க! || Your Hours? Comment! || big
+அடுத்த video-ல தேனீ. ஒரு ஸ்பூன் தேனுக்கு எத்தனை தேனீ வேலை செய்யணும்? || Next: The Honey Bee ||
+Subscribe and Follow பண்ண மறக்காதீங்க. Thank you! || Subscribe & Follow || big

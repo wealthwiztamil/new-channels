@@ -1,0 +1,13 @@
+# title: Credit Card Part 4: No cost EMI truth
+# note: education only; card rates are examples
+[Scene | credit card and calculator on a wooden desk]
+No cost EMI-ல phone வாங்கினீங்களா? உண்மையிலயே cost இல்லையா? || No Cost EMI: Really? || big
+Phone 30,000 rupees. 6 months. மாசம் 5,000. || ₹30,000 ÷ 6 = ₹5,000 || calc:30000/6=5000
+Bank interest இல்லாம கொடுக்காது. அப்போ interest எங்க போச்சு? || Where did the Interest Go? || big
+கடை அந்த interest-ஐ முன்னாடியே discount-ஆ கழிச்சுடும். Bill-ல அது இருக்கும். || Shop Gives it as a Discount || flow
+ஆனா 2 செலவு ஒளிஞ்சிருக்கும். || 2 Hidden Costs || warn
+First, processing fee. Example-க்கு 199 rupees, plus GST. || Processing Fee: ₹199 + GST || list:1
+Second, அந்த interest-க்கு 18% GST. Interest 1,200-னா, 216 rupees. || GST on Interest: ₹1,200 × 18% = ₹216 || calc:1200*0.18=216
+அதோட, அதே phone-க்கு full cash-ல தனி offer இருக்கா? அதையும் இழக்கலாம். || Lost Cash Discount? || list:3
+அதனால, வாங்குறதுக்கு முன்னாடி ஒரே ஒரு question. Full cash-ல final price எவ்வளவு? || Ask: Final Price in Full Cash? || big
+2 prices-ஐயும் compare பண்ணிட்டு முடிவு பண்ணுங்க. Follow for Part 5. || Compare Both Prices || tick

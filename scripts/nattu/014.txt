@@ -1,0 +1,119 @@
+# title: Mixie Blade கூர்மையா இருக்கா? தொட்டு பாருங்க, ஷாக் ஆவீங்க!
+# desc: Mixer grinder எப்படி work ஆகுது, universal motor, coupler, carbon brush, overload switch, ஏன் சத்தம், எப்படி care பண்றது. Nattu Boltu.
+# short: 1-6,10-22
+[Hook | turmeric root falling into a mixer jar]
+கல் மாதிரி இருக்கிற மஞ்சளை, 1 minute-ல தூளாக்குது mixie. || Hard Turmeric → Powder in 1 Minute || big
+Blade கத்தி மாதிரி கூர்மையா இருக்கும்-னு நினைக்கிறீங்களா? || Sharp as a Knife? || quiz:?
+(gap)
+இல்ல! பல mixie blade, விரலை வெட்டுற அளவு கூட கூர்மை இல்ல. மழுங்கலா தான் இருக்கும்! || No! Most are Blunt! || big
+அப்போ எப்படி அரைக்குது? வேகத்துல! || Then How? Speed! || big
+Unplug பண்ணிட்டு பாருங்க, இன்னைக்கு அந்த வேகத்தோட ரகசியத்தை பார்க்கலாம். || Unplug First, then Look || warn
+Welcome to Nattu Boltu! || Nattu Boltu || big
+[Speed maths | calculator with a spinning blade]
+முதல்ல calculation. Mixie motor, சுமார் 18,000 RPM. || Motor: about 18,000 RPM || big
+18,000 divided by 60, ஒரு second-ல 300 rounds! || 18,000 ÷ 60 = 300 Rounds a Second! || calc:18000/60=300
+Ceiling fan ஒரு second-ல சுமார் 6 rounds தான். 50 times வேகம்! || 50 Times a Ceiling Fan! || calc:300/6=50
+Blade நீளம், நுனியில இருந்து நுனி வரைக்கும் 8 centimetres. ஒரு round-ல 25 centimetres. || 8 cm Blade → 25 cm a Round || calc:8*3.14=25.1
+300 into 25, 7,500 centimetres. ஒரு second-ல 75 metres. || 300 × 25 cm = 75 m a Second || calc:300*0.25=75
+அதாவது 270 kilometre speed! ஒரு bullet train வேகத்துல blade உங்க மஞ்சளை அடிக்குது. || 270 km/h: a Bullet Train! || calc:75*3.6=270
+அந்த வேகத்துல மழுங்கல் கூட வெட்டும். || At that Speed, Blunt also Breaks || big
+[Vortex | swirling liquid in a jar, cutaway]
+ஆனா blade அடியில தான் இருக்கு. மேல இருக்கிற பொருள் எப்படி கீழ வருது? || How does the Top Come Down? || big
+குளியலறையில தண்ணி வடியும்போது ஒரு சுழல் வருமே? அதே மாதிரி உள்ள ஒரு சுழல் உருவாகும். || A Whirlpool Forms || compare
+அது மேல இருக்கிறதை நடுவுல இழுத்து, blade கிட்ட அனுப்பும். || Pulls Food to the Blade || flow
+அடிபட்டது சுவர் பக்கம் போய், மேல ஏறி, மறுபடியும் நடுவுல விழும். || Out, Up, and Down Again || flow
+Jar உள்ள மேடு மேடா கோடுகள் இருக்கே? அது எதுக்கு? || Why the Ridges Inside the Jar? || big
+அது இல்லனா, எல்லாம் சும்மா சுத்திட்டே இருக்கும். கோடுகள் மோதி திருப்பி விடும். || Ridges Bounce Food Back || tick
+[Motor | cutaway of a universal motor with brushes]
+Motor-ஐ திறக்கலாம். Fan motor-ல இருந்து இது வேற. || A Different Motor from a Fan || big
+Fan அமைதியா, நீண்ட நேரம் ஓடணும். Mixie, சில minutes, ஆனா பயங்கர வேகம். || Fan: Long and Calm. Mixie: Short and Furious || compare
+Marathon ஓடுறவர், 100 metres ஓடுறவர் மாதிரி. || Marathon vs Sprint || compare
+உள்ள சுத்துற பகுதிக்கும் current போகணும். ஆனா அது சுத்திட்டே இருக்கே, கம்பி எப்படி கட்டுறது? || How do You Wire a Spinning Part? || big
+அங்க தான் carbon brush. 2 pieces, கரி மாதிரி, சுத்துற பகுதியை உரசிட்டே current கொடுக்கும். || Carbon Brushes Rub and Pass Current || flow
+உரசுறதால தேயும். சில வருஷத்துக்கு அப்புறம் மாத்தணும். || They Wear Out || warn
+உள்ள நீல நிறத்துல சின்ன தீப்பொறி தெரியுதா? கொஞ்சம் இருந்தா normal. பெருசா இருந்தா mechanic. || Small Blue Sparks: Normal. Big: Mechanic || compare
+[Coupler | plastic star shaped coupler close up]
+Jar-க்கும் motor-க்கும் நடுவுல ஒரு plastic நட்சத்திரம் இருக்கே. அது ஏன் plastic? || Why is the Coupler Plastic? || big
+இரும்புல செஞ்சா உடையாதே? உடையணும்னு தான் plastic! || It's Meant to Break! || big
+உள்ள ஏதாவது கல் மாட்டிக்கிட்டா, இந்த 50 rupees துண்டு உடைஞ்சு, 2,000 rupees motor-ஐ காப்பாத்தும். || A ₹50 Part Saves a ₹2,000 Motor || compare
+வீட்டுல fuse மாதிரி. தன்னை கொடுத்து மத்தவரை காப்பாத்துற வீரன்! || Like a Fuse: a Little Hero! || big
+[Overload | red reset button under the mixer]
+திடீர்னு நின்னுடுச்சா? பயப்படாதீங்க. || Suddenly Stopped? || big
+அடியில ஒரு சிவப்பு button இருக்கும். Overload switch. || Red Button Underneath: Overload Switch || list:1
+சுமை அதிகமாகி motor சூடானா, அது தானா current-ஐ cut பண்ணும். || Too Hot → it Cuts the Power || flow
+என்ன பண்ணணும்? Switch off, plug-ஐ எடுங்க. 10 to 15 minutes ஆறட்டும். கொஞ்சம் பொருளை எடுங்க. அப்புறம் அந்த button-ஐ அழுத்துங்க. || Unplug, Cool, Remove Some, Press || flow
+மறுபடியும் மறுபடியும் நின்னா, mechanic கிட்ட காட்டுங்க. || Keeps Stopping? Mechanic || warn
+[Watt | two mixers with 500 and 750 labels]
+500 watts, 750 watts. எது வாங்கலாம்? || 500 W or 750 W? || big
+சட்னி, juice மட்டும்னா 500 போதும். மஞ்சள், மசாலா, இட்லி மாவுனா 750. || Chutney: 500. Masala, Batter: 750 || compare
+Current bill பயமா? 750 watts, ஒரு நாளைக்கு 10 minutes. 750 into 10 divided by 60, 125 watt hours. || 750 × 10 ÷ 60 = 125 Wh || calc:750*10/60=125
+மாசத்துக்கு 3.75 units. சுமார் 23 rupees தான்! || 3.75 Units = about ₹23 a Month || calc:0.125*30*6=22.5
+அதனால watts பார்த்து பயப்படாதீங்க. நேரத்தை பாருங்க. || Time Matters, not just Watts || tick
+[Heat smell | warm masala powder, steam rising]
+அரைக்கும்போது மசாலா ஏன் சூடாகுது? || Why does Masala Get Hot? || big
+Blade அடிக்கிற சக்தி, உரசல், எல்லாம் சூடா மாறுது. || Hitting + Rubbing = Heat || flow
+அதிக சூடு ஆனா, வாசனை எண்ணெய் பறந்துடும். அதனால தான் அம்மிக்கல் சட்னிக்கு தனி ருசி! || Heat Kills Aroma: Why Stone Ground Tastes Better || big
+Trick. தொடர்ந்து ஓட்டாம, 20 seconds ஓட்டி, 10 seconds நிறுத்துங்க. || 20 Seconds On, 10 Off || tick
+[Noise | sound waves from a mixer, cloth pad under it]
+Mixie ஏன் இவ்வளவு சத்தம்? மூணு சத்தம் சேர்ந்து வருது. || Why So Loud? 3 Sounds || big
+Motor சுத்துற சத்தம். காத்தை வெட்டுற சத்தம். பொருள் jar-ஐ அடிக்கிற சத்தம். || Motor, Air, Food Hitting the Jar || list
+கீழ ஒரு தடிமனான துணி, இல்ல rubber mat வைங்க. கொஞ்சம் குறையும். || Put a Rubber Mat Below || tick
+காலையில 5 AM-க்கு சட்னி அரைக்கிறவங்க, பக்கத்து வீட்டுக்காரங்க சார்பா நன்றி! || Your Neighbours Say Thanks! || big
+[Grinder | stone wet grinder beside a mixer with two idlis]
+இட்லி மாவுக்கு grinder-ஆ, mixie-யா? || Idli Batter: Grinder or Mixie? || big
+Grinder கல் மெதுவா நசுக்கும். சூடாகாது. உளுந்து பஞ்சு மாதிரி பொங்கும். || Stone: Slow, Cool, Fluffy || compare
+Mixie வேகமா வெட்டும். சூடாகும். மாவு புளிக்கிற நல்ல bacteria-வுக்கு அதிக சூடு பிடிக்காது. || Mixie: Fast, Hot || compare
+Mixie தான் இருக்கா? ஐஸ் தண்ணி ஊத்தி அரைங்க. பெரிய difference தெரியும்! || Only a Mixie? Use Ice Water! || tick
+[Order trick | layers of ingredients in a cut jar]
+சட்னி சீக்கிரம் அரைய ஒரு order. || Loading Order || big
+முதல்ல கொஞ்சம் தண்ணி. அப்புறம் மென்மையான பொருள். கடைசியா மேல கெட்டியான பொருள். || Liquid, Soft, then Hard on Top || flow
+கெட்டியானது அடியில இருந்தா, blade மாட்டிக்கும். || Hard at the Bottom = Jam || warn
+மசாலா பொடிக்கு, jar முழுசா காய்ஞ்சிருக்கணும். ஒரு துளி தண்ணி இருந்தாலும் கட்டி ஆகும். || Dry Masala: Bone Dry Jar || tick
+காய்ஞ்ச பொடிக்கு முதல்ல pulse. விட்டு விட்டு அடிச்சு, அப்புறம் தொடர்ந்து. || Pulse First, then Run || tick
+[Quick test | hands checking a mixer jar step by step]
+பழைய mixie வாங்கும்போது, இல்ல service-க்கு முன்னாடி, 4 tests. || 4 Quick Tests || big
+(gap)
+Test 1. Plug எடுத்துட்டு, blade-ஐ கையால மெதுவா சுத்துங்க. Free-யா சுத்தணும். || Unplugged: Turns Freely? || list:1
+(gap)
+Test 2. Blade-ஐ மேல கீழ ஆட்டி பாருங்க. ஆடினா, bush தேஞ்சிருக்கு. || Wobbles? Worn Bush || list:2
+(gap)
+Test 3. Jar-ல தண்ணி ஊத்தி, 10 minutes tissue paper மேல வைங்க. ஈரம் ஆனா, leak. || Tissue Test for Leaks || list:3
+(gap)
+Test 4. எரியற வாசனை வந்தா, உடனே நிறுத்துங்க. || Burning Smell? Stop || warn
+இந்த 4 tests தெரிஞ்சா, கடைக்காரர் உங்களை ஏமாத்த முடியாது! || Nobody can Fool You Now! || big
+[Speeds | mixer dial with one two three and pulse marks]
+1, 2, 3, pulse. எதுக்கு எது? || Which Speed for What? || big
+1, மென்மையான பொருள். தக்காளி, பழம், மோர். || 1: Tomato, Fruit, Buttermilk || list:1
+2, சட்னி, ஈரமான மசாலா. || 2: Chutney, Wet Masala || list:2
+3, காய்ஞ்ச மசாலா, மஞ்சள். || 3: Dry Masala, Turmeric || list:3
+Pulse, வெங்காயம் நறுக்க. ஒரு second அழுத்தி விடுங்க. இல்லனா வெங்காய juice தான்! || Pulse: Chopping Onions || list:4
+எப்பவும் 1-ல ஆரம்பிச்சு மேல போங்க. நேரா 3-க்கு போனா, coupler பாவம்! || Always Start at 1 || tick
+[Who | old stone grinder fading into a modern mixer]
+நம்ம நாட்டுக்குனே செஞ்ச machine இது. || Made for Indian Kitchens || big
+வெளிநாட்டு blender, juice-க்கு தான். மஞ்சளும், மிளகாயும், தேங்காயும் போட்டா motor எரிஞ்சுடும். || Foreign Blenders Burnt Out on Our Masala || 
+அதனால 1960-கள்ல, நம்ம engineer-கள் பலமான motor-ஓட, நம்ம சமையலுக்குனு ஒண்ணை செஞ்சாங்க. || 1960s: Indian Engineers Built a Stronger One || big
+நம்ம அம்மாக்களோட நேரத்தை மிச்சம் பண்ண ஒரு பெரிய கண்டுபிடிப்பு! || It Gave Mothers Their Time Back || tick
+[Hot danger | jar lid flying with hot sambar crossed out]
+இப்போ உயிர் காக்கும் ஒரு warning. சூடான சாம்பார், இல்ல சூப்பை மூடி mixie-ல அரைக்காதீங்க! || Never Blend Hot Liquid Closed! || warn
+சூடான ஆவி விரிஞ்சு, மூடியை தூக்கி எறியும். முகம் வெந்துடும். || Steam Blows the Lid Off || warn
+ஆற வைங்க. பாதி jar மட்டும் நிரப்புங்க. || Let it Cool, Half Fill || tick
+[Care | hands drying a jar base, brush beside it]
+Care. 5 things. || Mixie Care: 5 Things || big
+(gap)
+Number 1, காலியா ஓட்டாதீங்க. || Never Run Empty || list:1
+(gap)
+Number 2, முக்கால் jar-க்கு மேல நிரப்பாதீங்க. || Fill under Three Quarters || list:2
+(gap)
+Number 3, jar அடியில இருக்கிற bush-ஐ தண்ணியில ஊற வைக்காதீங்க. கழுவி உடனே துடைங்க. || Don't Soak the Jar Base || list:3
+(gap)
+Number 4, அடியில கசிஞ்சா, washer மாத்துங்க. சின்ன செலவு. || Leaking? Change the Washer || list:4
+(gap)
+Number 5, கை உள்ள விடும்போது, plug வெளிய இருக்கணும். Switch off மட்டும் போதாது! || UNPLUG before Your Hand Goes In! || warn
+Blade-ஐ கூர்மை ஆக்க ஒரு trick. கொஞ்சம் கல் உப்பை போட்டு 30 seconds ஓட்டுங்க. ஒட்டியிருக்கிற அழுக்கு போகும். || Rock Salt for 30 Seconds Cleans the Blade || tick
+[Summary | yellow turmeric powder in a bowl, still mixer]
+Summary. கூர்மை இல்ல, வேகம். 270 kilometre speed. || Not Sharp. Fast! || big
+சுழல் இழுக்கும், கோடுகள் திருப்பும். || Whirlpool Pulls, Ridges Return || flow
+Coupler உடைஞ்சா, அது தன் கடமையை செஞ்சுடுச்சு. || Broken Coupler = Did its Duty || compare
+உங்க வீட்டு mixie எத்தனை years ஓடுது? Comment பண்ணுங்க. || How Old is Your Mixie? || big
+அடுத்த video-ல tyre. காத்து மட்டும் அடைச்ச ஒரு rubber, 200 kilo-வை எப்படி தாங்குது? || Next: The Tyre || 
+Subscribe and Follow பண்ண மறக்காதீங்க. Thank you! || Subscribe & Follow || big

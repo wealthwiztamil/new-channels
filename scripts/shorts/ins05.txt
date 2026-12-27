@@ -1,0 +1,13 @@
+# title: Insurance Part 5: No Claim Bonus
+# note: education only; figures are examples
+[Scene | insurance paper, umbrella and calculator on a wooden desk]
+சின்ன கீறல். Repair 1,500 rupees. Insurance claim பண்ணலாமா? || ₹1,500 Scratch. Claim it? || big
+நில்லுங்க! ஒரு calculation. || Wait! || big
+Claim பண்ணாத ஒவ்வொரு வருஷமும், உங்களுக்கு discount கிடைக்கும். No claim bonus. || No Claim Bonus || big
+20%-ல ஆரம்பிச்சு, 50% வரைக்கும் போகும். || 20% → 50% || flow
+Example, own damage premium 6,000. உங்க bonus 35%. || Premium ₹6,000, Bonus 35% || 
+6,000 into 35%, 2,100 rupees மிச்சம். || ₹6,000 × 35% = ₹2,100 || calc:6000*0.35=2100
+1,500-க்கு claim பண்ணா, அடுத்த வருஷம் அந்த 2,100 discount போயிடும்! || Claim ₹1,500, Lose ₹2,100 || compare
+அதோட, bonus மறுபடியும் first-ல இருந்து. || Bonus Starts from Zero Again || warn
+Rule simple. சின்ன செலவுக்கு கையில இருந்து, பெரிய செலவுக்கு claim. || Small: Pay Yourself. Big: Claim || tick
+Bike மாத்தினாலும், bonus உங்க கூடவே வரும். மறக்காம கேளுங்க. Tamil Fintech-ஐ follow பண்ணுங்க. || Bonus Moves to Your New Bike || big

@@ -1,0 +1,194 @@
+# title: சில நாள் பொறுமை, 38,125 Rupees மிச்சம்! | NISM V-A Unit 8
+# desc: NISM Series V-A Unit 8 part 1: tax on equity mutual funds for Tax Year 2026-27. Short term 20%, long term 12.5% above 1.25 lakh, FIFO for SIP, loss set-off, harvesting explained, STT, IDCW, with worked examples and practice questions.
+# short: 1-8,18-34
+# src: https://www.tatamutualfund.com/blogs/post-budget-2026-new-tax-map-equity-investors ; https://files.hdfcfund.com/s3fs-public/2026-06/Tax%20Reckoner%20TY%202026-27_0.pdf ; https://www.taxmann.com/post/blog/mutual-fund-taxation-distributor-brief
+[Hook | calendar page with day 365 and day 366 marked]
+ரெண்டு அண்ணன் தம்பி. ஒரே fund. ஒரே லாபம், 3 lakh. || 2 Brothers, Same ₹3 Lakh Profit || big
+அண்ணன், சரியா 1 year-க்கு முன்னாடி வித்தார். Tax, 60,000. || Sold Just Before 1 Year: Tax ₹60,000 || calc:300000*0.20=60000
+தம்பி, 1 year முடிஞ்சு 1 day கழிச்சு வித்தார். Tax, 21,875 தான்! || Sold Just After: ₹21,875! || calc:(300000-125000)*0.125=21875
+சில நாள் பொறுமைக்கு, 38,125 rupees பரிசு! || A Little Patience = ₹38,125! || calc:60000-21875=38125
+இந்த rule தெரியாம, ஒவ்வொரு வருஷமும் எத்தனை பேர் பணத்தை விடுறாங்க! || So Many Miss This Every Year || warn
+இன்னைக்கு அதை பத்தே நிமிஷத்துல கத்துக்கலாம். || Learn it in 10 Minutes || tick
+This is Jeeva, welcome to Tamil Fintech! || Tamil Fintech || big
+இது ஒரு educational video மட்டும் தான். Tax advice இல்ல. உங்க auditor கிட்ட கேளுங்க. || Educational Only, not Tax Advice ||
+NISM Series 5A, Unit 8. Taxation. || Unit 8: Taxation || big
+இன்னைக்கு equity funds மட்டும். Debt, gold அடுத்த video-ல. || Today: Equity Funds Only || big
+இன்னைக்கு நாம 5 things பார்க்கப் போறோம். || Today: 5 Things || big
+(gap)
+Number 1, ரெண்டு வகை வருமானம். || 2 Kinds of Income || list:1
+(gap)
+Number 2, 12 months கோடு. || The 12 Month Line || list:2
+(gap)
+Number 3, SIP கணக்கு. || SIP Tax || list:3
+(gap)
+Number 4, நஷ்டத்தை use பண்றது. || Using a Loss || list:4
+(gap)
+Number 5, exam questions. || Exam Questions || list:5
+(gap)
+[1 Kinds | mango tree with fruit, and the tree being sold]
+Number 1. உங்க கிட்ட ஒரு மாமரம் இருக்கு. வருமானம் ரெண்டு வழியில வரும். || A Mango Tree Earns 2 Ways || big
+(gap)
+ஒண்ணு, மரத்தை வித்தா வர்ற லாபம். Capital gain. || Sell the Tree: Capital Gain || list:1
+(gap)
+இன்னொண்ணு, வருஷா வருஷம் பழம். Fund-ல இது IDCW. || Fruit Every Year: IDCW || list:2
+முக்கியம். விக்காத வரைக்கும், மரம் எவ்வளவு வளர்ந்தாலும் tax இல்ல! || Not Sold = NO Tax, However Much it Grows! || big
+Growth option-ல, fund manager உள்ள shares வாங்கி வித்தாலும், உங்களுக்கு tax இல்ல. || Manager's Trades Inside: No Tax for You || tick
+IDCW வந்தா? உங்க சம்பளத்தோட சேர்த்து, உங்க slab-ல tax. || IDCW: Added to Your Income, Slab Rate || compare
+ஒரு வருஷத்துல 10,000 rupees-க்கு மேல IDCW வந்தா, 10% TDS பிடிச்சிட்டு தான் கொடுப்பாங்க. || Over ₹10,000 a Year: 10% TDS || warn
+[2 Line | finish line painted on a road at twelve months]
+Number 2. 12 months கோடு. || The 12 Month Line || big
+முதல்ல, equity fund-னா என்ன? இந்திய shares-ல குறைஞ்சது 65% இருக்கணும். || Equity Fund for Tax: 65%+ in Indian Shares || big
+(gap)
+12 months, இல்ல அதுக்குள்ள வித்தா. Short term. 20%. || 12 Months or Less: 20% || list:1
+(gap)
+12 months-க்கு மேல. Long term. 12.5%. || Over 12 Months: 12.5% || list:2
+அதோட ஒரு பரிசு. வருஷத்துக்கு முதல் 1 lakh 25 thousand லாபத்துக்கு, tax இல்ல! || First ₹1.25 Lakh a Year: TAX FREE || big
+இந்த பரிசு long term-க்கு மட்டும். Short term-க்கு இல்ல. || Only for Long Term || warn
+Memory trick. 12, 12.5, 1.25. எல்லாத்துலயும் 1, 2 இருக்கு! || 12 Months, 12.5%, ₹1.25 Lakh! || big
+கூடவே 4% cess உண்டு. Exam-ல சொன்னா மட்டும் சேருங்க. || +4% Cess, if the Question Says So || compare
+[Examples | three envelopes with different amounts]
+3 examples. வேகமா பார்த்துடலாம். || 3 Quick Examples || big
+(gap)
+Example 1. 2 years. லாபம் 90,000. Tax? || 2 Years, Gain ₹90,000? || quiz:Zero
+(gap)
+Zero! 1.25 lakh-க்குள்ள. || Zero! Under ₹1.25 Lakh || tick
+(gap)
+Example 2. 3 years. லாபம் 2 lakh. || 3 Years, Gain ₹2 Lakh? || quiz:₹9,375
+(gap)
+2 lakh minus 1.25 lakh, 75,000. 12.5%, 9,375. || 75,000 × 12.5% = ₹9,375 || calc:(200000-125000)*0.125=9375
+(gap)
+Example 3. 5 months. லாபம் 40,000. || 5 Months, Gain ₹40,000? || quiz:₹8,000
+(gap)
+20%. 8,000. சின்ன லாபம்னாலும் tax உண்டு. || 40,000 × 20% = ₹8,000 || calc:40000*0.20=8000
+Shortcut. 12.5%-னா, 8-ஆல வகுத்தா போதும்! || Shortcut: 12.5% = Divide by 8! || big
+75,000 divided by 8, 9,375. பாருங்க, அதே பதில்! || 75,000 ÷ 8 = 9,375 || calc:75000/8=9375
+[Real rate | big gain bar with a small tax slice]
+இன்னொரு angle. 10 lakh லாபம் வந்தா? || Gain of ₹10 Lakh? || big
+8 lakh 75 thousand-க்கு tax. 1 lakh 9 thousand 375. || 8,75,000 ÷ 8 = ₹1,09,375 || calc:875000/8=109375
+மொத்த லாபத்துல, சுமார் 11% தான். || about 11% of the Total Gain || calc:109375/1000000*100=10.9
+FD வட்டி 30% slab-ல? 30%. || FD Interest at 30% Slab: 30% || compare
+ஆனா FD-ல risk வேற. Tax-ஐ மட்டும் பார்த்து முடிவு பண்ணாதீங்க. || Different Risk. Don't Choose Only by Tax || warn
+[3 SIP | twelve seedlings planted month by month]
+Number 3. SIP. ஒவ்வொரு மாசமும் ஒரு புது செடி. || SIP: a New Seedling Every Month || big
+18 months SIP. இப்போ எல்லாத்தையும் வித்தா? || 18 Month SIP, Sell All? || quiz:Mixed
+(gap)
+பழைய units, long term. புது units, short term. ரெண்டும் கலந்து வரும்! || Old Units: Long. New Units: Short || compare
+12 months-க்கு மேல ஆன units மட்டும் வித்தா, short term tax இல்ல. || Sell Only the Old Ones: No Short Term Tax || tick
+Example. 300 units இருக்கு. 100 பழசு, 200 புதுசு. || 300 Units: 100 Old, 200 New || big
+150 units வித்தா? FIFO. முதல்ல அந்த 100, அப்புறம் புதுசுல 50. || Sell 150: 100 Old + 50 New || calc:100+50=150
+அதனால, 100 மட்டும் வித்தா? முழுசும் long term. || Sell 100: All Long Term || tick
+[STP trap | water flowing between two tanks with a meter]
+ஒரு trap. Switch, STP பண்ணா, tax உண்டா? || Switch or STP: Taxed? || quiz:Yes
+(gap)
+உண்டு! ஒரு fund-ல இருந்து இன்னொண்ணுக்கு போனா, முதல் fund-ஐ வித்த மாதிரி. || Yes! It Counts as a Sale || warn
+Regular-ல இருந்து direct-க்கு மாறினாலும் அதே தான். || Regular → Direct Too || warn
+பணம் கைக்கே வரலனாலும், tax உண்டு. || Even if No Cash Reached You || big
+[4 Loss | two scales, one red, one green]
+Number 4. நஷ்டம் வந்தா? அதையும் use பண்ணலாம்! || A Loss can Help! || big
+Short term நஷ்டம், short term, long term, ரெண்டு லாபத்துலயும் கழிக்கலாம். || Short Term Loss: Against Both || list:1
+Long term நஷ்டம், long term லாபத்துல மட்டும். || Long Term Loss: Only Against Long Term || list:2
+Memory trick. சின்ன பையன் எங்க வேணாலும் ஓடுவான். தாத்தா ஒரே இடத்துல தான் இருப்பார்! || Short Runs Anywhere, Long Stays Home! || compare
+மிச்ச நஷ்டத்தை, 8 years வரைக்கும் கொண்டு போகலாம். ஆனா return-ஐ சரியான தேதிக்குள்ள file பண்ணணும். || Carry Forward 8 Years, if You File on Time || tick
+Example. Short term லாபம் 50,000. வேற fund-ல short term நஷ்டம் 30,000. || Gain ₹50,000, Loss ₹30,000 || big
+மிச்சம் 20,000-க்கு தான் tax. 4,000. || 20,000 × 20% = ₹4,000 || calc:(50000-30000)*0.20=4000
+இல்லனா 10,000 கட்டியிருப்பீங்க. || Without it: ₹10,000 || calc:50000*0.20=10000
+[Harvest | farmer picking a few ripe fruits every year]
+ஒரு concept. Tax harvesting. || Tax Harvesting || big
+அந்த 1.25 lakh பரிசு, வருஷா வருஷம் புதுசா வரும். சேமிச்சு வைக்க முடியாது. || ₹1.25 Lakh Resets Every Year || flow
+அதனால சிலர், ஒவ்வொரு வருஷமும் அந்த அளவு லாபத்தை மட்டும் வித்து, மறுபடியும் வாங்குவாங்க. || Some Sell and Rebuy Each Year || flow
+4 years-ல 5 lakh லாபம் வரைக்கும் tax இல்லாம போகலாம். || 4 × ₹1.25 Lakh = ₹5 Lakh || calc:4*1.25=5
+ஆனா exit load, விலை மாற்றம், புது 12 months கணக்கு, எல்லாம் இருக்கு. உங்க auditor கிட்ட கேட்டு பண்ணுங்க. || But: Load, Price Moves, New 12 Months || warn
+[STT | tiny coin beside a big note]
+இன்னொரு சின்ன வரி. STT. || STT || big
+Equity fund units-ஐ fund கிட்ட விக்கும்போது, 0.001%. || Selling Equity Fund Units: 0.001% || big
+1 lakh-க்கு எவ்வளவு? 1 rupee! || ₹1 Lakh → ₹1! || calc:100000*0.00001=1
+Debt funds-க்கு STT இல்ல. || Debt Funds: No STT || tick
+[Old units | dusty certificate dated before 2018]
+ரொம்ப பழைய units இருக்கிறவங்களுக்கு ஒரு rule. January 31, 2018. || Very Old Units: 31 January 2018 || big
+அதுக்கு முன்னாடி, long term equity லாபத்துக்கு tax-ஏ இல்ல! || Before Then: No Tax on Long Term Gains || flow
+அதனால, அது வரைக்கும் வந்த லாபத்துக்கு இப்பவும் tax போட மாட்டாங்க. Grandfathering. || Gains Until Then are Protected: Grandfathering || big
+Example. 2014-ல 20-க்கு வாங்கினது. 2018 January 31-ல 50. இப்போ 90. || Bought ₹20, Was ₹50 on That Day, Now ₹90 || compare
+லாபம் 70 இல்ல. 90 minus 50. 40 தான்! || Taxable Gain: ₹90 − ₹50 = ₹40 || calc:90-50=40
+தாத்தா காலத்துல இருந்த வீட்டுக்கு, புது rule-ஆல அபராதம் போடாத மாதிரி. || Old House, Old Rules || compare
+[Year end | march calendar with a checklist]
+March மாசத்துக்கு முன்னாடி பார்க்க வேண்டிய 4 things. || Before March Ends: 4 Checks || big
+(gap)
+First, இந்த வருஷம் எவ்வளவு long term லாபம் எடுத்திருக்கீங்க? || Long Term Gains Taken So Far? || list:1
+(gap)
+Second, ஏதாவது நஷ்டம் இருக்கா? கழிக்க முடியுமா? || Any Loss to Set Off? || list:2
+(gap)
+Third, 12 months ஆக போற units எவ்வளவு? || Units About to Cross 12 Months? || list:3
+(gap)
+Fourth, capital gains statement-ஐ download பண்ணுங்க. ஒரே இடத்துல எல்லாம் இருக்கும். || Download the Capital Gains Statement || list:4
+அந்த statement-ஐ உங்க auditor கிட்ட கொடுத்தா, அவர் வேலை பாதி முடிஞ்சது. || Your CA will Thank You || tick
+[Big case | family table with a full worked sheet]
+இப்போ ஒரு முழு case. எல்லா rules-ம் சேர்த்து! || One Full Case || big
+Latha madam. Equity funds-ல இருந்து இந்த வருஷம் வந்தது. || Latha's Year || big
+Long term லாபம், 3 lakh. || Long Term Gain: ₹3,00,000 || list:1
+Long term நஷ்டம், 50,000. || Long Term Loss: ₹50,000 || list:2
+Short term லாபம், 40,000. || Short Term Gain: ₹40,000 || list:3
+Short term நஷ்டம், 10,000. || Short Term Loss: ₹10,000 || list:4
+(gap)
+Pause பண்ணி, நீங்களே போட்டு பாருங்க. || Pause and Try! || quiz:₹21,625
+(gap)
+Step 1. Long term. 3 lakh minus 50,000. 2 lakh 50 thousand. || Step 1: 3,00,000 − 50,000 = 2,50,000 || calc:300000-50000=250000
+Step 2. 1.25 lakh விலக்கு. மிச்சம் 1.25 lakh. || Step 2: − 1,25,000 = 1,25,000 || calc:250000-125000=125000
+Step 3. 8-ஆல வகு. 15,625. || Step 3: ÷ 8 = ₹15,625 || calc:125000/8=15625
+Step 4. Short term. 40,000 minus 10,000. 30,000-ல 20%. 6,000. || Step 4: 30,000 × 20% = ₹6,000 || calc:(40000-10000)*0.2=6000
+மொத்தம், 21,625. || Total: ₹21,625 || calc:15625+6000=21625
+கூடவே 4% cess. 22,490. || With 4% Cess: ₹22,490 || calc:21625*1.04=22490
+நஷ்டத்தை கழிக்காம விட்டிருந்தா? 21,875 plus 8,000. 29,875! || Without the Losses: ₹29,875! || calc:(300000-125000)/8+40000*0.2=29875
+அந்த ஒரு statement, 8,250 rupees மிச்சம் பண்ணுச்சு. || Saved: ₹8,250 || calc:29875-21625=8250
+[Role | man asking at a distributor's desk]
+Role play. || Role Play || big
+(gap)
+Customer. சார், tax-க்கு பயந்து நான் fund-ஐ விக்கவே மாட்டேன்! || "I'll Never Sell, Because of Tax!" || quiz:?
+(gap)
+பதில். Tax, லாபத்துல ஒரு பங்கு தான் sir. Goal வந்தா எடுங்க. Tax-க்காக goal-ஐ தள்ளி போடாதீங்க. || "Don't Delay a Goal to Save Tax" || tick
+(gap)
+Customer. என் மனைவி பேர்ல மாத்திட்டா tax போயிடுமா? || "Move it to My Wife's Name?" || quiz:Clubbing
+(gap)
+பதில். அப்படி சுலபமா இல்ல. அதுக்கு தனி rules இருக்கு. உங்க auditor கிட்ட கேளுங்க. || "Clubbing Rules Apply. Ask Your CA" || tick
+[New act | old law book closing, new one opening]
+ஒரு update. April 1, 2026-ல இருந்து, புது Income Tax Act, 2025. || New Income-tax Act from 1 April 2026 || big
+Previous year, assessment year, ரெண்டும் போச்சு. இப்போ ஒரே பேர், tax year. || Now Just "Tax Year" || flow
+Rates மாறல. பேரும், section numbers-ம் தான் மாறியிருக்கு. || Rates Same, Section Numbers New || tick
+Exam-க்கு முன்னாடி, NISM-ஓட latest workbook எந்த சட்டத்தை follow பண்ணுது-னு பாருங்க. || Check the Latest Workbook || warn
+[SIP exit | three groups of coins with different ages]
+SIP-ல goal-க்கு எடுக்கும்போது, எப்படி plan பண்றது? || Taking SIP Money Out for a Goal || big
+Goal, 2027 June. பணம் 8 lakh. அதுல கடைசி 12 months SIP மட்டும் short term. || Only the Last 12 SIPs are Short Term || flow
+மாசம் 10,000-னா, 1 lakh 20 thousand. அதுல லாபம் சின்னது தான். || ₹1.2 Lakh, with a Small Gain || calc:10000*12=120000
+லாபம் 6,000-னு வைங்க. 20%, 1,200 rupees tax. || Gain ₹6,000 × 20% = ₹1,200 || calc:6000*0.20=1200
+அதுக்காக goal-ஐ தள்ளி போட வேண்டாம்! || Don't Delay the Goal for ₹1,200 || tick
+முடிஞ்சா, goal-க்கு 12 months முன்னாடி, புது SIP-ஐ வேற safe இடத்துக்கு மாத்துங்க. || 12 Months Before, Send New Money Somewhere Safer || tick
+அப்போ tax-ம் கம்மி, market பயமும் கம்மி. || Less Tax, Less Worry || big
+[5 Questions | tax form with a pencil]
+Number 5. Exam questions. Cess இல்லாம பதில் சொல்லுங்க. || Exam Time! (Ignore Cess) || big
+(gap)
+Question 1. Equity fund, 14 months. லாபம் 1 lakh 65 thousand. Tax? || Q1. 14 Months, Gain ₹1.65 Lakh? || quiz:₹5,000
+(gap)
+40,000 divided by 8. 5,000. || 40,000 ÷ 8 = ₹5,000 || calc:(165000-125000)/8=5000
+(gap)
+Question 2. 12 months முடியல. லாபம் 25,000. || Q2. Under 12 Months, ₹25,000? || quiz:₹5,000
+(gap)
+20%. 5,000. || ₹5,000 || calc:25000*0.20=5000
+(gap)
+Question 3. Tax-க்கு equity fund-னா, இந்திய shares-ல குறைஞ்சது? || Q3. Equity Fund for Tax: Minimum? || quiz:65%
+(gap)
+65%. || 65% || tick
+(gap)
+Question 4. Long term நஷ்டத்தை, short term லாபத்துல கழிக்கலாமா? || Q4. Long Term Loss Against Short Term Gain? || quiz:No
+(gap)
+முடியாது. தாத்தா வீட்டை விட்டு வர மாட்டார்! || No! || tick
+(gap)
+Question 5. Growth option. விக்கல. NAV double ஆகிடுச்சு. Tax? || Q5. Growth, Not Sold, NAV Doubled? || quiz:Zero
+(gap)
+Zero. விக்காத வரைக்கும் இல்ல. || Zero Until You Sell || tick
+[Close | two brothers smiling under a tree]
+Summary. 12 months, 12.5%, 1.25 lakh. || 12, 12.5, 1.25 || big
+முன்னாடி வித்தா 20%. || Earlier: 20% || list
+Switch-ம் sale தான். || A Switch is a Sale || warn
+இது educational video மட்டும் தான். Tax-க்கு உங்க auditor, முதலீட்டுக்கு SEBI registered adviser. || Educational Only. Ask Your CA and a SEBI Adviser ||
+8-ஆல வகுக்கிற trick உங்களுக்கு முன்னாடியே தெரியுமா? Comment பண்ணுங்க. || Knew the ÷8 Trick? || big
+அடுத்த video-ல, debt, gold, hybrid funds tax. அங்க rule-ஏ வேற! || Next: Debt, Gold, Hybrid Fund Tax ||
+Subscribe and Follow பண்ண மறக்காதீங்க. Thank you! || Subscribe & Follow || big

@@ -1,0 +1,12 @@
+# title: Credit Card Part 1: Minimum Due trap
+# note: education only; card rates are examples
+[Scene | credit card and calculator on a wooden desk]
+Credit card bill 20,000 rupees. Minimum due 1,000 மட்டும் கட்டினா போதும்னு நினைக்கிறீங்களா? || Bill ₹20,000. Pay Only ₹1,000? || big
+Late fee வராது. அது உண்மை தான். || No Late Fee: True || tick
+ஆனா மிச்சம் 19,000-க்கு interest ஓட ஆரம்பிக்கும். || Balance: ₹19,000 || calc:20000-1000=19000
+Example-க்கு, மாசம் 3.5%-னு வச்சுப்போம். 19,000 into 3.5%, 665 rupees. || ₹19,000 × 3.5% = ₹665 || calc:19000*0.035=665
+அது மேல 18% GST. 665 into 0.18, சுமார் 120 rupees. || GST 18%: ₹120 || calc:665*0.18=119.7
+மொத்தம் 785 rupees. நீங்க கட்டின 1,000-ல, loan குறைஞ்சது 215 rupees மட்டும் தான்! || ₹1,000 − ₹785 = ₹215 || calc:1000-785=215
+இன்னொரு shock. புதுசா வாங்குற பொருளுக்கும், first day-ல இருந்தே interest. || New Purchases: Interest from Day 1 || warn
+அதனால, Total Due-ஐ கட்டுங்க. முடியலனா, முடிஞ்ச அளவு அதிகமா கட்டுங்க. || Pay the Total Due || big
+Part 2-ல, 45 days interest இல்லாம வாங்குறது எப்படினு சொல்றேன். Tamil Fintech-ஐ follow பண்ணுங்க. || Follow for Part 2 || big

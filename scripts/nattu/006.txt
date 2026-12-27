@@ -1,0 +1,119 @@
+# title: ஒரு விரல் அழுத்தினா 150 Kilo வண்டி நிக்குது! Disc Brake எப்படி Work ஆகுது
+# desc: Hydraulic pressure calculation, disc vs drum brake, ABS, stopping distance, brake pad care. Nattu Boltu.
+# short: 1-5,14-26
+[Hook | hand on a brake lever, front wheel with a shining disc]
+Bike-ம் நீங்களும் சேர்த்து 200 kilos. 60 kilometre speed. || 200 kg at 60 km/h || big
+அதை நிறுத்துறது உங்க 2 விரல்! || Stopped by 2 Fingers! || big
+அந்த 2 விரலுக்கு, இவ்வளவு பலம் எங்க இருந்து வந்துச்சு? || Where does the Force Come From? || big
+பதில், ஒரு சின்ன குழாய்க்குள்ள இருக்கிற சில துளி எண்ணெய். || A Little Oil in a Thin Pipe || 
+இன்னைக்கு brake-ஐ வெட்டி, உள்ள போய் பார்க்கலாம். || Let's Look Inside || 
+Welcome to Nattu Boltu! || Nattu Boltu || big
+[Parts | cutaway of master cylinder, hose, caliper, pads and disc]
+முதல்ல parts. மொத்தம் 5. || 5 Parts || big
+(gap)
+Number 1, lever. நீங்க அழுத்துற இடம். || Lever || list:1
+(gap)
+Number 2, master cylinder. Handle பக்கத்துல இருக்கிற சின்ன எண்ணெய் டப்பா. || Master Cylinder || list:2
+(gap)
+Number 3, brake hose. எண்ணெய் போற குழாய். || Brake Hose || list:3
+(gap)
+Number 4, caliper. Disc-ஐ கவ்வி பிடிக்கிற கை. அதுக்குள்ள brake pads. || Caliper + Brake Pads || list:4
+(gap)
+Number 5, disc. சக்கரத்தோட சேர்ந்து சுத்துற இரும்பு தட்டு. || Disc || list:5
+[Pascal | two syringes joined with a tube, one thin one fat]
+இப்போ magic. ஒரு மெல்லிய injection, ஒரு பெரிய injection. நடுவுல ஒரு குழாய். உள்ள தண்ணி. || Thin and Fat Syringe, Joined || big
+மெல்லியதை அழுத்தினா, பெரியது மேல வரும். ஆனா பல times பலத்தோட! || Push the Thin One: Big Force Out || flow
+ஏன்னா, மூடின இடத்துல இருக்கிற தண்ணியை அழுத்தினா, அந்த அழுத்தம் எல்லா பக்கமும் ஒரே அளவுல போகும். || Pressure is Equal Everywhere || big
+இதை கண்டுபிடிச்சவர் பேரு Pascal. || Pascal's Law || 
+[Maths | calculator beside a brake lever]
+Calculator எடுங்க. விரலால lever மேல 5 kilos பலம். || Finger: 5 kg || 
+Lever ஒரு நெம்புகோல். அதுவே அதை 5 times ஆக்கும். 5 into 5, 25 kilos. || Lever: 5 × 5 = 25 kg || calc:5*5=25
+Master cylinder-ஓட piston, 1 square centimetre. Caliper piston, 8 square centimetre. || 1 cm² pushes 8 cm² || compare
+25 into 8, 200 kilos! || 25 × 8 = 200 kg || calc:25*8=200
+5 kilos அழுத்தினீங்க. Disc-ஐ 200 kilos பலத்தோட கவ்வுது! || 5 kg In, 200 kg Out! || big
+இந்த numbers ஒரு example. ஆனா idea இது தான். || Example Numbers || 
+இலவசமா கிடைச்சதா? இல்ல. Lever நிறைய நகரும், pad கொஞ்சம் தான் நகரும். || Lever Moves a Lot, Pad Moves a Little || compare
+Gearbox-ல பார்த்த அதே rule. ஒண்ணை கொடுத்து ஒண்ணை வாங்குறோம். || Give Distance, Get Force || flow
+[Heat | disc glowing orange, holes visible]
+இப்போ ஒரு கேள்வி. ஓடுற வண்டியோட சக்தி எங்க போச்சு? மாயமா மறைஞ்சுடுச்சா? || Where did the Speed Go? || big
+இல்ல. சூடா மாறிடுச்சு! 2 கையையும் வேகமா உரசுங்க. அதே தான். || Speed → Heat. Rub Your Hands || flow
+அதனால தான் disc-ல ஓட்டைகள். சூடு வெளிய போகவும், மழை தண்ணியை வெட்டி எடுக்கவும். || Holes: Let Heat and Water Out || tick
+மலை இறக்கத்துக்கு அப்புறம் disc-ஐ தொடாதீங்க. கை சுட்டுடும்! || Never Touch a Hot Disc! || warn
+[Drum | opened drum brake with curved shoes]
+பழைய bikes-ல drum brake. அது எப்படி? || Drum Brake || big
+ஒரு மூடின டப்பாக்குள்ள, 2 வளைஞ்ச கட்டைகள் வெளிய விரிஞ்சு, உள் சுவத்தை அழுத்தும். || Shoes Push Outward Inside a Drum || flow
+மூடி இருக்கிறதால சூடு வெளிய போகாது. தொடர்ந்து பிடிச்சா, பிடி குறையும். || Closed: Heat Stays, Grip Drops || warn
+Disc வெளிய காத்துல சுத்துது. சீக்கிரம் ஆறிடும். || Disc: Cools Fast || tick
+அப்போ drum தப்பா? இல்ல. விலை கம்மி, தூசி உள்ள போகாது, பின் சக்கரத்துக்கு போதும். || Drum: Cheap, Simple, Fine at the Back || compare
+[Front | bike leaning forward while braking]
+எந்த brake முக்கியம்? முன்னாடியா, பின்னாடியா? || Front or Back? || quiz:?
+(gap)
+முன்னாடி! Brake பிடிக்கும்போது, bus-ல நாம முன்னாடி சாய்வோமே. அதே மாதிரி bike-ஓட எடையும் முன் சக்கரத்துக்கு போகும். || Weight Shifts to the Front || flow
+அதனால நிறுத்துற பலத்துல பெரும்பகுதி முன்னாடி தான். || Most Stopping Power: Front || big
+நிறைய பேர் பயந்து, பின் brake மட்டும் பிடிக்கிறாங்க. வண்டி நிக்க ரொம்ப தூரம் ஆகும். || Rear Only = Longer Stop || warn
+சரியான முறை, ரெண்டையும் சேர்த்து, மெதுவா ஆரம்பிச்சு, போக போக அழுத்துங்க. || Both Together, Squeeze Gradually || tick
+மணல், மழை, வளைவு. இங்க முன் brake-ஐ திடீர்னு பிடிக்காதீங்க. வழுக்கிடும். || Sand, Rain, Curve: Be Gentle || warn
+[Distance | road with two marked distances]
+Speed double ஆனா, நிக்கிற தூரம் double ஆகுமா? || Double Speed = Double Distance? || quiz:?
+(gap)
+இல்ல! 4 times ஆகும்! || No! 4 Times! || big
+30 kilometre speed-ல, brake பிடிச்சதுக்கு அப்புறம் சுமார் 5 metres. || 30 km/h: about 5 m || compare
+60-ல? 5 into 4, 20 metres. || 60 km/h: 5 × 4 = 20 m || calc:5*4=20
+இதோட, நீங்க பார்த்து, brake பிடிக்க 1 second ஆகும். 60-ல, 1 second-ல 17 metres போயிடும். || 1 Second at 60 = 17 m || calc:60/3.6=16.7
+17 plus 20, 37 metres. 3 bus நீளத்துக்கும் மேல! || 17 + 20 = 37 m || calc:17+20=37
+அதனால முன்னாடி வண்டியில இருந்து, குறைஞ்சது 2 seconds தூரம் விடுங்க. மழையில 4 seconds. || Gap: 2 Seconds, Rain 4 || big
+எப்படி அளக்கிறது? முன்னாடி வண்டி ஒரு post-ஐ தாண்டும்போது எண்ண ஆரம்பிங்க. || Count from a Lamp Post || tick
+[ABS | wheel rolling vs wheel locked and sliding]
+ABS, ABS-னு சொல்றாங்களே, அது என்ன? || What is ABS? || big
+திடீர்னு brake பிடிச்சா, சக்கரம் சுத்துறது நின்னு, வழுக்க ஆரம்பிக்கும். வழுக்கினா, handle திருப்பினாலும் கேக்காது. || Locked Wheel = Sliding, No Steering || warn
+ABS ஒரு sensor. சக்கரம் நிக்கப் போகுதுனு தெரிஞ்சதும், brake-ஐ லேசா விட்டு, உடனே பிடிக்கும். || Release, Grip, Release, Grip || flow
+இதை ஒரு second-ல பல முறை பண்ணும். உங்க கையால முடியாத வேலை. || Many Times a Second || big
+அப்போ lever டக் டக்னு அதிரும். பயந்து விட்டுடாதீங்க. அழுத்தி பிடிங்க! || Lever Shakes? Keep Holding! || tick
+[Fade | bike going down a long hill road, smoke from the wheel]
+மலை இறக்கத்துல ஒரு ஆபத்து இருக்கு. Brake fade. || Brake Fade || big
+தொடர்ந்து brake பிடிச்சுட்டே இறங்கினா, எல்லாம் ரொம்ப சூடாகும். || Holding the Brake All the Way = Too Hot || 
+Brake oil கொதிக்க ஆரம்பிச்சா, உள்ள ஆவி குமிழ்கள் வரும். Lever அழுத்தினா உள்ள போகும், ஆனா வண்டி நிக்காது! || Oil Boils → Bubbles → No Brake! || warn
+அதனால, இறக்கத்துல low gear போடுங்க. Engine-ஏ வேகத்தை பிடிக்கும். || Low Gear Downhill || tick
+Brake-ஐ தொடர்ந்து இல்லாம, பிடிச்சு விட்டு, பிடிச்சு விட்டு இறங்குங்க. || Press, Release, Press, Release || flow
+நடுவுல சூடாகிடுச்சுனு தோணினா, ஓரமா நிறுத்தி ஆற விடுங்க. தண்ணி ஊத்தாதீங்க. Disc வளைஞ்சுடும். || Let it Cool. No Water! || warn
+[Cycle | bicycle brake close up with a cable]
+Cycle-ல oil இல்ல. அங்க எப்படி? || Bicycle: No Oil? || big
+Cable. ஒரு இரும்பு கம்பி. நீங்க இழுத்தா, அது brake-ஐ இழுக்கும். || A Steel Cable Pulls the Brake || flow
+ஆனா கம்பி போற வழியில உரசும். பலம் கொஞ்சம் வீணாகும். காலப்போக்குல நீண்டும் போகும். || Cable Rubs and Stretches || warn
+எண்ணெய் வளைஞ்ச குழாயில போனாலும், முழு பலத்தையும் கொண்டு போகும். || Oil Carries the Full Force || tick
+JCB தூக்குறது, car-ஐ தூக்குற jack, dentist chair. எல்லாத்துலயும் இதே Pascal தான்! || JCB, Car Jack, Dentist Chair: Same Law || big
+[Bed in | new brake pads in a mechanic's palm]
+புது brake pad போட்டதும், முதல் நாள்ல பிடி கொஞ்சம் கம்மியா இருக்கும். பயப்படாதீங்க. || New Pads: Weak Grip at First || big
+Pad-ம் disc-ம் ஒண்ணுக்கு ஒண்ணு பழகணும். புது செருப்பு கால்ல பழகுற மாதிரி. || Like New Slippers || compare
+முதல் சில நாள், வேகமா போகாம, மெதுவா பிடிச்சு பழக்குங்க. எவ்வளவு தூரம்னு mechanic கிட்ட கேளுங்க. || Ride Gently at First || tick
+[Weight | bike with a pillion rider and a bag]
+பின்னாடி ஒருத்தர் உட்கார்ந்தா, நிக்கிற தூரமும் அதிகம் ஆகலாம். || Pillion Rider: Longer Stop || warn
+Tyre காத்து சரியா இருக்கா, தேய்ஞ்சிருக்கானு பாருங்க. Brake எவ்வளவு நல்லா இருந்தாலும், road-ஐ பிடிக்கிறது tyre தான்! || The Tyre Holds the Road, not the Brake || big
+[Pump | wheel spinning, lever pressed twice]
+Service முடிஞ்சு bike எடுக்கும்போது, நகர்றதுக்கு முன்னாடி lever-ஐ சில முறை அழுத்தி பாருங்க. || After Service: Press the Lever First || tick
+கெட்டியா இருந்தா தான் கிளம்பணும். இந்த 5 seconds, ஒரு விபத்தை தடுக்கும். || 5 Seconds can Stop an Accident || big
+[Rain | wet road at night, bike with lights on]
+மழையில disc brake-க்கு ஒரு சின்ன delay இருக்கும். || Rain: a Small Delay || big
+Disc மேல தண்ணி இருக்கும். Pad முதல்ல அதை துடைக்கணும், அப்புறம் தான் பிடிக்கும். || Pads Wipe the Water First || flow
+அதனால மழையில போகும்போது, நடுவுல ஒரு முறை லேசா brake-ஐ தொட்டு விடுங்க. Disc காஞ்சு ready-ஆ இருக்கும். || Tap the Brake Lightly Now and Then || tick
+[Care | thin worn brake pad next to a new one]
+Brake care. 4 things. || Brake Care: 4 Things || big
+(gap)
+Number 1, brake pad. கீச்சுனு சத்தம் வந்தா, இல்ல ரொம்ப மெல்லிசா ஆகிடுச்சுனா, உடனே மாத்துங்க. || Worn Pads: Change Now || list:1
+Example, pad 400 rupees. விட்டுட்டா disc-ஏ தேஞ்சு, 2,500 rupees. || Pad ₹400 or Disc ₹2,500 || compare
+(gap)
+Number 2, brake oil. Manual-ல சொன்ன காலத்துல மாத்துங்க. பல bikes-ல 2 years. அது காத்துல இருக்கிற ஈரத்தை குடிக்கும். || Brake Oil: See the Manual || list:2
+(gap)
+Number 3, disc மேல எண்ணெய் படவே கூடாது. Chain-க்கு oil போடும்போது கவனம். || No Oil on the Disc! || warn
+(gap)
+Number 4, lever spongy-ஆ, பஞ்சு மாதிரி உள்ள போனா, குழாய்ல காத்து புகுந்திருக்கலாம். ஓட்டாதீங்க. Mechanic கிட்ட போங்க. || Spongy Lever? Don't Ride || warn
+ஏன்னா காத்தை நசுக்க முடியும். எண்ணெயை நசுக்க முடியாது. உங்க பலம் காத்துலயே வீணாகிடும். || Air Squeezes, Oil doesn't || compare
+Brake வேலையை YouTube பார்த்து நீங்களே பண்ணாதீங்க. இது உயிர் விஷயம். || Leave Brake Work to a Mechanic || warn
+[Summary | bike stopped safely at a zebra crossing]
+Summary. விரல், lever, எண்ணெய், pad, disc. || Finger → Lever → Oil → Pad → Disc || flow
+5 kilos உள்ள, 200 kilos வெளிய. || 5 kg In, 200 kg Out || big
+Speed double, தூரம் 4 times. || Double Speed, 4 Times Distance || big
+இந்த video ஒருத்தரை 2 seconds gap விட வச்சா கூட, எனக்கு சந்தோஷம். || Leave a 2 Second Gap || tick
+உங்க bike-ல disc-ஆ, drum-ஆ? Comment பண்ணுங்க. || Disc or Drum? || big
+அடுத்த video-ல, தென்னை மரம். Motor இல்லாம, 60 feet உயரத்துக்கு தண்ணி எப்படி போகுது? || Next: The Coconut Tree || 
+Subscribe and Follow பண்ண மறக்காதீங்க. Thank you! || Subscribe & Follow || big

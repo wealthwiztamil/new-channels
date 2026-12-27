@@ -1,0 +1,91 @@
+# title: The 1% Fee That Can Cost More Than a House
+# desc: Expense ratios and index funds explained. 0.05% versus 1% over 30 years in real numbers, why most active funds lag, hidden fees and how to check yours in two minutes. Educational only.
+# short: 1-6,12-24
+# src: https://www.investor.gov/introduction-investing/investing-basics/glossary/expense-ratio ; https://www.spglobal.com/spdji/en/research-insights/spiva/
+[Hook | two identical houses, one slowly fading away]
+Two sisters invest the same money, in the same market, for thirty years. || Same Money, Same Market, 30 Years || big
+One ends up with one hundred twenty thousand dollars more. || $120,000 Apart || big
+She wasn't smarter. She didn't pick better stocks. || Not Smarter || big
+She just paid a smaller fee. A fee her sister never saw on any bill. || A Fee with No Bill || warn
+Today you'll find yours. It takes two minutes. || Find Yours in 2 Minutes || big
+This is Jeeva, welcome to Wallet and Wall Street. Education only, not investment advice. || Wallet & Wall Street || big
+[Fee | faucet dripping into a drain beside a bucket]
+It's called the expense ratio. The yearly price of owning a fund. || Expense Ratio || big
+You never get an invoice. It's shaved off quietly, a little every day, before you see your return. || Shaved Off Every Day || flow
+Like a bucket with a tiny leak. You blame the weather, not the hole. || A Tiny Leak || compare
+[Math | calculator between two buckets]
+Here are the sisters. Ten thousand dollars to start. Five hundred a month. || $10,000 + $500 a Month || big
+Say the market gives seven percent before fees. || Market: 7% || big
+Maya's fund charges one twentieth of one percent. She keeps six point nine five. || Maya: 0.05% Fee → 6.95% || compare
+Nina's fund charges one percent. She keeps six. || Nina: 1% Fee → 6% || compare
+After thirty years, Maya has about six hundred eighty four thousand. || Maya: $684,000 || big
+Nina has about five hundred sixty two thousand. || Nina: $562,000 || big
+The difference is one hundred twenty two thousand dollars. || Gap: $122,000 || calc:684000-562000=122000
+And they each put in one hundred ninety thousand. So the fee ate more than half of what Nina ever saved. || Each Put In $190,000 || calc:10000+500*360=190000
+One percent sounds small, because we compare it with a hundred. Compare it with your return. || Compare with Your Return || big
+One out of seven is fourteen percent of your growth. Every year. || 1 ÷ 7 = 14% of Your Growth || calc:1/7=0.143
+[Worth it | trophy with a question mark]
+But maybe the expensive fund is better? Fair question. || Is Pricier Better? || big
+There are two kinds of funds. || 2 Kinds of Funds || big
+An active fund pays a team to beat the market. || Active: Try to Beat the Market || compare
+An index fund just buys the whole list, and goes to lunch. || Index: Buy the List, Go to Lunch || compare
+Standard and Poor's has kept score for over twenty years. Over long periods, most active large company funds trail the index. || Over Long Periods, Most Active Funds Trail || big
+Not because managers are dumb. Because they have to win, and then win again to cover the fee. || Win, Then Win Again for the Fee || big
+Some do beat it. The hard part is knowing which ones, before it happens. || Which Ones? Nobody Knows Early || warn
+[List | supermarket shelf seen as five hundred small boxes]
+So what's inside an index fund? || Inside an Index Fund || big
+An S and P five hundred fund holds around five hundred large American companies. || S&P 500: about 500 Companies || list:1
+A total market fund holds thousands, big and small. || Total Market: Thousands || list:2
+An international fund covers the rest of the world. || International: Everywhere Else || list:3
+One purchase, and one bad company can't sink you. || One Bad Company can't Sink You || tick
+But the whole market can still fall hard. In two thousand eight, the S and P five hundred lost about thirty seven percent. || 2008: about −37% || warn
+Low cost doesn't mean low risk. || Low Cost ≠ Low Risk || warn
+[Hidden | magnifying glass over a statement]
+The expense ratio isn't the only leak. || More Leaks || big
+(gap)
+Sales loads. A fee just to buy in. Five percent on ten thousand is five hundred dollars, gone on day one. || Sales Load: $500 on Day One || calc:10000*0.05=500
+(gap)
+Adviser fees. Often around one percent, on top of the fund fee. || Adviser Fee: on Top || list:2
+(gap)
+Four oh one k plan fees. They're in a notice you probably deleted. || 401(k) Plan Fees || list:3
+A good adviser can be worth it, for planning, for taxes, for stopping you from panic selling. Just know the price. || A Good Adviser can be Worth it. Know the Price || tick
+[Check | phone screen with a fund page]
+Ready? Two minutes. || Your 2 Minute Check || big
+(gap)
+One. Open your account, and find the fund's ticker. Five letters, usually. || Find the Ticker || list:1
+(gap)
+Two. Search the ticker, plus the words expense ratio. || Search "Expense Ratio" || list:2
+(gap)
+Three. Multiply it by your balance. || Multiply by Your Balance || list:3
+Fifty thousand dollars, at point seven five percent, is three hundred seventy five a year. || $50,000 × 0.75% = $375 || calc:50000*0.0075=375
+At point zero five percent, it's twenty five dollars. || $50,000 × 0.05% = $25 || calc:50000*0.0005=25
+Same dinner. One restaurant charges fifteen times more. || 15 Times More || calc:375/25=15
+[Menu | three plates in a row, simple meal]
+So how do people build something simple with this? || Keep it Simple || big
+One common example is called the three fund portfolio. || 3 Fund Portfolio || big
+A total U S market fund. A total international fund. And a bond fund. || US + World + Bonds || list
+More bonds means a smoother ride, and usually less growth. || More Bonds = Smoother, Slower || compare
+Three funds. Thousands of companies. You can check it once a year, on your birthday. || Check it on Your Birthday || tick
+[E T F | two doors into the same room]
+Mutual fund, or E T F? Think two doors into the same room. || Mutual Fund or ETF? || big
+An E T F trades all day, like a stock. A mutual fund trades once, after the market closes. || ETF: All Day. Mutual Fund: Once || compare
+In a normal account, E T Fs are often a little kinder on taxes. || ETF: Often Gentler on Taxes || tick
+For automatic monthly investing, mutual funds are often easier. || Mutual Fund: Easy Autopilot || tick
+Pick the door you'll actually walk through every month. || Pick the One You'll Use || big
+[Careful | warning sign on a sell button]
+Before you sell anything, slow down. || Before You Sell || warn
+Inside a four oh one k or an I R A, switching funds usually creates no tax bill. || 401(k), IRA: Usually No Tax to Switch || tick
+In a normal account, selling can. Sometimes the answer is simpler. Keep the old one, and send new money to the cheaper one. || Taxable: Send New Money to the Cheaper Fund || compare
+[Story | grandmother reading an old statement with glasses]
+And check your parents' accounts too. Older accounts often hold older, pricier funds. || Check Your Parents' Accounts || big
+On two hundred thousand dollars, moving from one percent to a tenth of a percent saves eighteen hundred a year. || $200,000 × 0.9% = $1,800 a Year || calc:200000*0.009=1800
+That's a plane ticket to see you. || A Plane Ticket to See You || tick
+[Target | clock dial sliding from stocks to bonds]
+Want even less work? A target date fund mixes everything for you, and gets calmer as you age. || Target Date Fund || big
+But check its fee too. Some cost about a tenth of a percent. Others cost seven times that. || Same Idea, Very Different Price || warn
+[Close | two sisters on a porch, one fuller bucket]
+You can't control the market. You can't control the news. || Can't Control the Market || big
+You can control the leak. || Control the Leak || big
+What's your highest expense ratio? Drop the number below. No judgment. || Your Highest Fee? || big
+Next time, your neighbor refinanced, and saved three hundred a month. So why did it cost him sixteen thousand dollars? || Next: The Refinance Trap ||
+Subscribe, and I'll see you there. || Subscribe || big
