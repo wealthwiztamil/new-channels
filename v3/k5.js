@@ -1,5 +1,5 @@
 /* samples: realistic moving pictures behind the dolls (z_ clips) and the tall 1080x1920 layout for Shorts */
-const FN={vaz_a1:294,vaz_b2:223,vaz_b3:166,vaz_b4:151,vaz_c1:123,vaz_c2:264,una_b1:100,una_a1:227,vaz_c3:226,vaz_c4:208,vaz_e2:196};
+const FN={logo_fintech:142,logo_gtc:140,logo_wallet:151,logo_vazhi:151,logo_nattu:110,logo_kalam:119,vaz_a1:294,vaz_b2:223,vaz_b3:166,vaz_b4:151,vaz_c1:123,vaz_c2:264,una_b1:100,una_a1:227,vaz_c3:226,vaz_c4:208,vaz_e2:196};
 const cf5=cf;cf=(b,lt,L)=>{const v=b.clip[0];if(!v.startsWith('z_'))return cf5(b,lt,L);return[v,Math.min(FN[v.slice(2)]-1,Math.max(0,Math.floor((lt+.1)*(b.clip[2]||26))+(b.clip[1]||0)))]};
 const doll=(...a)=>man(...a);
 const shade=(a=.35)=>{g.fillStyle=`rgba(10,6,18,${a})`;g.fillRect(0,0,1920,1080)};

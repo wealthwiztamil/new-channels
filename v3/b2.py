@@ -3,7 +3,7 @@ import sys,os,json,wave,subprocess,time,re,glob,base64
 from scripts3 import V,syl
 from samples import PAUSE
 from playwright.sync_api import sync_playwright
-GAP=(.13,.42);TAIL=dict(les=3.2)
+GAP=(.13,.42);TAIL=dict(les=3.2,mx2=1.7)
 def spec(k):
     L=V[k];T={};ln={};t=.35;p=None
     if os.environ.get('SKIP'):L=[l for l in L if l[0] not in os.environ['SKIP'].split()]

@@ -26,3 +26,8 @@ draw=()=>{if(!OPT.rooms)return draw6();const n=Math.max(0,D.ids.findLastIndex(i=
  if(b.pic){const im=IM['bgs/'+b.pic+'.jpg'],k='z_pic';ID=i;const u=cl((t-T[i])/Math.max(4,D.len[i])),z=1.04+.09*(b.pz<0?1-u:u);const cv=RC._p||(RC._p=Object.assign(document.createElement('canvas'),{width:1920,height:1080}));const x=cv.getContext('2d');x.drawImage(im,960-960*z+(b.px||0)*u,540-540*z,1920*z,1080*z);IM['clip/z_pic_000.webp']=cv;b.clip=['z_pic']}
  draw6()};
 const cf6=cf;cf=(b,lt,L)=>b.clip[0]=='z_pic'?['z_pic',0]:cf6(b,lt,L);
+/* the channel's name, very faint, in the exact centre of every video and Short */
+const WM={o:"Money Mastery Tamil",m:'Money Mastery Tamil',g:'Galaxy Tech Corner',w:'Wallet & Wall Street',v:'வழித்தோன்றல்',n:'Nattu Boltu',z:'Zero Light Tamil'};
+const drawW=draw;draw=()=>{drawW();const s=WM[location.hash[1]];if(!s||!/^#(m[mx]|o[x]|g[tx]|w[lx]|v[zr]|n[br]|z[lx])\d/.test(location.hash)||ID=='l0')return;const w=g.canvas.width,h=g.canvas.height;g.save();g.setTransform(1,0,0,1,0,0);font(w>h?92:88,800);g.textAlign='center';g.textBaseline='middle';g.globalAlpha=.055;g.lineWidth=5;g.strokeStyle='#000';g.strokeText(s,w/2,h/2);g.globalAlpha=.085;g.fillStyle='#fff';g.fillText(s,w/2,h/2);g.restore()};
+/* the logo opening is shown untouched */
+const drawL=draw;draw=()=>{const n=Math.max(0,D.ids.findLastIndex(i=>t>=T[i]-.06)),i=D.ids[n],b=BOOK[i];if(i!='l0'||OPT.tall)return drawL();ID=i;LT=t-T[i];LL=D.len[i];const im=IM[cu(...cf(b,LT))];if(im)g.drawImage(im,0,0,1920,1080);g.fillStyle=YL;g.fillRect(0,1070,1920*t/D.dur,10)};
