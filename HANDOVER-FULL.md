@@ -117,7 +117,7 @@ Posting times (IST), long video / Short and Reel: Money Mastery 07:00 / 13:00 an
 
 **Nattu Boltu.** How things work, from a bike engine to a tomato. No dolls, no lists. The real-looking object, cut open, one part at a time, slow motion, what goes wrong and how to look after it.
 
-**Zero Light Tamil.** Deep sea, space and mysteries, told as a documentary with real footage (NASA, NOAA, Pexels). Not a history channel. The question is asked at the start and answered at the end. Always separate what is known, what is a theory and what is open. Never invent a mystery.
+**Zero Light Tamil.** Deep sea, space and mysteries, told as a documentary with real footage (NASA, NOAA, Pixabay). Not a history channel. The question is asked at the start and answered at the end. Always separate what is known, what is a theory and what is open. Never invent a mystery.
 
 ## The Mutual Fund exam course (NISM Series V-A)
 
@@ -187,7 +187,7 @@ Names only. Values are in GitHub → Settings → Secrets and variables → Acti
 
 - Present: `YT_CLIENT_ID`, `YT_CLIENT_SECRET`, the six `YT_REFRESH_…` keys above, `BUFFER_API_KEY`
 - Also present: `ALERT_BOT_TOKEN`, `TELEGRAM_CHAT_ID`, `DASH_PASSWORD`
-- Still to add: `TELEGRAM_BOT_TOKEN` (older bot, finished videos), `YT_API_KEY` (numbers in the app), `OLD_REPO_READ_TOKEN` (read-only, the older channel's numbers), `PEXELS_API_KEY` (free footage)
+- Still to add: `TELEGRAM_BOT_TOKEN` (older bot, finished videos), `YT_API_KEY` (numbers in the app), `OLD_REPO_READ_TOKEN` (read-only, the older channel's numbers), `PIXABAY_API_KEY` (free footage)
 - To check them, run the workflow **Check keys**. It prints names and results, never values.
 
 Never ask for a password, key or token in a chat, never print one, and never revoke or reset one that exists.

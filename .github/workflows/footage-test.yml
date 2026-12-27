@@ -1,0 +1,16 @@
+name: Footage test
+on:
+  workflow_dispatch:
+permissions: {contents: read}
+jobs:
+  look:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    env: {PIXABAY_API_KEY: "${{ secrets.PIXABAY_API_KEY }}"}
+    steps:
+      - uses: actions/checkout@v5
+      - run: python3 tools/footage.py nasa "earth from space station" 1 && ls -la footage
+      - if: always()
+        run: |
+          [ -n "$PIXABAY_API_KEY" ] || { echo "PIXABAY_API_KEY is not in Secrets yet"; exit 0; }
+          python3 tools/footage.py pixabay "deep sea" 1 && ls -la footage
