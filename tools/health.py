@@ -1,7 +1,7 @@
 """health.py [send]: looks for problems and warns ahead on Telegram. Each warning is sent once; state/alerts.json remembers it.
-SECRETS holds all repository secrets as JSON, so a channel added to plan/channels.json is checked without a change here. Never prints a secret."""
+Channels come from plan/channels.json; CHECK_KEYS=1 also tests every key. Never prints a secret."""
 import datetime as D,glob,json,os,sys,urllib.error,urllib.parse,urllib.request
-R=os.path.dirname(os.path.dirname(os.path.abspath(__file__)));IST=D.timezone(D.timedelta(hours=5,minutes=30));NOW=D.datetime.now(IST);S=json.loads(os.environ.get('SECRETS') or '{}');g=lambda k:(S.get(k) or os.environ.get(k) or '').strip()
+R=os.path.dirname(os.path.dirname(os.path.abspath(__file__)));IST=D.timezone(D.timedelta(hours=5,minutes=30));NOW=D.datetime.now(IST);S=os.environ.get('CHECK_KEYS')=='1';g=lambda k:os.environ.get(k,'').strip()
 C=json.load(open(R+'/plan/channels.json'));day=lambda n:(NOW+D.timedelta(days=n)).strftime('%d %b')
 def post(u,d,h={}):return json.load(urllib.request.urlopen(urllib.request.Request(u,d,h),timeout=40))
 def problems():

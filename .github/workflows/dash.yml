@@ -23,7 +23,18 @@ jobs:
       - name: Problems
         run: python3 tools/health.py send
         env:
-          SECRETS: ${{ toJSON(secrets) }}
+          CHECK_KEYS: "1"   # a new channel: add its key below
+          YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+          YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+          YT_REFRESH_MONEY: ${{ secrets.YT_REFRESH_MONEY }}
+          YT_REFRESH_GTC: ${{ secrets.YT_REFRESH_GTC }}
+          YT_REFRESH_WALLET: ${{ secrets.YT_REFRESH_WALLET }}
+          YT_REFRESH_VAZHI: ${{ secrets.YT_REFRESH_VAZHI }}
+          YT_REFRESH_NATTU: ${{ secrets.YT_REFRESH_NATTU }}
+          YT_REFRESH_KALAM: ${{ secrets.YT_REFRESH_KALAM }}
+          BUFFER_API_KEY: ${{ secrets.BUFFER_API_KEY }}
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
       - name: Build
         id: build
         run: |
