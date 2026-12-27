@@ -192,6 +192,8 @@ Never ask for a password, key or token in a chat, never print one, and never rev
 
 Google accounts of the six channels, Google Cloud project (upload permission, "In production"), GitHub `wealthwiztamil`, Kaggle, two Buffer accounts, Telegram (two bots), Claude. He keeps passwords himself. His record of accounts and the two setup guides (Tamil and English) are in his Claude account.
 
+Logos of all six channels: `art/logos/`. Each channel has its own 2.5 second logo opening.
+
 Private repository `tamil-shorts` (his older channel Marketing Tips Tamil) must stay private: it holds his voice sample. Never touch its main branch, schedule or running jobs.
 
 ## Rules that are easy to break

@@ -65,3 +65,4 @@ Mystery: 26 Tunguska 1908 | 27 the Voynich manuscript | 28 the Antikythera mecha
 - Free footage: `tools/footage.py` (NASA without a key, Pexels with PEXELS_API_KEY); written, not yet tried, the sites were not reachable. Name each source in the description.
 - New Vazhithondral sample: script vazhi/001 (already pure Tamil), lines in voice/samples-v4.json, Kaggle job "samples-v4:s4", started 27 Dec about 16:05. The full poem on the stone (ast/out/old_stone_txt.png and old_stone_no.png, revealed line by line).
 - New Nattu Boltu sample: v3/nr1.js. mx2 (calculation Short) now begins in the middle.
+- 27 Dec 17:17: logos received (art/logos/). Openings: `intro.html`, `intro.py`; scene `l0` with clip `z_logo_<id>` and `LOGO` in samples.py puts one into a video, between the question and the welcome. Not in Shorts.
