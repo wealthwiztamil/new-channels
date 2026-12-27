@@ -1,0 +1,29 @@
+name: Time of a video
+on:
+  workflow_dispatch:
+    inputs:
+      what: {description: "channel, number, long or short1, now or 2026-12-28T06:00; several separated by ;", required: true}
+concurrency: {group: posting, cancel-in-progress: false}
+permissions: {contents: write}
+jobs:
+  set:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v5
+      - env:
+          WHAT: ${{ inputs.what }}
+          YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+          YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+          K_fintech: ${{ secrets.YT_REFRESH_MONEY }}
+          K_gtc: ${{ secrets.YT_REFRESH_GTC }}
+          K_wallet: ${{ secrets.YT_REFRESH_WALLET }}
+          K_vazhi: ${{ secrets.YT_REFRESH_VAZHI }}
+          K_nattu: ${{ secrets.YT_REFRESH_NATTU }}
+          K_kalam: ${{ secrets.YT_REFRESH_KALAM }}
+        run: |
+          r=0; IFS=';' read -ra L <<< "$WHAT"
+          for x in "${L[@]}"; do set -- $x; python3 tools/when.py "$1" "$2" "$3" "$4" || r=1; done
+          git config user.name "github-actions[bot]"; git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add state/work.json; git commit -q -m "Time: $WHAT" || exit $r
+          for i in 1 2 3; do git pull -q --rebase && git push -q && exit $r; sleep 5; done; exit 1

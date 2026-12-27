@@ -41,6 +41,8 @@ def plan(c,w,T):
         for t,k in [(l,'Full video')]+[(x,'Short') for x in sh]:
             n,yt,r=P.get((f'{d}T{t}',k),('','',''));known.add((f'{d}T{t}',k));o.append([d,t,k,n,T.get(int(n),'') if n else '',yt,'','' if n else why])
             if k=='Short' and c.get('ig','').startswith('@'):o.append([d,t,'Reel',n,T.get(int(n),'') if n else '','',str(r) if r else '','' if r else why if not n else 'Reel not sent'])
+    off={(at[:10],k) for at,k in P if (at,k) not in known}   # that day's one came at another time: no empty place beside it
+    o=[x for x in o if x[3] or (x[0],x[2]) not in off or x[2]=='Short' and len(sh)>1]
     for (at,k),(n,yt,r) in P.items():   # posted at a time that has been changed since
         if (at,k) not in known and at[:10]>=d0.isoformat():o.append([at[:10],at[11:16],k,n,T.get(int(n),''),yt,'',''])
     return o
