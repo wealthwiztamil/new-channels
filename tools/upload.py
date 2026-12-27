@@ -15,7 +15,7 @@ if __name__=='__main__':
     c,f,title=sys.argv[1:4]
     try:v=upload(f,title,lang='en' if c=='wallet' else 'ta')
     except urllib.error.HTTPError as e:
-        try:m=json.load(e)['error'];m=m if isinstance(m,str) else m.get('message','')
+        try:m=json.load(e)['error'];m=m if isinstance(m,str) else m.get('message','')+' '+','.join(x.get('reason','') for x in m.get('errors',[]))
         except Exception:m='?'
         sys.exit(f'{c}: refused, HTTP {e.code} {m[:200]}')
     s=v['snippet'];print(f"RESULT {c}: expected '{NAME[c]}', landed on '{s.get('channelTitle')}' ({s.get('channelId')}), {v['status']['privacyStatus']}, {v['status'].get('uploadStatus')}, id {v['id']}")
