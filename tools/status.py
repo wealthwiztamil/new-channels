@@ -3,7 +3,7 @@ Scripts are counted from the folders; voices, edits, stock and posts come from s
 numbers are read (only read) from its private repo with OLD_REPO_READ_TOKEN."""
 import base64,glob,json,os,sys,urllib.parse,urllib.request,datetime as D
 R=os.path.dirname(os.path.dirname(os.path.abspath(__file__)));IST=D.timezone(D.timedelta(hours=5,minutes=30));now=D.datetime.now(IST);today=now.date().isoformat();g=lambda k:os.environ.get(k,'').strip()
-CH=[('fintech','Money Mastery Tamil',1),('gtc','Galaxy Tech Corner',1),('wallet','Wallet & Wall Street',1),('vazhi','வழித்தோன்றல்',1),('nattu','Nattu Boltu',1),('kalam','காலத்தைத் தாண்டி',1)]
+CH=[('fintech','Money Mastery Tamil',1),('gtc','Galaxy Tech Corner',1),('wallet','Wallet & Wall Street',1),('vazhi','வழித்தோன்றல்',1),('nattu','Nattu Boltu',1),('kalam','Zero Light Tamil',1)]
 def rng(a):
     """[1,2,3,7] -> 1-3, 7"""
     a=sorted(set(map(int,a)));o=[]

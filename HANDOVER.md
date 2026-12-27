@@ -6,9 +6,9 @@ For any person or AI account (Claude, ChatGPT or other) that takes over this wor
 
 | Part | State |
 |---|---|
-| YouTube upload keys | private test upload 27 Dec 13:05 IST: Money Mastery and Galaxy Tech Corner right; காலத்தைத் தாண்டி right channel, still shown as "Tamil Fintech"; **Nattu Boltu key belongs to another channel, "Raw & Random"**; **Wallet and வழித்தோன்றல் keys refused: `youtubeSignupRequired`, made for the Google account and not for the channel**. These three need a new key from the owner |
+| YouTube upload keys | private test upload 27 Dec 13:05 IST: Money Mastery and Galaxy Tech Corner right; Zero Light Tamil right channel, still shown as "Tamil Fintech"; Nattu Boltu right (channel renamed 13:20); **Wallet and வழித்தோன்றல் keys refused: `youtubeSignupRequired`, made for the Google account and not for the channel**. These two need a new key from the owner |
 | Instagram through Buffer | four new accounts connected, see below |
-| Scripts | Money Mastery 30, வழித்தோன்றல் 30, Wallet 30, Nattu Boltu 30, separate Shorts 30, Galaxy Tech Corner 1, காலத்தைத் தாண்டி 0 (topics ready) |
+| Scripts | Money Mastery 30, வழித்தோன்றல் 30, Wallet 30, Nattu Boltu 30, separate Shorts 30, Galaxy Tech Corner 1, Zero Light Tamil 0 (topics ready) |
 | First video, `fintech/001` | voice recorded, a few lines being recorded again, then the final edit, then the owner's approval |
 | Automatic nightly work (voice, edit, upload) | not built yet |
 | Daily Telegram message | written; sends once the Telegram secrets are added |
@@ -19,10 +19,10 @@ For any person or AI account (Claude, ChatGPT or other) that takes over this wor
 ## Next jobs, in order
 
 1. Finish `fintech/001`, send it to the owner, correct what he asks.
-2. Run the workflow **Private test upload** again for `wallet vazhi nattu` once the owner has replaced those keys (it prints the channel each clip landed on). For every new key check that it landed on the right channel (the upload permission cannot show which channel a key belongs to) and that YouTube does not lock it.
+2. Run the workflow **Private test upload** again for `wallet vazhi` once the owner has replaced those keys (it prints the channel each clip landed on). For every new key check that it landed on the right channel (the upload permission cannot show which channel a key belongs to) and that YouTube does not lock it.
 3. Build the nightly chain: voice on Kaggle, edit on GitHub Actions, upload, Reel, `state/work.json`.
-4. First videos of Galaxy Tech Corner and Wallet, then வழித்தோன்றல் and Nattu Boltu, then காலத்தைத் தாண்டி. Each gets its own pictures and look.
-5. The remaining 29 Galaxy Tech Corner scripts and the 30 scripts of காலத்தைத் தாண்டி.
+4. First videos of Galaxy Tech Corner and Wallet, then வழித்தோன்றல் and Nattu Boltu, then Zero Light Tamil. Each gets its own pictures and look.
+5. The remaining 29 Galaxy Tech Corner scripts and the 30 scripts of Zero Light Tamil.
 6. The website, then the Jobs & Career channel.
 
 ## Channels
@@ -34,7 +34,7 @@ For any person or AI account (Claude, ChatGPT or other) that takes over this wor
 | `wallet` | Wallet & Wall Street | `YT_REFRESH_WALLET` | not now |
 | `vazhi` | வழித்தோன்றல் | `YT_REFRESH_VAZHI` | @vazhithondral |
 | `nattu` | Nattu Boltu | `YT_REFRESH_NATTU` | @nattubolt |
-| `kalam` | காலத்தைத் தாண்டி | `YT_REFRESH_KALAM` | none: long videos only |
+| `kalam` | Zero Light Tamil | `YT_REFRESH_KALAM` | none: long videos only |
 
 Marketing Tips Tamil is a seventh, older channel. It runs by itself from the owner's private repository `tamil-shorts`. **Do not change its main branch, schedule, stock or running jobs.**
 

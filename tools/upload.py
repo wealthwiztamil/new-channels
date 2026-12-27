@@ -1,7 +1,7 @@
 """upload.py <channel> <file.mp4> <title>: uploads one video, always PRIVATE, and prints the channel it landed on.
 Needs YT_CLIENT_ID, YT_CLIENT_SECRET and YT_REFRESH (that channel's key). No key is ever printed."""
 import json,os,sys,urllib.error,urllib.parse,urllib.request
-NAME=dict(fintech='Money Mastery Tamil',gtc='Galaxy Tech Corner',wallet='Wallet & Wall Street',vazhi='வழித்தோன்றல்',nattu='Nattu Boltu',kalam='காலத்தைத் தாண்டி')
+NAME=dict(fintech='Money Mastery Tamil',gtc='Galaxy Tech Corner',wallet='Wallet & Wall Street',vazhi='வழித்தோன்றல்',nattu='Nattu Boltu',kalam='Zero Light Tamil')
 def token():
     d=urllib.parse.urlencode(dict(client_id=os.environ['YT_CLIENT_ID'].strip(),client_secret=os.environ['YT_CLIENT_SECRET'].strip(),refresh_token=os.environ['YT_REFRESH'].strip(),grant_type='refresh_token')).encode()
     return json.load(urllib.request.urlopen('https://oauth2.googleapis.com/token',d,timeout=30))['access_token']
