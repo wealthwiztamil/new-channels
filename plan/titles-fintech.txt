@@ -46,6 +46,28 @@ Fund Select பண்ணும்போது 6 Mistakes | NISM V-A Unit 12 Chap
 Scheme Selection: 5 Families, 20 Questions | NISM V-A Unit 12 Practice
 100 Questions Full Mock Test 1: Pass ஆவீங்களா? | NISM V-A
 100 Questions Full Mock Test 2 + Last Day Revision | NISM V-A
+Derivative-னா என்ன? தக்காளி வியாபாரி ஒப்பந்தம் | NISM VIII Unit 1 Part 1
+Hedger, Speculator, Arbitrageur: 3 பேர், ஒரே Market | NISM VIII Unit 1 Part 2
+Nifty 50 எப்படி கணக்கு போடுறாங்க? Index Basics | NISM VIII Unit 2
+Futures-னா என்ன? இன்னைக்கு விலை, அப்புறம் Delivery | NISM VIII Unit 3 Part 1
+Margin, Mark to Market: தினமும் காசு ஏன் குறையுது? | NISM VIII Unit 3 Part 2
+Spot, Basis, Cost of Carry: Futures விலை Calculation | NISM VIII Unit 3 Part 3
+Futures வச்சு Hedge பண்றது எப்படி? Beta Calculation | NISM VIII Unit 3 Part 4
+Call, Put: Token Advance கொடுத்த கதை | Options NISM VIII Unit 4 Part 1
+Option வாங்குறவர், விக்கிறவர்: யாருக்கு எவ்வளவு Risk? | NISM VIII Unit 4 Part 2
+ITM, ATM, OTM: ஒரே Picture-ல | NISM VIII Unit 4 Part 3
+Premium ஏன் தினமும் கரையுது? Time Value | NISM VIII Unit 4 Part 4
+Delta, Gamma, Theta, Vega: 4 Greeks எளிமையா | NISM VIII Unit 4 Part 5
+Bull Spread, Bear Spread: லாபம், நஷ்டம் Calculation | NISM VIII Unit 5 Part 1
+Straddle, Strangle: எந்த பக்கம் போனாலும்? | NISM VIII Unit 5 Part 2
+Covered Call, Protective Put, Collar | NISM VIII Unit 5 Part 3
+Order போட்டா உள்ள என்ன நடக்குது? Trading System | NISM VIII Unit 6
+SPAN, Exposure Margin, Settlement | NISM VIII Unit 7
+F&O-ல SEBI-யோட முக்கிய Rules | NISM VIII Unit 8
+F&O Tax, Accounting: Business Income-ஆ? | NISM VIII Unit 9
+Customer-க்கு F&O விக்கும்போது பண்ணக்கூடாதது | NISM VIII Unit 10
+Payoff Calculation 20: Paper, Pen எடுங்க | NISM VIII Practice
+100 Questions Grand Test: Equity Derivatives | NISM VIII
 Research Analyst யாரு? என்ன வேலை, என்ன பொறுப்பு | NISM XV Chapter 1
 Share Market உள்ள யார் யார் இருக்காங்க? | NISM XV Chapter 2
 Face Value, Book Value, Market Value: 3 விலை, ஒரே Share! | NISM XV Chapter 3 Part 1
@@ -66,3 +88,48 @@ Return 20%, ஆனா Risk எவ்வளவு? Beta, Standard Deviation | NIS
 நல்ல Research Report எப்படி இருக்கும்? | NISM XV
 Research Analyst பண்ணக்கூடாத 7 விஷயங்கள் | SEBI Rules | NISM XV
 100 Marks Grand Test: Research Analyst Exam | NISM XV Practice
+Stock Market-னா என்ன? டீக்கடை Partnership கதை | Market Basics 1
+Company ஏன் Share விக்குது? IPO | Market Basics 2
+NSE, BSE, Broker, Demat: யார் என்ன பண்றாங்க? | Market Basics 3
+Demat Account திறக்கும்போது பாக்க வேண்டியது | Market Basics 4
+Market Order, Limit Order, Stop Loss | Market Basics 5
+Large Cap, Mid Cap, Small Cap | Market Basics 6
+Dividend, Bonus, Split: பணம் கூடுதா? | Market Basics 7
+Investment-னா என்ன? Trading-னா என்ன? | வித்தியாசம்
+Intraday-னா என்ன? ஒரே நாள்ல வாங்கி விக்கிறது | Trading 1
+Intraday-ல நிறைய பேர் ஏன் பணம் இழக்குறாங்க? SEBI Data | Trading 2
+Day Trading Charges: லாபம் வந்தும் நஷ்டம்? | Trading 3
+Swing Trading-னா என்ன? | Trading 4
+Risk Management: ஒரு Trade-ல எவ்வளவு இழக்கலாம்? | Trading 5
+Candlestick எப்படி படிக்கிறது? | Trading 6
+Trading Tax: Intraday, Delivery, F&O | Trading 7
+Long Term Investing: Compounding Calculation | Investment 1
+ஒரு Company-ஐ வாங்குறதுக்கு முன்னாடி 8 Checks | Investment 2
+SIP-னா என்ன? மாசம் 1000-ல இருந்து | Mutual Fund 1
+SIP vs Lump Sum: 10 வருஷ Calculation | Mutual Fund 2
+Index Fund, ETF: எது எளிமை? | Mutual Fund 3
+Emergency Fund: Investment-க்கு முன்னாடி இது | Money 1
+Insurance-னா என்ன? Investment இல்ல! | Insurance 1
+Term Insurance: எவ்வளவு Cover வேணும்? | Insurance 2
+Health Insurance: Claim ஏன் Reject ஆகுது? | Insurance 3
+PPF, EPF, NPS: எது எதுக்கு? | Government Schemes
+Bond, FD, RBI Retail Direct | Fixed Income
+Commodity-னா என்ன? Gold, Crude, மஞ்சள் | Commodity 1
+MCX, NCDEX: Commodity Trading எப்படி நடக்குது? | Commodity 2
+Commodity-ல Investment: Gold ETF, SGB, Silver | Commodity 3
+Commodity Futures Margin, Risk | Commodity 4
+Forex-னா என்ன? Dollar ஏன் ஏறுது? | Forex 1
+இந்தியாவுல இருந்து Forex: எது Legal, எது இல்ல? RBI List | Forex 2
+Forex App மோசடி: 5 அடையாளம் | Forex 3
+USD INR Futures: NSE-ல எப்படி நடக்குது? | Forex 4
+இந்தியாவுல இருந்து US Share வாங்கலாமா? LRS | World Market 1
+வெளிநாட்டு Share Tax, TCS, Schedule FA | World Market 2
+US, Japan, London Market: நேரம், Index | World Market 3
+GIFT City-னா என்ன? | World Market 4
+Crypto-னா என்ன? Blockchain ஒரு கணக்கு நோட்டு | Crypto 1
+Crypto இந்தியாவுல Legal-ஆ? RBI, SEBI, FIU யார் என்ன சொல்றாங்க? | Crypto 2
+FIU-ல Register ஆன Exchange-ஆனு எப்படி Check பண்றது? | Crypto 3
+Crypto Investment vs Trading: Risk என்ன? | Crypto 4
+Crypto Tax: 30%, 1% TDS Calculation | Crypto 5
+Crypto Wallet, Key: தொலைஞ்சா என்ன ஆகும்? | Crypto 6
+Crypto மோசடி: 7 அடையாளம் | Crypto 7
