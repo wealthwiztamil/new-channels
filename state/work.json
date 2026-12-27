@@ -88,10 +88,14 @@
   "voice_running": [],
   "voice_done": [],
   "rendering": [],
-  "ready": [
-   1
-  ],
-  "posted": {},
+  "ready": [],
+  "posted": {
+   "1": {
+    "at": "2026-12-28T05:06+05:30",
+    "shorts": [],
+    "yt": "J94GWLqdXX8"
+   }
+  },
   "failed": []
  }
 }
