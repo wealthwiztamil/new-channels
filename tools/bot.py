@@ -2,7 +2,7 @@
 Only TELEGRAM_CHAT_ID is obeyed. It reads ALERT_BOT_TOKEN's messages only, never those of the older bot.
 Orders go to state/control.json, free words to state/notes.json (public repository: no private matters)."""
 import datetime as D,html,json,os,re,sys,time,urllib.error,urllib.parse,urllib.request
-import control as K
+import control as K,ears
 R=K.R;IST=D.timezone(D.timedelta(hours=5,minutes=30));g=lambda k:os.environ.get(k,'').strip();T,ME=g('ALERT_BOT_TOKEN'),g('TELEGRAM_CHAT_ID');API=g('TG_API') or 'https://api.telegram.org';SF=R+'/state/bot.json';STAY=int(g('STAY') or 240)
 now=lambda:D.datetime.now(IST);e=lambda s:html.escape(str(s),quote=False)
 def tg(m,**q):
@@ -53,11 +53,17 @@ def do(a,s):
     if a=='r?':
         L=[c['id'] for c in K.CH if K.paused(c['id'])];return ('எந்த channel-ஐ ஆரம்பிக்கணும்?',pick('r',L)) if L else ('எல்லா channel-ம் ஓடிட்டு தான் இருக்கு.',None)
     if a in('t?','s?','i?'):return {'t':'எந்த channel-ஓட நேரம்?','s':'எந்த channel-ல?','i':'எந்த channel-க்கு topic?'}[a[0]],pick(a[0])
+    if a=='keep':
+        if s.get('heard'):note('note','',s.pop('heard'))
+        return '📝 குறிச்சு வச்சுட்டேன்.',None
+    if a=='no':return 'சரி, எதுவும் மாத்தல.',MENU
+    if p[0]=='set' and len(p)==5 and p[1] in K.BY and p[2] in('long','short') and clock(p[3]+':'+p[4]):
+        x=clock(p[3]+':'+p[4]);d['times'].setdefault(p[1],{})[p[2]]=x if p[2]=='long' else [x];K.save(d);return f"🕐 <b>{nm(p[1])}</b> {'Full video' if p[2]=='long' else 'Short'}: {ears.clock12(x)}. அடுத்த post-ல இருந்து இந்த நேரம்.",None
     if a=='n!':s['ask']='n';return '📝 என்ன மாத்தணும்னு எழுதுங்க. அடுத்து Claude அல்லது ChatGPT திறக்கும்போது அது செய்யும்.\n\n⚠️ Password, key, சொந்த விஷயம் எழுதாதீங்க.',None
     if len(p)>1 and p[1] in K.BY:
         k,c=p[0],p[1]
         if k in 'pr':
-            d['paused'][c]=k=='p';K.save(d);return (f'⏸ <b>{nm(c)}</b> நிறுத்தியாச்சு. நீங்க ஆரம்பிக்க சொல்ற வரைக்கும் எதுவும் post ஆகாது.' if k=='p' else f'▶️ <b>{nm(c)}</b> திரும்ப ஆரம்பிச்சாச்சு.'),[[('▶️ திரும்ப ஆரம்பி','r:'+c)]] if k=='p' else None
+            n=int(p[2]) if len(p)>2 and p[2].isdigit() else 0;b=(now().date()+D.timedelta(days=n));d['paused'][c]=(b.isoformat() if n else True) if k=='p' else False;K.save(d);return (f"⏸ <b>{nm(c)}</b> நிறுத்தியாச்சு. {f'{b:%d %b} அன்னைக்கு தானா திரும்ப ஆரம்பிக்கும்.' if n else 'நீங்க ஆரம்பிக்க சொல்ற வரைக்கும் எதுவும் post ஆகாது.'}" if k=='p' else f'▶️ <b>{nm(c)}</b> திரும்ப ஆரம்பிச்சாச்சு.'),[[('▶️ திரும்ப ஆரம்பி','r:'+c)]] if k=='p' else None
         if k=='t':
             l,h=K.times(c)
             if len(p)==2 and h:return f'<b>{nm(c)}</b>: எது?',[[(f'Full video ({l})',f't:{c}:long'),(f"Short ({', '.join(h)})",f't:{c}:short')]]
@@ -71,12 +77,32 @@ def do(a,s):
             d['verdict'].setdefault(c,{})[p[2]]=dict(say=k,at=now().isoformat(timespec='minutes'));K.save(d);return (f'✅ <b>{nm(c)}</b> video {p[2]}: OK. அடுத்த நேரத்துல post ஆகும்.' if k=='ok' else f'🔁 <b>{nm(c)}</b> video {p[2]}: post ஆகாது. என்ன மாத்தணும்னு எழுதுங்க.'),None
 def note(kind,c,t,x=''):
     f=R+'/state/notes.json';L=json.load(open(f)) if os.path.exists(f) else [];L.append(dict(at=now().isoformat(timespec='minutes'),kind=kind,channel=c,video=x,text=t[:1500],done=False));json.dump(L,open(f,'w'),ensure_ascii=False,indent=1)
+def order(t,s):
+    u=ears.understand(t)
+    if not u:return None
+    return (e(u[1]),[[('✅ ஆமா',u[0]),('❌ இல்ல','no')]]) if u[1] else do(u[0],s)
+def voice(m,s):
+    v=m.get('voice') or m.get('audio')
+    if v.get('duration',0)>90:return 'Voice 90 seconds-க்குள்ள பேசுங்க.',None
+    say('🎙 கேட்டுட்டு இருக்கேன், 1-3 நிமிஷம் ஆகும்...');import subprocess,tempfile
+    f=os.path.join(tempfile.mkdtemp(),'v.ogg');open(f,'wb').write(urllib.request.urlopen(f"{API}/file/bot{T}/{tg('getFile',file_id=v['file_id'])['file_path']}",timeout=60).read())
+    try:import faster_whisper
+    except ImportError:subprocess.run([sys.executable,'-m','pip','install','-q','--break-system-packages','faster-whisper'],check=True)
+    w=ears.hear(f);os.remove(f)
+    if not w:return 'குரல் சரியா கேக்கல. திரும்ப பேசுங்க, இல்ல எழுதி அனுப்புங்க.',None
+    say('நான் கேட்டது: <i>'+e(w)+'</i>')
+    if s.get('ask'):return words(w,s)
+    r=order(w,s)
+    if r:return r
+    s['heard']=w[:900];return 'இதை என்ன பண்ணணும்?',[[('📝 குறிப்பா வை','keep'),('❌ வேண்டாம்','no')]]+MENU
 def words(t,s):
     a=s.pop('ask',None);d=K.load();low=t.strip().lstrip('/').split('@')[0].strip()
     if t.startswith('/') and low in('start','menu','help','status','alerts','stock','settings'):return do('set' if low=='settings' else low,s)
     m=re.match(r'/?(pause|resume|நிறுத்து|ஆரம்பி)\s+(.+)',t.strip(),re.I)
     if m and find(m[2]):return do(('p:' if m[1].lower() in('pause','நிறுத்து') else 'r:')+find(m[2]),s)
     if not a:
+        r=order(t,s)
+        if r:return r
         if len(t.split())<3:return 'என்ன பண்ணணும்?',MENU
         note('note','',t);return '📝 குறிச்சு வச்சுட்டேன். அடுத்து Claude அல்லது ChatGPT திறக்கும்போது செய்யும்.\nநீங்களே மாத்தக்கூடியது கீழ இருக்கு:',MENU
     p=a.split(':')
@@ -99,16 +125,16 @@ def run():
         for u in U:
             s['offset']=u['update_id']+1;q=u.get('callback_query');m=u.get('message') or {};who=str((q or {}).get('from',{}).get('id') or m.get('chat',{}).get('id') or '')
             if who!=ME:continue
-            n+=1;end=time.time()+STAY
+            n+=1
             try:
                 if q:
                     try:tg('answerCallbackQuery',callback_query_id=q['id'])
                     except urllib.error.HTTPError:pass   # the tap is older than Telegram allows; the order still counts
                     r=do(q.get('data',''),s)
-                else:r=words(m['text'],s) if m.get('text') else ('எழுத்துல அனுப்புங்க, voice / photo இன்னும் புரியாது.',None)
+                else:r=words(m['text'],s) if m.get('text') else voice(m,s) if m.get('voice') or m.get('audio') else ('எழுத்து இல்ல voice அனுப்புங்க, photo புரியாது.',None)
                 say(*(r or ('என்ன பண்ணணும்?',MENU)))
             except Exception as x:print('order failed:',type(x).__name__);say('⚠️ அது இப்ப முடியல. கொஞ்ச நேரம் கழிச்சு திரும்ப அனுப்புங்க.')
-            json.dump(s,open(SF,'w'))
+            json.dump(s,open(SF,'w'));end=time.time()+STAY
     print(n,'orders')
 if __name__=='__main__':
     if not(T and ME):print('ALERT_BOT_TOKEN or TELEGRAM_CHAT_ID is not in Secrets yet');sys.exit(0)

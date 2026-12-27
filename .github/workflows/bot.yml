@@ -3,6 +3,10 @@ on:
   schedule:
     - cron: "*/10 * * * *"
   workflow_dispatch:
+    inputs:
+      listen:
+        description: "yes = only test the hearing with computer voices"
+        default: ""
 permissions:
   contents: write
 concurrency:
@@ -18,7 +22,16 @@ jobs:
       OLD_REPO_READ_TOKEN: ${{ secrets.OLD_REPO_READ_TOKEN }}
     steps:
       - uses: actions/checkout@v5
-      - run: python3 tools/bot.py
+      - uses: actions/cache@v4
+        with: {path: ~/.cache/huggingface, key: whisper-turbo-1}
+      - name: Test the hearing
+        if: inputs.listen == 'yes'
+        run: |
+          sudo apt-get install -y -qq espeak-ng >/dev/null; python3 -m pip install -q --break-system-packages faster-whisper
+          espeak-ng -v ta -s 130 -w /tmp/1.wav "நட்டு போல்ட்டு சேனலை ரெண்டு நாள் நிறுத்து"; espeak-ng -v en -s 130 -w /tmp/2.wav "Change the Galaxy Tech Corner time to 5 30 PM"; espeak-ng -v en -s 130 -w /tmp/3.wav "What is the status of all channels"
+          time python3 tools/ears.py /tmp/1.wav /tmp/2.wav /tmp/3.wav
+      - if: inputs.listen != 'yes'
+        run: python3 tools/bot.py
       - name: Keep the orders
         if: always()
         run: |
