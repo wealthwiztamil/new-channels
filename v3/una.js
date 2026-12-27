@@ -1,0 +1,22 @@
+book({
+a1:{t:[['தூங்கும்போது','You are Sleeping...'],['பதில் சொல்ற','Who will *Reply?*'],['அது தான்','*AI Agent!*',150]]},
+a2:{mid:1,t:[[0,'Unique Assistant',190],['அசிஸ்டன்ட்','*Let AI work for you*',70]]},
+b1:{t:[[0,'What is an *AI Agent?*',110],['டீக்கடை','*Tea Shop* Example']],fx:['steam']},
+b2:{t:[['சாட்பாட்','Chatbot = *Menu card*',110],['கேட்டா','Question → Answer only']]},
+b3:{t:[['டீ மாஸ்டர்','AI Agent = *Tea Master*',104],['ஆர்டர்','Order  ·  Tea  ·  Cash  ·  Milk Stock'],['சொல்லுவார்','Does all the work!']],fx:['steam']},
+b4:{t:[['பதில்','Not only Reply...'],['வேலையை','*Work Done!*',120]]},
+b5:{t:[['ஹோட்டல்','Hotel  ·  Clinic  ·  Tuition center'],['எல்லாருக்கும்','Useful for *Everyone*',110]]},
+c1:{mid:1,t:[[0,'AI Agent needs',84],['ஃபோர்','*4 Things*',170]]},
+c2:{no:1,t:[['கோல்','*Goal*',120],['என்ன','Clear Work']]},
+c3:{no:2,t:[['மூளை','*Brain*',120],['ஏ ஐ மாடல்','AI Model']]},
+c4:{no:3,t:[['டூல்ஸ்','*Tools*',120],['வாட்ஸ்அப்','WhatsApp, Email, Google Sheet']]},
+c5:{no:4,t:[['மெமரி','*Memory*',120],['பழைய','Remembers old Customers']]},
+c6:{t:[['சேர்ந்தா','All 4 = *Full Agent*'],['ஒண்ணு','1 missing = Not working']]},
+d1:{w:['calc',{items:[['ஃபார்ட்டி','40 messages'],['த்ரீ மினிட்ஸ்','× 3 minutes'],['ஒன் ட்வென்டி','= 120 minutes'],['டூ ஹவர்ஸ்','= 2 hours!','#1f9d55']]}]},
+d2:{w:['calc',{items:[['தர்ட்டி டேஸ்','2 hours × 30 days'],['சிக்ஸ்டி','= 60 hours / month'],['பாதியை','60 ÷ 2'],['தர்ட்டி ஹவர்ஸ்','30 hours Saved!','#1f9d55']]}]},
+e1:{t:[['தப்பா','AI can be *Wrong!*'],['பணம்','Money, Password work'],['நீங்க செக்','*You must Check*',110]]},
+e2:{t:[['ரீஃபண்ட்','Customer: *Refund?*'],['உங்களுக்கு மெசேஜ்','Agent sends you a Message'],['முடிவு','Final Decision: *You*']]},
+e3:{mid:1,t:[['வேலையை','Work: *AI*',130],['பொறுப்பு','Responsibility: *You*',130]]},
+f1:{t:[['ஹோம்','*Home work*',110],['த்ரீ வேலை','Write *3 Daily Works*'],['நெக்ஸ்ட்','Next Video: Give it to an Agent',64]]},
+f2:{mid:1,t:[['சப்ஸ்கிரைப்','*Subscribe*',130],['தேங்க்','Thank you!',90]]}
+},{a:{ac:'#5ee6c0',bg:'office'},b:{ac:'#ffc659',bg:'office'},c:{ac:'#6fd0ff',bg:'office'},d:{ac:'#1f9d55',bg:'office'},e:{ac:'#ff8a6b',bg:'office'},f:{ac:'#5ee6c0',bg:'office'}},{film:'una',keys:{d1:[['ஃபார்ட்டி','40'],['த்ரீ மினிட்ஸ்','×3'],['ஒன் ட்வென்டி','='],['அதாவது','÷60=']],d2:[['தர்ட்டி டேஸ்','2×30'],['சிக்ஸ்டி','='],['பாதியை','÷2=']]},tag:'Unique Assistant'});

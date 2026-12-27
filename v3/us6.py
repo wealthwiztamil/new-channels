@@ -1,0 +1,5 @@
+exec(open('chk.py').read().split("for i,t,_ in V['us']")[0])
+T_=rec('ta');x,r=sf.read('a/prn_n1.wav')
+for a,b in((2.4,9.5),(9.5,17)):print('n1',a,hear(T_,x[int(a*r):int(b*r)],r))
+x,r=sf.read('a/pon_k1.wav')
+for a,b in((0,6),(4.6,11),(10.5,16),(12,15.5),(15.3,18.7)):print('k1',a,hear(T_,x[int(a*r):int(b*r)],r))

@@ -1,0 +1,14 @@
+const Z=['arun','talk',1600],P2=['priya','talk',1600];
+book({
+a1:{h:'How much interest *in one month?*',ppl:[['ravi','think',1600]],w:['quiz',{q:'$1,000 at 24% a year. Interest in one month?',opts:[['Ten','$10'],['twenty dollars','$20'],['fifty','$50']],ans:1}]},
+a2:{h:'Answer: *$20*',ppl:[Z],w:['calc',{items:[['Twenty four','24% ÷ 12 = 2% a month'],['two percent of','2% × $1,000'],['is twenty.','= $20',UP]]}]},
+a3:{x:['1f4c9'],h:'Welcome to *Wallet & Wall Street*',ppl:[['arun','wave',1600]],w:['big',{s:'Wallet & Wall Street',sub:'US Market · Money Lessons',i:'1f4bc',snd:'chime'}]},
+b1:{h:'Average card rate: *22.4%*',ppl:[P2],w:['big',{s:'22.4%',sub:'Average rate on cards charging interest (Federal Reserve)',i:'1f4b3',k:'twenty',c:DN,snd:'count'}]},
+c1:{h:'First payment: *$143*',ppl:[P2],w:['calc',{items:[['one percent','1% of $5,000 = $50'],['interest','+ interest ≈ $93'],['about a','= $143',BL]]}]},
+c2:{h:'Only *$50* touches your debt',ppl:[['ravi','panic',1600]],w:['bars',{max:115,items:[['Ninety','Interest',93,DN,'$93'],['fifty','Debt',50,UP,'$50']]}]},
+d1:{h:'The minimum *shrinks with you*',ppl:[P2],w:['bars',{max:6200,items:[[0,'Now',5000,BL,'$5,000'],[.4,'Later',3500,BL,'smaller'],[.7,'Much later',2300,BL,'slower']]}]},
+d2:{h:'Minimum only: *16½ years*',ppl:[['ravi','panic',1600]],w:['calc',{items:[['sixteen','Time: 16½ years'],['interest','Interest: about $7,800',DN],['more than','More than you borrowed!',DN]]}]},
+e1:{h:'Change *one thing*',ppl:[Z],w:['big',{s:'$143 fixed',sub:'Never let it drop',i:'1f512',k:'hundred',c:UP,snd:'ding'}]},
+e2:{h:'Done in *under 5 years*',ppl:[['ravi','cheer',1600]],w:['bars',{max:24,items:[[0,'Minimum only',16.5,DN,'16½ years'],['under five','$143 fixed',4.75,UP,'4¾ years']],tag:['forty six','You keep $4,600+',UP]}]},
+e3:{h:'Same debt. Same rate. *Different payment*',ppl:[Z],w:['list',{items:[['Same debt','Same debt','1f4b3'],['Same rate','Same rate','1f4ca'],['only difference','The payment stopped shrinking','1f512',UP]]}]},
+f1:{h:'*Follow and subscribe*',ppl:[['arun','wave',1600],['bull','cheer',300,0,.85]],at:[540,240,800,580],w:['list',{items:[['educational','Not financial advice','1f393'],['subscribe','Follow and subscribe','1f514'],['next','See you next time!','1f44b']]}]}},{a:{bg:'lab',ac:'#7c3aa8',name:''},b:{bg:'wall',ac:'#2f6fd6',name:'Card rates'},c:{bg:'home',ac:'#b3261e',name:'The minimum payment'},d:{bg:'exam',ac:'#b3261e',name:'The trap'},e:{bg:'class',ac:'#0f9d58',name:'The fix'},f:{bg:'wall',ac:'#2f6fd6',name:'Educational video only'}},{cine:{e1:'sofa'},keys:{a2:[['Twenty four','24÷12='],['one thousand is','C1000×.02=']],c1:[['one percent','5000×.01='],['interest','+93=']]}});

@@ -1,0 +1,28 @@
+/* realistic rooms: the wall screen, monitors and laptops show live candles; in "zoom" scenes the lesson itself is on the wall screen */
+let RQ=null;const RC={};const isRoom=k=>RQ&&RQ[k];
+const quadT=(c,q,w,h)=>c.setTransform((q[1][0]-q[0][0])/w,(q[1][1]-q[0][1])/w,(q[3][0]-q[0][0])/h,(q[3][1]-q[0][1])/h,q[0][0],q[0][1]);
+const px=(i,s)=>{let v=0;for(const[a,f]of[[26,.21],[14,.57],[8,1.31],[5,2.7]])v+=a*Math.sin(i*f+s*f*7);return v+i*.35};
+const liveC=(c,q,w,h,seed,kind,dim)=>{c.save();quadT(c,q,w,h);c.beginPath();c.rect(0,0,w,h);c.clip();const bg=c.createLinearGradient(0,0,0,h);bg.addColorStop(0,'#0c1734');bg.addColorStop(1,'#070d1f');c.fillStyle=bg;c.fillRect(0,0,w,h);c.globalAlpha=dim;c.strokeStyle='rgba(130,165,255,.13)';c.lineWidth=2;for(let i=1;i<6;i++){c.beginPath();c.moveTo(0,h*i/6);c.lineTo(w,h*i/6);c.stroke()}
+ const sp=1.6,ph=t/sp+seed*9,i1=Math.floor(ph),fr=ph-i1,n=kind=='wide'?44:kind=='small'?16:28,cw=(w-(kind=='small'?0:150))/n;const V=[];for(let j=-n;j<=0;j++){const i=i1+j,o=px(i,seed),cl0=px(i+1,seed),cur=j==0?lerp(o,cl0,fr)+Math.sin(t*9+seed)*2.2*(1-fr):cl0,r=4+5*Math.abs(Math.sin(i*2.3+seed));V.push([o,Math.max(o,cur)+r*(j==0?fr:1),Math.min(o,cur)-r*(j==0?fr:1),cur])}
+ const hi=Math.max(...V.map(v=>v[1])),lo=Math.min(...V.map(v=>v[2])),Y=v=>h*.10+(hi-v)/(hi-lo)*h*(kind=='small'?.8:.66);
+ if(kind=='line'){c.beginPath();V.forEach((v,j)=>{const x=(j-fr+.5)*cw;j?c.lineTo(x,Y(v[3])):c.moveTo(x,Y(v[3]))});c.strokeStyle='#4be39a';c.lineWidth=9;c.lineJoin='round';c.stroke();c.lineTo(w-150,h);c.lineTo(0,h);const f=c.createLinearGradient(0,0,0,h);f.addColorStop(0,'rgba(75,227,154,.35)');f.addColorStop(1,'rgba(75,227,154,0)');c.fillStyle=f;c.fill()}
+ else V.forEach((v,j)=>{const x=(j-fr)*cw,u=v[3]>=v[0],k=u?'#22d07a':'#ff5b4f';c.fillStyle=k;c.fillRect(x+cw*.5-cw*.05,Y(v[1]),cw*.1,Y(v[2])-Y(v[1]));c.fillRect(x+cw*.16,Math.min(Y(v[0]),Y(v[3])),cw*.68,Math.max(4,Math.abs(Y(v[0])-Y(v[3]))));if(kind!='small'){const vh=(10+40*Math.abs(Math.sin((i1+j-n)*1.7+seed)))/50*h*.16;c.globalAlpha=dim*.45;c.fillRect(x+cw*.16,h-vh,cw*.68,vh);c.globalAlpha=dim}});
+ if(kind!='small'){let a=0;c.beginPath();V.forEach((v,j)=>{a=j?a*.8+v[3]*.2:v[3];const x=(j-fr+.5)*cw;j?c.lineTo(x,Y(a)):c.moveTo(x,Y(a))});c.strokeStyle='#ffc531';c.lineWidth=5;c.stroke();const y=Y(V[n][3]),u=V[n][3]>=V[n][0];c.setLineDash([12,10]);c.strokeStyle=u?'#22d07a':'#ff5b4f';c.lineWidth=3;c.beginPath();c.moveTo(0,y);c.lineTo(w-150,y);c.stroke();c.setLineDash([]);c.fillStyle=u?'#12a35c':'#e0382b';c.fillRect(w-150,y-30,150,60);c.fillStyle='#fff';c.font='800 40px Anek';c.textAlign='center';c.textBaseline='middle';c.fillText((200+V[n][3]*.4).toFixed(2),w-75,y+3)}
+ c.restore()};
+const PW=[60,230,900,700];
+const roomDraw=(k,zoom)=>{const R0=RC[k],c=R0.c;c.setTransform(1,0,0,1,0,0);const Q=RQ[k];const wq=Q.wall;const W=wq[1][0]-wq[0][0],H=wq[3][1]-wq[0][1];
+ let z=1,ox=0,oy=0;if(zoom){z=Math.min(1300/W,790/H)*(1+.012*Math.sin(t*.35));const cx=(wq[0][0]+wq[1][0])/2,cy=(wq[0][1]+wq[3][1])/2;ox=(zoom=='l'?1250:zoom=='r'?690:960)-cx*z;oy=598-cy*z;ox=Math.min(0,Math.max(1920-1920*z,ox));oy=Math.min(0,Math.max(1080-1080*z,oy))}
+ c.drawImage(R0.im,ox,oy,1920*z,1080*z);const m=q=>q.map(([x,y])=>[x*z+ox,y*z+oy]);
+ let s=1;for(const n in Q){const q=m(Q[n]);if(q[0][0]>1920||q[1][0]<0||q[0][1]>1080)continue;const w=q[1][0]-q[0][0],h=q[3][1]-q[0][1];if(n=='wall')liveC(c,q,1000*w/h*.9,900,1,W/H>2.2?'wide':'candle',zoom||OPT.tall&&BOOK[ID0]&&BOOK[ID0].w?.20:1);else liveC(c,q,1000,1000*h/w,s*1.7,n[0]=='l'?'small':['candle','line','candle','line'][s%4],zoom?.3:1);s++}
+ /* light on the glass */
+ const q=m(wq),gl=c.createLinearGradient(q[0][0],q[0][1],q[2][0],q[2][1]);gl.addColorStop(0,'rgba(255,255,255,.09)');gl.addColorStop(.35,'rgba(255,255,255,.02)');gl.addColorStop(.36,'rgba(255,255,255,0)');c.fillStyle=gl;c.beginPath();q.forEach((p,i)=>i?c.lineTo(...p):c.moveTo(...p));c.fill();return m(wq)};
+const init6=window.init;window.init=async d=>{for(const i in BOOK){const b=BOOK[i];if(b.pic&&b.w&&!OPT.tall){const w=b.w,o=b.over;delete b.w;b.over=()=>{o&&o();N2[w[0]](w[1],...(b.at||PW))};b.pw=w}}if(OPT.rooms){RQ=await(await fetch('bgs/rooms.json')).json();for(const c in CHAP){const k=CHAP[c].bg;if(!RQ[k]||RC[k])continue;await load('bgs/'+k+'.jpg');const cv=document.createElement('canvas');cv.width=1920;cv.height=1080;RC[k]={im:IM['bgs/'+k+'.jpg'],c:cv.getContext('2d')};IM['bgs/'+k+'.webp']=IM['bgs/'+k+'_b.webp']=cv}for(const i in BOOK)if(BOOK[i].pic)await load('bgs/'+BOOK[i].pic+'.jpg')}
+ for(const i in BOOK)for(const p of BOOK[i].ppl||[])if(0)0;SPN.back=24;await init6(d)};
+const pupils=(L)=>L.forEach(([c,x,y,s],j)=>man(c,'back',x,0,s,y,t+j*1.3));
+const need6=need;need=async()=>{await need6();const n=Math.max(0,D.ids.findLastIndex(i=>t>=T[i]-.06));for(const i of[D.ids[n],D.ids[n+1]])if(i)await Promise.all([...(BOOK[i].class||[]).map(p=>[p[0],'back']),...(BOOK[i].also||[])].flatMap(p=>sprite(...p)).map(load))};
+const draw6=draw;
+draw=()=>{if(!OPT.rooms)return draw6();const n=Math.max(0,D.ids.findLastIndex(i=>t>=T[i]-.06)),i=D.ids[n],b=BOOK[i],c=i[0],bg=CHAP[c].bg,main=(b.ppl||[]).length==1;
+ if(RC[bg]&&!b.pic)roomDraw(bg,OPT.tall?0:b.w&&!b.wide?(main?(n%2==1?'l':'r'):b.at?'c':'r'):0);
+ if(b.pic){const im=IM['bgs/'+b.pic+'.jpg'],k='z_pic';ID=i;const u=cl((t-T[i])/Math.max(4,D.len[i])),z=1.04+.09*(b.pz<0?1-u:u);const cv=RC._p||(RC._p=Object.assign(document.createElement('canvas'),{width:1920,height:1080}));const x=cv.getContext('2d');x.drawImage(im,960-960*z+(b.px||0)*u,540-540*z,1920*z,1080*z);IM['clip/z_pic_000.webp']=cv;b.clip=['z_pic']}
+ draw6()};
+const cf6=cf;cf=(b,lt,L)=>b.clip[0]=='z_pic'?['z_pic',0]:cf6(b,lt,L);
