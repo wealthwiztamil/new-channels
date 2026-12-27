@@ -121,7 +121,7 @@ def words(t,s):
         if not all(L) or (p[2]=='long' and len(L)>1) or len(L)>3:s['ask']=a;return 'நேரம் புரியல. இப்படி அனுப்புங்க: <b>5:30 PM</b>',None
         d['times'].setdefault(p[1],{})[p[2]]=L[0] if p[2]=='long' else sorted(L);K.save(d);return f"🕐 <b>{nm(p[1])}</b> {'Full video' if p[2]=='long' else 'Short'}: {', '.join(L)}. அடுத்த post-ல இருந்து இந்த நேரம்.",None
 def run():
-    s=json.load(open(SF)) if os.path.exists(SF) else {};end=time.time()+5;n=0;stop=time.time()+20*60
+    s=json.load(open(SF)) if os.path.exists(SF) else {};end=time.time()+int(g('WAIT') or 5);n=0;stop=time.time()+20*60
     while time.time()<min(end,stop):
         U=tg('getUpdates',offset=s.get('offset',0),timeout=min(25,max(1,int(end-time.time()))),allowed_updates=['message','callback_query'])
         for u in U:

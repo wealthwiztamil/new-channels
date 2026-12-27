@@ -32,6 +32,8 @@ jobs:
           time python3 tools/ears.py /tmp/1.wav /tmp/2.wav /tmp/3.wav
       - if: inputs.listen != 'yes'
         run: python3 tools/bot.py
+        env:
+          WAIT: ${{ github.event_name == 'workflow_dispatch' && '900' || '45' }}   # started by hand: listen 15 minutes
       - name: Keep the orders
         if: always()
         run: |
