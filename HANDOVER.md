@@ -11,7 +11,7 @@ For any person or AI account (Claude, ChatGPT or other) that takes over this wor
 | Scripts | Money Mastery 30, வழித்தோன்றல் 30, Wallet 30, Nattu Boltu 30, separate Shorts 30, Galaxy Tech Corner 3, Zero Light Tamil 1 |
 | First video, `fintech/001` | voice recorded, a few lines being recorded again, then the final edit, then the owner's approval |
 | Automatic nightly work (voice, edit, upload) | not built yet |
-| Daily Telegram message | written; sends once the Telegram secrets are added |
+| Telegram, two bots | written and tested against a pretend Telegram. Older bot (`TELEGRAM_BOT_TOKEN`): finished videos only, `tools/sendvideo.py`. New bot (`ALERT_BOT_TOKEN`): daily status, warnings and the owner's orders, `tools/bot.py`, workflow **Telegram orders** |
 | Owner's app (GitHub Pages) | built, `dash/`, `tools/dash.py`, `tools/health.py`, workflow **App and alerts**; starts once `DASH_PASSWORD` is in Secrets; numbers need `YT_API_KEY` |
 
 **Nothing has been uploaded. Nothing goes public before the owner says OK to that channel's first video.**
@@ -65,7 +65,7 @@ Needs: Python 3, ffmpeg, numpy, opencv-python, Pillow with Raqm, and Blender onl
 Names only. Values are in GitHub → Settings → Secrets and variables → Actions, and are never shown again.
 
 - Present: `YT_CLIENT_ID`, `YT_CLIENT_SECRET`, the six `YT_REFRESH_…` keys above, `BUFFER_API_KEY`
-- Still to add: `TELEGRAM_BOT_TOKEN`, `TELEGRAM_CHAT_ID`, `OLD_REPO_READ_TOKEN` (read-only, for the older channel's numbers), `YT_API_KEY` (website)
+- Still to add, or to confirm with **Check keys**: `ALERT_BOT_TOKEN`, `TELEGRAM_BOT_TOKEN`, `TELEGRAM_CHAT_ID`, `DASH_PASSWORD`, `OLD_REPO_READ_TOKEN` (read-only, for the older channel's numbers), `YT_API_KEY` (website)
 - To check them, run the workflow **Check keys**. It prints names and results, never values.
 
 Never ask for a password, key or token in a chat, never print one, and never revoke or reset one that exists.
@@ -79,6 +79,7 @@ Never ask for a password, key or token in a chat, never print one, and never rev
 - வழித்தோன்றல் is pure Tamil. The other Tamil channels are everyday Tanglish, with the word next to a number in English.
 - Hook first, welcome within 30 seconds. "This is Jeeva" only on Money Mastery Tamil and Wallet & Wall Street.
 - Pictures, templates and movement change from video to video. YouTube does not pay for mass-made videos that all look alike.
+- **Obey the owner's Telegram orders:** every automatic job asks `tools/control.py` first (paused, posting times, skipped videos, OK / redo). At the start of every session read `state/notes.json`, do what is not `done`, tell him, and mark it done. Never read messages of the older bot.
 - Update `state/work.json` after every step; the daily message and the app read it. `posted` holds `{"7": {"at": "2026-12-30T07:00", "yt": "video id"}}`, `log` one line per step (`{"7": ["30 Dec 07:00 posted"]}`), `failed` a list of `{"n": 7, "stage": "voice", "why": "…"}`.
 
 ## If something stops

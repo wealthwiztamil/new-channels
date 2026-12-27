@@ -33,7 +33,7 @@ jobs:
           YT_REFRESH_NATTU: ${{ secrets.YT_REFRESH_NATTU }}
           YT_REFRESH_KALAM: ${{ secrets.YT_REFRESH_KALAM }}
           BUFFER_API_KEY: ${{ secrets.BUFFER_API_KEY }}
-          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          ALERT_BOT_TOKEN: ${{ secrets.ALERT_BOT_TOKEN }}
           TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
       - name: Build
         id: build

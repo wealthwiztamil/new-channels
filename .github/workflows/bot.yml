@@ -1,0 +1,29 @@
+name: Telegram orders
+on:
+  schedule:
+    - cron: "*/10 * * * *"
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: telegram-orders
+  cancel-in-progress: false
+jobs:
+  orders:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    env:
+      ALERT_BOT_TOKEN: ${{ secrets.ALERT_BOT_TOKEN }}
+      TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+      OLD_REPO_READ_TOKEN: ${{ secrets.OLD_REPO_READ_TOKEN }}
+    steps:
+      - uses: actions/checkout@v5
+      - run: python3 tools/bot.py
+      - name: Keep the orders
+        if: always()
+        run: |
+          git config user.name "github-actions[bot]"; git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          for f in state/control.json state/notes.json state/bot.json; do [ -f $f ] && git add $f; done
+          git diff --cached --quiet && exit 0
+          git commit -q -m "Orders from Telegram"
+          for i in 1 2 3; do git pull -q --rebase && git push -q && exit 0; sleep 4; done; exit 1

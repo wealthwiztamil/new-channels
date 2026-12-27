@@ -34,8 +34,8 @@ def text():
 if __name__=='__main__':
     m=text()
     if sys.argv[1:]==['send']:
-        t,c=g('TELEGRAM_BOT_TOKEN'),g('TELEGRAM_CHAT_ID')
-        if not(t and c):print('TELEGRAM_BOT_TOKEN or TELEGRAM_CHAT_ID is not in Secrets yet, nothing sent');sys.exit(0)
+        t,c=g('ALERT_BOT_TOKEN'),g('TELEGRAM_CHAT_ID')
+        if not(t and c):print('ALERT_BOT_TOKEN or TELEGRAM_CHAT_ID is not in Secrets yet, nothing sent');sys.exit(0)
         try:urllib.request.urlopen(f'https://api.telegram.org/bot{t}/sendMessage',urllib.parse.urlencode(dict(chat_id=c,text=m,parse_mode='HTML',disable_web_page_preview='true')).encode(),timeout=60);print('sent')
         except urllib.error.HTTPError as e:sys.exit(f'Telegram refused: HTTP {e.code}')
     else:print(m)

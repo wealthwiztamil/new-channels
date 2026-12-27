@@ -43,7 +43,7 @@ def problems():
             if n<=7:add(f'exp{"3" if n<=3 else "7"}-{k}-{v}',k,n<0,f'{k} இன்னும் {max(n,0)} நாள்ல முடியுது','Key-ஓட கடைசி தேதி '+v,'அதுக்குள்ள key-ஐ மாத்தணும்',v)
     return o
 def telegram(m):
-    t,c=g('TELEGRAM_BOT_TOKEN'),g('TELEGRAM_CHAT_ID')
+    t,c=g('ALERT_BOT_TOKEN'),g('TELEGRAM_CHAT_ID')
     if not(t and c):print('Telegram secrets are not there yet');return False
     try:urllib.request.urlopen(f'https://api.telegram.org/bot{t}/sendMessage',urllib.parse.urlencode(dict(chat_id=c,text=m,parse_mode='HTML',disable_web_page_preview='true')).encode(),timeout=60);return True
     except urllib.error.HTTPError as e:print('Telegram refused: HTTP',e.code);return False
@@ -52,8 +52,8 @@ if __name__=='__main__':
     P=problems();f=R+'/state/alerts.json';old=json.load(open(f)) if os.path.exists(f) else {};new={}
     json.dump(P,open(R+'/dash/problems.json','w'),ensure_ascii=False)
     for p in P:
-        print(('STOPPED ' if p['bad'] else 'WARNING ')+p['id']);new[p['id']]=old.get(p['id'])
-        if not new[p['id']] and sys.argv[1:]==['send'] and telegram(text(p)):new[p['id']]=NOW.isoformat(timespec='minutes')
-    for i in old:
-        if i not in new and old[i] and i.split('-')[0] in('key','buffer','ig','fail') and sys.argv[1:]==['send']:telegram('✅ சரியாயிடுச்சு: '+i)
-    json.dump({k:v for k,v in new.items() if v},open(f,'w'),indent=0);print(len(P),'problems')
+        i=p['id'];print(('STOPPED ' if p['bad'] else 'WARNING ')+i);o=old.get(i) or {};new[i]=dict(told=o.get('told',''),text=text(p))
+        if not new[i]['told'] and sys.argv[1:]==['send'] and telegram(text(p)):new[i]['told']=NOW.isoformat(timespec='minutes')
+    for i,o in old.items():
+        if i not in new and o.get('told') and i.split('-')[0] in('key','buffer','ig','fail') and sys.argv[1:]==['send']:telegram('✅ சரியாயிடுச்சு:\n'+o['text'].split('\n')[0])
+    json.dump(new,open(f,'w'),ensure_ascii=False,indent=0);print(len(P),'problems')

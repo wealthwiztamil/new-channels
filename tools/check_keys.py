@@ -39,3 +39,17 @@ for k in('BUFFER_API_KEY','BUFFER_API_KEY_GTC'):
         print(k+': works,',', '.join(n) or 'no account connected yet')
     except urllib.error.HTTPError as e:print(f'{k}: refused (HTTP {e.code})')
     except ValueError as e:print(f'{k}: refused ({e})')
+
+for k in('ALERT_BOT_TOKEN','TELEGRAM_BOT_TOKEN'):
+    t=g(k)
+    if not t:print(k+': missing');continue
+    try:
+        json.load(urllib.request.urlopen(f'https://api.telegram.org/bot{t}/getMe',timeout=30));r='works'
+        if g('TELEGRAM_CHAT_ID'):
+            try:json.load(urllib.request.urlopen(f'https://api.telegram.org/bot{t}/getChat?'+urllib.parse.urlencode(dict(chat_id=g('TELEGRAM_CHAT_ID'))),timeout=30));r+=', and may write to the owner'
+            except urllib.error.HTTPError:r+=', but Start was not pressed in this bot (or the chat ID is wrong)'
+        print(f'{k}: {r}')
+    except urllib.error.HTTPError as e:print(f'{k}: refused (HTTP {e.code})')
+    except Exception:print(f'{k}: not a token')
+if g('ALERT_BOT_TOKEN') and g('ALERT_BOT_TOKEN')==g('TELEGRAM_BOT_TOKEN'):print('ALERT_BOT_TOKEN and TELEGRAM_BOT_TOKEN are the same bot')
+for k in('TELEGRAM_CHAT_ID','DASH_PASSWORD','YT_API_KEY','OLD_REPO_READ_TOKEN'):print(k+':','present' if g(k) else 'missing')
