@@ -3,6 +3,9 @@ import sys,os,json,wave,subprocess,time,re,glob,base64
 from scripts3 import V,syl
 from samples import PAUSE
 from playwright.sync_api import sync_playwright
+import glob as _g
+for _f in _g.glob('au/*.json'):
+    _k=os.path.basename(_f)[:-5];_d=json.load(open(_f));V[_k]=[tuple(x) for x in _d['lines']];PAUSE.update({(_k,i):v for i,v in _d['pause'].items()})
 GAP=(.13,.42);TAIL=dict(les=3.2,mx2=1.7)
 def spec(k):
     L=V[k];T={};ln={};t=.35;p=None
@@ -12,10 +15,10 @@ def spec(k):
         if p:t+=PAUSE[(k,p0)] if (k,p0) in PAUSE else 1.1 if k=='bhg' else (1.0 if p0=='c0' else .8 if p0 in('c2','d1','e1','f1') else .5) if k=='enr' else (1.0 if (k,p0) in(('vaz','d1'),('una','c1')) else .8 if (k,p0) in(('vaz','d2'),('vaz','d3'),('vaz','d4'),('una','c2'),('una','c3'),('una','c4'),('una','c5')) else (.4,.65)[p!=i[0]]) if k in('vaz','una') else GAP[p!=i[0]]
         p=i[0];p0=i;T[i]=round(t,3);f=f'a/{k}_{i}.wav'
         if os.path.exists(f):w=wave.open(f);d=w.getnframes()/w.getframerate()
-        else:d=len(s)/15.5 if k=='usn' else syl(s)/6.4
+        else:d=len(s)/14.5 if k=='usn' or k.startswith('wallet') else syl(s)/6.4
         ln[i]=round(d,3);t+=d
     mk=json.load(open(f'mk_{k}.json')) if os.path.exists(f'mk_{k}.json') else {}
-    return dict(mk=mk,T=T,len=ln,ids=[l[0] for l in L],say={i:s for i,s,_ in L},cap={i:c for i,_,c in L},dur=round(t+TAIL.get(k,3),2))
+    return dict(mk=mk,T=T,len=ln,ids=[l[0] for l in L],say={i:s for i,s,_ in L},cap={i:c for i,_,c in L},dur=round(t+TAIL.get(k,1.6 if '_' in k else 3),2))
 def page(p,k,d):
     import socket
     c=socket.socket()
