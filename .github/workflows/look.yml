@@ -1,0 +1,25 @@
+name: Checking copy
+# The owner asked for this (27 Dec 22:02): a small, encrypted copy of a kept video on the branch "check" (one commit, always replaced), for the one
+# who checks it. Only the holder of the key of tools/check.pem can open it.
+on:
+  workflow_dispatch:
+    inputs:
+      what: {description: "channel and number, for example: wallet 1", required: true}
+permissions: {contents: write}
+concurrency: {group: look, cancel-in-progress: false}
+jobs:
+  look:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v5
+      - id: k
+        env: {WHAT: "${{ inputs.what }}"}
+        run: set -- $WHAT; echo "key=stock-$1-$(printf %03d "$2")-" >> "$GITHUB_OUTPUT"
+      - uses: actions/cache/restore@v4
+        with: {path: /tmp/stock, key: "${{ steps.k.outputs.key }}none", restore-keys: "${{ steps.k.outputs.key }}", fail-on-cache-miss: true}
+      - run: |
+          sudo apt-get install -y -qq ffmpeg >/dev/null 2>&1 || { sudo apt-get update -qq; sudo apt-get install -y -qq ffmpeg >/dev/null; }
+          mkdir /tmp/c; for f in /tmp/stock/*.mp4; do b=$(basename "$f"); ffmpeg -v error -y -i "$f" -vf "scale='if(gt(iw,ih),960,-2)':'if(gt(iw,ih),-2,960)'" -c:v libx264 -crf 27 -preset veryfast -c:a aac -b:a 96k /tmp/s.mp4; openssl cms -encrypt -binary -stream -aes256 -in /tmp/s.mp4 -outform DER -out "/tmp/c/$b.enc" tools/check.pem; done; ls -la /tmp/stock /tmp/c
+          cd /tmp/c; git init -q -b check; git config user.name bot; git config user.email bot@users.noreply.github.com; git add .; git commit -q -m "Checking copy"
+          git push -qf "https://x-access-token:${{ github.token }}@github.com/$GITHUB_REPOSITORY" check
