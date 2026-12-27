@@ -42,7 +42,7 @@ jobs:
           mkdir -p /tmp/stock; bad=0
           L="$(ls scripts/cuts/$c$n*.txt 2>/dev/null | sed 's#scripts/##;s#.txt##')"; [ "$ONLY" = short ] || L="$c/$n $L"
           for i in $L; do echo "== $i"; bash /home/claude/v3/cloud.sh "$i" /tmp/out.mp4 && mv /tmp/out.mp4 "/tmp/stock/$(cat /tmp/key).mp4" || bad=1; done
-          [ -f "/home/claude/v3/logo/thumb_$c.jpg" ] && [ -f "/tmp/stock/${c}_$n.mp4" ] && cp "/home/claude/v3/logo/thumb_$c.jpg" "/tmp/stock/${c}_$n.jpg"
+          T="/home/claude/v3/logo/thumb_${c}_$((10#$n)).jpg"; [ -f "$T" ] || T="/home/claude/v3/logo/thumb_$c.jpg"; [ -f "$T" ] && [ -f "/tmp/stock/${c}_$n.mp4" ] && cp "$T" "/tmp/stock/${c}_$n.jpg"
           ls -la /tmp/stock; echo "KEY=stock-$c-$n" >> "$GITHUB_ENV"; exit $bad
       - if: inputs.silent != 'yes' && inputs.send != 'yes'
         uses: actions/cache/save@v4

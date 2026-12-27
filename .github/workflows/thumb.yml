@@ -22,4 +22,4 @@ jobs:
           K_vazhi: ${{ secrets.YT_REFRESH_VAZHI }}
           K_nattu: ${{ secrets.YT_REFRESH_NATTU }}
           K_kalam: ${{ secrets.YT_REFRESH_KALAM }}
-        run: set -- $WHAT; python3 -m pip install -q --break-system-packages requests; python3 tools/thumb.py "$1" "$2" "eng/v3/logo/thumb_$1.jpg"
+        run: set -- $WHAT; python3 -m pip install -q --break-system-packages requests; f="eng/v3/logo/thumb_$1_$2.jpg"; [ -f "$f" ] || f="eng/v3/logo/thumb_$1.jpg"; python3 tools/thumb.py "$1" "$2" "$f"
