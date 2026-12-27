@@ -1,0 +1,22 @@
+name: Check keys
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: [tools/check_keys.py, .github/workflows/check.yml]
+permissions:
+  contents: read
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v5
+      - run: python3 tools/check_keys.py
+        env:
+          YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+          YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+          YT_REFRESH_FINTECH: ${{ secrets.YT_REFRESH_FINTECH }}
+          YT_REFRESH_VAZHI: ${{ secrets.YT_REFRESH_VAZHI }}
+          YT_REFRESH_WALLET: ${{ secrets.YT_REFRESH_WALLET }}
+          YT_REFRESH_NATTU: ${{ secrets.YT_REFRESH_NATTU }}
