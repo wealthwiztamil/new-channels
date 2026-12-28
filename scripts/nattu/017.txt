@@ -1,5 +1,6 @@
 # title: Why Onions Make You Cry: அது வெங்காயத்தோட ஆயுதம்! | Tamil
 # desc: வெங்காயம் கண்ணீர் வரவைக்கிறது எப்படி, அழாம வெட்ட 5 tricks, வெங்காயம் எப்படி வளருது, வதக்கினா ஏன் இனிக்குது, சேமிக்கிற முறை, விலை ஏன் ஏறி இறங்குது. Nattu Boltu.
+# src: https://www.loc.gov/everyday-mysteries/agriculture/item/why-does-chopping-an-onion-make-you-cry/
 # short: 1-6,8-22
 # cuts: cuts/nattu017.txt
 [Hook | knife cutting an onion, one tear falling]

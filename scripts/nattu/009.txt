@@ -1,5 +1,6 @@
 # title: How a Battery Works: உள்ள Current இல்லவே இல்ல! எங்க இருந்து வருது? | Tamil
 # desc: Battery எப்படி work ஆகுது, phone battery ஏன் சீக்கிரம் தேயுது, mAh calculation, bike battery care, safety. Nattu Boltu.
+# src: https://www.energy.gov/science/doe-explainsbatteries
 # short: 1-6,13-27
 # cuts: cuts/nattu009.txt
 [Hook | small battery cut open, no spark inside]

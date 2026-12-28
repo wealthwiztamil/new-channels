@@ -1,5 +1,6 @@
 # title: Does a Fan Cool the Air? இல்லவே இல்ல! அப்போ ஏன் குளிருது? | Tamil
 # desc: Ceiling fan motor எப்படி சுத்துது, wind chill, regulator, capacitor, BLDC fan current bill calculation, fan care. Nattu Boltu.
+# src: https://www.britannica.com/science/evaporation ; https://www.energy.gov/energysaver/fans-cooling
 # short: 1-6,24-35
 # cuts: cuts/nattu008.txt
 [Hook | ceiling fan spinning over a person on a mat]

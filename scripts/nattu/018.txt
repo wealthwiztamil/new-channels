@@ -1,5 +1,6 @@
 # title: What is Inside a Gas Cylinder? உள்ள இருக்கிறது Gas இல்ல! | Tamil
 # desc: LPG cylinder உள்ள திரவமா எப்படி இருக்கு, regulator வேலை, எவ்வளவு மிச்சம்னு கண்டுபிடிக்கிற trick, test due date படிக்கிறது எப்படி, leak ஆனா என்ன செய்யணும், 1906, gas மிச்சம் பண்ணும் tips. Nattu Boltu.
+# src: https://www.britannica.com/science/liquefied-petroleum-gas ; https://iocl.com/
 # short: 1-6,8-22
 # cuts: cuts/nattu018.txt
 [Hook | red cylinder in a kitchen, x-ray view showing liquid]

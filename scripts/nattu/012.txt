@@ -1,5 +1,6 @@
 # title: How Rice Grows: ஒரு அரிசி மணி எப்படி ஆயிரம் ஆகுது? 120 நாள் பயணம் | Tamil
 # desc: நெல் எப்படி வளருது, ஏன் தண்ணியில நிக்குது, அரிசி மில்ல என்ன நடக்குது, வெள்ளை அரிசி vs brown rice, சாதம் ஏன் ஒட்டுது. Nattu Boltu.
+# src: https://www.knowledgebank.irri.org/ ; https://www.irri.org/
 # short: 1-6,18-30
 # cuts: cuts/nattu012.txt
 [Hook | single rice grain on a fingertip, a full field behind]

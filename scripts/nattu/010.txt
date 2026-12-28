@@ -1,5 +1,6 @@
 # title: How a Lift Works: கயிறு அறுந்தா Lift கீழ விழுமா? | Tamil
 # desc: Lift எப்படி work ஆகுது, counterweight calculation, safety brake, lift நடுவுல நின்னா என்ன பண்ணணும். Nattu Boltu.
+# src: https://www.britannica.com/technology/elevator-vertical-transport
 # short: 1-7,24-37
 # cuts: cuts/nattu010.txt
 [Hook | lift cabin in a dark shaft with one rope snapped]

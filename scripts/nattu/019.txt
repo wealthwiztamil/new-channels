@@ -1,5 +1,6 @@
 # title: How an Inverter Works: Current போனாலும் Fan எப்படி ஓடுது? | Tamil
 # desc: Inverter எப்படி work ஆகுது, DC, AC difference, battery Ah calculation, எத்தனை மணி நேரம் வரும், sine wave, battery care, distilled water, safety, solar. Nattu Boltu.
+# src: https://www.energy.gov/cmei/systems/solar-integration-inverters-and-grid-services-basics ; https://www.energy.gov/eere/solar/solar-integration-inverters-and-grid-services-basics
 # short: 1-6,9-24
 # cuts: cuts/nattu019.txt
 [Hook | street goes dark, one house stays lit]

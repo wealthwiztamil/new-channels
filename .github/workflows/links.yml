@@ -1,0 +1,13 @@
+name: Source links
+# Every Monday: do all official links of the scripts still open?
+on:
+  schedule: [{cron: "10 3 * * 1"}]
+  workflow_dispatch:
+permissions: {contents: write}
+jobs:
+  links:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v5
+      - run: python3 tools/links.py && python3 tools/save.py "Source links looked at" plan/links-bad.txt

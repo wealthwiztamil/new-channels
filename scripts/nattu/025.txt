@@ -1,5 +1,6 @@
 # title: Why Mosquitoes Bite You: கொசு உங்களை மட்டும் ஏன் கடிக்குது? | Tamil
 # desc: கொசு நம்மளை எப்படி கண்டுபிடிக்குது, கடிக்கிற ஊசி, ஏன் அரிக்குது, coil, liquid, bat எப்படி வேலை செய்யுது, voltage calculation, கொசு வளராம தடுக்க, dengue warning. Nattu Boltu.
+# src: https://www.cdc.gov/mosquitoes/about/index.html ; https://ncvbdc.mohfw.gov.in/
 # short: 1-6,8-24
 # cuts: cuts/nattu025.txt
 [Hook | dark bedroom, tiny mosquito shadow, one of two sleepers scratching]

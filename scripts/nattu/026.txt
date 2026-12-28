@@ -1,5 +1,6 @@
 # title: How Concrete Hardens: காய்ஞ்சு கெட்டியாகுதா? தப்பு! | Tamil
 # desc: Concrete, cement எப்படி வேலை செய்யுது, 1:2:4 mix, ஏன் கம்பி, curing ஏன் முக்கியம், calculation, ஏன் வெடிப்பு வருது, வீடு கட்டும்போது கவனிக்க வேண்டியது, safety. Nattu Boltu.
+# src: https://www.britannica.com/technology/concrete-building-material ; https://www.cement.org/
 # short: 1-6,8-24
 # cuts: cuts/nattu026.txt
 [Hook | grey wet concrete being poured, then a tall building]

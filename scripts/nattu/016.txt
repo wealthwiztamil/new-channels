@@ -1,5 +1,6 @@
 # title: How a Borewell Works: 500 அடி ஆழத்துல இருந்து தண்ணி எப்படி வருது? | Tamil
 # desc: Borewell, submersible pump எப்படி work ஆகுது, ஏன் மேல இருந்து உறிஞ்ச முடியாது, stages, HP, current bill calculation, மழைநீர் சேமிப்பு, safety. Nattu Boltu.
+# src: https://www.usgs.gov/water-science-school/science/groundwater-wells ; https://cgwb.gov.in/
 # short: 1-6,8-20
 # cuts: cuts/nattu016.txt
 [Hook | straw going from the ground deep into the dark earth]

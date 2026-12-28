@@ -1,5 +1,6 @@
 # title: How Coconut Trees Lift Water: Motor இல்லாம 60 அடி உயரத்துக்கு தண்ணி! | Tamil
 # desc: தென்னை மரம் தண்ணியை எப்படி மேல தூக்குது, இளநீர் எப்படி உருவாகுது, புயல்ல ஏன் விழாது, வளர்க்கிறது எப்படி, cost calculation.
+# src: https://www.britannica.com/science/transpiration ; https://www.usgs.gov/water-science-school/science/evapotranspiration-and-water-cycle
 # short: 1-6,15-27
 # cuts: cuts/nattu007.txt
 [Hook | very tall coconut palm seen from the ground]

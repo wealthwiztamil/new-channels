@@ -1,5 +1,6 @@
 # title: Why Ships Float: ஆணி மூழ்குது, 1 லட்சம் டன் கப்பல் மிதக்குது! | Tamil
 # desc: கப்பல் எப்படி மிதக்குது, Archimedes, boat calculation, load line, ஏன் கவிழாது, ballast, submarine எப்படி மூழ்கி எழும்புது, propeller, life jacket safety. Nattu Boltu.
+# src: https://www.britannica.com/science/Archimedes-principle
 # short: 1-6,8-24
 # cuts: cuts/nattu028.txt
 [Hook | small nail sinking beside a giant ship floating]

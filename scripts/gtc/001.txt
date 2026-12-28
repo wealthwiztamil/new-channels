@@ -1,5 +1,6 @@
 # title: AI Agent-னா என்ன? டீக்கடை Example-ல புரிஞ்சுக்கோங்க | Chatbot vs AI Agent Tamil
 # desc: Chatbot-க்கும் AI Agent-க்கும் என்ன difference, ஒரு agent-க்கு வேணும்கிற 4 things, உங்க business-ல எங்க ஆரம்பிக்கலாம், என்ன கவனிக்கணும். உங்க business-க்கு automation வேணும்னா galaxytechcorner.com
+# src: https://www.anthropic.com/engineering/building-effective-agents
 # cuts: cuts/gtc001.txt
 # short: 1-4,21-28
 # src: concept lesson, no outside figures; the time sums are examples worked out in the video
