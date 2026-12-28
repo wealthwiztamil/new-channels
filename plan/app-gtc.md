@@ -9,3 +9,6 @@
 # Money Mastery as a course
 - Every lesson can stand alone in a course: aim, idea in one picture, example from life, formula, sum step by step, common mistake, 3 questions as in the exam, one-page summary chart. No dolls. Boards, note book, screen and kind of calculator change.
 - To sell later: the same lesson without YouTube words (no "subscribe", no "next video"), with PDF notes and a test. Drawn a second time from the same script with a switch; nothing is recorded twice.
+# Galaxy Tech Corner: what we do and what could be added (study of 28 Dec, sent to the owner; he chooses)
+- Now: websites, apps, CRM/ERP/billing, AI + WhatsApp + Instagram automation, resale of software (Zoho etc.), leads (interior design; land survey), trainings (IoT, robotics, embedded; webinars), college projects.
+- Proposed, in this order: 1 WhatsApp order + bill + follow-up package per trade; 2 GST / e-invoice set-up and yearly care; 3 AI phone answering in Tamil; 4 AI training for the staff of small companies; 5 yearly care (AMC): backup, security, updates; 6 owner dashboard; 7 IoT monitoring (cold room, water tank, power, machine); 8 college projects; 9 a lead business of our own per trade; 10 own courses.
