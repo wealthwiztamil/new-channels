@@ -1,0 +1,18 @@
+# channel number | white line | yellow line      (the picture is the first scene of the video)
+fintech 2 | NISM Exam | 30 நாள் Plan
+fintech 3 | 5 Topics | 3 Exams PASS!
+fintech 4 | ₹1 லட்சம் | பாதி போச்சு!
+fintech 5 | எங்க போடலாம்? | 5 இடம் இருக்கு
+fintech 6 | 7 திருடர்கள் | உங்க பணத்துல!
+gtc 3 | நீங்க தூங்கும்போது | AUTO REPLY!
+gtc 4 | Bill போட | 10 SECOND!
+gtc 51 | Password வேண்டாம் | ஒரு KEY போதும்!
+vazhi 2 | கனி இருக்க | ஏன் காய்?
+vazhi 3 | செம்மண் + மழை | இரு மனம்
+nattu 2 | 1 விதை | 100 தக்காளி!
+nattu 3 | Clutch பிடிச்சா | உள்ள என்ன?
+nattu 4 | கண்ணு இல்ல | 24 மணி வேலை!
+nattu 5 | Fridge பின்னாடி | ஏன் சூடு?
+nattu 6 | 2 விரல் | 200 கிலோ BRAKE!
+kalam 2 | கப்பல் இருக்கு | ஆட்கள் இல்ல!
+kalam 5 | கடலுக்கு அடியில | ஒரு நகரம்!

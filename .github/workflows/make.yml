@@ -41,7 +41,7 @@ jobs:
         run: |
           python3 -m pip install -q --break-system-packages torch torchvision --index-url https://download.pytorch.org/whl/cpu; python3 -m pip install -q --break-system-packages transformers pillow opencv-python-headless
           git clone -q --depth 1 -b pics "https://github.com/$GITHUB_REPOSITORY" /tmp/pics && cp /tmp/pics/ft_*.jpg /home/claude/v3/bgs/
-          python3 tools/scenes.py pictures /home/claude/v3/bgs $WHAT; python3 tools/scenes.py clips /home/claude/v3 $WHAT
+          python3 tools/scenes.py pictures /home/claude/v3/bgs $WHAT; python3 tools/autothumb.py /home/claude/v3 $WHAT || true; python3 tools/scenes.py clips /home/claude/v3 $WHAT
       - name: Draw
         if: inputs.send != 'yes'
         env: {WHAT: "${{ inputs.what }}", ONLY: "${{ inputs.only }}", ALLOW_MISSING: "${{ inputs.silent }}"}

@@ -17,7 +17,7 @@ def links(c,h,T):
     return o or [x.strip() for x in h.get('src','').split(';') if x.strip().startswith('http')]
 def full(c,n):
     f=f'{R}/scripts/{c}/{n:03d}.txt';h,B=lint.parse(f);C=BY[c];L=links(c,h,h['title']+' '+h.get('desc',''));en=c=='wallet';vz=c=='vazhi'
-    d=[h['desc'],'']+(['Sources:' if en else 'ஆதாரங்கள்:' if vz else 'Official links:' if c=='fintech' else 'Sources:']+L+[''] if L else [])
+    d=[re.sub(r'(?<![/\w.])galaxytechcorner\.com','https://galaxytechcorner.com',h['desc']),'']+(['Sources:' if en else 'ஆதாரங்கள்:' if vz else 'Official links:' if c=='fintech' else 'Sources:']+L+[''] if L else [])
     if c=='fintech':d+=['⚠️ கவனிக்க: இந்த video கல்வி நோக்கத்துக்காக மட்டும். எந்த share, fund, crypto-ஐயும் வாங்குங்க, விக்குங்கனு நாங்க சொல்லல.','நாங்க SEBI registered adviser இல்ல, NISM-ஓட official channel-உம் இல்ல. Invest பண்றதுக்கு முன்னாடி registered adviser-கிட்ட கேளுங்க.','']
     if c=='gtc':d+=['இலவசமா கத்துக்க (official):']+[': '.join(x.strip() for x in l.split('|')) for l in open(R+'/plan/links-gtc.txt') if l.strip() and l[0]!='#']+['','Website, app, CRM, automation வேணுமா? https://galaxytechcorner.com','']
     if c=='wallet':d+=['For education only. Not financial, tax, legal or insurance advice.','']
