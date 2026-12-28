@@ -1,0 +1,79 @@
+# title: Instagram Comment to DM Free Setup: Comment பண்ணா Link தானா போகும்! | Tamil
+# desc: Instagram-ல ஒருத்தர் comment பண்ணா, அவருக்கு link தானா DM-ல போகும். Paid tool இல்லாம, Meta Business Suite-லயே free-ஆ setup பண்றது எப்படி? Step by step, ready message, limits, 3 mistakes. பெரிய automation வேணும்னா galaxytechcorner.com
+# short: 1-5,22-29
+# src: https://www.planoly.com/blog/free-instagram-comment-to-dm-meta-business-suite ; https://www.socialscalex.in/guides/free-instagram-comment-to-dm-automation ; https://business.facebook.com/latest/inbox/automated_responses
+# cuts: cuts/gtc005.txt
+[Hook | phone on a wooden table showing many small chat bubbles rising]
+Instagram-ல "LINK-னு comment பண்ணுங்க, அனுப்புறேன்"-னு சொல்றாங்க இல்லயா? அவங்க உக்காந்து ஒவ்வொருத்தருக்கும் அனுப்புறாங்கனு நினைக்கிறீங்களா? || "LINK"-னு Comment பண்ணுங்க || big
+கண்டிப்பா இல்ல! அது தானா போகுது. ஒரு second கூட அவங்க phone-ஐ தொடல. || தானா போகுது! || tick
+நிறைய பேர் இதுக்கு மாசம் மாசம் பணம் கட்டுறாங்க. ஆனா Instagram-ஓட company, Meta-வே, இதை free-ஆ கொடுக்குது. || Meta-வே Free-ஆ கொடுக்குது || big
+ஒரு laptop, பத்து நிமிஷம். அவ்வளவு தான் வேணும். || Laptop + 10 நிமிஷம் || big
+வாங்க, எப்படினு பாக்கலாம். || வாங்க, பாக்கலாம் || 
+This is Jeeva, welcome to Galaxy Tech Corner! || Welcome to Galaxy Tech Corner || logo
+[Why | notebook page beside a phone with a rising count]
+முதல்ல, இது ஏன் முக்கியம்னு ஒரு கணக்கு போட்டு பாக்கலாம். || ஏன் முக்கியம்? || big
+உங்க Reel-க்கு 100 comments வருதுனு வச்சுப்போம். ஒவ்வொருத்தருக்கும் link அனுப்ப 2 minutes ஆகும். || 100 Comments × 2 Minutes || 
+100 into 2, 200 minutes. || 100 × 2 = 200 Minutes || calc:100*2=200
+அதை 60-ஆல divide பண்ணா, 3 hours-க்கும் மேல! || 200 ÷ 60 = 3.3 Hours || calc:200/60=3.33
+நீங்க அனுப்பி முடிக்கும்போது, comment பண்ணவர் உங்களை மறந்தே போயிருப்பார். || Late Reply = Lost Customer || warn
+ஆனா உடனே போனா, அவர் இன்னும் உங்க video-ல தான் இருப்பார். அப்போ click பண்ண வாய்ப்பு அதிகம். || Fast Reply = More Clicks || tick
+[Need | laptop, phone and a small key on a clean desk]
+ஆரம்பிக்கிறதுக்கு முன்னாடி, மூணு விஷயம் ready பண்ணிக்கோங்க. || Get 3 Things Ready || big
+(gap)
+Number 1. உங்க Instagram account, professional account-ஆ இருக்கணும். Settings-ல போய் free-ஆ மாத்திக்கலாம். || Professional Account || list:1
+(gap)
+Number 2. ஒரு Facebook page. அதோட உங்க Instagram-ஐ connect பண்ணணும். || Facebook Page Connected || list:2
+(gap)
+Number 3. ஒரு laptop, இல்ல computer. இந்த setup, phone app-ல வராது. || Laptop or Computer || list:3
+(gap)
+[Setup | laptop screen glowing with a simple settings panel, hand on the mouse]
+சரி, இப்போ setup. Browser-ல business.facebook.com-னு open பண்ணுங்க. இது தான் Meta Business Suite. || business.facebook.com || big
+இடது பக்கம் Inbox-னு இருக்கும். அதை தொடுங்க. || Inbox || tick
+மேல Automations-னு ஒரு button இருக்கும். அதுக்குள்ள போங்க. || Inbox → Automations || flow
+Create automation-ஐ தொட்டு, Comment to message-ங்கிறதை select பண்ணுங்க. || Create → Comment to Message || flow
+இப்போ keyword கேட்கும். இங்க தான் நிறைய பேர் தப்பு பண்றாங்க. || Keyword || big
+கஷ்டமான வார்த்தை வைக்காதீங்க. LINK, PDF, PRICE மாதிரி, ஒரே ஒரு சின்ன வார்த்தை போதும். || LINK / PDF / PRICE || list
+கூடவே, மக்கள் தப்பா type பண்ற மாதிரியும் சேர்த்து வைங்க. Example-க்கு, link, links, லிங்க். || link, links, லிங்க் || tick
+அப்புறம் DM-ல போக வேண்டிய message-ஐ எழுதுங்க. || Write the Message || big
+[Message | paper note with a short message beside a phone]
+வெறும் link-ஐ மட்டும் போட்டா, அது spam மாதிரி தெரியும். இதை அப்படியே copy பண்ணிக்கோங்க. || Copy This || big
+"வணக்கம்! நீங்க கேட்ட PDF இதோ. || "Vanakkam! Here is Your PDF" || 
+படிச்சுட்டு, எந்த doubt இருந்தாலும் இங்கயே கேளுங்க." || "Any Doubt? Ask Here" || 
+இதுல trick என்ன தெரியுமா? கடைசியில ஒரு கேள்வி. அவர் பதில் சொன்னா, உங்களுக்கு 24 hours பேச வாய்ப்பு கிடைக்கும். || Reply → 24 Hours to Chat || tick
+எல்லாம் முடிஞ்சதும், save பண்ணிட்டு, switch On-ல இருக்கானு பாருங்க. || Save → On || flow
+[Test | two phones facing each other on a table]
+உடனே Reel போடாதீங்க. முதல்ல test பண்ணுங்க. || Test First || big
+வீட்டுல இருக்கிற வேற ஒரு account-ல இருந்து, உங்க post-ல அந்த வார்த்தையை comment பண்ணுங்க. || Comment from Another Account || flow
+கொஞ்ச நேரத்துல DM வந்தா, setup சரி. வரலனா, keyword spelling-ஐயும், Instagram connect ஆகியிருக்கானும் பாருங்க. || No DM? Check Spelling, Connection || list
+[Limits | small bridge ending before a wide river]
+இது free தான். ஆனா இதுக்கு சில limits இருக்கு, அதை மறைக்காம சொல்லிடுறேன். || The Limits || big
+(gap)
+Number 1. ஒரு comment-க்கு, ஒரே ஒரு DM தான் போகும். || 1 Comment = 1 DM || list:1
+(gap)
+Number 2. அவர் உங்களை follow பண்றாரானு இது check பண்ணாது. || No Follow Check || list:2
+(gap)
+Number 3. ஒண்ணுக்கு அப்புறம் ஒண்ணுனு, நாலஞ்சு message அனுப்ப முடியாது. || Only One Message || list:3
+(gap)
+இதெல்லாம் வேணும்னா, அப்போ paid tool, இல்லனா உங்களுக்குனு தனியா ஒரு automation தேவைப்படும். || Need More? Paid Tool or Custom || compare
+[Story | small saree shop with colourful cloth on shelves]
+இப்போ ஒரு example. Coimbatore-ல Kavitha-னு ஒருத்தர், புடவை கடை வச்சிருக்காங்க. || Kavitha's Saree Shop || big
+அவங்க ஒரு புது புடவை Reel போட்டு, "PRICE-னு comment பண்ணுங்க"-னு சொல்றாங்க. || "Comment PRICE" || 
+ராத்திரி பதினோரு மணிக்கு ஒருத்தர் comment பண்றார். Kavitha தூங்கிட்டு இருக்காங்க. || 11 PM: New Comment || 
+ஆனா அவருக்கு price-ம், WhatsApp link-ம் உடனே போயிடுது. காலையில Kavitha எழுந்து பாக்கும்போது, order-ஏ ready! || Price + WhatsApp Link → Order || flow
+[Mistakes | three crossed notes on a cork board]
+கடைசியா, இந்த 3 mistakes-ஐ பண்ணாதீங்க. || 3 Mistakes || warn
+(gap)
+Mistake 1. Test பண்ணாம, Reel-ல "comment பண்ணுங்க, வரும்"-னு சொல்றது. வரலனா நம்பிக்கையே போயிடும். || Promise without a Test || list:1
+(gap)
+Mistake 2. Caption-ல ஒரு வார்த்தை, automation-ல வேற வார்த்தை. || Keyword doesn't Match || list:2
+(gap)
+Mistake 3. Link வேலை செய்யுதானு பாக்காம விடுறது. மாசம் ஒரு தடவை நீங்களே click பண்ணி பாருங்க. || Broken Link || list:3
+(gap)
+[Summary | phone with three ticks on a shop counter]
+ஓகே, மொத்தமா பாத்தா, Business Suite, Inbox, Automations, Comment to message. || Inbox → Automations → Comment to Message || flow
+இன்னைக்கே உங்க ஒரு post-க்கு மட்டும் இதை try பண்ணுங்க. முடிச்சதும் "done"-னு comment பண்ணுங்க. || Try One Post, Comment "Done" || big
+Follow check, WhatsApp-க்கு மாத்துறது, CRM-ல சேர்க்கிறது, இந்த மாதிரி பெரிய automation வேணும்னா, எங்களை கேளுங்க. || galaxytechcorner.com || big
+இதோட அடுத்த topic-ஐ, அடுத்த video-ல பாக்கலாம். || Next Topic: Next Video ||
+[End | finger presses like, share, comment, subscribe one by one]
+Like பண்ணுங்க, share பண்ணுங்க. இதை save பண்ணி வச்சுக்கோங்க, future-ல use ஆகும். || Like, Share, Save || end
+Next என்ன video வேணும்னு comment பண்ணுங்க. Subscribe பண்ணிக்கோங்க. Thank you! || Comment & Subscribe || end

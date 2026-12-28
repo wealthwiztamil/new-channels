@@ -31,8 +31,10 @@ def start():
         except SystemExit as e:print('SKIPPED',e);speak.miss.clear();W[c].setdefault('failed',[]).append(dict(n=n,stage='voice',why='New words need a spelling for the voice'));continue
         if len(sys.argv)>2:   # sentences that are in the store already (endings, welcomes) are not recorded again
             I=json.load(open(sys.argv[2]));T=[l for l in T if re.sub(r'\W','',l['text']) not in I];G=set();T=[l for l in T if not(l['text'] in G or G.add(l['text']))]
+        N=lambda L:sum(len(x['text']) for x in L)
+        full=-(-N(T)//MAX) or 1;part=min(MAX,N(T)/full+90)   # parts of the same length: the longest one decides when the video is ready
         for l in T:
-            if sum(len(x['text']) for x in P[-1])+len(l['text'])>MAX:P.append([])
+            if N(P[-1])+len(l['text'])>part and len(P)<full or N(P[-1])+len(l['text'])>MAX:P.append([])
             P[-1].append(l)
         if len(A['jobs'])+len(go)+len(P)>ROOM:continue
         for i,L in enumerate(P):
@@ -44,8 +46,12 @@ def send():
     if t:ask('newcpu '+' '.join(g['f']+' '+g['tail'] for g in t))
     for g in G:
         if g['en']:ask(f"newen {g['f']} {g['tail']}")
+def due(j):
+    """hours until a job can be finished: 6.6 s a letter and 40 minutes to get going; short ones need not wait for the long ones"""
+    if j.get('en') or not os.path.exists(f"{R}/voice/{j['f']}.json"):return 9.5
+    return min(9.5,sum(len(l['text']) for l in json.load(open(f"{R}/voice/{j['f']}.json"))['lines'])*6.6/3600+.7)
 def collect():
-    d=[j for j in A['jobs'] if NOW-D.datetime.fromisoformat(j['at'])>D.timedelta(hours=9.5)]
+    d=[j for j in A['jobs'] if NOW-D.datetime.fromisoformat(j['at'])>D.timedelta(hours=due(j))]
     if not d:print('nothing to collect');return
     ask('fetch '+' '.join(j['f']+':'+j['tail'] for j in d))
     for j in d:j['tries']+=1
