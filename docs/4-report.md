@@ -9,15 +9,15 @@
 | | YouTube முதல் 5 | Views | Likes |
 | --- | --- | --- | --- |
 | 1 | [2035-ல் நீங்கள் கோடீஸ்வரர்! 💰 அடுத்த 10 ஆண்டுகளில் வளரப்போகும் 10 துறைகள்! #profit #nifty ](https://youtu.be/FGsuhzP0M3U) | 1,646 | 54 |
-| 2 | [NISM Series VIII Exam-ல் எளிதாக Pass செய்வது எப்படி? / Equity Derivatives in Tamil #ai #ni](https://youtu.be/gs7rksr6Mo8) | 1,540 | 34 |
+| 2 | [NISM Series VIII Exam-ல் எளிதாக Pass செய்வது எப்படி? / Equity Derivatives in Tamil #ai #ni](https://youtu.be/gs7rksr6Mo8) | 1,541 | 34 |
 | 3 | [67 போட்டவர் Fail, 65 போட்டவர் Pass! எப்படி? #Shorts](https://youtu.be/xT6C36aVXe8) | 1,363 | 13 |
 | 4 | [2026-ல் கோடீஸ்வரர் ஆக்கப்போகும் Power Sector பங்குகள்! ⚡💰#power #ai #nifty #stocks #2026 #](https://youtu.be/ETsAc6EAtbM) | 1,029 | 27 |
 | 5 | [🔥 AI புதிய முறை: சினிமாடிக் (B-ROLL) நிமிடங்களில் உருவாக்குங்கள்! இனி ஸ்டாக் ஃபுட்டேஜ்கள் ](https://youtu.be/-JMUru8fqw0) | 898 | 4 |
 
 - முதல் 5-ல "கோடீஸ்வரர்", share பேர் மாதிரி தலைப்பு இருக்கு. Views வந்தாலும் அதை தொடர வேண்டாம்: SEBI rules, monetization ரெண்டுக்கும் ஆபத்து.
-- **அதிகம் பண்ணுங்க:** "எப்படி" (6 video, சராசரியை விட 3.2 மடங்கு), "sector" (5 video, சராசரியை விட 2.5 மடங்கு), "money" (3 video, சராசரியை விட 2.2 மடங்கு)
-- **மாத்திப் பாருங்க:** "பணம்" (3 video, சராசரியில 42%), "இந்த" (6 video, சராசரியில 59%)
-- **தலைப்பு:** கேள்வியா இருக்கிறது 226, இல்லாதது 157 views. கேள்வி தலைப்பு நல்லது.
+- **அதிகம் பண்ணுங்க:** "எப்படி" (6 video, சராசரியை விட 2.9 மடங்கு), "sector" (5 video, சராசரியை விட 2.3 மடங்கு), "money" (3 video, சராசரியை விட 2.1 மடங்கு)
+- **மாத்திப் பாருங்க:** "பணம்" (3 video, சராசரியில 39%), "இந்த" (6 video, சராசரியில 55%)
+- **தலைப்பு:** கேள்வியா இருக்கிறது 226, இல்லாதது 168 views. கேள்வி தலைப்பு நல்லது.
 
 **Instagram @moneymasterytamil:** 5 Reels, 341 views, 26 likes, 1 saves, 0 shares.
 
@@ -39,7 +39,7 @@
 | --- | --- | --- | --- |
 | 1 | [உங்க கடைக்கு வர்ற Message-ல 30 Hours போகுது! #Shorts](https://youtu.be/NEzsqcLcBjQ) | 382 | 4 |
 | 2 | [PPC Ads, Affiliate Marketing - Digital Marketing-ல லாபம் பெருக்க முடியுமா?](https://youtu.be/EtLU_RCXZqY) | 83 | 14 |
-| 3 | [Website in 1 Day with AI: Coding தெரியாம எப்படி பண்றது? #Shorts](https://youtu.be/ej6l22W_84g) | 23 | 1 |
+| 3 | [Website in 1 Day with AI: Coding தெரியாம எப்படி பண்றது? #Shorts](https://youtu.be/ej6l22W_84g) | 27 | 2 |
 | 4 | [AI Agent-னா என்ன? டீக்கடை Example-ல புரிஞ்சுக்கோங்க / Chatbot vs AI Agent Tamil](https://youtu.be/xa2xOyZSiog) | 16 | 4 |
 | 5 | [SEO Types Explained in Tamil #SEO #SEOTypes #DigitalMarketing #OnPageSEO#TechnicalSEO #Goo](https://youtu.be/Ui_UVsD7T3c) | 14 | 10 |
 
@@ -59,13 +59,13 @@
 
 ## Wallet & Wall Street
 
-**YouTube:** 3 subscribers (+3), 1 views (+1), 3 videos.
+**YouTube:** 4 subscribers (+4), 1 views (+1), 3 videos.
 
 | | YouTube முதல் 5 | Views | Likes |
 | --- | --- | --- | --- |
 | 1 | [The Minimum Payment Trap: $2,000 Can Follow You for 11 Years #Shorts](https://youtu.be/Bj-rBidcGnU) | 16 | 1 |
-| 2 | [Full Coverage Isn't Full: The Deductible Math on Your Car Insurance](https://youtu.be/RKaKemWkkBg) | 6 | 4 |
-| 3 | [The Minimum Payment Trap: $2,000 Can Follow You for 11 Years](https://youtu.be/FYyOqSK2-IQ) | 2 | 1 |
+| 2 | [Full Coverage Isn't Full: The Deductible Math on Your Car Insurance](https://youtu.be/RKaKemWkkBg) | 6 | 5 |
+| 3 | [The Minimum Payment Trap: $2,000 Can Follow You for 11 Years](https://youtu.be/FYyOqSK2-IQ) | 4 | 2 |
 
 - இன்னும் 7 video வந்தா தான் நம்பி சொல்ல முடியும். இப்போதைக்கு முதல் 5-ஐ மட்டும் பாருங்க.
 
@@ -97,7 +97,7 @@
 
 | | YouTube முதல் 5 | Views | Likes |
 | --- | --- | --- | --- |
-| 1 | [Engine உள்ள 4 Strokes, சக்தி தர்றது 1 தான்! #Shorts](https://youtu.be/8-vVE7SZQgI) | 307 | 4 |
+| 1 | [Engine உள்ள 4 Strokes, சக்தி தர்றது 1 தான்! #Shorts](https://youtu.be/8-vVE7SZQgI) | 309 | 4 |
 | 2 | [உங்க Bike Engine உள்ள என்ன நடக்குது? 4 Strokes + எப்படி Care பண்றது](https://youtu.be/cBhoObZm8Io) | 8 | 1 |
 
 - இன்னும் 8 video வந்தா தான் நம்பி சொல்ல முடியும். இப்போதைக்கு முதல் 5-ஐ மட்டும் பாருங்க.
@@ -122,17 +122,17 @@
 
 ## Marketing Tips Tamil
 
-**YouTube:** 87 subscribers (+18), 1,133 views (+234), 24 videos.
+**YouTube:** 90 subscribers (+21), 1,133 views (+234), 24 videos.
 
 | | YouTube முதல் 5 | Views | Likes |
 | --- | --- | --- | --- |
-| 1 | [Customer Follow Up Tamil: விசாரிச்ச Lead-ஐ விடாதீங்க](https://youtu.be/jnQe6rDswtA) | 725 | 33 |
+| 1 | [Customer Follow Up Tamil: விசாரிச்ச Lead-ஐ விடாதீங்க](https://youtu.be/jnQe6rDswtA) | 745 | 36 |
 | 2 | [UPI QR Code Shop Tamil: Online-ல பணம் வாங்க 5 ஈஸி வழிகள்](https://youtu.be/XOfigUV1R3k) | 305 | 30 |
 | 3 | [Google Review Tamil: Customer Review ஏன் ரொம்ப முக்கியம்?](https://youtu.be/cEwfzpf1iAI) | 183 | 3 |
-| 4 | [Shop Marketing Tamil: Christmas Rush-ல Customer-ஐ விடாதீங்க](https://youtu.be/jt7m6iAOi6Q) | 148 | 10 |
-| 5 | [Sales Funnel Tamil: Funnel-னா என்ன? ஒரு Simple விளக்கம்](https://youtu.be/JPu_WWIinb8) | 139 | 13 |
+| 4 | [Sales Funnel Tamil: Funnel-னா என்ன? ஒரு Simple விளக்கம்](https://youtu.be/JPu_WWIinb8) | 164 | 14 |
+| 5 | [Shop Marketing Tamil: Christmas Rush-ல Customer-ஐ விடாதீங்க](https://youtu.be/jt7m6iAOi6Q) | 156 | 10 |
 
-- **அதிகம் பண்ணுங்க:** "customer" (7 video, சராசரியை விட 20.4 மடங்கு), "shop" (4 video, சராசரியை விட 15.6 மடங்கு), "online" (3 video, சராசரியை விட 14.7 மடங்கு)
+- **அதிகம் பண்ணுங்க:** "customer" (7 video, சராசரியை விட 21.0 மடங்கு), "shop" (4 video, சராசரியை விட 15.9 மடங்கு), "online" (3 video, சராசரியை விட 14.7 மடங்கு)
 - **மாத்திப் பாருங்க:** "tips" (3 video, சராசரியில 49%)
 - **தலைப்பு:** கேள்வியா இருக்கிறது 6, இல்லாதது 12 views. நேரடி தலைப்பு நல்லது.
 
@@ -156,11 +156,11 @@
 
 | | YouTube முதல் 5 | Views | Likes |
 | --- | --- | --- | --- |
-| 1 | [சித்தர்கள் சொன்ன 2027 பிரளயம் - இது உண்மையா? #india #tamil #பிரளயம் #Siddhar2027 #TamilHis](https://youtu.be/s0lNTm4RDT8) | 166,365 | 775 |
+| 1 | [சித்தர்கள் சொன்ன 2027 பிரளயம் - இது உண்மையா? #india #tamil #பிரளயம் #Siddhar2027 #TamilHis](https://youtu.be/s0lNTm4RDT8) | 166,446 | 775 |
 | 2 | [இந்திய அரசே பயந்த கோட்டை! / India's Most Haunted Place / # thriller #ai #india #dangerous ](https://youtu.be/we9OUhg0Hsc) | 41,384 | 494 |
 | 3 | [Paytm POS வாங்குவதற்கு முன் இதை பாருங்க! (Watch this before buying Paytm POS!) #paytm #ai ](https://youtu.be/mMnmqQLhCq0) | 22,847 | 215 |
-| 4 | [இல்லுமினாட்டி உண்மையா? / உலகை யார் ஆட்சி செய்கிறார்கள்? / Illuminati Tamil #ai #illusion #](https://youtu.be/b_YngtRusIY) | 9,019 | 57 |
-| 5 | [வேள்பாரி - மூவேந்தர்களை நடுங்க வைத்த மாவீரன் / முழு வரலாறு #ai #velparistory #chola #pandi](https://youtu.be/PRPytTs_4Oc) | 8,051 | 58 |
+| 4 | [இல்லுமினாட்டி உண்மையா? / உலகை யார் ஆட்சி செய்கிறார்கள்? / Illuminati Tamil #ai #illusion #](https://youtu.be/b_YngtRusIY) | 9,025 | 57 |
+| 5 | [வேள்பாரி - மூவேந்தர்களை நடுங்க வைத்த மாவீரன் / முழு வரலாறு #ai #velparistory #chola #pandi](https://youtu.be/PRPytTs_4Oc) | 8,053 | 58 |
 
 - **அதிகம் பண்ணுங்க:** "india" (3 video, சராசரியை விட 44.9 மடங்கு), "இந்திய" (3 video, சராசரியை விட 43.5 மடங்கு), "this" (3 video, சராசரியை விட 30.1 மடங்கு)
 - **மாத்திப் பாருங்க:** "live" (3 video, சராசரியில 26%)
