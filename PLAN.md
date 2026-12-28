@@ -160,3 +160,9 @@ Mystery: 26 Tunguska 1908 | 27 the Voynich manuscript | 28 the Antikythera mecha
   - "Comment / DM and you get it" may be said only when automatic Instagram replies work. ManyChat free is 25 people a month.
   - The app GTC Utility becomes the Galaxy Tech Corner app (plan/app-gtc.md); the finance app stays separate.
   - Galaxy: study of what we do and what else to offer: see his next answer.
+- 28 Dec 13:11 (owner): NOTED ONLY. He wants the list and the figures first, then he says what to do; start none of the big ones before his word.
+  - About 100 kinds of template, letters, layout, realistic pictures: alike in quality, never the same; sudden effects (fire and so on), letters that change, footage that changes, on every channel.
+  - Zero Light Tamil gets Instagram: he opens the account and joins it to Buffer after 6 PM on 28 Dec. Its Reels should be ready. (BUFFER_API_KEY has 3 channels = full on the free plan; the older Buffer has 2, so Zero Light goes there.) No joining code yet.
+  - Website and Galaxy app: Products, Services, Training each apart; login; blog fed by itself.
+  - PDF link right below the video for now; the PDF holds exactly what the video says; later through a page of our own that earns (blog + ads, paid tests), free and permanent.
+  - Everything for this week (002-006) to be finished before Friday 23:30, when the limits start again.
