@@ -108,6 +108,7 @@ def build(k):
     h,B=lint.parse(f'{R}scripts/{k}.txt');C=cache();S={};CH={};V=[];PZ={};FO=formulas(k);TH=next((q for q in(f'logo/thumb_{ch}_{int(re.sub(chr(92)+"D","",k.split("/")[-1])[:3] or 0)}.jpg',f'logo/thumb_{ch}.jpg') if os.path.exists(q)),f'logo/thumb_{ch}.jpg');num0=int(re.sub(r'\D','',k.split('/')[-1])[:3] or 0);n=nc=0;letters=[c for c in 'abcdefghijkmnopqrstuvwxyz'];bi=-1;miss=[];last=None;used=[];lastp=None
     doc=ch in('nattu','vazhi','kalam');full=h.get('full')
     FT=lint.parse(f'{R}scripts/{full}.txt')[0]['title'].split('|')[0].strip() if full else '';FT=re.split(r'(?<=[!?])\s|: (?=முழு)| \+ ',FT)[0]
+    wb=0
     for b in B:
         ls=b['lines']
         if not any(ls):continue
@@ -156,6 +157,10 @@ def build(k):
             lm=re.match(r'list:(\d+)',v);ln=int(lm[1]) if lm else 0
             if v=='poem':
                 S[i]=dict(h='',pic='old_stone_no' if '[பாடல்' in open(f'{R}scripts/{k}.txt').read() and bi<9 or cut else 'old_leaf_no',w=['poem',dict(zip(('L','n'),chunk(PL,len(rows),6)))]);rows.append(1);last=i;continue
+            URL=re.search(r'(?<![\w@])((?:[a-z0-9-]+\.)+(?:com|in|org|gov|net|dev|io)(?:/[a-z0-9/._-]*)?)(?![\w.])',sh,re.I)
+            if (URL and 'ends with' not in sh.lower()) or v.startswith('web:'):   # an address: typed in a browser, laptop and phone in turn
+                wb+=1;S[i]=dict(h='',nh=True,ppl=[],w=['web',dict(u=v[4:].strip() if v.startswith('web:') else URL[1].lower(),m=(num0+wb)%2,en=ch=='wallet' or None)]);last=i;continue
+            if v.startswith('chart:'):S[i]=dict(h='',nh=True,ppl=[],w=['chart',dict(k=v[6:].strip(),h=star(sh),s=num0+n,en=ch=='wallet' or None)]);last=i;continue
             if v.startswith('abbr:'):S[i]=dict(h='',w=['abbr',dict(s=sh,w=v[5:].split(';'))],nh=True,pic='home1',ppl=[]);last=i;continue
             if v.startswith('row:'):   # say || 5A | 100 | 50 || row:Exam;Marks;Pass
                 if rows and rows[0][0]!=v:rows=[]
