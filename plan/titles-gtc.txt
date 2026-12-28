@@ -54,3 +54,14 @@ OTP, Password, API Key, Token: எது எதுக்கு? | Tamil
 API Key வெளிய போயிடுச்சா? முதல் 10 நிமிஷத்துல பண்ண வேண்டியது | Tamil
 Email, Password இல்லாமலே உங்க Channel-ல Video போட முடியுமா? Token ரகசியம் | Safety Tamil
 உங்க Telegram Bot-ஐ வேற ஒருத்தர் பேச வச்சா? Bot Token Safety | Tamil
+AI App 1 நாள்ல ரெடி! ஆனா Launch பண்ணலாமா? 10 Checks | Tamil
+உங்க Hospital Phone-ஐ AI எடுத்து Appointment போடும்: Tamil Voice Agent | Tamil
+Claude-ல பண்ண Website ஏன் சாதாரணமா இருக்கு? Design Skill Setup | Tamil
+Login, OTP, Role: ஒரு App-ல யாருக்கு எது தெரியணும்? | Tamil
+Payment வந்துச்சு, Order வரல! Payment Fail ஆனா என்ன பண்ணணும்? | Tamil
+AI உங்க App-ஐ Copy பண்ணுமா? Code-ஐ பாதுகாக்க வழிகள் | Tamil
+Comment பண்ணா Link DM-ல வரும்: அது எப்படி வேலை செய்யுது? | Tamil
+Meta Ads: Target பண்ணாத ஊர்ல இருந்து Call வருதா? | Tamil
+Instagram-ல எந்த நேரத்துல Post போடணும்? உங்க Account-லயே பாருங்க | Tamil
+College-ல இருந்தே Website பண்ணி சம்பாதிக்கலாமா? உண்மையான கணக்கு | Tamil
+App-க்கு Backup, Rollback: தப்பானா பழைய நிலைக்கு எப்படி போறது? | Tamil
