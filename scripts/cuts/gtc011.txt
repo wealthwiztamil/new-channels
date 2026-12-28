@@ -1,0 +1,19 @@
+# title: Google Business Profile Setup: Google Maps-ல உங்க கடை வரலையா? #Shorts
+# full: gtc/011
+[Hook | glowing map pin floating above a dark street map]
+உங்க கடைக்கு ரெண்டு தெரு தள்ளி இருக்கிற ஒருத்தர், phone-ல "bike service near me"-னு தேடுறார். || "Bike Service Near Me" || big
+Map-ல மூணு கடை வருது. உங்க கடை இல்ல. || 3 Shops. Not Yours! || warn
+இதை சரி பண்ண ஒரு ரூபாய் கூட வேண்டாம். அரை மணி நேரம் போதும். || Free. 30 Minutes || tick
+[What | small shop front at dusk with a bright sign]
+முதல் board உங்க தெருவுல இருக்கு. இந்த board, ஊர் முழுக்க இருக்கிற ஒவ்வொரு phone-லயும் இருக்கும்! || A Board on Every Phone || tick
+[Setup | phone on a counter showing a simple form shape]
+Setup பண்ணலாம். google.com/business-க்கு போங்க, உங்க Gmail-ல sign in பண்ணுங்க. || google.com/business || big
+Step 1. முதல்ல உங்க கடை பேரை தேடி பாருங்க. ஏற்கனவே யாராவது சேர்த்திருந்தா, புதுசு போடாதீங்க. அதை claim பண்ணுங்க. || Search First, Then Claim || list:1
+Step 2. பேர். Board-ல என்ன இருக்கோ, அதே பேர் மட்டும். || Exact Shop Name || list:2
+"Murugan Bike Service, best mechanic in Coimbatore, low price"-னு எல்லாம் சேர்த்தா, Google உங்க profile-ஐ நிறுத்திடும்! || Extra Words = Suspended! || warn
+Step 3. Category. இது தான் ரொம்ப முக்கியம். வெறும் shop-னு போடாம, motorcycle repair shop-னு சரியா போடுங்க. || Right Category || list:3
+Step 4. Address, phone, திறக்கிற நேரம். || Address, Phone, Hours || list:4
+Step 5. Verify. உங்க கடையை, board-ஐ ஒரு சின்ன video எடுத்து காட்ட சொல்லலாம். இல்ல, phone-ல code வரலாம். || Verify: Video or Code || list:5
+[End | the full video itself: thumbnail, title, channel logo, a finger opens it; then like, share, save]
+இதோட மீதி, full video-ல இருக்கு. நம்ம YouTube channel, Galaxy Tech Corner-ல போய் பாருங்க! || முழு வீடியோ: Galaxy Tech Corner || fullvid
+Like பண்ணுங்க, share பண்ணுங்க, save பண்ணி வச்சுக்கோங்க. || Like, Share, Save || end

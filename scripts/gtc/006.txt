@@ -1,0 +1,63 @@
+# title: ChatGPT vs Claude vs Gemini: உங்க வேலைக்கு எது சரி? | Tamil
+# desc: மூணு AI-க்கும் ஒரே வேலையை கொடுத்து, எது எதுக்கு சரினு நீங்களே கண்டுபிடிக்கிற 10 நிமிஷ test. விலை, free limit, UPI, privacy எல்லாமே. விலை மாறும், வாங்கறதுக்கு முன்னாடி official page பாருங்க. உங்க business-க்கு AI setup வேணும்னா galaxytechcorner.com
+# short: 1-3,13-24
+# src: https://www.masaischool.com/blog/chatgpt-vs-claude-vs-gemini/ ; https://techmitra.in/claude-ai-pricing-india-vs-chatgpt-gemini/
+# cuts: cuts/gtc006.txt
+[Hook | three glowing doors side by side in a dark corridor]
+ChatGPT, Claude, Gemini. மூணுல எது best-னு தேடிட்டே இருக்கீங்களா? || ChatGPT? Claude? Gemini? || big
+அந்த கேள்வியே தப்பு. Best hammer எதுனு யாராவது கேட்பாங்களா? என்ன வேலைனு தான் கேட்கணும். || Wrong Question! || warn
+பத்து நிமிஷ test ஒண்ணு இருக்கு. அதை பண்ணா, உங்க வேலைக்கு எதுனு உங்களுக்கே தெரிஞ்சிடும். || 10-Minute Test || tick
+வாங்க, எப்படினு பாக்கலாம். || வாங்க, பாக்கலாம் || 
+This is Jeeva, welcome to Galaxy Tech Corner! || Welcome to Galaxy Tech Corner || logo
+[Same start | three empty notebooks on a wooden desk]
+முதல்ல ஒரு நல்ல விஷயம். மூணுலயும் free plan இருக்கு. அதனால பணம் கட்டாம ஆரம்பிக்கலாம். || All 3 Have a Free Plan || tick
+மூணுமே எழுதும், படம் பாத்து சொல்லும், file படிக்கும், Tamil-ல பேசும். || Write, See, Read, Speak Tamil || list
+அப்போ வித்தியாசம் எங்க? மூணு இடத்துல. || 3 Differences || big
+(gap)
+Number 1. அது உங்களோட எந்த apps-ல இருக்கு. Gmail, Docs, Sheets-லயே நாள் முழுக்க இருக்கீங்கனா, Gemini அதுக்குள்ளயே இருக்கும். || Where You Work || list:1
+(gap)
+Number 2. என்ன வேலை. நீளமான document படிக்கிறது, எழுதுறது, code பண்றதுனா, நிறைய பேர் Claude-ஐ பிடிக்கும்னு சொல்றாங்க. || What Work You Do || list:2
+(gap)
+Number 3. எவ்வளவு use பண்றீங்க. ஒவ்வொண்ணுக்கும் free limit வேற வேற. || How Much You Use || list:3
+(gap)
+ஆனா இதை நான் சொன்னேன்னு நம்பாதீங்க. நீங்களே test பண்ணுங்க. || Don't Trust, Test || warn
+[The test | one paper sheet copied into three trays]
+இப்போ test. ஒரு கற்பனை கடை. Senthil-னு ஒருத்தர், Coimbatore-ல pump spare parts கடை வச்சிருக்கார். || Senthil's Pump Spares Shop || big
+அவருக்கு தினமும் வர்ற மூணு வேலையை எடுத்துக்கிட்டார். || 3 Daily Jobs || 
+(gap)
+Job 1. ஒரு customer கோபமா complaint அனுப்பியிருக்கார். அதுக்கு ஒரு மரியாதையான Tamil பதில். || Reply to an Angry Customer || list:1
+(gap)
+Job 2. 40 pages இருக்கிற ஒரு supplier agreement-ஐ படிச்சு, ஆபத்தான 5 points. || Read a 40-Page Agreement || list:2
+(gap)
+Job 3. ஒரு மாச sales sheet-ஐ பாத்து, எந்த item நல்லா விக்குதுனு சொல்றது. || Find the Best Seller || list:3
+(gap)
+முக்கியமான விஷயம். மூணு AI-க்கும், அதே வார்த்தை, அதே file. ஒரு எழுத்து கூட மாத்தக்கூடாது. || Same Words, Same File || warn
+அப்புறம் ஒவ்வொரு பதிலுக்கும், மூணு விஷயத்துக்கு mark போடுங்க. || Give Marks || big
+சரியா இருந்துச்சா, ஐஞ்சுக்கு எவ்வளவு. அப்படியே use பண்ண முடியுமா, ஐஞ்சுக்கு எவ்வளவு. எவ்வளவு வேகம், ஐஞ்சுக்கு எவ்வளவு. || Correct? Usable? Fast? || list
+ஒரு வேலைக்கு 15 marks. மூணு வேலைக்கு, 15 into 3, 45 marks. || 15 × 3 = 45 Marks || calc:15*3=45
+எது அதிக mark வாங்குதோ, அது தான் உங்களுக்கு. YouTube-ல சொல்றது இல்ல, உங்க வேலை சொல்றது! || Your Work Decides || tick
+[Traps | cracked magnifying glass over a printed page]
+இதுல ஒரு trap இருக்கு. AI ரொம்ப அழகா, நம்பிக்கையா, தப்பா சொல்லும். || Confident, but Wrong || warn
+அதனால sales total-ஐ நீங்களே ஒரு தடவை calculator-ல போட்டு பாருங்க. || Check One Number Yourself || tick
+இன்னொண்ணு, customer-ஓட phone number, bank details எல்லாம் test-ல போடாதீங்க. பேரை மாத்திட்டு போடுங்க. || Hide Private Details || warn
+[Money | few rupee notes and coins beside a phone]
+இப்போ விலை. December 2026 நிலவரப்படி, ChatGPT Go-வும், Google AI Plus-ம் மாசம் 399 rupees. || Rs 399 a Month || big
+ChatGPT Plus சுமார் 1,999 rupees. Claude Pro-வும் கிட்டத்தட்ட அதே range. || Around Rs 1,999 a Month || compare
+Offer-ம், free limit-ம் மாறிட்டே இருக்கும். அதனால பணம் கட்டறதுக்கு முன்னாடி, official page-ல ஒரு தடவை பாத்துக்கோங்க. || Check the Official Page || warn
+என்னோட suggestion, முதல் மாசம் மூணையும் free-ல use பண்ணுங்க. எதோட limit-ஐ அடிக்கடி தொடுறீங்களோ, அதுக்கு மட்டும் பணம் கட்டுங்க. || Pay Only Where You Hit the Limit || tick
+வருஷ plan வேண்டாம். இந்த field மாசத்துக்கு மாசம் மாறுது. || Monthly, not Yearly || warn
+[Result | three tools hanging neatly on a workshop wall]
+Senthil-க்கு என்ன ஆச்சு? அவர் ஒண்ணை மட்டும் தேர்ந்தெடுக்கல. || What Did Senthil Choose? || big
+பதில் எழுத ஒண்ணு, sheet-க்கு ஒண்ணு. ரெண்டையும் free-லயே ஓட்டுறார். ஒரு நாளைக்கு ஒரு மணி நேரம் மிச்சம். || 2 Free Tools, 1 Hour Saved || tick
+[Prompt | index card with three short handwritten lines]
+இன்னொரு ரகசியம். நிறைய பேருக்கு AI சரியில்லனு தோணுறதுக்கு காரணம், AI இல்ல. கேள்வி! || Bad Question = Bad Answer || warn
+"Complaint-க்கு பதில் எழுது"-னு மட்டும் கேட்டா, பொதுவான ஒரு பதில் தான் வரும். || "Write a Reply" = Boring || warn
+இப்படி கேளுங்க. "நான் pump கடை வச்சிருக்கேன். Motor 2 days late ஆச்சு. மன்னிப்பு கேட்டு, புது தேதி சொல்லி, நாலு வரியில Tamil-ல எழுது." || Who + What Happened + What You Want || flow
+நீங்க யாரு, என்ன ஆச்சு, என்ன வேணும், எவ்வளவு நீளம். இந்த நாலும் இருந்தா, மூணு AI-ம் நல்லா எழுதும். || 4 Things in Every Prompt || tick
+[Summary | desk with three marked sheets and a pen]
+மொத்தமா பாத்தா, உங்க 3 jobs, அதே prompt, marks, அப்புறம் முடிவு. || 3 Jobs → Same Prompt → Marks → Decide || flow
+இதோட அடுத்த topic-ஐ, அடுத்த video-ல பாக்கலாம். || Next Topic: Next Video ||
+இன்னைக்கே இந்த test-ஐ பண்ணி, உங்க winner எதுனு comment பண்ணுங்க. || Comment Your Winner || big
+[End | finger presses like, share, comment, subscribe one by one]
+Like பண்ணுங்க, share பண்ணுங்க. இதை save பண்ணி வச்சுக்கோங்க, future-ல use ஆகும். || Like, Share, Save || end
+Next என்ன video வேணும்னு comment பண்ணுங்க. Subscribe பண்ணிக்கோங்க. Thank you! || Comment & Subscribe || end

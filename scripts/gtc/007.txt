@@ -1,0 +1,70 @@
+# title: YouTube Shorts Automation: Step by Step முழு Setup | Tamil
+# desc: Script, voice, படம், video, upload. ஒரு Short-ஐ தானா பண்ற system எப்படி வேலை செய்யுது? எந்த இடத்துல மனுஷன் கட்டாயம் பாக்கணும்? YouTube rule என்ன? உங்களுக்கு setup வேணும்னா galaxytechcorner.com
+# short: 1-3,6-18
+# src: https://support.google.com/youtube/answer/1311392 ; https://support.google.com/youtube/answer/14328491
+# cuts: cuts/gtc007.txt
+[Hook | conveyor belt carrying small glowing vertical screens in a dark workshop]
+இந்த video-வை யாரும் உக்காந்து edit பண்ணல. ஒரு system பண்ணிச்சு. || No One Edited This Video || big
+ஆனா அதை அப்படியே விட்டா, உங்க channel-க்கு பணமே வராம போகலாம்! || But There's a Danger || warn
+Automation எங்க உதவும், எங்க ஆபத்து? ரெண்டையும் சொல்றேன். || Help vs Danger || compare
+வாங்க, எப்படினு பாக்கலாம். || வாங்க, பாக்கலாம் || 
+This is Jeeva, welcome to Galaxy Tech Corner! || Welcome to Galaxy Tech Corner || logo
+[The chain | five metal boxes joined by glowing pipes]
+ஒரு Short பண்ண என்னென்ன வேலை இருக்கு? எண்ணி பாத்தா, அஞ்சு. || 5 Jobs in One Short || big
+(gap)
+Step 1. Script. என்ன பேசப் போறோம். || Script || list:1
+(gap)
+Step 2. Voice. அதை பேசுறது. || Voice || list:2
+(gap)
+Step 3. Pictures and footage. கண்ணுக்கு என்ன தெரியணும். || Pictures || list:3
+(gap)
+Step 4. Render. எல்லாத்தையும் சேர்த்து ஒரு video ஆக்குறது. || Render || list:4
+(gap)
+Step 5. Upload. Title, description, சரியான நேரம். || Upload || list:5
+(gap)
+இதை கையால பண்ணா, ஒரு Short-க்கு சுமார் 3 hours. 30 Shorts-னா, 3 into 30, 90 hours! || 3 × 30 = 90 Hours || calc:3*30=90
+இப்போ ஒவ்வொண்ணையும் எப்படி automate பண்றதுனு பாக்கலாம். || Automate Each One || flow
+[Script | typed page with red pen corrections]
+Script-ல AI உங்களுக்கு draft கொடுக்கும். ஆனா அதை அப்படியே எடுக்காதீங்க. || AI Gives a Draft Only || warn
+உங்க அனுபவம், உங்க ஊர் example, உங்க கருத்து. இந்த மூணும் இல்லனா, அது எல்லார்கிட்டயும் இருக்கிற script தான். || Your Story, Your Town, Your View || list
+[Voice | studio microphone with soft light, foam wall]
+Voice-க்கு ரெண்டு வழி. நீங்களே phone-ல record பண்ணலாம். இல்ல, உங்க குரலையே AI-க்கு கத்துக்கொடுக்கலாம். || Record or Train Your Own Voice || compare
+அடுத்தவங்க குரலை, அவங்க அனுமதி இல்லாம use பண்ணாதீங்க. அது பெரிய பிரச்சனை ஆகும். || Never Copy Someone's Voice || warn
+[Pictures | wall of small landscape photos, some glowing]
+படத்துக்கு, Pixabay, Pexels மாதிரி இடத்துல free footage இருக்கு. ஒவ்வொரு site-ஓட license-ஐயும் ஒரு தடவை படிங்க. || Free Footage: Read the License || tick
+Google-ல search பண்ணி கிடைக்கிற படத்தை எடுத்து போடாதீங்க. Copyright strike வரும். || Google Images = Risk || warn
+[Render and upload | machine joining film strips into one glowing strip]
+Render-க்கு, FFmpeg-னு ஒரு free tool இருக்கு. படம், voice, எழுத்து எல்லாத்தையும் ஒண்ணா சேர்க்கும். || FFmpeg: Free Joining Tool || big
+இந்த மொத்த chain-ஐயும், n8n இல்ல GitHub Actions மாதிரி ஒரு tool, ஒரு நேரம் வச்சு தானா ஓட்டும். || Scheduler Runs the Chain || flow
+கடைசியில, YouTube-ஓட official API வழியா upload ஆகும். Password எங்கயும் கொடுக்க வேண்டாம். || Official API, No Password || tick
+(gap)
+[The rule | red traffic light glowing in fog]
+இப்போ ஆபத்து. YouTube ஒரு விஷயத்தை தெளிவா சொல்லியிருக்கு. || YouTube's Rule || warn
+ஒரே template-ல, மொத்தமா அடிச்சு போடுற video-க்கு பணம் கிடையாது. அதுக்கு பேர், inauthentic content. || Mass-Made = No Money || big
+AI-ஆல பண்ணதுனால பிரச்சனை இல்ல. எல்லாம் ஒரே மாதிரி, யாருக்கும் உபயோகம் இல்லாம இருந்தா தான் பிரச்சனை. || AI is OK, Copy-Paste is Not || compare
+இன்னொரு rule. உண்மை மாதிரியே தெரியுற AI காட்சி, இல்ல AI குரல் இருந்தா, upload பண்ணும்போது altered content-னு சொல்லணும். || Mark "Altered Content" || tick
+(gap)
+[Human check | paper checklist with three empty boxes and a pen]
+அதனால, எவ்வளவு automate பண்ணாலும், மூணு இடத்துல மனுஷன் பாக்கணும். || 3 Human Checks || big
+(gap)
+Check 1. Script-ல இருக்கிற ஒவ்வொரு number-ம் உண்மையா? || Facts || list:1
+(gap)
+Check 2. Video-வை ஒரு தடவை முழுசா பாத்தீங்களா? || Watch It Once || list:2
+(gap)
+Check 3. இது நேத்து போட்ட video மாதிரியே இருக்கா? அப்போ மாத்துங்க. || Different from Yesterday? || list:3
+(gap)
+[Start small | small seedling in a pot beside a laptop]
+முதல் நாளே எல்லாத்தையும் automate பண்ணாதீங்க. || Start Small || warn
+முதல் வாரம், upload மட்டும். அடுத்த வாரம், caption. அப்புறம் voice. ஒவ்வொண்ணா சேருங்க. || Upload → Caption → Voice || flow
+[Numbers | small glowing graph line rising slowly on a dark wall]
+இன்னொரு கேள்வி. ஒரு நாளைக்கு எத்தனை Shorts போடணும்? || How Many a Day? || big
+Automation இருக்குனு ஒரு நாளைக்கு பத்து போடாதீங்க. பத்து சுமாரான video-வை விட, ஒரு நல்ல video அதிகமா வேலை செய்யும். || 1 Good > 10 Average || compare
+வாரத்துக்கு ஒரு தடவை, YouTube Studio-ல ஒரே ஒரு விஷயத்தை பாருங்க. எத்தனை பேர் swipe பண்ணாம பாத்தாங்க. || Studio → Viewed vs Swiped || flow
+அது குறைவா இருந்தா, முதல் ரெண்டு second-ஐ மாத்துங்க. மீதி எல்லாம் அப்புறம். || Fix the First 2 Seconds || tick
+[Summary | five boxes glowing green in a row]
+அஞ்சு வேலை, மூணு check. வேலையை machine-க்கு கொடுங்க, முடிவை நீங்க எடுங்க. || Machine Works, You Decide || big
+இதோட அடுத்த topic-ஐ, அடுத்த video-ல பாக்கலாம். || Next Topic: Next Video ||
+இந்த அஞ்சுல உங்களுக்கு ரொம்ப நேரம் எடுக்கிறது எது? Comment-ல சொல்லுங்க. || Which Step Takes Your Time? || big
+[End | finger presses like, share, comment, subscribe one by one]
+Like பண்ணுங்க, share பண்ணுங்க. இதை save பண்ணி வச்சுக்கோங்க, future-ல use ஆகும். || Like, Share, Save || end
+Next என்ன video வேணும்னு comment பண்ணுங்க. Subscribe பண்ணிக்கோங்க. Thank you! || Comment & Subscribe || end

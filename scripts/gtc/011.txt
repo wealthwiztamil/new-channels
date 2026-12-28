@@ -1,0 +1,61 @@
+# title: Google Business Profile Setup: Google Maps-ல உங்க கடை வரலையா? | Tamil
+# desc: பக்கத்துல இருக்கிறவர் Google-ல தேடும்போது உங்க கடை வரணும். Google Business Profile free-ஆ setup பண்றது, verify பண்றது, மேல வர்றது எப்படி? Google சொல்ற 3 விஷயங்கள். Setup உதவி வேணும்னா galaxytechcorner.com
+# short: 1-3,6-18
+# src: https://support.google.com/business/answer/7091 ; https://support.google.com/business/answer/2911778
+# cuts: cuts/gtc011.txt
+[Hook | glowing map pin floating above a dark street map]
+உங்க கடைக்கு ரெண்டு தெரு தள்ளி இருக்கிற ஒருத்தர், phone-ல "bike service near me"-னு தேடுறார். || "Bike Service Near Me" || big
+Map-ல மூணு கடை வருது. உங்க கடை இல்ல. || 3 Shops. Not Yours! || warn
+இதை சரி பண்ண ஒரு ரூபாய் கூட வேண்டாம். அரை மணி நேரம் போதும். || Free. 30 Minutes || tick
+வாங்க, எப்படினு பாக்கலாம். || வாங்க, பாக்கலாம் || 
+This is Jeeva, welcome to Galaxy Tech Corner! || Welcome to Galaxy Tech Corner || logo
+[What | small shop front at dusk with a bright sign]
+இதுக்கு பேர், Google Business Profile. இதை உங்க கடையோட ரெண்டாவது board-னு நினைச்சுக்கோங்க. || Google Business Profile || big
+முதல் board உங்க தெருவுல இருக்கு. இந்த board, ஊர் முழுக்க இருக்கிற ஒவ்வொரு phone-லயும் இருக்கும்! || A Board on Every Phone || tick
+[Setup | phone on a counter showing a simple form shape]
+Setup பண்ணலாம். google.com/business-க்கு போங்க, உங்க Gmail-ல sign in பண்ணுங்க. || google.com/business || big
+(gap)
+Step 1. முதல்ல உங்க கடை பேரை தேடி பாருங்க. ஏற்கனவே யாராவது சேர்த்திருந்தா, புதுசு போடாதீங்க. அதை claim பண்ணுங்க. || Search First, Then Claim || list:1
+(gap)
+Step 2. பேர். Board-ல என்ன இருக்கோ, அதே பேர் மட்டும். || Exact Shop Name || list:2
+(gap)
+"Murugan Bike Service, best mechanic in Coimbatore, low price"-னு எல்லாம் சேர்த்தா, Google உங்க profile-ஐ நிறுத்திடும்! || Extra Words = Suspended! || warn
+(gap)
+Step 3. Category. இது தான் ரொம்ப முக்கியம். வெறும் shop-னு போடாம, motorcycle repair shop-னு சரியா போடுங்க. || Right Category || list:3
+(gap)
+Step 4. Address, phone, திறக்கிற நேரம். || Address, Phone, Hours || list:4
+(gap)
+Step 5. Verify. உங்க கடையை, board-ஐ ஒரு சின்ன video எடுத்து காட்ட சொல்லலாம். இல்ல, phone-ல code வரலாம். || Verify: Video or Code || list:5
+(gap)
+Verify முடியுற வரைக்கும், நீங்க மாத்துறது மத்தவங்களுக்கு தெரியாது. சில நாள் ஆகலாம், பொறுமையா இருங்க. || Verification Takes Days || warn
+[Three things | three glowing stones balanced on each other]
+இப்போ எல்லாரும் கேட்கிற கேள்வி. மேல வர்றது எப்படி? Google-ஏ மூணு விஷயம் சொல்லியிருக்கு. || How to Rank Higher? || big
+(gap)
+Number 1. Relevance. தேடுறதும், உங்க profile-ம் பொருந்துதா? || Relevance (பொருத்தம்) || list:1
+(gap)
+Number 2. Distance. தேடுறவர் பக்கத்துல இருக்கீங்களா? இதை நம்மளால மாத்த முடியாது. || Distance (தூரம்) || list:2
+(gap)
+Number 3. Prominence. உங்களை எத்தனை பேருக்கு தெரியும்? Reviews, photos எல்லாம் இதுல வரும். || Prominence (பிரபலம்) || list:3
+(gap)
+பணம் கொடுத்து இதுல மேல வர முடியாதுனு, Google தெளிவா சொல்லுது. யாராவது "first rank guarantee"-னு சொன்னா, நம்பாதீங்க. || "Rank 1 Guarantee" = Fake || warn
+[Reviews | five small glowing stars on dark wood]
+அப்போ நாம கையில இருக்கிறது என்ன? முதல்ல, reviews. || What You Can Do: Reviews || big
+வேலை முடிஞ்சு, customer சந்தோஷமா இருக்கும்போதே கேளுங்க. உங்க profile-ல ஒரு review link இருக்கும், அதை WhatsApp-ல அனுப்புங்க. || Happy Customer → Send Link || flow
+வாரம் 3 reviews வாங்கினா, 3 into 52, வருஷத்துக்கு 156! || 3 × 52 = 156 Reviews || calc:3*52=156
+காசு கொடுத்து review வாங்காதீங்க. Friend-ஐ வச்சு போலியா போடாதீங்க. பிடிச்சா, மொத்தமும் போயிடும். || No Fake Reviews || warn
+மோசமான review வந்தா? கோபப்படாம, பதில் எழுதுங்க. அதை படிக்கிறது அந்த ஒருத்தர் இல்ல, அடுத்து வர்ற நூறு பேர். || Reply Calmly. 100 Others Read it || tick
+[Photos | camera beside clean tools on a bench]
+அடுத்து, photos. வெளிய இருந்து கடை, உள்ள, வேலை நடக்கிற இடம். மாசம் 4 photos போதும். || 4 Real Photos a Month || tick
+பண்டிகை நாள்ல திறக்கிற நேரத்தை மாத்துங்க. மூடின கடைக்கு வந்து திரும்பி போனவர், one star கொடுப்பார்! || Update Holiday Hours || warn
+[Check | small shop shutter half open with morning light]
+வாரம் ஒரு தடவை, profile-ல Performance-ஐ open பண்ணி பாருங்க. || Open "Performance" Weekly || big
+எத்தனை பேர் call பண்ணாங்க, எத்தனை பேர் வழி கேட்டாங்க, என்ன வார்த்தை போட்டு தேடினாங்கனு காட்டும். || Calls, Directions, Search Words || list
+"Bike water wash"-னு நிறைய பேர் தேடி வந்திருந்தா, அந்த service-ஐ உங்க profile-ல சேருங்க. || Add What People Search || tick
+இது ஒரு நாள் வேலை இல்ல. மூணு மாசம் விடாம பண்ணா தான் வித்தியாசம் தெரியும். || Give it 3 Months || warn
+[Summary | glowing map pin over a small lit shop]
+சரியான பேர், சரியான category, உண்மையான reviews, மாசம் சில photos. || Name + Category + Reviews + Photos || list
+இதோட அடுத்த topic-ஐ, அடுத்த video-ல பாக்கலாம். || Next Topic: Next Video ||
+இப்பவே Google-ல உங்க கடை பேரை தேடி பாருங்க. என்ன வந்துச்சுனு comment-ல சொல்லுங்க. || Search Your Shop Now || big
+[End | finger presses like, share, comment, subscribe one by one]
+Like பண்ணுங்க, share பண்ணுங்க. இதை save பண்ணி வச்சுக்கோங்க, future-ல use ஆகும். || Like, Share, Save || end
+Next என்ன video வேணும்னு comment பண்ணுங்க. Subscribe பண்ணிக்கோங்க. Thank you! || Comment & Subscribe || end

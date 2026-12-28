@@ -16,3 +16,19 @@ kalam003 | Bermuda | உண்மை என்ன? | 2708-fe0f
 kalam004 | Titanic கடைசி | 160 நிமிஷம்! | 1f6a2
 kalam006 | கடலுக்குள்ள | பயங்கர சத்தம்! | 1f30a
 gtc005 | Comment பண்ணா | DM தானா போகும்! | 1f4ac
+kalam007 | குமரிக்கண்டம் | உண்மையா? | 1f30a
+kalam008 | கடல் | பால் மாதிரி ஒளிருது! | 2728
+kalam009 | 1D 2D 3D | 4D எங்க? | 1f9ca
+kalam010 | 72 நொடி | Signal! | 1f4e1
+kalam011 | 1 நாள் தூரம் | Voyager! | 1f6f0-fe0f
+kalam012 | ஆன்மா எடை | 21 Grams? | 2696-fe0f
+kalam013 | சூரியன் | எப்போ சாகும்? | 2600-fe0f
+kalam014 | பூமியோட இரட்டை | நரகம்! | 1f525
+gtc006 | ChatGPT Claude Gemini | எது சரி? | 1f914
+gtc007 | Shorts | தானா ஓடும்! | 1f3ac
+gtc008 | Customer List | Notebook-லயா? | 1f4d2
+gtc009 | First Automation | 3 Box போதும்! | 26a1
+gtc010 | Phone எடுக்கிற | AI! | 1f4de
+gtc011 | Google Maps-ல | கடை வரலையா? | 1f4cd
+gtc012 | Domain Hosting | எது முதல்ல? | 1f3e0
+gtc013 | Website இருக்கு | Enquiry வரல! | 1f6a8

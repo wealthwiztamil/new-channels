@@ -1,0 +1,22 @@
+# title: n8n Tutorial for Beginners: உங்க First Automation, 15 நிமிஷத்துல #Shorts
+# full: gtc/009
+[Hook | three glowing boxes connected by a line of light on a dark board]
+உங்க website form-ல ஒருத்தர் பேர் போடுறார். அதே நொடியில, உங்க phone-ல டிங்! || Form Filled → Ting! || big
+அவர் பேர், number, என்ன வேணும்னு எல்லாம் Telegram-ல வந்து நிக்குது. Google Sheet-லயும் தானா சேர்ந்திடுச்சு. || Telegram + Google Sheet || tick
+இதுக்கு code எழுதவே இல்ல. மூணு box தான்! || No Code. 3 Boxes! || big
+[What | factory line with small robotic arms passing one box]
+ஒரு இடத்துல letter வரும். அது எங்க போகணும்னு பாத்து, சரியான இடத்துக்கு அனுப்பும். || Receive → Sort → Send || flow
+n8n-ல ஒவ்வொரு வேலையும் ஒரு box. அதுக்கு பேர் node. Node-களை கோடு போட்டு சேர்த்தா, அது workflow. || Node + Node = Workflow || compare
+முதல் box எப்பவுமே trigger. அதாவது, எப்போ ஆரம்பிக்கணும்னு சொல்றது. || Trigger = Start || big
+[Get it | laptop on a table with a soft blue screen]
+ஆரம்பிக்க ரெண்டு வழி இருக்கு. || 2 Ways to Start || big
+n8n.io-ல cloud trial எடுக்கலாம். Setup எதுவும் வேண்டாம், ஆனா trial முடிஞ்சா பணம். || Cloud: Easy, Paid after Trial || compare
+இல்லனா, உங்க சொந்த computer-லயோ, server-லயோ free-ஆ போட்டுக்கலாம். கொஞ்சம் setup இருக்கு. || Self-Host: Free, Some Setup || compare
+கத்துக்கிறதுக்கு, trial போதும். || To Learn: Trial is Enough || tick
+[Build 1 | single glowing box with a lightning mark]
+சரி, இப்போ கட்ட ஆரம்பிக்கலாம். Create workflow-ஐ தொடுங்க. || Create Workflow || tick
+Step 1. Trigger box-ல, "On form submission"-ஐ select பண்ணுங்க. || On Form Submission || list:1
+அதுல மூணு fields சேருங்க. Name, phone, need. n8n-ஏ உங்களுக்கு ஒரு form page கொடுக்கும்! || Name, Phone, Need || list
+[End | the full video itself: thumbnail, title, channel logo, a finger opens it; then like, share, save]
+இதோட மீதி, full video-ல இருக்கு. நம்ம YouTube channel, Galaxy Tech Corner-ல போய் பாருங்க! || முழு வீடியோ: Galaxy Tech Corner || fullvid
+Like பண்ணுங்க, share பண்ணுங்க, save பண்ணி வச்சுக்கோங்க. || Like, Share, Save || end

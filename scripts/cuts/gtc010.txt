@@ -1,0 +1,20 @@
+# title: AI Voice Assistant: Phone எடுத்துப் பேசுற AI எப்படி Work ஆகுது? #Shorts
+# full: gtc/010
+[Hook | ringing telephone glowing on an empty reception desk at night]
+ராத்திரி பதினோரு மணி. ஒரு clinic-க்கு phone வருது. Reception-ல யாரும் இல்ல. || 11 PM. Nobody There || warn
+ஆனா ரெண்டாவது ring-லயே எடுக்குது. "வணக்கம், சொல்லுங்க. Appointment வேணுமா?" || "Vanakkam, Sollunga" || big
+பேசுறது மனுஷன் இல்ல. அது எப்படி நம்ம Tamil-ஐ புரிஞ்சுக்குது? || It's an AI! || big
+[Ear | sound waves entering a glowing ear shape made of light]
+Part 1. காது. நீங்க பேசுறதை அது எழுத்தா மாத்தும். இதுக்கு பேர், speech to text. || Speech to Text || list:1
+Part 2. மூளை. அந்த எழுத்தை AI படிச்சு, என்ன கேட்கிறாங்க, என்ன பதில் சொல்லணும்னு முடிவு பண்ணும். || AI Decides the Answer || list:2
+Part 3. வாய். அந்த பதிலை திரும்ப குரலா மாத்தும். Text to speech. || Text to Speech || list:3
+இது மூணும், ஒரு second-ல முடியணும். || All in About 1 Second || warn
+ஏன்னா phone-ல ரெண்டு second அமைதியா இருந்தாலே, "hello, hello"-னு கத்த ஆரம்பிச்சிடுவோம் இல்லயா? || 2 Seconds of Silence = "Hello?" || warn
+[Tools | small calendar, bell and price tag on a desk]
+ஆனா வெறும் பேசினா போதுமா? Appointment போடணுமே. || Talking is Not Enough || big
+அதுக்கு அந்த மூளைக்கு சில கருவிகள் கொடுப்போம். Calendar பாக்குறது, slot book பண்றது, message அனுப்புறது. || Calendar, Booking, Message || list
+"நாளைக்கு சாயங்காலம் கிடைக்குமா?"-னு கேட்டா, அது calendar-ஐ பாத்து, "அஞ்சரைக்கு இருக்கு, போடட்டுமா?"-னு கேட்கும். || Checks Calendar, Then Answers || flow
+முடிஞ்சதும், patient-க்கு WhatsApp-ல confirmation. Clinic-க்கு ஒரு alert. || Confirmation + Alert || tick
+[End | the full video itself: thumbnail, title, channel logo, a finger opens it; then like, share, save]
+இதோட மீதி, full video-ல இருக்கு. நம்ம YouTube channel, Galaxy Tech Corner-ல போய் பாருங்க! || முழு வீடியோ: Galaxy Tech Corner || fullvid
+Like பண்ணுங்க, share பண்ணுங்க, save பண்ணி வச்சுக்கோங்க. || Like, Share, Save || end

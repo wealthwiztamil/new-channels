@@ -1,0 +1,67 @@
+# title: Landing Page Mistakes: Website இருக்கு, Enquiry வரல! 5 தப்புகள் | Tamil
+# desc: நிறைய பேர் website-க்கு வர்றாங்க, யாரும் phone பண்ணல. ஏன்? 5 தப்புகள், ஒவ்வொண்ணுக்கும் உடனே பண்ற தீர்வு, அதோட உங்க website-ஐ நீங்களே பண்ற 5 நொடி test. உங்க website-ஐ free-ஆ பாத்து சொல்றோம்: galaxytechcorner.com
+# short: 1-3,6-17
+# src: https://web.dev/articles/vitals ; https://pagespeed.web.dev/
+# cuts: cuts/gtc013.txt
+[Hook | empty shop with the door wide open and lights on]
+மாசம் ஆயிரம் பேர் உங்க website-க்கு வர்றாங்க. Phone பண்ணது? ரெண்டு பேர். || 1,000 Visitors, 2 Calls || warn
+மீதி எல்லாரும் எங்க போனாங்க? || Where Did 998 Go? || big
+Website நல்லா இல்லங்கிறது காரணம் இல்ல. அஞ்சு சின்ன தப்பு தான்! || 5 Small Mistakes || warn
+வாங்க, எப்படினு பாக்கலாம். || வாங்க, பாக்கலாம் || 
+This is Jeeva, welcome to Galaxy Tech Corner! || Welcome to Galaxy Tech Corner || logo
+[Math | funnel of glass with sand falling through]
+முதல்ல ஒரு கணக்கு. 2 divided by 1,000, into 100. வெறும் 0.2%. || 2 ÷ 1,000 × 100 = 0.2% || calc:2/1000*100=0.2
+இதை 2% ஆக்கினா? 1,000 into 0.02, 20 calls! அதே visitors, அதே செலவு. || 1,000 × 0.02 = 20 Calls || calc:1000*0.02=20
+அப்போ விளம்பரத்துக்கு இன்னும் பணம் போடறதுக்கு முன்னாடி, இந்த அஞ்சு ஓட்டையை அடைக்கலாம். || Fix the Leaks First || tick
+[Mistake one | confusing signboard with too many arrows]
+(gap)
+Mistake 1. நீங்க என்ன பண்றீங்கனு அஞ்சு நொடியில புரியல. || 5 Seconds: What Do You Do? || list:1
+(gap)
+"We are a leading solution provider"-னு எழுதியிருக்கீங்களா? இதை படிச்சா ஏதாவது புரியுதா? || "Leading Solution Provider" = ??? || warn
+இப்படி எழுதுங்க. "Coimbatore-ல 2 hours-ல AC repair. இப்பவே call பண்ணுங்க." || "AC Repair in 2 Hours, Coimbatore" || tick
+என்ன, எங்க, எவ்வளவு வேகம். மூணும் ஒரே வரியில! || What + Where + How Fast || list
+[Mistake two | tiny button lost in a huge grey wall]
+(gap)
+Mistake 2. Call button-ஐ தேட வேண்டியிருக்கு. || Hidden Call Button || list:2
+(gap)
+வர்றவங்கள்ல பாதிக்கும் மேல phone-ல தான் பாக்குறாங்க. கட்டை விரல் எட்டுற இடத்துல, கீழேயே, ஒரு WhatsApp button நிக்கணும். || Fixed WhatsApp Button at the Bottom || tick
+[Mistake three | snail crawling on a dark road]
+(gap)
+Mistake 3. Website மெதுவா open ஆகுது. || Slow Website || list:3
+(gap)
+முக்கியமான படம், 2.5 seconds-க்குள்ள தெரியணும்னு Google சொல்லுது. || Google's Target: 2.5 Seconds || big
+பெரும்பாலும் காரணம், பெரிய photos. 5 MB photo-வை, 200 KB-க்கு சுருக்குங்க. கண்ணுக்கு வித்தியாசமே தெரியாது. || 5 MB → 200 KB || flow
+pagespeed.web.dev-ல உங்க website-ஐ போட்டா, free-ஆ mark கொடுக்கும். || pagespeed.web.dev || tick
+[Mistake four | long paper form rolling down a staircase]
+(gap)
+Mistake 4. Form-ல பத்து கேள்வி. || 10 Questions in a Form || list:4
+(gap)
+பேர், phone, email, ஊர், budget, company பேர். இதெல்லாம் பாத்ததும் மூடிட்டு போயிடுவாங்க. || Too Long = They Leave || warn
+முதல்ல ரெண்டே கேள்வி. பேர், phone. மீதியை பேசும்போது கேக்கலாம். || Just Name + Phone || tick
+[Mistake five | blank picture frames on a wall]
+(gap)
+Mistake 5. நம்ப ஒண்ணுமே இல்ல. || No Proof || list:5
+(gap)
+Internet-ல எடுத்த foreign photos, "happy client"-னு பேர் இல்லாத review. இதை யாரும் நம்பறது இல்ல. || Stock Photos, No-Name Reviews || warn
+உங்க உண்மையான வேலையோட photo, before after, Google review-ஓட link. இது மூணு போதும். || Real Work, Before-After, Google Link || list
+போலி review மட்டும் எழுதவே எழுதாதீங்க. || Never Write Fake Reviews || warn
+(gap)
+[Test | phone lying on a table beside a stopwatch]
+இப்போ 5 second test. உங்க website-ஐ, உங்களை தெரியாத ஒருத்தர் கிட்ட காட்டுங்க. || The 5-Second Test || big
+அஞ்சு எண்ணுங்க. Phone-ஐ வாங்கிடுங்க. "இவங்க என்ன பண்றாங்க? எப்படி contact பண்றது?"-னு கேளுங்க. || "What Do They Do? How to Contact?" || flow
+ரெண்டுக்கும் பதில் வந்தா, pass. வரலனா, முதல் வரியை மாத்துங்க. || 2 Answers = Pass || tick
+[Example | small workshop with glowing phone on the bench]
+Ravi-னு ஒருத்தர், bore motor service பண்றார். அவர் மாத்தினது ரெண்டே விஷயம். முதல் வரி, அப்புறம் WhatsApp button. || Ravi Changed 2 Things || big
+எவ்வளவு மாறுச்சுனு தெரியணும்னா, மாத்தறதுக்கு முன்னாடி ஒரு வாரம், அப்புறம் ஒரு வாரம் calls-ஐ எண்ணணும். நீங்களும் எண்ணுங்க. || Count Calls: Before & After || tick
+[Order | wrench and small bulb on a clean bench]
+அஞ்சு தப்பும் இருந்தா, எதை முதல்ல சரி பண்றது? || Which One First? || big
+முதல் வரி. ஏன்னா அதுக்கு பணமும் வேண்டாம், developer-ம் வேண்டாம். பத்து நிமிஷம் போதும். || First Line: Free, 10 Minutes || tick
+அடுத்தது WhatsApp button, அப்புறம் form. வேகமும் photos-ம் அதுக்கு அடுத்து. || Line → Button → Form → Speed → Proof || flow
+எல்லாத்தையும் ஒரே நாள்ல மாத்தாதீங்க. அப்புறம் எதனால calls ஏறுச்சுனே தெரியாது! || One Change at a Time || warn
+[Summary | open door with warm light and a clear sign]
+தெளிவான முதல் வரி, பெரிய button, வேகம், சின்ன form, உண்மையான ஆதாரம். || Clear Line, Button, Speed, Short Form, Proof || list
+இதோட அடுத்த topic-ஐ, அடுத்த video-ல பாக்கலாம். || Next Topic: Next Video ||
+உங்க website link-ஐ comment-ல போடுங்க. ஒரு தப்பு, ஒரு தீர்வு சொல்றேன். || Drop Your Website Link || big
+[End | finger presses like, share, comment, subscribe one by one]
+Like பண்ணுங்க, share பண்ணுங்க. இதை save பண்ணி வச்சுக்கோங்க, future-ல use ஆகும். || Like, Share, Save || end
+Next என்ன video வேணும்னு comment பண்ணுங்க. Subscribe பண்ணிக்கோங்க. Thank you! || Comment & Subscribe || end

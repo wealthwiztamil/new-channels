@@ -1,0 +1,57 @@
+# title: Domain vs Hosting vs Business Email: எது முதல்ல வாங்கணும்? | Tamil
+# desc: Domain, hosting, email. மூணும் ஒண்ணு இல்ல. வீடு கட்டுற கதையில புரிஞ்சுக்கலாம். எது முதல்ல, யார் பேர்ல வாங்கணும், renewal-ல ஏமாறாம இருக்க என்ன பாக்கணும். Website உதவிக்கு galaxytechcorner.com
+# short: 1-3,6-17
+# src: https://www.registry.in/ ; https://support.google.com/a/answer/33786
+# cuts: cuts/gtc012.txt
+[Hook | empty plot of land at dawn with a small name board]
+ஒருத்தர் 5 years ஒரு website நடத்தினார். ஒரு நாள் அது காணாம போச்சு. || Website Gone! || warn
+Hack பண்ணல. அவரோட domain, அவர் பேர்லயே இல்ல! Website பண்ணி கொடுத்தவர் பேர்ல இருந்துச்சு. || The Domain Wasn't His || warn
+இது உங்களுக்கு நடக்காம இருக்க, மூணு விஷயம் புரிஞ்சா போதும். || 3 Things to Know || big
+வாங்க, எப்படினு பாக்கலாம். || வாங்க, பாக்கலாம் || 
+This is Jeeva, welcome to Galaxy Tech Corner! || Welcome to Galaxy Tech Corner || logo
+[House | small house on green land, path leading to the gate]
+Website-ஐ ஒரு வீடுனு நினைச்சுக்கோங்க. || Think of a House || big
+Domain-ங்கிறது, உங்க முகவரி. galaxytechcorner.com மாதிரி. அதை வச்சு தான் எல்லாரும் வருவாங்க. || Domain = Address || tick
+Hosting-ங்கிறது, நிலம். உங்க website-ஓட photos, pages எல்லாம் அங்க தான் இருக்கும். || Hosting = Land || tick
+Website-ங்கிறது, அந்த நிலத்துல கட்டின வீடு. || Website = House || tick
+Business email-ங்கிறது, அந்த முகவரியில இருக்கிற letter box. info at உங்க company பேர். || Business Email = Letter Box || tick
+இதுல ஒரு நல்ல விஷயம் புரியுதா? வீட்டை மாத்தலாம், நிலத்தை மாத்தலாம். ஆனா முகவரி அதே தான். || Land Can Change. Address Stays || big
+அதனால எது முதல்ல? சந்தேகமே வேண்டாம். Domain! || First: Domain! || tick
+(gap)
+[Choosing | many small name boards on a wall, one glowing]
+பேர் எப்படி தேர்ந்தெடுக்கிறது? Phone-ல சொன்னா, எதிர்ல இருக்கிறவர் சரியா type பண்ணணும். அது தான் test. || The Phone Test || big
+நடுவுல கோடு, number எல்லாம் வேண்டாம். சின்னதா, நேரா இருக்கணும். || No Dash, No Number || warn
+Dot com கிடைச்சா நல்லது. இந்தியாவுல மட்டும் வியாபாரம்னா, dot in-ம் தாராளமா போதும். || .com or .in || compare
+[Trap | price tag with a hidden second tag behind it]
+இப்போ, வாங்கும்போது ஏமாறுற இடம். || The Price Trap || warn
+முதல் வருஷம் 99 rupees-னு விளம்பரம் இருக்கும். ரெண்டாவது வருஷம்? || First Year: Rs 99 || big
+Renewal 1,200 rupees-னு வச்சுப்போம். அஞ்சு வருஷத்துக்கு, முதல்ல 99, அப்புறம் நாலு தடவை 1,200 rupees. || Rs 99 + 4 Renewals || 
+4 into 1,200, 4,800. அதோட 99. மொத்தம் 4,899 rupees! || 99 + 4,800 = Rs 4,899 || calc:99+4*1200=4899
+அதனால முதல் வருஷ விலையை பாக்காதீங்க. Renewal விலையை பாருங்க. || Always See the Renewal Price || tick
+(gap)
+[Owner | brass key on official looking blank papers]
+அடுத்தது, இந்த video-ல ரொம்ப முக்கியமான விஷயம். || Most Important || warn
+Domain உங்க பேர்ல, உங்க email-ல, உங்க phone number-ல இருக்கணும். Website பண்றவர் பேர்ல இல்ல. || Your Name, Your Email, Your Phone || big
+அவருக்கு வேலை செய்ய access கொடுக்கலாம். ஆனா சாவி உங்க கிட்ட இருக்கணும். || Give Access, Keep the Key || tick
+Auto renewal-ஐ on பண்ணி வைங்க. Domain expire ஆகி, வேற ஒருத்தர் வாங்கிட்டா, திரும்ப கிடைக்கிறது ரொம்ப கஷ்டம். || Auto Renewal: On || warn
+[Hosting | small and large server boxes glowing in a dark room]
+Hosting எவ்வளவு பெருசு வேணும்? ஒரு சின்ன கடைக்கு, ஆரம்ப plan-ஏ போதும். || Small Shop = Small Plan || tick
+Unlimited-னு எழுதியிருந்தா மயங்காதீங்க. வேகம், தினமும் backup, SSL. இந்த மூணை கேளுங்க. || Speed, Backup, SSL || list
+SSL-னா, browser-ல தெரியுற பூட்டு. அது இல்லனா, customer பயந்து திரும்பி போயிடுவார். || SSL = The Lock Sign || big
+[Email | brass letter box glowing on a gate]
+கடைசியா email. Quotation-ஐ gmail-ல அனுப்புறதுக்கும், உங்க company பேர்ல அனுப்புறதுக்கும், நம்பிக்கையில பெரிய வித்தியாசம் இருக்கு. || Gmail vs Company Email || compare
+ஆனா setup பண்ணும்போது, SPF, DKIM-னு ரெண்டு setting போடணும். இல்லனா உங்க mail எல்லாம் spam-க்கு போகும். || SPF + DKIM = Not Spam || warn
+பயப்படாதீங்க. Email company-ஏ அந்த ரெண்டு வரியையும் கொடுக்கும். Domain settings-ல ஒட்டினா போதும். || Copy → Paste in Domain Settings || flow
+[Checklist | open safe with a key and folded papers]
+வாங்கி முடிச்சதும், ஒரு தாள்ல நாலு விஷயம் எழுதி பத்திரமா வைங்க. || Write These 4 Down || big
+எந்த company-ல வாங்கினீங்க, எந்த email-ல login, renewal தேதி, யாருக்கெல்லாம் access இருக்கு. || Company, Login Email, Renewal Date, Who Has Access || list
+Password-ஐ தாள்ல எழுதாதீங்க. அதுக்கு password manager இருக்கு. || Never Write the Password || warn
+ஏற்கனவே website இருக்கு, ஆனா domain வேற ஒருத்தர் பேர்ல இருக்கா? சண்டை போடாதீங்க. "Domain-ஐ என் account-க்கு transfer பண்ணுங்க"-னு மரியாதையா கேட்டு வாங்குங்க. || Ask for a Domain Transfer || flow
+[Summary | finished small house with lights on, name board at the gate]
+அப்போ வரிசை இது தான். Domain, hosting, website, email. || Domain → Hosting → Website → Email || flow
+இன்னைக்கு ஒரு வேலை பண்ணுங்க. உங்க domain யார் பேர்ல இருக்குனு login பண்ணி பாருங்க. || Whose Name is it In? || warn
+இதோட அடுத்த topic-ஐ, அடுத்த video-ல பாக்கலாம். || Next Topic: Next Video ||
+பாத்துட்டு, "safe" இல்ல "shock"-னு comment பண்ணுங்க! || Comment: Safe or Shock? || big
+[End | finger presses like, share, comment, subscribe one by one]
+Like பண்ணுங்க, share பண்ணுங்க. இதை save பண்ணி வச்சுக்கோங்க, future-ல use ஆகும். || Like, Share, Save || end
+Next என்ன video வேணும்னு comment பண்ணுங்க. Subscribe பண்ணிக்கோங்க. Thank you! || Comment & Subscribe || end

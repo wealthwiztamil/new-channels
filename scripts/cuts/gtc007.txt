@@ -1,0 +1,22 @@
+# title: YouTube Shorts Automation: Step by Step முழு Setup #Shorts
+# full: gtc/007
+[Hook | conveyor belt carrying small glowing vertical screens in a dark workshop]
+இந்த video-வை யாரும் உக்காந்து edit பண்ணல. ஒரு system பண்ணிச்சு. || No One Edited This Video || big
+ஆனா அதை அப்படியே விட்டா, உங்க channel-க்கு பணமே வராம போகலாம்! || But There's a Danger || warn
+Automation எங்க உதவும், எங்க ஆபத்து? ரெண்டையும் சொல்றேன். || Help vs Danger || compare
+[The chain | five metal boxes joined by glowing pipes]
+Step 1. Script. என்ன பேசப் போறோம். || Script || list:1
+Step 2. Voice. அதை பேசுறது. || Voice || list:2
+Step 3. Pictures and footage. கண்ணுக்கு என்ன தெரியணும். || Pictures || list:3
+Step 4. Render. எல்லாத்தையும் சேர்த்து ஒரு video ஆக்குறது. || Render || list:4
+Step 5. Upload. Title, description, சரியான நேரம். || Upload || list:5
+இதை கையால பண்ணா, ஒரு Short-க்கு சுமார் 3 hours. 30 Shorts-னா, 3 into 30, 90 hours! || 3 × 30 = 90 Hours || calc:3*30=90
+இப்போ ஒவ்வொண்ணையும் எப்படி automate பண்றதுனு பாக்கலாம். || Automate Each One || flow
+[Script | typed page with red pen corrections]
+Script-ல AI உங்களுக்கு draft கொடுக்கும். ஆனா அதை அப்படியே எடுக்காதீங்க. || AI Gives a Draft Only || warn
+உங்க அனுபவம், உங்க ஊர் example, உங்க கருத்து. இந்த மூணும் இல்லனா, அது எல்லார்கிட்டயும் இருக்கிற script தான். || Your Story, Your Town, Your View || list
+[Voice | studio microphone with soft light, foam wall]
+Voice-க்கு ரெண்டு வழி. நீங்களே phone-ல record பண்ணலாம். இல்ல, உங்க குரலையே AI-க்கு கத்துக்கொடுக்கலாம். || Record or Train Your Own Voice || compare
+[End | the full video itself: thumbnail, title, channel logo, a finger opens it; then like, share, save]
+இதோட மீதி, full video-ல இருக்கு. நம்ம YouTube channel, Galaxy Tech Corner-ல போய் பாருங்க! || முழு வீடியோ: Galaxy Tech Corner || fullvid
+Like பண்ணுங்க, share பண்ணுங்க, save பண்ணி வச்சுக்கோங்க. || Like, Share, Save || end

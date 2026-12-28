@@ -124,14 +124,14 @@
 3 WhatsApp auto reply, even while you sleep
 4 Bill and quotation in one click with Google Sheets
 5 Auto reply + DM to Instagram comments
-6 ChatGPT, Claude, Gemini: which for your work?
-7 Shorts automation, step by step
-8 Customer list in a notebook? Why you need a CRM
-9 Your first automation in n8n
-10 AI that talks on the phone: voice assistant
-11 Shop not on Google Maps? Business Profile setup
-12 Domain, hosting, business email: what to buy first?
-13 Website but no enquiry? 5 landing page mistakes
+6 ChatGPT, Claude or Gemini: which for your work?
+7 YouTube Shorts automation, step by step
+8 What is CRM? Start with a free sheet
+9 n8n: your first automation in 15 minutes
+10 The AI that answers your phone
+11 Google Business Profile: get on the map
+12 Domain, hosting, email: what to buy first
+13 Website but no enquiries? 5 mistakes
 14 Forgot to reply to a lead? Follow-up automation
 15 Appointments without a phone call: booking system
 16 How to take payments on a website safely
@@ -284,14 +284,14 @@
 4 Titanic: the last 2 hours 40 minutes
 5 A city under the sea: Poompuhar
 6 The terrible sound in the sea: The Bloop
-7 Kumari Kandam: what is story, what does science say?
-8 The sea that glows at night
-9 What happens to you near a black hole?
-10 The 72 second signal: who sent it from space?
-11 The farthest thing humans have sent: Voyager
-12 If the Moon vanished tomorrow?
-13 When will the Sun die? What of the Earth?
-14 Earth's twin turned into hell: Venus
+7 Kumari Kandam: legend or science?
+8 The sea that glows like milk at night
+9 1D, 2D, 3D, 4D: what is a dimension?
+10 The Wow signal: 72 seconds from space
+11 Voyager 1: one light-day away
+12 21 grams: does the soul have weight?
+13 How the Sun will die, and the Earth before it
+14 Why Venus, our twin, became hell
 15 A guest from another star: Oumuamua
 16 Where does the universe end?
 17 Apollo 13: the three who came back

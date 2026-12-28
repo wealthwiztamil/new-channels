@@ -1,0 +1,22 @@
+# title: Landing Page Mistakes: Website இருக்கு, Enquiry வரல! 5 தப்புகள் #Shorts
+# full: gtc/013
+[Hook | empty shop with the door wide open and lights on]
+மாசம் ஆயிரம் பேர் உங்க website-க்கு வர்றாங்க. Phone பண்ணது? ரெண்டு பேர். || 1,000 Visitors, 2 Calls || warn
+மீதி எல்லாரும் எங்க போனாங்க? || Where Did 998 Go? || big
+Website நல்லா இல்லங்கிறது காரணம் இல்ல. அஞ்சு சின்ன தப்பு தான்! || 5 Small Mistakes || warn
+[Math | funnel of glass with sand falling through]
+இதை 2% ஆக்கினா? 1,000 into 0.02, 20 calls! அதே visitors, அதே செலவு. || 1,000 × 0.02 = 20 Calls || calc:1000*0.02=20
+அப்போ விளம்பரத்துக்கு இன்னும் பணம் போடறதுக்கு முன்னாடி, இந்த அஞ்சு ஓட்டையை அடைக்கலாம். || Fix the Leaks First || tick
+[Mistake one | confusing signboard with too many arrows]
+Mistake 1. நீங்க என்ன பண்றீங்கனு அஞ்சு நொடியில புரியல. || 5 Seconds: What Do You Do? || list:1
+இப்படி எழுதுங்க. "Coimbatore-ல 2 hours-ல AC repair. இப்பவே call பண்ணுங்க." || "AC Repair in 2 Hours, Coimbatore" || tick
+என்ன, எங்க, எவ்வளவு வேகம். மூணும் ஒரே வரியில! || What + Where + How Fast || list
+[Mistake two | tiny button lost in a huge grey wall]
+Mistake 2. Call button-ஐ தேட வேண்டியிருக்கு. || Hidden Call Button || list:2
+வர்றவங்கள்ல பாதிக்கும் மேல phone-ல தான் பாக்குறாங்க. கட்டை விரல் எட்டுற இடத்துல, கீழேயே, ஒரு WhatsApp button நிக்கணும். || Fixed WhatsApp Button at the Bottom || tick
+[Mistake three | snail crawling on a dark road]
+Mistake 3. Website மெதுவா open ஆகுது. || Slow Website || list:3
+முக்கியமான படம், 2.5 seconds-க்குள்ள தெரியணும்னு Google சொல்லுது. || Google's Target: 2.5 Seconds || big
+[End | the full video itself: thumbnail, title, channel logo, a finger opens it; then like, share, save]
+இதோட மீதி, full video-ல இருக்கு. நம்ம YouTube channel, Galaxy Tech Corner-ல போய் பாருங்க! || முழு வீடியோ: Galaxy Tech Corner || fullvid
+Like பண்ணுங்க, share பண்ணுங்க, save பண்ணி வச்சுக்கோங்க. || Like, Share, Save || end

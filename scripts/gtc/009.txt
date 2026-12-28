@@ -1,0 +1,67 @@
+# title: n8n Tutorial for Beginners: உங்க First Automation, 15 நிமிஷத்துல | Tamil
+# desc: Code தெரியாம ஒரு automation. Form-ல ஒருத்தர் பேர் போட்டா, Google Sheet-ல சேர்ந்து, உங்க Telegram-க்கு message வரும். n8n-ல step by step. உங்களுக்காக setup பண்ணணும்னா galaxytechcorner.com
+# short: 1-3,6-19
+# src: https://docs.n8n.io/try-it-out/ ; https://docs.n8n.io/hosting/
+# cuts: cuts/gtc009.txt
+[Hook | three glowing boxes connected by a line of light on a dark board]
+உங்க website form-ல ஒருத்தர் பேர் போடுறார். அதே நொடியில, உங்க phone-ல டிங்! || Form Filled → Ting! || big
+அவர் பேர், number, என்ன வேணும்னு எல்லாம் Telegram-ல வந்து நிக்குது. Google Sheet-லயும் தானா சேர்ந்திடுச்சு. || Telegram + Google Sheet || tick
+இதுக்கு code எழுதவே இல்ல. மூணு box தான்! || No Code. 3 Boxes! || big
+வாங்க, எப்படினு பாக்கலாம். || வாங்க, பாக்கலாம் || 
+This is Jeeva, welcome to Galaxy Tech Corner! || Welcome to Galaxy Tech Corner || logo
+[What | factory line with small robotic arms passing one box]
+இதை பண்ண நாம use பண்றது, n8n. இதை ஒரு post office மாதிரி நினைச்சுக்கோங்க. || n8n || big
+ஒரு இடத்துல letter வரும். அது எங்க போகணும்னு பாத்து, சரியான இடத்துக்கு அனுப்பும். || Receive → Sort → Send || flow
+n8n-ல ஒவ்வொரு வேலையும் ஒரு box. அதுக்கு பேர் node. Node-களை கோடு போட்டு சேர்த்தா, அது workflow. || Node + Node = Workflow || compare
+முதல் box எப்பவுமே trigger. அதாவது, எப்போ ஆரம்பிக்கணும்னு சொல்றது. || Trigger = Start || big
+[Get it | laptop on a table with a soft blue screen]
+ஆரம்பிக்க ரெண்டு வழி இருக்கு. || 2 Ways to Start || big
+n8n.io-ல cloud trial எடுக்கலாம். Setup எதுவும் வேண்டாம், ஆனா trial முடிஞ்சா பணம். || Cloud: Easy, Paid after Trial || compare
+இல்லனா, உங்க சொந்த computer-லயோ, server-லயோ free-ஆ போட்டுக்கலாம். கொஞ்சம் setup இருக்கு. || Self-Host: Free, Some Setup || compare
+கத்துக்கிறதுக்கு, trial போதும். || To Learn: Trial is Enough || tick
+[Build 1 | single glowing box with a lightning mark]
+சரி, இப்போ கட்ட ஆரம்பிக்கலாம். Create workflow-ஐ தொடுங்க. || Create Workflow || tick
+(gap)
+Step 1. Trigger box-ல, "On form submission"-ஐ select பண்ணுங்க. || On Form Submission || list:1
+(gap)
+அதுல மூணு fields சேருங்க. Name, phone, need. n8n-ஏ உங்களுக்கு ஒரு form page கொடுக்கும்! || Name, Phone, Need || list
+[Build 2 | second glowing box shaped like a grid]
+(gap)
+Step 2. Plus-ஐ தொட்டு, Google Sheets-னு தேடுங்க. Append row-ஐ எடுங்க. || Google Sheets → Append Row || list:2
+(gap)
+உங்க Google account-ஐ connect பண்ணுங்க. Password-ஐ n8n-க்கு கொடுக்கிறது இல்ல, Google-ஓட சொந்த page-லயே அனுமதி கொடுக்கிறீங்க. || Sign In on Google's Page || tick
+இப்போ இடது பக்கம் இருக்கிற Name-ஐ இழுத்து, sheet-ஓட Name column-ல விடுங்க. அவ்வளவு தான், mapping முடிஞ்சுது! || Drag Name → Name Column || flow
+[Build 3 | third glowing box with a paper plane shape]
+(gap)
+Step 3. திரும்ப plus. Telegram, send message. || Telegram → Send Message || list:3
+(gap)
+இதுக்கு ஒரு bot token வேணும். Telegram-ல BotFather-னு தேடி, newbot-னு அனுப்பினா, அது கொடுக்கும். || BotFather → Token || flow
+அந்த token ஒரு சாவி மாதிரி. Screenshot எடுத்து யாருக்கும் அனுப்பாதீங்க! || Token = Key. Don't Share! || warn
+Message-ல, "New enquiry"-னு எழுதி, Name-ஐயும் phone-ஐயும் இழுத்து விடுங்க. || "New Enquiry: Name, Phone" || tick
+[Test | green tick glowing over three connected boxes]
+இப்போ Execute workflow. Form open ஆகும். உங்க பேரை போட்டு submit பண்ணுங்க. || Execute → Fill → Submit || flow
+மூணு box-ம் பச்சை ஆச்சா? Phone-ல message வந்துச்சா? வாழ்த்துக்கள், உங்க முதல் automation! || 3 Green Ticks! || tick
+சிவப்பு வந்தா பயப்படாதீங்க. அந்த box-ஐ தொட்டா, என்ன தப்புனு அதுலயே எழுதியிருக்கும். || Red? Open the Box, Read || warn
+கடைசியா, Publish பண்ணுங்க. இல்லனா, நீங்க பாக்கும்போது மட்டும் தான் அது ஓடும். இது தான் எல்லாரும் மறக்கிற step! || Don't Forget: Publish! || warn
+[Grow | branching glowing lines spreading like a tree]
+இந்த மூணு box-ஐ வச்சு இன்னும் என்ன பண்ணலாம்? || What Next? || big
+நடுவுல ஒரு AI box வச்சா, enquiry அவசரமா இல்லயானு அது பிரிக்கும். || + AI Box = Sort Urgent Ones || tick
+ஒரு wait box வச்சா, 2 days கழிச்சு follow-up message தானா போகும். || + Wait Box = Follow-Up || tick
+[Mistakes | three small red lamps blinking on a board]
+Beginners எல்லாரும் மாட்டிக்கிற மூணு இடம் இருக்கு. || 3 Beginner Traps || warn
+(gap)
+Trap 1. Sheet-ல column பேரை அப்புறமா மாத்துறது. மாத்தினா, mapping உடைஞ்சிடும். || Don't Rename Columns Later || list:1
+(gap)
+Trap 2. Telegram bot-க்கு நீங்க முதல்ல ஒரு "hi" அனுப்பாம விடுறது. நீங்க பேசாம, bot உங்க கிட்ட பேச முடியாது. || Send "Hi" to Your Bot First || list:2
+(gap)
+Trap 3. ஒரே நாள்ல பத்து box போடுறது. ஒரு box சேருங்க, test பண்ணுங்க, அப்புறம் அடுத்தது. || One Box, One Test || list:3
+(gap)
+இன்னொரு tip. Phone number column-ஐ, sheet-ல plain text-னு மாத்தி வைங்க. இல்லனா plus 91 காணாம போயிடும். || Phone Column = Plain Text || tick
+கூடவே, workflow-க்கு "Test 1"-னு பேர் வைக்காதீங்க. "Website enquiry to Telegram"-னு வைங்க. ஆறு மாசம் கழிச்சு, நீங்களே நன்றி சொல்லுவீங்க! || Give a Clear Name || tick
+[Summary | three boxes glowing on a calm desk]
+மொத்தமா, form, sheet, Telegram. மூணு box, ஒரு கோடு. || Form → Sheet → Telegram || flow
+இதோட அடுத்த topic-ஐ, அடுத்த video-ல பாக்கலாம். || Next Topic: Next Video ||
+உங்க வேலையில எதை முதல்ல automate பண்ணணும்? ஒரு வரியில comment பண்ணுங்க, அதை ஒரு video-வா பண்றேன். || What Should We Automate? || big
+[End | finger presses like, share, comment, subscribe one by one]
+Like பண்ணுங்க, share பண்ணுங்க. இதை save பண்ணி வச்சுக்கோங்க, future-ல use ஆகும். || Like, Share, Save || end
+Next என்ன video வேணும்னு comment பண்ணுங்க. Subscribe பண்ணிக்கோங்க. Thank you! || Comment & Subscribe || end

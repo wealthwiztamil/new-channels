@@ -1,0 +1,18 @@
+# title: What is CRM? Notebook-ல Customer List எழுதுறீங்களா? #Shorts
+# full: gtc/008
+[Hook | thick old notebook with torn pages on a shop counter]
+ஒரு customer மூணு மாசம் முன்னாடி விலை கேட்டார். "அடுத்த மாசம் வாங்கிக்கிறேன்"-னு சொன்னார். || "I'll Buy Next Month" || big
+அவர் பேர் உங்க notebook-ல எந்த page-ல இருக்கு? || Which Page? || warn
+தெரியாதா? அப்போ அவர் இப்போ வேற கடையில வாங்கிட்டு இருப்பார். || He Bought Elsewhere || warn
+இதை நிறுத்துற விஷயத்துக்கு பேர் தான், CRM. || CRM || big
+[Meaning | neat row of labelled drawers in warm light]
+CRM-னா, Customer Relationship Management. பேர் பெருசா இருக்கு, விஷயம் ரொம்ப சின்னது. || Customer Relationship Management || big
+உங்க customer யாரு, என்ன கேட்டார், அடுத்து நீங்க என்ன பண்ணணும். இந்த மூணையும் ஒரே இடத்துல வைக்கிறது. அவ்வளவு தான்! || Who + What + Next Step || list
+ஒரு நல்ல மளிகை கடைக்காரரை யோசிச்சு பாருங்க. "அம்மா, போன வாரம் வாங்கின அரிசி நல்லா இருந்துச்சா?"-னு கேட்பார். அவர் மூளையே ஒரு CRM! || His Memory is a CRM! || tick
+ஆனா customers நூறு, இருநூறுனு ஆனதும், மூளை மறக்கும். அங்க தான் software வருது. || Memory Has a Limit || warn
+[The leak | bucket with small holes dripping water]
+இப்போ எவ்வளவு பணம் ஒழுகுதுனு ஒரு கணக்கு. Meena-னு ஒருத்தர், Tiruppur-ல tailoring units-க்கு machine விக்கிறாங்க. || Meena's Machine Shop || big
+மாசம் 60 enquiries வருது. அதுல 15 பேருக்கு திரும்ப call பண்ண மறந்துடுறாங்க. || 60 Enquiries, 15 Forgotten || 
+[End | the full video itself: thumbnail, title, channel logo, a finger opens it; then like, share, save]
+இதோட மீதி, full video-ல இருக்கு. நம்ம YouTube channel, Galaxy Tech Corner-ல போய் பாருங்க! || முழு வீடியோ: Galaxy Tech Corner || fullvid
+Like பண்ணுங்க, share பண்ணுங்க, save பண்ணி வச்சுக்கோங்க. || Like, Share, Save || end

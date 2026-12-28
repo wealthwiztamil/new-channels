@@ -21,3 +21,19 @@ kalam 3 | Bermuda | உண்மை என்ன?
 kalam 4 | கடைசி | 160 நிமிஷம்!
 kalam 6 | கடலுக்குள்ள | பயங்கர சத்தம்!
 gtc 5 | Comment பண்ணா | DM தானா போகும்!
+kalam 7 | குமரிக்கண்டம் | உண்மையா?
+kalam 8 | கடல் | பால் மாதிரி ஒளிருது!
+kalam 9 | 1D 2D 3D | 4D எங்க?
+kalam 10 | 72 நொடி | Signal!
+kalam 11 | 1 நாள் தூரம் | Voyager!
+kalam 12 | ஆன்மா எடை | 21 Grams?
+kalam 13 | சூரியன் | எப்போ சாகும்?
+kalam 14 | பூமியோட இரட்டை | நரகம்!
+gtc 6 | ChatGPT Claude Gemini | எது சரி?
+gtc 7 | Shorts | தானா ஓடும்!
+gtc 8 | Customer List | Notebook-லயா?
+gtc 9 | First Automation | 3 Box போதும்!
+gtc 10 | Phone எடுக்கிற | AI!
+gtc 11 | Google Maps-ல | கடை வரலையா?
+gtc 12 | Domain Hosting | எது முதல்ல?
+gtc 13 | Website இருக்கு | Enquiry வரல!
