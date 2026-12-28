@@ -1,0 +1,21 @@
+# title: Website Chatbot: எப்படி வைக்கிறது, எவ்வளவு ஆகும்? #Shorts
+# full: gtc/026
+[Hook | small round glowing bubble at the corner of a dark page]
+Website-ஓட மூலையில ஒரு வட்டம். "Hi! How can I help you?" தொட்டா, ஒண்ணுமே உதவாது! || "How Can I Help?" It Can't! || warn
+அப்படி ஒரு bot இருக்கிறதை விட, இல்லாம இருக்கிறதே நல்லது. || A Bad Bot is Worse than None || big
+ஆனா சரியா பண்ணா? ராத்திரி ரெண்டு மணிக்கும் ஒரு order வாங்கும். || A Good Bot Sells at 2 AM || tick
+[Three kinds | three doors, one plain, one with buttons, one glowing]
+முதல்ல மூணு வகை. எல்லாருக்கும் AI தேவை இல்ல! || 3 Kinds || big
+Type 1. வெறும் WhatsApp button. தொட்டா உங்க chat. செலவு zero. || WhatsApp Button: Free || list:1
+Type 2. Button bot. "விலை, நேரம், இடம்"-னு button. AI இல்ல, தப்பும் இல்ல. || Button Bot: No Mistakes || list:2
+Type 3. AI bot. Customer எப்படி கேட்டாலும் புரிஞ்சுக்கும். || AI Bot: Understands Free Text || list:3
+எது உங்களுக்கு? ஒரு நாளைக்கு 10 chats-க்கு கீழனா, முதல் வகை போதும். உண்மையா சொல்றேன். || Under 10 Chats a Day? Type 1 || tick
+[Build | five stepping blocks leading to a lit window]
+AI bot தான் வேணும்னா, 5 steps. || AI Bot in 5 Steps || big
+Step 1. உங்க பதில்களை ஒரு document-ல எழுதுங்க. விலை, நேரம், policy. || Write Your Answers || list:1
+Step 2. "இந்த document-ல இருக்கிறதை மட்டும் சொல்லு"-னு rule. || Rule: Only From This Document || list:2
+Step 3. பேர், phone வாங்குற இடம். மூணாவது பதிலுக்கு அப்புறம். ஆரம்பத்துலயே கேட்காதீங்க! || Ask Phone After the 3rd Reply || list:3
+Step 4. "மனுஷன் கிட்ட பேசணும்"-னு ஒரு button. எப்பவும் தெரியணும். || "Talk to a Human" Button || list:4
+[End | the full video itself: thumbnail, title, channel logo, a finger opens it; then like, share, save]
+இதோட மீதி, full video-ல இருக்கு. நம்ம YouTube channel, Galaxy Tech Corner-ல போய் பாருங்க! || முழு வீடியோ: Galaxy Tech Corner || fullvid
+Like பண்ணுங்க, share பண்ணுங்க, save பண்ணி வச்சுக்கோங்க. || Like, Share, Save || end

@@ -1,0 +1,52 @@
+# title: AI Data Privacy: Customer Data-வை AI-க்கு கொடுக்கலாமா? 5 Rules | Tamil
+# desc: ChatGPT-ல customer list-ஐ ஒட்டுறதுக்கு முன்னாடி 5 rules. என்ன மறைக்கணும், எந்த setting, DPDP சட்டம் சுருக்கமா, staff-க்கு ஒரு page rule. இது சட்ட ஆலோசனை இல்ல. உதவிக்கு galaxytechcorner.com
+# short: 1-3,5-14
+# src: https://www.meity.gov.in/ ; https://help.openai.com/en/articles/7730893-data-controls-faq ; https://owasp.org/www-project-top-10-for-large-language-model-applications/
+# cuts: cuts/gtc032.txt
+[Hook | paper with names falling into a dark glowing funnel]
+Staff ஒருத்தர், 500 customers list-ஐ copy பண்ணி, ஒரு free AI-ல ஒட்டினார். "இதை sort பண்ணு." || 500 Names → Copy → Paste || big
+வேலை முடிஞ்சுது. ஆனா அந்த 500 பேரோட phone number இப்போ எங்க இருக்கு? || Where are Those Numbers Now? || warn
+AI-ஐ நிறுத்த வேண்டாம். 5 rules போதும். || 5 Rules || tick
+வாங்க, எப்படினு பாக்கலாம். || வாங்க, பாக்கலாம் || 
+This is Jeeva, welcome to Galaxy Tech Corner! || Welcome to Galaxy Tech Corner || logo
+[Xerox | copy machine with a sheet left on the glass]
+Xerox கடையில உங்க Aadhaar copy ஒண்ணை மறந்து விட்டுட்டு வந்தா, நிம்மதியா இருப்பீங்களா? || Leave Your Aadhaar at a Xerox Shop? || big
+தெரியாத AI-ல data ஒட்டுறதும் அதே தான். அவங்க கெட்டவங்கனு இல்ல. ஆனா அது இனி உங்க கையில இல்ல. || It's Out of Your Hands || compare
+[Rules | five small brass locks in a row]
+(gap)
+Rule 1. மறைச்சு கொடுங்க. பேருக்கு பதிலா C1, C2. Phone-ஐ நீக்கிடுங்க. வேலை அப்படியே நடக்கும்! || Rule 1: Hide. C1, C2, C3 || list:1
+(gap)
+Complaint-ஐ படிக்க, அவர் பேர் எதுக்கு? || Does It Need the Name? No! || tick
+(gap)
+Rule 2. இதை எப்பவும் கொடுக்காதீங்க. Aadhaar, PAN, bank, card, OTP, password, மருத்துவ report. || Rule 2: NEVER Give These || list:2
+(gap)
+Rule 3. Setting-ஐ பாருங்க. நிறைய AI-ல, உங்க chat-ஐ வச்சு அதுக்கு பயிற்சி கொடுக்கிறதை நிறுத்த ஒரு switch இருக்கும். || Rule 3: Turn Off Training || list:3
+(gap)
+அது பெரும்பாலும் settings, data controls-ங்கிற இடத்துல இருக்கும். || Settings → Data Controls || flow
+(gap)
+Rule 4. ஒரே ஒரு tool. Staff ஒவ்வொருத்தரும் ஒவ்வொரு app-ஐ தேடி போடாம, நீங்க தேர்ந்தெடுத்தது மட்டும். || Rule 4: One Approved Tool || list:4
+(gap)
+Rule 5. தெரியாத extension, "free AI PDF reader" வேண்டாம். அது உங்க browser-ல இருக்கிற எல்லாத்தையும் படிக்கலாம்! || Rule 5: No Random Extensions || list:5
+(gap)
+[Example | two versions of a note, one with blacked out lines]
+ஒரு உதாரணம். தப்பான வழி. "Lakshmi, அவங்க phone number, 45,000 rupees பாக்கி. ஒரு message எழுது." || Wrong Way || warn
+சரியான வழி. "ஒரு customer 45,000 rupees பாக்கி, 20 days தாண்டிடுச்சு. மரியாதையா ஒரு message எழுது. பேருக்கு காலி இடம் விடு." || Right Way: Leave a Blank || tick
+பதில் ஒண்ணு தான். Risk மட்டும் zero! || Same Answer, Zero Risk! || big
+(gap)
+[Law | closed law book with a brass lamp]
+இந்தியாவுல இதுக்கு சட்டமும் இருக்கு. DPDP Act, Digital Personal Data Protection. || DPDP Act, 2023 || big
+சுருக்கமா சொன்னா, மூணு கேள்வி. அனுமதி வாங்கினீங்களா? எதுக்கு வாங்கினீங்களோ, அதுக்கு மட்டும் use பண்றீங்களா? பத்திரமா வச்சிருக்கீங்களா? || Consent? Purpose? Safety? || list
+அது படிப்படியா நடைமுறைக்கு வருது. உங்களுக்கு எது பொருந்தும்னு, ஒரு வக்கீல் கிட்ட கேளுங்க. || Ask a Lawyer for Your Case || tick
+[Leak | red drop spreading in clear water]
+ஏற்கனவே ஒட்டிட்டீங்களா? பதற வேண்டாம். அந்த chat-ஐ delete பண்ணுங்க. Password இருந்தா, உடனே மாத்துங்க. || Already Pasted? Delete, Change Password || flow
+[Staff | single page pinned on an office wall]
+Staff-க்கு ஒரு page போதும். "பேர் வேண்டாம், phone வேண்டாம், password வேண்டவே வேண்டாம். சந்தேகம்னா, என்னை கேளுங்க." || One Page on the Wall || tick
+திட்டினா மறைப்பாங்க. சொல்ல வச்சா, காப்பாத்தலாம். || Don't Scold. Let Them Tell || compare
+(gap)
+[Summary | five locks glowing green]
+மறை, கொடுக்காதே, switch, ஒரே tool, extension வேண்டாம். || Hide, Never, Switch, One Tool, No Extensions || list
+இதோட அடுத்த topic-ஐ, அடுத்த video-ல பாக்கலாம். || Next Topic: Next Video ||
+இன்னைக்கே அந்த training switch-ஐ தேடி பாருங்க. உங்களுக்கு அது On-ஆ, Off-ஆ? || Yours: On or Off? || big
+[End | finger presses like, share, comment, subscribe one by one]
+Like பண்ணுங்க, share பண்ணுங்க. இதை save பண்ணி வச்சுக்கோங்க, future-ல use ஆகும். || Like, Share, Save || end
+Next என்ன video வேணும்னு comment பண்ணுங்க. Subscribe பண்ணிக்கோங்க. Thank you! || Comment & Subscribe || end

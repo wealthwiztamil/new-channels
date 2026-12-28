@@ -1,0 +1,19 @@
+# title: Invoice Payment Reminder: பாக்கி பணம் கேக்கணுமா? Automation கேக்கும் #Shorts
+# full: gtc/025
+[Hook | stack of unpaid bills under a glass weight]
+வேலை முடிச்சு ரெண்டு மாசம் ஆச்சு. பணம் வரல. Phone எடுக்கிறீங்க, கீழ வைக்கிறீங்க. || Pick Up, Put Down... || big
+"கேட்டா தப்பா நினைப்பாரோ?" அவர் ஒருவேளை மறந்தே போயிருக்கலாம்! || Maybe He Just Forgot! || warn
+உங்க உறவும் கெடாம, பணமும் வர, 4 messages இருக்கு. || 4 Polite Messages || tick
+[Why | river with a small dam, dry field below]
+முதல்ல இது ஏன் ஆபத்துனு பாக்கலாம். லாபம் இருக்கு, ஆனா கையில பணம் இல்ல. || Profit, but No Cash || warn
+5 customers, ஒவ்வொருத்தர் கிட்டயும் 20,000 rupees பாக்கி. 5 into 20,000, 1 lakh! || 5 × 20,000 = Rs 1,00,000 || calc:5*20000=100000
+அந்த 1 lakh-ஐ நீங்க கடன் வாங்கினா, மாசம் 1.5 percent வட்டி. 1,500 rupees! || 1,00,000 × 1.5% = Rs 1,500 a Month || calc:100000*0.015=1500
+அதாவது அவரோட தாமதத்துக்கு, வட்டி கட்டுறது நீங்க. || You Pay for His Delay! || warn
+[Messages | four envelopes in a row, growing bolder in colour]
+இப்போ அந்த 4 messages. || The 4 Messages || big
+Message 1. கட்ட வேண்டிய நாளுக்கு 3 days முன்னாடி. "Invoice 104, வெள்ளிக்கிழமை due. Payment link இதோ." || 3 Days Before: A Note || list:1
+இது நிறைய பேர் விடுற message. ஆனா இதுலயே பாதி பணம் வந்துடும்! || Most People Skip This! || tick
+Message 2. அந்த நாள் அன்னைக்கு. "இன்னைக்கு due date, sir. ஏதாவது உதவி வேணுமா?" || Due Day: "Need Any Help?" || list:2
+[End | the full video itself: thumbnail, title, channel logo, a finger opens it; then like, share, save]
+இதோட மீதி, full video-ல இருக்கு. நம்ம YouTube channel, Galaxy Tech Corner-ல போய் பாருங்க! || முழு வீடியோ: Galaxy Tech Corner || fullvid
+Like பண்ணுங்க, share பண்ணுங்க, save பண்ணி வச்சுக்கோங்க. || Like, Share, Save || end

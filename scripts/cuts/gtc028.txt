@@ -1,0 +1,19 @@
+# title: Tuition Centre Automation: Fees, Attendance, Parents Message தானா! #Shorts
+# full: gtc/028
+[Hook | empty classroom with stacked notebooks and a ringing phone]
+"Miss, என் பையன் வந்துட்டானா?" சாயங்காலம் ஆறு மணிக்கு, இதே phone, பன்னிரண்டு தடவை. || "Did My Son Reach?" × 12 || big
+பாடம் நடத்துறதா, phone எடுக்கிறதா? || Teach, or Answer Calls? || warn
+அந்த 12 calls-ம் வராம பண்ண முடியும். Parents இன்னும் சந்தோஷமா இருப்பாங்க! || 0 Calls, Happier Parents || tick
+[Time | clock with chalk dust and small coins]
+முதல்ல ஒரு teacher-ஓட நேரம் எங்க போகுதுனு பாக்கலாம். || Where Does Time Go? || big
+Attendance 10 minutes, phone 20, fees கேட்கிறது 15. ஒரு நாளைக்கு 45 minutes. || 10 + 20 + 15 = 45 Minutes || calc:10+20+15=45
+மாசம் 24 days. 45 into 24, 1,080 minutes. 18 hours! || 45 × 24 ÷ 60 = 18 Hours || calc:45*24/60=18
+அந்த 18 hours-ல, இன்னொரு batch நடத்தலாம். || One More Batch! || tick
+[Attendance | tablet with green and red squares in rows]
+முதல் வேலை, attendance. ஒரு sheet, பேர் வரிசை. வராதவங்களுக்கு மட்டும் ஒரு tick. || Tick Only the Absent || tick
+60 students-ல அஞ்சு பேர் தான் வரலனா, 5 தொடுதல் போதும்! || 5 Taps, Not 60! || big
+அந்த tick விழுந்ததும், அந்த அம்மாவுக்கு மட்டும் message. "Arun இன்னைக்கு class-க்கு வரல. நல்லா இருக்கானா?" || "Arun is Absent. Is He Okay?" || flow
+கவனிச்சீங்களா? "ஏன் வரல?"-னு கேட்கல. "நல்லா இருக்கானா?" அது தான் நம்பிக்கையை வளர்க்கும். || Care, Not Complaint || compare
+[End | the full video itself: thumbnail, title, channel logo, a finger opens it; then like, share, save]
+இதோட மீதி, full video-ல இருக்கு. நம்ம YouTube channel, Galaxy Tech Corner-ல போய் பாருங்க! || முழு வீடியோ: Galaxy Tech Corner || fullvid
+Like பண்ணுங்க, share பண்ணுங்க, save பண்ணி வச்சுக்கோங்க. || Like, Share, Save || end

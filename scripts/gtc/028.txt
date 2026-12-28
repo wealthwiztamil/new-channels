@@ -1,0 +1,49 @@
+# title: Tuition Centre Automation: Fees, Attendance, Parents Message தானா! | Tamil
+# desc: 60 பசங்க, 60 பெற்றோர், ஒரே ஆசிரியர். Attendance, fees reminder, test marks, parents-க்கு message. ஒரு Google Sheet + WhatsApp-ல எப்படி? பசங்களோட data-வை பாதுகாக்கிறது எப்படி? Setup-க்கு galaxytechcorner.com
+# short: 1-3,5-14
+# src: https://www.meity.gov.in/ ; https://support.google.com/docs/answer/6281888
+# cuts: cuts/gtc028.txt
+[Hook | empty classroom with stacked notebooks and a ringing phone]
+"Miss, என் பையன் வந்துட்டானா?" சாயங்காலம் ஆறு மணிக்கு, இதே phone, பன்னிரண்டு தடவை. || "Did My Son Reach?" × 12 || big
+பாடம் நடத்துறதா, phone எடுக்கிறதா? || Teach, or Answer Calls? || warn
+அந்த 12 calls-ம் வராம பண்ண முடியும். Parents இன்னும் சந்தோஷமா இருப்பாங்க! || 0 Calls, Happier Parents || tick
+வாங்க, எப்படினு பாக்கலாம். || வாங்க, பாக்கலாம் || 
+This is Jeeva, welcome to Galaxy Tech Corner! || Welcome to Galaxy Tech Corner || logo
+[Time | clock with chalk dust and small coins]
+முதல்ல ஒரு teacher-ஓட நேரம் எங்க போகுதுனு பாக்கலாம். || Where Does Time Go? || big
+Attendance 10 minutes, phone 20, fees கேட்கிறது 15. ஒரு நாளைக்கு 45 minutes. || 10 + 20 + 15 = 45 Minutes || calc:10+20+15=45
+மாசம் 24 days. 45 into 24, 1,080 minutes. 18 hours! || 45 × 24 ÷ 60 = 18 Hours || calc:45*24/60=18
+அந்த 18 hours-ல, இன்னொரு batch நடத்தலாம். || One More Batch! || tick
+[Attendance | tablet with green and red squares in rows]
+முதல் வேலை, attendance. ஒரு sheet, பேர் வரிசை. வராதவங்களுக்கு மட்டும் ஒரு tick. || Tick Only the Absent || tick
+60 students-ல அஞ்சு பேர் தான் வரலனா, 5 தொடுதல் போதும்! || 5 Taps, Not 60! || big
+அந்த tick விழுந்ததும், அந்த அம்மாவுக்கு மட்டும் message. "Arun இன்னைக்கு class-க்கு வரல. நல்லா இருக்கானா?" || "Arun is Absent. Is He Okay?" || flow
+கவனிச்சீங்களா? "ஏன் வரல?"-னு கேட்கல. "நல்லா இருக்கானா?" அது தான் நம்பிக்கையை வளர்க்கும். || Care, Not Complaint || compare
+(gap)
+[Fees | small envelope beside a calendar]
+இரண்டாவது, fees. மாசம் முதல் தேதி, எல்லாருக்கும் ஒரே மாதிரி ஒரு message. || Fees: 1st of the Month || big
+"இந்த மாச fees 1,500. Link இதோ." Paid ஆனதும், receipt தானா போகும். || Fee → Link → Receipt || flow
+ஒரு கட்டாய rule. Fees பத்தி பசங்க கிட்ட, class-ல, எப்பவும் பேசாதீங்க. அது அந்த குழந்தையோட தப்பு இல்ல. || Never Ask the Child || warn
+[Marks | paper with a small rising line]
+மூணாவது, marks. மொத்த class-ஓட marks-ஐ group-ல போடாதீங்க. || Never Post Everyone's Marks || warn
+ஒவ்வொரு parent-க்கும், அவங்க குழந்தையோடது மட்டும். "Maths, போன மாசம் 52, இந்த மாசம் 61. 9 marks ஏறியிருக்கு!" || 61 - 52 = +9 || calc:61-52=9
+முன்னேற்றத்தை சொல்லுங்க, rank-ஐ இல்ல. || Progress, Not Rank || tick
+(gap)
+[AI | glowing pencil making a small worksheet]
+இதுல AI எங்க? Question paper. "10-ஆம் வகுப்பு, trigonometry, 5 easy, 3 medium, 2 hard." ஒரு நிமிஷத்துல ready. || AI Makes Practice Papers || big
+ஆனா பதிலை நீங்க ஒரு தடவை போட்டு பாருங்க. AI கணக்குல தப்பு பண்ணும்! || Solve It Yourself First! || warn
+[Safety | small locked wooden box with a child's drawing on it]
+ரொம்ப முக்கியமான விஷயம். இது குழந்தைங்களோட data. || Children's Data! || warn
+பேர், parent phone, marks. அதுக்கு மேல எதுவும் வாங்காதீங்க. Photo, address வேண்டாம். || Only Name, Phone, Marks || list:1
+Sheet-ஐ யாருக்கும் open link-ஆ கொடுக்காதீங்க. || No Open Links || list:2
+Message அனுப்ப, parents கிட்ட எழுத்துல அனுமதி வாங்குங்க. || Written Parent Consent || list:3
+(gap)
+[Start | one lit desk in a dark classroom]
+எங்க ஆரம்பிக்கிறது? Attendance மட்டும், ஒரு மாசம். Parents-ஏ உங்களை மத்தவங்க கிட்ட சொல்லுவாங்க. அதை விட நல்ல விளம்பரம் இல்ல! || Start with Attendance || tick
+[Summary | chalkboard with three simple drawn icons]
+வராதவங்களுக்கு message, முதல் தேதி fees, தனித்தனி marks. || Absent, Fees, Marks || list
+இதோட அடுத்த topic-ஐ, அடுத்த video-ல பாக்கலாம். || Next Topic: Next Video ||
+நீங்க teacher-ஆ, parent-ஆ? உங்களுக்கு எந்த message வேணும்? Comment-ல சொல்லுங்க. || Teacher or Parent? || big
+[End | finger presses like, share, comment, subscribe one by one]
+Like பண்ணுங்க, share பண்ணுங்க. இதை save பண்ணி வச்சுக்கோங்க, future-ல use ஆகும். || Like, Share, Save || end
+Next என்ன video வேணும்னு comment பண்ணுங்க. Subscribe பண்ணிக்கோங்க. Thank you! || Comment & Subscribe || end

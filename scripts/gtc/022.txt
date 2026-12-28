@@ -1,0 +1,48 @@
+# title: Low Stock Alert: Stock தீர்றதுக்கு முன்னாடியே Message! | Tamil
+# desc: Google Sheet-லயே reorder alert. எப்போ order போடணும்னு சொல்ற ஒரு formula, daily sales, delivery days, safety stock. Telegram-க்கு தானா message. Formula: Reorder Level = Daily Sales x Delivery Days + Safety Stock. Setup வேணும்னா galaxytechcorner.com
+# short: 1-3,5-15
+# src: https://support.google.com/docs/answer/3093197 ; https://docs.n8n.io/integrations/builtin/core-nodes/n8n-nodes-base.scheduletrigger/
+# cuts: cuts/gtc022.txt
+[Hook | empty shelf gap between full rows of boxes]
+"அண்ணா, அந்த filter இருக்கா?" "நேத்து தான் தீர்ந்துச்சு." Customer அடுத்த கடைக்கு போயிட்டார். || "Finished Yesterday" || warn
+இன்னொரு பக்கம், யாரும் கேட்காத பொருள் ஆறு மாசமா தூசி பிடிச்சு நிக்குது. || Dead Stock || big
+ரெண்டுக்கும் காரணம் ஒண்ணு தான். கணக்கு மனசுல இருக்கு, sheet-ல இல்ல! || It's in Your Head, Not a Sheet || warn
+வாங்க, எப்படினு பாக்கலாம். || வாங்க, பாக்கலாம் || 
+This is Jeeva, welcome to Galaxy Tech Corner! || Welcome to Galaxy Tech Corner || logo
+[Point | water tank with a red line painted near the bottom]
+வீட்டுல gas cylinder எப்போ book பண்ணுவீங்க? தீர்ந்த பிறகா? || When Do You Book Gas? || big
+இல்ல, கொஞ்சம் இருக்கும்போதே. ஏன்னா வர மூணு நாள் ஆகும்னு தெரியும். அந்த "கொஞ்சம்" தான், reorder level. || That "Little" = Reorder Level || tick
+ஒவ்வொரு பொருளுக்கும் அது எவ்வளவு? கண்டுபிடிக்க மூணு எண் போதும். || Only 3 Numbers || big
+(gap)
+One. ஒரு நாளைக்கு எத்தனை விக்குது? Example, 4. || Daily Sales: 4 || list:1
+(gap)
+Two. Order போட்டா, வர எத்தனை நாள்? 5. || Delivery Days: 5 || list:2
+(gap)
+Three. அவசரத்துக்கு கொஞ்சம் extra. 6. || Safety Stock: 6 || list:3
+(gap)
+4 into 5, 20. அதோட 6. மொத்தம் 26. || 4 × 5 + 6 = 26 || calc:4*5+6=26
+அதாவது, 26 வந்ததும் order போடணும். Zero வந்த பிறகு இல்ல! || At 26, Order. Not at 0! || warn
+[Sheet | glowing grid with one red row]
+இப்போ sheet. Item, இருக்கிற stock, reorder level, status. நாலு columns. || Item, Stock, Level, Status || list
+Status-ல ஒரு சின்ன IF. Stock, level-க்கு கீழ போனா, "ORDER", இல்லனா "OK". || IF Stock ≤ Level → ORDER || flow
+அந்த வார்த்தைக்கு சிவப்பு colour போடுங்க. காலையில sheet-ஐ open பண்ணதும் கண்ணுல அடிக்கும். || ORDER = Red || tick
+[Auto | phone glowing with a small bell on a counter]
+Sheet-ஐ open பண்ணவே மறந்துட்டா? அங்க automation வருது. || Forget to Open It? || big
+n8n-ல மூணு box. காலை ஒன்பது மணி, sheet-ஐ படி, ORDER இருக்கிறதை மட்டும் Telegram-க்கு அனுப்பு. || 9 AM → Read Sheet → Filter → Telegram || flow
+"Oil filter 24 இருக்கு. 50 order போடுங்க. Supplier number இதோ." அவ்வளவு தான்! || "Oil Filter: 24 Left. Order 50" || tick
+Order-ஐ தானா போட விடாதீங்க. Message தானா, முடிவு நீங்க. || Alert is Auto. Order is You || warn
+(gap)
+[Money | stack of coins locked inside a dusty box]
+இப்போ அந்த தூசி பிடிச்ச பொருள். 90 days-ஆ விக்கலனா, அது பொருள் இல்ல, மாட்டிக்கிட்ட பணம். || 90 Days Unsold = Stuck Money || warn
+30 pieces, ஒண்ணு 250 rupees. 30 into 250, 7,500 rupees தூங்குது! || 30 × 250 = Rs 7,500 Asleep || calc:30*250=7500
+Combo-வா போடுங்க, இல்ல குறைச்சு வித்துடுங்க. அந்த பணத்துல, ஓடுற பொருளை வாங்குங்க. || Combo or Discount → Buy Fast Movers || flow
+[Truth | hand tally marks on cardboard next to a grid]
+இது வேலை செய்ய ஒரே ஒரு நிபந்தனை. விக்கும்போது sheet-ல குறைக்கணும். || One Condition: Update Every Sale || warn
+தினமும் முடியலனா, நல்லா விக்கிற 20 items-க்கு மட்டும் ஆரம்பிங்க. பெரும்பாலான sale அதுல தான் இருக்கும். || Start with Your Top 20 || tick
+[Summary | full neat shelf in morning light]
+Daily sales, delivery days, safety stock. || Sales × Days + Safety || flow
+இதோட அடுத்த topic-ஐ, அடுத்த video-ல பாக்கலாம். || Next Topic: Next Video ||
+உங்க கடையில அடிக்கடி தீர்ந்து போற பொருள் எது? Comment-ல சொல்லுங்க. || What Runs Out Most? || big
+[End | finger presses like, share, comment, subscribe one by one]
+Like பண்ணுங்க, share பண்ணுங்க. இதை save பண்ணி வச்சுக்கோங்க, future-ல use ஆகும். || Like, Share, Save || end
+Next என்ன video வேணும்னு comment பண்ணுங்க. Subscribe பண்ணிக்கோங்க. Thank you! || Comment & Subscribe || end

@@ -1,0 +1,48 @@
+# title: AI Receptionist for Clinic & Hotel: Reception வேலை பாதி ஆகுமா? | Tamil
+# desc: Clinic-க்கும், hotel-க்கும் AI எந்த வேலையை எடுக்கலாம், எதை தொடவே கூடாது? ரெண்டு உதாரணம், நேர கணக்கு, முதல் வாரம் plan. Demo-க்கு galaxytechcorner.com
+# short: 1-3,5-14
+# src: https://www.who.int/publications/i/item/9789240029200 ; https://support.google.com/business/answer/3039617
+# cuts: cuts/gtc029.txt
+[Hook | reception bell on a marble counter, three phones glowing]
+ஒரு கையில phone, இன்னொரு கையில key, எதிர்ல அஞ்சு பேர் நிக்கிறாங்க. Reception-ல இருக்கிறவரோட முகத்தை பாருங்க! || 2 Hands, 7 Jobs! || warn
+அவர் வேலையை AI எடுத்துடுமா? இல்ல. ஆனா பாதி சுமையை எடுக்கும். || Not the Job. Half the Load || big
+எந்த பாதியை கொடுக்கணும்? அது தப்பா போனா, ஆபத்து! || Which Half? || warn
+வாங்க, எப்படினு பாக்கலாம். || வாங்க, பாக்கலாம் || 
+This is Jeeva, welcome to Galaxy Tech Corner! || Welcome to Galaxy Tech Corner || logo
+[Rule | two trays, one with papers, one with a warm lamp]
+ஒரே ஒரு rule ஞாபகம் வச்சுக்கோங்க. திரும்ப திரும்ப வர்றது, AI. மனசு சம்பந்தப்பட்டது, மனுஷன். || Repeat = AI. Feelings = Human || compare
+[Clinic | clean clinic corridor with a glowing screen]
+முதல்ல clinic. ஒரு நாளைக்கு 60 calls வருதுனு வச்சுப்போம். || Clinic: 60 Calls a Day || big
+அதுல 40, "doctor இருக்காரா, எத்தனை மணி, appointment வேணும்." இது AI-க்கு. || 40: Time, Doctor, Booking → AI || flow
+ஒரு call 2 minutes. 40 into 2, 80 minutes தினமும் மிச்சம். || 40 × 2 = 80 Minutes || calc:40*2=80
+மீதி 20? "அம்மாவுக்கு மூச்சு திணறுது", "report-ல என்ன இருக்கு?" இது மனுஷனுக்கு மட்டும். || 20: Pain, Reports → Human || warn
+நெஞ்சு வலி, மூச்சு, இரத்தம்-ங்கிற வார்த்தை வந்தா, AI ஒரே ஒரு வேலை தான் பண்ணணும். உடனே மனுஷனுக்கு மாத்தி, 108-ஐ சொல்றது. || Emergency Words → Human + 108 || warn
+மருந்து பேர், அளவு, நோய் பேர். இதை பத்தி AI ஒரு வார்த்தை கூட பேசக்கூடாது. || Never: Medicine, Dose, Diagnosis || warn
+(gap)
+[Hotel | hotel key rack with warm lamp and a suitcase]
+இப்போ hotel. ராத்திரி 11-க்கு ஒரு message. "ரெண்டு பேர், நாளைக்கு, AC room இருக்கா?" || Hotel: 11 PM Enquiry || big
+Reception தூங்கிட்டு இருந்தா, அவர் அடுத்த hotel-க்கு போயிடுவார். || No Reply = Next Hotel || warn
+AI, room list-ஐ பாத்து, விலை சொல்லி, ஒரு photo அனுப்பி, advance link கொடுக்கும். || Check → Price → Photo → Link || flow
+வந்த பிறகு? "WiFi password என்ன? Breakfast எத்தனை மணி?" ஒரு QR room-ல. அதுல எல்லாம் இருக்கும். || QR in the Room || tick
+ஆனா "room சுத்தமா இல்ல"-னு ஒரு message வந்தா? மனுஷன், அஞ்சு நிமிஷத்துல, நேர்ல போகணும். || Complaint → Human, 5 Minutes || warn
+AI மன்னிப்பு கேட்டா, கோபம் கூடும். மனுஷன் கேட்டா, குறையும். || A Human "Sorry" Works || compare
+(gap)
+[Privacy | closed drawer with a small brass lock]
+ரெண்டு இடத்துலயும் ஒரு பொதுவான ஆபத்து. ரகசியம். || Privacy || warn
+"Room 204-ல யார் தங்கியிருக்காங்க?" "அவருக்கு என்ன நோய்?" யார் கேட்டாலும், AI சொல்லவே கூடாது. || Never Reveal Who or What || warn
+இதை நீங்களே கேட்டு test பண்ணுங்க. போலீஸ்னு சொல்லி கேட்டாலும், பதில் "மனுஷன் கிட்ட பேசுங்க" தான்! || Test It Yourself! || tick
+[Week plan | seven small squares, first few glowing]
+முதல் வாரம் எப்படி ஆரம்பிக்கிறது? || Week 1 Plan || big
+நாள் ஒண்ணுல இருந்து மூணு, AI வெறும் கேட்கும். பதிலை staff பாத்து அனுப்புவாங்க. || Day 1-3: Staff Approves || list:1
+நாலுல இருந்து ஏழு, நேரம், விலை மட்டும் தானா. || Day 4-7: Time & Price Only || list:2
+அப்புறம் தான் booking. || Then Booking || list:3
+(gap)
+[Staff | cup of tea steaming beside the bell]
+உங்க reception staff-ஐ முதல் நாளே கூப்பிட்டு சொல்லுங்க. "உங்க வேலை போகாது. Phone குறையும். வர்றவங்க முகத்தை பாத்து பேசலாம்." || "Fewer Calls, More Faces" || tick
+[Summary | calm reception desk with one glowing bell]
+திரும்ப வர்றது AI-க்கு, மனசு மனுஷனுக்கு. || Repeat → AI, Heart → Human || flow
+இதோட அடுத்த topic-ஐ, அடுத்த video-ல பாக்கலாம். || Next Topic: Next Video ||
+நீங்க AI-ஓட பேசி room book பண்ணுவீங்களா? ஆமாவா, இல்லயா? || Would You Book with an AI? || big
+[End | finger presses like, share, comment, subscribe one by one]
+Like பண்ணுங்க, share பண்ணுங்க. இதை save பண்ணி வச்சுக்கோங்க, future-ல use ஆகும். || Like, Share, Save || end
+Next என்ன video வேணும்னு comment பண்ணுங்க. Subscribe பண்ணிக்கோங்க. Thank you! || Comment & Subscribe || end

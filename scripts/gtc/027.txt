@@ -1,0 +1,58 @@
+# title: Website Cost in India: Quotation உள்ள என்ன இருக்கு? | Tamil
+# desc: ஒருத்தர் 5,000, இன்னொருத்தர் 50,000. ஏன் இவ்வளவு வித்தியாசம்? Quotation-ல கேட்க வேண்டிய 7 கேள்வி, வருஷ செலவு, மறைஞ்ச கட்டணம். உங்க quotation-ஐ free-ஆ பாத்து சொல்றோம்: galaxytechcorner.com
+# short: 1-3,5-15
+# src: https://www.registry.in/ ; https://web.dev/learn/performance
+# cuts: cuts/gtc027.txt
+[Hook | two plain papers on a desk, one thin and one thick]
+ஒருத்தர் சொல்றார், website 5,000 rupees. இன்னொருத்தர், 50,000! || Rs 5,000 or Rs 50,000? || big
+முதல் ஆள் ஏமாத்துறாரா? ரெண்டாவது ஆள் கொள்ளை அடிக்கிறாரா? || Who is Cheating? || warn
+ரெண்டுமே இல்லாம இருக்கலாம். அவங்க விக்கிறது வேற வேற பொருள்! || Maybe Neither. Different Things! || tick
+வாங்க, எப்படினு பாக்கலாம். || வாங்க, பாக்கலாம் || 
+This is Jeeva, welcome to Galaxy Tech Corner! || Welcome to Galaxy Tech Corner || logo
+[House | ready made tent beside a brick house]
+"வீடு கட்ட எவ்வளவு?"-னு கேட்டா, என்ன பதில் வரும்? எத்தனை room-னு திரும்ப கேட்பாங்க. || "How Much for a House?" || big
+Website-ம் அதே தான். மூணு அளவு இருக்கு. || 3 Sizes || big
+(gap)
+Size 1. ஒரே page. நீங்க யாரு, என்ன பண்றீங்க, phone. ஒரு visiting card மாதிரி. || One Page = Visiting Card || list:1
+(gap)
+Size 2. அஞ்சாறு pages. Services, photos, reviews, enquiry form. || 5-6 Pages = Small Office || list:2
+(gap)
+Size 3. Order, payment, login. இது website இல்ல, ஒரு software. || Order, Payment, Login = Software || list:3
+(gap)
+அதனால முதல்ல உங்க அளவை முடிவு பண்ணுங்க. அப்புறம் விலை கேளுங்க. || First Size, Then Price || tick
+[Seven | seven small keys on a ring]
+இப்போ quotation-ஐ எடுங்க. இந்த 7 questions-க்கு பதில் இருக்கா? || 7 Questions || big
+(gap)
+One. Domain யார் பேர்ல? || 1. Domain in Whose Name? || list:1
+(gap)
+Two. எழுத்தும் photos-ம் யார் கொடுக்கணும்? || 2. Who Writes the Text? || list:2
+(gap)
+Three. Phone-ல சரியா தெரியுமா? || 3. Works on Phones? || list:3
+(gap)
+Four. எத்தனை தடவை மாத்தி தருவாங்க? || 4. How Many Changes? || list:4
+(gap)
+Five. எந்த தேதியில முடியும்? || 5. Which Date? || list:5
+(gap)
+Six. ரெண்டாவது வருஷம் எவ்வளவு? || 6. Second Year Cost? || list:6
+(gap)
+Seven. நாளைக்கு நான் வேற ஆள் கிட்ட போனா, எல்லாத்தையும் கொடுப்பீங்களா? || 7. Can I Leave with Everything? || list:7
+(gap)
+ஏழாவது கேள்விக்கு தயங்கினா, அங்கயே எழுந்து வாங்க! || Hesitates at No. 7? Walk Away! || warn
+[Real cost | iceberg shape made of coins]
+இப்போ உண்மையான கணக்கு. ஒருத்தர் 5,000-க்கு பண்றார். ஆனா வருஷம் 6,000 கட்டணும். || Rs 5,000 + 6,000 a Year || 
+3 years-க்கு? 5,000 plus 2 into 6,000. 17,000. || 5,000 + 2 × 6,000 = Rs 17,000 || calc:5000+2*6000=17000
+இன்னொருத்தர் 12,000, வருஷம் 2,000. 12,000 plus 2 into 2,000. 16,000! || 12,000 + 2 × 2,000 = Rs 16,000 || calc:12000+2*2000=16000
+பாத்தீங்களா? மலிவா தெரிஞ்சது, மூணு வருஷத்துல விலை அதிகம்! || Cheap Became Costly! || warn
+(gap)
+[Payment | three stepping stones with a coin on each]
+பணத்தை மொத்தமா கொடுக்காதீங்க. 40 percent ஆரம்பத்துல, 40 design பிடிச்சதும், 20 முடிஞ்சு உங்க கைக்கு வந்ததும். || 40% → 40% → 20% || flow
+"Unlimited pages, lifetime free"-னு எழுதியிருந்தா? யாரோட lifetime-னு கேளுங்க! || "Lifetime Free" = Whose Life? || warn
+[DIY | small toolbox beside a laptop]
+பணமே இல்லனா? Google Business Profile free. ஒரு page website-ஐ நீங்களே free tool-ல பண்ணலாம். அதுல இருந்து ஆரம்பிங்க. || No Budget? Start Free || tick
+[Summary | one signed paper and a key on a clean desk]
+அளவு, ஏழு கேள்வி, மூணு வருஷ கணக்கு. || Size + 7 Questions + 3-Year Cost || flow
+இதோட அடுத்த topic-ஐ, அடுத்த video-ல பாக்கலாம். || Next Topic: Next Video ||
+உங்க கிட்ட ஒரு quotation இருக்கா? பேரை மறைச்சுட்டு, விலையை comment-ல போடுங்க. பாத்து சொல்றேன். || Comment Your Quote || big
+[End | finger presses like, share, comment, subscribe one by one]
+Like பண்ணுங்க, share பண்ணுங்க. இதை save பண்ணி வச்சுக்கோங்க, future-ல use ஆகும். || Like, Share, Save || end
+Next என்ன video வேணும்னு comment பண்ணுங்க. Subscribe பண்ணிக்கோங்க. Thank you! || Comment & Subscribe || end

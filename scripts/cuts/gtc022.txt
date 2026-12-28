@@ -1,0 +1,21 @@
+# title: Low Stock Alert: Stock தீர்றதுக்கு முன்னாடியே Message! #Shorts
+# full: gtc/022
+[Hook | empty shelf gap between full rows of boxes]
+"அண்ணா, அந்த filter இருக்கா?" "நேத்து தான் தீர்ந்துச்சு." Customer அடுத்த கடைக்கு போயிட்டார். || "Finished Yesterday" || warn
+இன்னொரு பக்கம், யாரும் கேட்காத பொருள் ஆறு மாசமா தூசி பிடிச்சு நிக்குது. || Dead Stock || big
+ரெண்டுக்கும் காரணம் ஒண்ணு தான். கணக்கு மனசுல இருக்கு, sheet-ல இல்ல! || It's in Your Head, Not a Sheet || warn
+[Point | water tank with a red line painted near the bottom]
+வீட்டுல gas cylinder எப்போ book பண்ணுவீங்க? தீர்ந்த பிறகா? || When Do You Book Gas? || big
+இல்ல, கொஞ்சம் இருக்கும்போதே. ஏன்னா வர மூணு நாள் ஆகும்னு தெரியும். அந்த "கொஞ்சம்" தான், reorder level. || That "Little" = Reorder Level || tick
+ஒவ்வொரு பொருளுக்கும் அது எவ்வளவு? கண்டுபிடிக்க மூணு எண் போதும். || Only 3 Numbers || big
+One. ஒரு நாளைக்கு எத்தனை விக்குது? Example, 4. || Daily Sales: 4 || list:1
+Two. Order போட்டா, வர எத்தனை நாள்? 5. || Delivery Days: 5 || list:2
+Three. அவசரத்துக்கு கொஞ்சம் extra. 6. || Safety Stock: 6 || list:3
+4 into 5, 20. அதோட 6. மொத்தம் 26. || 4 × 5 + 6 = 26 || calc:4*5+6=26
+அதாவது, 26 வந்ததும் order போடணும். Zero வந்த பிறகு இல்ல! || At 26, Order. Not at 0! || warn
+[Sheet | glowing grid with one red row]
+இப்போ sheet. Item, இருக்கிற stock, reorder level, status. நாலு columns. || Item, Stock, Level, Status || list
+Status-ல ஒரு சின்ன IF. Stock, level-க்கு கீழ போனா, "ORDER", இல்லனா "OK". || IF Stock ≤ Level → ORDER || flow
+[End | the full video itself: thumbnail, title, channel logo, a finger opens it; then like, share, save]
+இதோட மீதி, full video-ல இருக்கு. நம்ம YouTube channel, Galaxy Tech Corner-ல போய் பாருங்க! || முழு வீடியோ: Galaxy Tech Corner || fullvid
+Like பண்ணுங்க, share பண்ணுங்க, save பண்ணி வச்சுக்கோங்க. || Like, Share, Save || end

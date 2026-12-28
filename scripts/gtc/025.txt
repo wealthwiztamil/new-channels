@@ -1,0 +1,52 @@
+# title: Invoice Payment Reminder: பாக்கி பணம் கேக்கணுமா? Automation கேக்கும் | Tamil
+# desc: பணம் கேட்க கூச்சம், கேட்கலனா நஷ்டம். உறவு கெடாம கேட்கிற 4 messages, எந்த நாள் எது, cash flow கணக்கு, MSME 45 நாள் விதி. Setup-க்கு galaxytechcorner.com
+# short: 1-3,5-15
+# src: https://samadhaan.msme.gov.in/ ; https://docs.n8n.io/integrations/builtin/core-nodes/n8n-nodes-base.scheduletrigger/
+# cuts: cuts/gtc025.txt
+[Hook | stack of unpaid bills under a glass weight]
+வேலை முடிச்சு ரெண்டு மாசம் ஆச்சு. பணம் வரல. Phone எடுக்கிறீங்க, கீழ வைக்கிறீங்க. || Pick Up, Put Down... || big
+"கேட்டா தப்பா நினைப்பாரோ?" அவர் ஒருவேளை மறந்தே போயிருக்கலாம்! || Maybe He Just Forgot! || warn
+உங்க உறவும் கெடாம, பணமும் வர, 4 messages இருக்கு. || 4 Polite Messages || tick
+வாங்க, எப்படினு பாக்கலாம். || வாங்க, பாக்கலாம் || 
+This is Jeeva, welcome to Galaxy Tech Corner! || Welcome to Galaxy Tech Corner || logo
+[Why | river with a small dam, dry field below]
+முதல்ல இது ஏன் ஆபத்துனு பாக்கலாம். லாபம் இருக்கு, ஆனா கையில பணம் இல்ல. || Profit, but No Cash || warn
+5 customers, ஒவ்வொருத்தர் கிட்டயும் 20,000 rupees பாக்கி. 5 into 20,000, 1 lakh! || 5 × 20,000 = Rs 1,00,000 || calc:5*20000=100000
+அந்த 1 lakh-ஐ நீங்க கடன் வாங்கினா, மாசம் 1.5 percent வட்டி. 1,500 rupees! || 1,00,000 × 1.5% = Rs 1,500 a Month || calc:100000*0.015=1500
+அதாவது அவரோட தாமதத்துக்கு, வட்டி கட்டுறது நீங்க. || You Pay for His Delay! || warn
+[Messages | four envelopes in a row, growing bolder in colour]
+இப்போ அந்த 4 messages. || The 4 Messages || big
+(gap)
+Message 1. கட்ட வேண்டிய நாளுக்கு 3 days முன்னாடி. "Invoice 104, வெள்ளிக்கிழமை due. Payment link இதோ." || 3 Days Before: A Note || list:1
+(gap)
+இது நிறைய பேர் விடுற message. ஆனா இதுலயே பாதி பணம் வந்துடும்! || Most People Skip This! || tick
+(gap)
+Message 2. அந்த நாள் அன்னைக்கு. "இன்னைக்கு due date, sir. ஏதாவது உதவி வேணுமா?" || Due Day: "Need Any Help?" || list:2
+(gap)
+Message 3. 7 days தாண்டி. "Payment இன்னும் வரல. Invoice-ல ஏதாவது பிரச்சனையா? எந்த தேதியில எதிர்பார்க்கலாம்?" || Day 7: "Which Date?" || list:3
+(gap)
+அந்த கடைசி கேள்வி தான் ரகசியம். தேதி கேட்டா, அவர் ஒரு வாக்கு கொடுக்கிறார். || Ask for a Date = A Promise || tick
+(gap)
+Message 4. 15 days தாண்டி. இது message இல்ல. நீங்களே call பண்ணுங்க. || Day 15: Call Yourself || list:4
+(gap)
+[Auto | sheet grid with dates turning amber and red]
+தானா எப்படி? Sheet-ல invoice, due date, paid. தினமும் காலையில n8n அந்த தேதியை பாக்கும். || Invoice, Due Date, Paid || flow
+Paid-னு இருந்தா, ஒரு message கூட போகாது. இது கட்டாயம்! || Paid = Stop! || warn
+கட்டினவர் கிட்ட திரும்ப கேட்கிறது, கேட்காம இருக்கிறதை விட மோசம். || Asking a Paid Customer = Worst || warn
+[Easy pay | glowing link chain leading to a coin]
+இன்னொரு tip. Message-லயே payment link வைங்க. Account number தேட வச்சா, "அப்புறம்"-னு விட்டுடுவார். || Put the Payment Link Inside || tick
+(gap)
+[Before | signed paper and pen before a tool box]
+ஆனா உண்மையான தீர்வு, வேலை ஆரம்பிக்கிறதுக்கு முன்னாடி இருக்கு. || The Real Fix: Before the Work || big
+50 percent advance, 30 percent வேலை நடுவுல, 20 percent முடிஞ்சதும். || 50% → 30% → 20% || flow
+அப்போ பாக்கி மாட்டினாலும், அஞ்சுல ஒரு பங்கு தான். || Only 20% at Risk || tick
+[Law | old brass scale beside a small workshop model]
+நீங்க Udyam பதிவு பண்ணின சின்ன business-ஆ? வாங்கினவர் ஒப்பந்தம் இருந்தாலும், அதிகபட்சம் 45 days-க்குள்ள கட்டணும்னு சட்டம் இருக்கு. || MSME Rule: Max 45 Days || big
+கட்டலனா, MSME Samadhaan-னு அரசோட website-ல புகார் கொடுக்கலாம். இது கடைசி வழி. உங்க CA கிட்ட ஒரு தடவை கேளுங்க. || Last Step: MSME Samadhaan || tick
+[Summary | cleared desk with one paid stamp shape]
+முன்னாடி, அன்னைக்கு, ஏழாம் நாள், அப்புறம் call. || Before → Due Day → Day 7 → Call || flow
+இதோட அடுத்த topic-ஐ, அடுத்த video-ல பாக்கலாம். || Next Topic: Next Video ||
+இப்பவே ஒருத்தருக்கு, "எந்த தேதியில எதிர்பார்க்கலாம்?"-னு கேளுங்க. || Ask One Person Now || big
+[End | finger presses like, share, comment, subscribe one by one]
+Like பண்ணுங்க, share பண்ணுங்க. இதை save பண்ணி வச்சுக்கோங்க, future-ல use ஆகும். || Like, Share, Save || end
+Next என்ன video வேணும்னு comment பண்ணுங்க. Subscribe பண்ணிக்கோங்க. Thank you! || Comment & Subscribe || end

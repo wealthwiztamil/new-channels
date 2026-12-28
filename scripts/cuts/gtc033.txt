@@ -1,0 +1,20 @@
+# title: Excel with AI: 2 மணி நேர வேலை, 5 நிமிஷத்துல! #Shorts
+# full: gtc/033
+[Hook | huge messy grid of numbers under a tired desk lamp]
+1,200 வரி sales sheet. "எந்த ஊர்ல அதிகம் வித்துச்சு?" Boss பத்து நிமிஷத்துல கேட்கிறார். || 1,200 Rows. 10 Minutes! || warn
+ஒவ்வொண்ணா எண்ண ஆரம்பிச்சா, ரெண்டு மணி நேரம். || By Hand: 2 Hours || big
+Formula தெரியாது. ஆனா தமிழ்ல கேட்க தெரியுமா? அது போதும்! || Can You Ask in Tamil? Enough! || tick
+[Ask | cook reading an order slip in a kitchen]
+AI-க்கு உங்க sheet தெரியாது. அதனால ஒரு order slip மாதிரி சொல்லணும். மூணு விஷயம். || Like an Order Slip || big
+One. எந்த column-ல என்ன இருக்கு. "A-ல ஊர், B-ல தேதி, C-ல amount." || What is in Each Column || list:1
+Two. என்ன வேணும். "ஒவ்வொரு ஊருக்கும் மொத்த amount." || What You Want || list:2
+Three. எங்க use பண்றீங்க. "Google Sheets." Excel-க்கும் இதுக்கும் சில இடத்துல வித்தியாசம் இருக்கு. || Excel or Google Sheets || list:3
+முழு sheet-ஐ ஒட்ட வேண்டாம். தலைப்பும், ரெண்டு வரி போலி data-வும் போதும். || Headings + 2 Fake Rows || tick
+[Four jobs | four small machines on a bench]
+இப்போ உண்மையான 4 jobs. || 4 Real Jobs || big
+Job 1. ஊர் வாரியா மொத்தம். AI கொடுக்கிறது, SUMIFS. Tiruppur மட்டும் கூட்டு-னு அர்த்தம். || SUMIFS: Add Only Tiruppur || list:1
+Job 2. பேரை சரி பண்றது. "RAVI  kumar"-னு அசிங்கமா இருக்கிறதை, அழகா மாத்தும். TRIM, PROPER. || TRIM + PROPER: Clean Names || list:2
+Job 3. ஒரே customer ரெண்டு தடவை இருக்காரா? COUNTIF வச்சு, சிவப்பு colour. || COUNTIF: Find Duplicates || list:3
+[End | the full video itself: thumbnail, title, channel logo, a finger opens it; then like, share, save]
+இதோட மீதி, full video-ல இருக்கு. நம்ம YouTube channel, Galaxy Tech Corner-ல போய் பாருங்க! || முழு வீடியோ: Galaxy Tech Corner || fullvid
+Like பண்ணுங்க, share பண்ணுங்க, save பண்ணி வச்சுக்கோங்க. || Like, Share, Save || end

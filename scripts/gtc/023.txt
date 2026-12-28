@@ -1,0 +1,48 @@
+# title: Google Review Automation: Review கேக்க கூச்சமா? | Tamil
+# desc: வேலை முடிஞ்ச ஒரு மணி நேரத்துல, customer-க்கு review link தானா போகும். சரியான நேரம், copy பண்ற message, Google rules, மோசமான review-க்கு பதில். Setup-க்கு galaxytechcorner.com
+# short: 1-3,5-15
+# src: https://support.google.com/business/answer/3474122 ; https://support.google.com/contributionpolicy/answer/7400114
+# cuts: cuts/gtc023.txt
+[Hook | shop door closing, five dim stars above it]
+Customer சந்தோஷமா கிளம்புறார். "சார், ஒரு review..."-னு வாய் வரைக்கும் வருது. கூச்சம். விட்டுடுறீங்க. || "Sir, One Review..." || big
+கோபமா போனவர்? அவரை யாரும் கேட்கவே இல்ல. அவரே போய் one star கொடுத்துடுவார்! || Angry Ones Review by Themselves! || warn
+அதனால உங்க rating உண்மையை சொல்லல. அதை சரி பண்ண, ஒரு message போதும். || One Message Fixes It || tick
+வாங்க, எப்படினு பாக்கலாம். || வாங்க, பாக்கலாம் || 
+This is Jeeva, welcome to Galaxy Tech Corner! || Welcome to Galaxy Tech Corner || logo
+[Timing | hourglass with golden sand, almost full]
+முதல் ரகசியம், நேரம். || Secret 1: Timing || big
+Hotel-ல சாப்பிட்ட உடனே நல்லா இருக்கு. மூணு நாள் கழிச்சு கேட்டா, என்ன சாப்பிட்டோம்னே ஞாபகம் இருக்காது! || 3 Days Later = Forgotten || warn
+வேலை முடிஞ்சு, ஒரு மணி நேரத்துல இருந்து அன்னைக்கு சாயங்காலத்துக்குள்ள. அது தான் சரியான நேரம். || Within 1 Hour to Same Evening || tick
+[Link | short glowing chain linking a phone to a star]
+இரண்டாவது, link. "Google-ல போய் தேடி போடுங்க"-னு சொன்னா, யாரும் போட மாட்டாங்க. || Secret 2: Direct Link || big
+உங்க Business Profile-ல "Ask for reviews"-ஐ தொட்டா, ஒரு link வரும். அதை தொட்டதும், நேரா stars வந்து நிக்கும். || Business Profile → Ask for Reviews → Link || flow
+[Message | small handwritten style card on a wooden table]
+மூணாவது, வார்த்தை. இதை அப்படியே எடுத்துக்கோங்க. || Secret 3: The Words || big
+"வணக்கம் Ravi sir. இன்னைக்கு உங்க AC service முடிஞ்சுது. குளிர்ச்சி நல்லா வருதா?" || "Is the Cooling Good Now?" || flow
+அவர் "நல்லா இருக்கு"-னு சொன்னதும், அடுத்த message. "ரொம்ப சந்தோஷம். ஒரு நிமிஷம் இருந்தா, இங்க எழுதுங்க. புதுசா வர்றவங்களுக்கு உதவும்." || "It Helps New Customers" || tick
+Star கேட்கல, உதவி கேட்டிருக்கோம். வித்தியாசம் புரியுதா? || Ask for Help, Not Stars || compare
+(gap)
+[Auto | three glowing boxes linked by a line, last one a star]
+இப்போ தானா. Sheet-ல status "Done"-னு மாறினதும், ஒரு மணி நேரம் காத்திரு, message அனுப்பு. || Done → Wait 1 Hour → Message || flow
+ஒரு வேலைக்கு ஒரே ஒரு தடவை. திரும்ப திரும்ப கேட்டா, அது தொல்லை. || Only Once per Job || warn
+[Rules | red card on a green field]
+Google-ஓட rules-ஐ மறக்காதீங்க. || Google's Rules || warn
+Review-க்கு discount, gift கொடுக்கக்கூடாது. || No Gift for a Review || list:1
+சந்தோஷமா இருக்கிறவங்களை மட்டும் தேர்ந்தெடுத்து கேட்கக்கூடாது. எல்லாருக்கும் ஒரே மாதிரி link போகணும். || Don't Pick Only Happy Ones || list:2
+போலி account வேண்டவே வேண்டாம். || No Fake Accounts || list:3
+அப்போ முதல் message எதுக்கு? பிரச்சனை இருந்தா, அதை உடனே சரி பண்ண. Link எல்லாருக்கும் உண்டு. || First Message = Fix Problems || tick
+(gap)
+[Bad review | single cracked star with warm light behind]
+One star வந்துடுச்சா? பதிலுக்கு நாலு வரி போதும். || Got 1 Star? || big
+"மன்னிக்கணும் sir. அன்னைக்கு late ஆனது எங்க தப்பு. உங்களை இன்னைக்கே கூப்பிடுறேன். சரி பண்ணி தர்றோம்." || Sorry → Own It → Fix It || flow
+சண்டை போட்டா, நீங்க ஜெயிச்சாலும் தோல்வி தான். படிக்கிறவங்க உங்க குணத்தை தான் பாப்பாங்க. || Readers Judge You || warn
+[Math | small stone being added to a balance]
+ஒரு கணக்கு. 10 reviews, சராசரி 4. மொத்தம் 40 stars. இன்னும் பத்து five star வந்தா? 40 plus 50, 90. || 10 × 4 + 10 × 5 = 90 || calc:10*4+10*5=90
+90 divided by 20, 4.5. பத்து நல்ல பதில், கடையோட முகத்தையே மாத்திடும்! || 90 ÷ 20 = 4.5 || calc:90/20=4.5
+[Summary | five bright stars over an open shop door]
+நேரம், link, வார்த்தை. மூணும் சரியா இருந்தா, கூச்சம் தேவையே இல்ல. || Timing + Link + Words || flow
+இதோட அடுத்த topic-ஐ, அடுத்த video-ல பாக்கலாம். || Next Topic: Next Video ||
+கடைசியா வந்த ஒரு customer-க்கு இன்னைக்கே அனுப்புங்க. என்ன பதில் வந்துச்சு? || Send One Today || big
+[End | finger presses like, share, comment, subscribe one by one]
+Like பண்ணுங்க, share பண்ணுங்க. இதை save பண்ணி வச்சுக்கோங்க, future-ல use ஆகும். || Like, Share, Save || end
+Next என்ன video வேணும்னு comment பண்ணுங்க. Subscribe பண்ணிக்கோங்க. Thank you! || Comment & Subscribe || end

@@ -1,0 +1,61 @@
+# title: Excel with AI: 2 மணி நேர வேலை, 5 நிமிஷத்துல! | Tamil
+# desc: Formula தெரியாதா? பரவாயில்ல. AI கிட்ட எப்படி கேட்கிறது, 4 உண்மையான வேலை, தப்பு கண்டுபிடிக்கிற 3 test. Excel, Google Sheets ரெண்டுக்கும். Formula: =SUMIFS(C:C,A:A,"Tiruppur") . Training வேணும்னா galaxytechcorner.com
+# short: 1-3,5-14
+# src: https://support.microsoft.com/en-us/office/sumifs-function-c9e748f5-7ea7-455d-9406-611cebce642b ; https://support.google.com/docs/answer/3238496
+# cuts: cuts/gtc033.txt
+[Hook | huge messy grid of numbers under a tired desk lamp]
+1,200 வரி sales sheet. "எந்த ஊர்ல அதிகம் வித்துச்சு?" Boss பத்து நிமிஷத்துல கேட்கிறார். || 1,200 Rows. 10 Minutes! || warn
+ஒவ்வொண்ணா எண்ண ஆரம்பிச்சா, ரெண்டு மணி நேரம். || By Hand: 2 Hours || big
+Formula தெரியாது. ஆனா தமிழ்ல கேட்க தெரியுமா? அது போதும்! || Can You Ask in Tamil? Enough! || tick
+வாங்க, எப்படினு பாக்கலாம். || வாங்க, பாக்கலாம் || 
+This is Jeeva, welcome to Galaxy Tech Corner! || Welcome to Galaxy Tech Corner || logo
+[Ask | cook reading an order slip in a kitchen]
+AI-க்கு உங்க sheet தெரியாது. அதனால ஒரு order slip மாதிரி சொல்லணும். மூணு விஷயம். || Like an Order Slip || big
+(gap)
+One. எந்த column-ல என்ன இருக்கு. "A-ல ஊர், B-ல தேதி, C-ல amount." || What is in Each Column || list:1
+(gap)
+Two. என்ன வேணும். "ஒவ்வொரு ஊருக்கும் மொத்த amount." || What You Want || list:2
+(gap)
+Three. எங்க use பண்றீங்க. "Google Sheets." Excel-க்கும் இதுக்கும் சில இடத்துல வித்தியாசம் இருக்கு. || Excel or Google Sheets || list:3
+(gap)
+முழு sheet-ஐ ஒட்ட வேண்டாம். தலைப்பும், ரெண்டு வரி போலி data-வும் போதும். || Headings + 2 Fake Rows || tick
+[Four jobs | four small machines on a bench]
+இப்போ உண்மையான 4 jobs. || 4 Real Jobs || big
+(gap)
+Job 1. ஊர் வாரியா மொத்தம். AI கொடுக்கிறது, SUMIFS. Tiruppur மட்டும் கூட்டு-னு அர்த்தம். || SUMIFS: Add Only Tiruppur || list:1
+(gap)
+Job 2. பேரை சரி பண்றது. "RAVI  kumar"-னு அசிங்கமா இருக்கிறதை, அழகா மாத்தும். TRIM, PROPER. || TRIM + PROPER: Clean Names || list:2
+(gap)
+Job 3. ஒரே customer ரெண்டு தடவை இருக்காரா? COUNTIF வச்சு, சிவப்பு colour. || COUNTIF: Find Duplicates || list:3
+(gap)
+Job 4. வேற sheet-ல இருக்கிற விலையை, item பேரை வச்சு கொண்டு வர்றது. XLOOKUP. || XLOOKUP: Bring the Price || list:4
+(gap)
+பேரை மனப்பாடம் பண்ண வேண்டாம். என்ன வேணும்னு சொல்ல தெரிஞ்சா போதும். || No Need to Memorise || tick
+[Error | red broken cell in a glowing grid]
+Error வந்துச்சா? அப்படியே copy பண்ணி AI-க்கு கொடுங்க. "இது வந்துச்சு, சரி பண்ணு." || Error? Paste It Back || flow
+பெரும்பாலும் காரணம், number எழுத்தா இருக்கிறது, இல்ல ஒரு space அதிகமா இருக்கிறது. || Usually: Text Numbers, Extra Space || tick
+(gap)
+[Check | two scales comparing the same weight]
+இப்போ ரொம்ப முக்கியமான பகுதி. AI formula தப்பா இருந்தா? Boss கிட்ட நிக்கிறது நீங்க! || What If It's Wrong? || warn
+3 tests. || 3 Tests || big
+(gap)
+Test 1. ஒரு ஊரை மட்டும் கையால கூட்டி பாருங்க. ஒத்துப்போகுதா? || Add One Town by Hand || list:1
+(gap)
+Test 2. எல்லா ஊரோட total-ஐயும் கூட்டினா, மொத்த sales வரணும். || All Towns = Grand Total || list:2
+(gap)
+உதாரணம். 42,000 plus 35,000 plus 23,000. 1 lakh. Sheet-ஓட மொத்தமும் 1 lakh-னா, pass! || 42,000 + 35,000 + 23,000 = 1,00,000 || calc:42000+35000+23000=100000
+(gap)
+Test 3. புதுசா ஒரு வரி சேருங்க. Total மாறுதா? || Add a Row. Does It Change? || list:3
+(gap)
+[Copy | original file with a second copy glowing behind]
+ஒரு பழக்கம். எதையும் ஆரம்பிக்கிறதுக்கு முன்னாடி, sheet-ஐ duplicate பண்ணுங்க. Original-ஐ தொடவே கூடாது. || Duplicate First! || warn
+[Time | clock hands folding from two hours to five minutes]
+நேரம் எவ்வளவு மிச்சம்? 120 minutes வேலை 5 ஆச்சு. வாரம் ஒரு தடவை. 115 into 52, divided by 60. || 115 × 52 ÷ 60 = 99.7 Hours || calc:115*52/60=99.7
+வருஷத்துக்கு கிட்டத்தட்ட 100 hours! || 100 Hours a Year! || big
+[Summary | neat small table glowing on a clean desk]
+Column சொல்லு, வேலை சொல்லு, test பண்ணு. || Columns → Job → Test || flow
+இதோட அடுத்த topic-ஐ, அடுத்த video-ல பாக்கலாம். || Next Topic: Next Video ||
+உங்களை ரொம்ப கஷ்டப்படுத்துற Excel வேலை எது? Comment-ல தமிழ்ல எழுதுங்க. Formula எழுதி தர்றேன். || Write It in Tamil. I'll Give the Formula || big
+[End | finger presses like, share, comment, subscribe one by one]
+Like பண்ணுங்க, share பண்ணுங்க. இதை save பண்ணி வச்சுக்கோங்க, future-ல use ஆகும். || Like, Share, Save || end
+Next என்ன video வேணும்னு comment பண்ணுங்க. Subscribe பண்ணிக்கோங்க. Thank you! || Comment & Subscribe || end

@@ -1,0 +1,24 @@
+# title: Business Automation Plan: 90 நாள்ல முழு Business Automation #Shorts
+# full: gtc/030
+[Hook | tangled ball of wires on a wooden table]
+இருபது apps, பத்து password, அஞ்சு sheet. எல்லாம் இருக்கு. ஆனா வேலை மட்டும் குறையல! || 20 Apps, Same Work! || warn
+தப்பு tool-ல இல்ல. வரிசையில! || Wrong Order! || big
+90 days. வாரத்துக்கு ஒரே ஒரு வேலை. அது போதும். || 90 Days, 1 Job a Week || tick
+[Order | house foundation, then walls, then lamp]
+வீடு கட்டும்போது முதல்ல light மாட்டுவீங்களா? இல்ல. Foundation, சுவர், அப்புறம் light. || Foundation → Walls → Light || flow
+AI-ங்கிறது light. நிறைய பேர் அதுல ஆரம்பிக்கிறாங்க! || AI is the Light, Not the Base || warn
+[Month one | clean notebook with a simple hand drawn chart]
+முதல் 30 days. எழுதுற மாசம். || Days 1-30: WRITE || big
+Week 1. உங்க ஒரு நாளை எழுதுங்க. ஒவ்வொரு வேலைக்கும், எவ்வளவு நேரம்? || List Every Task + Time || list:1
+Week 2. Customer list, ஒரே sheet-ல. || One Customer Sheet || list:2
+Week 3. அடிக்கடி வர்ற 10 questions, அதோட பதில். || 10 Common Answers || list:3
+Week 4. எதை முதல்ல மாத்தணும்னு தேர்ந்தெடுக்கிறது. || Choose the First Target || list:4
+எப்படி தேர்ந்தெடுக்கிறது? ஒரு கணக்கு. நேரம் into தடவை. || Time × Times || big
+Invoice எழுத 10 minutes, மாசம் அறுபது தடவை. 600 minutes, 10 hours! || 10 × 60 ÷ 60 = 10 Hours || calc:10*60/60=10
+Salary போட 2 hours, மாசம் ஒரு தடவை. அது 2 தான். அப்போ எது முதல்ல? Invoice! || Invoice First! || tick
+[Month two | two glowing gears coming together]
+அடுத்த 30 days. இணைக்கிற மாசம். || Days 31-60: CONNECT || big
+Week 5. Enquiry வந்தா, உடனே ஒரு reply. || Instant Reply || list:5
+[End | the full video itself: thumbnail, title, channel logo, a finger opens it; then like, share, save]
+இதோட மீதி, full video-ல இருக்கு. நம்ம YouTube channel, Galaxy Tech Corner-ல போய் பாருங்க! || முழு வீடியோ: Galaxy Tech Corner || fullvid
+Like பண்ணுங்க, share பண்ணுங்க, save பண்ணி வச்சுக்கோங்க. || Like, Share, Save || end

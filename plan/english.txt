@@ -140,18 +140,18 @@
 19 App or website: where to spend first?
 20 7 tests before you launch an AI agent
 21 Prompt writing: 5 parts of a good prompt
-22 A message before stock runs out: reorder alert
-23 Shy to ask for a Google review? Let automation ask
-24 30 days of social posts in 1 hour
-25 Asking for pending money: invoice reminders
-26 A chatbot on your website: how, and what cost?
-27 What does a website cost? Inside a quotation
-28 AI for a tuition centre: fees, attendance, messages
-29 AI for a clinic or hotel reception
-30 Automate your business in 90 days: the full plan
-31 AI that turns voice notes into meeting notes
-32 Is it safe to give customer data to AI? 5 rules
-33 AI in Excel: 2 hours of work in 5 minutes
+22 Low stock alert before you run out
+23 Google reviews without the awkward ask
+24 30 posts in one hour with AI
+25 Payment reminders that keep the friendship
+26 Website chatbot: which kind, what cost?
+27 What is inside a website quotation?
+28 Tuition centre: fees, attendance, messages
+29 AI at the reception: clinic and hotel
+30 90 day automation plan
+31 Voice notes into meeting notes
+32 Customer data and AI: 5 rules
+33 Excel with AI: 2 hours into 5 minutes
 34 Logo and poster with AI: any copyright trouble?
 35 Why is your website slow? 5 reasons
 36 Google first page: what SEO really is
@@ -300,18 +300,18 @@
 20 Where did the water of Mars go?
 21 Life without sunlight: deep sea vents
 22 Giant squid: is the Kraken real?
-23 Such a big universe. Where is everyone? Fermi paradox
-24 A lake under 4 km of ice: Vostok
-25 9 people, one snow mountain, one night: Dyatlov Pass
-26 1908: a whole forest fell. Tunguska
+23 Fermi paradox: where is everybody?
+24 Meditation: what happens in the brain?
+25 Dyatlov Pass: nine hikers, one night
+26 Tunguska 1908: a forest falls in a second
 27 The book nobody can read: Voynich
-28 A computer 2,000 years ago? Antikythera
-29 Drawings seen only from the sky: Nazca lines
-30 MH370: what does the official report say?
-31 Is there a place where time runs slow?
-32 The ship unseen for 100 years: Endurance
-33 What is inside the Earth? We have dug only 12 km
-34 The planet that never sleeps: half day, half night
+28 A 2,000 year old computer: Antikythera
+29 Nazca lines: drawings for the sky?
+30 MH370: what do we really know?
+31 Where does time run slower?
+32 Endurance: the ship lost for 107 years
+33 What is inside the Earth?
+34 Multiverse: is there another you?
 35 Do rivers run under the sea? Brine pools
 36 Are Saturn's rings disappearing?
 37 No sound at all: if you shout in space?

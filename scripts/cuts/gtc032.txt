@@ -1,0 +1,18 @@
+# title: AI Data Privacy: Customer Data-வை AI-க்கு கொடுக்கலாமா? 5 Rules #Shorts
+# full: gtc/032
+[Hook | paper with names falling into a dark glowing funnel]
+Staff ஒருத்தர், 500 customers list-ஐ copy பண்ணி, ஒரு free AI-ல ஒட்டினார். "இதை sort பண்ணு." || 500 Names → Copy → Paste || big
+வேலை முடிஞ்சுது. ஆனா அந்த 500 பேரோட phone number இப்போ எங்க இருக்கு? || Where are Those Numbers Now? || warn
+AI-ஐ நிறுத்த வேண்டாம். 5 rules போதும். || 5 Rules || tick
+[Xerox | copy machine with a sheet left on the glass]
+Xerox கடையில உங்க Aadhaar copy ஒண்ணை மறந்து விட்டுட்டு வந்தா, நிம்மதியா இருப்பீங்களா? || Leave Your Aadhaar at a Xerox Shop? || big
+தெரியாத AI-ல data ஒட்டுறதும் அதே தான். அவங்க கெட்டவங்கனு இல்ல. ஆனா அது இனி உங்க கையில இல்ல. || It's Out of Your Hands || compare
+[Rules | five small brass locks in a row]
+Rule 1. மறைச்சு கொடுங்க. பேருக்கு பதிலா C1, C2. Phone-ஐ நீக்கிடுங்க. வேலை அப்படியே நடக்கும்! || Rule 1: Hide. C1, C2, C3 || list:1
+Complaint-ஐ படிக்க, அவர் பேர் எதுக்கு? || Does It Need the Name? No! || tick
+Rule 2. இதை எப்பவும் கொடுக்காதீங்க. Aadhaar, PAN, bank, card, OTP, password, மருத்துவ report. || Rule 2: NEVER Give These || list:2
+Rule 3. Setting-ஐ பாருங்க. நிறைய AI-ல, உங்க chat-ஐ வச்சு அதுக்கு பயிற்சி கொடுக்கிறதை நிறுத்த ஒரு switch இருக்கும். || Rule 3: Turn Off Training || list:3
+அது பெரும்பாலும் settings, data controls-ங்கிற இடத்துல இருக்கும். || Settings → Data Controls || flow
+[End | the full video itself: thumbnail, title, channel logo, a finger opens it; then like, share, save]
+இதோட மீதி, full video-ல இருக்கு. நம்ம YouTube channel, Galaxy Tech Corner-ல போய் பாருங்க! || முழு வீடியோ: Galaxy Tech Corner || fullvid
+Like பண்ணுங்க, share பண்ணுங்க, save பண்ணி வச்சுக்கோங்க. || Like, Share, Save || end

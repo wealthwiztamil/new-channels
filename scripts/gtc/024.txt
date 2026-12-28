@@ -1,0 +1,50 @@
+# title: 30 Days Social Media Content with AI: 1 மணி நேரத்துல 30 Posts | Tamil
+# desc: தினமும் "இன்னைக்கு என்ன போடுறது"-னு யோசிக்க வேண்டாம். 5 வகை, 6 வாரம் table, copy பண்ற prompt, free schedule. Prompt: நான் [ஊர்]-ல [வேலை]. என் customer அடிக்கடி கேட்கிற 10 கேள்வி: [...]. ஒவ்வொண்ணுக்கும் 1 post, 3 வரி, எளிய தமிழ். உதவிக்கு galaxytechcorner.com
+# short: 1-3,5-14
+# src: https://www.facebook.com/business/tools/meta-business-suite ; https://buffer.com/pricing
+# cuts: cuts/gtc024.txt
+[Hook | blank white page and a blinking cursor in a dark room]
+ராத்திரி பத்து மணி. "ஐயோ, இன்னைக்கு post போடலயே!" அவசரமா ஒரு good night படம். || "Oh No, No Post Today!" || big
+அது யாருக்கு உதவும்? யாருக்கும் இல்ல. உங்களுக்கும் இல்ல! || Helps Nobody! || warn
+மாசம் ஒரு மணி நேரம். 30 posts ready. எப்படினு பாக்கலாம். || 1 Hour = 30 Posts || tick
+This is Jeeva, welcome to Galaxy Tech Corner! || Welcome to Galaxy Tech Corner || logo
+[Kitchen | five steel tiffin boxes with different coloured lids]
+வீட்டுல ஒரு வார சாப்பாட்டை எப்படி plan பண்ணுவீங்க? தினமும் புதுசா யோசிக்க மாட்டீங்க. || Like a Weekly Menu || big
+திங்கள் சாம்பார், செவ்வாய் ரசம்-னு வகை இருக்கும். Post-க்கும் அதே தான். 5 types. || 5 Types || big
+(gap)
+Type 1. பதில். Customer அடிக்கடி கேட்கிற ஒரு கேள்வி. || Answer a Question || list:1
+(gap)
+Type 2. முன்னும் பின்னும். உங்க உண்மையான வேலையோட photo. || Before & After || list:2
+(gap)
+Type 3. தப்பு. "இதை மட்டும் பண்ணாதீங்க." || A Common Mistake || list:3
+(gap)
+Type 4. ஆள். உங்க கடை, உங்க team, உங்க கதை. || Your People, Your Story || list:4
+(gap)
+Type 5. Offer. ஆமா, விக்கிறது அஞ்சுல ஒண்ணு மட்டும்! || Offer: Only 1 in 5! || list:5
+(gap)
+5 types, ஆறு தடவை. 5 into 6, 30 posts! || 5 × 6 = 30 Posts || calc:5*6=30
+[Prompt | glowing card with blank spaces to fill]
+இப்போ AI. ஆனா "30 posts எழுது"-னு கேட்டா, குப்பை தான் வரும். || "Write 30 Posts" = Junk || warn
+முதல்ல நீங்க பத்து நிமிஷம் கொடுங்க. உங்க customer கேட்ட 10 questions, உங்க 3 stories. || Give It 10 Questions, 3 Stories || flow
+அதை வச்சு AI எழுதினா, அது உங்க கடை பேசுற மாதிரி இருக்கும். Prompt description-ல இருக்கு. || Prompt in the Description || tick
+[Edit | red pen crossing words on paper]
+அடுத்த இருபது நிமிஷம் ரொம்ப முக்கியம். சத்தமா படிங்க. || Read Aloud || big
+நீங்க பேசாத வார்த்தை இருந்தா, அடிங்க. "அற்புதமான சேவை" வேண்டாம். "2 hours-ல சரி பண்ணோம்" வேணும். || "Amazing Service" ✗  "Fixed in 2 Hours" ✓ || compare
+AI சொன்ன number, price எல்லாத்தையும் நீங்க ஒரு தடவை பாருங்க. || Check Every Number || warn
+[Schedule | wall calendar filling with small green squares]
+கடைசியா schedule. Meta Business Suite-ல free-ஆ, Facebook-க்கும் Instagram-க்கும் ஒண்ணா போடலாம். || Meta Business Suite: Free Scheduling || tick
+Create post, எழுத்து, படம், schedule, date. முப்பது தடவை. || Write → Picture → Schedule → Date || flow
+ஆனா ஒரு எச்சரிக்கை. ஊர்ல ஒரு துயரம் நடந்தா, அன்னைக்கு schedule-ஐ நிறுத்துங்க. Machine-க்கு அது தெரியாது. || Sad News? Pause It || warn
+(gap)
+[Reply | two chat bubbles glowing side by side]
+Post தானா போகலாம். Comment-க்கு பதில் மட்டும், நீங்களே சொல்லுங்க. || Replies Must Be You || big
+Post, கதவை திறக்கும். பதில் தான், உள்ள கூப்பிடும். || Post Opens the Door. Reply Invites || compare
+[Learn | magnifier over three bright squares among grey ones]
+மாச கடைசியில, நல்லா போன 3 posts-ஐ பாருங்க. அடுத்த மாசம், அந்த மாதிரி இன்னும் அதிகம். || Top 3 → More of Those || flow
+[Summary | full calendar glowing on a wall]
+10 minutes யோசனை, 10 AI, 20 திருத்தம், 20 schedule. || 10 + 10 + 20 + 20 = 60 Minutes || calc:10+10+20+20=60
+இதோட அடுத்த topic-ஐ, அடுத்த video-ல பாக்கலாம். || Next Topic: Next Video ||
+உங்க customer அடிக்கடி கேட்கிற ஒரு கேள்வி என்ன? Comment-ல போடுங்க. அது தான் உங்க முதல் post! || Your First Post is Here! || big
+[End | finger presses like, share, comment, subscribe one by one]
+Like பண்ணுங்க, share பண்ணுங்க. இதை save பண்ணி வச்சுக்கோங்க, future-ல use ஆகும். || Like, Share, Save || end
+Next என்ன video வேணும்னு comment பண்ணுங்க. Subscribe பண்ணிக்கோங்க. Thank you! || Comment & Subscribe || end

@@ -1,0 +1,54 @@
+# title: Website Chatbot: எப்படி வைக்கிறது, எவ்வளவு ஆகும்? | Tamil
+# desc: Button bot, AI bot, WhatsApp link. உங்க website-க்கு எது போதும்? 5 step setup, செலவு கணக்கு, bot-ஐ எங்க வைக்கக்கூடாது. Demo-க்கு galaxytechcorner.com
+# short: 1-3,5-14
+# src: https://developers.google.com/speed/docs/insights/v5/about ; https://docs.claude.com/en/docs/about-claude/use-case-guides/customer-support-chat
+# cuts: cuts/gtc026.txt
+[Hook | small round glowing bubble at the corner of a dark page]
+Website-ஓட மூலையில ஒரு வட்டம். "Hi! How can I help you?" தொட்டா, ஒண்ணுமே உதவாது! || "How Can I Help?" It Can't! || warn
+அப்படி ஒரு bot இருக்கிறதை விட, இல்லாம இருக்கிறதே நல்லது. || A Bad Bot is Worse than None || big
+ஆனா சரியா பண்ணா? ராத்திரி ரெண்டு மணிக்கும் ஒரு order வாங்கும். || A Good Bot Sells at 2 AM || tick
+வாங்க, எப்படினு பாக்கலாம். || வாங்க, பாக்கலாம் || 
+This is Jeeva, welcome to Galaxy Tech Corner! || Welcome to Galaxy Tech Corner || logo
+[Three kinds | three doors, one plain, one with buttons, one glowing]
+முதல்ல மூணு வகை. எல்லாருக்கும் AI தேவை இல்ல! || 3 Kinds || big
+(gap)
+Type 1. வெறும் WhatsApp button. தொட்டா உங்க chat. செலவு zero. || WhatsApp Button: Free || list:1
+(gap)
+Type 2. Button bot. "விலை, நேரம், இடம்"-னு button. AI இல்ல, தப்பும் இல்ல. || Button Bot: No Mistakes || list:2
+(gap)
+Type 3. AI bot. Customer எப்படி கேட்டாலும் புரிஞ்சுக்கும். || AI Bot: Understands Free Text || list:3
+(gap)
+எது உங்களுக்கு? ஒரு நாளைக்கு 10 chats-க்கு கீழனா, முதல் வகை போதும். உண்மையா சொல்றேன். || Under 10 Chats a Day? Type 1 || tick
+[Build | five stepping blocks leading to a lit window]
+AI bot தான் வேணும்னா, 5 steps. || AI Bot in 5 Steps || big
+(gap)
+Step 1. உங்க பதில்களை ஒரு document-ல எழுதுங்க. விலை, நேரம், policy. || Write Your Answers || list:1
+(gap)
+Step 2. "இந்த document-ல இருக்கிறதை மட்டும் சொல்லு"-னு rule. || Rule: Only From This Document || list:2
+(gap)
+Step 3. பேர், phone வாங்குற இடம். மூணாவது பதிலுக்கு அப்புறம். ஆரம்பத்துலயே கேட்காதீங்க! || Ask Phone After the 3rd Reply || list:3
+(gap)
+Step 4. "மனுஷன் கிட்ட பேசணும்"-னு ஒரு button. எப்பவும் தெரியணும். || "Talk to a Human" Button || list:4
+(gap)
+Step 5. ஒவ்வொரு chat-ம் உங்களுக்கு sheet-ல வரணும். || Every Chat → Sheet || list:5
+(gap)
+[Cost | small coins dropping one by one into a jar]
+இப்போ செலவு. ரெண்டு பகுதி. பண்றதுக்கு ஒரு தடவை, ஓடுறதுக்கு மாசா மாசம். || Build Once + Run Monthly || compare
+ஓடுற செலவு, message எண்ணிக்கையை பொறுத்தது. மாசம் 500 chats. ஒவ்வொண்ணுலயும் 8 replies. 500 into 8, 4,000 replies. || 500 × 8 = 4,000 Replies || calc:500*8=4000
+ஒரு reply-க்கு 15 paise-னு ஒரு உதாரண விலை வச்சா, 4,000 into 0.15, 600 rupees. || 4,000 × 0.15 = Rs 600 a Month || calc:4000*0.15=600
+Model-ஐ பொறுத்து இது மாறும். ஆனா கேட்க வேண்டிய கேள்வி இது தான். "ஒரு reply-க்கு எவ்வளவு?" || Ask: "Cost per Reply?" || tick
+ஒரு limit வைங்க. இல்லனா, யாராவது விளையாட்டா ஆயிரம் message அனுப்பினா, bill உங்களுக்கு! || Set a Daily Limit! || warn
+(gap)
+[Where not | closed curtain over a quiet window]
+எங்க வைக்கக்கூடாது? Payment page-ல. அங்க அவர் கவனம் சிதறக்கூடாது. || Not on the Payment Page || warn
+Phone-ல பாக்கும்போது, bot கதவு மாதிரி மொத்த screen-ஐ மூடக்கூடாது. || Don't Cover the Phone Screen || warn
+"நான் ஒரு AI உதவியாளர்"-னு முதல் வரியிலயே சொல்லுங்க. || Say "I'm an AI Assistant" || tick
+[Test | paper boat being tested in a basin]
+Launch-க்கு முன்னாடி, உங்க அம்மா கிட்ட கொடுங்க. அவங்க கேட்கிற கேள்விக்கு பதில் சொன்னா, pass! || The Mother Test! || big
+[Summary | glowing bubble beside an open shop door]
+முதல்ல WhatsApp button, அப்புறம் button bot, கூட்டம் வந்ததும் AI. || Button → Button Bot → AI Bot || flow
+இதோட அடுத்த topic-ஐ, அடுத்த video-ல பாக்கலாம். || Next Topic: Next Video ||
+உங்க website-க்கு எது வேணும்? 1, 2, 3? Comment-ல போடுங்க. || 1, 2 or 3? || big
+[End | finger presses like, share, comment, subscribe one by one]
+Like பண்ணுங்க, share பண்ணுங்க. இதை save பண்ணி வச்சுக்கோங்க, future-ல use ஆகும். || Like, Share, Save || end
+Next என்ன video வேணும்னு comment பண்ணுங்க. Subscribe பண்ணிக்கோங்க. Thank you! || Comment & Subscribe || end

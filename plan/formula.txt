@@ -148,3 +148,23 @@ nattu/033 | 300/15=20 | Litres = Distance ÷ Mileage
 nattu/033 | 300/20=15 | Litres = Distance ÷ Mileage
 nattu/034 | 6*6=36 | Space per Plant = Length × Width
 nattu/034 | 43560/36=1210 | Plants = Acre ÷ Space per Plant
+gtc/022 | 4*5+6=26 | Reorder Level = Daily Sales × Days + Safety
+gtc/022 | 30*250=7500 | Stuck Money = Pieces × Price
+gtc/023 | 10*4+10*5=90 | Total Stars = Old Stars + New Stars
+gtc/023 | 90/20=4.5 | Average = Total Stars ÷ Reviews
+gtc/024 | 5*6=30 | Posts = Types × Rounds
+gtc/024 | 10+10+20+20=60 | Total Time = Sum of 4 Steps
+gtc/025 | 5*20000=100000 | Pending = Customers × Amount
+gtc/025 | 100000*0.015=1500 | Interest = Pending × Rate
+gtc/026 | 500*8=4000 | Replies = Chats × Replies Each
+gtc/026 | 4000*0.15=600 | Cost = Replies × Rate
+gtc/027 | 5000+2*6000=17000 | 3-Year Cost = Build + 2 × Yearly
+gtc/027 | 12000+2*2000=16000 | 3-Year Cost = Build + 2 × Yearly
+gtc/028 | 10+20+15=45 | Time a Day = Sum of Tasks
+gtc/028 | 45*24/60=18 | Hours a Month = Minutes × Days ÷ 60
+gtc/028 | 61-52=9 | Progress = New Marks − Old Marks
+gtc/029 | 40*2=80 | Time Saved = Calls × Minutes
+gtc/030 | 10*60/60=10 | Hours = Minutes × Times ÷ 60
+gtc/031 | 120/30=4 | Speed = Speaking ÷ Typing
+gtc/033 | 42000+35000+23000=100000 | Grand Total = Sum of Towns
+gtc/033 | 115*52/60=99.7 | Hours a Year = Minutes Saved × 52 ÷ 60

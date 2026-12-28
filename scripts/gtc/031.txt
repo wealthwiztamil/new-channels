@@ -1,0 +1,53 @@
+# title: Voice to Text Tamil: Voice Note-ஐ Meeting Notes ஆக்குற AI | Tamil
+# desc: பேசினா போதும், எழுத்தா மாறும். Phone-லயே free வழி, நீளமான recording-க்கு AI, meeting notes prompt, Tamil-ல தப்பு வராம இருக்க 4 tips, அனுமதி விஷயம். Business setup-க்கு galaxytechcorner.com
+# short: 1-3,5-14
+# src: https://support.google.com/gboard/answer/2781851 ; https://github.com/openai/whisper
+# cuts: cuts/gtc031.txt
+[Hook | sound wave turning into lines of writing on dark paper]
+Site-ல நிக்கிறீங்க. Customer 14 points சொல்றார். "ஞாபகம் வச்சுக்கிறேன்"-னு சொல்லிட்டு வர்றீங்க. || "I'll Remember!" || big
+ராத்திரி ஞாபகம் இருக்கிறது, அஞ்சு! || You Remember 5 of 14! || warn
+பேசினதே எழுத்தா மாறி, வேலை list-ஆ வந்து நின்னா எப்படி இருக்கும்? || Talk → Text → To-Do List || tick
+வாங்க, எப்படினு பாக்கலாம். || வாங்க, பாக்கலாம் || 
+This is Jeeva, welcome to Galaxy Tech Corner! || Welcome to Galaxy Tech Corner || logo
+[Speed | hand pen moving slow beside a fast glowing wave]
+ஏன் குரல்? நாம ஒரு நிமிஷத்துக்கு phone-ல சுமார் 30 words type பண்ணுவோம். பேசினா, 120! || Type 30, Speak 120 || compare
+120 divided by 30, நாலு மடங்கு வேகம். || 120 ÷ 30 = 4x Faster || calc:120/30=4
+[Free way | phone keyboard with a small glowing mic]
+முதல் வழி, free, இப்பவே உங்க phone-ல இருக்கு. || Way 1: Free, Already on Your Phone || big
+Keyboard-ல ஒரு mic இருக்கும். Language-ஐ Tamil-னு மாத்தி, அதை தொட்டு பேசுங்க. || Keyboard → Mic → Tamil || flow
+WhatsApp, notes, email, எங்க வேணும்னாலும் வேலை செய்யும். சின்ன விஷயத்துக்கு இது போதும். || For Short Notes || tick
+[Long way | long tape recorder reel glowing]
+இரண்டாவது வழி, நீளமான பேச்சுக்கு. Phone recorder-ல பதிவு பண்ணிட்டு, அந்த file-ஐ ஒரு AI-க்கு கொடுக்கிறது. || Way 2: Record → AI || flow
+Whisper மாதிரி free model-ம் இருக்கு. உங்க computer-லயே ஓடும். File வெளிய போகாது. ரகசியமான விஷயத்துக்கு இது நல்லது. || Whisper: Runs on Your Computer || tick
+(gap)
+[Magic | messy threads becoming a neat list]
+ஆனா வெறும் எழுத்து போதாது. நாலு page பேச்சை யார் படிப்பாங்க? || Who Reads 4 Pages? || warn
+இப்போ இந்த prompt. "இதை படிச்சு, மூணா பிரி. முடிவு என்ன, யார் என்ன பண்ணணும், எந்த தேதிக்குள்ள." || Decisions, Who Does What, By When || flow
+"தெளிவா இல்லாததை, 'உறுதி இல்ல'-னு தனியா எழுது. நீயா சேர்க்காதே." || "Mark Unclear. Don't Invent" || warn
+அந்த கடைசி வரி இல்லனா, AI தானா ஒரு தேதி கண்டுபிடிச்சு எழுதிடும்! || Without It, AI Invents Dates! || warn
+[Tamil tips | four small lamps in a row]
+Tamil-ல தப்பு வருதா? 4 tips. || 4 Tips for Tamil || big
+(gap)
+One. பேரை முதல்ல தனியா சொல்லுங்க. "இதுல Selvam, Peelamedu-னு பேர் வரும்." || Say Names First || list:1
+(gap)
+Two. Number-ஐ ரெண்டு தடவை சொல்லுங்க. || Numbers Twice || list:2
+(gap)
+Three. ஒரு வாக்கியம், ஒரு இடைவெளி. || One Line, One Pause || list:3
+(gap)
+Four. Fan-ஐ off பண்ணுங்க. ஆமா, அது தான் பெரிய எதிரி! || Fan Off! || list:4
+(gap)
+[Permission | two cups of tea and a phone face down]
+ரொம்ப முக்கியம். அடுத்தவர் பேசுறதை பதிவு பண்றதுக்கு முன்னாடி, கேளுங்க. || Ask Before You Record || warn
+"மறக்காம இருக்க record பண்ணிக்கட்டுமா?" ஒரே வரி. அவருக்கும் நம்பிக்கை வரும். || "May I Record, So I Don't Forget?" || tick
+(gap)
+[Example | hard hat beside a phone on bricks]
+Selvam ஒரு building contractor. Site-ஐ விட்டு கிளம்பறதுக்கு முன்னாடி, வண்டியில உக்காந்து 2 minutes பேசுவார். || Selvam: 2 Minutes in the Car || big
+வீட்டுக்கு போறதுக்குள்ள, customer-க்கு ஒரு WhatsApp. "இன்னைக்கு பேசினது இந்த 9 points. சரியா?" || "We Agreed on These 9. Correct?" || flow
+அப்புறம் "நான் அப்படி சொல்லலயே"-ங்கிற சண்டையே வரல! || No More "I Never Said That" || tick
+[Summary | glowing wave becoming three neat lines]
+பேசு, எழுத்தாக்கு, மூணா பிரி, அனுப்பி confirm பண்ணு. || Speak → Text → Sort → Confirm || flow
+இதோட அடுத்த topic-ஐ, அடுத்த video-ல பாக்கலாம். || Next Topic: Next Video ||
+இப்பவே keyboard mic-ஐ தொட்டு, ஒரு comment-ஐ பேசியே போடுங்க! || Speak Your Comment! || big
+[End | finger presses like, share, comment, subscribe one by one]
+Like பண்ணுங்க, share பண்ணுங்க. இதை save பண்ணி வச்சுக்கோங்க, future-ல use ஆகும். || Like, Share, Save || end
+Next என்ன video வேணும்னு comment பண்ணுங்க. Subscribe பண்ணிக்கோங்க. Thank you! || Comment & Subscribe || end

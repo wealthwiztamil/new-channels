@@ -1,0 +1,63 @@
+# title: Business Automation Plan: 90 நாள்ல முழு Business Automation | Tamil
+# desc: எங்க ஆரம்பிக்கிறதுனு தெரியலயா? முதல் 30 நாள் எழுது, அடுத்த 30 இணை, கடைசி 30 அளவிடு. ஒவ்வொரு வாரமும் ஒரே ஒரு வேலை. எதை automate பண்ணக்கூடாது? உதவிக்கு galaxytechcorner.com
+# short: 1-3,5-15
+# src: https://docs.n8n.io/try-it-out/ ; https://msme.gov.in/
+# cuts: cuts/gtc030.txt
+[Hook | tangled ball of wires on a wooden table]
+இருபது apps, பத்து password, அஞ்சு sheet. எல்லாம் இருக்கு. ஆனா வேலை மட்டும் குறையல! || 20 Apps, Same Work! || warn
+தப்பு tool-ல இல்ல. வரிசையில! || Wrong Order! || big
+90 days. வாரத்துக்கு ஒரே ஒரு வேலை. அது போதும். || 90 Days, 1 Job a Week || tick
+வாங்க, எப்படினு பாக்கலாம். || வாங்க, பாக்கலாம் || 
+This is Jeeva, welcome to Galaxy Tech Corner! || Welcome to Galaxy Tech Corner || logo
+[Order | house foundation, then walls, then lamp]
+வீடு கட்டும்போது முதல்ல light மாட்டுவீங்களா? இல்ல. Foundation, சுவர், அப்புறம் light. || Foundation → Walls → Light || flow
+AI-ங்கிறது light. நிறைய பேர் அதுல ஆரம்பிக்கிறாங்க! || AI is the Light, Not the Base || warn
+[Month one | clean notebook with a simple hand drawn chart]
+முதல் 30 days. எழுதுற மாசம். || Days 1-30: WRITE || big
+(gap)
+Week 1. உங்க ஒரு நாளை எழுதுங்க. ஒவ்வொரு வேலைக்கும், எவ்வளவு நேரம்? || List Every Task + Time || list:1
+(gap)
+Week 2. Customer list, ஒரே sheet-ல. || One Customer Sheet || list:2
+(gap)
+Week 3. அடிக்கடி வர்ற 10 questions, அதோட பதில். || 10 Common Answers || list:3
+(gap)
+Week 4. எதை முதல்ல மாத்தணும்னு தேர்ந்தெடுக்கிறது. || Choose the First Target || list:4
+(gap)
+எப்படி தேர்ந்தெடுக்கிறது? ஒரு கணக்கு. நேரம் into தடவை. || Time × Times || big
+Invoice எழுத 10 minutes, மாசம் அறுபது தடவை. 600 minutes, 10 hours! || 10 × 60 ÷ 60 = 10 Hours || calc:10*60/60=10
+Salary போட 2 hours, மாசம் ஒரு தடவை. அது 2 தான். அப்போ எது முதல்ல? Invoice! || Invoice First! || tick
+[Month two | two glowing gears coming together]
+அடுத்த 30 days. இணைக்கிற மாசம். || Days 31-60: CONNECT || big
+(gap)
+Week 5. Enquiry வந்தா, உடனே ஒரு reply. || Instant Reply || list:5
+(gap)
+Week 6. Follow-up reminder. || Follow-Up || list:6
+(gap)
+Week 7. Quotation, invoice template. || Quote & Invoice || list:7
+(gap)
+Week 8. பாக்கி பணம் reminder. || Payment Reminder || list:8
+(gap)
+ஒரு வாரம் ஒண்ணு மட்டும். ஒண்ணு சரியா ஓடலனா, அடுத்ததுக்கு போகாதீங்க. || Not Working? Don't Move On || warn
+[Month three | small dashboard glowing with one rising line]
+கடைசி 30 days. அளக்கிற மாசம். இப்போ தான் AI-ம் வருது. || Days 61-90: MEASURE + AI || big
+(gap)
+Week 9. ஒரே page dashboard. Enquiry, order, பாக்கி. || One-Page Dashboard || list:9
+(gap)
+Week 10 and 11. AI draft எழுதும், நீங்க அனுப்புவீங்க. || AI Drafts, You Send || list:10
+(gap)
+Week 12. எது உதவலயோ, அதை நிறுத்துங்க. ஆமா, நிறுத்துறதும் ஒரு வேலை தான்! || Switch Off What Didn't Help || list:12
+(gap)
+[Dont | warm cup and an empty chair by a window]
+எதை எப்பவும் automate பண்ணக்கூடாது? || Never Automate These || warn
+கோபமான customer. ஒருத்தரை வேலையை விட்டு அனுப்புறது. பெரிய deal-ஓட கடைசி பேச்சு. || Anger, Firing, Big Deals || list
+[Staff | many hands shapes made of light around a table]
+இது தோத்து போறதுக்கு முதல் காரணம், tool இல்ல. Staff கிட்ட சொல்லாதது. || Tell Your Staff First || warn
+அவங்களுக்கு ரொம்ப பிடிக்காத ஒரு வேலையை முதல்ல automate பண்ணுங்க. அப்புறம் அவங்களே அடுத்ததை கேட்பாங்க! || Remove Their Worst Task First || tick
+(gap)
+[Summary | straight neat wires leading to one lamp]
+எழுது, இணை, அளவிடு. || Write → Connect → Measure || flow
+இதோட அடுத்த topic-ஐ, அடுத்த video-ல பாக்கலாம். || Next Topic: Next Video ||
+இன்னைக்கு வேலை, week 1. உங்க ஒரு நாளை எழுதுங்க. ரொம்ப நேரம் எடுக்கிற வேலை எதுனு comment-ல சொல்லுங்க. || Start Week 1 Today || big
+[End | finger presses like, share, comment, subscribe one by one]
+Like பண்ணுங்க, share பண்ணுங்க. இதை save பண்ணி வச்சுக்கோங்க, future-ல use ஆகும். || Like, Share, Save || end
+Next என்ன video வேணும்னு comment பண்ணுங்க. Subscribe பண்ணிக்கோங்க. Thank you! || Comment & Subscribe || end
