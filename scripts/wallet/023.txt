@@ -92,6 +92,7 @@ Already signed? You usually have a free look period. At least ten days in most s
 And be careful if someone wants you to swap an old annuity for a new one. That can restart the clock, and pay him again. || Swapping can Restart the Clock || warn
 [Close | dinner plate empty, contract closed, reading glasses]
 Eat the steak. Take the contract home. || Eat the Steak. Take the Contract Home || big
+This is education, not personal financial advice. || Education Only || 
 We'll look at the next topic in the next video. || Next Topic: Next Video ||
 Has anyone in your family been to one of those dinners? Tell me what happened. || Been to That Dinner? || big
 [End | finger presses like, share, comment, subscribe one by one]

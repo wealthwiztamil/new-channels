@@ -1,7 +1,7 @@
 # title: Mutual Fund KYC Status: Validated, Registered, On Hold-னா என்ன? | NISM V-A Tamil
 # desc: NISM Series V-A: KYC for mutual funds, KRA, status meanings, the revised SEBI rules in force from 24 December 2026, application form mistakes, nomination, FATCA, and 5 practice questions. Education only. Check the latest SEBI circular before you act.
 # short: 1-4,7-18
-# src: https://upstox.com/news/personal-finance/investing/sebi-kyc-rule-change-from-december-24-how-to-check-if-your-status-is-validated-registered-or-on-hold/article-205469/ ; https://www.angelone.in/news/market-updates/sebi-makes-nomination-mandatory-for-single-demat-and-mutual-fund-accounts-from-september-1-2026 ; https://www.cvlkra.com
+# src: https://upstox.com/news/personal-finance/investing/sebi-kyc-rule-change-from-december-24-how-to-check-if-your-status-is-validated-registered-or-on-hold/article-205469/ ; https://www.angelone.in/news/market-updates/sebi-makes-nomination-mandatory-for-single-demat-and-mutual-fund-accounts-from-september-1-2026 ; https://www.cvlkra.com ; https://nsdl.com/nsdl/2026-08/32%20SEBI%20Circular%20dated%2029%20May%202026.pdf
 # cuts: cuts/fintech034.txt
 [Hook | application form with a red stamp mark under a lamp]
 பணம் ready. Fund select பண்ணாச்சு. கடைசி button-ஐ தொட்டார். "Rejected!" || "REJECTED!" || warn
@@ -24,6 +24,7 @@ Yellow. Registered. இருக்கிற முதலீடு ஓடும�
 (gap)
 Red. On Hold. PAN Aadhaar link ஆகல, email verify ஆகல, இப்படி ஏதோ ஒரு குறை. அதை சரி பண்ணணும். || RED: On Hold || list:3
 (gap)
+இன்னொரு புது விஷயம். ஒரு fund house-ல உங்க எல்லா folio-வும் 6 months zero-வா இருந்தா, உங்க KYC மாற்றங்கள் அவங்களுக்கு போகாது. || Zero for 6 Months? KYC Updates Stop || warn
 எப்படி பாக்குறது? ஒரு KRA website-ல KYC Inquiry-ஐ open பண்ணி, உங்க PAN number-ஐ போடுங்க. || KRA Website → KYC Inquiry → PAN || flow
 PAN number-ஐ comment-லயோ, தெரியாத link-லயோ போடாதீங்க! || Never in Comments or Unknown Links || warn
 (gap)
@@ -45,6 +46,7 @@ Number 3. Plan. Direct-ஆ, Regular-ஆ? Growth-ஆ, IDCW-யா? காலி�
 Number 4. Nominee. || Nominee || list:4
 (gap)
 2026 September-ல இருந்து, புது single holder folio-க்கு, nominee கொடுக்கணும், இல்லனா வேண்டாம்னு எழுதி கொடுக்கணும். || Single Holder: Nominate or Opt Out || warn
+அதிகபட்சம் 3 nominees போடலாம். Joint folio-ல, nominee கட்டாயம் இல்ல. || Max 3 Nominees. Joint: Optional || tick
 Nominee-னா, owner இல்ல. பணத்தை வாங்கி, சட்டப்படி சேர வேண்டியவங்களுக்கு கொடுக்கிறவர். இது exam-ல அடிக்கடி வரும்! || Nominee = Trustee, not Owner || big
 [FATCA | globe with a thin line of light around it]
 இன்னொரு கட்டம், FATCA. நீங்க வேற நாட்டுலயும் tax கட்டுறவரானு கேட்கிற ஒரு declaration. || FATCA: Tax Resident Elsewhere? || big

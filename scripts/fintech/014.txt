@@ -106,6 +106,7 @@ NRI-யும் வாங்கலாம். அதுக்கு NRE, இல�
 Nominee பத்தி கொஞ்சம் ஆழமா. || More on Nominees || big
 Nominee, பணத்தோட owner இல்ல. பணத்தை வாங்கி, சட்டப்படி உரியவங்க கிட்ட சேக்குற ஆள். || Nominee = Caretaker, not Always Owner || compare
 Will எழுதியிருந்தா, அது தான் முடிவு பண்ணும். || A Will Decides || tick
+2026 September-ல இருந்து, புது single holder folio-வுக்கு nominee போடணும், இல்ல வேண்டாம்னு எழுதி கொடுக்கணும். அதிகபட்சம் 3 nominees. || Sept 2026: Nominate or Opt Out. Max 3 || big
 ஆனா nominee இல்லனா, குடும்பம் மாசக்கணக்குல அலையணும். 2 minutes வேலை, இன்னைக்கே பண்ணுங்க. || No Nominee = Months of Running || warn
 [3 Complaint | staircase with four doors]
 Number 3. பிரச்சனை வந்தா, 4 steps. நேரா மேல குதிக்காதீங்க. || Complaint: 4 Steps in Order || big

@@ -183,3 +183,8 @@ Mystery: 26 Tunguska 1908 | 27 the Voynich manuscript | 28 the Antikythera mecha
   - Money Mastery 034 uses the SEBI KYC rules in force from 24 Dec 2026; check the circular again before it is rendered. Prices in Galaxy 006 (Dec 2026) too.
   - state/auto.json unchanged: only 2-6 are released without his OK (until 2 Jan).
   - Still to do before these are voiced: open every source link of the new scripts once (written without opening most of them) and read the facts against it.
+- 28 Dec 16:47 audit of all 7 channels (rules checked on the web):
+  - Changed: nominee rule (SEBI circular 29 May 2026: single holder nominate or opt out, at most 3) in fintech 014 and 034; zero balance 6 months in 034; solar scheme ends 31 March 2027 in nattu 022; spoken "education, not advice" line in 21 Wallet lessons.
+  - Right as written: Wallet figures for 2027 (401k 25,500; IRA 7,500; HSA 4,500/9,000; standard deduction 16,600), KYC 24 Dec 2026.
+  - Marketing Tips Tamil (earning; 1,494 scripts, READ ONLY): no twins, no bought views or income promises. Risk: every video opens with the same sentence and one format; YouTube allows the same intro if the substance differs, but names template content (policy text of July 2026). Offer: change the openings, only after his OK.
+  - YouTube does not pay for AI personas posing as experts on finance, health, law. Money Mastery and Wallet: always Jeeva's own name, sources, "education only"; never an invented expert.

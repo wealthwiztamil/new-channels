@@ -59,6 +59,7 @@ Subsidy slab ஞாபகம் வச்சுக்க. || Subsidy Slab || big
 2 kilowatt, 60,000. || 2 kW: ₹60,000 || list:2
 3 kilowatt, அதுக்கு மேல, 78,000. || 3 kW and Above: ₹78,000 || list:3
 அதுக்கு மேல எவ்வளவு பெருசு வச்சாலும், 78,000 தான். || That's the Maximum || compare
+ஒரு முக்கியமான தேதி. இந்த scheme, 2027 March 31 வரைக்கும் தான். அதுக்குள்ள panel மாட்டி முடிச்சிருக்கணும். அரசு website-ல இன்னைக்கு நிலை என்னனு முதல்ல பாருங்க. || Till 31 March 2027. Check the Website First || warn
 PM Surya Ghar-ங்கிற official website-ல மட்டும் apply பண்ணுங்க. யாருக்கும் முன்பணம் கொடுத்து subsidy வாங்க வேண்டாம். || Apply Only on the Official PM Surya Ghar Site || warn
 [Types | three houses: wires to grid, battery box, both]
 3 types இருக்கு. எது உங்களுக்கு? || 3 Types || big
