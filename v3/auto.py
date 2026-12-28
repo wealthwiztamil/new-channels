@@ -111,7 +111,7 @@ def build(k):
         if not any(ls):continue
         bi+=1;c=letters[bi];pic=b['pic'].lower();CH[c]=dict(bg=ROOM.get(ch,['rhome'])[bi%len(ROOM.get(ch,['x']))],ac='#ffb52e' if ch=='nattu' else '#e3a13a' if ch=='vazhi' else ACC[bi%len(ACC)],name='' if doc or bi<2 or b['name'] in('End','முடிவு','Hook') else re.sub(r'^\d+ ','',b['name']) if ch=='wallet' else '')
         SP,SF=scene(ch,b['pic']) if b['pic'] else (None,None);who='arun' if 'teacher' in pic else 'ravi' if re.search('ravi|student|young man',pic) else CAST[bi%3];acc=[];rows=[];prev=[];SL=[];vp=[x for x in ls if x and x['vis'] not in('poem','end','fullvid','logo') and not x['vis'].startswith('list')] if ch=='vazhi' and bi and ('பொருள்' in b['name'] or bi%2==0) and not any(x and x['vis'] in('end','fullvid') for x in ls) else []
-        SQ=dict(fintech=['board','note','mon','sticky','white','glass','slate'],gtc=['glass','note','white','sticky','slate'],wallet=['note','white','glass','board','sticky']).get(ch);SM=SQ[(bi+num0)%len(SQ)] if not doc and bi and b['name']!='Try it' else '';j=0;grp='';PL=[re.sub(r"[‘’]",'',re.sub(r'\s+([;,])',r'\1',x['show'])) for x in ls if x and x['vis']=='poem']
+        SQ=dict(fintech=['board','note','mon','sticky','white','glass','slate'],gtc=['glass','note','white','sticky','slate'],wallet=['note','white','glass','board','sticky']).get(ch);SM=SQ[(bi+num0)%len(SQ)] if not doc and bi and b['name']!='Try it' else '';REAL=bi and b['name']!='Try it' and (ch=='gtc' and bi%3!=1 or ch=='fintech' and bi%3==2);SM='' if REAL and any(scene(ch,b['pic'])) else SM;j=0;grp='';PL=[re.sub(r"[‘’]",'',re.sub(r'\s+([;,])',r'\1',x['show'])) for x in ls if x and x['vis']=='poem']
         for x in ls:
             if x is None:
                 if last:PZ[last]=.95
@@ -158,11 +158,12 @@ def build(k):
             if v.startswith('row:'):   # say || 5A | 100 | 50 || row:Exam;Marks;Pass
                 if rows and rows[0][0]!=v:rows=[]
                 rows.append((v,[c.strip() for c in sh.split('|')]));S[i]=dict(h=star(grp or b['name']),w=['tbl',dict(cols=v[4:].split(';'),rows=[q[1] for q in rows])],at=[110,215,1700,770],ppl=[]);last=i;continue
-            pts=doc and (ln or v=='list')
+            rl=REAL and (SP or SF) and '→' not in sh and not v.startswith('quiz') and v!='compare' and ' vs ' not in sh   # real footage with captions instead of a board
+            pts=(doc or rl) and (ln or v=='list')
             if pts:
                 if ln==1:acc=[]
                 acc.append(sh);acc=acc[-6:]
-            if doc and (SP or SF or ch=='kalam'):
+            if (doc or rl) and (SP or SF or ch=='kalam'):
                 if not(SP or SF) and lastp:SP,SF=lastp
                 o=dict(h='',w=['cap',dict(t=star(sh),no=ln or None) if ch!='vazhi' else dict(t=star(sh),mid=v=='big')])
                 st=[0,1,2,3,1][(bi+num0)%5] if bi else 0
@@ -179,6 +180,7 @@ def build(k):
                 else:o.update(pic='space' if os.path.exists('bgs/space.jpg') else 'night1',pz=1)
                 if ch=='nattu' and v in('warn','tick','compare') and not pts:o['w'][1]['i']=icon(low,v)
                 if o.get('film') and cut:o['cx']=800
+                if rl:V[-1][2]=' ';CH[c]['ac']='#ffb52e'
                 lastp=(SP,SF);S[i]=o;last=i;continue
             if ch=='vazhi' and vp and x in vp:
                 a,b_=chunk([z['show'] for z in vp],vp.index(x),4);S[i]=dict(h='',pic='old_leaf_no',w=['page',dict(L=a,n=b_,h=b['name'] if len(a)>1 and not any(b['name'].strip()==q.strip() for q in a) else '')]);last=i;continue
