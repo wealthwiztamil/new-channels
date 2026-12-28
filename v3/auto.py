@@ -169,7 +169,12 @@ def build(k):
                 elif bk:o.update(pic=bk,pz=1 if j%2 else -1)
                 elif e:o['film']=[e,FLM[e]]
                 else:o.update(pic=['bike1','bike2','bike4','bike3'][n%4],pz=1 if j%2 else -1)
-                if (v in('warn','tick','compare') or not e) and not ln:w[1]['i']=icon(low,v)
+                if v in('warn','tick') and not ln:w[1]['i']=icon(low,v)
+                st=[0,1,2,3,1][(bi+num0)%5] if bi else 0
+                if st and not ln:w[1].update(st=st,prev=prev[-2:]);w[1].pop('i',None)
+                if not ln:prev=(prev if v!='big' or len(prev)<2 else [])+[sh]
+                if pts:w=o['w']=['capl',dict(h=star(grp) if grp else '',items=acc[:-1]+[star(acc[-1])])]
+                elif v=='big':grp=sh
                 if o.get('film') and cut:o['cx']=800
                 S[i]=o;last=i;continue
             pc=next((q for r,q in PIC.get(ch,[]) if re.search(r,sh.lower())),None) or (next((q for r,q in PIC.get(ch,[]) if re.search(r,pic)),None) if j%2 else None)
