@@ -86,6 +86,8 @@ def choose(eye,c,p,used,old):
         for x in finds(c,q):C.setdefault(x[0],x)
         if len(C)>60:break
     if not C:return []
+    if c in('kalam','vazhi'):C={k:x for k,x in C.items() if not any(w in x[3] and w not in p.lower() for w in 'cruise yacht skyscraper traffic smartphone laptop submarine buoy container'.split())}   # nothing modern in old stories
+    if not C:return []
     X=list(C.values())[:80];W=eye.words(['a video of '+clean(p)[:200],'a video of '+clean(p).split(',')[0]]+[b for b in BAD if not (b.startswith('a bird') and re.search('bird|crow|hen|chick|animal|dog|cat|cow|fish',p))]);F=eye.pics([x[2] for x in X]);o=[]
     for x,f in zip(X,F):
         if f is None:continue
