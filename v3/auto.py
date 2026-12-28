@@ -29,10 +29,11 @@ LOGO=dict(fintech='mx1',gtc='gx1',wallet='wx1',vazhi='vr1',nattu='nr1',kalam='zx
 ENG=[(r'silencer|exhaust|புகை','enr_f1'),(r'spark|தீப்பொறி|வெடி|power|சக்தி','enr_e1'),(r'compress|நசுக்','enr_d1'),(r'intake|இழு|air|காத்து|petrol|mixture|filter','enr_c2'),(r'connecting|crank|flywheel|சுத்து|rpm','enr_g1'),(r'valve|plug','enr_b2'),(r'cylinder|piston|stroke|parts|cc','enr_b1'),(r'oil|seize|உருக|சூடு','enr_c0'),(r'engine','enr_a2')]
 BIKE=[(r'signal|start|throttle|speed|kilomet','bike3'),(r'chain|சத்தம்|சக்கர','bike4'),(r'cost|செலவு|₹|service|mechanic','bike2')]
 FLM={k:v for f in glob.glob('film/*.json') if not f.endswith('_m.json') for k,v in((os.path.basename(f)[:-5]+'_'+a,b) for a,b in json.load(open(f)).items() if isinstance(b,int))}
+OWN=[False]   # a script with '# own: yes' shows only our own pictures and their moving copies, no found footage
 def scene(ch,p):
     """the realistic picture and the moving clip of this scene (tools/scenes.py), if they are here"""
     import scenes
-    i=scenes.hid(ch,p);s=(json.load(open('scenes.json')) if os.path.exists('scenes.json') else {}).get(i,{});return (i if os.path.exists(f'bgs/{i}.jpg') else None),[[i+t,s[q]] for t,q in(('','film'),('mv','mv'),('r2','film2'),('mvb','mvb')) if s.get(q)]   # real footage first, then the photos that were turned into moving pictures
+    i=scenes.hid(ch,p);s=(json.load(open('scenes.json')) if os.path.exists('scenes.json') else {}).get(i,{});return (i if os.path.exists(f'bgs/{i}.jpg') else None),[[i+t,s[q]] for t,q in(('','film'),('mv','mv'),('r2','film2'),('mvb','mvb')) if s.get(q) and (q[:2]=='mv' or not OWN[0])]   # real footage first, then the photos that were turned into moving pictures
 def chunk(L,i,m):
     """the page of at most m lines that holds line i, all pages about the same length"""
     p=-(-len(L)//m);z=-(-len(L)//max(1,p));a=i//z*z;return L[a:a+z],i-a
@@ -90,11 +91,11 @@ FONT=dict(fintech=['','mukta','baloo','hind','cata'],gtc=['cata','','baloo','muk
 COVER=dict(fintech=('SHARE MARKET & MONEY','1f4c8','#0b4f3c','#0f7d5f','#f2b632','#0f7d5f'),gtc=('AI & AUTOMATION','1f916','#1b2a86','#3a4fc4','#ffb52e','#2f49d1'),wallet=('MONEY TIPS USA','1f4b5','#123a63','#1f6fae','#f2b632','#1f5f9e'),vazhi=('தமிழ் இலக்கியம்','1fa94','#6b2a18','#a9552f','#f0c04a','#9a3f1e'),nattu=('HOW IT WORKS','2699-fe0f','#0f1c8a','#2036d8','#ffe14a','#b8500f'),kalam=('மர்மம் & உண்மை','1f30c','#0a1030','#2a2f6e','#ffcf4a','#4a2fa0'))
 def cover(ch,k,h):
     """the cover of every Short and Reel: same family as on Marketing Tips Tamil, in the colours of the channel, without a number"""
-    n=int(re.sub(r'\D','',k.split('/')[-1])[:3] or 0);L=None;f=R+'plan/covers.txt'
+    n=int(re.sub(r'\D','',k.split('/')[-1])[:3] or 0);L=None;look=own='';f=R+'plan/covers.txt'
     if os.path.exists(f):
         for l in open(f,encoding='utf8'):
             p=[z.strip() for z in l.split('|')]
-            if len(p)>=3 and p[0]==os.path.basename(k):L=p[1:3];ic=p[3] if len(p)>3 else ''
+            if len(p)>=3 and p[0]==os.path.basename(k):L=p[1:3];ic=p[3] if len(p)>3 else '';look=p[4] if len(p)>4 else '';own=p[5] if len(p)>5 else ''
     if not L and os.path.exists(R+'plan/thumbs.txt'):
         for l in open(R+'plan/thumbs.txt',encoding='utf8'):
             p=[z.strip() for z in l.split('|')]
@@ -103,7 +104,9 @@ def cover(ch,k,h):
         t=re.sub(r'#\w+','',h['title']).split('|')[0].strip();t=re.split(r'(?<=[!?:])\s',t)[0].rstrip(':');w=t.split()[:7];q=max(1,len(w)//2);L=[' '.join(w[:q]),' '.join(w[q:])];ic=''
     q=[p.split('|')[1].strip(' ]') for p in re.findall(r'^\[.*\]',open(f'{R}scripts/{ch}/{n:03d}.txt',encoding='utf8').read(),re.M) if '|' in p] if os.path.exists(f'{R}scripts/{ch}/{n:03d}.txt') else []
     pic=next((z for z in (scene(ch,p)[0] for p in q) if z),'');st=(n+list(COVER).index(ch)+(ch=='wallet'))%4;st=2 if not pic and st==1 else st
-    c=list(COVER[ch]);v=(n//4)%3   # three sets of colours in turn: a style comes back only in another colour (Vazhithondral keeps its own)
+    if own:pic=scene(ch,own)[0] or pic   # covers.txt, fields 5 and 6: the style (0-3) and the picture, so that two Shorts of one number do not look alike
+    if look:st=int(look)
+    c=list(COVER[ch]);v=(n//4+(1 if look else 0))%3   # three sets of colours in turn: a style comes back only in another colour (Vazhithondral keeps its own)
     if v and ch!='vazhi':c[2:6]=[('#3b0f5c','#7b2cbf','#ffd166','#7b2cbf'),('#0f3d3e','#14807f','#ff9f1c','#0f6b6a')][v-1]
     c=tuple(c);i=ic or icon(' '.join(L));i=c[1] if i=='1f4a1' or not os.path.exists(f'ic/{i}.webp') else i
     return dict(cat=c[0],i=i,a=c[2],b=c[3],p=c[4],hi=c[5],l=[x for x in L if x],ch=NAME[ch],logo=ch,st=st,pic=pic)
@@ -119,7 +122,7 @@ def build(k):
     ch=k.split('/')[0];nm=k.split('/')[1];cut=ch=='cuts'
     if cut:ch=re.match('[a-z]+',nm)[0]
     key=f"{ch}_{re.sub('[^a-z0-9]','',nm[len(ch):] if cut else nm)}"+('s' if cut else '')
-    h,B=lint.parse(f'{R}scripts/{k}.txt');C=cache();S={};CH={};V=[];PZ={};FO=formulas(k);TH=next((q for q in(f'logo/thumb_{ch}_{int(re.sub(chr(92)+"D","",k.split("/")[-1])[:3] or 0)}.jpg',f'logo/thumb_{ch}.jpg') if os.path.exists(q)),f'logo/thumb_{ch}.jpg');num0=int(re.sub(r'\D','',k.split('/')[-1])[:3] or 0);n=nc=0;letters=[c for c in 'abcdefghijkmnopqrstuvwxyz'];bi=-1;miss=[];last=None;used=[];lastp=None
+    h,B=lint.parse(f'{R}scripts/{k}.txt');OWN[0]=h.get('own')=='yes';C=cache();S={};CH={};V=[];PZ={};FO=formulas(k);TH=next((q for q in(f'logo/thumb_{ch}_{int(re.sub(chr(92)+"D","",k.split("/")[-1])[:3] or 0)}.jpg',f'logo/thumb_{ch}.jpg') if os.path.exists(q)),f'logo/thumb_{ch}.jpg');num0=int(re.sub(r'\D','',k.split('/')[-1])[:3] or 0);n=nc=0;letters=[c for c in 'abcdefghijkmnopqrstuvwxyz'];bi=-1;miss=[];last=None;used=[];lastp=None
     doc=ch in('nattu','vazhi','kalam');full=h.get('full')
     FT=lint.parse(f'{R}scripts/{full}.txt')[0]['title'].split('|')[0].strip() if full else '';FT=re.split(r'(?<=[!?])\s|: (?=முழு)| \+ ',FT)[0]
     wb=0
