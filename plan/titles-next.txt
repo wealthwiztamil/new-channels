@@ -1,0 +1,69 @@
+# 28 Dec 2026, 21:28: he said OK to the kinds of content (docs/5-topics.md). These titles wait for his OK, then scripts (6 minutes at least, share market 12).
+== fintech
+Share Market Basics: ஒரு டீக்கடையில பங்கு வாங்கின கதை | Tamil
+Candlestick Explained: Body, Wick என்ன கதை சொல்லுது? | Tamil
+Support and Resistance: விலை ஏன் அதே இடத்துல திரும்புது? | Tamil
+Dow Theory: 100 வருஷ பழைய விதி இன்னும் வேலை செய்யுதா? | Tamil
+Pivot Point Calculation: நாளைக்கு Level-ஐ இன்னைக்கே கணக்கு போடலாமா? | Tamil
+VWAP Explained: பெரிய Traders ஏன் இதை பாக்குறாங்க? | Tamil
+Opening Range Breakout: முதல் 15 நிமிஷம் என்ன சொல்லுது? | Tamil
+RSI Indicator: 70 தாண்டினா விக்கணுமா? பெரிய தப்பு! | Tamil
+Moving Average Crossover: Golden Cross உண்மையில வேலை செய்யுதா? | Tamil
+Fake Breakout: விலை உடைஞ்ச மாதிரி நடிக்கும்! எப்படி கண்டுபிடிக்கிறது? | Tamil
+Position Size Formula: ஒரு Trade-ல எவ்வளவு வரைக்கும் இழக்கலாம்? | Tamil
+TradingView Tutorial: Free-லயே Chart படிக்க கத்துக்கலாம் | Tamil
+== gtc
+Billing Software Explained: ஒரு Bill போட்டா உள்ள என்ன நடக்குது? | Tamil
+Front End vs Back End: ஒரு Hotel வச்சு புரிஞ்சுக்கலாம் | Tamil
+API Explained: Waiter இல்லாத Hotel-ல என்ன ஆகும்? | Tamil
+MCP Server Explained: AI-க்கு கை, கால் கிடைச்சா? | Tamil
+CRM Demo: ஒரு Enquiry, Customer ஆகுற வரைக்கும் | Tamil
+Forward Deployed Engineer: AI Companies தேடுற புது வேலை என்ன? | Tamil
+YouTube Automation: நம்ம Channel-ஐ எப்படி கட்டினோம்? | Tamil
+Old PC to Server: தூக்கிப் போடுற Computer-ஐ Server ஆக்கலாமா? | Tamil
+Local AI with Ollama: Internet இல்லாம AI ஓடுமா? | Tamil
+Payment Gateway Explained: UPI-ல பணம் போட்ட 3 Seconds-ல என்ன நடக்குது? | Tamil
+== kalam
+Mangalyaan: 6 மாசத்துக்கு அனுப்பினாங்க, 8 வருஷம் ஓடுச்சு! | Tamil
+China First Emperor Tomb: கண்டுபிடிச்சும் ஏன் இன்னும் திறக்கல? | Tamil
+Sanxingdui: இந்த முகமூடிகளை யார் செஞ்சாங்க? | Tamil
+Yonaguni Japan: கடலுக்கு அடியில இருக்கிறது படிக்கட்டா, பாறையா? | Tamil
+Gobekli Tepe: Pyramid-க்கு முன்னாடியே கட்டின கோயில் | Tamil
+Delhi Iron Pillar: 1,600 வருஷமா ஏன் துரு பிடிக்கல? | Tamil
+Chernobyl: அந்த இரவு Control Room-ல என்ன நடந்துச்சு? | Tamil
+Pompeii: ஒரே நாள்ல நின்ன நகரம் | Tamil
+Dancing Plague 1518: ஊரே நிறுத்தாம ஆடின மர்மம் | Tamil
+Roopkund Lake: பனி ஏரியில எலும்புக்கூடுகள் எப்படி வந்துச்சு? | Tamil
+== nattu
+Petrol எப்படி வருது? கடலுக்கு அடியில இருந்து Bunk வரைக்கும் | Tamil
+Bridge Construction: ஓடுற தண்ணிக்குள்ள தூண் எப்படி கட்டுறாங்க? | Tamil
+How Flights Fly: 70 Ton வண்டி எப்படி காத்துல நிக்குது? | Tamil
+Biometric Machine: உங்க கைரேகையை எப்படி கண்டுபிடிக்குது? | Tamil
+Fevicol ஏன் Bottle-ல ஒட்டல? வெளிய வந்ததும் எப்படி ஒட்டுது? | Tamil
+How Pencils are Made: உள்ள இருக்கிறது ஈயமே இல்ல! | Tamil
+How Fireworks Get Colours: வானத்துல சிவப்பு, பச்சை எப்படி வருது? | Tamil
+How Money is Printed: ரூபாய் நோட்டுல ஒளிஞ்சிருக்கிற ரகசியங்கள் | Tamil
+Thanjavur Temple: Crane இல்லாத காலத்துல கல் எப்படி மேல போச்சு? | Tamil
+Black Box: Flight-ல இருக்கிறது கருப்பே இல்ல! | Tamil
+== wallet
+Medical Bill Errors: 4 Lines to Check Before You Pay
+Used Car Math: The Cheap One Can Cost More
+Laid Off? What Happens to Your 401(k) and Health Insurance
+Security Deposit: How to Get All of It Back
+The Fed Raised Rates. What Changes in Your Wallet?
+S&P 500 Explained: What You Actually Own
+Subscription Creep: The $12 That Became $2,000
+Your First $1,000: A 90 Day Plan
+Bull or Bear Market: What History Says About Selling in a Panic
+Option Trading Losses: Why Most Buyers End Up With Zero
+== vazhi
+திருவள்ளுவர் யார்? நமக்குத் தெரிந்ததும் தெரியாததும்
+திருக்குறள் எப்படி அமைக்கப்பட்டது? 133 அதிகாரங்களின் அழகு
+கம்பர்: ஒரு கவிச்சக்கரவர்த்தியின் கதை
+கம்பராமாயணம், பாகம் 1: கோசல நாட்டின் அழகு
+சிலப்பதிகாரம், பாகம் 1: புகாரில் ஒரு திருமணம்
+வேள் பாரி: முல்லைக்குத் தேர் தந்த மன்னன்
+ஔவையும் அதியமானும்: ஒரு நெல்லிக்கனியின் கதை
+உ.வே.சா: ஓலைச்சுவடிகளைத் தேடி ஒரு வாழ்க்கை
+கீழடி: மண்ணுக்கு அடியில் ஒரு நகரம்
+உத்திரமேரூர் கல்வெட்டு: ஆயிரம் ஆண்டுகளுக்கு முன் ஒரு தேர்தல்
