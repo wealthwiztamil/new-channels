@@ -4,27 +4,27 @@
 # src: https://gardening.cals.cornell.edu/ ; https://extension.usu.edu/yardandgarden/research/tomatoes-in-the-garden
 # cuts: cuts/nattu002.txt
 [Hook | one tomato seed on a fingertip, a basket of tomatoes behind]
-இந்த விதையோட எடை, சுமார் 3 milligrams. ஒரு மணல் துகளை விட கொஞ்சம் தான் பெருசு. || One Seed: about 3 mg || big
+உங்க விரல் மேல இருக்கிற இந்த ஒரு விதையோட எடை, சுமார் 3 milligrams தான். ஒரு மணல் துகளை விட கொஞ்சம் தான் பெருசு. || One Seed: about 3 mg || big
 இதே விதை, சில மாசத்துல உங்களுக்கு 3 kilos தக்காளி தரலாம். || Can Give 3 kg of Tomatoes || big
 அதாவது அதோட எடையை விட 10 lakh மடங்கு! || 30,00,000 mg ÷ 3 mg = 10 Lakh Times || calc:3000000/3=1000000
 இவ்வளவும் எங்க இருந்து வந்துச்சு? மண்ணுல இருந்தா? இல்ல! || From the Soil? No! || big
 பதில் உங்களுக்கு ஆச்சரியமா இருக்கும். உள்ள போய் பாக்கலாம். || Let's Look Inside || 
 Welcome to Nattu Boltu! || Welcome to Nattu Boltu || logo
 [Inside seed | giant cutaway of a tomato seed with a curled baby plant]
-முதல்ல விதையை வெட்டி பாக்கலாம். உள்ள 3 things இருக்கு. || Inside: 3 Things || big
+முதல்ல விதையை வெட்டி பாக்கலாம். உள்ள மூணு விஷயம் இருக்கு. || Inside: 3 Things || big
 (gap)
-Number 1, baby plant. சுருண்டு தூங்கிட்டு இருக்கு. ஆமா, விதைக்குள்ள ஏற்கனவே ஒரு குட்டி செடி இருக்கு! || Baby Plant, Asleep || list:1
+Number 1, ஒரு குட்டி செடி. அது உள்ள சுருண்டு தூங்கிட்டு இருக்கு. ஆமா, விதைக்குள்ள ஏற்கனவே ஒரு baby plant இருக்கு! || Baby Plant (குட்டி செடி) || list:1
 (gap)
-Number 2, food. அந்த குட்டி செடிக்கு முதல் சில நாளைக்கு சாப்பாடு. || Food Store || list:2
+Number 2, சாப்பாடு. அந்த குட்டி செடிக்கு முதல் சில நாளைக்கு தேவையான food, உள்ளயே இருக்கு. || Food Store (சாப்பாடு) || list:2
 (gap)
-Number 3, coat. வெளிய இருக்குற கவசம். || Seed Coat || list:3
+Number 3, மேல் தோல். உள்ள இருக்கிற ரெண்டையும் பாதுகாக்கிற ஒரு கவசம். || Seed Coat (மேல் தோல்) || list:3
 ஒரு tiffin box எடுத்துட்டு பயணம் போற குழந்தை மாதிரி. || A Child with a Tiffin Box || compare
 [Germination | seed in dark moist soil, white root coming out]
 இப்போ அந்த குழந்தை எப்படி எழுந்திரிக்குது? || How does it Wake Up? || big
 Alarm என்ன தெரியுமா? தண்ணி. || The Alarm = Water || big
 விதை தண்ணியை உறிஞ்சும். உப்பும். கவசம் உடையும். || Water In → Swells → Coat Breaks || flow
-உள்ள இருக்குற சாப்பாடு sugar-ஆ மாறும். அந்த சக்தியில முதல்ல வேர் வெளிய வரும். || Food → Sugar → First Root || flow
-ஏன் முதல்ல வேர்? ஏன் இலை இல்ல? || Why Root First? || big
+உள்ள இருக்குற சாப்பாடு sugar-ஆ மாறும். அந்த சக்தியில முதல்ல வேர் வெளிய வரும். || Food → Sugar → Root (வேர்) || flow
+ஏன் முதல்ல வேர்? ஏன் இலை இல்ல? || Why Root (வேர்) First? || big
 ஏன்னா tiffin box சீக்கிரம் தீர்ந்துடும். தண்ணி குடிக்க முதல்ல ஒரு வழி வேணும். || It Needs Water First || 
 நம்ம ஊர் சூட்டுல, சுமார் 1 week-ல முளைச்சு மேல வந்துடும். || Sprouts in about 1 Week || tick
 ஒரு ஆச்சரியம். விதையை தலைகீழா போட்டாலும், வேர் கீழ தான் போகும். அதுக்கு எப்படி தெரியும்? || Planted Upside Down? Root Still goes Down || big
@@ -45,7 +45,7 @@ Alarm என்ன தெரியுமா? தண்ணி. || The Alarm = Wat
 சாயங்காலம் தானா நிமிர்ந்துடுச்சுனா பயப்பட வேண்டாம். காலையிலயும் வாடி இருந்தா தான் problem. || Droopy in the Morning = Problem || tick
 [Root | cutaway of soil with fine white root hairs]
 மண்ணுக்கு கீழ என்ன நடக்குதுனும் பாக்கலாம். || Under the Soil || big
-வேர் நுனிக்கு பக்கத்துல, முடி மாதிரி மெல்லிய இழைகள். Root hairs. தண்ணி குடிக்கிறது பெரிய வேர் இல்ல, இது தான். || Root Hairs Drink the Water || 
+வேர் நுனிக்கு பக்கத்துல, முடி மாதிரி மெல்லிய இழைகள் இருக்கும். தண்ணி குடிக்கிறது அந்த பெரிய வேர் இல்ல, இந்த வேர் முடி தான். || Root Hairs (வேர் முடி) Drink the Water || 
 அதனால தான், செடியை பிடுங்கி நட்டா சில நாள் வாடுது. அந்த முடிகள் அறுந்துடும். || Pulled Out = Root Hairs Break || warn
 மாத்தி நடும்போது மண்ணோட சேர்த்து எடுங்க. சாயங்கால நேரத்துல நடுங்க. || Move with Soil, in the Evening || tick
 வேருக்கும் மூச்சு விட காத்து வேணும். தண்ணி தேங்கி நின்னா, வேர் மூச்சு முட்டி அழுகிடும். || Roots Need Air Too || big
@@ -53,7 +53,7 @@ Grow bag அடியில ஓட்டை இருக்கானு மு�
 [Flower | yellow tomato flower, bee vibrating on it]
 அடுத்து, மஞ்சள் பூ. ஒரு பூ, ஒரு தக்காளி. ஆனா எல்லா பூவும் பழமா மாறாது. || 1 Flower = 1 Tomato || big
 தக்காளி பூவுக்கு ஒரு விசேஷம். அதுக்குள்ளயே ஆண் பாகமும் இருக்கு, பெண் பாகமும் இருக்கு. || Both Parts in One Flower || 
-மகரந்தம் கீழ விழணும். அதுக்கு பூ கொஞ்சம் ஆடணும். காத்து, இல்ல தேனீ. || Pollen Must Fall: Wind or Bee || flow
+மகரந்தம் கீழ விழணும். அதுக்கு பூ கொஞ்சம் ஆடணும். காத்து, இல்ல தேனீ. || Pollen (மகரந்தம்) Must Fall: Wind or Bee || flow
 வீட்டு balcony-ல காத்து, தேனீ இல்லனா? காலையில பூ காம்பை விரலால மெதுவா தட்டி விடுங்க. || Balcony Trick: Tap the Flower Gently || tick
 ரொம்ப சூடா இருந்தா, மகரந்தம் கெட்டுப் போய் பூ உதிரும். அது உங்க தப்பு இல்ல. மதிய வெயில்ல நிழல் கொடுங்க. || Too Hot: Flowers Fall || warn
 [Fruit | tomato changing from green to orange to red]

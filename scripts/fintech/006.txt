@@ -13,7 +13,7 @@ FD-ல போட்டா, அதுல சில பேர் வருவா�
 This is Jeeva, welcome to Money Mastery Tamil! || Welcome to Money Mastery Tamil || logo
 இது ஒரு educational video மட்டும் தான். எதையும் recommend பண்ணல. || Educational Video Only || 
 NISM Series 5A, Mutual Fund exam. Types of risk. || Risk || big
-இன்னைக்கு நாம 4 things பாக்கப் போறோம். || Today: 4 Things || big
+இன்னைக்கு நாம நாலு விஷயம் பாக்கப் போறோம். || Today: 4 Things || big
 (gap)
 Number 1, 7 risks. || 7 Risks || list:1
 (gap)
@@ -173,9 +173,9 @@ Question 4. AAA bond, BBB bond. எது அதிக interest கொடுக�
 (gap)
 BBB. ஏன்னா risk அதிகம். || BBB: More Risk || tick
 [Summary | seven locks on a treasure box]
-Summary. I, L I C, M R C. 7 thieves. || I-LIC-MRC: 7 Risks || list:1
-Standard deviation, சிதறல். Beta, market-ஓட ஆட்டம். || SD = Scatter, Beta = Market || list:2
-Rate increase, bond price decrease. || Rate Up, Price Down || list:3
+ஓகே, எல்லாத்தையும் ஒரே chart-ல பாக்கலாம். அந்த 7 thieves-ஐ ஞாபகம் வச்சுக்க, I, L I C, M R C. || 7 Risks | I-LIC-MRC || row:Topic;ஞாபகம் வச்சுக்க
+Standard deviation-னா அது எவ்வளவு சிதறுது. Beta-னா market கூட சேர்ந்து எவ்வளவு ஆடுது. || SD, Beta | சிதறல், Market ஆட்டம் || row:Topic;ஞாபகம் வச்சுக்க
+Interest rate ஏறினா, bond price இறங்கும். || Bond | Rate ↑ Price ↓ || row:Topic;ஞாபகம் வச்சுக்க
 இதோட அடுத்த topic-ஐ, அடுத்த video-ல பாக்கலாம். || Next Topic: Next Video ||
 இந்த 7 thieves-ல, உங்க பணத்தை அதிகம் எடுத்தவன் யாரு? Comment பண்ணுங்க. || Which Thief Hit You? || big
 [End | finger presses like, share, comment, subscribe one by one]

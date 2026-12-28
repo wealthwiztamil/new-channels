@@ -105,7 +105,7 @@ Tub-ஓட ஒரு பக்கம் மட்டும் புது ச�
 எடுத்த உரத்தை எப்படி use பண்றது? ஒரு தொட்டிக்கு, 1 to 2 கைப்பிடி. மாசத்துக்கு ஒரு முறை. || 1 to 2 Handfuls a Pot, Monthly || tick
 தண்டுக்கு மேல குவிக்காதீங்க. சுத்தி போட்டு, மண்ணை லேசா கிளறி விடுங்க. || Spread Around, not on the Stem || warn
 [Avoid | crossed out lemon, oil, meat and salt]
-போட கூடாத 4 things. || Never Put These 4 || big
+போட கூடாத நாலு விஷயம். || Never Put These 4 || big
 எண்ணெய் சாப்பாடு. மாமிசம், மீன். நிறைய எலுமிச்சை தோல். உப்பு, காரம். || Oily Food, Meat, Lots of Lemon, Salt and Spice || warn
 நாத்தம் வருதா? சாப்பாடு அதிகம், இல்ல ஈரம் அதிகம். காஞ்ச இலை சேர்த்து, 1 week சாப்பாடு நிறுத்துங்க. || Bad Smell? Add Dry Leaves, Stop Feeding || tick
 [Maths | kitchen scale with peels, calculator]
@@ -115,7 +115,7 @@ Tub-ஓட ஒரு பக்கம் மட்டும் புது ச�
 Kilo 20 rupees-னு வச்சா, 60 rupees மிச்சம். பெருசு இல்ல. || 3 × ₹20 = ₹60 || calc:3*20=60
 ஆனா ஒரு வருஷத்துல 180 kilos குப்பை, குப்பை மேட்டுக்கு போகாம நிக்கும். அது தான் பெருசு! || 180 kg Kept Out of the Dump! || calc:15*12=180
 [Care | garden bed covered with dry leaves]
-உங்க தோட்டத்துல இவரை வர வைக்க 3 things போதும். || Invite Them: 3 Things || big
+உங்க தோட்டத்துல இவரை வர வைக்க மூணு விஷயம் போதும். || Invite Them: 3 Things || big
 காஞ்ச இலையை எரிக்காதீங்க. செடிக்கு அடியில போடுங்க. || Don't Burn Leaves. Spread Them || list:1
 மண்ணை ஈரமா வச்சுக்கோங்க. || Keep the Soil Moist || list:2
 பூச்சி மருந்தை தேவை இல்லாம அடிக்காதீங்க. || Spray Less Pesticide || list:3

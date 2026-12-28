@@ -4,14 +4,14 @@
 # src: https://www.nism.ac.in/ ; https://investor.sebi.gov.in/
 # cuts: cuts/fintech003.txt
 [Hook | three books on a desk joined with one thread]
-3 exams. 3 workbooks. நூத்துக்கணக்கான pages. பாத்தாலே பயமா இருக்கும். || 3 Exams, 3 Workbooks || big
-ஆனா ஒரு secret சொல்லட்டுமா? 3 books-லயும் ஒரே 5 topics திரும்ப திரும்ப வருது. || Same 5 Topics in All 3 || big
+NISM-ல 3 exams எழுதணும்னா, 3 workbooks படிக்கணும். நூத்துக்கணக்கான pages இருக்கும், பாத்தாலே பயமா இருக்கும் இல்லையா? || 3 Exams, 3 Workbooks || big
+ஆனா உங்களுக்கு ஒரு secret சொல்லட்டுமா? அந்த 3 books-லயும், ஒரே 5 topics தான் திரும்ப திரும்ப வருது. || Same 5 Topics in All 3 || big
 அந்த 5-ஐ முதல்ல படிச்சா, 3 exams-க்கும் foundation ready. || Learn 5, Use in 3 Exams || 
 Building கட்டுறதுக்கு முன்னாடி அடித்தளம் போடுற மாதிரி. || Foundation First || 
 வாங்க, எப்படினு பாக்கலாம். || வாங்க, பாக்கலாம் || 
 This is Jeeva, welcome to Money Mastery Tamil! || Welcome to Money Mastery Tamil || logo
 இது ஒரு educational video மட்டும் தான். எந்த share-ஐயும் recommend பண்ணல. || Educational Video Only || 
-இன்னைக்கு நாம 5 things பாக்கப் போறோம். || Today: 5 Things || big
+இன்னைக்கு நாம அஞ்சு விஷயம் பாக்கப் போறோம். || Today: 5 Things || big
 (gap)
 Number 1, share, bond. || Share and Bond || list:1
 (gap)
@@ -150,11 +150,11 @@ Question 3. Shares-ஐ electronic-ஆ பத்திரமா வச்சி�
 (gap)
 Depository. NSDL, CDSL. || Depository: NSDL, CDSL || tick
 [Summary | five building blocks stacked]
-Summary. Share, owner. Bond, lender. || Share = Owner, Bond = Lender || list:1
-Broker, exchange, clearing, depository, SEBI. || Market Chain || list:2
-Return-ல dividend-ஐ சேருங்க. Standard deviation, ஆட்டத்தோட அளவு. || Return + Risk || list:3
-Compounding-ல time தான் hero. || Time = Hero || list:4
-Registration check, SCORES. || Stay Safe || list:5
+ஓகே, இப்போ எல்லாத்தையும் ஒரே chart-ல பாக்கலாம். Share வாங்கினா நீங்க owner, bond வாங்கினா நீங்க கடன் கொடுத்தவர். || Share, Bond | Owner, Lender || row:Topic;ஞாபகம் வச்சுக்க
+உங்க order போற வழி, broker, exchange, clearing, depository. எல்லாத்தையும் கவனிக்கிறது SEBI. || Order வழி | Broker → Exchange → Depository || row:Topic;ஞாபகம் வச்சுக்க
+Return கணக்கு போடும்போது dividend-ஐயும் சேருங்க. Standard deviation-னா, அது எவ்வளவு ஆடுதுங்கிற அளவு. || Return, Risk | + Dividend, SD || row:Topic;ஞாபகம் வச்சுக்க
+Compounding-ல பணத்தை விட, time தான் hero. || Compounding | Time = Hero || row:Topic;ஞாபகம் வச்சுக்க
+கடைசியா, யார் கிட்ட பணம் கொடுத்தாலும் SEBI registration இருக்கானு பாருங்க. Complaint பண்ண, SCORES. || Safety | Registration, SCORES || row:Topic;ஞாபகம் வச்சுக்க
 இதோட அடுத்த topic-ஐ, அடுத்த video-ல பாக்கலாம். || Next Topic: Next Video ||
 3 questions-ல எத்தனை correct? Comment பண்ணுங்க. || Your Score out of 3? || big
 [End | finger presses like, share, comment, subscribe one by one]

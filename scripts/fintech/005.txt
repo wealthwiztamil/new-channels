@@ -4,7 +4,7 @@
 # src: https://www.nism.ac.in/curriculum-mutual-fund-distributors/
 # cuts: cuts/fintech005.txt
 [Hook | gold chain, house model, bank passbook and share chart on one table]
-4 friends. ஆளுக்கு 5 lakh rupees. ஒருத்தர் gold வாங்கினார். ஒருத்தர் land. ஒருத்தர் FD. ஒருத்தர் share. || 4 Friends, ₹5 Lakh Each || big
+4 friends கிட்ட, ஆளுக்கு 5 lakh rupees இருந்துச்சு. ஒருத்தர் gold வாங்கினார், ஒருத்தர் land வாங்கினார், ஒருத்தர் FD-ல போட்டார், இன்னொருத்தர் share வாங்கினார். || 4 Friends, ₹5 Lakh Each || big
 ஒரு நாள், 4 people-க்கும் அவசரமா 50,000 rupees தேவைப்பட்டது. || All 4 Need ₹50,000 Today || big
 அதுல ஒருத்தரால மட்டும், எதுவுமே பண்ண முடியல. யாருனு guess பண்ணுங்க. || Who is Stuck? || quiz:?
 Land வாங்கினவர்! 5 lakh சொத்து இருக்கு. ஆனா கையில 50,000 இல்ல. || Land: Rich on Paper, No Cash || big
@@ -13,7 +13,7 @@ Land வாங்கினவர்! 5 lakh சொத்து இருக்�
 This is Jeeva, welcome to Money Mastery Tamil! || Welcome to Money Mastery Tamil || logo
 இது ஒரு educational video மட்டும் தான். எதையும் வாங்க சொல்லியோ, விக்க சொல்லியோ recommend பண்ணல. || Educational Video Only || 
 NISM Series 5A, Mutual Fund exam. Asset Classes. || Asset Classes || big
-இன்னைக்கு நாம 4 things பாக்கப் போறோம். || Today: 4 Things || big
+இன்னைக்கு நாம நாலு விஷயம் பாக்கப் போறோம். || Today: 4 Things || big
 (gap)
 Number 1, 5 asset classes. || 5 Asset Classes || list:1
 (gap)
@@ -180,9 +180,9 @@ Question 4. விலை 40 lakh. வருஷ வாடகை 1.2 lakh. Rental 
 (gap)
 1.2 divided by 40, 3%. || 1.2 ÷ 40 = 3% || calc:1.2/40=0.03
 [Summary | five labelled jars on a shelf]
-Summary. E D G R C. Equity, debt, gold, real estate, cash. || E-D-G-R-C || list:1
-Safety, liquidity, return, convenience, tax. 5 questions. || 5 Questions Test || list:2
-Double ஆச்சுனு சொன்னா, எத்தனை years-னு கேளுங்க. 72 divided by years. || 72 ÷ Years = CAGR || list:3
+ஓகே, எல்லாத்தையும் ஒரே chart-ல பாக்கலாம். பணம் போடுற இடம் மொத்தம் 5. Equity, debt, gold, real estate, cash. || எங்க போடலாம்? | E-D-G-R-C || row:Topic;ஞாபகம் வச்சுக்க
+எது வாங்கினாலும் 5 questions கேளுங்க. Safety, liquidity, return, convenience, tax. || 5 Questions | Safety, Liquidity, Return... || row:Topic;ஞாபகம் வச்சுக்க
+Double ஆச்சுனு சொன்னா, எத்தனை years-னு கேளுங்க. 72 divided by years. || Double ஆச்சா? | 72 ÷ Years || row:Topic;ஞாபகம் வச்சுக்க
 இதோட அடுத்த topic-ஐ, அடுத்த video-ல பாக்கலாம். || Next Topic: Next Video ||
 உங்க வீட்டுல எந்த பெட்டி பெருசு? E, D, G, R, C, ஒரு letter மட்டும் comment பண்ணுங்க. || Comment One Letter || big
 [End | finger presses like, share, comment, subscribe one by one]
