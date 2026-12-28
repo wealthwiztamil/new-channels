@@ -40,7 +40,9 @@
   "failed": []
  },
  "gtc": {
-  "voice_running": [],
+  "voice_running": [
+   3
+  ],
   "voice_done": [],
   "rendering": [],
   "ready": [],
