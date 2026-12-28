@@ -16,7 +16,7 @@ CRM-னா, Customer Relationship Management. பேர் பெருசா �
 ஒரு நல்ல மளிகை கடைக்காரரை யோசிச்சு பாருங்க. "அம்மா, போன வாரம் வாங்கின அரிசி நல்லா இருந்துச்சா?"-னு கேட்பார். அவர் மூளையே ஒரு CRM! || His Memory is a CRM! || tick
 ஆனா customers நூறு, இருநூறுனு ஆனதும், மூளை மறக்கும். அங்க தான் software வருது. || Memory Has a Limit || warn
 [The leak | bucket with small holes dripping water]
-இப்போ எவ்வளவு பணம் ஒழுகுதுனு ஒரு கணக்கு. Meena-னு ஒருத்தர், Tiruppur-ல tailoring units-க்கு machine விக்கிறாங்க. || Meena's Machine Shop || big
+இப்போ எவ்வளவு பணம் ஒழுகுதுனு ஒரு கணக்கு. Kanishni-னு ஒருத்தர், Tiruppur-ல tailoring units-க்கு machine விக்கிறாங்க. || Kanishni's Machine Shop || big
 மாசம் 60 enquiries வருது. அதுல 15 பேருக்கு திரும்ப call பண்ண மறந்துடுறாங்க. || 60 Enquiries, 15 Forgotten || 
 அந்த 15-ல, பத்துல ரெண்டு பேர் வாங்குவாங்கனு வச்சா, 15 into 0.2, மூணு sale. || 15 × 0.2 = 3 Sales || calc:15*0.2=3
 ஒரு sale-ல 4,000 rupees லாபம்னா, 3 into 4,000. மாசம் 12,000 rupees ஒழுகிட்டு இருக்கு! || 3 × 4,000 = Rs 12,000 || calc:3*4000=12000

@@ -37,7 +37,7 @@ Question 5. Direct plan-ல distributor commission எவ்வளவு? || Q5.
 (gap)
 Zero. || Zero || tick
 [Customer 1 | young woman with a first salary slip]
-முதல் customer. Priya, 24 years. முதல் சம்பளம் 30,000. || Customer 1: Priya, 24, ₹30,000 || big
+முதல் customer. Gayathri, 24 years. முதல் சம்பளம் 30,000. || Customer 1: Gayathri, 24, ₹30,000 || big
 (gap)
 Question 6. அவங்க ஒரு சின்ன ஊர். இதுக்கு முன்னாடி mutual fund வாங்கினதே இல்ல. உங்களுக்கு 2026 extra commission கிடைக்குமா? || Q6. New, Small Town: Extra Commission? || quiz:Yes
 (gap)
@@ -51,7 +51,7 @@ Question 8. சின்ன ஊர்-க்கு ஒண்ணு, பெண்
 (gap)
 இல்ல. ஒரே investor-க்கு ஒரு முறை தான். || Once Only || tick
 (gap)
-Question 9. Priya கேக்குறாங்க. Direct-ல commission இல்லையாமே, ஏன் உங்க கிட்ட வாங்கணும்? உங்க பதில்? || Q9. "Why not Direct?" || quiz:?
+Question 9. Gayathri கேக்குறாங்க. Direct-ல commission இல்லையாமே, ஏன் உங்க கிட்ட வாங்கணும்? உங்க பதில்? || Q9. "Why not Direct?" || quiz:?
 (gap)
 உண்மையை சொல்லுங்க. Direct-ல expense கம்மி தான். தானா படிச்சு, தானா முடிவு பண்ண முடிஞ்சா, அது நல்லது. உதவி வேணும்னா, நான் இருக்கேன். || Be Honest: Direct is Cheaper. I Offer Help || tick
 (gap)
@@ -122,13 +122,13 @@ Third, question 18. 35% decrease ஆனா, plus 35% போதும்-னு �
 Check பண்ணலாம். 7.8 lakh-ல plus 35%, 10.5 lakh தான்! || ₹7.8 Lakh + 35% = ₹10.5 Lakh Only || calc:7.8*1.35=10.53
 [Day end | phone ringing at a desk at six in the evening]
 Office மூடப் போறோம். ஒரு phone வருது! || Closing Time. The Phone Rings! || big
-Priya தான். Sir, என் SIP minus-ல இருக்கு. 3 months ஆச்சு, 12,000 போட்டேன். 11,400 தான் இருக்கு! || Priya: "₹12,000 In, Only ₹11,400!" || warn
+Gayathri தான். Sir, என் SIP minus-ல இருக்கு. 3 months ஆச்சு, 12,000 போட்டேன். 11,400 தான் இருக்கு! || Gayathri: "₹12,000 In, Only ₹11,400!" || warn
 எத்தனை percent minus? || What % Down? || quiz:5%
 (gap)
 600 divided by 12,000. 5%. || 600 ÷ 12,000 = 5% || calc:600/12000*100=5
 நிறுத்தட்டுமா-னு கேக்குறாங்க. உங்க பதில்? || "Shall I Stop?" || quiz:?
 (gap)
-Priya, உங்க goal எத்தனை years? 10 years. இன்னும் 117 months இருக்கு. || 10 Years = 120 Months, 117 Left || calc:120-3=117
+Gayathri, உங்க goal எத்தனை years? 10 years. இன்னும் 117 months இருக்கு. || 10 Years = 120 Months, 117 Left || calc:120-3=117
 விலை குறையும்போது, அதே 4,000 rupees-க்கு அதிக units கிடைக்கும். || Lower NAV = More Units for ₹4,000 || flow
 NAV 20-ல, 200 units. NAV 16-ல, 250 units. || ₹20: 200 Units. ₹16: 250 Units || calc:4000/16=250
 Tomato விலை குறைஞ்சா சந்தோஷப்படுவீங்கல்ல? அதே மாதிரி யோசிங்க. || Cheaper Tomatoes: Happy or Sad? || compare
@@ -165,7 +165,7 @@ Bonus 4. College-க்கு 2 years முன்னாடி என்ன ச�
 இது தான் goal based வேலை. விக்கிறது ஒரு நாள். கூட இருக்குறது 16 years! || Selling: 1 Day. Staying with Them: 16 Years! || big
 [Diary | open diary with neat short notes]
 ஒரு நல்ல distributor-ஓட diary எப்படி இருக்கும்? || A Good Distributor's Diary || big
-Priya. Emergency fund முடிஞ்சுதா? April-ல கேக்கணும். || Priya: Emergency Fund? Ask in April || list:1
+Gayathri. Emergency fund முடிஞ்சுதா? April-ல கேக்கணும். || Gayathri: Emergency Fund? Ask in April || list:1
 Kumar. Form முழுசா நிரப்பியாச்சு. Copy கொடுத்தாச்சு. || Kumar: Form Complete, Copy Given || list:2
 Retired couple. Small cap வேண்டாம்-னு விளக்கினேன். தேதி போட்டாச்சு. || Couple: Small Cap Explained, Dated || list:3
 Teachers. 2041-ல goal. வருஷா வருஷம் June-ல review. || Teachers: Goal 2041, Review Every June || list:4

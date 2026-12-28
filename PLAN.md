@@ -212,3 +212,4 @@ Mystery: 26 Tunguska 1908 | 27 the Voynich manuscript | 28 the Antikythera mecha
 - No white, empty phone or laptop screens in pictures or footage. Letters, boards, styles keep changing; more footage, photographs and questions in the middle.
 - Unsplash is not used: its API rules say "non-automated". Pexels (photo and video) is ready in tools/scenes.py and waits for the key PEXELS_API_KEY.
 - links.yml opens all source links every Monday (plan/links-bad.txt). Every script has a source now.
+- 28 Dec 19:42 (owner): names of women in the stories take turns: Kanishni, Gayathri, Priyadharshini, Priyanka, Jeevitha, Priya; never the same name in one video after another. Pexels gave him no key: Coverr instead (COVERR_API_KEY; credit "Videos by Coverr" in the description when used).

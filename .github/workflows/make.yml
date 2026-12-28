@@ -37,7 +37,7 @@ jobs:
       - name: Realistic pictures and footage of the scenes
         if: inputs.send != 'yes'
         continue-on-error: true
-        env: {WHAT: "${{ inputs.what }}", CF_ACCOUNT_ID: "${{ secrets.CF_ACCOUNT_ID }}", CF_API_TOKEN: "${{ secrets.CF_API_TOKEN }}", PIXABAY_API_KEY: "${{ secrets.PIXABAY_API_KEY }}", PEXELS_API_KEY: "${{ secrets.PEXELS_API_KEY }}"}
+        env: {WHAT: "${{ inputs.what }}", CF_ACCOUNT_ID: "${{ secrets.CF_ACCOUNT_ID }}", CF_API_TOKEN: "${{ secrets.CF_API_TOKEN }}", PIXABAY_API_KEY: "${{ secrets.PIXABAY_API_KEY }}", PEXELS_API_KEY: "${{ secrets.PEXELS_API_KEY }}", COVERR_API_KEY: "${{ secrets.COVERR_API_KEY }}"}
         run: |
           python3 -m pip install -q --break-system-packages torch torchvision --index-url https://download.pytorch.org/whl/cpu; python3 -m pip install -q --break-system-packages transformers pillow opencv-python-headless
           git clone -q --depth 1 -b pics "https://github.com/$GITHUB_REPOSITORY" /tmp/pics && cp /tmp/pics/ft_*.jpg /home/claude/v3/bgs/

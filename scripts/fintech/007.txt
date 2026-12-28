@@ -129,10 +129,10 @@ Age. 35-க்கு கீழ 3, 35 to 50 2, அதுக்கு மேல 1.
 Emergency fund? 6 months 3, 3 months 2, இல்லனா 1. || Emergency Fund: 3, 2 or 1 || list:3
 (gap)
 20% loss வந்தா? இன்னும் வாங்குவேன் 3, காத்திருப்பேன் 2, உடனே விப்பேன் 1. || 20% Loss: Buy 3, Wait 2, Sell 1 || list:4
-மீனா. 28 years old, 3. 12 years, 3. Emergency fund இல்ல, 1. காத்திருப்பாங்க, 2. || Meena: 3, 3, 1, 2 || 
+ஜீவிதா. 28 years old, 3. 12 years, 3. Emergency fund இல்ல, 1. காத்திருப்பாங்க, 2. || Jeevitha: 3, 3, 1, 2 || 
 மொத்தம் 9. 12-க்கு 9. || 3 + 3 + 1 + 2 = 9 of 12 || calc:3+3+1+2=9
 4 to 6, conservative. 7 to 9, moderate. 10 to 12, aggressive. || 4-6 Conservative, 7-9 Moderate, 10-12 Aggressive || list
-மீனா moderate. ஆனா முதல் வேலை emergency fund. அது வந்தா, score 11 ஆகிடும். || Meena: Moderate. First, Emergency Fund || tick
+ஜீவிதா moderate. ஆனா முதல் வேலை emergency fund. அது வந்தா, score 11 ஆகிடும். || Jeevitha: Moderate. First, Emergency Fund || tick
 வாழ்க்கை மாறினா score-ம் மாறும். கல்யாணம், குழந்தை, வேலை. அதனால வருஷத்துக்கு ஒரு முறை பாருங்க. || Life Changes, Score Changes || tick
 [Behaviour gap | two footprints, one straight and one zigzag]
 இந்த biases-க்கு உண்மையான விலை எவ்வளவு? ஒரு calculation. || What do Biases Cost? || big

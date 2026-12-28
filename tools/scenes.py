@@ -61,6 +61,12 @@ def finds(c,q):
                 f=v['videos'].get('medium') or v['videos']['large'];th=f.get('thumbnail') or v['videos']['tiny'].get('thumbnail')
                 if th and v['duration']>=4 and not re.search('green.?screen|chroma|mock.?up|template|blank|white screen',v['tags'].lower()) and f.get('width',0)>=1280 and f['width']>f['height']:o.append((f"pb{v['id']}",f['url'],th,v['tags'].lower(),'Pixabay'))
         except Exception as e:print('Pixabay:',type(e).__name__,getattr(e,'code',''))
+    if g('COVERR_API_KEY'):
+        try:
+            for v in json.loads(get('https://api.coverr.co/videos?'+urllib.parse.urlencode(dict(query=q,page_size=20,urls='true')),{'x-api-key':g('COVERR_API_KEY')}))['hits']:
+                u=v.get('urls') or {};f=u.get('mp4_download') or u.get('mp4');th=v.get('thumbnail') or v.get('poster');w=(' '.join(v.get('tags') or [])+' '+(v.get('title') or '')).lower()
+                if f and th and not v.get('is_vertical') and float(v.get('duration') or 0)>=4 and not re.search('green.?screen|chroma|mock.?up|blank',w):o.append((f"cv{v['id']}",f,th,w,'Coverr'))
+        except Exception as e:print('Coverr:',type(e).__name__,getattr(e,'code',''))
     return [x for x in o if not re.search(r'woman|women|girl|bikini|lingerie|dance|logo|flag|cartoon',x[3])]
 class Eye:
     """looks at a small picture and says how well it fits the words (CLIP, runs on this machine, free)"""
