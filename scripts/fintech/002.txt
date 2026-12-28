@@ -33,7 +33,7 @@ NISM உங்க documents-ஐ check பண்ணுவாங்க. அது�
 அதனால, நாளைக்கு exam வேணும்னு இன்னைக்கு register பண்ணாதீங்க. || Don't Wait till the Last Day || 
 [2 Slot | calendar with a date circled]
 Number 2. Approve ஆன பிறகு login பண்ணி, enrol பண்ணணும். || Login → Enrol || flow
-Exam select பண்ணுங்க. Mutual Fund-னா Series V-A. Research Analyst-னா Series XV. Equity Derivatives-னா Series VIII. || V-A, XV, VIII || list
+Exam select பண்ணுங்க. Mutual Fund-னா Series V-A. Research Analyst-னா Series XV. Equity Derivatives-னா Series VIII. || Mutual Fund | V-A / Research Analyst | XV / Equity Derivatives | VIII || tab:Select Your Exam
 அப்புறம் city, test centre, date, time. Coimbatore, Chennai, Madurai மாதிரி உங்களுக்கு பக்கத்துல இருக்குற centre-ஐ பாருங்க. || City → Centre → Date → Time || flow
 கடைசியா fees. 1,500 rupees. UPI, card, net banking, எதுல வேணாலும் கட்டலாம். || Fee ₹1,500 + Charges || 
 Enrol பண்ணதும், workbook soft copy free-ஆ கிடைக்கும். இது தான் உங்க main book. || Workbook: Free Soft Copy || tick
@@ -44,7 +44,7 @@ Rule 1. Exam-க்கு 48 hours முன்னாடியே booking close 
 Rule 2. Date மாத்தணும்னா, குறைஞ்சது 4 days முன்னாடி மாத்தணும். || Reschedule: 4 Days Before || list:2
 (gap)
 Rule 3. Enrol பண்ண நாள்ல இருந்து 180 days-க்குள்ள exam எழுதணும். இல்லனா fees போயிடும். || Valid for 180 Days || list:3
-இதுக்கு ஒரு shortcut. 48, 4, 180. Hours, days, days. ஒரு phone number மாதிரி 2 times சொல்லி பாருங்க. || 48 Hours, 4 Days, 180 Days || big
+இதுக்கு ஒரு shortcut. 48, 4, 180. Hours, days, days. ஒரு phone number மாதிரி 2 times சொல்லி பாருங்க. || Booking Closes | 48 Hours Before / Change the Date | 4 Days Before / Finish the Exam | In 180 Days || tab:3 Rules
 Rules மாறலாம். அதனால book பண்றதுக்கு முன்னாடி official page-ஐ ஒரு தடவை படிச்சுக்கோங்க. || Check the Official Page || 
 [3 Plan | wall calendar with 30 boxes, coloured pencils]
 Number 3. 30 days study plan. முதல்ல ஒரு calculation. || 30 Days Study Plan || big
@@ -77,9 +77,9 @@ Mistake 4. புரியாத topic-ல 3 days உட்கார்ந்த
 (gap)
 Mistake 5. கடைசி நாள் night முழுக்க படிக்கிறது. தூக்கம் இல்லனா, தெரிஞ்ச answer கூட மறந்துடும். || No Sleep before the Exam || list:5
 [Negative | scale with plus and minus weights]
-அடுத்து, negative mark கணக்கு. இது Series 15-லயும் Series 8-லயும் முக்கியம். Series 5A-ல negative mark இல்ல. || Negative Marks: XV and VIII || big
-Mutual Fund exam-ல answer தெரியலனாலும், எதையாவது ஒண்ணை select பண்ணுங்க. விட்டுட்டு வராதீங்க. || V-A: Never Leave a Blank || tick
-ஆனா Derivatives exam-ல, ஒரு தப்பான answer-க்கு 25% mark minus ஆகும். || VIII: Wrong Answer = −25% || warn
+அடுத்து, negative mark கணக்கு. இது Series 15-லயும் Series 8-லயும் முக்கியம். Series 5A-ல negative mark இல்ல. || Mutual Fund | No / Research Analyst | Yes / Equity Derivatives | Yes || tab:Negative Marks?
+Mutual Fund exam-ல answer தெரியலனாலும், எதையாவது ஒண்ணை select பண்ணுங்க. விட்டுட்டு வராதீங்க. || Mutual Fund: Never Leave a Blank || tick
+ஆனா Derivatives exam-ல, ஒரு தப்பான answer-க்கு 25% mark minus ஆகும். || Wrong Answer = −25% || warn
 1 mark question தப்பானா, 0.25 minus. அதாவது 4 தப்பு பண்ணா, 1 mark போயிடும். || 4 × 0.25 = 1 Mark Lost || calc:4*0.25=1
 இப்போ ஒரு example. 100 questions. 70 correct, 20 wrong, 10 blank. || 70 Right, 20 Wrong, 10 Blank || 
 20 into 0.25, equal to 5. || 20 × 0.25 = 5 || calc:20*0.25=5
@@ -146,7 +146,7 @@ Fail ஆனா? பயப்படாதீங்க. மறுபடியு�
 Share market-லயும் அப்படி தான். படிக்காம நேரா பணம் போடுறவங்க, mock test இல்லாம exam எழுதுறவங்க மாதிரி. || No Practice, No Money In || 
 [Summary | checklist with four ticks]
 Summary. Register, cert dot nism dot ac dot in. PAN, photo, address proof. || cert.nism.ac.in || list:1
-Rules, 48 hours, 4 days, 180 days. || 48 → 4 → 180 || list:2
+Rules, 48 hours, 4 days, 180 days. || Booking Closes | 48 Hours Before / Change the Date | 4 Days Before / Finish the Exam | In 180 Days || tab:3 Rules
 Study plan, 20, 6, 4. ஒரு question-க்கு 72 seconds. || 20-6-4, 72 Seconds || list:3
 Exam day, admit card, original ID. || Admit Card + Original ID || list:4
 Official links description-ல இருக்கு. || Links in Description || 

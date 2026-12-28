@@ -75,26 +75,26 @@ Research Analyst, Derivatives, இந்த 2 exams-லயும் ஒரு �
 [4 Which one | young man walking in a corridor and stopping before three doors with signs]
 Number 4. உங்களுக்கு எந்த exam? 3 questions கேக்குறேன். மனசுக்குள்ள பதில் சொல்லுங்க. || உங்களுக்கு எந்த Exam? || big
 (gap)
-Question 1. உங்களுக்கு மக்கள்கிட்ட பேச பிடிக்குமா? அப்போ Mutual Fund Distributor. || பேச பிடிக்குமா? → 5A || list:1
+Question 1. உங்களுக்கு மக்கள்கிட்ட பேச பிடிக்குமா? அப்போ Mutual Fund Distributor. || பேச பிடிக்குமா? → Mutual Fund || list:1
 (gap)
-Question 2. Numbers, news, reports படிக்க பிடிக்குமா? அப்போ Research Analyst. || Numbers பிடிக்குமா? → 15 || list:2
+Question 2. Numbers, news, reports படிக்க பிடிக்குமா? அப்போ Research Analyst. || Numbers பிடிக்குமா? → Research Analyst || list:2
 (gap)
-Question 3. Broker office-ல வேலை பாக்கணுமா? அப்போ Equity Derivatives. || Broker Office வேலையா? → 8 || list:3
+Question 3. Broker office-ல வேலை பாக்கணுமா? அப்போ Equity Derivatives. || Broker Office வேலையா? → Equity Derivatives || list:3
 (gap)
-எதுவும் புரியலனா, 5A-ல ஆரம்பிங்க. Pass mark 50, negative mark இல்ல. ஆரம்பிக்கிறவங்களுக்கு இது easy. || புரியலயா? 5A-ல ஆரம்பிங்க || 
+எதுவும் புரியலனா, 5A-ல ஆரம்பிங்க. Pass mark 50, negative mark இல்ல. ஆரம்பிக்கிறவங்களுக்கு இது easy. || புரியலயா? Mutual Fund-ல ஆரம்பிங்க || 
 [Three people | three men at a tea shop table: insurance agent, B.Com graduate, broker trainee]
 இன்னும் தெளிவாக, 3 people-ஓட கதையை பாக்கலாம். || 3 பேர், 3 முடிவு || big
 (gap)
 First, குமார். Insurance office-ல வேலை. தினமும் customers-ஐ meet பண்றார். பேச ரொம்ப பிடிக்கும். || குமார்: பேச பிடிக்கும் || list:1
-குமாருக்கு Series 5A set ஆகும். ஏற்கனவே தெரிஞ்ச customers-க்கே mutual fund-ஐயும் explain பண்ணலாம். || குமார் → V-A || tick
+குமாருக்கு Series 5A set ஆகும். ஏற்கனவே தெரிஞ்ச customers-க்கே mutual fund-ஐயும் explain பண்ணலாம். || குமார் → Mutual Fund || tick
 (gap)
 Second, அருண். B.Com முடிச்சவர். Balance sheet பாத்தா தூக்கம் வராது, ஆர்வம் வரும். || அருண்: Numbers பிடிக்கும் || list:2
-அருணுக்கு Series 15. ஆனா ஒரு விஷயம். Research Analyst-ஆ SEBI-ல register பண்ண, exam மட்டும் போதாது. படிப்பு தகுதியும், மத்த conditions-ம் இருக்கு. || அருண் → XV (+ SEBI விதிகள்) || warn
+அருணுக்கு Series 15. ஆனா ஒரு விஷயம். Research Analyst-ஆ SEBI-ல register பண்ண, exam மட்டும் போதாது. படிப்பு தகுதியும், மத்த conditions-ம் இருக்கு. || அருண் → Research Analyst || warn
 (gap)
 Third, கார்த்திக். Broker office-ல வேலைக்கு try பண்றார். F and O desk-ல இடம் இருக்கு. || கார்த்திக்: Broker Office வேலை || list:3
-கார்த்திக்கு Series 8. அந்த desk-ல வேலை பண்ண இது தேவைப்படும். || கார்த்திக் → VIII || tick
+கார்த்திக்கு Series 8. அந்த desk-ல வேலை பண்ண இது தேவைப்படும். || கார்த்திக் → Equity Derivatives || tick
 இப்போ நீங்க யார் மாதிரி? அதை வச்சே உங்க first exam-ஐ select பண்ணுங்க. || நீங்க யார் மாதிரி? || big
-3-ம் எழுதணும்னு ஆசையா? அப்போ order முக்கியம். முதல்ல 5A, அப்புறம் 8, கடைசியா 15. || 5A → 8 → 15 || flow
+3-ம் எழுதணும்னு ஆசையா? அப்போ order முக்கியம். முதல்ல 5A, அப்புறம் 8, கடைசியா 15. || Mutual Fund → Equity Derivatives → Research Analyst || flow
 ஏன்னா 5A-ல negative mark இல்ல. பயம் போகும். Basic-ம் strong ஆகும். || Easy-ஆ ஆரம்பிங்க, Basic Strong ஆகும் || 
 [Earnings | man opening an envelope with a commission slip, then working the calculator]
 அடுத்த கேள்வி எல்லாருக்கும் இருக்கும். Mutual Fund Distributor-க்கு வருமானம் எப்படி வருது? || வருமானம் எப்படி வருது? || big
@@ -151,7 +151,7 @@ Step 1, theory-ஐ கதையா புரிஞ்சுக்கிறது
 [Summary | desk with a notebook showing a summary]
 Summary. 5A, Mutual Fund, pass 50, negative இல்ல. 15, Research Analyst, pass 60. 8, Derivatives, pass 60. || Mutual Fund | 50 / Research Analyst | 60 / Equity Derivatives | 60 || tab:Pass Mark
 இந்த exams-ஓட official syllabus, register பண்ற link, எல்லாமே description-ல இருக்கு. Click பண்ணி check பண்ணிக்கோங்க. || Official Links: Description-ல || 
-நீங்க எந்த exam எழுதப் போறீங்க? 5, 15, 8, ஒரு number-ஐ மட்டும் comment பண்ணுங்க. || Comment: 5, 15 or 8 || big
+நீங்க எந்த exam எழுதப் போறீங்க? 5, 15, 8, ஒரு number-ஐ மட்டும் comment பண்ணுங்க. || Comment: உங்க Exam பேர் || big
 [End | the three men wave; like, share, comment, subscribe buttons pressed by a finger]
 பிடிச்சிருந்தா ஒரு like பண்ணிடுங்க, friends-க்கும் share பண்ணுங்க. || Like & Share பண்ணுங்க || end
 Next என்ன video வேணும்னு comment பண்ணுங்க. Subscribe பண்ணிக்கோங்க. Thank you! || Comment & Subscribe || end

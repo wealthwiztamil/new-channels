@@ -213,3 +213,7 @@ Mystery: 26 Tunguska 1908 | 27 the Voynich manuscript | 28 the Antikythera mecha
 - Unsplash is not used: its API rules say "non-automated". Pexels (photo and video) is ready in tools/scenes.py and waits for the key PEXELS_API_KEY.
 - links.yml opens all source links every Monday (plan/links-bad.txt). Every script has a source now.
 - 28 Dec 19:42 (owner): names of women in the stories take turns: Kanishni, Gayathri, Priyadharshini, Priyanka, Jeevitha, Priya; never the same name in one video after another. Pexels gave him no key: Coverr instead (COVERR_API_KEY; credit "Videos by Coverr" in the description when used).
+- 28 Dec 19:50 (owner), REPLACES "public by itself until 2 Jan": nothing goes public without his OK any more (control.json auto is empty). A corrected video comes as Private with a link; he makes it public.
+- A value always stands beside its full name (Mutual Fund 50, Research Analyst 60), never "5A: 50, 15: 60". Rows: `tab:Heading` with "name | value / name | value". Lists "a: x, b: y" become rows by themselves.
+- A full stop is heard (0.30 s); lines spoken too fast are slowed a little.
+- Before a video is uploaded every line is drawn once and looked at (sheet of all lines), not only a few places.
