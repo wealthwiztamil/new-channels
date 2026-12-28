@@ -1,0 +1,310 @@
+{
+"name": "auto-wallet003a",
+"lines": [
+{
+"id": "wallet003_001",
+"text": "Two neighbors. Same salary. Same house price. Same bank.",
+"rate": 1
+},
+{
+"id": "wallet003_002",
+"text": "Over thirty years, one of them pays about eighty five thousand dollars more.",
+"rate": 1
+},
+{
+"id": "wallet003_003",
+"text": "The only difference is a three digit number.",
+"rate": 1
+},
+{
+"id": "wallet003_005",
+"text": "Today, what's inside that number, and which part you can move fastest. Education only, not financial advice.",
+"rate": 1
+},
+{
+"id": "wallet003_006",
+"text": "Let me show you that eighty five thousand first. These rates are made up, just to show the effect.",
+"rate": 1
+},
+{
+"id": "wallet003_007",
+"text": "A three hundred thousand dollar loan for thirty years. Neighbor one gets six percent. The payment is about eighteen hundred a month.",
+"rate": 1
+},
+{
+"id": "wallet003_008",
+"text": "Neighbor two gets seven point two percent. That's about two thousand thirty six.",
+"rate": 1
+},
+{
+"id": "wallet003_009",
+"text": "The gap is two hundred thirty seven dollars a month.",
+"rate": 1
+},
+{
+"id": "wallet003_010",
+"text": "Times three hundred sixty months, and there it is.",
+"rate": 1
+},
+{
+"id": "wallet003_011",
+"text": "So what builds the score? FICO, the most widely used one, groups it into five parts.",
+"rate": 1
+},
+{
+"id": "wallet003_012",
+"text": "Number one, payment history. Thirty five percent. Do you pay on time?",
+"rate": 1
+},
+{
+"id": "wallet003_013",
+"text": "Number two, amounts owed. Thirty percent. How much of your available credit are you using?",
+"rate": 1
+},
+{
+"id": "wallet003_014",
+"text": "Number three, length of credit history. Fifteen percent.",
+"rate": 1
+},
+{
+"id": "wallet003_015",
+"text": "Number four, new credit. Ten percent. How many accounts did you just apply for?",
+"rate": 1
+},
+{
+"id": "wallet003_016",
+"text": "Number five, credit mix. Ten percent. Cards, car loans, a mortgage.",
+"rate": 1
+},
+{
+"id": "wallet003_017",
+"text": "Look at the top two. Thirty five plus thirty is sixty five percent.",
+"rate": 1
+},
+{
+"id": "wallet003_018",
+"text": "Two habits control about two thirds of your score.",
+"rate": 1
+},
+{
+"id": "wallet003_019",
+"text": "The part people get wrong is number two.",
+"rate": 1
+},
+{
+"id": "wallet003_020",
+"text": "They say, I pay my card in full every month, so my usage must be zero.",
+"rate": 1
+},
+{
+"id": "wallet003_021",
+"text": "Not always. Card companies usually report the balance on your statement date, not your due date.",
+"rate": 1
+},
+{
+"id": "wallet003_022",
+"text": "Say your limit is five thousand. Your statement closes with two thousand on it.",
+"rate": 1
+},
+{
+"id": "wallet003_023",
+"text": "Two thousand divided by five thousand is forty percent.",
+"rate": 1
+},
+{
+"id": "wallet003_024",
+"text": "You pay it all three weeks later. No interest. But forty percent is what the score saw.",
+"rate": 1
+},
+{
+"id": "wallet003_025",
+"text": "The fix is easy. Pay part of it a few days before the statement closes.",
+"rate": 1
+},
+{
+"id": "wallet003_026",
+"text": "Pay seventeen hundred early. Three hundred is left. That's six percent.",
+"rate": 1
+},
+{
+"id": "wallet003_027",
+"text": "Same spending. Same money. Very different picture.",
+"rate": 1
+},
+{
+"id": "wallet003_028",
+"text": "People often quote thirty percent as the magic line. It isn't a cliff. Lower is generally better.",
+"rate": 1
+},
+{
+"id": "wallet003_029",
+"text": "And in most scoring models, utilization has a short memory. Bring it down, and the score can recover within a month or two.",
+"rate": 1
+},
+{
+"id": "wallet003_030",
+"text": "Now the biggest slice. Payment history.",
+"rate": 1
+},
+{
+"id": "wallet003_031",
+"text": "A payment usually shows up as late on your report once it's thirty days past due.",
+"rate": 1
+},
+{
+"id": "wallet003_032",
+"text": "Two days late can still cost you a fee. But it normally won't reach your credit report.",
+"rate": 1
+},
+{
+"id": "wallet003_033",
+"text": "And a late mark can stay for up to seven years. Its effect fades with time.",
+"rate": 1
+},
+{
+"id": "wallet003_034",
+"text": "So set autopay for at least the minimum on every card. Then pay the rest by hand.",
+"rate": 1
+},
+{
+"id": "wallet003_035",
+"text": "Think of autopay as a seat belt. You still drive carefully. The belt is for the day you forget.",
+"rate": 1
+},
+{
+"id": "wallet003_036",
+"text": "Three myths to throw out today.",
+"rate": 1
+},
+{
+"id": "wallet003_037",
+"text": "Myth one. Checking your own score hurts it. No. That's a soft inquiry, and it has no effect.",
+"rate": 1
+},
+{
+"id": "wallet003_038",
+"text": "Myth two. You need to carry a balance to build credit. No. Pay in full, and you still build history.",
+"rate": 1
+},
+{
+"id": "wallet003_039",
+"text": "Myth three. A higher salary means a higher score. No. Income isn't even in the formula.",
+"rate": 1
+},
+{
+"id": "wallet003_040",
+"text": "What about shopping for a loan? Doesn't every application hurt?",
+"rate": 1
+},
+{
+"id": "wallet003_041",
+"text": "A hard inquiry can cost you a few points. For most people it's small.",
+"rate": 1
+},
+{
+"id": "wallet003_042",
+"text": "And scoring models know people compare. So several mortgage or auto applications close together usually count as one.",
+"rate": 1
+},
+{
+"id": "wallet003_043",
+"text": "The window depends on the model, from fourteen to forty five days. So keep your comparing inside two weeks.",
+"rate": 1
+},
+{
+"id": "wallet003_044",
+"text": "That rule doesn't cover credit cards. Five card applications in a week are five separate inquiries.",
+"rate": 1
+},
+{
+"id": "wallet003_045",
+"text": "No history at all? You're not stuck.",
+"rate": 1
+},
+{
+"id": "wallet003_046",
+"text": "One route is a secured card. You put down a deposit, say three hundred dollars, and that becomes your limit.",
+"rate": 1
+},
+{
+"id": "wallet003_047",
+"text": "Use it for one small bill. A streaming plan, or a tank of gas. Pay it in full every month.",
+"rate": 1
+},
+{
+"id": "wallet003_048",
+"text": "Another route is becoming an authorized user on a family member's well managed card.",
+"rate": 1
+},
+{
+"id": "wallet003_049",
+"text": "Just be sure they pay on time. Their late payments could show up on your side too.",
+"rate": 1
+},
+{
+"id": "wallet003_050",
+"text": "What about that old card you never use? Should you close it?",
+"rate": 1
+},
+{
+"id": "wallet003_051",
+"text": "Let's do the math. Card A, limit four thousand. Card B, limit six thousand. Total, ten thousand.",
+"rate": 1
+},
+{
+"id": "wallet003_052",
+"text": "You owe two thousand in total. That's twenty percent.",
+"rate": 1
+},
+{
+"id": "wallet003_053",
+"text": "Close card B, and your limit falls to four thousand. Now you're at fifty percent.",
+"rate": 1
+},
+{
+"id": "wallet003_054",
+"text": "You didn't spend a cent, and your usage more than doubled.",
+"rate": 1
+},
+{
+"id": "wallet003_055",
+"text": "If the card has no annual fee, keeping it open is often the simpler choice. If it has a fee, ask about switching to a free version.",
+"rate": 1
+},
+{
+"id": "wallet003_056",
+"text": "Your plan for this week. Three steps.",
+"rate": 1
+},
+{
+"id": "wallet003_057",
+"text": "Step one. Get your free credit reports at annualcreditreport dot com. That's the official site.",
+"rate": 1
+},
+{
+"id": "wallet003_058",
+"text": "Step two. Look for accounts you don't recognize, and late payments that aren't yours. You can dispute errors for free.",
+"rate": 1
+},
+{
+"id": "wallet003_059",
+"text": "Step three. Find your statement closing date on each card, and pay a chunk before it.",
+"rate": 1
+},
+{
+"id": "wallet003_060",
+"text": "And be careful with anyone who promises to erase accurate information. No one can legally promise that.",
+"rate": 1
+},
+{
+"id": "wallet003_061",
+"text": "So remember. Pay on time. Keep usage low. That's sixty five percent of the job.",
+"rate": 1
+},
+{
+"id": "wallet003_063",
+"text": "Did you know about the statement date? Tell me, yes or no.",
+"rate": 1
+}
+]
+}
