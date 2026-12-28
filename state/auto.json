@@ -52,13 +52,6 @@
    "tries": 0
   },
   {
-   "f": "auto-fintech002b",
-   "tail": "f002b",
-   "en": false,
-   "at": "2026-12-27T23:20+00:00",
-   "tries": 1
-  },
-  {
    "f": "auto-gtc002a",
    "tail": "g002a",
    "en": false,
@@ -71,13 +64,6 @@
    "en": true,
    "at": "2026-12-27T23:20+00:00",
    "tries": 0
-  },
-  {
-   "f": "auto-vazhi002a",
-   "tail": "v002a",
-   "en": false,
-   "at": "2026-12-27T23:20+00:00",
-   "tries": 1
   }
  ]
 }
