@@ -126,7 +126,7 @@ def build(k):
     for b in B:
         ls=b['lines']
         if not any(ls):continue
-        bi+=1;c=letters[bi];pic=b['pic'].lower();CH[c]=dict(bg=ROOM.get(ch,['rhome'])[bi%len(ROOM.get(ch,['x']))],ac='#ffb52e' if ch=='nattu' else '#e3a13a' if ch=='vazhi' else ACC[bi%len(ACC)],name='' if doc or bi<2 or b['name'] in('End','முடிவு','Hook') else re.sub(r'^\d+ ','',b['name']) if ch=='wallet' else '')
+        bi+=1;c=letters[bi];pic=b['pic'].lower();CH[c]=dict(bg=ROOM.get(ch,['rhome'])[bi%len(ROOM.get(ch,['x']))],ac='#ffb52e' if ch=='nattu' else '#e3a13a' if ch=='vazhi' else ['#ff8a5c','#6fc3ff','#ffd166','#5fe0c0','#ffa24d'][bi%5] if ch=='kalam' else ACC[bi%len(ACC)],name='' if doc or bi<2 or b['name'] in('End','முடிவு','Hook') else re.sub(r'^\d+ ','',b['name']) if ch=='wallet' else '')
         SP,SF=scene(ch,b['pic']) if b['pic'] else (None,None);who='arun' if 'teacher' in pic else 'ravi' if re.search('ravi|student|young man',pic) else CAST[bi%3];acc=[];rows=[];prev=[];SL=[];vp=[x for x in ls if x and x['vis'] not in('poem','end','fullvid','logo') and not x['vis'].startswith('list')] if ch=='vazhi' and bi and ('பொருள்' in b['name'] or bi%2==0) and not any(x and x['vis'] in('end','fullvid') for x in ls) else []
         SQ=dict(fintech=['board','note','mon','sticky','white','glass','slate'],gtc=['glass','note','white','sticky','slate'],wallet=['note','white','glass','board','sticky']).get(ch);SM=SQ[(bi+num0)%len(SQ)] if not doc and bi and b['name']!='Try it' else '';REAL=bi and b['name']!='Try it' and (ch=='gtc' and bi%3!=1 or ch=='fintech' and bi%3==2);SM='' if REAL and any(scene(ch,b['pic'])) else SM;j=0;grp='';PL=[re.sub(r"[‘’]",'',re.sub(r'\s+([;,])',r'\1',x['show'])) for x in ls if x and x['vis']=='poem']
         for x in ls:
