@@ -43,7 +43,7 @@ Titles for the next month:
 | Part | State |
 |---|---|
 | Public | videos 1 and 2 of Money Mastery, Galaxy, Wallet, Vazhithondral; video 1 of Nattu Boltu and Zero Light; Shorts and Reels with them |
-| This week | videos up to 006 of every channel are recorded, made and published by themselves until 2 Jan 2027; from 3 Jan his OK is needed again and the daily times apply |
+| Publishing | by itself at the daily times; only the full videos of Money Mastery are laid down as Private and he publishes them (PLAN.md, 28 Dec 20:53) |
 | Scripts | up to about 34 per channel; those shorter than 6 minutes must be lengthened first (PLAN.md, order of 28 Dec) |
 | Kinds of content | docs/5-topics.md, waits for his OK, then titles, then scripts |
 | Voices | nightly.yml, processor jobs on Kaggle plus at most ONE graphics job of ours |

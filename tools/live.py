@@ -16,13 +16,14 @@ def main():
         old=NOW-D.datetime.fromisoformat(x['at']);v=P.get(x['yt']);ig=c.get('ig','').startswith('@') and kind=='Short';link=G.get(x.get('reel')) if ig else ''
         if v and ig and x.get('reel') and x['reel']!='older-buffer' and not link and old<D.timedelta(minutes=50):continue   # give Instagram a little more time
         if v:
-            i='' if not kind=='Short' else '\n📸 இந்த சேனலுக்கு Instagram இல்ல' if not ig else f'\n📸 Instagram: {link}' if link else '\n📸 Instagram: Reel @moneymasterytamil-க்கு அனுப்பியாச்சு' if x.get('reel')=='older-buffer' else '\n📸 Instagram Reel வரல. காரணம்: '+('Buffer இன்னும் post பண்ணல, Buffer-ல பாருங்க' if x.get('reel') else 'இந்த Reel Buffer-க்கு போகல')
+            i='' if not kind=='Short' else '\n📸 இந்த சேனலுக்கு Instagram இல்ல' if not ig else f'\n📸 Instagram: {link}' if link else '\n📸 Instagram: Reel '+c['ig']+'-க்கு அனுப்பியாச்சு' if x.get('reel')=='older-buffer' else '\n📸 Instagram Reel வரல. காரணம்: '+('Buffer இன்னும் post பண்ணல, Buffer-ல பாருங்க' if x.get('reel') else 'இந்த Reel Buffer-க்கு போகல')
             M=json.load(open(R+'/state/msg.json')) if os.path.exists(R+'/state/msg.json') else {};q=M.get(x.get('key'))
             if q and g('TELEGRAM_BOT_TOKEN'):   # the links go right under the video itself, as with the older channel
                 import sendvideo as S
                 try:S.caption(g('TELEGRAM_BOT_TOKEN'),q['id'],q['cap']+f"\n✅ YouTube: https://youtu.be/{x['yt']}"+(f"\n✅ Instagram: {link}" if link else i.replace('📸','ℹ️') if i and ig else ''))
                 except Exception as e:print('links not put under the video:',type(e).__name__)
             tell(f"✅ <b>{html.escape(c['name'])}</b>: {kind} public ஆயிடுச்சு\n{html.escape(v['snippet']['title'])}\n\n▶️ YouTube: https://youtu.be/{x['yt']}{i}");T[x['yt']]=NOW.isoformat(timespec='minutes')
+        elif x.get('private'):continue   # he publishes it himself
         elif old>D.timedelta(minutes=45):
             tell(f"🛑 <b>{html.escape(c['name'])}</b>: {kind} வரல\nநேரம்: {D.datetime.fromisoformat(x['at']):%d %b, %I:%M %p}\nகாரணம்: YouTube-ல இன்னும் private-ஆ இருக்கு, இல்ல நேரம் மாறியிருக்கு.\nசெய்ய வேண்டியது: YouTube Studio-ல Visibility பாருங்க: https://studio.youtube.com/video/{x['yt']}/edit");T[x['yt']]='late '+NOW.isoformat(timespec='minutes')
     json.dump(T,open(F,'w'),indent=0);print('told',len(T))

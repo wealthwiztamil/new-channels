@@ -66,8 +66,7 @@ if __name__=='__main__':
             bad=next((r for m,f in I if os.path.exists(f) for r in [V.fault(f,m['kind'])] if r),'') or ('' if os.path.exists(I[0][1]) else 'Full video இல்ல')
             if not bad:
                 last=max((p.get('at','') for p in W[c]['posted'].values()),default='');d=K.load();d['verdict'].setdefault(c,{})[str(n)]=dict(say='ok',at=NOW.isoformat(timespec='minutes'),by='auto')
-                if not last or D.datetime.fromisoformat(last)<NOW-D.timedelta(hours=8):d['at'].setdefault(c,{})[str(n)]='now'
-                K.save(d);tell(f"🎬 <b>{name}</b>: புது video ரெடி, {'இப்போவே public ஆகுது' if d['at'].get(c,{}).get(str(n))=='now' else 'அடுத்த நேரத்துக்கு வைக்கிறேன்'}.\n{I[0][0]['title']}\nLink தனியா வரும். திருத்தம் இருந்தா சொல்லுங்க.");print('in stock, goes out by itself',c,n);sys.exit()
+                K.save(d);tell(f"🎬 <b>{name}</b>: Video {n} ரெடி. "+('Full video Private-ஆ போகும், link வரும். Short, Reel தானா போகும்.' if K.private(c) else 'அடுத்த நேரத்துக்கு தானா public ஆகும்.')+f"\n{I[0][0]['title']}\nதிருத்தம் இருந்தா நேரத்தோட எழுதுங்க.");print('in stock, goes out by itself',c,n);sys.exit()
             tell(f"⚠️ <b>{name}</b>: தானா public பண்ணல. காரணம்: {bad}. பாத்துட்டு முடிவு பண்ணுங்க.")
         tell(f"🎬 <b>{name}</b>: Video {n} ரெடி ({k} videos). பாத்துட்டு OK சொல்லுங்க.\nButton அழுத்தினா ஒரு நிமிஷத்துல பதில் வரும். ரொம்ப நேரம் கழிச்சு அழுத்தினா 40 நிமிஷம் வரைக்கும் ஆகலாம், ஒரு தடவை அழுத்தினா போதும்.",[('✅ OK, post பண்ணு',f'ok:{c}:{n}'),('🔁 திரும்ப பண்ணு',f'redo:{c}:{n}')]);print('in stock',c,n,k)
     if a=='post':
@@ -78,7 +77,7 @@ if __name__=='__main__':
         try:
             for m,f in I:
                 if not os.path.exists(f):print('not there',f);continue
-                if m['kind']=='long':o['yt']=upload(c,m,f,None if test else t,now_);o['key']=m['key'];continue
+                if m['kind']=='long':pv=K.private(c) and not test;o['yt']=upload(c,m,f,None if test or pv else t,now_ and not pv);o['key']=m['key'];o.update(private=True) if pv else 0;continue
                 p=next((x for y,x in zip(meta.cuts(c,n),I[1:]) if x[0]['key']==m['key']),None);cut=next(y for y in meta.cuts(c,n) if meta.key(y)==m['key']);m=meta.short(c,n,cut,o.get('yt',''));w=q.pop(0) if q else t+D.timedelta(hours=3)
                 e=dict(at=w.isoformat(timespec='minutes'),key=m['key'],yt=upload(c,m,f,None if test else w));o['shorts'].append(e)
                 if not test:open('/tmp/covers.txt','a').write(f"{c} {n} {f[:-4]}.jpg {e['yt']}\n")   # set once more later (tools/thumb.py): YouTube puts a scene of its own over the first cover
@@ -95,4 +94,5 @@ if __name__=='__main__':
         if test:tell(f"🧪 <b>{name}</b>: test upload சரியா போச்சு (private, யாருக்கும் தெரியாது).\n"+'\n'.join('https://youtu.be/'+x for x in [o.get('yt')]+[e['yt'] for e in o['shorts']] if x))
         else:
             W[c]['posted'][str(n)]=o;W[c]['ready']=[x for x in W[c]['ready'] if x!=n];save();z=lambda s:f"{D.datetime.fromisoformat(s):%d %b, %I:%M %p}"
-            tell(f"🕐 <b>{name}</b> video {n}: நேரம் வச்சாச்சு.\nFull video: {z(o['at'])}\nhttps://youtu.be/{o['yt']}"+''.join(f"\nShort{' + Reel' if e.get('reel') else ''}: {z(e['at'])}" for e in o['shorts']))
+            if o.get('private'):tell(f"🔒 <b>{name}</b> video {n}: Private-ல இருக்கு. பாத்துட்டு Public ஆக்குங்க:\nhttps://studio.youtube.com/video/{o['yt']}/edit\nதிருத்தம் இருந்தா இங்க எழுதுங்க."+''.join(f"\nShort + Reel தானா போகும்: {z(e['at'])}" for e in o['shorts']))
+            else:tell(f"🕐 <b>{name}</b> video {n}: நேரம் வச்சாச்சு.\nFull video: {z(o['at'])}\nhttps://youtu.be/{o['yt']}"+''.join(f"\nShort{' + Reel' if e.get('reel') else ''}: {z(e['at'])}" for e in o['shorts']))

@@ -19,6 +19,9 @@ def order(c,L):
 def auto():
     """True while videos go out without the owner's OK (his word of 28 Dec 00:25, until the day in 'auto')"""
     v=load().get('auto','');return bool(v) and datetime.datetime.now(datetime.timezone(datetime.timedelta(hours=5,minutes=30))).date().isoformat()<=v
+def private(c):
+    """True for a channel whose full videos are only laid down as Private; he looks and publishes (owner, 28 Dec 20:53). Its Shorts and Reels go out by themselves"""
+    return c in load().get('private',[])
 def at(c,n):return load()['at'].get(c,{}).get(str(n),'')   # 'now', a time, or '' = the next free place
 def skipped(c,n):return int(n) in load()['skip'].get(c,[])
 def verdict(c,n):return load()['verdict'].get(c,{}).get(str(n),{}).get('say','')
