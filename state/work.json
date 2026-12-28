@@ -135,11 +135,11 @@
   "failed": []
  },
  "vazhi": {
-  "voice_running": [
+  "voice_running": [],
+  "voice_done": [],
+  "rendering": [
    3
   ],
-  "voice_done": [],
-  "rendering": [],
   "ready": [],
   "posted": {
    "1": {
