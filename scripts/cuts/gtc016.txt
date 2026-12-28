@@ -1,0 +1,21 @@
+# title: Website Payment Gateway: Website-ல Safe-ஆ Payment வாங்குறது எப்படி? #Shorts
+# full: gtc/016
+[Hook | phone showing a big green tick on a shop counter, lamp flicker]
+Customer phone-ஐ காட்டினார். பச்சை tick. "பணம் அனுப்பிட்டேன்." பொருளை கொடுத்துட்டீங்க. || Green Tick. Paid? || big
+ராத்திரி bank-ஐ பாத்தா, பணமே வரல. அந்த tick, ஒரு போலி app! || Fake App! || warn
+Website-ல இந்த ஏமாத்து வேலையே நடக்காம, பணம் வாங்குறது எப்படி? || How to Get Paid Safely || big
+[What | sturdy toll gate glowing at night]
+இதுக்கு பேர், payment gateway. ஒரு toll gate மாதிரி. || Payment Gateway || big
+பணம் உண்மையிலயே வந்துச்சானு அது bank கிட்ட கேட்கும். வந்தா தான் gate திறக்கும். || Bank Says Yes → Gate Opens || flow
+Customer screenshot-ஐ நம்ப வேண்டாம். Order, பணம் வந்த பிறகு தான் confirm ஆகும். || No Screenshots Needed || tick
+அதுலயே UPI, card, net banking எல்லாம் வரும். || UPI, Card, Net Banking || list
+[QR or gateway | plain paper square beside a glowing gate]
+அப்போ QR code போதாதா? கடைக்கு போதும். Website-க்கு, இல்ல. || QR vs Gateway || compare
+QR-ல பணம் வந்தா, யாரோட order-க்கு வந்துச்சுனு நீங்க தேடணும். Gateway-ல, order number-ஓடவே வரும். || Gateway Knows the Order || tick
+[Cost | coins being sliced thin by a glowing line]
+இது free இல்ல. ஒவ்வொரு payment-லயும் ஒரு சின்ன fees எடுக்கும். || A Small Fee || big
+உதாரணத்துக்கு 2 percent-னு வச்சுப்போம். 1,000 rupees order. 1,000 into 0.02, 20 rupees. || 1,000 × 0.02 = Rs 20 || calc:1000*0.02=20
+அந்த fees-க்கு மேல 18 percent GST. 20 into 0.18, 3.6 rupees. || 20 × 0.18 = Rs 3.60 || calc:20*0.18=3.6
+[End | the full video itself: thumbnail, title, channel logo, a finger opens it; then like, share, save]
+இதோட மீதி, full video-ல இருக்கு. நம்ம YouTube channel, Galaxy Tech Corner-ல போய் பாருங்க! || முழு வீடியோ: Galaxy Tech Corner || fullvid
+Like பண்ணுங்க, share பண்ணுங்க, save பண்ணி வச்சுக்கோங்க. || Like, Share, Save || end

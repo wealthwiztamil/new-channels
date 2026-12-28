@@ -1,0 +1,20 @@
+# title: Free Appointment Booking System: Phone பண்ணாமலே Appointment! #Shorts
+# full: gtc/015
+[Hook | wall calendar with two red marks on the same square]
+"நாளைக்கு அஞ்சு மணிக்கு வரலாமா?" "இல்ல சார், full." "ஆறு?" "இருங்க, பாத்து சொல்றேன்." || "5?" "Full." "6?" "Wait..." || flow
+ஒரு appointment-க்கு நாலு phone, பத்து நிமிஷம். கடைசியில ஒரே நேரத்துக்கு ரெண்டு பேர் வந்து நிப்பாங்க! || 2 People, Same Time! || warn
+இதை, உங்க கிட்ட ஏற்கனவே இருக்கிற Google Calendar-லயே சரி பண்ணலாம். || Fix it with Google Calendar || tick
+[Idea | cinema seat map glowing in the dark]
+Cinema ticket எப்படி book பண்றீங்க? காலியா இருக்கிற seat மட்டும் தெரியும். தொட்டா உங்களுக்கு. வேற யாரும் எடுக்க முடியாது. || Like Cinema Seats || big
+அதே தான் இங்கயும். Seat-க்கு பதிலா, உங்க நேரம். || Seats = Your Time || compare
+[Setup | laptop with a clean calendar grid]
+Setup, computer-ல பண்ணுங்க. calendar.google.com-ஐ open பண்ணுங்க. || calendar.google.com || big
+Step 1. Create-ஐ தொட்டு, Appointment schedule-ஐ எடுங்க. || Create → Appointment Schedule || list:1
+Step 2. ஒரு appointment எவ்வளவு நேரம்? 30 minutes-னு வைங்க. || Length: 30 Minutes || list:2
+Step 3. எந்த நாள், எந்த நேரம் நீங்க இருப்பீங்க. சாப்பாட்டு நேரத்தை விட்டுடுங்க! || Your Days and Hours || list:3
+Step 4. Buffer time. ஒருத்தருக்கும் அடுத்தவருக்கும் நடுவுல, 10 minutes. || Buffer: 10 Minutes || list:4
+Step 5. Form-ல பேர், email, phone கேளுங்க. Save பண்ணுங்க. || Name, Email, Phone → Save || list:5
+இப்போ Share-ஐ தொட்டா, ஒரு link கிடைக்கும். அதை WhatsApp status, Instagram bio, Google profile-ல போடுங்க. || Share Link Everywhere || flow
+[End | the full video itself: thumbnail, title, channel logo, a finger opens it; then like, share, save]
+இதோட மீதி, full video-ல இருக்கு. நம்ம YouTube channel, Galaxy Tech Corner-ல போய் பாருங்க! || முழு வீடியோ: Galaxy Tech Corner || fullvid
+Like பண்ணுங்க, share பண்ணுங்க, save பண்ணி வச்சுக்கோங்க. || Like, Share, Save || end

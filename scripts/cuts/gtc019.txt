@@ -1,0 +1,21 @@
+# title: App vs Website: முதல்ல எதுல பணம் போடணும்? #Shorts
+# full: gtc/019
+[Hook | two roads splitting in fog, one with a sign glowing]
+"நமக்கும் ஒரு app வேணும்." போட்டி கடைக்கு app இருக்குனு பாத்ததும், நிறைய பேர் எடுக்கிற முடிவு இது. || "We Need an App Too!" || big
+லட்சக்கணக்குல செலவு பண்ணாங்க. Download பண்ணது, சொந்தக்காரங்க மட்டும்! || Only Relatives Downloaded || warn
+App தப்பு இல்ல. ஆனா நேரம் தப்பு. உங்களுக்கு எப்போ, எது? || Right Thing, Wrong Time || warn
+[Phone test | phone home screen with only plain coloured squares]
+உங்க phone-ஐ எடுங்க. எத்தனை கடையோட app வச்சிருக்கீங்க? || How Many Shop Apps Do You Have? || big
+ரெண்டு, மூணு. அதுவும் தினமும் use பண்றது மட்டும். வருஷத்துக்கு ஒரு தடவை போற கடையோட app-ஐ யாரும் வைக்க மாட்டாங்க. || Only Daily Ones Stay || tick
+[Website | wide open shop door on a busy street]
+Website-ங்கிறது, தெருவுல இருக்கிற கடை. யார் வேணும்னாலும், எதையும் install பண்ணாம, உள்ள வரலாம். || Website = Shop on the Street || big
+Google-ல தேடினா வரும். Link-ஐ WhatsApp-ல அனுப்பலாம். || Search + Share || tick
+[App | membership card and a small locker]
+App-ங்கிறது, member card. ஏற்கனவே உங்களை தெரிஞ்சவர், திரும்ப திரும்ப வர்றதுக்கு. || App = Member Card || big
+Notification அனுப்பலாம், net இல்லாமலும் சில வேலை நடக்கும், camera, location எல்லாம் நல்லா use பண்ணலாம். || Notification, Offline, Camera || list
+அதனால கேள்வி, எது நல்லதுங்கிறது இல்ல. உங்க customer எத்தனை தடவை வருவார்ங்கிறது! || How Often Do They Come Back? || warn
+[Middle | bridge between two cliffs, glowing]
+நடுவுல இன்னொரு வழி இருக்கு. நிறைய பேருக்கு தெரியாது. Web app. || The Middle Way: Web App || big
+[End | the full video itself: thumbnail, title, channel logo, a finger opens it; then like, share, save]
+இதோட மீதி, full video-ல இருக்கு. நம்ம YouTube channel, Galaxy Tech Corner-ல போய் பாருங்க! || முழு வீடியோ: Galaxy Tech Corner || fullvid
+Like பண்ணுங்க, share பண்ணுங்க, save பண்ணி வச்சுக்கோங்க. || Like, Share, Save || end

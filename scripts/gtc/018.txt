@@ -1,0 +1,56 @@
+# title: 3-2-1 Backup Rule: Laptop போச்சுனா Data-வும் போச்சா? | Tamil
+# desc: Laptop திருடு போனாலும், virus வந்தாலும், தண்ணி கொட்டினாலும் உங்க data பத்திரமா இருக்க 3-2-1 rule. எது backup இல்ல, என்ன செலவு, மாசம் ஒரு தடவை பண்ற test. உதவிக்கு galaxytechcorner.com
+# short: 1-3,5-15
+# src: https://www.cisa.gov/news-events/news/data-backup-options ; https://support.google.com/drive/answer/2375102
+# cuts: cuts/gtc018.txt
+[Hook | cup of coffee spilled over a laptop keyboard]
+ஒரு கப் coffee. Keyboard மேல. Laptop அணைஞ்சு போச்சு. || One Cup of Coffee || warn
+அதுல 6 years bills, customer list, GST files, குழந்தையோட photos. எல்லாம் அதுல மட்டும் தான். || 6 Years, One Place! || warn
+Laptop-ஐ 40,000 rupees-ல வாங்கிடலாம். அதுக்குள்ள இருந்ததை? || Can You Buy the Data? || big
+வாங்க, எப்படினு பாக்கலாம். || வாங்க, பாக்கலாம் || 
+This is Jeeva, welcome to Galaxy Tech Corner! || Welcome to Galaxy Tech Corner || logo
+[Wrong ideas | single thin rope holding a heavy box]
+"நான் backup வச்சிருக்கேன்"-னு நிறைய பேர் சொல்லுவாங்க. பாத்தா, அதே laptop-ல இன்னொரு folder! || Same Laptop = Not a Backup || warn
+Pen drive-ல இருக்கு, ஆனா அது laptop bag-க்குள்ளயே இருக்கு. Bag திருடு போனா? || Same Bag = Not a Backup || warn
+Google Drive sync-ம் முழு backup இல்ல. இங்க delete பண்ணா, அங்கயும் போயிடும்! || Sync ≠ Backup || warn
+[Rule | three glowing boxes, two shapes, one far away on a hill]
+அப்போ எது சரி? உலகம் முழுக்க பின்பற்றுற ஒரு எளிமையான rule. 3, 2, 1. || 3 - 2 - 1 || big
+(gap)
+Three. மொத்தம் 3 copies. Original ஒண்ணு, backup ரெண்டு. || 3 Copies || list:1
+(gap)
+Two. 2 types of storage. எல்லாமே ஒரே மாதிரி pen drive-ல வேண்டாம். || 2 Types || list:2
+(gap)
+One. 1 copy, வேற இடத்துல. கடை எரிஞ்சாலும், அது பத்திரமா இருக்கணும். || 1 Copy Far Away || list:3
+(gap)
+நம்ம பாட்டி நகையை பிரிச்சு வைப்பாங்க இல்லயா? கொஞ்சம் பீரோ, கொஞ்சம் locker, கொஞ்சம் மகள் வீடு. அதே தான்! || Like Grandma's Jewels! || tick
+[Do it | external drive beside a laptop, cloud shape glowing above]
+இப்போ நடைமுறையில. Copy 1, உங்க laptop. || Copy 1: Laptop || flow
+Copy 2, ஒரு external hard disk. வாரம் ஒரு தடவை copy பண்ணிட்டு, wire-ஐ கழட்டிடுங்க. || Copy 2: Hard Disk, Unplug it || tick
+ஏன் கழட்டணும்? Ransomware-னு ஒரு virus, உங்க files-ஐ பூட்டிட்டு பணம் கேட்கும். Disk மாட்டியிருந்தா, அதையும் பூட்டிடும்! || Ransomware Locks That Too! || warn
+Copy 3, cloud. Google Drive, OneDrive மாதிரி. முக்கியமான folder-ஐ மட்டும் அங்க வைங்க. || Copy 3: Cloud || tick
+[What to save | small box with papers, photo frame and a key]
+எல்லாத்தையும் backup பண்ண வேண்டாம். ஒரே கேள்வி கேளுங்க. "இது போனா, நான் அழுவேனா?" || "Will I Cry if it's Gone?" || big
+ஆமானா, backup. Bills, customer list, contracts, photos. இல்லனா, விடுங்க. சினிமா எல்லாம் திரும்ப download பண்ணிக்கலாம்! || Bills, Customers, Contracts, Photos || list
+[Cost | few coins beside a small drive]
+செலவு? ஒரு 1 TB hard disk 5,000 rupees-னு வச்சுப்போம். 5 years வரும். || Disk: Rs 5,000 for 5 Years || 
+5,000 divided by 60 months, மாசம் சுமார் 83 rupees. ரெண்டு tea, ரெண்டு vada! || 5,000 ÷ 60 = Rs 83 a Month || calc:5000/60=83.33
+(gap)
+[Restore | open box with light coming out]
+இப்போ எல்லாரும் விடுற ஒரு step. Restore test. || The Forgotten Step || warn
+மாசம் ஒரு தடவை, backup-ல இருந்து ஒரு file-ஐ எடுத்து, open பண்ணி பாருங்க. || Open One File Every Month || tick
+Open ஆகாத backup, backup-ஏ இல்ல. அது ஒரு நம்பிக்கை மட்டும் தான்! || Untested Backup = Just Hope || warn
+[Phone | phone with cracked glass lying on a road]
+Phone-ஐ மறக்காதீங்க. WhatsApp-ல settings, chats, chat backup. அதை on பண்ணுங்க. || WhatsApp → Settings → Chats → Backup || flow
+[Family | old photo album beside a glowing drive]
+வீட்டுக்கும் இதே rule தான். அம்மா அப்பாவோட பழைய photos, ஒரே ஒரு album-ல இருக்கா? || Old Family Photos || big
+Phone-ல ஒவ்வொண்ணா படம் எடுத்து, cloud-ல ஒரு folder போடுங்க. அந்த link-ஐ சொந்தக்காரங்களுக்கும் கொடுங்க. || Photo → Cloud → Share || flow
+அப்போ உங்களுக்கு தெரியாமலே, பத்து வீட்டுல பத்து copy இருக்கும்! || 10 Homes, 10 Copies! || tick
+Aadhaar, PAN மாதிரி documents-ஐ மட்டும், யார் கிட்டயும் share பண்ணாத ஒரு folder-ல வைங்க. || ID Papers: Private Folder || warn
+[Summary | three boxes glowing calmly]
+3 copies, 2 types, 1 வேற இடத்துல. அப்புறம், மாசம் ஒரு test. || 3 + 2 + 1 + Test || flow
+இந்த video முடிஞ்சதும், உங்க ரொம்ப முக்கியமான ஒரு folder-ஐ மட்டும் copy பண்ணுங்க. ஒண்ணு போதும். || Copy One Folder Today || big
+இதோட அடுத்த topic-ஐ, அடுத்த video-ல பாக்கலாம். || Next Topic: Next Video ||
+உங்களுக்கு data போன அனுபவம் இருக்கா? என்ன போச்சு? Comment-ல சொல்லுங்க. || What Did You Lose? || big
+[End | finger presses like, share, comment, subscribe one by one]
+Like பண்ணுங்க, share பண்ணுங்க. இதை save பண்ணி வச்சுக்கோங்க, future-ல use ஆகும். || Like, Share, Save || end
+Next என்ன video வேணும்னு comment பண்ணுங்க. Subscribe பண்ணிக்கோங்க. Thank you! || Comment & Subscribe || end

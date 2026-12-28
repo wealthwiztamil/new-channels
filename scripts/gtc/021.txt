@@ -1,0 +1,64 @@
+# title: Prompt Writing in Tamil: AI சரியா பதில் தரலையா? Prompt தான் காரணம் | Tamil
+# desc: ஒரே AI. ஒருத்தருக்கு மொக்கையான பதில், இன்னொருத்தருக்கு பிரமாதமான பதில். வித்தியாசம் prompt. 5 பகுதி formula, before after, copy பண்ணிக்கிற 3 prompts. Template: நீ ஒரு [Role]. நடந்தது: [Situation]. எனக்கு வேணும்: [Task]. Rules: [நீளம், மொழி, எதை சொல்லக்கூடாது]. இந்த மாதிரி எழுது: [Example]. Business-க்கு training வேணும்னா galaxytechcorner.com
+# short: 1-3,5-14
+# src: https://docs.claude.com/en/docs/build-with-claude/prompt-engineering/overview ; https://www.promptingguide.ai/
+# cuts: cuts/gtc021.txt
+[Hook | plain grey letter beside a glowing golden letter]
+ரெண்டு பேர், ஒரே AI, ஒரே நிமிஷம். ஒருத்தருக்கு குப்பை மாதிரி பதில். இன்னொருத்தர் அதை வச்சு order வாங்கிட்டார்! || Same AI, 2 Results! || warn
+AI ஆளை பாத்து வேலை செய்யல. அவங்க கேட்ட விதம் தான் வேற. || The Difference: How They Asked || big
+அந்த விதத்தை, அஞ்சு வார்த்தையில ஞாபகம் வச்சுக்கலாம். || 5 Words to Remember || tick
+வாங்க, எப்படினு பாக்கலாம். || வாங்க, பாக்கலாம் || 
+This is Jeeva, welcome to Galaxy Tech Corner! || Welcome to Galaxy Tech Corner || logo
+[Tailor | measuring tape and cloth on a tailor's table]
+Tailor கிட்ட போய் "ஒரு சட்டை தைங்க"-னு மட்டும் சொன்னா, என்ன கிடைக்கும்? || "Stitch Me a Shirt" || big
+ஏதோ ஒண்ணு கிடைக்கும். உங்களுக்கு பொருந்தாது. அளவு, துணி, யாருக்கு, எப்போனு சொன்னா தான், சரியா வரும். || No Measurement = Bad Fit || warn
+AI-ம் அதே tailor தான். Prompt-ங்கிறது, நீங்க கொடுக்கிற அளவு. || Prompt = Measurements || compare
+[Formula | five coloured glass blocks in a line]
+அந்த அஞ்சு அளவு என்ன? || The 5 Parts || big
+(gap)
+Part 1. Role. அது யாரா பேசணும்? "நீ ஒரு அனுபவமான sales person." || Role || list:1
+(gap)
+Part 2. Situation. என்ன நடந்துச்சு? "Customer quotation வாங்கிட்டு, 10 days-ஆ பேசல." || Situation || list:2
+(gap)
+Part 3. Task. என்ன வேணும்? "அவருக்கு ஒரு WhatsApp message." || Task || list:3
+(gap)
+Part 4. Rules. எப்படி இருக்கணும்? "நாலு வரிக்குள்ள, மரியாதையா, தள்ளுபடி சொல்லாம." || Rules || list:4
+(gap)
+Part 5. Example. உங்களுக்கு பிடிச்ச ஒரு பழைய message-ஐ ஒட்டுங்க. "இந்த மாதிரி எழுது." || Example || list:5
+(gap)
+அஞ்சாவதை யாரும் பண்றது இல்ல. ஆனா அது தான் பதிலை உங்க குரல்ல கொண்டு வரும்! || The Example is the Secret! || tick
+[Before after | dull stone and polished stone side by side]
+வித்தியாசத்தை பாக்கலாம். Before. "AC service-க்கு ஒரு விளம்பரம் எழுது." || Before || warn
+வந்த பதில். "எங்கள் சிறந்த சேவையை பெறுங்கள்." யாரும் படிக்க மாட்டாங்க. || "Get Our Best Service" = Boring || warn
+After. "நீ Coimbatore-ல AC mechanic. April மாசம், வெயில் ஆரம்பம். போன வருஷ customer-க்கு message. மூணு வரி. பயமுறுத்தாதே. கடைசியில ஒரு கேள்வி." || After || tick
+வந்த பதில். "வணக்கம் சார். போன April-ல உங்க AC-ஐ clean பண்ணி கொடுத்தோம். இந்த வெயிலுக்கு முன்னாடி ஒரு தடவை பாத்துடலாமா?" || "Shall We Check it Before Summer?" || tick
+எதுக்கு நீங்க reply பண்ணுவீங்க? || Which One Gets a Reply? || big
+(gap)
+[Second turn | ping pong ball mid air over a table]
+அடுத்த ரகசியம். முதல் பதிலோட நிறுத்தாதீங்க. || Don't Stop at the First Answer || warn
+"இன்னும் சின்னதா." "ரெண்டாவது வரி பிடிக்கல, மாத்து." "இதை என் அம்மாவுக்கு புரியுற மாதிரி சொல்லு." || Shorter. Change Line 2. Simpler || list
+மூணு தடவை பேசினா தான், நல்ல பதில் வரும். அது ஒரு உரையாடல், lottery ticket இல்ல! || Talk 3 Times || tick
+இன்னொரு அருமையான prompt. "எழுதறதுக்கு முன்னாடி, உனக்கு தேவையான கேள்விகளை என் கிட்ட கேளு." || "Ask Me Questions First" || big
+[Mistakes | broken compass on a map]
+ரெண்டு தப்பை மட்டும் தவிர்க்கணும். || 2 Mistakes || warn
+ஒரே prompt-ல பத்து வேலை கேட்கிறது. ஒண்ணு ஒண்ணா கேளுங்க. || One Job at a Time || list:1
+அது சொல்ற number, சட்டம், மருந்து இதை அப்படியே நம்புறது. அதை மட்டும் நீங்க check பண்ணுங்க. || Check Numbers and Law || list:2
+(gap)
+[Three ready | three small cards pinned in a row]
+இப்போ உடனே use பண்ற மாதிரி மூணு prompts. || 3 Ready Prompts || big
+(gap)
+One. "இந்த complaint-ஐ படி. Customer உண்மையில எதுக்கு கோபமா இருக்கார்னு ஒரு வரியில சொல்லு." || Why is He Really Angry? || list:1
+(gap)
+Two. "என் குரல்ல எழுது. இதோ நான் எழுதின மூணு message." || Write in My Voice || list:2
+(gap)
+Three. "இந்த யோசனையில இருக்கிற ஓட்டை எல்லாம் சொல்லு. என்னை பாராட்டாதே." || Find the Holes, Don't Praise || list:3
+(gap)
+மூணாவதை தைரியமா கேளுங்க. பாராட்டை விட, அது தான் உங்க பணத்தை காப்பாத்தும்! || No. 3 Saves Money || tick
+[Summary | five glass blocks glowing together]
+Role, situation, task, rules, example. || Role + Situation + Task + Rules + Example || flow
+இதை ஒரு note-ல save பண்ணி, காலி இடத்தை மட்டும் நிரப்புங்க. Description-ல ready-ஆ இருக்கு. || Template: See the Description || tick
+இதோட அடுத்த topic-ஐ, அடுத்த video-ல பாக்கலாம். || Next Topic: Next Video ||
+உங்களுக்கு எந்த வேலைக்கு prompt வேணும்? Comment பண்ணுங்க, எழுதி தர்றேன். || Which Prompt Do You Need? || big
+[End | finger presses like, share, comment, subscribe one by one]
+Like பண்ணுங்க, share பண்ணுங்க. இதை save பண்ணி வச்சுக்கோங்க, future-ல use ஆகும். || Like, Share, Save || end
+Next என்ன video வேணும்னு comment பண்ணுங்க. Subscribe பண்ணிக்கோங்க. Thank you! || Comment & Subscribe || end

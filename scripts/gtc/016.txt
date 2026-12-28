@@ -1,0 +1,57 @@
+# title: Website Payment Gateway: Website-ல Safe-ஆ Payment வாங்குறது எப்படி? | Tamil
+# desc: Payment gateway-னா என்ன? UPI QR-க்கும் அதுக்கும் என்ன வித்தியாசம்? என்ன documents வேணும், fees கணக்கு, screenshot மோசடியை தடுக்கிறது. Setup உதவிக்கு galaxytechcorner.com
+# short: 1-3,5-15
+# src: https://razorpay.com/docs/payments/ ; https://www.npci.org.in/what-we-do/upi/product-overview
+# cuts: cuts/gtc016.txt
+[Hook | phone showing a big green tick on a shop counter, lamp flicker]
+Customer phone-ஐ காட்டினார். பச்சை tick. "பணம் அனுப்பிட்டேன்." பொருளை கொடுத்துட்டீங்க. || Green Tick. Paid? || big
+ராத்திரி bank-ஐ பாத்தா, பணமே வரல. அந்த tick, ஒரு போலி app! || Fake App! || warn
+Website-ல இந்த ஏமாத்து வேலையே நடக்காம, பணம் வாங்குறது எப்படி? || How to Get Paid Safely || big
+வாங்க, எப்படினு பாக்கலாம். || வாங்க, பாக்கலாம் || 
+This is Jeeva, welcome to Galaxy Tech Corner! || Welcome to Galaxy Tech Corner || logo
+[What | sturdy toll gate glowing at night]
+இதுக்கு பேர், payment gateway. ஒரு toll gate மாதிரி. || Payment Gateway || big
+பணம் உண்மையிலயே வந்துச்சானு அது bank கிட்ட கேட்கும். வந்தா தான் gate திறக்கும். || Bank Says Yes → Gate Opens || flow
+Customer screenshot-ஐ நம்ப வேண்டாம். Order, பணம் வந்த பிறகு தான் confirm ஆகும். || No Screenshots Needed || tick
+அதுலயே UPI, card, net banking எல்லாம் வரும். || UPI, Card, Net Banking || list
+[QR or gateway | plain paper square beside a glowing gate]
+அப்போ QR code போதாதா? கடைக்கு போதும். Website-க்கு, இல்ல. || QR vs Gateway || compare
+QR-ல பணம் வந்தா, யாரோட order-க்கு வந்துச்சுனு நீங்க தேடணும். Gateway-ல, order number-ஓடவே வரும். || Gateway Knows the Order || tick
+[Cost | coins being sliced thin by a glowing line]
+இது free இல்ல. ஒவ்வொரு payment-லயும் ஒரு சின்ன fees எடுக்கும். || A Small Fee || big
+உதாரணத்துக்கு 2 percent-னு வச்சுப்போம். 1,000 rupees order. 1,000 into 0.02, 20 rupees. || 1,000 × 0.02 = Rs 20 || calc:1000*0.02=20
+அந்த fees-க்கு மேல 18 percent GST. 20 into 0.18, 3.6 rupees. || 20 × 0.18 = Rs 3.60 || calc:20*0.18=3.6
+உங்க கைக்கு, 1,000-ல 23.6 போக, 976.4 rupees. || Rs 976.40 in Hand || calc:1000-23.6=976.4
+Rate company-க்கு company மாறும். அதனால விலை வைக்கும்போதே இதை சேர்த்துக்கோங்க. || Add it in Your Price || warn
+(gap)
+[Documents | neat folder with papers and a pen]
+ஆரம்பிக்க என்ன வேணும்? PAN, bank account, address proof. Company இருந்தா அதோட பதிவு. || PAN, Bank, Address Proof || list
+Website-ல நாலு page கட்டாயம். Terms, privacy, refund, contact. இது இல்லனா approve ஆகாது. || Terms, Privacy, Refund, Contact || list
+நிறைய பேர் refund page இல்லாம தான், வாரக்கணக்கா மாட்டிட்டு இருக்காங்க! || Missing Refund Page = Delay || warn
+[Test mode | toy coins on a desk beside a laptop]
+Approve ஆகறதுக்கு முன்னாடியே, test mode இருக்கு. போலி பணத்துல முழு order-ஐயும் ஓட்டி பாக்கலாம். || Test Mode: Play Money || tick
+மூணு விஷயத்தை சோதிங்க. பணம் சரியா போனா, பணம் fail ஆனா, நடுவுல net போனா. || Success, Fail, Net Cut || list
+மூணாவது தான் ரொம்ப முக்கியம். பணம் போயிடுச்சு, ஆனா order வரல! அப்போ webhook-னு ஒண்ணு வேணும். || Paid, but No Order! || warn
+Webhook-னா, gateway உங்க website-ஐ தனியா கூப்பிட்டு, "இவர் கட்டிட்டார்"-னு சொல்றது. Customer browser-ஐ மூடினாலும் வந்துடும். || Webhook = Gateway Calls You || flow
+(gap)
+[Rules | locked steel box with a soft blue glow]
+கடைசியா மூணு safety rules. || 3 Safety Rules || big
+(gap)
+Rule 1. Card number-ஐ உங்க website-ல எழுதி வைக்கவே கூடாது. Gateway-ஓட page-லயே கேட்கட்டும். || Never Store Card Numbers || list:1
+(gap)
+Rule 2. Secret key-ஐ website code-ல போடாதீங்க. அது server-ல மட்டும். || Secret Key: Server Only || list:2
+(gap)
+Rule 3. OTP கேட்கிறவர் யாரா இருந்தாலும், அவர் திருடன். Gateway company கூட கேட்காது. || Never Share an OTP || list:3
+(gap)
+[Refund | coin rolling back along a glowing track]
+Refund எப்படினு இப்பவே யோசிச்சு வைங்க. பணம் வாங்குறது சுலபம், திருப்பி கொடுக்கிறதுல தான் பேர் கெடும். || Plan the Refund || big
+Gateway-லயே refund button இருக்கும். வந்த வழியிலயே பணம் திரும்ப போகும். || Refund = Same Way Back || flow
+தனியா வேற account-க்கு அனுப்ப சொன்னா, நம்பாதீங்க. அது ஒரு பெரிய மோசடி வழி. || "Send to Another Account" = Fraud || warn
+எத்தனை நாள்ல பணம் திரும்ப வரும்னு, உங்க refund page-ல தெளிவா எழுதுங்க. || Write How Many Days || tick
+[Summary | glowing gate with a green light above]
+Gateway, நாலு pages, test mode, webhook. இவ்வளவு தான். || Gateway + 4 Pages + Test + Webhook || flow
+இதோட அடுத்த topic-ஐ, அடுத்த video-ல பாக்கலாம். || Next Topic: Next Video ||
+நீங்க payment எப்படி வாங்குறீங்க? QR-ஆ, gateway-ஆ? Comment-ல சொல்லுங்க. || QR or Gateway? || big
+[End | finger presses like, share, comment, subscribe one by one]
+Like பண்ணுங்க, share பண்ணுங்க. இதை save பண்ணி வச்சுக்கோங்க, future-ல use ஆகும். || Like, Share, Save || end
+Next என்ன video வேணும்னு comment பண்ணுங்க. Subscribe பண்ணிக்கோங்க. Thank you! || Comment & Subscribe || end

@@ -1,0 +1,20 @@
+# title: Prompt Writing in Tamil: AI சரியா பதில் தரலையா? Prompt தான் காரணம் #Shorts
+# full: gtc/021
+[Hook | plain grey letter beside a glowing golden letter]
+ரெண்டு பேர், ஒரே AI, ஒரே நிமிஷம். ஒருத்தருக்கு குப்பை மாதிரி பதில். இன்னொருத்தர் அதை வச்சு order வாங்கிட்டார்! || Same AI, 2 Results! || warn
+AI ஆளை பாத்து வேலை செய்யல. அவங்க கேட்ட விதம் தான் வேற. || The Difference: How They Asked || big
+அந்த விதத்தை, அஞ்சு வார்த்தையில ஞாபகம் வச்சுக்கலாம். || 5 Words to Remember || tick
+[Tailor | measuring tape and cloth on a tailor's table]
+Tailor கிட்ட போய் "ஒரு சட்டை தைங்க"-னு மட்டும் சொன்னா, என்ன கிடைக்கும்? || "Stitch Me a Shirt" || big
+ஏதோ ஒண்ணு கிடைக்கும். உங்களுக்கு பொருந்தாது. அளவு, துணி, யாருக்கு, எப்போனு சொன்னா தான், சரியா வரும். || No Measurement = Bad Fit || warn
+AI-ம் அதே tailor தான். Prompt-ங்கிறது, நீங்க கொடுக்கிற அளவு. || Prompt = Measurements || compare
+[Formula | five coloured glass blocks in a line]
+அந்த அஞ்சு அளவு என்ன? || The 5 Parts || big
+Part 1. Role. அது யாரா பேசணும்? "நீ ஒரு அனுபவமான sales person." || Role || list:1
+Part 2. Situation. என்ன நடந்துச்சு? "Customer quotation வாங்கிட்டு, 10 days-ஆ பேசல." || Situation || list:2
+Part 3. Task. என்ன வேணும்? "அவருக்கு ஒரு WhatsApp message." || Task || list:3
+Part 4. Rules. எப்படி இருக்கணும்? "நாலு வரிக்குள்ள, மரியாதையா, தள்ளுபடி சொல்லாம." || Rules || list:4
+Part 5. Example. உங்களுக்கு பிடிச்ச ஒரு பழைய message-ஐ ஒட்டுங்க. "இந்த மாதிரி எழுது." || Example || list:5
+[End | the full video itself: thumbnail, title, channel logo, a finger opens it; then like, share, save]
+இதோட மீதி, full video-ல இருக்கு. நம்ம YouTube channel, Galaxy Tech Corner-ல போய் பாருங்க! || முழு வீடியோ: Galaxy Tech Corner || fullvid
+Like பண்ணுங்க, share பண்ணுங்க, save பண்ணி வச்சுக்கோங்க. || Like, Share, Save || end

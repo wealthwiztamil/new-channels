@@ -132,14 +132,14 @@
 11 Google Business Profile: get on the map
 12 Domain, hosting, email: what to buy first
 13 Website but no enquiries? 5 mistakes
-14 Forgot to reply to a lead? Follow-up automation
-15 Appointments without a phone call: booking system
-16 How to take payments on a website safely
-17 Attendance and leave: one form, one sheet
-18 Laptop gone, data gone? The 3 copy rule
+14 Lead follow-up: 5 touches that bring orders
+15 Free appointment booking with Google Calendar
+16 Taking payments on your website, safely
+17 Staff attendance: one form, one sheet
+18 The 3-2-1 backup rule
 19 App or website: where to spend first?
-20 If the AI agent answers wrong: 7 tests before launch
-21 AI gives poor answers? The prompt is the reason
+20 7 tests before you launch an AI agent
+21 Prompt writing: 5 parts of a good prompt
 22 A message before stock runs out: reorder alert
 23 Shy to ask for a Google review? Let automation ask
 24 30 days of social posts in 1 hour
@@ -292,14 +292,14 @@
 12 21 grams: does the soul have weight?
 13 How the Sun will die, and the Earth before it
 14 Why Venus, our twin, became hell
-15 A guest from another star: Oumuamua
-16 Where does the universe end?
-17 Apollo 13: the three who came back
-18 A sea under the ice: is there life on Europa?
-19 Most of the universe is missing: dark matter
-20 Where did the water on Mars go?
-21 Life without light: deep sea vents
-22 Deep sea monster: is the giant squid real?
+15 Oumuamua: a visitor from another star
+16 11 dimensions: has string theory been proved?
+17 Apollo 13: how three men came back
+18 Europa: an ocean under the ice
+19 Near death experiences: what research says
+20 Where did the water of Mars go?
+21 Life without sunlight: deep sea vents
+22 Giant squid: is the Kraken real?
 23 Such a big universe. Where is everyone? Fermi paradox
 24 A lake under 4 km of ice: Vostok
 25 9 people, one snow mountain, one night: Dyatlov Pass

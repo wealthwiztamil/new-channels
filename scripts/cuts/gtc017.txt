@@ -1,0 +1,23 @@
+# title: Attendance System Free: ஒரு Form, ஒரு Sheet போதும்! #Shorts
+# full: gtc/017
+[Hook | old attendance register with smudged ink on a table]
+மாச கடைசி. சம்பளம் போடணும். Register-ஐ எடுத்து, விரல் வச்சு எண்ணிட்டு இருக்கீங்க. || Month End. Counting by Hand || big
+"சார், நான் 12-ஆம் தேதி வந்தேனே!" இப்போ யார் சொல்றது உண்மை? || "I Came on the 12th!" || warn
+இந்த சண்டையை, பத்து நிமிஷத்துல ஒரு free setup முடிச்சு வைக்கும். || Free, 10 Minutes || tick
+[Form | phone with three big buttons on a workshop table]
+ரெண்டே பொருள். Google Form, Google Sheet. || Google Form + Google Sheet || big
+forms.google.com-ல ஒரு புது form. மூணு கேள்வி தான். || forms.google.com || flow
+Question 1. Name. Type பண்ண விடாதீங்க. Dropdown-ல பேரை தேர்ந்தெடுக்கட்டும். || Name: Dropdown || list:1
+ஏன்னா ஒருத்தரே ஒரு நாள் Kumar, இன்னொரு நாள் Kumaar-னு எழுதுவார். Sheet-க்கு அது ரெண்டு பேர்! || Kumar ≠ Kumaar || warn
+Question 2. In, Out, இல்ல Leave. || In / Out / Leave || list:2
+Question 3. Leave-னா, காரணம். || Reason for Leave || list:3
+நேரத்தை கேட்க வேண்டாம். Form submit ஆன நேரத்தை அதுவே பதிவு பண்ணும். அதை யாரும் மாத்த முடியாது. || Time is Automatic || tick
+[QR | printed square code pasted beside a door]
+Form link-ஐ ஒரு QR code-ஆ மாத்தி, வாசல்ல ஒட்டுங்க. வந்ததும் scan, போகும்போது scan. || QR at the Door || flow
+[Sheet | glowing grid with a highlighted cell]
+இப்போ magic. Form-ல Responses-ஐ தொட்டு, Link to Sheets. || Responses → Link to Sheets || flow
+இனி ஒவ்வொரு scan-ம் sheet-ல ஒரு வரியா சேரும். || Every Scan = One Row || tick
+மாசத்துக்கு யார் எத்தனை நாள் வந்தாங்க? அதுக்கு ஒரு formula. COUNTIFS. || COUNTIFS || big
+[End | the full video itself: thumbnail, title, channel logo, a finger opens it; then like, share, save]
+இதோட மீதி, full video-ல இருக்கு. நம்ம YouTube channel, Galaxy Tech Corner-ல போய் பாருங்க! || முழு வீடியோ: Galaxy Tech Corner || fullvid
+Like பண்ணுங்க, share பண்ணுங்க, save பண்ணி வச்சுக்கோங்க. || Like, Share, Save || end

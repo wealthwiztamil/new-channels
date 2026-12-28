@@ -32,3 +32,19 @@ gtc010 | Phone எடுக்கிற | AI! | 1f4de
 gtc011 | Google Maps-ல | கடை வரலையா? | 1f4cd
 gtc012 | Domain Hosting | எது முதல்ல? | 1f3e0
 gtc013 | Website இருக்கு | Enquiry வரல! | 1f6a8
+kalam015 | வேற உலகத்து | விருந்தாளி! | 2604-fe0f
+kalam016 | 11 Dimensions | நிரூபிச்சாங்களா? | 1f300
+kalam017 | Apollo 13 | 3 உயிர்! | 1f680
+kalam018 | பனிக்கு அடியில | ஒரு கடல்! | 1f9ca
+kalam019 | சாவு வரைக்கும் | போய் வந்தவங்க | 1f56f-fe0f
+kalam020 | Mars தண்ணி | எங்க போச்சு? | 1f4a7
+kalam021 | வெளிச்சம் இல்ல | உயிர் இருக்கு! | 1f30b
+kalam022 | Kraken | உண்மையா? | 1f991
+gtc014 | Lead வந்துச்சு | மறந்துட்டீங்க! | 23f0
+gtc015 | Phone வேண்டாம் | Appointment ரெடி! | 1f4c5
+gtc016 | பச்சை Tick | பணம் வரல! | 1f4b3
+gtc017 | Attendance | 1 Form போதும்! | 2705
+gtc018 | Laptop போச்சு | Data-வும் போச்சா? | 1f4be
+gtc019 | App-ஆ Website-ஆ | எது முதல்ல? | 1f4f1
+gtc020 | AI பொய் சொன்னா | 7 Tests | 1f9ea
+gtc021 | AI சொதப்புதா? | Prompt தான்! | 270d-fe0f
