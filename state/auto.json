@@ -49,13 +49,6 @@
    "tail": "n002a",
    "en": false,
    "at": "2026-12-28T08:23+00:00",
-   "tries": 0
-  },
-  {
-   "f": "auto-nattu002b",
-   "tail": "n002b",
-   "en": false,
-   "at": "2026-12-28T08:23+00:00",
    "tries": 1
   },
   {
@@ -83,7 +76,7 @@
    "f": "auto-gtc003a",
    "tail": "g003a",
    "en": false,
-   "tries": 0,
+   "tries": 1,
    "at": "2026-12-28T11:36+00:00",
    "gpu": 1
   },
