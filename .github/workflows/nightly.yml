@@ -2,7 +2,7 @@ name: Voices by themselves
 # Twice a day: collects finished voices, then starts the next ones. Nothing starts for a script that is not in state/auto.json.
 on:
   schedule:
-    - cron: "20 1-23/2 * * *"   # every two hours; it asks Kaggle only when a job is 9.5 hours old, so most runs do nothing
+    - cron: "50 * * * *"   # every hour; Kaggle is asked only when a job must be finished by its own length
   workflow_dispatch:
     inputs:
       only: {description: "test: only ask for the Reel numbers", default: ""}
@@ -11,7 +11,7 @@ concurrency: {group: nightly, cancel-in-progress: false}
 jobs:
   go:
     runs-on: ubuntu-latest
-    timeout-minutes: 30
+    timeout-minutes: 45
     env: {OLD_REPO_READ_TOKEN: "${{ secrets.OLD_REPO_READ_TOKEN }}", GIT_AUTHOR_NAME: "github-actions[bot]", GIT_COMMITTER_NAME: "github-actions[bot]", GIT_AUTHOR_EMAIL: "41898282+github-actions[bot]@users.noreply.github.com", GIT_COMMITTER_EMAIL: "41898282+github-actions[bot]@users.noreply.github.com"}
     steps:
       - uses: actions/checkout@v5
