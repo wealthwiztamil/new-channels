@@ -41,7 +41,7 @@ jobs:
           ALERT_BOT_TOKEN: ${{ secrets.ALERT_BOT_TOKEN }}
           TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
         run: |
-          python3 -m pip install -q --break-system-packages requests; ls /tmp/stock; r=0; python3 tools/post.py $DO $WHAT /tmp/stock $MODE || r=1
+          python3 -m pip install -q --break-system-packages requests; [ "$DO" = post ] || which ffprobe >/dev/null || { sudo apt-get update -qq; sudo apt-get install -y -qq ffmpeg >/dev/null; }; ls /tmp/stock; r=0; python3 tools/post.py $DO $WHAT /tmp/stock $MODE || r=1
           python3 tools/save.py "Posted: $WHAT" state/work.json || r=1; exit $r
       - name: The Reels of Money Mastery and Zero Light go through the older Buffer
         if: (startsWith(steps.n.outputs.what, 'fintech') || startsWith(steps.n.outputs.what, 'kalam')) && inputs.test == ''
