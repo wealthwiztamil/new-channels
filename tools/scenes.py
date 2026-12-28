@@ -8,6 +8,9 @@ LOOK=dict(fintech='modern Indian setting',gtc='small town Tamil Nadu, India, war
 def clean(p):
     """a drawing machine shows "cutaway with rooms" as a doll's house and writes false letters: such words are left out"""
     p=re.sub(r'\b[Bb]ike(s?)\b',r'Indian commuter motorcycle\1',p)   # "bike" was drawn as a bicycle
+    if re.search(r'\b(phone|laptop|tablet|computer|monitor)\b',p,re.I) and not re.search(r'pocket|broken|dead|switched off|dark screen',p):   # a white, empty screen looked like a mistake (owner, 28 Dec)
+        p=re.sub(r'\b(an? |with )*(blank|empty|three blank) (search result|chat box|cards?|screen)','a colourful page',p)
+        p+=', the screen is lit and full of colour with '+('a street map and a red pin' if re.search('map|search|shop|location',p) else 'small coloured tiles and photographs')
     q=[re.sub(r'\b(a )?(giant |glass |real looking )*(cutaway|cross section) (of |view of )?(a |an |the )?','',x).strip() for x in p.split(',') if not re.search(r'cutaway with|cut away|rooms|thin pipes|arrows|label',x)] or [re.sub(r'(giant )?cutaway of (a )?','',p.split(',')[0]).split(' with ')[0]]
     q=', '.join(x for x in q if x) or p;return re.sub(r'\b(street|sign ?board|shop) sign\b|\bsign board\b','blank sign board without writing',re.sub(r'old Tamil letters','an old weathered stone',q))
 hid=lambda c,p:'ft_'+hashlib.sha1((c+'|'+clean(p).lower()).encode()).hexdigest()[:12]
@@ -50,13 +53,13 @@ def finds(c,q):
         try:
             for v in json.loads(get('https://api.pexels.com/videos/search?'+urllib.parse.urlencode(dict(query=q,per_page=15,orientation='landscape')),{'Authorization':g('PEXELS_API_KEY')}))['videos']:
                 F=sorted((x for x in v['video_files'] if (x.get('width') or 0)>=1280 and x['width']>x['height']),key=lambda x:abs(x['width']-1920))
-                if F and v['duration']>=4:o.append((f"px{v['id']}",F[0]['link'],v['image'],v['url'].lower(),'Pexels'))
+                if F and v['duration']>=4 and not re.search('green.?screen|chroma|mock.?up|blank|white-screen',v['url'].lower()):o.append((f"px{v['id']}",F[0]['link'],v['image'],v['url'].lower(),'Pexels'))
         except Exception as e:print('Pexels:',type(e).__name__,getattr(e,'code',''))
     if g('PIXABAY_API_KEY'):
         try:
             for v in json.loads(get('https://pixabay.com/api/videos/?'+urllib.parse.urlencode(dict(key=g('PIXABAY_API_KEY'),q=q,per_page=30,safesearch='true',min_width=1280))))['hits']:
                 f=v['videos'].get('medium') or v['videos']['large'];th=f.get('thumbnail') or v['videos']['tiny'].get('thumbnail')
-                if th and v['duration']>=4 and f.get('width',0)>=1280 and f['width']>f['height']:o.append((f"pb{v['id']}",f['url'],th,v['tags'].lower(),'Pixabay'))
+                if th and v['duration']>=4 and not re.search('green.?screen|chroma|mock.?up|template|blank|white screen',v['tags'].lower()) and f.get('width',0)>=1280 and f['width']>f['height']:o.append((f"pb{v['id']}",f['url'],th,v['tags'].lower(),'Pixabay'))
         except Exception as e:print('Pixabay:',type(e).__name__,getattr(e,'code',''))
     return [x for x in o if not re.search(r'woman|women|girl|bikini|lingerie|dance|logo|flag|cartoon',x[3])]
 class Eye:
