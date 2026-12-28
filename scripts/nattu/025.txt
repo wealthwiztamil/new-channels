@@ -1,4 +1,4 @@
-# title: கொசு உங்களை மட்டும் ஏன் கடிக்குது? அது 50 அடி தூரத்துல இருந்தே கண்டுபிடிக்கும்!
+# title: Why Mosquitoes Bite You: கொசு உங்களை மட்டும் ஏன் கடிக்குது? | Tamil
 # desc: கொசு நம்மளை எப்படி கண்டுபிடிக்குது, கடிக்கிற ஊசி, ஏன் அரிக்குது, coil, liquid, bat எப்படி வேலை செய்யுது, voltage calculation, கொசு வளராம தடுக்க, dengue warning. Nattu Boltu.
 # short: 1-6,8-24
 # cuts: cuts/nattu025.txt

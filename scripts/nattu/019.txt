@@ -1,4 +1,4 @@
-# title: Current போனாலும் Fan எப்படி ஓடுது? Inverter-க்குள்ள ஒரு நடனம்
+# title: How an Inverter Works: Current போனாலும் Fan எப்படி ஓடுது? | Tamil
 # desc: Inverter எப்படி work ஆகுது, DC, AC difference, battery Ah calculation, எத்தனை மணி நேரம் வரும், sine wave, battery care, distilled water, safety, solar. Nattu Boltu.
 # short: 1-6,9-24
 # cuts: cuts/nattu019.txt

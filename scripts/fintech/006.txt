@@ -1,4 +1,4 @@
-# title: உங்க பணத்தை திருடுற 7 திருடர்கள்! | Investment Risks | NISM V-A
+# title: Investment Risks: உங்க பணத்தை திருடுற 7 திருடர்கள்! | NISM V-A Tamil
 # desc: NISM Series V-A: Types of risks and measures of risk. Inflation, liquidity, credit, market, interest rate risk, standard deviation calculation, beta, practice questions.
 # short: 1-5,60-74
 # src: https://www.nism.ac.in/curriculum-mutual-fund-distributors/

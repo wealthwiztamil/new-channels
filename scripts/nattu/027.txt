@@ -1,4 +1,4 @@
-# title: Cycle ஓடும்போது ஏன் விழல? Scientists-க்கே 100 Years புரியாத Puzzle!
+# title: Why a Cycle Stays Up: ஓடும்போது ஏன் விழல? 100 வருஷ Puzzle! | Tamil
 # desc: Bicycle எப்படி balance ஆகுது, கை விட்டும் ஓடுறது ஏன், gear, pedal calculation, brake எப்படி நிறுத்துது, ஏன் மனுஷனோட சிறந்த machine, care, safety. Nattu Boltu.
 # short: 1-6,8-24
 # cuts: cuts/nattu027.txt

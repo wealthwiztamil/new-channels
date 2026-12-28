@@ -1,4 +1,4 @@
-# title: Calculator எடுங்க! 20 Calculation Test | NISM V-A Practice
+# title: NISM Calculation Test: 20 கணக்கு, Calculator எடுங்க! | NISM V-A Tamil
 # desc: NISM Series V-A practice test: 20 questions on NAV, applicable NAV, cut-off times, BER slabs, exit load, stamp duty and side pocketing, every answer worked out with a shortcut.
 # short: 1-6,9-24
 # src: https://www.nism.ac.in/curriculum-mutual-fund-distributors/ ; https://dhanvantree.com/knowledge-base/expense-ratio/

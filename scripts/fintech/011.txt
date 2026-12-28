@@ -1,4 +1,4 @@
-# title: 13 Equity Funds ஒரே கதையில்! Large, Mid, Small, Flexi, ELSS | NISM V-A
+# title: Equity Funds Explained: 13 வகையும் ஒரே கதையில்! | NISM V-A Tamil
 # desc: NISM Series V-A: equity scheme categories with minimum allocation as per SEBI's February 26, 2026 circular. Memory story, calculation, practice questions.
 # short: 1-6,17-31
 # src: https://www.sebi.gov.in/legal/circulars/feb-2026/categorization-and-rationalization-of-mutual-fund-schemes_99983.html ; https://www.nism.ac.in/curriculum-mutual-fund-distributors/

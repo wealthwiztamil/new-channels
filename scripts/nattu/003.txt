@@ -1,4 +1,4 @@
-# title: Clutch பிடிச்சா உள்ள என்ன பிரியுது? Gearbox எப்படி Work ஆகுது
+# title: How a Clutch & Gearbox Work: Clutch பிடிச்சா உள்ள என்ன பிரியுது? | Tamil
 # desc: Bike clutch, gearbox, gear ratio calculation, எந்த speed-க்கு எந்த gear, clutch plate சீக்கிரம் தேய்றதை எப்படி தடுக்கிறது.
 # short: 1-5,17-28
 # cuts: cuts/nattu003.txt

@@ -1,4 +1,4 @@
-# title: Bill, Quotation ஒரே Click-ல! Google Sheet போதும் | Tamil
+# title: Free Billing in Google Sheets: Bill, Quotation ஒரே Click-ல! | Tamil
 # desc: Google Sheet-ல free-ஆ bill மற்றும் quotation: price list, தானா total, GST calculation, PDF, bill number. உங்க business-க்கு முழு billing system வேணும்னா galaxytechcorner.com
 # short: 1-6,33-40
 # src: method lesson in Google Sheets; https://support.google.com/docs/answer/3093318 (VLOOKUP); prices and the 18% rate are examples

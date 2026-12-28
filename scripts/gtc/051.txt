@@ -1,4 +1,4 @@
-# title: API Key-னா என்ன? ஏன் யார் கிட்டயும் கொடுக்கக்கூடாது? | வீட்டுச் சாவி Example | Tamil
+# title: API Key Safety: ஏன் யார் கிட்டயும் கொடுக்கக்கூடாது? | Tamil
 # desc: Email, password இல்லாமலே ஒரு key வச்சு என்ன பண்ண முடியும்? Hotel card example, YouTube, Telegram bot, பாதுகாப்பு வழிகள், key வெளிய போயிட்டா முதல் 10 நிமிஷம். பாதுகாப்புக்காக மட்டும்.
 # short: 1-4,16-27
 # src: https://myaccount.google.com/permissions ; https://core.telegram.org/bots/features ; https://support.google.com/accounts/answer/13533235

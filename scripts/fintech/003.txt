@@ -1,4 +1,4 @@
-# title: ஒரு முறை படிச்சா 3 Exams-க்கும் Use ஆகும்! 5 Common Topics | NISM
+# title: NISM Common Topics: ஒரு முறை படிச்சா 3 Exams-க்கும் Use ஆகும்! | Tamil
 # desc: V-A, XV, VIII மூணு exams-லயும் வர்ற basics: share vs bond, market participants, risk and return, compounding, taxes and investor safety.
 # short: 1-4,41-54
 # src: https://www.nism.ac.in/ ; https://investor.sebi.gov.in/

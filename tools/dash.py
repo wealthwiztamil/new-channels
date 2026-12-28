@@ -108,6 +108,7 @@ if __name__=='__main__':
         v=f"{V}/{c['id']}.mp4"
         if os.path.exists(v):n='intro_'+c['id'];iv=os.urandom(12);open(f'{O}/{n}.enc','wb').write(iv+AESGCM(key).encrypt(iv,open(v,'rb').read(),n.encode()));m['intros'].append(c['id'])
     if os.path.isdir(R+'/docs/files'):shutil.copytree(R+'/docs/files',O+'/docs')
+    import notespage;notespage.build(O)
     m['watch']=[]
     for f in glob.glob(os.environ.get('VIEW','/tmp/view')+'/*.enc'):   # encrypted already, with the same key
         n=os.path.basename(f)[:-4]

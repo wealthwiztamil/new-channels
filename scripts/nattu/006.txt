@@ -1,4 +1,4 @@
-# title: ஒரு விரல் அழுத்தினா 150 Kilo வண்டி நிக்குது! Disc Brake எப்படி Work ஆகுது
+# title: How a Disc Brake Works: ஒரு விரல் அழுத்தினா 150 Kilo வண்டி நிக்குது! | Tamil
 # desc: Hydraulic pressure calculation, disc vs drum brake, ABS, stopping distance, brake pad care. Nattu Boltu.
 # short: 1-5,14-26
 # cuts: cuts/nattu006.txt

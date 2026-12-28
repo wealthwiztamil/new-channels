@@ -117,6 +117,7 @@
 132 Crypto investment vs trading: the risk (Crypto)
 134 Crypto wallet and key: what if it is lost? (Crypto)
 135 Crypto fraud: 7 signs (Crypto)
+31 Questions only: 15 questions in 4 rounds
 == gtc
 1 What is an AI agent? The tea shop example
 2 A website in one day with AI

@@ -3,7 +3,7 @@
 [scene | what the picture shows]
 spoken line || text on screen || visual (calc:.. list:.. big)          a line with only (gap) = 1 second of silence"""
 import re,sys,glob,os
-L=dict(fintech=(8,13),vazhi=(4.3,10),wallet=(5.5,10),nattu=(6.5,10),gtc=(3.5,11),kalam=(3,12))
+L=dict(fintech=(4.5,13),vazhi=(4.3,10),wallet=(5.5,10),nattu=(6.5,10),gtc=(3.5,11),kalam=(3,12))
 BAD='பார்த்துக்கலாம் கேட்டுக்கலாம் பாத்துடலாம் மறந்துடாதீங்க பண்ணுடா வாடா போடா '.split()
 def syl(t):
     t=re.sub(r'\d[\d,]*(\.\d+)?',lambda m:'அ'*max(2,int(len(re.sub(r'\D','',m.group()))*2.4)),t)

@@ -1,4 +1,4 @@
-# title: Soap அழுக்கை எப்படி பிடிக்குது? Washing Machine உள்ள நடக்கிற Magic
+# title: How a Washing Machine Works: Soap அழுக்கை எப்படி பிடிக்குது? | Tamil
 # desc: Soap molecules எப்படி work ஆகுது, washing machine parts, top load vs front load, spin force calculation, துணி நீண்ட நாள் வர care tips. Nattu Boltu.
 # short: 1-6,9-22
 # cuts: cuts/nattu013.txt

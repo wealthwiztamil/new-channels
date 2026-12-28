@@ -1,4 +1,4 @@
-# title: Distributor Exam: 20 Questions, 4 Customers | NISM V-A Practice
+# title: NISM Distributor Questions: 20 கேள்விகள், 4 Customers | NISM V-A Tamil
 # desc: NISM Series V-A practice test: ARN, EUIN, trail commission sums, 2026 incentive rules, code of conduct and four customer case studies, each answer explained.
 # short: 1-6,10-24
 # src: https://www.nism.ac.in/curriculum-mutual-fund-distributors/ ; https://www.freepressjournal.in/business/sebi-extends-deadline-for-new-mf-distributor-incentives-additional-commission-structure-to-start-from-march-1

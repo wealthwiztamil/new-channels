@@ -1,4 +1,4 @@
-# title: ஒரே Share-ல எல்லா பணமும் போட முடியாது! ஏன்? | NISM V-A
+# title: Mutual Fund Investment Limits: ஒரே Share-ல எல்லா பணமும் ஏன் முடியாது? | NISM V-A Tamil
 # desc: NISM Series V-A: investment limits for mutual fund schemes under the 2026 regulations. 10% rule, debt rating limits, sector limit, borrowing limit, bank deposits, with calculations, a memory trick and practice questions.
 # short: 1-7,20-36
 # src: https://www.nism.ac.in/curriculum-mutual-fund-distributors/ ; https://www.sebi.gov.in/sebi_data/attachdocs/mar-2026/1773399435433.pdf ; https://www.sebi.gov.in/sebi_data/mutualfundfile/sep-2026/1789024197462.pdf

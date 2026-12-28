@@ -1,4 +1,4 @@
-# title: இரவு 11 மணிக்குள்ள ஒரு கணக்கு! NAV எப்படி வருது? | NISM V-A
+# title: NAV Calculation: இரவு 11 மணிக்குள்ள ஒரு கணக்கு! | NISM V-A Tamil
 # desc: NISM Series V-A: how a mutual fund NAV is calculated every business day, mark to market, daily expenses, sale and redemption price, stamp duty, with worked examples, shortcuts and practice questions.
 # short: 1-7,20-36
 # src: https://www.nism.ac.in/curriculum-mutual-fund-distributors/ ; https://www.amfiindia.com

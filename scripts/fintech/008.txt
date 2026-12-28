@@ -1,4 +1,4 @@
-# title: 100 ரூபாயை எப்படி பிரிக்கிறது? Asset Allocation + 12 Practice Questions | NISM V-A Complete
+# title: Asset Allocation: 100 ரூபாயை எப்படி பிரிக்கிறது? + 12 Questions | NISM V-A Tamil
 # desc: NISM Series V-A: strategic and tactical asset allocation, rebalancing calculation, do it yourself vs professional help, 12 practice questions.
 # short: 1-5,21-33
 # src: https://www.nism.ac.in/curriculum-mutual-fund-distributors/

@@ -1,4 +1,4 @@
-# title: ஒரு சின்ன விதை எப்படி நூறு தக்காளி தருது? | Seed to Tomato
+# title: Seed to Tomato: ஒரு சின்ன விதை எப்படி நூறு தக்காளி தருது? | Tamil
 # desc: தக்காளி விதை முளைக்கிறதுல இருந்து பழம் வரைக்கும் உள்ள நடக்கிற science, வீட்டுல வளர்க்கிறது எப்படி, பூ உதிர்றது, அடி அழுகல் எப்படி தடுக்கிறது.
 # short: 1-5,14-26
 # src: https://gardening.cals.cornell.edu/ ; https://extension.usu.edu/yardandgarden/research/tomatoes-in-the-garden

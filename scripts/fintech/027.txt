@@ -1,4 +1,4 @@
-# title: சில நாள் பொறுமை, 38,125 Rupees மிச்சம்! | NISM V-A
+# title: Mutual Fund Tax: சில நாள் பொறுமை, 38,125 Rupees மிச்சம்! | NISM V-A Tamil
 # desc: NISM Series V-A: tax on equity mutual funds for Tax Year 2026-27. Short term 20%, long term 12.5% above 1.25 lakh, FIFO for SIP, loss set-off, harvesting explained, STT, IDCW, with worked examples and practice questions.
 # short: 1-8,18-34
 # src: https://www.tatamutualfund.com/blogs/post-budget-2026-new-tax-map-equity-investors ; https://files.hdfcfund.com/s3fs-public/2026-06/Tax%20Reckoner%20TY%202026-27_0.pdf ; https://www.taxmann.com/post/blog/mutual-fund-taxation-distributor-brief

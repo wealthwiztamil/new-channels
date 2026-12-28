@@ -1,4 +1,4 @@
-# title: Petrol Bunk-ல ஏமாத்துறாங்களா? Meter உள்ள என்ன நடக்குது + உங்க 5 உரிமைகள்
+# title: Petrol Pump Meter: ஏமாத்துறாங்களா? உங்க 5 உரிமைகள் | Tamil
 # desc: Petrol pump meter எப்படி அளக்குது, 5 litre test, filter paper test, density, எப்படி ஏமாறாம இருக்கிறது. Nattu Boltu.
 # short: 1-6,20-34
 # src: https://iocl.com/download/Citizen_Charter_RO.pdf ; https://weightnmeasures.delhi.gov.in/faqs?page=2

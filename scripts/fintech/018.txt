@@ -1,4 +1,4 @@
-# title: 20 Questions-ல எத்தனை? NISM V-A Full Practice Test
+# title: NISM V-A Practice Test: 20 Questions-ல எத்தனை Correct? | Tamil
 # desc: NISM Series V-A practice test: 20 questions on SID, SAI, KIM, NFO, fundamental attributes, riskometer and factsheet, every answer explained with a shortcut.
 # short: 1-6,11-24
 # src: https://www.nism.ac.in/curriculum-mutual-fund-distributors/ ; https://bullwiser.com/nism-va/chapter-5-scheme-related-information/

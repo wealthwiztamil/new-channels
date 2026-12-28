@@ -1,4 +1,4 @@
-# title: Battery உள்ள Current இல்லவே இல்ல! அப்போ எங்க இருந்து வருது?
+# title: How a Battery Works: உள்ள Current இல்லவே இல்ல! எங்க இருந்து வருது? | Tamil
 # desc: Battery எப்படி work ஆகுது, phone battery ஏன் சீக்கிரம் தேயுது, mAh calculation, bike battery care, safety. Nattu Boltu.
 # short: 1-6,13-27
 # cuts: cuts/nattu009.txt

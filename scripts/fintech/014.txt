@@ -1,4 +1,4 @@
-# title: உங்க பணம் வர லேட் ஆனா 15% வட்டி! Mutual Fund-ல உங்க 8 உரிமைகள் | NISM V-A
+# title: Mutual Fund Investor Rights: பணம் லேட் ஆனா 15% வட்டி! | NISM V-A Tamil
 # desc: NISM Series V-A: legal and regulatory framework. SEBI, AMFI, investor rights, delay interest calculation, SCORES 2.0 and Smart ODR complaint steps, practice questions.
 # short: 1-6,33-48
 # src: https://scores.sebi.gov.in/faqs ; https://investor.sebi.gov.in/pdf/investor-charter/mf_amc_amfi.pdf ; https://www.nism.ac.in/curriculum-mutual-fund-distributors/

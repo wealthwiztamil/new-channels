@@ -1,4 +1,4 @@
-# title: நீங்க தூங்கும்போதும் Reply போகும்! WhatsApp Auto Reply Setup | Tamil
+# title: WhatsApp Auto Reply Setup: நீங்க தூங்கும்போதும் Reply போகும்! | Tamil
 # desc: WhatsApp Business app-ல free-ஆ auto reply: greeting message, away message, quick replies step by step, copy பண்ணிக்க ready messages. பெரிய automation வேணும்னா galaxytechcorner.com
 # short: 1-5,22-28
 # src: https://whatsappbusiness.com/resources/resource-library/automation-101-whatsapp-business-app/ ; https://www.whatsappbusiness.com/products/business-app-features/ ; https://faq.whatsapp.com/501866148528310/ ; https://trengo.com/blog/quick-reply-messages-whatsapp-business/

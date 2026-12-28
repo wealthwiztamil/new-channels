@@ -1,4 +1,4 @@
-# title: Mutual Fund-னா உண்மையில என்ன? 10 நண்பர்கள், ஒரு பலாப்பழம்! | NISM V-A
+# title: What is a Mutual Fund? 10 நண்பர்கள், ஒரு பலாப்பழம்! | NISM V-A Tamil
 # desc: NISM Series V-A: Concept and role of a mutual fund. Units, NAV calculation, AUM, advantages, limitations, TER after the 2026 SEBI rules, practice questions.
 # short: 1-7,32-45
 # src: https://www.nism.ac.in/curriculum-mutual-fund-distributors/ ; https://www.tatamutualfund.com/blogs/understanding-sebis-latest-mutual-fund-regulations-circular-updates-planned-2027

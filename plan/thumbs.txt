@@ -16,3 +16,4 @@ nattu 5 | Fridge பின்னாடி | ஏன் சூடு?
 nattu 6 | 2 விரல் | 200 கிலோ BRAKE!
 kalam 2 | கப்பல் இருக்கு | ஆட்கள் இல்ல!
 kalam 5 | கடலுக்கு அடியில | ஒரு நகரம்!
+fintech 31 | 15 Questions | உங்க Score?

@@ -1,4 +1,4 @@
-# title: Bermuda Triangle: உண்மையில எத்தனை கப்பல் காணாம போச்சு?
+# title: Bermuda Triangle Truth: உண்மையில எத்தனை கப்பல் காணாம போச்சு? | Tamil
 # desc: Bermuda Triangle மர்மமா, கதையா? Flight 19, USS Cyclops, அப்புறம் US Coast Guard, NOAA என்ன சொல்றாங்க. உண்மை எது, கட்டுக்கதை எது?
 # src: https://oceanservice.noaa.gov/facts/bermudatri.html ; https://www.history.navy.mil/browse-by-topic/disasters-and-phenomena/flight-19.html ; https://www.britannica.com/place/Bermuda-Triangle
 [Hook | five old propeller planes flying over a dark stormy ocean at dusk]

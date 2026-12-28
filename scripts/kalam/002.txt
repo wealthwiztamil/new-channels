@@ -1,4 +1,4 @@
-# title: கப்பல் இருக்கு, ஆட்கள் இல்ல! Mary Celeste மர்மம்
+# title: Mary Celeste Mystery: கப்பல் இருக்கு, ஆட்கள் இல்ல! | Tamil
 # desc: 1872. நடுக்கடல்ல ஒரு கப்பல். சாப்பாடு, சரக்கு எல்லாம் இருக்கு, ஆனா 10 பேரை காணோம். என்ன நடந்துச்சு? தெரிஞ்ச உண்மை எது, யூகம் எது?
 # short: 1-4,16-23
 # src: https://www.smithsonianmag.com/history/abandoned-ship-the-mary-celeste-174488104/ ; https://www.britannica.com/topic/Mary-Celeste

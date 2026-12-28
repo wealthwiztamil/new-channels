@@ -1,4 +1,4 @@
-# title: 200 பக்க Document-ஐ 10 Minutes-ல படிக்கிறது எப்படி? | NISM V-A
+# title: SID, SAI, KIM Explained: 200 பக்கத்தை 10 Minutes-ல படிங்க | NISM V-A Tamil
 # desc: NISM Series V-A: SID, SAI and KIM explained with a marriage biodata story, what each contains, update timelines, a 10 minute reading order, red flags, memory tricks and practice questions.
 # short: 1-7,22-36
 # src: https://www.nism.ac.in/curriculum-mutual-fund-distributors/ ; https://www.sebi.gov.in/sebi_data/mutualfundfile/sep-2026/1789024197462.pdf ; https://bullwiser.com/nism-va/chapter-5-scheme-related-information/

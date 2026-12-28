@@ -1,4 +1,4 @@
-# title: 400 Ton விமானத்தை காத்து தூக்குது! Jet Engine உள்ள போகலாம்
+# title: How a Jet Engine Works: 400 Ton விமானத்தை காத்து தூக்குது! | Tamil
 # desc: Jet engine எப்படி work ஆகுது, 4 steps, பலூன் trick, fan எவ்வளவு காத்து இழுக்குது calculation, blade உருகாம இருக்க ரகசியம், engine நின்னா, பறவை மோதினா, passenger safety. Nattu Boltu.
 # short: 1-6,8-24
 # cuts: cuts/nattu030.txt

@@ -1,4 +1,4 @@
-# title: உங்க உயிர், ஒரு உள்ளங்கை அளவு Rubber மேல! Tyre ரகசியம்
+# title: Tyre Secrets: உங்க உயிர், ஒரு உள்ளங்கை அளவு Rubber மேல! | Tamil
 # desc: Tyre எப்படி எடையை தாங்குது, contact patch calculation, ஏன் கருப்பு, கோடுகள் எதுக்கு, tyre மேல இருக்கிற எண்களை படிக்கிறது எப்படி, manufacturing date, pressure, care tips. Nattu Boltu.
 # short: 1-7,9-22
 # cuts: cuts/nattu015.txt

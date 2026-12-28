@@ -1,4 +1,4 @@
-# title: பணத்துக்கு பெரிய எதிரி உங்க மூளை தான்! 8 Biases + Risk Profile | NISM V-A
+# title: Risk Profiling & 8 Biases: பணத்துக்கு எதிரி உங்க மூளை தான்! | NISM V-A Tamil
 # desc: NISM Series V-A: Behavioural biases in investment decision making, risk profiling. Examples, score sheet, practice questions.
 # short: 1-6,14-22
 # src: https://www.nism.ac.in/curriculum-mutual-fund-distributors/

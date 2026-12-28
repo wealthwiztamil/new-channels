@@ -1,4 +1,4 @@
-# title: கடலுக்குள்ள கேட்ட அந்த பயங்கர சத்தம்: The Bloop
+# title: The Bloop Sound: கடலுக்குள்ள கேட்ட அந்த பயங்கர சத்தம் | Tamil
 # desc: 1997-ல கடலுக்கு அடியில ஒரு பெரிய சத்தம். 5,000 kilometre தள்ளியும் கேட்டுச்சு. அது அரக்கனா? NOAA கண்டுபிடிச்ச பதில்.
 # src: https://oceanservice.noaa.gov/facts/bloop.html ; https://pmel.noaa.gov/acoustics/sounds/bloop.html
 [Hook | endless dark ocean at night, moonlight on the surface, deep black below]

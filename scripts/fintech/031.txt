@@ -1,0 +1,99 @@
+# title: NISM Questions Only: 15 கேள்வி, 4 Rounds, உங்க Score எத்தனை? | Tamil
+# desc: NISM Series V-A practice: 15 questions with answers on exam rules, share and bond basics, inflation, Rule of 72, rental yield, bond price, beta and diversification. Every sum shown with its formula.
+# short: 1-4,11-16,21
+# src: https://www.nism.ac.in/curriculum-mutual-fund-distributors/
+# cuts: cuts/fintech031.txt
+[Hook | exam hall clock beside an empty answer sheet]
+Books முழுசா படிச்சுட்டு போனாலும், exam hall-ல முதல் கேள்வியை பாத்ததும் சில பேருக்கு கை நடுங்கும். ஏன் தெரியுமா? || படிச்சும் ஏன் பயம்? || big
+அவங்க படிச்சாங்க, ஆனா கேள்வி கேட்டு பழகல. அது தான் காரணம்! || Practice இல்ல! || big
+அதனால இன்னைக்கு பாடமே இல்ல. வெறும் questions மட்டும் தான். || No Lesson, Only Questions || big
+மொத்தம் 15 questions, 4 rounds. ஒரு paper, ஒரு pen எடுத்துக்கோங்க. || 15 Questions, 4 Rounds || tick
+12-க்கு மேல correct-னா, basics உங்க கையில இருக்குனு அர்த்தம். || 12+ = Basics Strong || big
+வாங்க, எப்படினு பாக்கலாம். || வாங்க, பாக்கலாம் || 
+This is Jeeva, welcome to Money Mastery Tamil! || Welcome to Money Mastery Tamil || logo
+இது ஒரு educational video மட்டும் தான். எதையும் recommend பண்ணல. || Educational Video Only || 
+Question கேட்டதும் video-வை pause பண்ணிட்டு, உங்க பதிலை எழுதுங்க. அப்புறம் play பண்ணி பாருங்க. || Pause → Write → Play || flow
+(gap)
+[Round 1 | hall ticket and a stopwatch on a desk]
+Round 1. Exam-ஐ பத்தின questions. || Round 1: The Exam || big
+(gap)
+Question 1. Series 5A-ல 100 questions, 120 minutes. ஒரு question-க்கு எத்தனை seconds? || Q1. 100 Questions, 120 Minutes || quiz:72
+(gap)
+120 minutes-னா 7,200 seconds. அதை 100-ஆல divide பண்ணா, 72 seconds. || 7,200 ÷ 100 = 72 Seconds || calc:7200/100=72
+(gap)
+Question 2. Series 5A-ல தப்பான பதிலுக்கு mark குறைப்பாங்களா? A, ஆமா. B, இல்ல. || Q2. V-A: Negative Marks? A Yes, B No || quiz:B
+(gap)
+Answer B, இல்ல. அதனால ஒரு question-ஐயும் காலியா விடாதீங்க. || Answer: B, No || tick
+(gap)
+Question 3. Series 8-ல ஒரு தப்புக்கு 0.25 mark குறையும். 8 தப்பு பண்ணா, எவ்வளவு mark போகும்? || Q3. 8 Wrong × 0.25? || quiz:2
+(gap)
+8 into 0.25, 2 marks போயிடும். || 8 × 0.25 = 2 Marks Lost || calc:8*0.25=2
+Round 1 முடிஞ்சது. உங்க score-ஐ எழுதிக்கோங்க. || Write Your Score || big
+[Round 2 | share certificate, coins and a shrinking note]
+Round 2. Share, bond, inflation. || Round 2: Money Basics || big
+(gap)
+Question 4. ஒரு company-ஓட owner யாரு? A, share holder. B, bond holder. || Q4. Owner? A Share Holder, B Bond Holder || quiz:A
+(gap)
+Answer A, share holder. Bond holder கடன் கொடுத்தவர், owner இல்ல. || Answer: A || tick
+(gap)
+Question 5. 100 rupees-க்கு வாங்கின share, 108-க்கு வித்தாச்சு. நடுவுல 2 rupees dividend. Total return எவ்வளவு percent? || Q5. Buy 100, Sell 108, Dividend 2 || quiz:10%
+(gap)
+லாபம் 8, dividend 2, சேர்த்து 10 rupees. அதை 100-ஆல divide பண்ணா, 10%. || (8 + 2) ÷ 100 = 10% || calc:(8+2)/100=0.10
+(gap)
+Question 6. Shares-ஐ electronic-ஆ பத்திரமா வச்சிருக்கிறது யாரு? A, broker. B, depository. C, SEBI. || Q6. Who Holds Shares? A Broker, B Depository, C SEBI || quiz:B
+(gap)
+Answer B, depository. NSDL, CDSL, இந்த ரெண்டு பேரும் தான். || Answer: B (NSDL, CDSL) || tick
+(gap)
+Question 7. Return 10%, inflation 6%. உண்மையில உங்க பணம் சுமார் எவ்வளவு வளர்ந்திருக்கு? || Q7. Return 10%, Inflation 6%. Real? || quiz:4%
+(gap)
+Return minus inflation. 10 minus 6, சுமார் 4%. || 10 − 6 = About 4% || calc:10-6=4
+(gap)
+Question 8. வருஷம் 8% வளர்ந்தா, பணம் double ஆக சுமார் எத்தனை years? || Q8. At 8%: Years to Double? || quiz:9
+(gap)
+Rule of 72. 72-ஐ 8-ஆல divide பண்ணா, 9 years. || 72 ÷ 8 = 9 Years || calc:72/8=9
+Round 2-வும் முடிஞ்சது. எத்தனை correct? || Round 2: Your Score? || big
+[Round 3 | house keys, gold coin and a passbook]
+Round 3. Land, வீடு, gold. || Round 3: Assets || big
+(gap)
+Question 9. அவசரத்துக்கு உடனே பணமா மாத்த, ரொம்ப கஷ்டமானது எது? A, savings account. B, listed share. C, land. || Q9. Hardest to Sell Fast? A Savings, B Share, C Land || quiz:C
+(gap)
+Answer C, land. இதை low liquidity-னு சொல்லுவாங்க. || Answer: C, Low Liquidity || tick
+(gap)
+Question 10. வீட்டோட விலை 50 lakh. வருஷத்துக்கு வாடகை 1.5 lakh. Rental yield எவ்வளவு? || Q10. House ₹50 Lakh, Rent ₹1.5 Lakh || quiz:3%
+(gap)
+வாடகையை விலையால divide பண்ணணும். 1.5 divided by 50, 3%. || 1.5 ÷ 50 = 3% || calc:1.5/50=0.03
+(gap)
+Question 11. ஒருத்தர் பணம் 12 years-ல double ஆகிடுச்சு. ஒரு வருஷத்துக்கு சுமார் எவ்வளவு percent வளர்ந்திருக்கும்? || Q11. Double in 12 Years. Rate? || quiz:6%
+(gap)
+இதுலயும் அதே 72 தான். 72 divided by 12, சுமார் 6%. || 72 ÷ 12 = 6% || calc:72/12=6
+(gap)
+[Round 4 | seesaw with a coin and a paper bond]
+Round 4. Risk. இது தான் கொஞ்சம் கஷ்டமான round. || Round 4: Risk || big
+(gap)
+Question 12. Interest rate குறைஞ்சா, ஏற்கனவே வாங்கின bond-ஓட price என்ன ஆகும்? A, ஏறும். B, இறங்கும். || Q12. Rate Down. Bond Price? A Up, B Down || quiz:A
+(gap)
+Answer A, ஏறும். Seesaw மாதிரி, ஒண்ணு இறங்கினா இன்னொண்ணு ஏறும். || Answer: A || tick
+(gap)
+Question 13. ஒரு fund-ஓட beta 1.5. Market 4% இறங்கினா, fund சுமார் எவ்வளவு இறங்கும்? || Q13. Beta 1.5, Market −4% || quiz:6%
+(gap)
+4 into 1.5, சுமார் 6% இறங்கும். || 4 × 1.5 = 6% Down || calc:4*1.5=6
+(gap)
+Question 14. பணத்தை பல இடத்துல பிரிச்சு போட்டாலும், எந்த risk குறையாது? A, company risk. B, market risk. || Q14. Diversification can't Reduce? A Company, B Market || quiz:B
+(gap)
+Answer B, market risk. மொத்த market-ஏ இறங்கும்போது, எல்லாமே சேர்ந்து தான் இறங்கும். || Answer: B || tick
+(gap)
+Question 15. கடைசி கேள்வி. AAA bond, BBB bond. எதுல அதிக interest கிடைக்க வாய்ப்பு? || Q15. AAA or BBB: Higher Interest? || quiz:BBB
+(gap)
+BBB. Risk அதிகம், அதனால interest-ம் அதிகமா கொடுப்பாங்க. || BBB: More Risk, More Interest || tick
+[Score | score sheet with a pencil and a small trophy]
+ஓகே, இப்போ உங்க மொத்த score-ஐ எண்ணுங்க. || Count Your Score || big
+(gap)
+12-ல இருந்து 15 வரைக்கும் வந்தா, சூப்பர். Basics ரொம்ப strong. || 12 to 15 | Strong || row:Score;என்ன பண்ணணும்?
+8-ல இருந்து 11 வந்தா, தப்பான கேள்விகளை மட்டும் மறுபடியும் போட்டு பாருங்க. || 8 to 11 | தப்பானதை மறுபடியும் || row:Score;என்ன பண்ணணும்?
+8-க்கு கீழ வந்தா பரவாயில்ல. Topics-ஐ இன்னொரு முறை பாத்துட்டு, இதே test-ஐ திரும்ப எழுதுங்க. || Below 8 | Topics-ஐ திரும்ப பாருங்க || row:Score;என்ன பண்ணணும்?
+இந்த 15 questions-ம் answers-ம் ஒரே page PDF-ஆ இருக்கு. Link description-ல இருக்கு. || PDF Notes: Description Link || 
+இதோட அடுத்த topic-ஐ, அடுத்த video-ல பாக்கலாம். || Next Topic: Next Video ||
+15-க்கு எத்தனை? உண்மையை comment பண்ணுங்க! || Your Score out of 15? || big
+[End | finger presses like, share, comment, subscribe one by one]
+பிடிச்சிருந்தா ஒரு like பண்ணிடுங்க, friends-க்கும் share பண்ணுங்க. || Like & Share பண்ணுங்க || end
+Next என்ன video வேணும்னு comment பண்ணுங்க. Subscribe பண்ணிக்கோங்க. Thank you! || Comment & Subscribe || end

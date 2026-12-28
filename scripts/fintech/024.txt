@@ -1,4 +1,4 @@
-# title: TER போச்சு, BER வந்துச்சு! 1% Fee உங்க பணத்துல எவ்வளவு? | NISM V-A
+# title: Expense Ratio (TER to BER): 1% Fee உங்க பணத்துல எவ்வளவு? | NISM V-A Tamil
 # desc: NISM Series V-A: Base Expense Ratio from April 2026, slabs, TER split into four lines, slab calculation, what 1% costs over 20 years, direct vs regular, and practice questions.
 # short: 1-7,16-30
 # src: https://upstox.com/learning-center/personal-finance/sebi-mutual-fund-rules-2026/article-1563/ ; https://dhanvantree.com/knowledge-base/expense-ratio/ ; https://krishnavriddhicapital.com/research/expense-ratio-rewritten-2026/

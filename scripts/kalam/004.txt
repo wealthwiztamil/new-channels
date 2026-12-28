@@ -1,4 +1,4 @@
-# title: Titanic: கடைசி 2 மணி 40 நிமிஷம்
+# title: Titanic Last Hours: கடைசி 2 மணி 40 நிமிஷம் | Tamil
 # desc: இரவு 11:40-க்கு பனிமலை, 2:20-க்கு கடலுக்கு அடியில. Titanic-ஓட கடைசி 160 நிமிஷம், நிமிஷம் நிமிஷமா.
 # src: https://www.britannica.com/topic/Titanic ; https://www.noaa.gov/office-of-general-counsel/gc-international-section/rms-titanic-history-and-significance
 [Hook | huge old ocean liner at night with bright windows, a white iceberg ahead in dark water]

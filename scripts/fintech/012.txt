@@ -1,4 +1,4 @@
-# title: Debt, Hybrid, Life Cycle Funds + 12 Practice Questions | NISM V-A Complete
+# title: Debt & Hybrid Funds: Life Cycle Funds + 12 Questions | NISM V-A Tamil
 # desc: NISM Series V-A: debt scheme categories, hybrid ranges and life cycle funds as per SEBI's February 26, 2026 circular, with 12 practice questions.
 # short: 1-6,18-31
 # src: https://www.sebi.gov.in/legal/circulars/feb-2026/categorization-and-rationalization-of-mutual-fund-schemes_99983.html ; https://www.nism.ac.in/curriculum-mutual-fund-distributors/

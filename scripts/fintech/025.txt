@@ -1,4 +1,4 @@
-# title: ஒரு அழுகின தக்காளி, மொத்த கூடையும் போச்சா? Side Pocket | NISM V-A
+# title: Side Pocketing: ஒரு அழுகின தக்காளி, மொத்த கூடையும் போச்சா? | NISM V-A Tamil
 # desc: NISM Series V-A: exit load rules with the 2026 cap, FIFO and SIP units, why loads exist, side pocketing or segregated portfolio explained with numbers, what to do if it happens, practice questions.
 # short: 1-7,34-50
 # src: https://www.tatamutualfund.com/blogs/segregated-portfolios-side-pocketing-debt-funds-explained ; https://www.sebi.gov.in/reports-and-statistics/publications/aug-2026/Chapter%2005.pdf

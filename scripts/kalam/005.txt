@@ -1,4 +1,4 @@
-# title: கடலுக்கு அடியில ஒரு நகரம்: பூம்புகார்
+# title: Poompuhar Underwater City: கடலுக்கு அடியில ஒரு நகரம் | Tamil
 # desc: சிலப்பதிகாரத்துல வர்ற பூம்புகார் உண்மையில இருந்துச்சா? கடலுக்கு அடியில என்ன கிடைச்சுது? 2026 செப்டம்பர்ல கிடைச்சது என்ன? உண்மை எது, யூகம் எது?
 # short: 1-4,18-26
 # src: https://krishi.icar.gov.in/ohs-2.3.1/index.php/record/view/207995 ; https://www.dtnext.in/news/tamilnadu/submerged-chola-port-city-yields-fresh-secrets-throws-up-torpedo-jar-during-exploration ; https://www.nature.com/articles/nindia.2020.133

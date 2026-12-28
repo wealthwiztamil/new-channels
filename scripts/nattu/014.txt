@@ -1,4 +1,4 @@
-# title: Mixie Blade கூர்மையா இருக்கா? தொட்டு பாருங்க, ஷாக் ஆவீங்க!
+# title: How a Mixie Works: Blade கூர்மையா இருக்கா? ஷாக் ஆவீங்க! | Tamil
 # desc: Mixer grinder எப்படி work ஆகுது, universal motor, coupler, carbon brush, overload switch, ஏன் சத்தம், எப்படி care பண்றது. Nattu Boltu.
 # short: 1-6,10-22
 # cuts: cuts/nattu014.txt

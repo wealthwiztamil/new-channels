@@ -1,4 +1,4 @@
-# title: பணம் சேமிச்சா ஏழை ஆகிடுவீங்களா? Saving vs Investment | NISM V-A
+# title: Saving vs Investment: பணம் சேமிச்சா ஏழை ஆகிடுவீங்களா? | NISM V-A Tamil
 # desc: NISM Series V-A: Investors and their Financial Goals, Savings or Investments. Inflation calculation, Rule of 72, SMART goals, practice questions.
 # short: 1-5,33-43
 # src: https://www.nism.ac.in/curriculum-mutual-fund-distributors/

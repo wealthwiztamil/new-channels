@@ -1,4 +1,4 @@
-# title: மஞ்சள் சிவப்பாகும்! உங்க அடுப்படியில ஒரு Science Lab
+# title: Turmeric Turns Red: உங்க அடுப்படியில ஒரு Science Lab | Tamil
 # desc: மஞ்சள் எப்படி வளருது, ஏன் வேக வைக்கிறாங்க, சிவப்பாகுற magic, கலப்படம், விலை, விவசாயி கணக்கு, கறை போக்க, உண்மை எது கட்டுக்கதை எது, வீட்டுல வளர்க்க, care. Nattu Boltu.
 # short: 1-6,8-24
 # cuts: cuts/nattu029.txt

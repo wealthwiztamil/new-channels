@@ -1,4 +1,4 @@
-# title: Open, Close, Active, Passive: எந்த Fund எதுக்கு? | NISM V-A
+# title: Types of Mutual Funds: Open, Close, Active, Passive எதுக்கு? | NISM V-A Tamil
 # desc: NISM Series V-A: classification of mutual funds by structure and by management. Index fund vs ETF, tracking error calculation, 2026 SEBI groups, practice questions.
 # short: 1-6,33-46
 # src: https://www.nism.ac.in/curriculum-mutual-fund-distributors/ ; https://www.sebi.gov.in/legal/circulars/feb-2026/categorization-and-rationalization-of-mutual-fund-schemes_99983.html

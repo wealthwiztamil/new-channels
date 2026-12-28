@@ -1,4 +1,4 @@
-# title: Helicopter நின்ன இடத்துலயே எப்படி பறக்குது? Engine நின்னா என்ன ஆகும்?
+# title: How a Helicopter Flies: நின்ன இடத்துலயே எப்படி பறக்குது? | Tamil
 # desc: Helicopter எப்படி மேல எழும்புது, tail rotor எதுக்கு, திரும்புறது எப்படி, engine நின்னா autorotation, blade வேகம் calculation, ஏன் விமானத்தை விட மெதுவா போகுது. Nattu Boltu.
 # short: 1-6,8-24
 # cuts: cuts/nattu021.txt
