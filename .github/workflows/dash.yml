@@ -38,6 +38,7 @@ jobs:
           OLD_REPO_READ_TOKEN: ${{ secrets.OLD_REPO_READ_TOKEN }}
           BUFFER_API_KEY: ${{ secrets.BUFFER_API_KEY }}
           ALERT_BOT_TOKEN: ${{ secrets.ALERT_BOT_TOKEN }}
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
           TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
       - name: Build
         id: build

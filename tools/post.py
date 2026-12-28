@@ -48,7 +48,8 @@ if __name__=='__main__':
         import sendvideo as S
         tok=g('TELEGRAM_BOT_TOKEN') or g('ALERT_BOT_TOKEN');k=0
         for m,f in I:
-            if os.path.exists(f):S.send(tok,S.small(f),f"{name} | {'Full video' if m['kind']=='long' else 'Short + Reel'} {n}\n{m['title']}");k+=1
+            if os.path.exists(f):
+                cap=f"🎬 {name} · {'Full video' if m['kind']=='long' else 'Short + Reel' if K.BY[c]['ig'].startswith('@') else 'Short'}\n{m['title']}";mid=S.send(tok,S.small(f),cap);k+=1;q=R+'/state/msg.json';M=json.load(open(q)) if os.path.exists(q) else {};M[m['key']]=dict(id=mid,cap=cap);json.dump(M,open(q,'w'),ensure_ascii=False,indent=0)
         for q in('voice_running','voice_done','rendering'):W[c][q]=[x for x in W[c].get(q,[]) if x!=n]
         W[c]['ready']=sorted(set(W[c].get('ready',[]))|{n});W[c]['failed']=[x for x in W[c].get('failed',[]) if x.get('n')!=n];save()
         if K.auto() and not K.paused(c):
@@ -68,9 +69,9 @@ if __name__=='__main__':
         try:
             for m,f in I:
                 if not os.path.exists(f):print('not there',f);continue
-                if m['kind']=='long':o['yt']=upload(c,m,f,None if test else t,now_);continue
+                if m['kind']=='long':o['yt']=upload(c,m,f,None if test else t,now_);o['key']=m['key'];continue
                 p=next((x for y,x in zip(meta.cuts(c,n),I[1:]) if x[0]['key']==m['key']),None);cut=next(y for y in meta.cuts(c,n) if meta.key(y)==m['key']);m=meta.short(c,n,cut,o.get('yt',''));w=q.pop(0) if q else t+D.timedelta(hours=3)
-                e=dict(at=w.isoformat(timespec='minutes'),yt=upload(c,m,f,None if test else w));o['shorts'].append(e)
+                e=dict(at=w.isoformat(timespec='minutes'),key=m['key'],yt=upload(c,m,f,None if test else w));o['shorts'].append(e)
                 if not test and c=='fintech':   # its Instagram sits in the older Buffer: a job of the private repository posts it
                     import shutil
                     d='/tmp/reel';os.makedirs(d,exist_ok=True);i=len(o['shorts']);shutil.copy(f,f'{d}/{i}.mp4');json.dump(dict(ig=K.BY[c]['ig'],text=m['reel'],at=w.isoformat()),open(f'{d}/{i}.json','w'));e['reel']='older-buffer'

@@ -38,7 +38,7 @@ def make(c,n):
     B.append(['[முடிவு | lamp beside the palm leaf, buttons appear one by one]' if c=='vazhi' else '[End | finger presses like, share, comment, subscribe one by one]',E1.get(c,E1_),E2.get(c,E2_)])
     # the Short
     m=next((x.split(':',1)[1] for x in H if x.startswith('# short:')),'');cut=None
-    if m.strip() and c!='kalam':
+    if m.strip():
         R=[tuple(map(int,(p.split('-')*2)[:2])) for p in m.replace(' ','').split(',') if p]
         head=[l for l in hook if not re.search(r"^(வாங்க|வாருங்கள்|come on)",say(l),re.I)][:4];body=[old[i] for a,b in R[1:] for i in range(a,b+1) if i in old] if len(R)>1 else [old[i] for i in range(R[0][0],R[0][1]+1) if i in old]
         body=[l for l in body if not re.search(DROP,say(l),re.I) and l not in head];rate=dict(vazhi=5.2,wallet=4.3).get(c,6.0);sec=lambda l:lint.syl(say(l))/rate+.45;tot=sum(map(sec,head));keep=[]
@@ -46,9 +46,9 @@ def make(c,n):
         for l in body+more:
             if tot+sec(l)>58:break
             keep.append(l);tot+=sec(l)
-        title=next(x for x in H if x.startswith('# title:'))[8:].split('|')[0].strip();nm=dict(fintech='Money Mastery Tamil',gtc='Galaxy Tech Corner',nattu='Nattu Boltu').get(c)
+        title=next(x for x in H if x.startswith('# title:'))[8:].split('|')[0].strip();nm=dict(fintech='Money Mastery Tamil',gtc='Galaxy Tech Corner',nattu='Nattu Boltu',kalam='Zero Light Tamil').get(c)
         end=('The rest is in the full video, on our YouTube channel, Wallet and Wall Street. || Full Video: Wallet & Wall Street || fullvid','Like it, share it, and save it for later. || Like, Share, Save || end') if c=='wallet' else ('முழுக் காணொளி, வழித்தோன்றல் தளத்தில் இருக்கிறது. வந்து பாருங்கள். || முழுக் காணொளி: வழித்தோன்றல் || fullvid','விருப்பம் தெரிவியுங்கள், நண்பர்களுடன் பகிருங்கள். || விருப்பம் · பகிர்வு || end') if c=='vazhi' else (f'அது full video-ல இருக்கு. நம்ம YouTube channel, {nm}-ல போய் பாருங்க! || முழு வீடியோ: {nm} || fullvid','Like பண்ணுங்க, share பண்ணுங்க, save பண்ணி வச்சுக்கோங்க. || Like, Share, Save || end')
-        if c in('fintech','gtc','nattu'):end=(f'இதோட மீதி, full video-ல இருக்கு. நம்ம YouTube channel, {nm}-ல போய் பாருங்க! || முழு வீடியோ: {nm} || fullvid',end[1])
+        if c in('fintech','gtc','nattu','kalam'):end=(f'இதோட மீதி, full video-ல இருக்கு. நம்ம YouTube channel, {nm}-ல போய் பாருங்க! || முழு வீடியோ: {nm} || fullvid',end[1])
         where={};
         for b in B:
             for l in b[1:]:where.setdefault(l,b[0])

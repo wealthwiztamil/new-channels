@@ -79,7 +79,7 @@ jobs:
         run: |
           which ffprobe >/dev/null || { sudo apt-get update -qq; sudo apt-get install -y -qq ffmpeg >/dev/null; }
           python3 tools/post.py made $WHAT /tmp/stock
-          python3 tools/save.py "Video ready: $WHAT" state/work.json state/control.json state/film.json
+          python3 tools/save.py "Video ready: $WHAT" state/work.json state/control.json state/film.json state/msg.json
       - name: Listen for his OK at once
         if: success() && inputs.silent != 'yes' && inputs.check != 'yes'
         env: {GH_TOKEN: "${{ github.token }}"}
