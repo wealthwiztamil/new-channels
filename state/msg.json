@@ -1,10 +1,18 @@
 {
-"vazhi_002": {
-"id": 113,
-"cap": "🎬 வழித்தோன்றல் · Full video\nThirukkural 100: கனி இருக்க ஏன் காய்? | இனிய உளவாக"
-},
-"vazhi_002s": {
-"id": 114,
-"cap": "🎬 வழித்தோன்றல் · Short + Reel\nThirukkural 100: கனி இருக்க ஏன் காய்? | இனிய உளவாக"
-}
+ "vazhi_002": {
+  "id": 113,
+  "cap": "🎬 வழித்தோன்றல் · Full video\nThirukkural 100: கனி இருக்க ஏன் காய்? | இனிய உளவாக"
+ },
+ "vazhi_002s": {
+  "id": 114,
+  "cap": "🎬 வழித்தோன்றல் · Short + Reel\nThirukkural 100: கனி இருக்க ஏன் காய்? | இனிய உளவாக"
+ },
+ "wallet_002": {
+  "id": 115,
+  "cap": "🎬 Wallet & Wall Street · Full video\nThe Minimum Payment Trap: $2,000 Can Follow You for 11 Years"
+ },
+ "wallet_002s": {
+  "id": 116,
+  "cap": "🎬 Wallet & Wall Street · Short\nThe Minimum Payment Trap: $2,000 Can Follow You for 11 Years #Shorts"
+ }
 }
