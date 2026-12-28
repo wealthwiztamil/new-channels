@@ -5,9 +5,7 @@
   ],
   "voice_done": [],
   "rendering": [],
-  "ready": [
-   3
-  ],
+  "ready": [],
   "posted": {
    "1": {
     "at": "2026-12-28T05:13+05:30",
@@ -46,6 +44,20 @@
      "spqce55CJdg",
      "DOibvdL65Ds"
     ],
+    "private": true
+   },
+   "3": {
+    "at": "2026-12-29T07:00+05:30",
+    "shorts": [
+     {
+      "at": "2026-12-29T13:00+05:30",
+      "key": "fintech_003s",
+      "yt": "vYoQgA1fTjE",
+      "reel": "older-buffer"
+     }
+    ],
+    "yt": "M2T8CYlMeSk",
+    "key": "fintech_003",
     "private": true
    }
   },
