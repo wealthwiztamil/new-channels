@@ -13,7 +13,8 @@ const cover=(im,cx,y0,h)=>{const s=h/1080,w=1920*s;let x=540-cx*s;x=Math.min(0,M
 const draw5=draw;
 draw=()=>{if(!OPT.tall)return draw5();const n=Math.max(0,D.ids.findLastIndex(i=>t>=T[i]-.06)),i=D.ids[n],b=BOOK[i],c=i[0],ch=CHAP[c],lt=t-T[i];ID=i;LT=lt;LL=D.len[i];AC=ch.ac;const w=b.w,same=n&&D.ids[n-1][0]==c;
  g.setTransform(1,0,0,1,0,0);
- if(b.keys){g.fillStyle='#8a5a34';g.fillRect(0,0,1080,1920);
+ if(b.keys&&b.cs)calcX(b.cs,w[1],b.keys,1080,1920);
+ else if(b.keys){g.fillStyle='#8a5a34';g.fillRect(0,0,1080,1920);
   const wd=IM[KD()+'/k01.webp'];if(wd)g.drawImage(wd,3,0,18,1080,0,0,1080,1920);
   g.save();g.beginPath();g.rect(0,290,1080,790);g.clip();g.translate(-545,290);g.scale(.8,.8);calcScene(w[1],b.keys);g.restore();
   g.save();g.beginPath();g.rect(280,1080,520,840);g.clip();g.translate(276,1062);g.scale(.79,.79);calcScene(w[1],b.keys);g.restore();}
