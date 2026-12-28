@@ -71,6 +71,22 @@ def breath(src,dst,least=.40):
         else:i+=1
     sf.write(dst,np.concatenate(o+[x[a:]]),q)
 pc_menu=lambda s:False
+COVER=dict(fintech=('SHARE MARKET & MONEY','1f4c8','#0b4f3c','#0f7d5f','#f2b632','#0f7d5f'),gtc=('AI & AUTOMATION','1f916','#1b2a86','#3a4fc4','#ffb52e','#2f49d1'),wallet=('MONEY TIPS USA','1f4b5','#123a63','#1f6fae','#f2b632','#1f5f9e'),vazhi=('தமிழ் இலக்கியம்','1fa94','#6b2a18','#a9552f','#f0c04a','#9a3f1e'),nattu=('HOW IT WORKS','2699-fe0f','#0f1c8a','#2036d8','#ffe14a','#b8500f'),kalam=('மர்மம் & உண்மை','1f30c','#0a1030','#2a2f6e','#ffcf4a','#4a2fa0'))
+def cover(ch,k,h):
+    """the cover of every Short and Reel: same family as on Marketing Tips Tamil, in the colours of the channel, without a number"""
+    n=int(re.sub(r'\D','',k.split('/')[-1])[:3] or 0);L=None;f=R+'plan/covers.txt'
+    if os.path.exists(f):
+        for l in open(f,encoding='utf8'):
+            p=[z.strip() for z in l.split('|')]
+            if len(p)>=3 and p[0]==os.path.basename(k):L=p[1:3];ic=p[3] if len(p)>3 else ''
+    if not L and os.path.exists(R+'plan/thumbs.txt'):
+        for l in open(R+'plan/thumbs.txt',encoding='utf8'):
+            p=[z.strip() for z in l.split('|')]
+            if len(p)>=3 and p[0].split()==[ch,str(n)]:L=p[1:3];ic=p[3] if len(p)>3 else ''
+    if not L:
+        t=re.sub(r'#\w+','',h['title']).split('|')[0].strip();t=re.split(r'(?<=[!?:])\s',t)[0].rstrip(':');w=t.split()[:7];q=max(1,len(w)//2);L=[' '.join(w[:q]),' '.join(w[q:])];ic=''
+    c=COVER[ch];i=ic or icon(' '.join(L));i=c[1] if i=='1f4a1' or not os.path.exists(f'ic/{i}.webp') else i
+    return dict(cat=c[0],i=i,a=c[2],b=c[3],p=c[4],hi=c[5],l=[x for x in L if x],ch=NAME[ch],logo=ch)
 def formulas(k):
     """plan/formula.txt: channel/number | the sum as written after calc: | the formula in words"""
     F={};f=R+'plan/formula.txt';k=re.sub(r'^cuts/([a-z]+)(\d{3}).*',r'\1/\2',k)
@@ -91,7 +107,7 @@ def build(k):
         if not any(ls):continue
         bi+=1;c=letters[bi];pic=b['pic'].lower();CH[c]=dict(bg=ROOM.get(ch,['rhome'])[bi%len(ROOM.get(ch,['x']))],ac='#ffb52e' if ch=='nattu' else '#e3a13a' if ch=='vazhi' else ACC[bi%len(ACC)],name='' if doc or bi<2 or b['name'] in('End','முடிவு','Hook') else re.sub(r'^\d+ ','',b['name']) if ch=='wallet' else '')
         SP,SF=scene(ch,b['pic']) if b['pic'] else (None,None);who='arun' if 'teacher' in pic else 'ravi' if re.search('ravi|student|young man',pic) else CAST[bi%3];acc=[];rows=[];prev=[];SL=[];vp=[x for x in ls if x and x['vis'] not in('poem','end','fullvid','logo') and not x['vis'].startswith('list')] if ch=='vazhi' and bi and ('பொருள்' in b['name'] or bi%2==0) and not any(x and x['vis'] in('end','fullvid') for x in ls) else []
-        SM=(['','board','note','mon','','white'] if ch=='fintech' else ['','note','','white'])[(bi+num0)%(6 if ch=='fintech' else 4)] if not doc and bi and b['name']!='Try it' else '';j=0;grp='';PL=[re.sub(r"[‘’]",'',re.sub(r'\s+([;,])',r'\1',x['show'])) for x in ls if x and x['vis']=='poem']
+        SQ=dict(fintech=['board','note','mon','sticky','white','glass','slate'],gtc=['glass','note','white','sticky','slate'],wallet=['note','white','glass','board','sticky']).get(ch);SM=SQ[(bi+num0)%len(SQ)] if not doc and bi and b['name']!='Try it' else '';j=0;grp='';PL=[re.sub(r"[‘’]",'',re.sub(r'\s+([;,])',r'\1',x['show'])) for x in ls if x and x['vis']=='poem']
         for x in ls:
             if x is None:
                 if last:PZ[last]=.95
@@ -223,13 +239,19 @@ def build(k):
                 o['ppl']=[[who2,pose,1600]] if o['w'][0]!='chat' else [[who2,'talk',300]]
             if SM and o['w'][0] in('obj','list') and not pc_menu(sh):   # written on a surface, the earlier lines stay
                 if ln==1 or len(SL)>=4 or (v=='big' and len(SL)>2):SL=[]
-                SL.append(sh);o={'h':star(re.sub(r'^\d+ ','',b['name'])),'w':['surf',dict(k=SM,L=SL[:-1]+[star(sh)])],'ppl':[['arun','pointup',1640]] if SM=='board' else [],'at':[150,185,1620,810]}
+                SL.append(sh);o={'h':star(re.sub(r'^\d+ ','',b['name'])),'w':['surf',dict(k=SM,L=SL[:-1]+[star(sh)])],'ppl':[],'at':[150,185,1620,810]}
             if not ln:grp=sh
             S[i]=o;last=i
     os.makedirs('au',exist_ok=True)
     keys={i:s.pop('keys') for i,s in S.items() if 'keys' in s}
     for i in keys:S[i]['ppl']=[]
-    open(f'au/{key}.js','w').write(f'const S={json.dumps(S,ensure_ascii=False)};\nconst CH={json.dumps(CH,ensure_ascii=False)};\nbook(S,CH,{{rooms:1,'+("wall:'net'," if ch in('gtc','vazhi') else '')+f'keys:{json.dumps(keys,ensure_ascii=False)}'+(',tall:1' if cut else '')+'});\n')
+    if not doc:   # 28 Dec, owner: no human dolls at all; what they stood beside now takes the middle of the picture
+        for i,q in S.items():
+            if q.get('ppl'):
+                q['ppl']=[];q.pop('stick',None)
+                if q.get('w') and q['w'][0] not in('surf','tbl','end10','fullvid') and not cut:q['at']=[300,205,1320,790]
+            if q.get('w') and q['w'][0]=='end10' and not cut:q['at']=[400,225,1120,790]
+    open(f'au/{key}.js','w').write(f'const S={json.dumps(S,ensure_ascii=False)};\nconst CH={json.dumps(CH,ensure_ascii=False)};\nbook(S,CH,{{rooms:1,'+("wall:'net'," if ch in('gtc','vazhi') else '')+f'keys:{json.dumps(keys,ensure_ascii=False)}'+(',tall:1,cover:'+json.dumps(cover(ch,k,h),ensure_ascii=False) if cut else '')+'});\n')
     json.dump(dict(lines=V,pause=PZ,title=h['title'],miss=miss),open(f'au/{key}.json','w'),ensure_ascii=False);return key,len(V),miss
 if __name__=='__main__':
     for k in sys.argv[1:]:
