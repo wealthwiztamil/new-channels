@@ -124,7 +124,9 @@
   "failed": []
  },
  "vazhi": {
-  "voice_running": [],
+  "voice_running": [
+   3
+  ],
   "voice_done": [],
   "rendering": [],
   "ready": [],
@@ -158,7 +160,8 @@
  },
  "nattu": {
   "voice_running": [
-   2
+   2,
+   3
   ],
   "voice_done": [],
   "rendering": [],
