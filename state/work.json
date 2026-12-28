@@ -77,9 +77,7 @@
   "rendering": [
    2
   ],
-  "ready": [
-   2
-  ],
+  "ready": [],
   "posted": {
    "1": {
     "at": "2026-12-28T04:59+05:30",
@@ -91,6 +89,19 @@
      }
     ],
     "yt": "QM6VUaaUWFM"
+   },
+   "2": {
+    "at": "2026-12-28T15:14+05:30",
+    "shorts": [
+     {
+      "at": "2026-12-28T16:14+05:30",
+      "key": "vazhi_002s",
+      "yt": "NkIiPKVVZqM",
+      "reel": "6b322f8f71989f39880e8977"
+     }
+    ],
+    "yt": "-GTZoWv0WVI",
+    "key": "vazhi_002"
    }
   },
   "failed": []
