@@ -57,7 +57,8 @@
   "wallet002"
  ],
  "pb197976": [
-  "wallet002"
+  "wallet002",
+  "fintech002"
  ],
  "pb9085": [
   "wallet002",
@@ -67,7 +68,8 @@
   "wallet002"
  ],
  "pb170043": [
-  "gtc002"
+  "gtc002",
+  "fintech002"
  ],
  "pb2335": [
   "gtc002"
@@ -88,12 +90,28 @@
   "gtc002"
  ],
  "pb131990": [
-  "gtc002"
+  "gtc002",
+  "fintech002"
  ],
  "pb87975": [
   "gtc002"
  ],
  "pb736": [
   "gtc002"
+ ],
+ "pb81038": [
+  "fintech002"
+ ],
+ "pb296462": [
+  "fintech002"
+ ],
+ "pb1062": [
+  "fintech002"
+ ],
+ "pb118722": [
+  "fintech002"
+ ],
+ "pb8851": [
+  "fintech002"
  ]
 }
