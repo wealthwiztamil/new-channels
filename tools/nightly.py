@@ -25,6 +25,8 @@ def lines(c,n):
                 if x and x['vis']!='logo':i+=1;o.append(dict(id=f.replace('/','')+f'_{i:03d}',text=x['say'].replace("Bankrate's 2026","Bankrate's twenty twenty six").replace('...',','),rate=1))
     if speak.miss and c!='wallet':raise SystemExit(f'{c} {n}: the lexicon lacks {sorted(speak.miss)}')
     return o
+for w_ in W.values():   # what is posted or ready is not being made any more
+    for k_ in('voice_running','voice_done','rendering'):w_[k_]=[n for n in w_.get(k_,[]) if str(n) not in w_.get('posted',{}) and n not in w_.get('ready',[])]
 def save():json.dump(A,open(F,'w'),ensure_ascii=False,indent=1);json.dump(W,open(R+'/state/work.json','w'),ensure_ascii=False,indent=1)
 def start():
     """fills every free place: first parts that wait, then the next video of the channel that has the fewest. A job that must be finished by now holds no place any more."""

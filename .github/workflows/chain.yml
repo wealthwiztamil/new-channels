@@ -20,7 +20,8 @@ jobs:
           python3 tools/complete.py /tmp/index.json > /tmp/go; cat /tmp/go; [ -s /tmp/go ] || exit 0
           while read c n; do
             python3 -c "import json,sys;f='state/work.json';W=json.load(open(f));w=W[sys.argv[1]];n=int(sys.argv[2]);[w[k].remove(n) for k in('voice_running','voice_done') if n in w[k]];w['rendering'].append(n);json.dump(W,open(f,'w'),ensure_ascii=False,indent=1)" "$c" "$n"
-            gh workflow run make.yml --ref main -R "$GITHUB_REPOSITORY" -f what="$c $n"
           done < /tmp/go
           git config user.name "github-actions[bot]"; git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           python3 tools/save.py "Making: $(tr '\n' ',' < /tmp/go)" state/work.json
+          # only now: the run must see the list that was just saved
+          while read c n; do gh workflow run make.yml --ref main -R "$GITHUB_REPOSITORY" -f what="$c $n"; done < /tmp/go

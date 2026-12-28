@@ -31,9 +31,7 @@
  "gtc": {
   "voice_running": [],
   "voice_done": [],
-  "rendering": [
-   2
-  ],
+  "rendering": [],
   "ready": [],
   "posted": {
    "1": {
@@ -66,9 +64,7 @@
  "wallet": {
   "voice_running": [],
   "voice_done": [],
-  "rendering": [
-   2
-  ],
+  "rendering": [],
   "ready": [],
   "posted": {
    "1": {
@@ -99,9 +95,7 @@
  "vazhi": {
   "voice_running": [],
   "voice_done": [],
-  "rendering": [
-   2
-  ],
+  "rendering": [],
   "ready": [],
   "posted": {
    "1": {
