@@ -33,7 +33,7 @@ jobs:
           mv eng/* /home/claude/; ln -s "$PWD" /home/claude/new-channels
           sudo apt-get update -qq; sudo apt-get install -y -qq ffmpeg >/dev/null
           python3 -m pip install -q --break-system-packages playwright numpy scipy soundfile
-          python3 -m playwright install --with-deps chromium >/dev/null
+          timeout 240 python3 -m playwright install --with-deps chromium >/dev/null || python3 -m playwright install chromium >/dev/null   # the package server is very slow on some days
       - name: Realistic pictures and footage of the scenes
         if: inputs.send != 'yes'
         continue-on-error: true
