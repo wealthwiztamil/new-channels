@@ -92,7 +92,9 @@
   "failed": []
  },
  "nattu": {
-  "voice_running": [],
+  "voice_running": [
+   2
+  ],
   "voice_done": [],
   "rendering": [],
   "ready": [],
