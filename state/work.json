@@ -175,9 +175,7 @@
   ],
   "voice_done": [],
   "rendering": [],
-  "ready": [
-   2
-  ],
+  "ready": [],
   "posted": {
    "1": {
     "at": "2026-12-28T05:21+05:30",
@@ -192,6 +190,19 @@
     "old": [
      "cBhoObZm8Io"
     ]
+   },
+   "2": {
+    "at": "2026-12-29T17:00+05:30",
+    "shorts": [
+     {
+      "at": "2026-12-30T12:00+05:30",
+      "key": "nattu_002s",
+      "yt": "7uJiwMd-ihM",
+      "reel": "6b32909e26472f34b868a80d"
+     }
+    ],
+    "yt": "aOerupjty5U",
+    "key": "nattu_002"
    }
   },
   "failed": []
