@@ -49,21 +49,21 @@
    "tail": "f002a",
    "en": false,
    "at": "2026-12-27T23:20+00:00",
-   "tries": 0
+   "tries": 1
   },
   {
    "f": "auto-gtc002a",
    "tail": "g002a",
    "en": false,
    "at": "2026-12-27T23:20+00:00",
-   "tries": 0
+   "tries": 1
   },
   {
    "f": "auto-wallet002a",
    "tail": "w002a",
    "en": true,
    "at": "2026-12-27T23:20+00:00",
-   "tries": 0
+   "tries": 1
   },
   {
    "f": "auto-nattu002a",
