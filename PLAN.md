@@ -182,3 +182,4 @@ Mystery: 26 Tunguska 1908 | 27 the Voynich manuscript | 28 the Antikythera mecha
   - Zero Light order changed: 009 dimensions, 012 21 grams, 016 eleven dimensions, 019 near death, 024 meditation, 034 multiverse are his soul/dimension topics.
   - Money Mastery 034 uses the SEBI KYC rules in force from 24 Dec 2026; check the circular again before it is rendered. Prices in Galaxy 006 (Dec 2026) too.
   - state/auto.json unchanged: only 2-6 are released without his OK (until 2 Jan).
+  - Still to do before these are voiced: open every source link of the new scripts once (written without opening most of them) and read the facts against it.
