@@ -1,7 +1,7 @@
 # title: Someone Opened a Credit Card in My Name. The Free 10 Minute Lock
 # desc: Credit freeze vs fraud alert vs paid lock, how to freeze at Equifax, Experian and TransUnion for free, freezing a child's credit, and what to do in the first day after identity theft. Educational only.
 # short: 1-7,14-28
-# src: https://consumer.ftc.gov/articles/what-know-about-credit-freezes-fraud-alerts ; https://www.consumerfinance.gov/askcfpb/1341/ ; https://www.identitytheft.gov
+# src: https://www.consumerfinance.gov/askcfpb/1341/ ; https://www.identitytheft.gov
 # cuts: cuts/wallet019.txt
 [Hook | mailbox with an unfamiliar card statement at dusk]
 A bill arrives. Eleven thousand dollars. A credit card you never opened. || $11,000. Not Your Card || big

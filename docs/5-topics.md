@@ -213,3 +213,90 @@
 30. இந்தியாவோட மர்ம இடங்கள்: Roopkund, Lonar, Magnetic Hill
 
 ஒவ்வொரு video கீழயும் NASA, ISRO, UNESCO மாதிரி மூல link.
+
+## கூடுதலா சேர்த்தது (28 Dec இரவு)
+
+### Money Mastery: வாரத் திட்டம்
+
+- திங்கள், புதன், வெள்ளி: NISM. செவ்வாய், வியாழன், சனி: share market. ஞாயிறு: 100 கேள்விகள்.
+- NISM வரிசை: Series V-A (12 units), அப்புறம் VIII, அப்புறம் XV. பிறகு X-A, XII. ஒரு நாளைக்கு ஒரு chapter, official workbook வரிசையிலேயே.
+- ஞாயிறு: 100 புது கேள்வி, ஒவ்வொண்ணுக்கும் 5 seconds, சுமார் 25 நிமிஷம். ஒரு கேள்வி மறுபடியும் வராது. மாசத்துக்கு 400.
+- கணக்கு: சரியான formula, மதிப்பு, ஒவ்வொரு step, பதில்.
+- Chart: candle ஒவ்வொண்ணா வந்து, support, resistance, trend line, pivot வரையும்.
+
+### Galaxy: "இது உள்ள எப்படி வேலை செய்யுது" வரிசை
+
+1. Billing software: ஒரு bill போட்டா உள்ள என்ன நடக்குது
+2. ERP: purchase, stock, sales, accounts எப்படி சேருது
+3. CRM: enquiry-ல இருந்து customer வரைக்கும்
+4. Front end, back end, database: ஒரு hotel மாதிரி
+5. API: waiter எடுத்துட்டு போற order
+6. Webhook: "வந்தா நானே சொல்றேன்"
+7. MCP server: AI-க்கு கை, கால் கொடுக்கிறது
+8. Login எப்படி வேலை செய்யுது: password, token, OTP
+9. Payment gateway உள்ள: Razorpay, UPI
+10. நம்ம YouTube automation எப்படி கட்டினோம், step by step
+11. GST bill, e-invoice, Tally இணைப்பு
+12. Barcode, QR stock கணக்கு
+13. GitHub: code-ஐ பாதுகாப்பா வைக்கிறது
+14. Error வந்தா எப்படி கண்டுபிடிக்கிறது
+15. Free-ஆ ஆரம்பிச்சு, எப்போ பணம் கட்டணும்
+
+### Nattu Boltu
+
+1. சுனாமி எச்சரிக்கை எப்படி வருது
+2. Aadhaar கைரேகை machine
+3. Vande Bharat ஏன் ஆடல
+4. Water tank எப்படி மேல தண்ணி ஏத்துது
+5. பட்டாசு கலர் எப்படி
+6. X-ray, scan எப்படி பாக்குது
+7. Pencil ஈயம் ஈயமே இல்ல
+8. Cooker weight, gas stove நீல flame
+9. Traffic signal யார் மாத்துறாங்க
+10. Fevicol ஏன் bottle-ல ஒட்டல
+11. காற்றாலை ஏன் 3 இறக்கை
+12. Coin, ரூபாய் நோட்டு எப்படி அச்சடிக்கிறாங்க
+13. Cold drink bottle ஏன் வெடிக்குது
+14. ஜல்லிக்கட்டு காளை, நாட்டு நாய் அறிவியல்
+15. தஞ்சை கோயில் கல் மேல எப்படி போச்சு
+
+### Zero Light
+
+1. Apollo 13: உயிரோட திரும்பின கதை
+2. Chernobyl: அந்த இரவு
+3. Titanic submarine Titan
+4. Kepler, James Webb பாத்த பழைய ஒளி
+5. Library of Alexandria
+6. Pompeii: ஒரே நாள்ல நின்ன நகரம்
+7. Dancing Plague 1518
+8. Placebo: நம்பிக்கையே மருந்தா
+9. Octopus: 3 இதயம், 9 மூளை
+10. Sea of Stars, நீல அலை
+11. Svalbard, Doomsday Clock
+12. Moon landing சந்தேகங்களும் பதிலும்
+
+### Wallet & Wall Street
+
+1. Tipping and hidden fees
+2. Medical bills and how to dispute them
+3. Moving states: tax difference
+4. Renting: deposits and leases
+5. Buying a used car without regret
+6. Teen's first account
+7. What a layoff does to your 401(k)
+8. How to read a credit report
+9. Subscriptions you forgot
+10. A first $1,000 plan
+
+### வழித்தோன்றல்
+
+1. காரைக்கால் அம்மையார்
+2. ஆண்டாள்
+3. இளங்கோவடிகள்: அரசை விட்ட துறவி
+4. முத்தொள்ளாயிரம்
+5. கலிங்கத்துப் பரணி
+6. திருவருட்பா, வள்ளலார்
+7. தாலாட்டு, நாட்டுப்புறப் பாடல்
+8. உத்திரமேரூர் கல்வெட்டு: ஊர்த் தேர்தல்
+9. கல்லணை
+10. சங்க கால வணிகம், முசிறி
