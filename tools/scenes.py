@@ -7,6 +7,7 @@ R=lint.__file__.rsplit('/tools/',1)[0];g=lambda k:os.environ.get(k,'').strip()
 LOOK=dict(fintech='modern Indian setting',gtc='small town Tamil Nadu, India, warm light',wallet='American home or street',vazhi='Tamil Nadu, India, village life, golden light, timeless, no modern things unless named',nattu='Indian setting, extreme close up macro photography, bright clear colours',kalam='cinematic documentary, dark, vast, mysterious, blue tones')
 def clean(p):
     """a drawing machine shows "cutaway with rooms" as a doll's house and writes false letters: such words are left out"""
+    p=re.sub(r'\b[Bb]ike(s?)\b',r'Indian commuter motorcycle\1',p)   # "bike" was drawn as a bicycle
     q=[re.sub(r'\b(a )?(giant |glass |real looking )*(cutaway|cross section) (of |view of )?(a |an |the )?','',x).strip() for x in p.split(',') if not re.search(r'cutaway with|cut away|rooms|thin pipes|arrows|label',x)] or [re.sub(r'(giant )?cutaway of (a )?','',p.split(',')[0]).split(' with ')[0]]
     q=', '.join(x for x in q if x) or p;return re.sub(r'\b(street|sign ?board|shop) sign\b|\bsign board\b','blank sign board without writing',re.sub(r'old Tamil letters','an old weathered stone',q))
 hid=lambda c,p:'ft_'+hashlib.sha1((c+'|'+clean(p).lower()).encode()).hexdigest()[:12]
