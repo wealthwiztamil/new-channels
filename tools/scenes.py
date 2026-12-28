@@ -11,7 +11,7 @@ def clean(p):
     q=', '.join(x for x in q if x) or p;return re.sub(r'\b(street|sign ?board|shop) sign\b|\bsign board\b','blank sign board without writing',re.sub(r'old Tamil letters','an old weathered stone',q))
 hid=lambda c,p:'ft_'+hashlib.sha1((c+'|'+clean(p).lower()).encode()).hexdigest()[:12]
 def scenes(c,n):return [b['pic'] for b in lint.parse(f'{R}/scripts/{c}/{n:03d}.txt')[1] if b['pic'] and not re.match('end$|முடிவு',b['name'],re.I)]
-def longer(c,n):return [b['pic'] for b in lint.parse(f'{R}/scripts/{c}/{n:03d}.txt')[1] if c in('kalam','vazhi','nattu') and b['pic'] and not re.match('end$|முடிவு',b['name'],re.I) and sum(bool(x) for x in b['lines'])>2]
+def longer(c,n):return [b['pic'] for b in lint.parse(f'{R}/scripts/{c}/{n:03d}.txt')[1] if  b['pic'] and not re.match('end$|முடிவு',b['name'],re.I) and sum(bool(x) for x in b['lines'])>2]
 def flux(o,what,model='@cf/black-forest-labs/flux-2-klein-4b'):
     b=uuid.uuid4().hex;F=dict(prompt=what,width='1280',height='720');d=''.join(f'--{b}\r\nContent-Disposition: form-data; name="{k}"\r\n\r\n{v}\r\n' for k,v in F.items())+f'--{b}--\r\n'
     r=json.load(urllib.request.urlopen(urllib.request.Request(f"https://api.cloudflare.com/client/v4/accounts/{g('CF_ACCOUNT_ID')}/ai/run/{model}",d.encode(),{'Authorization':'Bearer '+g('CF_API_TOKEN'),'Content-Type':'multipart/form-data; boundary='+b}),timeout=180));open(o,'wb').write(base64.b64decode(r['result']['image']))
@@ -31,42 +31,120 @@ def pictures(D,W):
                 except Exception as e:print('again',type(e).__name__);time.sleep(4)
     print('drawn',new);return new
 STOP=set('a an the of on in with and or at to from by for beside behind inside under over near its his her one two three four five small big large giant real looking old new same first last while like then into onto up down after before cutaway hand holding'.split())
-words=lambda p:[w for w in re.findall('[a-z]{3,}',p.split(',')[0].lower()) if w not in STOP]
 def get(u,h={}):return urllib.request.urlopen(urllib.request.Request(u,headers={'User-Agent':'new-channels/1.0',**h}),timeout=90).read()
-def find(c,p,used):
-    w=words(p)[:4]
-    if not w:return None
-    if c=='kalam':
-        import footage
+USED=R+'/state/film.json'   # clip -> the videos it was in; a clip of the last videos is not taken again unless nothing else fits
+def asks(c,p):
+    """search words of a scene, from exact to wide"""
+    q=[]
+    for x in clean(p).lower().split(',')[:3]:
+        w=[y for y in re.findall('[a-z]{3,}',x) if y not in STOP]
+        for n in(4,3,2):
+            if len(w)>=n:q.append(' '.join(w[:n]))
+        if len(w)>3:q.append(' '.join(w[-2:]))
+    return list(dict.fromkeys(q))[:7]
+def finds(c,q):
+    """clips of the free stores for some search words: id, film address, small picture, words"""
+    o=[]
+    if g('PEXELS_API_KEY'):
         try:
-            for k,u,m in footage.nasa(' '.join(w[:3]),3):
-                if k not in used and sum(x[:5] in m['title'].lower() for x in w)>=min(2,len(w)):used.add(k);return u,'NASA'
-        except Exception as e:print('NASA:',type(e).__name__)
-    if not g('PIXABAY_API_KEY'):return None
-    for q in(' '.join(w[:3]),' '.join(w[:2])):
-        try:J=json.loads(get('https://pixabay.com/api/videos/?'+urllib.parse.urlencode(dict(key=g('PIXABAY_API_KEY'),q=q,per_page=20,safesearch='true',min_width=1280))))
-        except Exception as e:print('Pixabay:',type(e).__name__,getattr(e,'code',''));return None
-        for v in J['hits']:
-            T=v['tags'].lower();ok=sum(x in re.split(r'[^a-z]+',T) for x in w[:3])
-            if v['id'] in used or len(w)<2 or ok<min(3,len(w)) or v['duration']<5 or re.search('woman|girl|bikini|dance|logo|flag',T) or any(a in T and a not in p.lower() for a in 'bird swan duck dog cat insect butterfly animal fish monkey'.split()):continue
-            f=v['videos'].get('medium') or v['videos']['large']
-            if f.get('width',0)>=1280 and f.get('width',0)>f.get('height',0):used.add(v['id']);return f['url'],'Pixabay'
-    return None
+            for v in json.loads(get('https://api.pexels.com/videos/search?'+urllib.parse.urlencode(dict(query=q,per_page=15,orientation='landscape')),{'Authorization':g('PEXELS_API_KEY')}))['videos']:
+                F=sorted((x for x in v['video_files'] if (x.get('width') or 0)>=1280 and x['width']>x['height']),key=lambda x:abs(x['width']-1920))
+                if F and v['duration']>=4:o.append((f"px{v['id']}",F[0]['link'],v['image'],v['url'].lower(),'Pexels'))
+        except Exception as e:print('Pexels:',type(e).__name__,getattr(e,'code',''))
+    if g('PIXABAY_API_KEY'):
+        try:
+            for v in json.loads(get('https://pixabay.com/api/videos/?'+urllib.parse.urlencode(dict(key=g('PIXABAY_API_KEY'),q=q,per_page=30,safesearch='true',min_width=1280))))['hits']:
+                f=v['videos'].get('medium') or v['videos']['large'];th=f.get('thumbnail') or v['videos']['tiny'].get('thumbnail')
+                if th and v['duration']>=4 and f.get('width',0)>=1280 and f['width']>f['height']:o.append((f"pb{v['id']}",f['url'],th,v['tags'].lower(),'Pixabay'))
+        except Exception as e:print('Pixabay:',type(e).__name__,getattr(e,'code',''))
+    return [x for x in o if not re.search(r'woman|women|girl|bikini|lingerie|dance|logo|flag|cartoon',x[3])]
+class Eye:
+    """looks at a small picture and says how well it fits the words (CLIP, runs on this machine, free)"""
+    def __init__(s):
+        import torch;from transformers import CLIPModel,CLIPProcessor
+        s.t=torch;n='openai/clip-vit-base-patch32';s.m=CLIPModel.from_pretrained(n).eval();s.p=CLIPProcessor.from_pretrained(n);s.seen={}
+    def norm(s,x):
+        x=x if hasattr(x,'norm') else x.pooler_output;return x/x.norm(dim=-1,keepdim=True)
+    def words(s,T):
+        with s.t.no_grad():return s.norm(s.m.get_text_features(**s.p(text=T,return_tensors='pt',padding=True,truncation=True)))
+    def pics(s,U):
+        import io;from PIL import Image
+        N=[u for u in U if u not in s.seen];P=[]
+        for u in N:
+            try:P.append((u,Image.open(io.BytesIO(get(u))).convert('RGB')))
+            except Exception:s.seen[u]=None
+        if P:
+            with s.t.no_grad():F=s.norm(s.m.get_image_features(**s.p(images=[x for _,x in P],return_tensors='pt')))
+            for (u,_),f in zip(P,F):s.seen[u]=f
+        return [s.seen[u] for u in U]
+BAD=['a woman or a girl','a cartoon or an animation with text','a bird or a pet animal','an empty blurred background']
+def choose(eye,c,p,used,old):
+    """the two best clips of a scene that really show it"""
+    C={}
+    for q in asks(c,p):
+        for x in finds(c,q):C.setdefault(x[0],x)
+        if len(C)>60:break
+    if not C:return []
+    X=list(C.values())[:80];W=eye.words(['a video of '+clean(p)[:200],'a video of '+clean(p).split(',')[0]]+[b for b in BAD if not (b.startswith('a bird') and re.search('bird|crow|hen|chick|animal|dog|cat|cow|fish',p))]);F=eye.pics([x[2] for x in X]);o=[]
+    for x,f in zip(X,F):
+        if f is None:continue
+        v=[float(f@w) for w in W];sc=(v[0]+v[1])/2-(.03 if x[0] in old else 0)
+        if x[0] not in used and max(v[2:])<sc+.012:o.append((sc,x))
+    o.sort(key=lambda q:-q[0]);o=[q for q in o if q[0]>=LIMIT][:2];print(f"{'%.3f'%o[0][0] if o else 'none '} {len(X)} seen | {p[:70]} | {', '.join(q[1][4]+' '+re.sub('https://[^ ]*video/','',q[1][3])[:50] for q in o)}");return [q[1] for q in o]
+LIMIT=.268
+def frames(E,name,src,sec=8):
+    subprocess.run(['ffmpeg','-y','-v','error','-t',str(sec),'-i',src,'-an','-vf','scale=1920:1080:force_original_aspect_ratio=increase,crop=1920:1080,fps=30','-start_number','0','-q:v','4',f'{E}/film/{name}_%04d.jpg'],check=True,timeout=400);return len(glob.glob(f'{E}/film/{name}_[0-9]*.jpg'))
+class Depth:
+    def __init__(s):
+        from transformers import pipeline;s.f=pipeline('depth-estimation',model='depth-anything/Depth-Anything-V2-Small-hf')
+    def __call__(s,f):
+        import numpy as np;from PIL import Image
+        return np.asarray(s.f(Image.open(f).convert('RGB').resize((1036,588)))['depth'],dtype='float32')
+def move(E,name,f,D,kind,n=150,dust=False):
+    """a photo becomes a moving picture: near things move more than far things, as if a camera went past"""
+    import cv2,numpy as np
+    im=cv2.resize(cv2.imread(f),(1920,1080),interpolation=cv2.INTER_CUBIC);d=cv2.resize(D,(1920,1080));lo,hi=np.percentile(d,[2,98]);d=np.clip((d-lo)/max(1e-6,hi-lo),0,1);d=cv2.dilate(d,np.ones((9,9)));d=cv2.GaussianBlur(d,(0,0),9).astype('float32')
+    Y,X=np.mgrid[0:1080,0:1920].astype('float32');rx,ry=X-960,Y-540;R=np.random.default_rng(kind);P=R.random((70,5))
+    for i in range(n):
+        u=i/(n-1);e=u*u*(3-2*u);a=e*2-1
+        if kind%4==0:z=1.07+.07*e;zz=z+.075*e*d;mx,my=960+rx/zz,540+ry/zz                       # goes in
+        elif kind%4==1:mx,my=960+rx/1.09+a*(12+52*(d-.45)),540+ry/1.09                             # to the side
+        elif kind%4==2:mx,my=960+rx/1.09-a*(12+52*(d-.45)),540+ry/1.09-a*8                          # to the other side
+        else:mx,my=960+rx/(1.08+.04*e)+a*18*(d-.5),540+ry/(1.08+.04*e)+a*(8+36*(d-.45))              # rises
+        o=cv2.remap(im,mx.astype('float32'),my.astype('float32'),cv2.INTER_LINEAR,borderMode=cv2.BORDER_REFLECT)
+        if dust:
+            q=np.zeros((540,960),np.uint8)
+            for x,y,s,v,b in P:cv2.circle(q,(int((x+.05*np.sin(i*.02+b*6))*960)%960,int((y-v*.0012*i)%1*540)),1+int(s*2.4),int(60+110*b),-1,cv2.LINE_AA)
+            q=cv2.resize(cv2.GaussianBlur(q,(0,0),1.6),(1920,1080));o=cv2.add(o,cv2.merge([q,q,q]))
+        cv2.imwrite(f'{E}/film/{name}_{i:04d}.jpg',o,[cv2.IMWRITE_JPEG_QUALITY,90])
+    return n
 def clips(E,c,n):
-    import urllib.parse
-    S={};used=set();src=set();k=0;os.makedirs(E+'/film',exist_ok=True)
-    for p in scenes(c,n):
-        i=hid(c,p);S[i]={}
-        if os.path.exists(f'{E}/bgs/{i}.jpg'):S[i]['pic']=i
-        r=find(c,p,used) if c not in('fintech',) else None
-        if r:
-            t='/tmp/clip.mp4'
-            try:
-                open(t,'wb').write(get(r[0]));subprocess.run(['ffmpeg','-y','-v','error','-t','7','-i',t,'-vf','scale=1920:1080:force_original_aspect_ratio=increase,crop=1920:1080,fps=30','-start_number','0','-q:v','4',f'{E}/film/{i}_%04d.jpg'],check=True,timeout=300)
-                m=len(glob.glob(f'{E}/film/{i}_*.jpg'))
-                if m>60:S[i]['film']=m;src.add(r[1]);k+=1
-            except Exception as e:print('clip left out:',type(e).__name__)
-    json.dump(S,open(E+'/scenes.json','w'));print(c,n,len(S),'scenes,',sum('pic' in x for x in S.values()),'pictures,',k,'clips',src)
+    S={};os.makedirs(E+'/film',exist_ok=True);L=scenes(c,n);far=set(longer(c,n))
+    try:U=json.load(open(USED))
+    except Exception:U={}
+    me=f'{c}{n:03d}';old={k for k,v in U.items() if [x for x in v if x!=me]};used=set();src=set();real=mv=0
+    try:eye=Eye()
+    except Exception as e:print('no eye:',type(e).__name__,str(e)[:200]);eye=None
+    try:dep=Depth()
+    except Exception as e:print('no depth:',type(e).__name__,str(e)[:200]);dep=None
+    for j,p in enumerate(L):
+        i=hid(c,p);
+        if i in S:continue
+        S[i]={}
+        if eye:
+            for k,x in enumerate(choose(eye,c,p,used,old)):
+                try:
+                    open('/tmp/clip.mp4','wb').write(get(x[1]));m=frames(E,i+['','r2'][k],'/tmp/clip.mp4')
+                    if m>60:S[i][['film','film2'][k]]=m;used.add(x[0]);U[x[0]]=(U.get(x[0],[])+[me])[-4:];src.add(x[4]);real+=1
+                except Exception as e:print('clip left out:',type(e).__name__)
+        for t,q in(('','mv'),('b','mvb')):
+            f=f'{E}/bgs/{i}{t}.jpg'
+            if not os.path.exists(f):continue
+            if not t:S[i]['pic']=i
+            if dep and not(t and len(S[i])>3):
+                try:S[i][q]=move(E,i+q,f,dep(f),j+(2 if t else 0),dust=c=='kalam');mv+=1
+                except Exception as e:print('photo stays still:',type(e).__name__,str(e)[:120])
+    json.dump(S,open(E+'/scenes.json','w'));json.dump(U,open(USED,'w'),indent=0);print(c,n,len(S),'scenes,',real,'real clips,',mv,'moving photos',src)
 if __name__=='__main__':
     a,D=sys.argv[1:3];W=list(zip(sys.argv[3::2],map(int,sys.argv[4::2])))
     import urllib.parse

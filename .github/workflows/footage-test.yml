@@ -1,16 +1,20 @@
 name: Footage test
+# Finds the footage of one video and makes its photos move; only the list of what was found is written. Nothing is kept.
 on:
   workflow_dispatch:
+    inputs:
+      what: {description: "channel and number", default: "nattu 2"}
 permissions: {contents: read}
 jobs:
   look:
     runs-on: ubuntu-latest
-    timeout-minutes: 10
-    env: {PIXABAY_API_KEY: "${{ secrets.PIXABAY_API_KEY }}"}
+    timeout-minutes: 30
+    env: {PIXABAY_API_KEY: "${{ secrets.PIXABAY_API_KEY }}", PEXELS_API_KEY: "${{ secrets.PEXELS_API_KEY }}", WHAT: "${{ inputs.what }}"}
     steps:
       - uses: actions/checkout@v5
-      - run: python3 tools/footage.py nasa "earth from space station" 1 && ls -la footage
-      - if: always()
-        run: |
-          [ -n "$PIXABAY_API_KEY" ] || { echo "PIXABAY_API_KEY is not in Secrets yet"; exit 0; }
-          python3 tools/footage.py pixabay "deep sea" 1 && ls -la footage
+      - run: |
+          sudo apt-get update -qq; sudo apt-get install -y -qq ffmpeg >/dev/null
+          python3 -m pip install -q --break-system-packages torch torchvision --index-url https://download.pytorch.org/whl/cpu; python3 -m pip install -q --break-system-packages transformers pillow opencv-python-headless
+          [ -n "$PEXELS_API_KEY" ] && echo "Pexels: key is there" || echo "Pexels: no key"
+          mkdir -p /tmp/e/bgs; git clone -q --depth 1 -b pics "https://github.com/$GITHUB_REPOSITORY" /tmp/pics && cp /tmp/pics/ft_*.jpg /tmp/e/bgs/
+          time python3 tools/scenes.py clips /tmp/e $WHAT; du -sh /tmp/e/film

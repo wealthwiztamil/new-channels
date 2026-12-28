@@ -37,9 +37,9 @@ jobs:
       - name: Realistic pictures and footage of the scenes
         if: inputs.send != 'yes'
         continue-on-error: true
-        env: {WHAT: "${{ inputs.what }}", CF_ACCOUNT_ID: "${{ secrets.CF_ACCOUNT_ID }}", CF_API_TOKEN: "${{ secrets.CF_API_TOKEN }}", PIXABAY_API_KEY: "${{ secrets.PIXABAY_API_KEY }}"}
+        env: {WHAT: "${{ inputs.what }}", CF_ACCOUNT_ID: "${{ secrets.CF_ACCOUNT_ID }}", CF_API_TOKEN: "${{ secrets.CF_API_TOKEN }}", PIXABAY_API_KEY: "${{ secrets.PIXABAY_API_KEY }}", PEXELS_API_KEY: "${{ secrets.PEXELS_API_KEY }}"}
         run: |
-          case "$WHAT" in fintech*|gtc\ 1|wallet\ 1|vazhi\ 1|nattu\ 1) exit 0;; esac
+          python3 -m pip install -q --break-system-packages torch torchvision --index-url https://download.pytorch.org/whl/cpu; python3 -m pip install -q --break-system-packages transformers pillow opencv-python-headless
           git clone -q --depth 1 -b pics "https://github.com/$GITHUB_REPOSITORY" /tmp/pics && cp /tmp/pics/ft_*.jpg /home/claude/v3/bgs/
           python3 tools/scenes.py pictures /home/claude/v3/bgs $WHAT; python3 tools/scenes.py clips /home/claude/v3 $WHAT
       - name: Draw
@@ -79,7 +79,7 @@ jobs:
         run: |
           which ffprobe >/dev/null || { sudo apt-get update -qq; sudo apt-get install -y -qq ffmpeg >/dev/null; }
           python3 tools/post.py made $WHAT /tmp/stock
-          python3 tools/save.py "Video ready: $WHAT" state/work.json state/control.json
+          python3 tools/save.py "Video ready: $WHAT" state/work.json state/control.json state/film.json
       - name: Listen for his OK at once
         if: success() && inputs.silent != 'yes' && inputs.check != 'yes'
         env: {GH_TOKEN: "${{ github.token }}"}
