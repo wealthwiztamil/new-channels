@@ -91,7 +91,7 @@ def choose(eye,c,p,used,old):
         v=[float(f@w) for w in W];sc=(v[0]+v[1])/2-(.03 if x[0] in old else 0)
         if x[0] not in used and max(v[2:])<sc+.012:o.append((sc,x))
     o.sort(key=lambda q:-q[0]);o=[q for q in o if q[0]>=LIMIT][:2];print(f"{'%.3f'%o[0][0] if o else 'none '} {len(X)} seen | {p[:70]} | {', '.join(q[1][4]+' '+re.sub('https://[^ ]*video/','',q[1][3])[:50] for q in o)}");return [q[1] for q in o]
-LIMIT=.268
+LIMIT=.298
 def frames(E,name,src,sec=8):
     subprocess.run(['ffmpeg','-y','-v','error','-t',str(sec),'-i',src,'-an','-vf','scale=1920:1080:force_original_aspect_ratio=increase,crop=1920:1080,fps=30','-start_number','0','-q:v','4',f'{E}/film/{name}_%04d.jpg'],check=True,timeout=400);return len(glob.glob(f'{E}/film/{name}_[0-9]*.jpg'))
 class Depth:
