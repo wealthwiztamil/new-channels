@@ -7,9 +7,7 @@
   "rendering": [
    2
   ],
-  "ready": [
-   2
-  ],
+  "ready": [],
   "posted": {
    "1": {
     "at": "2026-12-28T05:13+05:30",
@@ -26,6 +24,19 @@
      }
     ],
     "yt": "L39vbAjhMMM"
+   },
+   "2": {
+    "at": "2026-12-28T15:32+05:30",
+    "shorts": [
+     {
+      "at": "2026-12-28T16:32+05:30",
+      "key": "fintech_002s",
+      "yt": "i8y3t-gTOjo",
+      "reel": "older-buffer"
+     }
+    ],
+    "yt": "spqce55CJdg",
+    "key": "fintech_002"
    }
   },
   "failed": []
