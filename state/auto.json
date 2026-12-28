@@ -48,21 +48,21 @@
    "f": "auto-kalam002a",
    "tail": "k002a",
    "en": false,
-   "tries": 0,
+   "tries": 1,
    "at": "2026-12-28T09:39+00:00"
   },
   {
    "f": "auto-fintech003a",
    "tail": "f003a",
    "en": false,
-   "tries": 0,
+   "tries": 1,
    "at": "2026-12-28T09:39+00:00"
   },
   {
    "f": "auto-fintech003b",
    "tail": "f003b",
    "en": false,
-   "tries": 0,
+   "tries": 1,
    "at": "2026-12-28T09:39+00:00"
   },
   {
@@ -71,14 +71,6 @@
    "en": true,
    "tries": 0,
    "at": "2026-12-28T14:39+00:00"
-  },
-  {
-   "f": "auto-vazhi003a",
-   "tail": "v003a",
-   "en": false,
-   "tries": 1,
-   "at": "2026-12-28T15:31+00:00",
-   "gpu": 1
   },
   {
    "f": "auto-nattu003a",
