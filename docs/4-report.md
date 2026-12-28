@@ -4,20 +4,19 @@
 
 ## Money Mastery Tamil
 
-**YouTube:** 1,250 subscribers (+0), 24,121 views (+4), 66 videos.
+**YouTube:** 1,260 subscribers (+10), 25,528 views (+1,411), 65 videos.
 
 | | YouTube முதல் 5 | Views | Likes |
 | --- | --- | --- | --- |
 | 1 | [2035-ல் நீங்கள் கோடீஸ்வரர்! 💰 அடுத்த 10 ஆண்டுகளில் வளரப்போகும் 10 துறைகள்! #profit #nifty ](https://youtu.be/FGsuhzP0M3U) | 1,646 | 54 |
-| 2 | [NISM Series VIII Exam-ல் எளிதாக Pass செய்வது எப்படி? / Equity Derivatives in Tamil #ai #ni](https://youtu.be/gs7rksr6Mo8) | 1,541 | 34 |
+| 2 | [NISM Series VIII Exam-ல் எளிதாக Pass செய்வது எப்படி? / Equity Derivatives in Tamil #ai #ni](https://youtu.be/gs7rksr6Mo8) | 1,542 | 34 |
 | 3 | [67 போட்டவர் Fail, 65 போட்டவர் Pass! எப்படி? #Shorts](https://youtu.be/xT6C36aVXe8) | 1,363 | 13 |
 | 4 | [2026-ல் கோடீஸ்வரர் ஆக்கப்போகும் Power Sector பங்குகள்! ⚡💰#power #ai #nifty #stocks #2026 #](https://youtu.be/ETsAc6EAtbM) | 1,029 | 27 |
 | 5 | [🔥 AI புதிய முறை: சினிமாடிக் (B-ROLL) நிமிடங்களில் உருவாக்குங்கள்! இனி ஸ்டாக் ஃபுட்டேஜ்கள் ](https://youtu.be/-JMUru8fqw0) | 898 | 4 |
 
 - முதல் 5-ல "கோடீஸ்வரர்", share பேர் மாதிரி தலைப்பு இருக்கு. Views வந்தாலும் அதை தொடர வேண்டாம்: SEBI rules, monetization ரெண்டுக்கும் ஆபத்து.
-- **அதிகம் பண்ணுங்க:** "எப்படி" (6 video, சராசரியை விட 2.9 மடங்கு), "sector" (5 video, சராசரியை விட 2.3 மடங்கு), "money" (3 video, சராசரியை விட 2.1 மடங்கு)
-- **மாத்திப் பாருங்க:** "பணம்" (3 video, சராசரியில 39%), "இந்த" (6 video, சராசரியில 55%)
-- **தலைப்பு:** கேள்வியா இருக்கிறது 226, இல்லாதது 168 views. கேள்வி தலைப்பு நல்லது.
+- **அதிகம் பண்ணுங்க:** "exam" (3 video, சராசரியை விட 3.3 மடங்கு), "எப்படி" (6 video, சராசரியை விட 2.9 மடங்கு), "sector" (5 video, சராசரியை விட 2.3 மடங்கு)
+- **மாத்திப் பாருங்க:** "பணம்" (3 video, சராசரியில 39%), "இந்த" (6 video, சராசரியில 54%)
 
 **Instagram @moneymasterytamil:** 5 Reels, 341 views, 26 likes, 1 saves, 0 shares.
 
@@ -39,9 +38,9 @@
 | --- | --- | --- | --- |
 | 1 | [உங்க கடைக்கு வர்ற Message-ல 30 Hours போகுது! #Shorts](https://youtu.be/NEzsqcLcBjQ) | 382 | 4 |
 | 2 | [PPC Ads, Affiliate Marketing - Digital Marketing-ல லாபம் பெருக்க முடியுமா?](https://youtu.be/EtLU_RCXZqY) | 83 | 14 |
-| 3 | [Website in 1 Day with AI: Coding தெரியாம எப்படி பண்றது? #Shorts](https://youtu.be/ej6l22W_84g) | 27 | 2 |
-| 4 | [AI Agent-னா என்ன? டீக்கடை Example-ல புரிஞ்சுக்கோங்க / Chatbot vs AI Agent Tamil](https://youtu.be/xa2xOyZSiog) | 16 | 4 |
-| 5 | [SEO Types Explained in Tamil #SEO #SEOTypes #DigitalMarketing #OnPageSEO#TechnicalSEO #Goo](https://youtu.be/Ui_UVsD7T3c) | 14 | 10 |
+| 3 | [Website in 1 Day with AI: Coding தெரியாம எப்படி பண்றது? #Shorts](https://youtu.be/ej6l22W_84g) | 60 | 2 |
+| 4 | [SEO Types Explained in Tamil #SEO #SEOTypes #DigitalMarketing #OnPageSEO#TechnicalSEO #Goo](https://youtu.be/Ui_UVsD7T3c) | 14 | 10 |
+| 5 | [AI Agent-னா என்ன? டீக்கடை Example-ல புரிஞ்சுக்கோங்க / Chatbot vs AI Agent Tamil](https://youtu.be/-PFkWg4p1oE) | 0 | 0 |
 
 - இன்னும் 4 video வந்தா தான் நம்பி சொல்ல முடியும். இப்போதைக்கு முதல் 5-ஐ மட்டும் பாருங்க.
 
@@ -71,7 +70,7 @@
 
 ## Vazhithondral
 
-**YouTube:** 2 subscribers (+2), 0 views (+0), 4 videos.
+**YouTube:** 2 subscribers (+2), 3 views (+3), 4 videos.
 
 | | YouTube முதல் 5 | Views | Likes |
 | --- | --- | --- | --- |
@@ -97,8 +96,8 @@
 
 | | YouTube முதல் 5 | Views | Likes |
 | --- | --- | --- | --- |
-| 1 | [Engine உள்ள 4 Strokes, சக்தி தர்றது 1 தான்! #Shorts](https://youtu.be/8-vVE7SZQgI) | 309 | 4 |
-| 2 | [உங்க Bike Engine உள்ள என்ன நடக்குது? 4 Strokes + எப்படி Care பண்றது](https://youtu.be/cBhoObZm8Io) | 8 | 1 |
+| 1 | [Engine உள்ள 4 Strokes, சக்தி தர்றது 1 தான்! #Shorts](https://youtu.be/8-vVE7SZQgI) | 311 | 4 |
+| 2 | [உங்க Bike Engine உள்ள என்ன நடக்குது? 4 Strokes + எப்படி Care பண்றது](https://youtu.be/sEHCB8ZjXas) | 0 | 0 |
 
 - இன்னும் 8 video வந்தா தான் நம்பி சொல்ல முடியும். இப்போதைக்கு முதல் 5-ஐ மட்டும் பாருங்க.
 
@@ -112,27 +111,27 @@
 
 ## Zero Light Tamil
 
-**YouTube:** 1 subscribers (+1), 0 views (+0), 1 videos.
+**YouTube:** 2 subscribers (+2), 0 views (+0), 1 videos.
 
 | | YouTube முதல் 5 | Views | Likes |
 | --- | --- | --- | --- |
-| 1 | [Everest-ஐயே முழுங்குற ஆழம்! Mariana Trench அடியில என்ன இருக்கு?](https://youtu.be/J94GWLqdXX8) | 14 | 1 |
+| 1 | [Everest-ஐயே முழுங்குற ஆழம்! Mariana Trench அடியில என்ன இருக்கு?](https://youtu.be/yMu903WZg7M) | 0 | 0 |
 
 - இன்னும் 9 video வந்தா தான் நம்பி சொல்ல முடியும். இப்போதைக்கு முதல் 5-ஐ மட்டும் பாருங்க.
 
 ## Marketing Tips Tamil
 
-**YouTube:** 90 subscribers (+21), 1,133 views (+234), 24 videos.
+**YouTube:** 93 subscribers (+24), 1,133 views (+234), 24 videos.
 
 | | YouTube முதல் 5 | Views | Likes |
 | --- | --- | --- | --- |
-| 1 | [Customer Follow Up Tamil: விசாரிச்ச Lead-ஐ விடாதீங்க](https://youtu.be/jnQe6rDswtA) | 745 | 36 |
-| 2 | [UPI QR Code Shop Tamil: Online-ல பணம் வாங்க 5 ஈஸி வழிகள்](https://youtu.be/XOfigUV1R3k) | 305 | 30 |
+| 1 | [Customer Follow Up Tamil: விசாரிச்ச Lead-ஐ விடாதீங்க](https://youtu.be/jnQe6rDswtA) | 907 | 38 |
+| 2 | [UPI QR Code Shop Tamil: Online-ல பணம் வாங்க 5 ஈஸி வழிகள்](https://youtu.be/XOfigUV1R3k) | 330 | 34 |
 | 3 | [Google Review Tamil: Customer Review ஏன் ரொம்ப முக்கியம்?](https://youtu.be/cEwfzpf1iAI) | 183 | 3 |
 | 4 | [Sales Funnel Tamil: Funnel-னா என்ன? ஒரு Simple விளக்கம்](https://youtu.be/JPu_WWIinb8) | 164 | 14 |
-| 5 | [Shop Marketing Tamil: Christmas Rush-ல Customer-ஐ விடாதீங்க](https://youtu.be/jt7m6iAOi6Q) | 156 | 10 |
+| 5 | [Shop Marketing Tamil: Christmas Rush-ல Customer-ஐ விடாதீங்க](https://youtu.be/jt7m6iAOi6Q) | 157 | 10 |
 
-- **அதிகம் பண்ணுங்க:** "customer" (7 video, சராசரியை விட 21.0 மடங்கு), "shop" (4 video, சராசரியை விட 15.9 மடங்கு), "online" (3 video, சராசரியை விட 14.7 மடங்கு)
+- **அதிகம் பண்ணுங்க:** "customer" (7 video, சராசரியை விட 24.1 மடங்கு), "shop" (4 video, சராசரியை விட 16.7 மடங்கு), "online" (3 video, சராசரியை விட 15.8 மடங்கு)
 - **மாத்திப் பாருங்க:** "tips" (3 video, சராசரியில 49%)
 - **தலைப்பு:** கேள்வியா இருக்கிறது 6, இல்லாதது 12 views. நேரடி தலைப்பு நல்லது.
 
@@ -152,11 +151,11 @@
 
 ## Ungal Nanban Tamilan
 
-**YouTube:** 1,310 subscribers (+10), 270,910 views (+3,451), 47 videos.
+**YouTube:** 1,310 subscribers (+10), 272,292 views (+4,833), 47 videos.
 
 | | YouTube முதல் 5 | Views | Likes |
 | --- | --- | --- | --- |
-| 1 | [சித்தர்கள் சொன்ன 2027 பிரளயம் - இது உண்மையா? #india #tamil #பிரளயம் #Siddhar2027 #TamilHis](https://youtu.be/s0lNTm4RDT8) | 166,446 | 775 |
+| 1 | [சித்தர்கள் சொன்ன 2027 பிரளயம் - இது உண்மையா? #india #tamil #பிரளயம் #Siddhar2027 #TamilHis](https://youtu.be/s0lNTm4RDT8) | 166,610 | 778 |
 | 2 | [இந்திய அரசே பயந்த கோட்டை! / India's Most Haunted Place / # thriller #ai #india #dangerous ](https://youtu.be/we9OUhg0Hsc) | 41,384 | 494 |
 | 3 | [Paytm POS வாங்குவதற்கு முன் இதை பாருங்க! (Watch this before buying Paytm POS!) #paytm #ai ](https://youtu.be/mMnmqQLhCq0) | 22,847 | 215 |
 | 4 | [இல்லுமினாட்டி உண்மையா? / உலகை யார் ஆட்சி செய்கிறார்கள்? / Illuminati Tamil #ai #illusion #](https://youtu.be/b_YngtRusIY) | 9,025 | 57 |

@@ -1,6 +1,6 @@
 # 3. இதுவரைக்கும் என்ன, அடுத்து என்ன
 
-தானா உருவானது: 28 Dec 2026, 07:38 PM
+தானா உருவானது: 28 Dec 2026, 08:55 PM
 
 ## எண்ணிக்கை
 
@@ -8,10 +8,10 @@
 | --- | --- | --- | --- | --- | --- | --- |
 | Money Mastery Tamil | 135 | 34 | 1 | 0 | 2 | 1 full, 2 Short/Reel |
 | Galaxy Tech Corner | 67 | 34 | 1 | 0 | 2 | 1 full, 1 Short/Reel |
-| Wallet & Wall Street | 50 | 34 | 0 | 0 | 2 | 1 full, 1 Short/Reel |
+| Wallet & Wall Street | 50 | 34 | 1 | 0 | 2 | 1 full, 1 Short/Reel |
 | வழித்தோன்றல் | 50 | 34 | 0 | 0 | 2 | 1 full, 1 Short/Reel |
 | Nattu Boltu | 50 | 34 | 1 | 0 | 1 | 1 full, 1 Short/Reel |
-| Zero Light Tamil | 65 | 34 | 1 | 0 | 1 | 1 full, 0 Short/Reel |
+| Zero Light Tamil | 65 | 34 | 1 | 0 | 1 | 1 full, 1 Short/Reel |
 
 மொத்த தலைப்பு: **417**. ஒரு வருஷத்துக்கு வேணும்: 2,190.
 
