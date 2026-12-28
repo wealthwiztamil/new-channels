@@ -58,15 +58,15 @@ def quiz(s,ans):
     m=re.split(r'\s(?=[ABC] [^\s])',s)
     if len(m)<3:return None
     return ['quiz',dict(q=m[0],opts=[[.35+.18*i,x[2:].strip(' ,')] for i,x in enumerate(m[1:])],ans='ABC'.find(ans[:1]))]
-def breath(src,dst,least=.40):
-    """a line with numbers: its own small stops are held a little longer, so that a value can be taken in"""
+def breath(src,dst,most=.30,to=.24):
+    """every line of every channel: speech flows. No stop inside a sentence is longer than `most` (owner, 28 Dec 19:07: the stretched stops round numbers made it sound broken); nothing is ever stretched"""
     import numpy as np,soundfile as sf
-    x,q=sf.read(src);x=x if x.ndim==1 else x.mean(1);w=int(q*.01);n=len(x)//w;e=np.sqrt((x[:n*w].reshape(n,w)**2).mean(1)+1e-12);t=max(e.max()*.03,1e-4);o=[];a=0;i=0;k=0
+    x,q=sf.read(src);x=x if x.ndim==1 else x.mean(1);w=int(q*.01);n=len(x)//w;e=np.sqrt((x[:n*w].reshape(n,w)**2).mean(1)+1e-12);t=max(e.max()*.03,1e-4);o=[];a=0;i=0
     while i<n:
         if e[i]<t:
             j=i
             while j<n and e[j]<t:j+=1
-            if i>12 and j<n-12 and .09<=(j-i)*.01<least and k<5:m=(i+j)//2*w;o+=[x[a:m],np.zeros(int((least-(j-i)*.01)*q))];a=m;k+=1
+            if i>12 and j<n-12 and (j-i)*.01>most:h=int(to/2*q);o.append(x[a:i*w+h]);a=j*w-h
             i=j
         else:i+=1
     sf.write(dst,np.concatenate(o+[x[a:]]),q)
@@ -116,25 +116,25 @@ def build(k):
         SQ=dict(fintech=['board','note','mon','sticky','white','glass','slate'],gtc=['glass','note','white','sticky','slate'],wallet=['note','white','glass','board','sticky']).get(ch);SM=SQ[(bi+num0)%len(SQ)] if not doc and bi and b['name']!='Try it' else '';REAL=bi and b['name']!='Try it' and (ch=='gtc' and bi%3!=1 or ch=='fintech' and bi%3==2);SM='' if REAL and any(scene(ch,b['pic'])) else SM;j=0;grp='';PL=[re.sub(r"[‘’]",'',re.sub(r'\s+([;,])',r'\1',x['show'])) for x in ls if x and x['vis']=='poem']
         for x in ls:
             if x is None:
-                if last:PZ[last]=.95
+                if last:PZ[last]=.42
                 continue
             n+=1;j+=1;i=f'{c}{j}';say=x['say'];sh=x['show'];v=x['vis'];low=(say+' '+sh).lower();o={}
             if v=='logo':i='l0'
             if ch=='wallet':t=say.replace("Bankrate's 2026","Bankrate's twenty twenty six").replace('...',',')
             else:t=speak.split(speak.speak(say))
-            f=C.get(norm(t));V.append([i,t,' ' if doc else sh]);dst=f'a/{key}_{i}.wav'
+            f=C.get(norm(t)) or C.get(norm(t.replace('அஃபிஷல்','அஃபிஷியல்').replace('டிமேட்','டீமேட்')));V.append([i,t,' ' if doc else sh]);dst=f'a/{key}_{i}.wav'
             if v=='logo':
                 w=f'{VS}/opening_{ch}.wav'
                 if os.path.exists(w):shutil.copy(w,dst)
                 else:miss.append(n);subprocess.run(['ffmpeg','-y','-v','error','-f','lavfi','-i','anullsrc=r=24000:cl=mono','-t','4.6',dst],check=True)
-            elif f:breath(f,dst) if re.search(r'\d',say) and ch!='vazhi' else shutil.copy(f,dst)
+            elif f:breath(f,dst) if ch!='vazhi' else shutil.copy(f,dst)
             else:
                 miss.append(n)
                 if os.path.exists(dst):os.remove(dst)
             who2='karthik' if 'குமார்' in say else 'ravi' if 'ரவி' in say else who
             pose='panic' if v=='warn' and who2!='arun' else 'cheer' if v=='tick' and who2!='x' else 'think' if '?' in sh else 'talk'
-            if re.search(r'\d',say) and ch!='vazhi':PZ[i]=.62
-            elif say.rstrip().endswith('?'):PZ[i]=.6
+            if re.search(r'\d',say) and ch!='vazhi':PZ[i]=.32
+            elif say.rstrip().endswith('?'):PZ[i]=.4
             if v=='logo':S[i]=dict(h='',clip=['z_logo_'+ch,0,30],snd='logo');CH.setdefault('l',CH[c]);last=i;continue
             if v=='end':
                 pos=lambda w:next((max(.03,low.index(q)/max(1,len(say))) for q in w if q in say.lower()),None);A=dict(like=pos(['like','விருப்பம்']),share=pos(['share','பகிர']),save=pos(['save']),comment=pos(['comment','எழுதுங்கள்']));sb=pos(['subscribe','இணைந்திருங்கள்'])
