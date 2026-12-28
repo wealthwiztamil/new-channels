@@ -1,7 +1,8 @@
 {
  "fintech": {
   "voice_running": [
-   3
+   3,
+   4
   ],
   "voice_done": [],
   "rendering": [],
@@ -209,7 +210,8 @@
  },
  "kalam": {
   "voice_running": [
-   2
+   2,
+   3
   ],
   "voice_done": [],
   "rendering": [],
