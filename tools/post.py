@@ -53,6 +53,19 @@ if __name__=='__main__':
         if bad:sys.exit('not good enough: '+bad)
         new=upload(c,m,f,None,False);P.setdefault('old',[]).append(P['yt']);P['yt']=new;save()
         tell(f"🔁 <b>{name}</b> video {n}: திருத்தின video Private-ல இருக்கு. பாத்துட்டு சரியா இருந்தா Public ஆக்குங்க: https://studio.youtube.com/video/{new}/edit\nஅப்புறம் பழசை Unlisted ஆக்குங்க: https://studio.youtube.com/video/{P['old'][-1]}/edit");sys.exit()
+    if a=='shorts':   # Shorts and Reels made later for a number that is already posted: the first goes out now, each further one at the next Short time that is free
+        P=W[c]['posted'][str(n)];have={e['key'] for e in P['shorts']};day,ti=NOW.date(),K.times(c)[1];busy={e['at'][:16] for p in W[c]['posted'].values() for e in p['shorts']};free=(t for i in range(30) for h in sorted(ti) for t in [D.datetime.combine(day+D.timedelta(days=i),D.time(*map(int,h.split(':'))),IST)] if t>NOW+D.timedelta(minutes=30) and t.isoformat()[:16] not in busy);first=True
+        import check_video as V,shutil
+        for cut in meta.cuts(c,n):
+            m=meta.short(c,n,cut,P.get('yt',''));f=f"{d}/{m['key']}.mp4"
+            if m['key'] in have or not os.path.exists(f):continue
+            bad=V.fault(f,'short')
+            if bad:sys.exit('not good enough: '+bad)
+            w=NOW if first else next(free);e=dict(at=w.isoformat(timespec='minutes'),key=m['key'],yt=upload(c,m,f,None if first else w,first));P['shorts'].append(e);save()
+            open('/tmp/covers.txt','a').write(f"{c} {n} {f[:-4]}.jpg {e['yt']}\n")
+            if K.BY[c].get('buffer')=='old':os.makedirs('/tmp/reel',exist_ok=True);i=len(P['shorts']);shutil.copy(f,f'/tmp/reel/{i}.mp4');json.dump(dict(ig=K.BY[c]['ig'],text=m['reel'],at=w.isoformat()),open(f'/tmp/reel/{i}.json','w'));e['reel']='older-buffer';save()
+            tell(f"🎬 <b>{name}</b>: Short + Reel {w:%d %b, %I:%M %p}\n{m['title']}\nhttps://youtu.be/{e['yt']}");first=False
+        sys.exit()
     if a=='made':
         import sendvideo as S
         tok=g('TELEGRAM_BOT_TOKEN') or g('ALERT_BOT_TOKEN');k=0

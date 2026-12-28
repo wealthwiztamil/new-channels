@@ -6,6 +6,7 @@ on:
   workflow_dispatch:
     inputs:
       test: {description: "channel and number: upload PRIVATE only, as a test", default: ""}
+      shorts: {description: "channel and number that is already posted: put its new Shorts and Reels up", default: ""}
 permissions: {contents: write, actions: write}
 concurrency: {group: posting, cancel-in-progress: false}
 jobs:
@@ -15,7 +16,7 @@ jobs:
     steps:
       - uses: actions/checkout@v5
       - id: n
-        env: {TEST: "${{ inputs.test }}"}
+        env: {TEST: "${{ inputs.test || inputs.shorts }}"}
         run: |
           x="$TEST"; [ -n "$x" ] || x="$(python3 tools/post.py next)"; [ -n "$x" ] || { echo "nothing approved is waiting"; exit 0; }
           set -- $x; case "$1" in fintech|gtc|wallet|vazhi|nattu|kalam) ;; *) exit 1;; esac
@@ -27,6 +28,7 @@ jobs:
         env:
           WHAT: ${{ steps.n.outputs.what }}
           MODE: ${{ inputs.test != '' && 'test' || '' }}
+          DO: ${{ inputs.shorts != '' && 'shorts' || 'post' }}
           YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
           YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
           K_fintech: ${{ secrets.YT_REFRESH_MONEY }}
@@ -39,7 +41,7 @@ jobs:
           ALERT_BOT_TOKEN: ${{ secrets.ALERT_BOT_TOKEN }}
           TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
         run: |
-          python3 -m pip install -q --break-system-packages requests; ls /tmp/stock; r=0; python3 tools/post.py post $WHAT /tmp/stock $MODE || r=1
+          python3 -m pip install -q --break-system-packages requests; ls /tmp/stock; r=0; python3 tools/post.py $DO $WHAT /tmp/stock $MODE || r=1
           python3 tools/save.py "Posted: $WHAT" state/work.json || r=1; exit $r
       - name: The Reels of Money Mastery and Zero Light go through the older Buffer
         if: (startsWith(steps.n.outputs.what, 'fintech') || startsWith(steps.n.outputs.what, 'kalam')) && inputs.test == ''
