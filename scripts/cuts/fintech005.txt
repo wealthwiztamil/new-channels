@@ -6,7 +6,7 @@
 அதுல ஒருத்தரால மட்டும், எதுவுமே பண்ண முடியல. யாருனு guess பண்ணுங்க. || Who is Stuck? || quiz:?
 Land வாங்கினவர்! 5 lakh சொத்து இருக்கு. ஆனா கையில 50,000 இல்ல. || Land: Rich on Paper, No Cash || big
 [Return | calculator beside a rent agreement]
-10 divided by 5.5, power 1 by 8, minus 1. சுமார் 7.8%. || CAGR: about 7.8% || calc:(10/5.5)**0.125=1.0776
+10 divided by 5.5, power 1 by 8, minus 1. சுமார் 7.8%. || (10 ÷ 5.5)^(1/8) − 1 = 7.8% || calc:(10/5.5)**0.125=1.0776
 அடுத்த முறை யாராவது, என் land double ஆகிடுச்சுனு சொன்னா, ஒரே ஒரு question கேளுங்க. எத்தனை years-ல? || Ask: In How Many Years? || big
 [Rental | small house with a To Let board]
 வீட்டு வாடகையையும் calculate பண்ணலாம். Rental yield. || Rental Yield || big

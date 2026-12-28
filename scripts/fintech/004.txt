@@ -136,7 +136,7 @@ Example-க்கு, 2 people-க்கும் வருஷத்துக்
 Step 1. உங்க 3 goals-ஐ எழுதுங்க. எதுக்கு, எவ்வளவு, எப்போ. || Write 3 Goals || list:1
 (gap)
 Step 2. ஒவ்வொரு goal-க்கும் inflation சேருங்க. 5 years கழிச்சு வர்ற 10 lakh fees, இன்னைக்கு 10 lakh இல்ல. || Add Inflation || list:2
-10 lakh into 1.06 power 5, சுமார் 13.38 lakh. உங்க target இது தான். || ₹10 Lakh → ₹13.38 Lakh || calc:10*1.3382=13.38
+10 lakh into 1.06 power 5, சுமார் 13.38 lakh. உங்க target இது தான். || ₹10 Lakh × 1.3382 = ₹13.38 Lakh || calc:10*1.3382=13.38
 (gap)
 Step 3. Emergency fund முதல்ல. 3 to 6 months செலவை தனியா வச்சுட்டு, அப்புறம் தான் investment. || Emergency Fund First || list:3
 மாசம் 25,000 rupees செலவுனா, 25,000 into 6, 1.5 lakh. || 25,000 × 6 = ₹1,50,000 || calc:25000*6=150000

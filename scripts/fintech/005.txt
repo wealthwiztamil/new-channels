@@ -87,8 +87,8 @@ Shortcut, Rule of 72. 8 years-ல double. 72 divided by 8, 9%. || 72 ÷ 8 = 9% a
 Formula-ல போட்டா, 10 divided by 5, power 1 by 8, minus 1. 9.05%. || (10 ÷ 5)^(1/8) − 1 = 9.05% || calc:2**0.125=1.0905
 பாத்தீங்களா, 100%-னு சொன்னது, உண்மையில 9%. || "100% Profit" = 9% a Year || big
 இதுல registration செலவு, வருஷா வருஷம் tax, compound wall செலவு, எல்லாத்தையும் கழிக்கணும். || Minus Registration, Tax, Upkeep || warn
-வாங்கும்போது செலவு 50,000-னு வச்சுப்போம். அப்போ போட்ட பணம் 5.5 lakh. || Buying Cost ₹50,000 → ₹5.5 Lakh || calc:5+0.5=5.5
-10 divided by 5.5, power 1 by 8, minus 1. சுமார் 7.8%. || CAGR: about 7.8% || calc:(10/5.5)**0.125=1.0776
+வாங்கும்போது செலவு 50,000-னு வச்சுப்போம். அப்போ போட்ட பணம் 5.5 lakh. || ₹5 Lakh + ₹50,000 = ₹5.5 Lakh || calc:5+0.5=5.5
+10 divided by 5.5, power 1 by 8, minus 1. சுமார் 7.8%. || (10 ÷ 5.5)^(1/8) − 1 = 7.8% || calc:(10/5.5)**0.125=1.0776
 அடுத்த முறை யாராவது, என் land double ஆகிடுச்சுனு சொன்னா, ஒரே ஒரு question கேளுங்க. எத்தனை years-ல? || Ask: In How Many Years? || big
 [Rental | small house with a To Let board]
 வீட்டு வாடகையையும் calculate பண்ணலாம். Rental yield. || Rental Yield || big
@@ -156,7 +156,7 @@ Example, 10,000 rupees-க்கு 12% making charge-ஓட நகை வாங
 அணியுறதுக்கு வாங்கினா சந்தோஷம். Investment-னு சொல்லி நகை வாங்கும்போது மட்டும், இந்த கணக்கை பாருங்க. || To Wear: Fine. To Invest: Do the Maths || tick
 [Mix maths | three jars being poured into one]
 கடைசி calculation. Mix பண்ணா return எப்படி மாறும்? || What does a Mix Give? || big
-1 lakh rupees. 50,000 equity, 30,000 debt, 20,000 gold. || ₹50,000 + ₹30,000 + ₹20,000 || calc:50+30+20=100
+1 lakh rupees. 50,000 equity, 30,000 debt, 20,000 gold. || ₹50,000 + ₹30,000 + ₹20,000 = ₹1,00,000 || calc:50+30+20=100
 ஒரு வருஷம் equity minus 10%, debt plus 7%, gold plus 15%-னு வச்சுப்போம். || −10%, +7%, +15% || compare
 Equity, minus 5,000. Debt, plus 2,100. Gold, plus 3,000. || −5,000 + 2,100 + 3,000 = +₹100 || calc:-5000+2100+3000=100
 மொத்தம் plus 100 rupees. Equity மட்டும் வச்சிருந்தா? 1 lakh-ல 10,000 loss! || Equity Only: −₹10,000 || compare

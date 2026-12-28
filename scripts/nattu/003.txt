@@ -8,11 +8,11 @@ Engine அதே தான். Petrol அதே தான். அப்போ fi
 அதோட ரகசியம், 2 பல் சக்கரத்துல இருக்கு. || The Secret: 2 Gears (பல் சக்கரம்) || 
 இன்னைக்கு gearbox-ஐ திறந்து, clutch பிடிக்கும்போது என்ன பிரியுதுனு பாக்கலாம். || Let's Open the Gearbox || 
 Welcome to Nattu Boltu! || Welcome to Nattu Boltu || logo
-[Why clutch | two spinning plates facing each other]
+[Why clutch | two round metal clutch plates of a motorcycle on a workbench, mechanic hands]
 முதல்ல ஒரு problem. Engine start ஆனதும் சுத்திட்டே இருக்கும். நிக்காது. || Engine Never Stops Spinning (சுத்திட்டே இருக்கும்) || big
 ஆனா signal-ல சக்கரம் நிக்கணும். Engine சுத்தணும், சக்கரம் நிக்கணும். எப்படி? || Engine Spins, Wheel Stops. How? || big
 நடுவுல ஒரு இடத்துல, ரெண்டையும் பிரிக்கணும். அந்த வேலையை பண்றது தான் clutch. || Clutch Separates Them || tick
-[Clutch | cutaway of a clutch pack, plates pressed by springs]
+[Clutch | stack of round metal motorcycle clutch plates with small springs, close up]
 Clutch உள்ள என்ன இருக்கு? வட்டமான தட்டுகள். ஒண்ணு மேல ஒண்ணு அடுக்கி இருக்கும். || Inside: Round Plates in a Stack || big
 ரெண்டு கையையும் சேர்த்து அழுத்தி பிடிங்க. ஒரு கையை சுத்தினா, இன்னொரு கையும் சேர்ந்து சுத்தும். || Press Your Palms, Turn One || compare
 இப்போ கையை லேசா விலக்குங்க. ஒண்ணு சுத்தினாலும் இன்னொண்ணு நிக்கும். அவ்வளவு தான் clutch! || Loosen: One Turns, One Stops || big
@@ -30,7 +30,7 @@ Signal-ல half clutch-ல நிக்கிறது, slipper-ஐ road-ல த
 Speed குறைஞ்சுடுச்சு. ஆனா ஒண்ணு கிடைச்சது. பலம் 3 times ஆகிடுச்சு! || Speed ÷ 3, Force × 3 || big
 இது magic இல்ல. ஒண்ணை கொடுத்து ஒண்ணை வாங்குறோம். || Give Speed, Get Force || flow
 மூட்டையை நேரா தூக்குறதும், சாய்வான பலகையில தள்ளுறதும் ஞாபகம் வச்சுக்கோங்க. பலகையில தூரம் அதிகம், ஆனா பலம் கம்மி போதும். || Lift it or Push it Up a Ramp || compare
-[First to top | five pairs of gears side by side]
+[First to top | row of metal motorcycle gearbox gears of different sizes on two shafts]
 உங்க gearbox-ல இந்த மாதிரி நாலு, அஞ்சு, இல்ல ஆறு ஜோடி இருக்கும். ஒவ்வொரு gear-ம் ஒரு ஜோடி. || Each Gear = One Pair (ஒரு ஜோடி) || big
 (gap)
 First gear. பலம் அதிகம், speed கம்மி. கிளம்ப, மேடு ஏற. || 1st Gear: Most Force, Least Speed || list:1
@@ -42,6 +42,7 @@ Gear மாத்தும்போது சக்கரங்கள் இட�
 நீங்க காலால அழுத்தும்போது, ஒரு கை மாதிரி இருக்குற fork, எந்த ஜோடி shaft-ஓட பூட்டணும்னு முடிவு பண்ணும். || Shift Fork Locks One Pair || flow
 மத்த ஜோடிகள் சும்மா சுத்திட்டு இருக்கும். Neutral-ல எந்த ஜோடியும் பூட்டி இருக்காது. || Neutral: No Pair Locked || tick
 [Maths | speedometer, calculator, notebook]
+RPM-னா என்னனு முதல்ல பாக்கலாம். Revolutions per minute. அதாவது ஒரு நிமிஷத்துல, எத்தனை தடவை சுத்துதுங்கிறது. || RPM || abbr:Revolutions;Per;Minute
 இப்போ ஒரு calculation. Engine 5,000 RPM. First gear-ல engine-க்கும் சக்கரத்துக்கும் மொத்த ratio 30. || Example: 5,000 RPM, Ratio 30 || 
 5,000 divided by 30, 167. சக்கரம் ஒரு minute-ல 167 rounds. || 5,000 ÷ 30 = 167 Rounds || calc:5000/30=166.7
 ஒரு round-ல bike சுமார் 1.8 metres போகும். 167 into 1.8, 300 metres. || 167 × 1.8 = 300 m a Minute || calc:166.7*1.8=300
@@ -55,7 +56,7 @@ Engine அதே 5,000-ல தான் சுத்துது. Gear மட்
 Engine கத்தினா, gear ஏத்துங்க. திணறினா, இறக்குங்க. இது தான் shortcut. || Screams? Shift Up. Struggles? Shift Down || big
 இறக்கத்துல ஒரு safety tip. Neutral-ல போகாதீங்க! Low gear-ல இருந்தா, engine-ஏ வேகத்தை பிடிச்சு நிறுத்த உதவும். || Downhill: Never in Neutral || warn
 இதுக்கு பேரு engine braking. Brake-க்கும் சூடு கம்மி ஆகும். || Engine Braking Helps Your Brakes || tick
-[Scooter | scooter cutaway with a belt between two pulleys]
+[Scooter | open scooter engine side showing a black rubber belt around two metal pulleys]
 இப்போ உங்களுக்கு ஒரு கேள்வி வரும். Scooter-ல clutch lever-ஏ இல்ல, gear-ம் இல்ல. அது எப்படி ஓடுது? || Scooter: No Gears? || big
 அதுக்குள்ள 2 கப்பிகள், நடுவுல ஒரு belt. பேரு CVT. || 2 Pulleys + 1 Belt = CVT || big
 கப்பி நடுவுல விரியும், சுருங்கும். அதனால belt ஏறி இறங்கும். || Pulleys Open and Close → Belt Moves || flow
@@ -82,7 +83,7 @@ Number 4, gear மாத்தும்போது clutch முழுசா �
 (gap)
 Number 5, engine oil. பல bikes-ல gearbox-க்கும் clutch-க்கும் அதே oil தான். அதனால bike-க்கான oil-ஐ மட்டும் use பண்ணுங்க. || Use Oil Made for Bikes || list:5
 Car oil போட்டா clutch வழுக்க வாய்ப்பு இருக்கு. || Car Oil can Make the Clutch Slip || warn
-[Synchro | fork sliding a toothed ring, close cutaway]
+[Synchro | metal gear shift fork and a toothed ring from a gearbox, close up]
 Gear மாத்தும்போது டக்னு ஒரு சத்தம் வருமே, அது என்ன? || What's that "Tak" Sound? || big
 Fork ஒரு வளையத்தை நகர்த்தும். அந்த வளையத்துல இருக்குற பற்கள், பக்கத்து gear-ஓட குழியில விழும். || Ring Slides → Teeth Drop into Slots || flow
 அந்த பூட்டு விழுற சத்தம் தான் அது. லேசா வந்தா normal. || Light Sound = Normal || tick

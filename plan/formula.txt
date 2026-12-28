@@ -1,0 +1,71 @@
+# channel/number | the sum exactly as after "calc:" | formula shown before the values
+fintech/002 | 4*0.25=1 | Negative Mark = Wrong × 0.25
+fintech/002 | 70-5=65 | Final Mark = Correct − Negative
+fintech/002 | 7200/100=72 | Time per Question = Total ÷ Questions
+fintech/002 | 0.5-0.125=0.375 | Guess = Win − Loss
+fintech/003 | 92000/2=46000 | Shareholder பங்கு = (Profit − Interest) ÷ 2
+fintech/003 | 5/500=0.01 | Dividend Yield = Dividend ÷ Price
+fintech/003 | 12/100=0.12 | Total Return = (Gain + Dividend) ÷ Buy Price
+fintech/003 | 30/3=10 | Average = Total ÷ Count
+fintech/003 | 1000*3=3000 | Simple Interest = P × R × T
+fintech/003 | 10000*1.1=11000 | Compound: A = P × (1 + r)
+fintech/003 | 13310/1.331=10000 | Present Value = FV ÷ (1 + r)ⁿ
+fintech/003 | 0.8*1=0.8 | Index = Weight × Move
+fintech/003 | 20/200=0.10 | Return = Gain ÷ Buy Price
+fintech/004 | 100*1.06=106 | New Price = Old × (1 + Inflation)
+fintech/004 | 100000/1.79=55866 | Real Value = Money ÷ Inflation Factor
+fintech/004 | 72/6=12 | Rule of 72: Years = 72 ÷ Rate
+fintech/004 | 7-6=1 | Real Return ≈ Return − Inflation
+fintech/004 | 1.07/1.06=1.0094 | Real = (1 + r) ÷ (1 + i) − 1
+fintech/004 | 24000/12=2000 | Monthly = Yearly ÷ 12
+fintech/004 | 1200000/96=12500 | Monthly Saving = Goal ÷ Months
+fintech/004 | 30000-6000=24000 | Savings = Income − Expense
+fintech/004 | 6000/30000=0.20 | Savings Rate = Saved ÷ Income
+fintech/004 | 2000*360=720000 | Total = Monthly × Months
+fintech/005 | 100000*0.12=12000 | Making Charge = Price × %
+fintech/005 | 5/5=1 | Return = Gain ÷ Invested
+fintech/005 | 72/8=9 | CAGR ≈ 72 ÷ Years to Double
+fintech/005 | 2**0.125=1.0905 | CAGR = (End ÷ Start)^(1/n) − 1
+fintech/005 | 150000/5000000=0.03 | Rental Yield = Yearly Rent ÷ Price
+fintech/005 | 3-6=-3 | Real Return = Return − Inflation
+fintech/005 | 7*0.20=1.4 | Tax = Interest × Tax Rate
+fintech/005 | 1.2/40=0.03 | Yield = Rent ÷ Price
+fintech/006 | 2/10=0.20 | Loss % = Loss ÷ Total
+fintech/006 | 70/0.08=875 | Bond Price = Coupon ÷ Rate
+fintech/006 | 36/3=12 | Average = Total ÷ Count
+fintech/006 | 32/3=10.67 | Variance = Sum of Squares ÷ n
+fintech/006 | 10.67**0.5=3.27 | SD = √Variance
+fintech/006 | 10*1.5=15 | Share Move = Market × Beta
+fintech/006 | 6/12=0.5 | Sharpe = (Return − Risk Free) ÷ SD
+fintech/006 | 50/50=1 | Gain Needed = Loss ÷ What is Left
+nattu/002 | 3000*0.94=2820 | Water = Weight × 94%
+nattu/003 | 36/12=3 | Gear Ratio = Big Teeth ÷ Small Teeth
+nattu/003 | 5000/30=166.7 | Wheel RPM = Engine RPM ÷ Ratio
+nattu/003 | 166.7*1.8=300 | Distance = Rounds × Wheel Round
+nattu/003 | 300*60/1000=18 | Speed = Metres × 60 ÷ 1000
+nattu/003 | 42/14=3 | Gear Ratio = Big Teeth ÷ Small Teeth
+nattu/005 | 100*6=600 | Bill = Units × Price
+nattu/006 | 5*5=25 | Lever: Force × Length Ratio
+nattu/006 | 25*8=200 | Pressure Same: Force × Area Ratio
+nattu/006 | 5*4=20 | Double Speed = 4 × Distance
+nattu/006 | 60/3.6=16.7 | m/s = km/h ÷ 3.6
+nattu/006 | 16.7+20=37 | Stopping = Thinking + Braking
+nattu/006 | 17+20=37 | Stopping = Thinking + Braking
+gtc/003 | 30*26=780 | Time = Minutes × Days
+gtc/004 | 650*2=1300 | Amount = Rate × Qty
+gtc/004 | 1500*0.18=270 | GST = Total × 18%
+gtc/004 | 1500+270=1770 | Bill = Total + GST
+wallet/002 | 22/365=0.0603 | Daily Rate = APR ÷ 365
+wallet/002 | 2000*0.000603=1.21 | Daily Interest = Balance × Daily Rate
+wallet/002 | 2000*0.01=20 | 1% of the Balance
+wallet/002 | 20+36=56 | Minimum = 1% + Interest
+wallet/002 | 100-36=64 | Off the Debt = Payment − Interest
+wallet/002 | 3000*0.26/12=65 | Monthly Interest = Balance × APR ÷ 12
+wallet/003 | 2000/5000=0.40 | Utilization = Balance ÷ Limit
+wallet/004 | 360*20=7200 | Total Cost = Yearly × Years
+wallet/004 | 60000*10=600000 | Income Need = Salary × Years
+wallet/005 | 3000*6=18000 | Emergency Fund = Expenses × Months
+wallet/005 | 10000*0.04=400 | Interest = Savings × Rate
+wallet/006 | 2451*180=441180 | Total Paid = Payment × Months
+wallet/006 | 300000*0.065/12=1625 | Interest = Loan × Rate ÷ 12
+wallet/006 | 6000/200=30 | Break-even = Cost ÷ Monthly Saving

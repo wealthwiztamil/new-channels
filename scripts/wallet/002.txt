@@ -18,7 +18,7 @@ APR is a yearly rate. But most cards charge you daily. || Yearly Rate, Charged D
 Twenty two percent, divided by three hundred sixty five, is about six hundredths of one percent a day. || 22% ÷ 365 = 0.06% a Day || calc:22/365=0.0603
 Sounds tiny. On two thousand dollars, that's about a dollar twenty a day. || $2,000 → $1.21 a Day || calc:2000*0.000603=1.21
 You wake up, a dollar twenty. You take a day off, a dollar twenty. || Every Single Day || 
-Over a thirty day month, that's roughly thirty six dollars. || About $36 a Month || calc:1.21*30=36.3
+Over a thirty day month, that's roughly thirty six dollars. || $1.21 × 30 Days = $36 a Month || calc:1.21*30=36.3
 Keep that number in your head. Thirty six dollars, just to stand still. || $36 to Stand Still || big
 [The minimum | bank envelope with a small coin stack]
 Now the minimum payment. Every bank has its own formula. || The Minimum Payment || big

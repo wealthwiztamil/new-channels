@@ -112,7 +112,7 @@ Nifty-ல 50 companies. Sensex-ல 30 companies. || Nifty: 50, Sensex: 30 || com
 Example, 2 companies. A-க்கு 80% weight, B-க்கு 20% weight. A plus 1%, B minus 2%. || A: 80%, +1%. B: 20%, −2% || compare
 A கொடுக்கிறது, 0.8 into 1, plus 0.8%. || 0.8 × 1 = +0.8% || calc:0.8*1=0.8
 B கொடுக்கிறது, 0.2 into minus 2, minus 0.4%. || 0.2 × (−2) = −0.4% || calc:0.2*2=0.4
-மொத்தம், plus 0.4%. B அதிகமா decrease ஆனாலும், index increase ஆகுது! || Index: +0.4% || calc:0.8-0.4=0.4
+மொத்தம், plus 0.4%. B அதிகமா decrease ஆனாலும், index increase ஆகுது! || 0.8 − 0.4 = +0.4% || calc:0.8-0.4=0.4
 அதனால தான் சில நாள், Nifty plus-ல இருக்கும், ஆனா உங்க share minus-ல இருக்கும். || Nifty Plus, Your Share Minus? Now You Know || big
 இந்த weighted average கணக்கு, 3 exams-லயும் வேற வேற பேர்ல வரும். || Weighted Average: Used in All 3 || tick
 [5 Safety | umbrella over a small stack of coins]

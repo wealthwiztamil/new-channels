@@ -56,7 +56,7 @@ Fridge வர்றதுக்கு முன்னாடி என்ன ப�
 சாப்பாடு குளிர்ல ஏன் கெடல? || Why doesn't Cold Food Spoil? || big
 சாப்பாட்டை கெடுக்கிறது கண்ணுக்கு தெரியாத bacteria. சூட்டுல அது வேகமா பெருகும். || Warm: Bacteria Grow Fast || 
 சில bacteria, 20 minutes-ல double ஆகும். 1, 2, 4, 8. || Some Double in 20 Minutes || flow
-1 hour-ல 3 times double. 2 hours-ல 6 times. ஒண்ணு, 64 ஆகிடும்! || 2 Hours: 1 → 64 || calc:2**6=64
+1 hour-ல 3 times double. 2 hours-ல 6 times. ஒண்ணு, 64 ஆகிடும்! || 2 × 2 × 2 × 2 × 2 × 2 = 64 || calc:2**6=64
 குளிர்ல அது சாகாது. தூங்கும், மெதுவா வளரும். அதனால fridge-ல வச்சதும் ஒரு நாள் கெடும். || Cold: They Slow Down, not Die || warn
 சமைச்ச சாப்பாட்டை 3 to 4 days-க்குள்ள முடிச்சுடுங்க. || Cooked Food: 3 to 4 Days || tick
 Smell பாத்து மட்டும் நம்பாதீங்க. சில கெட்ட சாப்பாட்டுல வாசனையே வராது. || No Smell doesn't Mean Safe || warn
@@ -75,7 +75,7 @@ Example, ஒரு fridge 200 units. இன்னொண்ணு 300 units. || 2
 [Buy | two fridges of different sizes in a shop]
 புதுசா வாங்கப் போறீங்களா? மூணு விஷயம் பாருங்க. || Buying New? 3 Things || big
 (gap)
-First, அளவு. ஒரு ஆளுக்கு சுமார் 70 to 80 litres. 4 people-க்கு 280 to 320. || About 70 to 80 Litres a Person || calc:4*75=300
+First, அளவு. ஒரு ஆளுக்கு சுமார் 70 to 80 litres. 4 people-க்கு 280 to 320. || 4 People × 75 = 300 Litres || calc:4*75=300
 தேவையை விட பெருசு வாங்கினா, காலி இடத்தையும் சேர்த்து குளிர வைக்கும். || Too Big = Wasted Power || warn
 (gap)
 Second, star label. Star எண்ணிக்கையை மட்டும் பாக்காதீங்க. Units-ஐ பாருங்க. Year-ம் பாருங்க. || Check Units and Year, not just Stars || list:2

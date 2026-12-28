@@ -61,7 +61,7 @@ A high yield savings account usually fits. Check for F D I C insurance, or N C U
 The standard coverage is two hundred fifty thousand dollars, per depositor, per bank, per ownership category. || Covered up to $250,000 || 
 What about the interest? Ten thousand dollars at four percent earns about four hundred a year. || $10,000 × 4% = $400 || calc:10000*0.04=400
 At a tenth of a percent, it earns ten dollars. || $10,000 × 0.1% = $10 || calc:10000*0.001=10
-Same safety. Same money. Three hundred ninety dollars apart. || $390 Difference || calc:400-10=390
+Same safety. Same money. Three hundred ninety dollars apart. || $400 − $10 = $390 || calc:400-10=390
 Rates move, so compare before you open one. || Rates Change. Compare || 
 Why not stocks? Because layoffs and market drops like to arrive together. || Why Not Stocks? || big
 If your ten thousand becomes seven thousand the same month you lose your job, that isn't a safety net. || $10,000 → $7,000 at the Worst Time || warn

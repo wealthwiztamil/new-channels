@@ -60,7 +60,7 @@ Speed double ஆனா, நிக்கிற தூரம் double ஆகு�
 இல்ல! 4 times ஆகும்! || No! 4 Times! || big
 30 kilometre speed-ல, brake பிடிச்சதுக்கு அப்புறம் சுமார் 5 metres. || 30 km/h: about 5 m || compare
 60-ல? 5 into 4, 20 metres. || 60 km/h: 5 × 4 = 20 m || calc:5*4=20
-இதோட, நீங்க பாத்து, brake பிடிக்க 1 second ஆகும். 60-ல, 1 second-ல 17 metres போயிடும். || 1 Second at 60 = 17 m || calc:60/3.6=16.7
+இதோட, நீங்க பாத்து, brake பிடிக்க 1 second ஆகும். 60-ல, 1 second-ல 17 metres போயிடும். || 60 ÷ 3.6 = 17 m a Second || calc:60/3.6=16.7
 17 plus 20, 37 metres. 3 bus நீளத்துக்கும் மேல! || 17 + 20 = 37 m || calc:17+20=37
 அதனால முன்னாடி வண்டியில இருந்து, குறைஞ்சது 2 seconds தூரம் விடுங்க. மழையில 4 seconds. || Gap: 2 Seconds, Rain 4 || big
 எப்படி அளக்கிறது? முன்னாடி வண்டி ஒரு post-ஐ தாண்டும்போது எண்ண ஆரம்பிங்க. || Count from a Lamp Post || tick

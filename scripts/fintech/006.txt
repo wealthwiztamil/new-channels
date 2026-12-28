@@ -65,7 +65,7 @@ Shortcut. Rate, price, எப்பவும் எதிர் எதிர் 
 (gap)
 Sixth thief, reinvestment risk. || Reinvestment Risk || list:6
 5 years-க்கு முன்னாடி 8% FD போட்டீங்க. இப்போ முடிஞ்சுடுச்சு. மறுபடியும் போடலாம்னா, இப்போ 6.5% தான். || Old FD 8%, New FD 6.5% || compare
-10 lakh-க்கு, 80,000 வந்த இடத்துல, 65,000 தான் வரும். || ₹10 Lakh: ₹80,000 → ₹65,000 || calc:80000-65000=15000
+10 lakh-க்கு, 80,000 வந்த இடத்துல, 65,000 தான் வரும். || ₹80,000 − ₹65,000 = ₹15,000 || calc:80000-65000=15000
 Retired ஆனவங்களை அதிகம் பாதிக்கிற திருடன் இவன் தான். || Hurts Retired People Most || warn
 [7 Concentration | many eggs in one basket on a cycle]
 (gap)
@@ -120,7 +120,7 @@ Interest rate-க்கு பூட்டு, உங்க goal-ஓட years-�
 4 years கழிச்சு பணம் வேணும்னா, 4 years bond. முடியும் வரைக்கும் வச்சிருந்தா, நடுவுல price ஆடுறது உங்களை பாதிக்காது. || Need in 4 Years? 4 Year Bond || tick
 (gap)
 Reinvestment-க்கு பூட்டு, FD ladder. || Reinvestment → FD Ladder || list:6
-3 lakh-ஐ ஒரே FD-ல போடாம, 1 lakh, 1 lakh, 1 lakh. 1 year, 2 years, 3 years. || ₹3 Lakh = 1 + 1 + 1, for 1, 2, 3 Years || calc:1+1+1=3
+3 lakh-ஐ ஒரே FD-ல போடாம, 1 lakh, 1 lakh, 1 lakh. 1 year, 2 years, 3 years. || ₹1L + ₹1L + ₹1L = ₹3 Lakh || calc:1+1+1=3
 ஒவ்வொரு வருஷமும் ஒண்ணு முடியும். எல்லாமே ஒரே நாள்ல கம்மி rate-ல மாட்டாது. || One Matures Every Year || tick
 (gap)
 Concentration-க்கு பூட்டு, நிறைய கூடை. || Concentration → Many Baskets || list:7

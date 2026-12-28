@@ -33,7 +33,7 @@ Whole life, three hundred sixty a month. Term, thirty. The difference is three h
 Times twelve, that's three thousand nine hundred sixty dollars a year. || $330 × 12 = $3,960 a Year || calc:330*12=3960
 Suppose you invest that every month for twenty years, and average six percent. || 20 Years at 6% (Example) || 
 You'd have about one hundred fifty two thousand dollars. || About $152,000 || big
-You put in seventy nine thousand of that yourself. The rest is growth. || You Put In $79,200 || calc:3960*20=79200
+You put in seventy nine thousand of that yourself. The rest is growth. || $3,960 × 20 Years = $79,200 || calc:3960*20=79200
 Sounds like an easy win for term. But there's a catch, and it's you. || The Catch is You || big
 The math only works if you really invest that three thirty. Every month. For twenty years. || Only if You Really Do it || warn
 If it quietly turns into takeout and gadgets, term gave you protection, and nothing else. || Spent it? No Savings || warn
@@ -56,7 +56,7 @@ I, income. Your salary, times the years your family needs it. Sixty thousand, ti
 M, mortgage. What's left. Say, two hundred thousand. || Mortgage: $200,000 || list:M
 (gap)
 E, education. Say, one hundred thousand. || Education: $100,000 || list:E
-Add it up. Nine hundred thirty thousand. || Total: $930,000 || calc:30+600+200+100=930
+Add it up. Nine hundred thirty thousand. || $30K + $600K + $200K + $100K = $930,000 || calc:30+600+200+100=930
 Now subtract what you already have. Savings of fifty thousand, and work coverage of one hundred twenty. || Minus $50,000 and $120,000 || 
 That leaves seven hundred sixty thousand. || $930,000 − $170,000 = $760,000 || calc:930-170=760
 It's an estimate, not a rule. But it beats picking a round number because it sounds nice. || Better than a Random Number || tick
