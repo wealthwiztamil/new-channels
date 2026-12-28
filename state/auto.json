@@ -55,16 +55,8 @@
    "f": "auto-nattu003a",
    "tail": "n003a",
    "en": false,
-   "tries": 0,
-   "at": "2026-12-28T15:31+00:00"
-  },
-  {
-   "f": "auto-nattu003b",
-   "tail": "n003b",
-   "en": false,
    "tries": 1,
-   "at": "2026-12-28T18:26+00:00",
-   "gpu": 1
+   "at": "2026-12-28T15:31+00:00"
   },
   {
    "f": "auto-kalam003a",
