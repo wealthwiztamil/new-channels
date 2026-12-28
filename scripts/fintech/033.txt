@@ -1,0 +1,76 @@
+# title: SIP vs STP vs SWP: 3 பேர், 3 வேலை! | NISM V-A Tamil
+# desc: NISM Series V-A: Systematic Investment, Transfer and Withdrawal Plans with a tap, pipe and tumbler picture, rupee cost averaging sum, SWP units sum, top-up, tax points and 5 practice questions. Education only, not investment advice.
+# short: 1-4,7-19
+# src: https://www.amfiindia.com ; https://investor.sebi.gov.in
+# cuts: cuts/fintech033.txt
+[Hook | three brass taps over three clay pots]
+ஒருத்தருக்கு மாசம் சம்பளம் வருது. ஒருத்தருக்கு மொத்தமா 10 lakhs வந்திருக்கு. ஒருத்தர் retire ஆகிட்டார். || Salary | Lump Sum | Retired || list
+மூணு பேருக்கும் ஒரே plan சரி வருமா? || One Plan for All 3? || quiz:?
+வராது. அதனால தான் மூணு இருக்கு. SIP, STP, SWP. பேர் ஒரே மாதிரி, வேலை நேர் எதிர்! || SIP | STP | SWP || big
+வாங்க, எப்படினு பாக்கலாம். || வாங்க, பாக்கலாம் || 
+This is Jeeva, welcome to Money Mastery Tamil! || Welcome to Money Mastery Tamil || logo
+இது educational video மட்டும் தான். Investment advice இல்ல. || Educational Only ||
+[Picture | tap filling a pot, pipe between pots, small tap at the bottom]
+மூணையும் ஒரு தண்ணி தொட்டி மாதிரி ஞாபகம் வச்சுக்கோங்க. || Think of a Water Tank || big
+SIP, உள்ள தண்ணி விடுற குழாய். Bank-ல இருந்து fund-க்கு. || SIP: Bank → Fund || flow
+STP, ஒரு தொட்டியில இருந்து இன்னொரு தொட்டிக்கு போற pipe. Fund-ல இருந்து fund-க்கு. || STP: Fund → Fund || flow
+SWP, கீழ இருக்கிற சின்ன குழாய். Fund-ல இருந்து bank-க்கு. || SWP: Fund → Bank || flow
+இது புரிஞ்சா, exam-ல 2 questions உறுதி! || 2 Marks Safe! || tick
+(gap)
+[SIP | calendar with coins on one date each month]
+SIP. Systematic Investment Plan. மாசா மாசம் ஒரே amount. || SIP: Systematic Investment Plan || big
+இதுல ஒரு அழகு இருக்கு. விலை குறைஞ்சா, அதே பணத்துக்கு அதிக units. விலை ஏறினா, கம்மி units. || Low Price = More Units || compare
+கணக்கு பாக்கலாம். மாசம் 3,000 rupees. 3 months. NAV 30, 20, 25. || ₹3,000 a Month. NAV 30, 20, 25 || big
+முதல் மாசம், 3,000 divided by 30. 100 units. || 3,000 ÷ 30 = 100 || calc:3000/30=100
+அடுத்து, 3,000 divided by 20. 150 units. || 3,000 ÷ 20 = 150 || calc:3000/20=150
+மூணாவது, 3,000 divided by 25. 120 units. || 3,000 ÷ 25 = 120 || calc:3000/25=120
+மொத்தம் 9,000 rupees, 370 units. 9,000 divided by 370, சராசரி விலை 24.32. || 9,000 ÷ 370 = ₹24.32 || calc:9000/370=24.32
+ஆனா அந்த மூணு NAV-ஓட சராசரி? 75 divided by 3, 25. || Average NAV: 75 ÷ 3 = 25 || calc:75/3=25
+உங்க விலை, சராசரியை விட கம்மி! இதுக்கு பேர், rupee cost averaging. || Rupee Cost Averaging || tick
+கவனம். இது லாபத்துக்கு guarantee இல்ல. Market விழுந்துட்டே இருந்தா, SIP-லயும் நஷ்டம் வரும். || NOT a Profit Guarantee || warn
+(gap)
+[STP | glass pipe carrying water from one tank to a wavy one]
+STP. Systematic Transfer Plan. மொத்தமா 6 lakhs வந்திருக்கு. ஒரே நாள்ல equity-ல போட பயம். || STP: Systematic Transfer Plan || big
+என்ன பண்ணுவாங்க? முதல்ல liquid fund-ல வச்சுட்டு, மாசா மாசம் equity fund-க்கு மாத்துவாங்க. || Liquid → Equity, Monthly || flow
+12 months-னா, 6 lakhs divided by 12, மாசம் 50,000 rupees. || 6,00,000 ÷ 12 = ₹50,000 || calc:600000/12=50000
+Trap question! ஒவ்வொரு transfer-ம், liquid fund-ல ஒரு விற்பனை. அதனால அதுல வர்ற லாபத்துக்கு tax உண்டு. || Every Transfer = A Sale. Tax May Apply || warn
+அதோட, ரெண்டு fund-ம் ஒரே fund house-ஓடதா இருக்கணும். || Usually the Same Fund House || tick
+(gap)
+[SWP | small tap dripping into a cup, big tank behind]
+SWP. Systematic Withdrawal Plan. Retire ஆனவருக்கு மாசம் ஒரு amount வேணும். || SWP: Systematic Withdrawal Plan || big
+மாசம் 10,000 rupees. NAV 40. 10,000 divided by 40, 250 units விக்கப்படும். || 10,000 ÷ 40 = 250 Units || calc:10000/40=250
+அடுத்த மாசம் NAV 32-க்கு விழுந்துடுச்சு. 10,000 divided by 32, 312.5 units! || 10,000 ÷ 32 = 312.5 Units! || calc:10000/32=312.5
+பாத்தீங்களா? SIP-ல நல்லது பண்ணின அதே விஷயம், SWP-ல எதிரா வேலை செய்யும். விலை குறைஞ்சா, அதிக units போயிடும். || SIP's Friend is SWP's Enemy || warn
+அதிகமா எடுத்தா, தொட்டி காலியாகும். SWP, வட்டி மாதிரி இல்ல. உங்க முதலும் கரையலாம். || Capital Can Run Out || warn
+IDCW-க்கும் இதுக்கும் வித்தியாசம்? IDCW-ல எப்போ, எவ்வளவுனு fund house முடிவு பண்ணும். SWP-ல நீங்க. || IDCW: They Decide. SWP: You Decide || compare
+(gap)
+[Exam | exam sheet beside three small taps]
+Exam நேரம். 5 questions. || 5 Questions || big
+(gap)
+Question 1. Fund-ல இருந்து fund-க்கு மாறுறது எது? || Q1. Fund to Fund? || quiz:STP
+(gap)
+STP. || STP || tick
+(gap)
+Question 2. மாசம் 5,000 SIP. NAV 25. எத்தனை units? || Q2. ₹5,000 at NAV 25? || quiz:200
+(gap)
+5,000 divided by 25, 200 units. || 200 Units || calc:5000/25=200
+(gap)
+Question 3. Rupee cost averaging லாபத்துக்கு guarantee-யா? || Q3. Does Averaging Guarantee Profit? || quiz:No
+(gap)
+இல்ல. || No || tick
+(gap)
+Question 4. NAV விழுந்தா, SWP-ல விக்கிற units கூடுமா, குறையுமா? || Q4. NAV Falls: SWP Units? || quiz:More
+(gap)
+கூடும். || More Units || tick
+(gap)
+Question 5. STP-ல tax வர வாய்ப்பு இருக்கா? || Q5. Can STP Be Taxed? || quiz:Yes
+(gap)
+இருக்கு. ஒவ்வொரு transfer-ம் ஒரு விற்பனை. || Yes. Each Transfer is a Sale || tick
+[Close | three pots in a row, evening light]
+Summary. SIP உள்ள, STP நடுவுல, SWP வெளிய. || SIP In | STP Across | SWP Out || flow
+இது education மட்டும். முதலீட்டுக்கு SEBI registered adviser கிட்ட கேளுங்க. || Educational Only. Ask a SEBI Registered Adviser ||
+இதோட அடுத்த topic-ஐ, அடுத்த video-ல பாக்கலாம். || Next Topic: Next Video ||
+5-க்கு எத்தனை மார்க்? Comment பண்ணுங்க. || Your Score out of 5? || big
+[End | finger presses like, share, comment, subscribe one by one]
+பிடிச்சிருந்தா ஒரு like பண்ணிடுங்க, friends-க்கும் share பண்ணுங்க. || Like & Share பண்ணுங்க || end
+Next என்ன video வேணும்னு comment பண்ணுங்க. Subscribe பண்ணிக்கோங்க. Thank you! || Comment & Subscribe || end

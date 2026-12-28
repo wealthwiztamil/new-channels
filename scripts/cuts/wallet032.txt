@@ -1,0 +1,23 @@
+# title: The $35 Overdraft: How One Coffee Turns Into Four Fees #Shorts
+# full: wallet/032
+[Hook | single coffee cup with a long paper receipt curling off a table]
+A coffee. Five dollars. By midnight, it had cost a hundred and forty five. || A $145 Coffee || warn
+No thief. No scam. Just the fine print on an ordinary checking account. || No Thief. Just Fine Print || big
+Let me show you how it happened, hour by hour. || Hour by Hour || 
+[Morning | bank balance glowing low on a dark phone]
+Friday, eight A M. Marcus has forty dollars in checking. His paycheck lands on Monday. || Friday: $40 Left || big
+At nine, his gym membership comes out. Forty two dollars. || 9 AM: Gym, $42 || flow
+He's two dollars short. The bank pays it anyway. That sounds kind. || $2 Short. Bank Pays || 
+It charges him thirty five dollars for the favor. || Fee 1: $35 || list:1
+[Afternoon | falling dominoes on a dark table]
+At noon, a coffee. Five dollars. Fee number two. || Coffee: Fee 2 || list:2
+At three, a streaming service. Eleven dollars. Fee number three. || Streaming: Fee 3 || list:3
+At six, gas. Twenty dollars. Fee number four. || Gas: Fee 4 || list:4
+Four times thirty five. One hundred forty dollars in fees. || 4 × $35 = $140 || calc:4*35=140
+Add the coffee itself, and that's your hundred forty five. || $140 + $5 = $145 || calc:140+5=145
+It started with being two dollars short. || All from $2 Short || warn
+[As a loan | tiny coin beside a huge iron weight]
+Look at that first fee as a loan. The bank lent him two dollars, for three days. || A $2 Loan for 3 Days || big
+[End | the full video itself: thumbnail, title, channel logo, a finger opens it; then like, share, save]
+The rest is in the full video, on our YouTube channel, Wallet and Wall Street. || Full Video: Wallet & Wall Street || fullvid
+Like it, share it, and save it for later. || Like, Share, Save || end

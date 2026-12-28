@@ -103,3 +103,48 @@ gtc/018 | 5000/60=83.33 | Cost a Month = Price ÷ Months
 gtc/019 | 200000*0.2=40000 | Yearly Upkeep = Build Cost × 20%
 gtc/020 | 47/50*100=94 | Score % = Correct ÷ Total × 100
 kalam/019 | 62/344*100=18.02 | பங்கு % = சொன்னவர்கள் ÷ மொத்தம் × 100
+fintech/032 | 10000*0.00005=0.5 | Stamp Duty = Amount × 0.005%
+fintech/032 | 9999.5/50=199.99 | Units = Amount ÷ NAV
+fintech/032 | 9999.5/51=196.07 | Units = Amount ÷ NAV
+fintech/032 | 50*0.99=49.5 | Redemption Price = NAV × (1 − Load)
+fintech/033 | 3000/30=100 | Units = SIP ÷ NAV
+fintech/033 | 3000/20=150 | Units = SIP ÷ NAV
+fintech/033 | 3000/25=120 | Units = SIP ÷ NAV
+fintech/033 | 9000/370=24.32 | Average Cost = Total Money ÷ Total Units
+fintech/033 | 75/3=25 | Average NAV = Sum of NAVs ÷ Months
+fintech/033 | 600000/12=50000 | Monthly Transfer = Amount ÷ Months
+fintech/033 | 10000/40=250 | Units Sold = Withdrawal ÷ NAV
+fintech/033 | 10000/32=312.5 | Units Sold = Withdrawal ÷ NAV
+fintech/033 | 5000/25=200 | Units = SIP ÷ NAV
+wallet/031 | 900+600+300+600=2400 | Yearly Total = All Yearly Bills
+wallet/031 | 2400*0.24=576 | Interest = Balance × Rate
+wallet/031 | 2400/12=200 | Monthly Saving = Yearly Total ÷ 12
+wallet/031 | 2400/26=92.3 | Per Paycheck = Yearly Total ÷ 26
+wallet/031 | 600/4=150 | Per Month = Bill ÷ Months Left
+wallet/032 | 4*35=140 | Fees = Overdrafts × Fee
+wallet/032 | 140+5=145 | Real Cost = Fees + Coffee
+wallet/033 | 400000*0.8=320000 | Loan = Price × 80%
+wallet/033 | 320000*0.065=20800 | Interest = Loan × Rate
+wallet/033 | 400000*0.01=4000 | Cost = Price × 1%
+wallet/033 | 20800+4000+2000+4000=30800 | Money Gone = Interest + Tax + Insurance + Repairs
+wallet/033 | 30800/12=2566.7 | Monthly = Yearly ÷ 12
+wallet/033 | 80000*0.04=3200 | Opportunity Cost = Down Payment × Rate
+wallet/033 | 400000*0.03=12000 | Growth = Price × 3%
+wallet/033 | 400000*0.03+400000*0.06=36000 | Moving Cost = Buying + Selling Costs
+wallet/034 | 300000*0.9=270000 | Loan = Price × 90%
+wallet/034 | 270000*0.006=1620 | Yearly PMI = Loan × Rate
+wallet/034 | 1620/12=135 | Monthly PMI = Yearly ÷ 12
+wallet/034 | 300000*0.8=240000 | Ask Line = Original Value × 80%
+wallet/034 | 300000*0.78=234000 | Automatic Line = Original Value × 78%
+wallet/034 | 240000-234000=6000 | Gap = Ask Line − Automatic Line
+wallet/034 | 15*135=2025 | Extra Paid = Months × PMI
+wallet/034 | 258000/350000*100=73.7 | Loan to Value % = Balance ÷ Value × 100
+wallet/034 | 100*24=2400 | Extra Principal = Per Month × Months
+nattu/031 | 100/3.6=27.8 | Metres per Second = km/h ÷ 3.6
+nattu/031 | 27.8*27.8/1.2=644 | Stopping Distance = Speed² ÷ (2 × Braking)
+nattu/032 | 2000/20=100 | Hours = Battery ÷ Average Use
+nattu/032 | 100/24=4.17 | Days = Hours ÷ 24
+nattu/033 | 300/15=20 | Litres = Distance ÷ Mileage
+nattu/033 | 300/20=15 | Litres = Distance ÷ Mileage
+nattu/034 | 6*6=36 | Space per Plant = Length × Width
+nattu/034 | 43560/36=1210 | Plants = Acre ÷ Space per Plant

@@ -1,0 +1,20 @@
+# title: UPI Speaker Box: "பணம் வந்தது"னு எப்படி பேசுது? உள்ள ஒரு SIM! #Shorts
+# full: nattu/032
+[Hook | small speaker box glowing on a vegetable cart at night]
+"இருபது ரூபாய் பெறப்பட்டது!" காய்கறி வண்டியில ஒரு சின்ன பெட்டி கத்துது. || "Rs 20 Received!" || big
+அது phone-ஓட connect ஆகல. WiFi இல்ல. கடைக்காரர் phone switch off! || No Phone. No WiFi! || warn
+அப்போ அதுக்கு யார் சொன்னாங்க? உடைச்சு பாக்கலாம்! || Who Told It? Open It! || big
+[Open | speaker box opened, circuit board, battery and round speaker]
+மூடியை திறக்கலாம். உள்ள முதல்ல தெரியுறது, ஒரு speaker, ஒரு battery. || Speaker + Battery || flow
+நடுவுல ஒரு பச்சை board. அதோட மூலையில பாருங்க. SIM card! || A SIM Card! || big
+ஆமா, உங்க phone-ல இருக்கிற மாதிரியே. இந்த பெட்டியே ஒரு பேசாத phone தான்! || The Box is a Tiny Phone! || tick
+அதுக்கு screen இல்ல, button ரெண்டு மூணு. Net-ஐ மட்டும் கேட்டுட்டே இருக்கும். || No Screen. It Only Listens || compare
+[Path | line of light racing between four glowing buildings]
+இப்போ நீங்க 20 rupees அனுப்புறீங்க. அந்த 2 seconds-ல என்ன நடக்குது? || What Happens in 2 Seconds? || quiz:?
+QR-ஐ scan பண்ணதும், உங்க app-க்கு கடையோட UPI ID கிடைக்குது. || QR → UPI ID || flow
+நீங்க PIN போட்டதும், உங்க bank-ல இருந்து 20 rupees கழியுது. || PIN → Your Bank || flow
+நடுவுல NPCI-ங்கிற ஒரு junction. அது கடைக்காரர் bank-க்கு வழி காட்டுது. || NPCI: The Junction || big
+கடைக்காரர் bank "வந்துடுச்சு"-னு சொல்லுது. அந்த செய்தி speaker company-ஓட server-க்கு போகுது. || Shop's Bank → Server || flow
+[End | the full video itself: thumbnail, title, channel logo, a finger opens it; then like, share, save]
+இதோட மீதி, full video-ல இருக்கு. நம்ம YouTube channel, Nattu Boltu-ல போய் பாருங்க! || முழு வீடியோ: Nattu Boltu || fullvid
+Like பண்ணுங்க, share பண்ணுங்க, save பண்ணி வச்சுக்கோங்க. || Like, Share, Save || end

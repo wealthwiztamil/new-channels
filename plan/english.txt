@@ -29,9 +29,9 @@
 29 Need 10,000 a month: IDCW or SWP? (V-A)
 30 8 units, 30 questions, one video: V-A grand test
 31 One form mistake and the SIP is rejected: KYC (V-A)
-32 Purchase, redemption, switch: when does money arrive? (V-A)
-33 SIP, STP, SWP: 3 people, 3 jobs (V-A)
-34 No nominee: who gets the money? (V-A)
+32 Mutual fund cut-off time: which day's NAV?
+33 SIP, STP, SWP: three plans, three jobs
+34 KYC status: validated, registered, on hold
 36 Why a fund's price moves: types of risk (V-A)
 37 Is a 20% return real? Absolute, CAGR, XIRR (V-A)
 38 Standard deviation, beta, Sharpe made easy (V-A)
@@ -206,10 +206,10 @@
 28 All are equal by birth (Kural)
 29 Saying is easy. Doing? (Kural)
 30 Do we help only to earn merit? (Purananuru)
-31 Can you smile in trouble? (Kural)
-32 The deeper you dig: how knowledge grows (Kural)
-33 Who decides your height? (Kural)
-34 Which wound never heals? (Kural)
+31 Can you smile in hard times? (Kural 621)
+32 How knowledge grows (Kural 396)
+33 Who decides your height? (Kural 595)
+34 The wound that never heals (Kural 129)
 35 The way to reach what you wish (Kural)
 36 When it seems impossible (Kural)
 37 How to welcome a guest (Kural)
@@ -257,10 +257,10 @@
 28 A nail sinks, a 1 lakh ton ship floats: how?
 29 Turmeric turns red: a science lab in your kitchen
 30 Air lifts a 400 ton plane: inside a jet engine
-31 Why a train does not slip off: the wheel's secret
-32 How the UPI speaker box talks: there is a SIM inside
-33 A diesel engine has no spark plug! How does it fire?
-34 Banana is not a tree! Then what is it?
+31 Why trains do not slip
+32 Inside the UPI speaker box: a SIM!
+33 Diesel engine: fire without a spark
+34 The banana plant is not a tree
 35 Power steering: how one finger turns a bus
 36 A safety guard in the water heater: thermostat
 37 The electric scooter's motor is inside the wheel

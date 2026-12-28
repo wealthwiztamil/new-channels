@@ -1,0 +1,66 @@
+# title: PMI: The Monthly Fee You Can Ask Your Lender to Drop
+# desc: Private mortgage insurance protects the lender, not you. When it ends by law, when you can ask sooner, the 80 and 78 percent lines, a worked example, and the letter to send. Educational only.
+# short: 1-3,5-15
+# src: https://www.consumerfinance.gov/ask-cfpb/when-can-i-remove-private-mortgage-insurance-pmi-from-my-loan-en-202/ ; https://www.consumerfinance.gov/ask-cfpb/what-is-private-mortgage-insurance-en-122/
+# cuts: cuts/wallet034.txt
+[Hook | umbrella held over a bank building while a small house gets rained on]
+Every month, a line on your mortgage statement buys insurance. You pay for it. || You Pay for Insurance || big
+But if something goes wrong, it doesn't pay you. It pays your lender. || It Pays the Lender! || warn
+The good news? It has an expiration date. And you can move it closer. || It Can End Early || tick
+Come on, let's find out. || Let's Find Out || 
+This is Jeeva, welcome to Wallet and Wall Street. || Welcome to Wallet & Wall Street || logo
+[What | small coin sliding under a heavy bank door]
+It's called P M I. Private mortgage insurance. || PMI: Private Mortgage Insurance || big
+If you put down less than twenty percent on a conventional loan, the lender sees more risk. So you cover it. || Less than 20% Down → PMI || flow
+It isn't evil. It let you buy years earlier. But once the risk is gone, so is the reason to pay. || No Risk = No Reason to Pay || compare
+[Meet | modest brick house with a porch light on]
+Meet Rosa. She bought a three hundred thousand dollar house with ten percent down. || Rosa: $300,000, 10% Down || big
+Her loan is two hundred seventy thousand. || $300,000 × 90% = $270,000 || calc:300000*0.9=270000
+Her P M I runs six tenths of a percent a year. That's sixteen hundred twenty dollars. || $270,000 × 0.6% = $1,620 || calc:270000*0.006=1620
+Or one hundred thirty five a month. || ÷ 12 = $135 a Month || calc:1620/12=135
+(gap)
+[Two lines | two glowing lines drawn across a dark wall]
+Now, two numbers to remember. Eighty, and seventy eight. || 80 and 78 || big
+(gap)
+At eighty percent of the original value, you can ask them to remove it. In writing. || 80%: You Can Ask || list:1
+(gap)
+At seventy eight, on the schedule, they must drop it on their own, if you're current. || 78%: They Must || list:2
+(gap)
+That's federal law. The Homeowners Protection Act. || Homeowners Protection Act || tick
+For Rosa, eighty percent of three hundred thousand is two hundred forty thousand. || $300,000 × 80% = $240,000 || calc:300000*0.8=240000
+Seventy eight percent is two hundred thirty four thousand. || $300,000 × 78% = $234,000 || calc:300000*0.78=234000
+(gap)
+[The gap | narrow bridge between two cliffs, coins falling]
+See the space between? Six thousand dollars of balance. || The Gap: $6,000 || calc:240000-234000=6000
+Around that point, paying that down can take more than a year. || More than a Year || warn
+Call it fifteen months at one thirty five. Two thousand twenty five dollars, for not sending a letter. || 15 × $135 = $2,025 || calc:15*135=2025
+[Faster | house lifting slightly on rising water]
+And there may be a faster road. What if the house is worth more now? || Did the Value Rise? || big
+Say Rosa's home is worth three hundred fifty thousand today, and she owes two hundred fifty eight. || Worth $350,000, Owes $258,000 || 
+Divide. That's about seventy four percent. || $258,000 ÷ $350,000 = 74% || calc:258000/350000*100=73.7
+Many lenders will look at the current value, but with their own rules. Often two years of payments, and a new appraisal you pay for. || Lender Rules: 2 Years + Appraisal || warn
+So call first. Ask exactly what they need before you spend a dollar on an appraiser. || Call Before You Pay || tick
+(gap)
+[The letter | plain envelope and pen on a wooden desk]
+Here's what to send. || The Letter || big
+"My balance has reached eighty percent of the original value. I'm requesting cancellation of my P M I under the Homeowners Protection Act." || "I Request Cancellation of My PMI" || flow
+Add your loan number. Keep a copy. Note the date. || Loan Number, Copy, Date || list
+They can check three things. That you're current. That there's no second loan on the house. And that the value hasn't dropped. || On Time, No 2nd Loan, Value Held || list
+[Extra | small stream joining a larger river]
+You can also get there sooner by paying a little extra toward principal. || Extra to Principal || big
+A hundred a month doesn't sound like much. Over two years, it's twenty four hundred closer. || $100 × 24 = $2,400 || calc:100*24=2400
+Write "principal only" on it, or the bank may treat it as an early payment. || Write "Principal Only" || warn
+(gap)
+[Not for all | two different keys on a table]
+One important warning. This is for conventional loans. || Conventional Loans Only || warn
+F H A loans have something similar, called M I P. For many newer ones, it stays for the life of the loan. || FHA: MIP Often Stays || compare
+Then the usual way out is refinancing, and that only makes sense if the new rate works for you. || Way Out: Refinance, if the Rate Works || flow
+[Summary | house with a clear sky, umbrella folded]
+Eighty, you ask. Seventy eight, they act. || 80 You Ask. 78 They Act || big
+Find your balance. Divide it by your original price. Under point eight? Send the letter this week. || Balance ÷ Price < 0.80? Send It || tick
+What's your number? || What's Your Number? || big
+This was education, not financial advice. || Education Only || 
+We'll look at the next topic in the next video. || Next Topic: Next Video ||
+[End | finger presses like, share, comment, subscribe one by one]
+Like this video, and share it with a friend. || Like & Share || end
+Tell me what you want next in the comments, and subscribe. Thank you! || Comment & Subscribe || end

@@ -1,0 +1,51 @@
+# title: Why Trains Don't Slip: Train ஏன் வழுக்காம போகுது? | Tamil
+# desc: இரும்பு சக்கரம், இரும்பு தண்டவாளம். ரெண்டும் வழுவழு. அப்போ எப்படி பிடிக்குது? சக்கரத்தோட ரகசிய வடிவம், மணல் பெட்டி, brake தூரம், சத்தம் ஏன் வருது?
+# short: 1-3,5-16
+# src: https://www.britannica.com/technology/railroad ; https://www.feynmanlectures.caltech.edu/
+# cuts: cuts/nattu031.txt
+[Hook | shining steel wheel on a shining steel rail, close view]
+இரும்பு சக்கரம். இரும்பு தண்டவாளம். ரெண்டுமே கண்ணாடி மாதிரி வழுவழுனு இருக்கு. || Steel on Steel. So Smooth! || big
+Bike-க்கு rubber tyre வேணும். ஆனா 1,000 tons train, இதுல வழுக்காம ஓடுது! || 1,000 Tons, No Rubber! || warn
+அதை விட ஆச்சரியம். வளைவுல திரும்ப, train-க்கு steering-ஏ இல்ல! || And No Steering! || big
+வாங்க, எப்படினு பாக்கலாம். || வாங்க, பாக்கலாம் || 
+Welcome to Nattu Boltu! || Welcome to Nattu Boltu || logo
+[Contact | glowing tiny oval patch between a wheel and a rail]
+முதல்ல, சக்கரம் தண்டவாளத்தை தொடுற இடம் எவ்வளவு இருக்கும்? || How Big is the Contact? || quiz:?
+(gap)
+ஒரு சின்ன coin அளவு தான்! || Just a Coin! || big
+அந்த சின்ன இடத்துல, பல tons எடை அழுத்துது. அவ்வளவு அழுத்தத்துல, ரெண்டு இரும்பும் ஒண்ணை ஒண்ணு கெட்டியா பிடிச்சுக்கும். || Heavy Press = Grip || flow
+அதனால தான் engine இவ்வளவு கனமா இருக்கு. லேசான engine-ஆல இழுக்கவே முடியாது, சக்கரம் சும்மா சுத்தும்! || A Light Engine Just Spins! || warn
+[Shape | wheel cut in half showing a sloped edge]
+இப்போ சக்கரத்தை வெட்டி பாக்கலாம். வெளிய இருந்து பாத்தா நேரா தெரியும். உண்மையில அது கூம்பு மாதிரி, லேசா சரிஞ்சு இருக்கு! || Cut It: A Cone! || big
+ஒரு paper cup-ஐ தரையில உருட்டி விடுங்க. நேரா போகுதா? இல்ல, வளையும். || Roll a Paper Cup || flow
+ரெண்டு cup-ஐ வாய் பக்கம் ஒட்டி, ரெண்டு குச்சி மேல உருட்டுங்க. இப்போ? கீழ விழாம, தானா நடுவுக்கு வரும்! || Two Cups Joined: Centers Itself! || tick
+Train சக்கரமும் அதே தான். வளைவுல வரும்போது, அது கொஞ்சம் வெளிய நகரும். வெளி சக்கரம் பெரிய வட்டத்துல உருளும், உள் சக்கரம் சின்ன வட்டத்துல. || Outer: Big Circle, Inner: Small Circle || compare
+பெரிய வட்டம் அதிக தூரம் போகும். அதனால train தானா திரும்பிடும். Steering எதுக்கு! || It Turns by Itself! || big
+(gap)
+[Flange | thin raised rim on the inside of a wheel]
+உள்பக்கம் ஒரு விளிம்பு இருக்கும். அதுக்கு பேர் flange. || Flange || big
+நிறைய பேர், அது தான் train-ஐ பிடிச்சு வைக்குதுனு நினைக்கிறாங்க. இல்ல. அது கடைசி பாதுகாப்பு மட்டும். || Only the Last Safety || compare
+கூர்மையான வளைவுல, கீச்சுனு ஒரு சத்தம் கேட்டிருக்கீங்களா? சக்கரம் கொஞ்சம் வழுக்கி உரசுற சத்தம் அது. || That "Keech" Sound! || tick
+[Rain | wet rails shining, small stream of sand falling before a wheel]
+மழை பெய்தா? இலை விழுந்தா? பிடி பாதி ஆகிடும். || Rain, Leaves: Half the Grip || warn
+அப்போ ஒரு பழைய தந்திரம். மணல்! || The Old Trick: SAND! || big
+Engine-க்குள்ள மணல் பெட்டி இருக்கு. சக்கரம் வழுக்க ஆரம்பிச்சா, ஒரு குழாய் வழியா, சக்கரத்துக்கு முன்னாடி மணலை ஊதும்! || Sand Box → Pipe → Rail || flow
+[Brake | long empty track with a distant red signal]
+இதுக்கு ஒரு விலை இருக்கு. பிடி கம்மி. அதனால நிறுத்த ரொம்ப தூரம் ஆகும். || The Price: Long Braking || warn
+ஒரு கணக்கு. 100 kilometre speed. அதை 3.6-ஆல divide பண்ணா, ஒரு second-க்கு 27.8 metres. || 100 ÷ 3.6 = 27.8 m a Second || calc:100/3.6=27.8
+Brake போட்டா, ஒவ்வொரு second-ம் 0.6 metre வேகம் குறையும்னு வச்சுப்போம். 27.8 into 27.8, divided by 1.2. || 27.8 × 27.8 ÷ 1.2 = 644 m || calc:27.8*27.8/1.2=644
+சுமார் 640 metres! 6 football மைதானம். Driver உங்களை பாத்தாலும், நிறுத்த முடியாது. || 640 Metres to Stop! || warn
+அதனால தான் track-ஐ கடக்காதீங்க. அவர் நிறுத்த மாட்டேன்னு சொல்லல, நிறுத்த முடியாது. || He Can't Stop. Never Cross! || warn
+(gap)
+[Gap | small gap between two rails in hot sun]
+முன்னாடி "தடக் தடக்"-னு சத்தம் வருமே, இப்போ ஏன் கம்மி? || Where Did "Thadak Thadak" Go? || big
+வெயில்ல இரும்பு நீளும். அதுக்காக முன்னாடி நடுவுல இடைவெளி விட்டாங்க. சக்கரம் அதுல விழும்போது, தடக்! || Heat Makes Rails Longer || flow
+இப்போ நீளமா ஒட்டி weld பண்ணி, sleepers-ல இறுக்கி பிடிச்சிடுறாங்க. அதனால சத்தம் போச்சு. || Now Welded and Held Tight || tick
+[Summary | train curving through green hills at dawn]
+ஒரு coin அளவு பிடி. கூம்பு வடிவ சக்கரம். கொஞ்சம் மணல். || Coin Grip + Cone Wheel + Sand || list
+அடுத்த தடவை station-ல நிக்கும்போது, சக்கரத்தோட சரிவை பாருங்க. கண்ணுக்கே தெரியும்! || Look at the Slope Next Time! || tick
+இதோட அடுத்த topic-ஐ, அடுத்த video-ல பாக்கலாம். || Next Topic: Next Video ||
+உங்களுக்கு பிடிச்ச train பயணம் எது? Comment-ல சொல்லுங்க. || Your Favourite Train Trip? || big
+[End | finger presses like, share, comment, subscribe one by one]
+Like பண்ணுங்க, share பண்ணுங்க. இதை save பண்ணி வச்சுக்கோங்க, future-ல use ஆகும். || Like, Share, Save || end
+Next என்ன video வேணும்னு comment பண்ணுங்க. Subscribe பண்ணிக்கோங்க. Thank you! || Comment & Subscribe || end

@@ -1,0 +1,74 @@
+# title: The $35 Overdraft: How One Coffee Turns Into Four Fees
+# desc: How overdraft fees stack up in a single day, what opting in really means, why the order of payments matters, and five ways to stop them. With a worked example. Educational only.
+# short: 1-3,5-15
+# src: https://www.consumerfinance.gov/ask-cfpb/understanding-the-overdraft-opt-in-choice-en-2071/ ; https://www.fdic.gov/consumer-resource-center/overdraft-and-account-fees
+# cuts: cuts/wallet032.txt
+[Hook | single coffee cup with a long paper receipt curling off a table]
+A coffee. Five dollars. By midnight, it had cost a hundred and forty five. || A $145 Coffee || warn
+No thief. No scam. Just the fine print on an ordinary checking account. || No Thief. Just Fine Print || big
+Let me show you how it happened, hour by hour. || Hour by Hour || 
+Come on, let's find out. || Let's Find Out || 
+This is Jeeva, welcome to Wallet and Wall Street. || Welcome to Wallet & Wall Street || logo
+[Morning | bank balance glowing low on a dark phone]
+Friday, eight A M. Marcus has forty dollars in checking. His paycheck lands on Monday. || Friday: $40 Left || big
+At nine, his gym membership comes out. Forty two dollars. || 9 AM: Gym, $42 || flow
+He's two dollars short. The bank pays it anyway. That sounds kind. || $2 Short. Bank Pays || 
+It charges him thirty five dollars for the favor. || Fee 1: $35 || list:1
+(gap)
+[Afternoon | falling dominoes on a dark table]
+At noon, a coffee. Five dollars. Fee number two. || Coffee: Fee 2 || list:2
+(gap)
+At three, a streaming service. Eleven dollars. Fee number three. || Streaming: Fee 3 || list:3
+(gap)
+At six, gas. Twenty dollars. Fee number four. || Gas: Fee 4 || list:4
+(gap)
+Four times thirty five. One hundred forty dollars in fees. || 4 × $35 = $140 || calc:4*35=140
+Add the coffee itself, and that's your hundred forty five. || $140 + $5 = $145 || calc:140+5=145
+It started with being two dollars short. || All from $2 Short || warn
+(gap)
+[As a loan | tiny coin beside a huge iron weight]
+Look at that first fee as a loan. The bank lent him two dollars, for three days. || A $2 Loan for 3 Days || big
+And charged thirty five. No loan shark would dare print that on a sign. || Cost: $35 || warn
+[The switch | large wall switch glowing red in the dark]
+Here's the part most people never learned. For debit cards and A T Ms, this is a switch. || It's a Switch! || big
+Under federal rules, a bank can't charge an overdraft fee on everyday debit card purchases, or A T M withdrawals, unless you opted in. || Debit Card & ATM: Only if You Opted In || tick
+Many people said yes on day one, in a stack of forms, without noticing. || Many Said Yes Without Noticing || warn
+Say no, and the card simply gets declined. A little awkward. Completely free. || Opt Out = Declined, $0 || compare
+You can change your mind any time. One call, or one tap in the app. || Change It Any Time || flow
+(gap)
+But the switch has a hole. It doesn't cover checks or automatic payments. Like that gym. || Doesn't Cover: Checks, Auto-Pay || warn
+Those can still trigger a fee, or be returned unpaid. || Those Can Still Cost You || 
+[Without it | calm sea after a storm]
+So replay the day with the switch off. The gym still gets him once. Thirty five. || Gym: $35 || flow
+Coffee, declined. Gas, declined. The streaming payment? If it runs on his debit card as a repeat charge, it may still slip through. || Repeat Charges May Slip Through || warn
+Worst case, two fees instead of four. Half the damage, from one phone call. || 2 Fees, Not 4 || tick
+[Order | cards being shuffled on dark felt]
+One more trap. The order. Banks can process your payments in their own order, not yours. || Their Order, Not Yours || warn
+If the biggest one goes first, your balance empties sooner, and more small ones bounce. || Biggest First = More Fees || flow
+Your bank's order is in the account agreement. Search for the words "posting order." || Search: "Posting Order" || tick
+(gap)
+[Five fixes | five small glowing doors in a row]
+Now, five ways out. || 5 Ways Out || big
+(gap)
+One. Turn off debit card overdraft. Today. || 1. Opt Out || list:1
+(gap)
+Two. Set a low balance alert at a hundred dollars. || 2. Alert at $100 || list:2
+(gap)
+Three. Link your savings. Many banks move the money for free, or for much less. || 3. Link Savings || list:3
+(gap)
+Four. Move your automatic payments to the day after payday. || 4. Auto-Pay After Payday || list:4
+(gap)
+Five. Shop around. Several big banks have cut this fee, or dropped it. || 5. Find a No-Fee Bank || list:5
+(gap)
+[Ask | telephone receiver off the hook, warm light]
+Already charged? Call and ask. Say this. || Already Charged? Call || big
+"I've been a customer for years. This was a mistake. Could you refund the fee as a courtesy?" || "Could You Refund It as a Courtesy?" || tick
+It doesn't always work. It takes two minutes, and it often does. || 2 Minutes. Often Works || compare
+[Summary | full coffee cup in morning light]
+One switch, one alert, one better payment date. || Switch + Alert + Better Date || flow
+Open your banking app tonight, and look for the word overdraft. Is yours on, or off? || Yours: On or Off? || big
+This was education, not financial advice. || Education Only || 
+We'll look at the next topic in the next video. || Next Topic: Next Video ||
+[End | finger presses like, share, comment, subscribe one by one]
+Like this video, and share it with a friend. || Like & Share || end
+Tell me what you want next in the comments, and subscribe. Thank you! || Comment & Subscribe || end

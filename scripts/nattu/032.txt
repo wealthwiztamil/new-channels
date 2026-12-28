@@ -1,0 +1,54 @@
+# title: UPI Speaker Box: "பணம் வந்தது"னு எப்படி பேசுது? உள்ள ஒரு SIM! | Tamil
+# desc: கடையில இருக்கிற அந்த சின்ன பெட்டிக்குள்ள என்ன இருக்கு? அது net இல்லாம எப்படி பேசுது? பணம் அனுப்பின second-ல என்ன நடக்குது? ஏமாத்த முடியுமா?
+# short: 1-3,5-16
+# src: https://www.npci.org.in/what-we-do/upi/product-overview ; https://mqtt.org/
+# cuts: cuts/nattu032.txt
+[Hook | small speaker box glowing on a vegetable cart at night]
+"இருபது ரூபாய் பெறப்பட்டது!" காய்கறி வண்டியில ஒரு சின்ன பெட்டி கத்துது. || "Rs 20 Received!" || big
+அது phone-ஓட connect ஆகல. WiFi இல்ல. கடைக்காரர் phone switch off! || No Phone. No WiFi! || warn
+அப்போ அதுக்கு யார் சொன்னாங்க? உடைச்சு பாக்கலாம்! || Who Told It? Open It! || big
+Welcome to Nattu Boltu! || Welcome to Nattu Boltu || logo
+[Open | speaker box opened, circuit board, battery and round speaker]
+மூடியை திறக்கலாம். உள்ள முதல்ல தெரியுறது, ஒரு speaker, ஒரு battery. || Speaker + Battery || flow
+நடுவுல ஒரு பச்சை board. அதோட மூலையில பாருங்க. SIM card! || A SIM Card! || big
+ஆமா, உங்க phone-ல இருக்கிற மாதிரியே. இந்த பெட்டியே ஒரு பேசாத phone தான்! || The Box is a Tiny Phone! || tick
+அதுக்கு screen இல்ல, button ரெண்டு மூணு. Net-ஐ மட்டும் கேட்டுட்டே இருக்கும். || No Screen. It Only Listens || compare
+[Path | line of light racing between four glowing buildings]
+இப்போ நீங்க 20 rupees அனுப்புறீங்க. அந்த 2 seconds-ல என்ன நடக்குது? || What Happens in 2 Seconds? || quiz:?
+(gap)
+QR-ஐ scan பண்ணதும், உங்க app-க்கு கடையோட UPI ID கிடைக்குது. || QR → UPI ID || flow
+நீங்க PIN போட்டதும், உங்க bank-ல இருந்து 20 rupees கழியுது. || PIN → Your Bank || flow
+நடுவுல NPCI-ங்கிற ஒரு junction. அது கடைக்காரர் bank-க்கு வழி காட்டுது. || NPCI: The Junction || big
+கடைக்காரர் bank "வந்துடுச்சு"-னு சொல்லுது. அந்த செய்தி speaker company-ஓட server-க்கு போகுது. || Shop's Bank → Server || flow
+Server, அந்த ஒரு பெட்டிக்கு மட்டும் ஒரு சின்ன செய்தி அனுப்புது. "20." அவ்வளவு தான்! || Server → Box: "20" || tick
+(gap)
+[Voice | small numbered wooden tiles in a tray]
+அப்போ குரல்? அது net-ல இருந்து வருதா? || And the Voice? || quiz:?
+(gap)
+இல்ல! குரல் எல்லாம் ஏற்கனவே பெட்டிக்குள்ளயே இருக்கு. || The Voice is Already Inside! || big
+"இருபது", "நூறு", "ரூபாய்", "பெறப்பட்டது"-னு தனித்தனி துண்டா. ஒரு புதிர் மாதிரி, சரியான துண்டுகளை சேர்த்து ஓட்டும். || Small Pieces, Joined Together || flow
+அதனால தான் சில நேரம், வார்த்தைகளுக்கு நடுவுல ஒரு சின்ன இடைவெளி கேட்கும்! || That's Why There's a Tiny Gap || tick
+அதனால செய்தி ரொம்ப சின்னது. ஒரு photo அனுப்புற net-ல, ஆயிரக்கணக்கான தடவை பேசலாம். || Tiny Data || compare
+[Battery | glowing battery with a slow pulse]
+Battery எப்படி நாள் கணக்கா வருது? பெரும்பாலும் அது தூங்கிட்டு தான் இருக்கும். || Mostly Asleep || big
+கொஞ்ச நேரத்துக்கு ஒரு தடவை, "நான் இருக்கேன்"-னு server-க்கு சொல்லும். செய்தி வந்தா மட்டும் முழுசா எழும். || "I'm Here" → Sleep → Wake || flow
+ஒரு கணக்கு. 2,000 mAh battery. சராசரியா 20 எடுக்குதுனா, 2,000 divided by 20, 100 hours! || 2,000 ÷ 20 = 100 Hours || calc:2000/20=100
+100 divided by 24, 4 days-க்கு மேல! || 100 ÷ 24 = 4.2 Days || calc:100/24=4.17
+(gap)
+[Cheat | cracked green tick on a dark screen]
+இதை ஏன் கண்டுபிடிச்சாங்க தெரியுமா? ஏமாத்துறவங்களால! || Why Was It Made? Cheats! || warn
+போலி app-ல பச்சை tick காட்டி, பொருள் வாங்கிட்டு போனாங்க. Screenshot-ஐ காட்டினாங்க. || Fake Tick, Fake Screenshot || warn
+பெட்டிக்கு செய்தி அனுப்புறது server மட்டும் தான். Customer phone-ஆல அதை பேச வைக்க முடியாது. || Only the Server Can Make It Speak || tick
+ஆனா phone-லயே அதே சத்தத்தை போட்டு ஏமாத்த பாக்குறவங்களும் இருக்காங்க. சத்தம் பெட்டியில இருந்து வருதானு கேளுங்க! || Is the Sound from the BOX? || warn
+[Fail | signal bars fading in rain]
+பணம் வந்துடுச்சு, ஆனா பெட்டி பேசலயா? அங்க signal இல்ல, அவ்வளவு தான். || Box Silent? No Signal || compare
+அப்போ உங்க bank app-ஐ, இல்ல SMS-ஐ பாருங்க. Customer-ஐ திரும்ப கட்ட சொல்லாதீங்க. || Check the Bank App First || tick
+(gap)
+[Summary | speaker box glowing in a busy market]
+ஒரு SIM, ஒரு சின்ன server செய்தி, உள்ளயே இருக்கிற குரல் துண்டுகள். || SIM + Tiny Message + Voice Pieces || list
+ஒரு சின்ன பெட்டி, கடைக்காரரோட கண்ணை phone-ல இருந்து வேலைக்கு திருப்பிடுச்சு. அது தான் நல்ல கண்டுபிடிப்பு! || Eyes Back on Work! || big
+இதோட அடுத்த topic-ஐ, அடுத்த video-ல பாக்கலாம். || Next Topic: Next Video ||
+அடுத்து எந்த பெட்டியை உடைச்சு பாக்கலாம்? Comment-ல சொல்லுங்க. || What Should We Open Next? || big
+[End | finger presses like, share, comment, subscribe one by one]
+Like பண்ணுங்க, share பண்ணுங்க. இதை save பண்ணி வச்சுக்கோங்க, future-ல use ஆகும். || Like, Share, Save || end
+Next என்ன video வேணும்னு comment பண்ணுங்க. Subscribe பண்ணிக்கோங்க. Thank you! || Comment & Subscribe || end

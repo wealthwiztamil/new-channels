@@ -1,0 +1,71 @@
+# title: Renting vs Buying: The Number Both Sides Leave Out
+# desc: Rent is not simply thrown away, and a mortgage payment is not all savings. Compare the money you never get back on each side, with a full worked example and the 5 year question. Educational only.
+# short: 1-3,6-17
+# src: https://www.consumerfinance.gov/owning-a-home/ ; https://www.freddiemac.com/pmms
+# cuts: cuts/wallet033.txt
+[Hook | two identical houses at dusk, one with a key, one with a paper lease]
+"Rent is throwing money away." You've heard it from your parents, your boss, and every realtor alive. || "Rent is Throwing Money Away" || big
+Here's what they don't mention. Owners throw money away too. || Owners Do Too! || warn
+The fair question is, who throws away more? || Who Throws Away More? || big
+Come on, let's find out. || Let's Find Out || 
+This is Jeeva, welcome to Wallet and Wall Street. || Welcome to Wallet & Wall Street || logo
+[Rule | scale with two empty bowls glowing softly]
+To compare fairly, we need one idea. Money you never see again. || Money You Never See Again || big
+For a renter, that's easy. It's the rent. || Renter: The Rent || tick
+For an owner, it's not the mortgage payment. Part of that payment comes back to you as equity. || Owner: Not the Whole Payment || compare
+The part that vanishes hides in four places. || It Hides in 4 Places || warn
+[Owner costs | house cut open with coins leaking from four walls]
+Let's take a house. Four hundred thousand dollars. Twenty percent down. So the loan is three hundred twenty thousand. || $400,000 House, $320,000 Loan || calc:400000*0.8=320000
+(gap)
+One. Interest. At six and a half percent, the first year is about twenty thousand eight hundred. || 1. Interest: $20,800 || calc:320000*0.065=20800
+(gap)
+Two. Property tax. Say one percent. Four thousand. || 2. Property Tax: $4,000 || calc:400000*0.01=4000
+(gap)
+Three. Insurance. Say two thousand. || 3. Insurance: $2,000 || list:3
+(gap)
+Four. Repairs. A common rule of thumb is one percent a year. Four thousand more. || 4. Repairs: $4,000 || calc:400000*0.01=4000
+(gap)
+Add it up. Thirty thousand eight hundred dollars, gone, in year one. || Total Gone: $30,800 || calc:20800+4000+2000+4000=30800
+Divide by twelve. About twenty five hundred sixty seven a month. || ÷ 12 = $2,567 a Month || calc:30800/12=2566.7
+(gap)
+[The number | glowing number floating above a dark street]
+That's the number both sides leave out. Not the payment. The part that's gone. || The Hidden Number || big
+Now find a similar home to rent. If it costs less than that, renting isn't throwing money away. It's the cheaper way to live, for now. || Rent Below $2,567? Renting Costs Less || compare
+If the rent is higher, buying starts to win. || Rent Above? Buying Starts to Win || compare
+[Down payment | pile of coins sleeping under a blanket]
+There's one more hidden cost. The eighty thousand dollars you put down. || And the $80,000 Down || big
+In a savings account at four percent, it could have earned thirty two hundred a year. || $80,000 × 4% = $3,200 || calc:80000*0.04=3200
+That's not a bill. But it's real. Economists call it opportunity cost. || Opportunity Cost || warn
+(gap)
+[Other side | house growing taller like a plant]
+Now let's be fair to buying. Homes can rise in value. || Now, Buying's Side || big
+At three percent, that house gains twelve thousand in a year. || $400,000 × 3% = $12,000 || calc:400000*0.03=12000
+It can also fall. Ask anyone who bought in two thousand six. || It Can Also Fall || warn
+A fixed rate payment stays put, while rent usually climbs. After ten years, that's a big deal. || Fixed Payment vs Rising Rent || compare
+And you can paint the wall any color you like. That's worth something too. || Your Walls, Your Color || tick
+[Time | long road with a marker at a bend]
+So what decides it? Mostly, time. || What Decides? Time || big
+Buying has closing costs, often two to five percent. Selling costs more, on top. || Closing Costs: 2% to 5% || warn
+On our house, say three percent in. That's twelve thousand. And six percent out. Twenty four thousand. || $12,000 In + $24,000 Out || calc:400000*0.03+400000*0.06=36000
+Thirty six thousand dollars, just to open the door and close it. || $36,000 to Come and Go || big
+Leave in two years, and that eats everything. Stay ten, and it fades. || 2 Years: Ouch. 10 Years: Fades || compare
+That's why people talk about a five year rule. It's not a law. It's a warning. || The 5 Year Rule || warn
+[Three questions | three plain doors in a hallway]
+Before you decide, ask three things. || Ask 3 Things || big
+(gap)
+Will I stay at least five years? || 1. Will I Stay 5 Years? || list:1
+(gap)
+Is my income steady, and do I have a cushion after the down payment? || 2. Steady Income + Cushion? || list:2
+(gap)
+Is the hidden number lower than my rent? || 3. Hidden Number vs My Rent? || list:3
+(gap)
+Three yeses, and buying makes sense. One no, and there's no shame in waiting. || 3 Yes = Consider Buying || tick
+[Summary | two lit houses side by side under stars]
+Rent is the most you'll pay in a month. A mortgage is the least. || Rent: The Most. Mortgage: The Least || compare
+Run your own hidden number tonight. Interest, tax, insurance, repairs. Divide by twelve. || Interest + Tax + Insurance + Repairs ÷ 12 || flow
+What did you get, and what's your rent? || Yours vs Your Rent? || big
+This was education, not financial advice. || Education Only || 
+We'll look at the next topic in the next video. || Next Topic: Next Video ||
+[End | finger presses like, share, comment, subscribe one by one]
+Like this video, and share it with a friend. || Like & Share || end
+Tell me what you want next in the comments, and subscribe. Thank you! || Comment & Subscribe || end

@@ -1,0 +1,20 @@
+# title: Renting vs Buying: The Number Both Sides Leave Out #Shorts
+# full: wallet/033
+[Hook | two identical houses at dusk, one with a key, one with a paper lease]
+"Rent is throwing money away." You've heard it from your parents, your boss, and every realtor alive. || "Rent is Throwing Money Away" || big
+Here's what they don't mention. Owners throw money away too. || Owners Do Too! || warn
+The fair question is, who throws away more? || Who Throws Away More? || big
+[Rule | scale with two empty bowls glowing softly]
+For a renter, that's easy. It's the rent. || Renter: The Rent || tick
+For an owner, it's not the mortgage payment. Part of that payment comes back to you as equity. || Owner: Not the Whole Payment || compare
+The part that vanishes hides in four places. || It Hides in 4 Places || warn
+[Owner costs | house cut open with coins leaking from four walls]
+Let's take a house. Four hundred thousand dollars. Twenty percent down. So the loan is three hundred twenty thousand. || $400,000 House, $320,000 Loan || calc:400000*0.8=320000
+One. Interest. At six and a half percent, the first year is about twenty thousand eight hundred. || 1. Interest: $20,800 || calc:320000*0.065=20800
+Two. Property tax. Say one percent. Four thousand. || 2. Property Tax: $4,000 || calc:400000*0.01=4000
+Three. Insurance. Say two thousand. || 3. Insurance: $2,000 || list:3
+Four. Repairs. A common rule of thumb is one percent a year. Four thousand more. || 4. Repairs: $4,000 || calc:400000*0.01=4000
+Add it up. Thirty thousand eight hundred dollars, gone, in year one. || Total Gone: $30,800 || calc:20800+4000+2000+4000=30800
+[End | the full video itself: thumbnail, title, channel logo, a finger opens it; then like, share, save]
+The rest is in the full video, on our YouTube channel, Wallet and Wall Street. || Full Video: Wallet & Wall Street || fullvid
+Like it, share it, and save it for later. || Like, Share, Save || end

@@ -53,3 +53,18 @@ gtc 18 | Laptop போச்சு | Data-வும் போச்சா?
 gtc 19 | App-ஆ Website-ஆ | எது முதல்ல?
 gtc 20 | AI பொய் சொன்னா | 7 Tests
 gtc 21 | AI சொதப்புதா? | Prompt தான்!
+fintech 32 | 3 மணி Train | விட்டுட்டீங்களா?
+fintech 33 | SIP STP SWP | 3 பேர் 3 வேலை!
+fintech 34 | KYC | Rejected!
+wallet 31 | Christmas | on a Card?
+wallet 32 | One Coffee | $145!
+wallet 33 | Rent vs Buy | The Hidden Number
+wallet 34 | Drop This Fee | Ask at 80%
+vazhi 31 | துன்பத்தில் | சிரிக்க முடியுமா?
+vazhi 32 | மணலுக்கு அடியில் | தண்ணீர்!
+vazhi 33 | உங்கள் உயரம் | யார் கையில்?
+vazhi 34 | ஆறாத காயம் | எது?
+nattu 31 | Train | ஏன் வழுக்கல?
+nattu 32 | Speaker Box | உள்ள ஒரு SIM!
+nattu 33 | Diesel Engine | Spark இல்ல!
+nattu 34 | வாழை | மரமே இல்ல!

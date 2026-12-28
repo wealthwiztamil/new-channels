@@ -1,0 +1,20 @@
+# title: PMI: The Monthly Fee You Can Ask Your Lender to Drop #Shorts
+# full: wallet/034
+[Hook | umbrella held over a bank building while a small house gets rained on]
+Every month, a line on your mortgage statement buys insurance. You pay for it. || You Pay for Insurance || big
+But if something goes wrong, it doesn't pay you. It pays your lender. || It Pays the Lender! || warn
+The good news? It has an expiration date. And you can move it closer. || It Can End Early || tick
+[What | small coin sliding under a heavy bank door]
+It's called P M I. Private mortgage insurance. || PMI: Private Mortgage Insurance || big
+If you put down less than twenty percent on a conventional loan, the lender sees more risk. So you cover it. || Less than 20% Down → PMI || flow
+It isn't evil. It let you buy years earlier. But once the risk is gone, so is the reason to pay. || No Risk = No Reason to Pay || compare
+[Meet | modest brick house with a porch light on]
+Meet Rosa. She bought a three hundred thousand dollar house with ten percent down. || Rosa: $300,000, 10% Down || big
+Her loan is two hundred seventy thousand. || $300,000 × 90% = $270,000 || calc:300000*0.9=270000
+Her P M I runs six tenths of a percent a year. That's sixteen hundred twenty dollars. || $270,000 × 0.6% = $1,620 || calc:270000*0.006=1620
+Or one hundred thirty five a month. || ÷ 12 = $135 a Month || calc:1620/12=135
+[Two lines | two glowing lines drawn across a dark wall]
+Now, two numbers to remember. Eighty, and seventy eight. || 80 and 78 || big
+[End | the full video itself: thumbnail, title, channel logo, a finger opens it; then like, share, save]
+The rest is in the full video, on our YouTube channel, Wallet and Wall Street. || Full Video: Wallet & Wall Street || fullvid
+Like it, share it, and save it for later. || Like, Share, Save || end

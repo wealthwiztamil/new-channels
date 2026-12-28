@@ -1,0 +1,69 @@
+# title: Sinking Funds: Why Christmas Shouldn't Go on a Credit Card
+# desc: Christmas comes on the same day every year, and still ends up on a card. How sinking funds work, a worked example with four yearly bills, where to keep the money, and how it differs from an emergency fund. Educational only.
+# short: 1-3,6-16
+# src: https://www.consumerfinance.gov/an-essential-guide-to-building-an-emergency-fund/ ; https://www.fdic.gov/resources/deposit-insurance/
+# cuts: cuts/wallet031.txt
+[Hook | wrapped gifts piled on a credit card shaped sled in snow]
+Christmas is on December twenty fifth. It was last year too. || December 25. Again! || big
+So why does it surprise our bank account every single time? || Why the Surprise? || warn
+There's a quiet trick for bills like this. It's older than credit cards, and it costs nothing. || An Old, Free Trick || tick
+Come on, let's find out. || Let's Find Out || 
+This is Jeeva, welcome to Wallet and Wall Street. || Welcome to Wallet & Wall Street || logo
+[The ship | old wooden ship with small barrels being filled]
+It's called a sinking fund. The name sounds like bad news. It isn't. || Sinking Fund || big
+You're sinking a big bill, a little at a time, before it arrives. || Sink the Bill, Little by Little || flow
+A company with a loan due in ten years puts money aside each year. You can do it with a birthday. || Companies Do It. So Can You || compare
+[The mess | January calendar page under a heavy pile of envelopes]
+Meet Dana. She's careful. She budgets for rent, food, gas. || Dana: Careful with Money || big
+But every year, four bills knock her flat. || 4 Bills Knock Her Flat || warn
+(gap)
+Christmas. Nine hundred dollars. || Christmas: $900 || list:1
+(gap)
+Car registration and tires. Six hundred. || Car: $600 || list:2
+(gap)
+Back to school. Three hundred. || School: $300 || list:3
+(gap)
+And the vet. Another six hundred. || Vet: $600 || list:4
+(gap)
+Add them up. Twenty four hundred dollars. || 900 + 600 + 300 + 600 = $2,400 || calc:900+600+300+600=2400
+Not one of them is an emergency. She knew about every one. || Not Emergencies! || warn
+[The card | red glowing card sinking into snow]
+Last year they went on a card at twenty four percent. || Card: 24% a Year || big
+Say she carries the full amount for a year. That's about five hundred seventy six dollars in interest. || $2,400 × 24% = $576 || calc:2400*0.24=576
+She paid for Christmas, and then paid for more than half of it again. || Christmas, Paid Again || warn
+(gap)
+[The fix | four glass jars with small lights inside on a shelf]
+Now the trick. Take the yearly total. Divide by twelve. || Yearly Total ÷ 12 || big
+Twenty four hundred, divided by twelve. Two hundred a month. || $2,400 ÷ 12 = $200 || calc:2400/12=200
+Same bills. Same Dana. But now December is just a withdrawal. || December = A Withdrawal || tick
+If she's paid every two weeks, that's twenty six paychecks. About ninety two dollars each. || $2,400 ÷ 26 = $92 a Paycheck || calc:2400/26=92.3
+Smaller bites are easier to swallow. || Smaller Bites || tick
+[Where | row of small labelled drawers in warm light]
+Where does it live? Not in checking. Money in checking gets eaten. || Not in Checking || warn
+Use a savings account that pays interest and carries F D I C insurance. Many banks let you open little buckets inside it. || FDIC Savings with Buckets || tick
+Give each bucket a name. "Christmas" is much harder to raid than "Savings two." || Name It: Christmas || big
+Then set the transfer for payday. Do it once, and forget it. || Automatic, on Payday || flow
+(gap)
+[Not the same | umbrella beside a gift box]
+Don't mix this up with an emergency fund. || Not Your Emergency Fund || warn
+An emergency fund is for what you can't see coming. A layoff. A broken arm. || Emergency: Can't See It Coming || compare
+A sinking fund is for what you can see from a mile away. || Sinking: See It from a Mile Away || compare
+If you have neither, start with a small emergency cushion. Then build your buckets. || First a Cushion, Then Buckets || flow
+[Start late | snow covered road with one lit house]
+What if a bill is only four months away? || Only 4 Months Left? || big
+Divide by four, not twelve. Six hundred for the car becomes one fifty a month. || $600 ÷ 4 = $150 || calc:600/4=150
+Can't reach it? Then you've learned something in time. Spend less on it, or start now for next year. || Spend Less, or Start for Next Year || tick
+[The hour | bank statement with four circled lines]
+Here's your homework, and it takes ten minutes. || 10 Minutes of Homework || big
+Scroll back through last year's statements. Circle everything that hits once or twice a year. || Circle the Once-a-Year Bills || flow
+Insurance. Subscriptions. Weddings. Dentist. Taxes, if you work for yourself. || Insurance, Weddings, Dentist, Taxes || list
+Total it. Divide by twelve. That number was always part of your monthly cost. You just never saw it. || It Was Always Monthly || warn
+[Summary | quiet Christmas morning, gifts, no card in sight]
+List the bills. Add. Divide. Automate. || List → Add → Divide → Automate || flow
+Next December, the only surprise should be inside the box. || Surprise Inside the Box || big
+What's the one yearly bill that always catches you? || Which Bill Catches You? || big
+This was education, not financial advice. || Education Only || 
+We'll look at the next topic in the next video. || Next Topic: Next Video ||
+[End | finger presses like, share, comment, subscribe one by one]
+Like this video, and share it with a friend. || Like & Share || end
+Tell me what you want next in the comments, and subscribe. Thank you! || Comment & Subscribe || end

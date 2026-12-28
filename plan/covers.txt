@@ -48,3 +48,18 @@ gtc018 | Laptop போச்சு | Data-வும் போச்சா? | 1f4
 gtc019 | App-ஆ Website-ஆ | எது முதல்ல? | 1f4f1
 gtc020 | AI பொய் சொன்னா | 7 Tests | 1f9ea
 gtc021 | AI சொதப்புதா? | Prompt தான்! | 270d-fe0f
+fintech032 | 3 மணி Train | விட்டுட்டீங்களா? | 1f682
+fintech033 | SIP STP SWP | 3 பேர் 3 வேலை! | 1f6b0
+fintech034 | KYC | Rejected! | 1f6a6
+wallet031 | Christmas | on a Card? | 1f384
+wallet032 | One Coffee | $145! | 2615
+wallet033 | Rent vs Buy | The Hidden Number | 1f3e0
+wallet034 | Drop This Fee | Ask at 80% | 2702-fe0f
+vazhi031 | துன்பத்தில் | சிரிக்க முடியுமா? | 26f5
+vazhi032 | மணலுக்கு அடியில் | தண்ணீர்! | 1f4a7
+vazhi033 | உங்கள் உயரம் | யார் கையில்? | 1fab7
+vazhi034 | ஆறாத காயம் | எது? | 1f525
+nattu031 | Train | ஏன் வழுக்கல? | 1f686
+nattu032 | Speaker Box | உள்ள ஒரு SIM! | 1f50a
+nattu033 | Diesel Engine | Spark இல்ல! | 1f525
+nattu034 | வாழை | மரமே இல்ல! | 1f34c

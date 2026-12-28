@@ -1,0 +1,82 @@
+# title: Mutual Fund Cut-off Time: உங்க பணத்துக்கு எந்த நாள் NAV? | NISM V-A Tamil
+# desc: NISM Series V-A: cut-off time, applicable NAV, fund realisation, liquid fund rule, redemption, switch, stamp duty, worked examples and 5 practice questions. Education only, not investment advice. Rules as of December 2026; check AMFI before you act.
+# short: 1-4,8-20
+# src: https://www.taxmann.com/post/blog/mutual-fund-cut-off-time-applicable-nav ; https://www.bajajamc.com/knowledge-centre/articles/mutual-fund-cut-off-time-and-its-significance ; https://www.amfiindia.com
+# cuts: cuts/fintech032.txt
+[Hook | railway platform clock and a train leaving at dusk]
+2 friends. ஒரே fund, ஒரே நாள், ஒரே amount. ஆனா கிடைச்ச units வேற வேற! || Same Fund, Same Day, Different Units! || big
+ஒருத்தர் 2:50-க்கு போட்டார். இன்னொருத்தர் 3:10-க்கு. நடுவுல 20 minutes தான். || 2:50 PM vs 3:10 PM || compare
+அந்த 20 minutes-ல என்ன மாறுச்சு? இதை exam-லயும் கேட்பாங்க, உங்க பணத்துலயும் வரும். || What Changed? || quiz:?
+வாங்க, எப்படினு பாக்கலாம். || வாங்க, பாக்கலாம் || 
+This is Jeeva, welcome to Money Mastery Tamil! || Welcome to Money Mastery Tamil || logo
+இது ஒரு educational video மட்டும் தான். Investment advice இல்ல. || Educational Only ||
+[NAV | bakery counter with one price board turned over at closing]
+முதல்ல NAV. Net Asset Value. ஒரு unit-ஓட விலை. || NAV = Price of 1 Unit || big
+Share விலை ஒவ்வொரு second-ம் மாறும். NAV அப்படி இல்ல. ஒரு நாளைக்கு ஒரே தடவை, market மூடின பிறகு கணக்கு போடுவாங்க. || NAV: Once a Day, After Market Close || compare
+அதனால நீங்க வாங்கும்போது, எந்த விலைக்கு வாங்குறீங்கனு உங்களுக்கே தெரியாது! || You Don't Know the Price Yet! || warn
+அப்போ எந்த நாளோட NAV உங்களுக்கு? அதை முடிவு பண்றது தான், cut-off time. || Cut-off Time Decides || big
+[Train | train ticket with a clock stamped on it]
+ஒரு train மாதிரி நினைச்சுக்கோங்க. 3 PM train. || The 3 PM Train || big
+மூணு மணிக்கு முன்னாடி ஏறிட்டா, இன்னைக்கு NAV. விட்டுட்டா, அடுத்த business day NAV. || Before 3 PM: Today. After: Next Business Day || compare
+ஆனா ஏற ரெண்டு விஷயம் வேணும். Application-ம் வரணும், பணமும் fund house account-ல வந்து சேரணும். || Application + Money, Both! || warn
+இதுக்கு பேர் realisation. நீங்க அனுப்பினா போதாது, அங்க வந்து சேரணும். || Realisation = Money Has Reached || big
+(gap)
+[Example | two glowing tickets, one green, one amber]
+Example. Monday 2:30 PM-க்கு application. பணம் 2:45-க்கு வந்துடுச்சு. எந்த NAV? Monday. || Mon 2:30 + Money 2:45 = Monday NAV || tick
+இன்னொண்ணு. Monday 2:30-க்கு application. ஆனா பணம் Tuesday காலையில தான் வந்துச்சு. எந்த NAV? || Mon 2:30 + Money Tuesday = ? || quiz:?
+(gap)
+Tuesday. பணம் வந்த நாள் தான் கணக்கு. || Tuesday NAV || tick
+[Units | coins turning into small paper units]
+இப்போ units எப்படி மாறும்? 10,000 rupees. Monday NAV 50. || ₹10,000 at NAV 50 || 
+முதல்ல stamp duty. 0.005 percent. 10,000-க்கு, 50 paise. || Stamp Duty: 0.005% = ₹0.50 || calc:10000*0.00005=0.5
+மீதி 9,999.50 divided by 50. 199.99 units. || 9,999.50 ÷ 50 = 199.99 Units || calc:9999.5/50=199.99
+Tuesday NAV 51 ஆச்சுனா? 9,999.50 divided by 51, 196.07 units. || 9,999.50 ÷ 51 = 196.07 Units || calc:9999.5/51=196.07
+NAV குறைஞ்சிருந்தா, அதிக units கிடைச்சிருக்கும். அதனால late ஆனா நஷ்டம்னு சொல்ல முடியாது. வேற NAV, அவ்வளவு தான். || Not Always a Loss. Just a Different NAV || compare
+(gap)
+[Liquid | water flowing in a clear pipe under a clock]
+இப்போ exam-ல எல்லாரும் தப்பு பண்ற இடம். Liquid fund, overnight fund. || Liquid & Overnight: Different! || warn
+வாங்க, cut-off 1:30 PM. || Buy: 1:30 PM || big
+அதுக்குள்ள application-ம், பணமும் வந்துட்டா, கிடைக்கிறது முந்தின நாள் NAV! || You Get the PREVIOUS Day's NAV || warn
+ஏன் முந்தின நாள்? அப்போ தான் இன்னைக்கான வட்டியும் உங்களுக்கு சேரும். || So You Earn Today's Interest Too || tick
+விக்கும்போது, liquid fund-க்கும் 3 PM தான். || Redeem: 3 PM || big
+Overnight fund-ஐ online-ல விக்கும்போது மட்டும், 7 PM வரைக்கும். || Overnight, Online Redemption: 7 PM || compare
+(gap)
+[Redemption | cash drawer opening in soft light]
+Redemption-னா, units-ஐ திரும்ப கொடுத்து பணம் வாங்குறது. 3 PM-க்குள்ள கொடுத்தா, அன்னைக்கு NAV. || Redemption: By 3 PM = Same Day NAV || flow
+இங்க பணம் realisation கேள்வி இல்ல. ஏன்னா பணம் கொடுக்கிறது அவங்க. || Only the Request Time Counts || tick
+Exit load இருந்தா, அது கழியும். NAV 50, load 1 percent. 50 into 0.99, 49.50. || 50 × 0.99 = ₹49.50 || calc:50*0.99=49.5
+பணம் வர, liquid-க்கு 1 to 2 business days, equity-க்கு 2 to 4 days ஆகலாம். || Liquid: 1-2 Days, Equity: 2-4 Days || compare
+[Switch | railway track changing lines]
+Switch-னா, ஒரு fund-ல இருந்து இன்னொண்ணுக்கு மாறுறது. || Switch || big
+அது ரெண்டு வேலை. பழசை விக்கிறது, புதுசை வாங்குறது. அதனால exit load-ம் வரலாம், tax-ம் வரலாம். || Switch = Sell + Buy. Load and Tax May Apply || warn
+(gap)
+[Exam | exam paper with a pencil and a clock]
+Exam நேரம். 5 questions. பதில் வரதுக்கு முன்னாடி நீங்களே யோசிங்க. || 5 Questions || big
+(gap)
+Question 1. Equity fund வாங்க cut-off என்ன? || Q1. Equity Purchase Cut-off? || quiz:3 PM
+(gap)
+3 PM. || 3:00 PM || tick
+(gap)
+Question 2. Liquid fund வாங்க? || Q2. Liquid Purchase Cut-off? || quiz:1:30 PM
+(gap)
+1:30 PM. || 1:30 PM || tick
+(gap)
+Question 3. Friday 4 PM-க்கு equity redemption. Monday business day. எந்த NAV? || Q3. Friday 4 PM Redemption? || quiz:Monday
+(gap)
+Monday. || Monday NAV || tick
+(gap)
+Question 4. Application இன்னைக்கு, பணம் நாளைக்கு. எந்த NAV? || Q4. Money Arrives Tomorrow? || quiz:Tomorrow
+(gap)
+நாளைக்கு NAV. || Tomorrow's NAV || tick
+(gap)
+Question 5. Switch-க்கு tax வருமா? || Q5. Can a Switch Be Taxed? || quiz:Yes
+(gap)
+வரும். அது ஒரு விற்பனை. || Yes, It is a Sale || tick
+[Close | platform empty, clock at three]
+Summary. Equity, debt 3 PM. Liquid வாங்க 1:30. பணம் வந்து சேரணும். || 3 PM | Liquid Buy 1:30 | Money Must Reach || list
+இது education மட்டும். முதலீட்டுக்கு SEBI registered adviser கிட்ட கேளுங்க. || Educational Only. Ask a SEBI Registered Adviser ||
+இதோட அடுத்த topic-ஐ, அடுத்த video-ல பாக்கலாம். || Next Topic: Next Video ||
+5-க்கு எத்தனை? Comment பண்ணுங்க. || Your Score out of 5? || big
+[End | finger presses like, share, comment, subscribe one by one]
+பிடிச்சிருந்தா ஒரு like பண்ணிடுங்க, friends-க்கும் share பண்ணுங்க. || Like & Share பண்ணுங்க || end
+Next என்ன video வேணும்னு comment பண்ணுங்க. Subscribe பண்ணிக்கோங்க. Thank you! || Comment & Subscribe || end

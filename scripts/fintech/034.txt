@@ -1,0 +1,86 @@
+# title: Mutual Fund KYC Status: Validated, Registered, On Hold-னா என்ன? | NISM V-A Tamil
+# desc: NISM Series V-A: KYC for mutual funds, KRA, status meanings, the revised SEBI rules in force from 24 December 2026, application form mistakes, nomination, FATCA, and 5 practice questions. Education only. Check the latest SEBI circular before you act.
+# short: 1-4,7-18
+# src: https://upstox.com/news/personal-finance/investing/sebi-kyc-rule-change-from-december-24-how-to-check-if-your-status-is-validated-registered-or-on-hold/article-205469/ ; https://www.angelone.in/news/market-updates/sebi-makes-nomination-mandatory-for-single-demat-and-mutual-fund-accounts-from-september-1-2026 ; https://www.cvlkra.com
+# cuts: cuts/fintech034.txt
+[Hook | application form with a red stamp mark under a lamp]
+பணம் ready. Fund select பண்ணாச்சு. கடைசி button-ஐ தொட்டார். "Rejected!" || "REJECTED!" || warn
+தப்பு பணத்துல இல்ல. PAN-ல ஒரு பேர், Aadhaar-ல இன்னொரு பேர். நடுவுல ஒரே ஒரு initial! || One Initial Different! || big
+உங்க KYC இப்போ எந்த நிலையில இருக்குனு தெரியுமா? 2 minutes-ல பாக்கலாம். || Check in 2 Minutes || tick
+This is Jeeva, welcome to Money Mastery Tamil! || Welcome to Money Mastery Tamil || logo
+இது educational video மட்டும் தான். || Educational Only ||
+[What | open door with a guard lamp and a name list]
+KYC. Know Your Customer. இந்த பணம் யாருடையது, அவர் உண்மையான ஆளானு உறுதி பண்றது. || KYC: Know Your Customer || big
+ஏன் இவ்வளவு கண்டிப்பு? கறுப்பு பணம் market-க்குள்ள வராம தடுக்கிறதுக்கு. PMLA-னு ஒரு சட்டம் இருக்கு. || PMLA: Stop Black Money || flow
+ஒவ்வொரு fund house-க்கும் தனித்தனியா கொடுக்க வேண்டாம். அதை ஒரே இடத்துல வைக்கிறவங்க, KRA. KYC Registration Agency. || KRA: KYC Registration Agency || big
+ஒரு தடவை பண்ணா, எல்லா இடத்துலயும் use ஆகணும். அது தான் யோசனை. || Do Once, Use Everywhere || tick
+(gap)
+[Status | three lamps, green, amber and red]
+இப்போ மூணு நிலை. ஒரு traffic light மாதிரி. || 3 Lights || big
+(gap)
+Green. Validated. எந்த fund house-லயும், புதுசா documents கொடுக்காம ஆரம்பிக்கலாம். || GREEN: Validated || list:1
+(gap)
+Yellow. Registered. இருக்கிற முதலீடு ஓடும். ஆனா புது fund house-க்கு போனா, திரும்ப documents கேட்பாங்க. || YELLOW: Registered || list:2
+(gap)
+Red. On Hold. PAN Aadhaar link ஆகல, email verify ஆகல, இப்படி ஏதோ ஒரு குறை. அதை சரி பண்ணணும். || RED: On Hold || list:3
+(gap)
+எப்படி பாக்குறது? ஒரு KRA website-ல KYC Inquiry-ஐ open பண்ணி, உங்க PAN number-ஐ போடுங்க. || KRA Website → KYC Inquiry → PAN || flow
+PAN number-ஐ comment-லயோ, தெரியாத link-லயோ போடாதீங்க! || Never in Comments or Unknown Links || warn
+(gap)
+[New rule | new page being placed on an old book]
+இப்போ புது விஷயம். SEBI-ஓட மாத்தின KYC rules, 2026 December 24-ல இருந்து நடைமுறைக்கு வந்திருக்கு. || New Rules: From 24 Dec 2026 || big
+உங்க record-ல இருக்கிற ஒவ்வொரு விவரத்துக்கும், தனித்தனியா validated, இல்ல not validated-னு குறி இருக்கும். || Each Detail Gets Its Own Tag || flow
+அதாவது email மட்டும் சரியில்லனா, எதுனு தெளிவா தெரியும். || You'll See WHAT is Wrong || tick
+Exam எழுதுறவங்களுக்கு ஒரு warning. Workbook-ல இது வர சில காலம் ஆகலாம். உங்க exam தேதிக்கான workbook-ஐ பாருங்க. || Exam: Follow Your Workbook Version || warn
+(gap)
+[Form | clean form with four boxes glowing]
+அடுத்து application form. அதிகமா தப்பு வர்ற 4 places. || 4 Common Mistakes || big
+(gap)
+Number 1. பேர். PAN-ல இருக்கிற மாதிரியே. || Name: Exactly as in PAN || list:1
+(gap)
+Number 2. Bank account. உங்க பேர்ல இருக்கணும். அடுத்தவர் account-ல இருந்து பணம் போனா, அது third party payment. ஏத்துக்க மாட்டாங்க. || No Third Party Payment || list:2
+(gap)
+Number 3. Plan. Direct-ஆ, Regular-ஆ? Growth-ஆ, IDCW-யா? காலியா விடாதீங்க. || Direct/Regular, Growth/IDCW || list:3
+(gap)
+Number 4. Nominee. || Nominee || list:4
+(gap)
+2026 September-ல இருந்து, புது single holder folio-க்கு, nominee கொடுக்கணும், இல்லனா வேண்டாம்னு எழுதி கொடுக்கணும். || Single Holder: Nominate or Opt Out || warn
+Nominee-னா, owner இல்ல. பணத்தை வாங்கி, சட்டப்படி சேர வேண்டியவங்களுக்கு கொடுக்கிறவர். இது exam-ல அடிக்கடி வரும்! || Nominee = Trustee, not Owner || big
+[FATCA | globe with a thin line of light around it]
+இன்னொரு கட்டம், FATCA. நீங்க வேற நாட்டுலயும் tax கட்டுறவரானு கேட்கிற ஒரு declaration. || FATCA: Tax Resident Elsewhere? || big
+(gap)
+[Fix | screwdriver beside a small open lamp]
+உங்க status yellow, இல்ல red-ஆ இருந்தா பயப்படாதீங்க. பணம் எங்கயும் போகாது. || Don't Panic || tick
+PAN, Aadhaar link. Email, phone verify. பேர் ஒரே மாதிரி. அப்புறம் fund house website-ல KYC update. || Link → Verify → Match → Update || flow
+இதுக்கு யாராவது phone பண்ணி OTP கேட்டா, வச்சிடுங்க. || Never Share an OTP || warn
+(gap)
+[Exam | exam paper under three small lamps]
+Exam நேரம். 5 questions. || 5 Questions || big
+(gap)
+Question 1. KYC record-ஐ வைக்கிறவங்க யாரு? || Q1. Who Keeps KYC Records? || quiz:KRA
+(gap)
+KRA. || KRA || tick
+(gap)
+Question 2. புதுசா documents இல்லாம எங்கயும் முதலீடு பண்ண, எந்த status? || Q2. Which Status Works Everywhere? || quiz:Validated
+(gap)
+Validated. || Validated || tick
+(gap)
+Question 3. அப்பா account-ல இருந்து உங்க fund-க்கு பணம். இதுக்கு பேர்? || Q3. Father's Account, Your Fund? || quiz:Third Party
+(gap)
+Third party payment. || Third Party Payment || tick
+(gap)
+Question 4. Nominee தான் owner. சரியா, தப்பா? || Q4. Nominee is the Owner? || quiz:False
+(gap)
+தப்பு. || False || tick
+(gap)
+Question 5. KYC எந்த சட்டத்தோட தேவை? || Q5. KYC Comes from Which Law? || quiz:PMLA
+(gap)
+PMLA. || PMLA || tick
+[Close | green lamp glowing over a neat form]
+Summary. Green, yellow, red. பேர், bank, plan, nominee. || Validated | Registered | On Hold || list
+இது education மட்டும். கடைசி rule-ஐ SEBI website-ல பாருங்க. || Educational Only. Check SEBI ||
+இதோட அடுத்த topic-ஐ, அடுத்த video-ல பாக்கலாம். || Next Topic: Next Video ||
+உங்க light என்ன colour? Comment பண்ணுங்க. PAN number மட்டும் போடாதீங்க! || Green, Yellow or Red? || big
+[End | finger presses like, share, comment, subscribe one by one]
+பிடிச்சிருந்தா ஒரு like பண்ணிடுங்க, friends-க்கும் share பண்ணுங்க. || Like & Share பண்ணுங்க || end
+Next என்ன video வேணும்னு comment பண்ணுங்க. Subscribe பண்ணிக்கோங்க. Thank you! || Comment & Subscribe || end
