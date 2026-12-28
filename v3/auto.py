@@ -33,6 +33,9 @@ def scene(ch,p):
     """the realistic picture and the moving clip of this scene (tools/scenes.py), if they are here"""
     import scenes
     i=scenes.hid(ch,p);s=(json.load(open('scenes.json')) if os.path.exists('scenes.json') else {}).get(i,{});return (i if os.path.exists(f'bgs/{i}.jpg') else None),[[i+t,s[q]] for t,q in(('','film'),('mv','mv'),('r2','film2'),('mvb','mvb')) if s.get(q)]   # real footage first, then the photos that were turned into moving pictures
+def chunk(L,i,m):
+    """the page of at most m lines that holds line i, all pages about the same length"""
+    p=-(-len(L)//m);z=-(-len(L)//max(1,p));a=i//z*z;return L[a:a+z],i-a
 def star(s):
     """the part of a headline that is coloured"""
     s=s.replace('*','').strip()
@@ -43,28 +46,52 @@ def star(s):
     w=s.split(' ');k=max(1,(len(w)+1)//2);return ' '.join(w[:-k]+['*'+' '.join(w[-k:])+'*']) if len(w)>1 else f'*{s}*'
 def num(s):
     m=re.findall(r'(?<![\w.])[₹$]?−?\d[\d,]*(?:\.\d+)?%?(?![\w])',s);m=[x.rstrip(',') for x in m if x];return m[-1] if len(m)==1 else ''
+def lakh(n):
+    t=str(n);return t if len(t)<4 else ','.join(re.findall(r'\d{1,2}(?=(?:\d\d)*$)',t[:-3]))+','+t[-3:]
 def calc(v,s):
-    e=v[5:].replace(' ','');e=e.replace('*','×').replace('/','÷').replace('-','−')
+    e=v[5:].replace(' ','');e=e.replace('**','^').replace('*','×').replace('/','÷').replace('-','−')
     if '=' not in e:return None
     l,r=e.split('=');l=re.sub(r'(?<![\d.])0\.','.',l);sg=[x.strip() for x in s.split('=')]
-    pr=lambda q:re.sub(r'×\.\$?(\d+)',lambda m:f' × {float("0."+m[1])*100:g}%',re.sub(r'\d+(?:\.\d+)?',lambda m:('$' if '$' in s else '')+(f'{int(m[0]):,}' if '.' not in m[0] else m[0]),q));left=sg[-2] if len(sg)>1 else pr(l);right=re.sub(r'→.*','',sg[-1]).strip() if len(sg)>1 else pr(r)
+    pr=lambda q:re.sub(r'×\.\$?(\d+)',lambda m:f' × {float("0."+m[1])*100:g}%',re.sub(r'(?<![.\d])\d+(?:\.\d+)?',lambda m:('$' if '$' in s else '')+((f'{int(m[0]):,}' if '$' in s else lakh(int(m[0]))) if '.' not in m[0] else m[0]),q));left=sg[-2] if len(sg)>1 else pr(l);right=re.sub(r'→.*','',sg[-1]).strip() if len(sg)>1 else pr(r)
     return dict(w=['calc',dict(items=[[.12,left],[.62,'= '+right]])],keys=[[.12,'C'+l],[.62,'=']])
 def quiz(s,ans):
     m=re.split(r'\s(?=[ABC] [^\s])',s)
     if len(m)<3:return None
     return ['quiz',dict(q=m[0],opts=[[.35+.18*i,x[2:].strip(' ,')] for i,x in enumerate(m[1:])],ans='ABC'.find(ans[:1]))]
+def breath(src,dst,least=.40):
+    """a line with numbers: its own small stops are held a little longer, so that a value can be taken in"""
+    import numpy as np,soundfile as sf
+    x,q=sf.read(src);x=x if x.ndim==1 else x.mean(1);w=int(q*.01);n=len(x)//w;e=np.sqrt((x[:n*w].reshape(n,w)**2).mean(1)+1e-12);t=max(e.max()*.03,1e-4);o=[];a=0;i=0;k=0
+    while i<n:
+        if e[i]<t:
+            j=i
+            while j<n and e[j]<t:j+=1
+            if i>12 and j<n-12 and .09<=(j-i)*.01<least and k<5:m=(i+j)//2*w;o+=[x[a:m],np.zeros(int((least-(j-i)*.01)*q))];a=m;k+=1
+            i=j
+        else:i+=1
+    sf.write(dst,np.concatenate(o+[x[a:]]),q)
+pc_menu=lambda s:False
+def formulas(k):
+    """plan/formula.txt: channel/number | the sum as written after calc: | the formula in words"""
+    F={};f=R+'plan/formula.txt';k=re.sub(r'^cuts/([a-z]+)(\d{3}).*',r'\1/\2',k)
+    if os.path.exists(f):
+        for l in open(f,encoding='utf8'):
+            p=[z.strip() for z in l.split('|')]
+            if len(p)==3 and p[0]==k:F[p[1].replace(' ','')]=p[2]
+    return F
 def build(k):
     ch=k.split('/')[0];nm=k.split('/')[1];cut=ch=='cuts'
     if cut:ch=re.match('[a-z]+',nm)[0]
     key=f"{ch}_{re.sub('[^a-z0-9]','',nm[len(ch):] if cut else nm)}"+('s' if cut else '')
-    h,B=lint.parse(f'{R}scripts/{k}.txt');C=cache();S={};CH={};V=[];PZ={};n=nc=0;letters=[c for c in 'abcdefghijkmnopqrstuvwxyz'];bi=-1;miss=[];last=None;used=[];lastp=None
+    h,B=lint.parse(f'{R}scripts/{k}.txt');C=cache();S={};CH={};V=[];PZ={};FO=formulas(k);TH=next((q for q in(f'logo/thumb_{ch}_{int(re.sub(chr(92)+"D","",k.split("/")[-1])[:3] or 0)}.jpg',f'logo/thumb_{ch}.jpg') if os.path.exists(q)),f'logo/thumb_{ch}.jpg');num0=int(re.sub(r'\D','',k.split('/')[-1])[:3] or 0);n=nc=0;letters=[c for c in 'abcdefghijkmnopqrstuvwxyz'];bi=-1;miss=[];last=None;used=[];lastp=None
     doc=ch in('nattu','vazhi','kalam');full=h.get('full')
     FT=lint.parse(f'{R}scripts/{full}.txt')[0]['title'].split('|')[0].strip() if full else '';FT=re.split(r'(?<=[!?])\s|: (?=முழு)| \+ ',FT)[0]
     for b in B:
         ls=b['lines']
         if not any(ls):continue
         bi+=1;c=letters[bi];pic=b['pic'].lower();CH[c]=dict(bg=ROOM.get(ch,['rhome'])[bi%len(ROOM.get(ch,['x']))],ac='#ffb52e' if ch=='nattu' else '#e3a13a' if ch=='vazhi' else ACC[bi%len(ACC)],name='' if doc or bi<2 or b['name'] in('End','முடிவு','Hook') else re.sub(r'^\d+ ','',b['name']) if ch=='wallet' else '')
-        SP,SF=scene(ch,b['pic']) if b['pic'] else (None,None);who='arun' if 'teacher' in pic else 'ravi' if re.search('ravi|student|young man',pic) else CAST[bi%3];acc=[];rows=[];j=0;grp='';PL=[re.sub(r"[‘’]",'',re.sub(r'\s+([;,])',r'\1',x['show'])) for x in ls if x and x['vis']=='poem']
+        SP,SF=scene(ch,b['pic']) if b['pic'] else (None,None);who='arun' if 'teacher' in pic else 'ravi' if re.search('ravi|student|young man',pic) else CAST[bi%3];acc=[];rows=[];prev=[];SL=[];vp=[x for x in ls if x and x['vis'] not in('poem','end','fullvid','logo') and not x['vis'].startswith('list')] if ch=='vazhi' and bi and ('பொருள்' in b['name'] or bi%2==0) and not any(x and x['vis'] in('end','fullvid') for x in ls) else []
+        SM=(['','board','note','mon','','white'] if ch=='fintech' else ['','note','','white'])[(bi+num0)%(6 if ch=='fintech' else 4)] if not doc and bi and b['name']!='Try it' else '';j=0;grp='';PL=[re.sub(r"[‘’]",'',re.sub(r'\s+([;,])',r'\1',x['show'])) for x in ls if x and x['vis']=='poem']
         for x in ls:
             if x is None:
                 if last:PZ[last]=.95
@@ -78,12 +105,14 @@ def build(k):
                 w=f'{VS}/opening_{ch}.wav'
                 if os.path.exists(w):shutil.copy(w,dst)
                 else:miss.append(n);subprocess.run(['ffmpeg','-y','-v','error','-f','lavfi','-i','anullsrc=r=24000:cl=mono','-t','4.6',dst],check=True)
-            elif f:shutil.copy(f,dst)
+            elif f:breath(f,dst) if re.search(r'\d',say) and ch!='vazhi' else shutil.copy(f,dst)
             else:
                 miss.append(n)
                 if os.path.exists(dst):os.remove(dst)
             who2='karthik' if 'குமார்' in say else 'ravi' if 'ரவி' in say else who
             pose='panic' if v=='warn' and who2!='arun' else 'cheer' if v=='tick' and who2!='x' else 'think' if '?' in sh else 'talk'
+            if re.search(r'\d',say) and ch!='vazhi':PZ[i]=.62
+            elif say.rstrip().endswith('?'):PZ[i]=.6
             if v=='logo':S[i]=dict(h='',clip=['z_logo_'+ch,0,30],snd='logo');CH.setdefault('l',CH[c]);last=i;continue
             if v=='end':
                 pos=lambda w:next((max(.03,low.index(q)/max(1,len(say))) for q in w if q in say.lower()),None);A=dict(like=pos(['like','விருப்பம்']),share=pos(['share','பகிர']),save=pos(['save']),comment=pos(['comment','எழுதுங்கள்']));sb=pos(['subscribe','இணைந்திருங்கள்'])
@@ -95,15 +124,17 @@ def build(k):
                 if doc:S[i]['pic']='old_leaf_no' if ch=='vazhi' else (lastp or [None])[0] or 'night1' if ch=='kalam' else 'bike1'
                 last=i;continue
             if v=='fullvid':
-                S[i]=dict(h=star('பதில் முழு வீடியோல இருக்கு' if ch not in('vazhi','wallet') else 'முழுப் பாடலும் பொருளும் இங்கே' if ch=='vazhi' else 'The answer is in the full video'),tat=[40,470,1000,1000],th=f'logo/thumb_{ch}.jpg',w=['fullvid',dict(t=FT,ch=NAME[ch],logo=ch,at=.06,fo=.45,go=.66,th=f'logo/thumb_{ch}.jpg')])
-                if doc:S[i]['pic']='old_leaf_no' if ch=='vazhi' else 'bike2'
+                S[i]=dict(h=star('பதில் முழு வீடியோல இருக்கு' if ch not in('vazhi','wallet') else 'முழுப் பாடலும் பொருளும் இங்கே' if ch=='vazhi' else 'The answer is in the full video'),tat=[40,470,1000,1000],th=TH,w=['fullvid',dict(t=FT,ch=NAME[ch],logo=ch,at=.06,fo=.45,go=.66,th=TH)])
+                if doc:S[i]['pic']='old_leaf_no' if ch=='vazhi' else (lastp or [None])[0] or 'night1' if ch=='kalam' else 'bike2'
                 last=i;continue
             if v.startswith('calc:') and (q:=calc(v,sh)):
-                nc+=1;cs=(int(re.sub(r'\D','',k.split('/')[-1])[:3] or 0)+nc)%5
-                S[i]=dict(h=star(sh if '=' not in sh else ("Let's do the math" if ch=='wallet' else sh.split('=')[0].strip())),**{'w':q['w'],'keys':q['keys'],'cs':cs});last=i;continue
+                nc+=1;fo=FO.get(v[5:].replace(' ',''));cs=[5,1,5,3,2][(num0+nc)%5] if fo else [0,3,5,1,2,4][(num0+nc)%6]
+                if fo:q['w'][1]['f']=fo
+                S[i]=dict(nh=cs==5,h='' if cs==5 else star(sh if '=' not in sh else ("Let's do the math" if ch=='wallet' else sh.split('=')[0].strip())),**{'w':q['w'],'keys':q['keys'],'cs':cs});last=i;continue
             lm=re.match(r'list:(\d+)',v);ln=int(lm[1]) if lm else 0
             if v=='poem':
-                S[i]=dict(h='',pic='old_stone_no' if '[பாடல்' in open(f'{R}scripts/{k}.txt').read() and bi<9 or cut else 'old_leaf_no',w=['poem',dict(L=PL,n=len(rows))]);rows.append(1);last=i;continue
+                S[i]=dict(h='',pic='old_stone_no' if '[பாடல்' in open(f'{R}scripts/{k}.txt').read() and bi<9 or cut else 'old_leaf_no',w=['poem',dict(zip(('L','n'),chunk(PL,len(rows),6)))]);rows.append(1);last=i;continue
+            if v.startswith('abbr:'):S[i]=dict(h='',w=['abbr',dict(s=sh,w=v[5:].split(';'))],nh=True,pic='home1',ppl=[]);last=i;continue
             if v.startswith('row:'):   # say || 5A | 100 | 50 || row:Exam;Marks;Pass
                 if rows and rows[0][0]!=v:rows=[]
                 rows.append((v,[c.strip() for c in sh.split('|')]));S[i]=dict(h=star(grp or b['name']),w=['tbl',dict(cols=v[4:].split(';'),rows=[q[1] for q in rows])],at=[110,215,1700,770],ppl=[]);last=i;continue
@@ -114,6 +145,13 @@ def build(k):
             if doc and (SP or SF or ch=='kalam'):
                 if not(SP or SF) and lastp:SP,SF=lastp
                 o=dict(h='',w=['cap',dict(t=star(sh),no=ln or None) if ch!='vazhi' else dict(t=star(sh),mid=v=='big')])
+                st=[0,1,2,3,1][(bi+num0)%5] if bi else 0
+                if not pts:
+                    if v=='big' and len(prev)>1:prev=[]
+                    if st:o['w'][1].update(st=st,prev=prev[-2:])
+                    prev.append(sh)
+                if vp and x in vp:
+                    a,b_=chunk([z['show'] for z in vp],vp.index(x),4);o['w']=['page',dict(L=a,n=b_,h=b['name'] if len(a)>1 and not any(b['name'].strip()==q.strip() for q in a) else '')]
                 if pts:o['w']=['capl',dict(h=star(grp) if grp else '',items=acc[:-1]+[star(acc[-1])])]
                 elif v=='big':grp=sh
                 if SF:o['film']=SF[(j-1)//2%len(SF)]
@@ -122,6 +160,8 @@ def build(k):
                 if ch=='nattu' and v in('warn','tick','compare') and not pts:o['w'][1]['i']=icon(low,v)
                 if o.get('film') and cut:o['cx']=800
                 lastp=(SP,SF);S[i]=o;last=i;continue
+            if ch=='vazhi' and vp and x in vp:
+                a,b_=chunk([z['show'] for z in vp],vp.index(x),4);S[i]=dict(h='',pic='old_leaf_no',w=['page',dict(L=a,n=b_,h=b['name'] if len(a)>1 and not any(b['name'].strip()==q.strip() for q in a) else '')]);last=i;continue
             if ch=='nattu':
                 e=next((q for r,q in ENG if re.search(r,sh.lower())),None) or next((q for r,q in ENG if re.search(r,low)),None);bk=next((q for r,q in BIKE if re.search(r,sh.lower())),None);txt=star(sh)
                 w=['cap',dict(t=txt,no=ln or None)];o=dict(h='',w=w)
@@ -176,6 +216,9 @@ def build(k):
             else:
                 if not os.path.exists(f'sp/{who2}_{pose}_00.webp'):pose='talk'
                 o['ppl']=[[who2,pose,1600]] if o['w'][0]!='chat' else [[who2,'talk',300]]
+            if SM and o['w'][0] in('obj','list') and not pc_menu(sh):   # written on a surface, the earlier lines stay
+                if ln==1 or len(SL)>=4 or (v=='big' and len(SL)>2):SL=[]
+                SL.append(sh);o={'h':star(re.sub(r'^\d+ ','',b['name'])),'w':['surf',dict(k=SM,L=SL[:-1]+[star(sh)])],'ppl':[['arun','pointup',1640]] if SM=='board' else [],'at':[150,185,1620,810]}
             if not ln:grp=sh
             S[i]=o;last=i
     os.makedirs('au',exist_ok=True)
