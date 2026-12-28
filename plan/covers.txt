@@ -88,4 +88,4 @@ gtc031 | பேசினா போதும் | எழுத்து ரெட
 gtc032 | Customer Data | AI-க்கு கொடுக்கலாமா? | 1f512
 gtc033 | 2 மணி நேரம் | 5 நிமிஷம்! | 1f4ca
 kalam001-crack | 9 km ஆழத்துல | Window-ல விரிசல்! | 1f30a
-kalam001-everest | Everest-ஏ | மூழ்கிடும் ஆழம்! | 1f3d4-fe0f
+kalam001-everest | Everest-ஏ | மூழ்கிடும் ஆழம்! | 1f3d4-fe0f | 1 | mountain standing on the sea floor, its top still under water
