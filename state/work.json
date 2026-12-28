@@ -50,11 +50,11 @@
   "failed": []
  },
  "gtc": {
-  "voice_running": [
+  "voice_running": [],
+  "voice_done": [],
+  "rendering": [
    3
   ],
-  "voice_done": [],
-  "rendering": [],
   "ready": [],
   "posted": {
    "1": {
@@ -160,11 +160,12 @@
  },
  "nattu": {
   "voice_running": [
-   2,
    3
   ],
   "voice_done": [],
-  "rendering": [],
+  "rendering": [
+   2
+  ],
   "ready": [],
   "posted": {
    "1": {
