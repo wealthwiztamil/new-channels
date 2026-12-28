@@ -46,6 +46,13 @@ if __name__=='__main__':
     if a=='stopped':
         tell(f"🛑 <b>{K.BY[sys.argv[2]]['name']}</b>: Video {sys.argv[3]} உருவாகல.\nகாரணம்: Voice கிடைக்கல, இல்ல editing நின்னுடுச்சு.\nசெய்ய வேண்டியது: Claude கிட்ட இந்த message-ஐ அனுப்புங்க.");sys.exit()
     c,n,d=sys.argv[2],int(sys.argv[3]),sys.argv[4];I=[(m,f"{d}/{m['key']}.mp4") for m in meta.items(c,n)];name=K.BY[c]['name']
+    if a=='again':   # a posted full video with a mistake: the new one goes public, the owner hides the old one (the key may only upload)
+        m,f=I[0];P=W[c]['posted'][str(n)]
+        import check_video as V
+        bad=V.fault(f,'long')
+        if bad:sys.exit('not good enough: '+bad)
+        new=upload(c,m,f,None,True);P.setdefault('old',[]).append(P['yt']);P['yt']=new;save()
+        tell(f"🔁 <b>{name}</b> video {n}: திருத்தின video public ஆயிடுச்சு.\nபுதுசு: https://youtu.be/{new}\nபழசை Unlisted ஆக்குங்க: https://studio.youtube.com/video/{P['old'][-1]}/edit");sys.exit()
     if a=='made':
         import sendvideo as S
         tok=g('TELEGRAM_BOT_TOKEN') or g('ALERT_BOT_TOKEN');k=0

@@ -5,7 +5,7 @@ on:
   workflow_dispatch:
     inputs:
       what: {description: "channel and number, for example: nattu 1", required: true}
-      only: {description: "empty = everything; short = only the Shorts", default: ""}
+      only: {description: "empty = everything; short = only the Shorts; again = the full video of a posted number made anew and put on YouTube beside the old one", default: ""}
       check: {description: "yes = not to Telegram: an encrypted copy for the one who checks it (key tools/check.pem)", default: ""}
       send: {description: "yes = draw nothing, send the kept video to Telegram with the OK button", default: ""}
       silent: {description: "yes = try without the voice, nothing is kept or sent", default: ""}
@@ -48,7 +48,7 @@ jobs:
         run: |
           set -- $WHAT; c=$1; n=$(printf %03d "$2"); case "$c" in fintech|gtc|wallet|vazhi|nattu|kalam) ;; *) echo "unknown channel"; exit 1;; esac
           mkdir -p /tmp/stock; bad=0
-          L="$(ls scripts/cuts/$c$n*.txt 2>/dev/null | sed 's#scripts/##;s#.txt##')"; [ "$ONLY" = short ] || L="$c/$n $L"
+          L="$(ls scripts/cuts/$c$n*.txt 2>/dev/null | sed 's#scripts/##;s#.txt##')"; [ "$ONLY" = again ] && L=""; [ "$ONLY" = short ] || L="$c/$n $L"
           for i in $L; do echo "== $i"; bash /home/claude/v3/cloud.sh "$i" /tmp/out.mp4 && mv /tmp/out.mp4 "/tmp/stock/$(cat /tmp/key).mp4" || bad=1; case "$i" in cuts/*) ffmpeg -v error -y -ss 0.2 -i "/tmp/stock/$(cat /tmp/key).mp4" -frames:v 1 -q:v 2 "/tmp/stock/$(cat /tmp/key).jpg" || true;; esac; done
           T="/home/claude/v3/logo/thumb_${c}_$((10#$n)).jpg"; if [ ! -f "$T" ]; then T=/tmp/own.jpg; rm -f $T; ffmpeg -v error -y -ss 20 -i "/tmp/stock/${c}_$n.mp4" -vf thumbnail=120,scale=1280:720 -frames:v 1 -q:v 2 $T </dev/null || true; fi; [ -f "$T" ] && [ -f "/tmp/stock/${c}_$n.mp4" ] && cp "$T" "/tmp/stock/${c}_$n.jpg"
           ls -la /tmp/stock; echo "KEY=stock-$c-$n" >> "$GITHUB_ENV"; exit $bad
@@ -69,8 +69,25 @@ jobs:
       - if: inputs.send == 'yes'
         uses: actions/cache/restore@v4
         with: {path: /tmp/stock, key: "${{ steps.k.outputs.key }}none", restore-keys: "${{ steps.k.outputs.key }}", fail-on-cache-miss: true}
+      - name: The corrected video beside the old one
+        if: inputs.only == 'again' && inputs.silent != 'yes'
+        env:
+          WHAT: ${{ inputs.what }}
+          YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+          YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+          ALERT_BOT_TOKEN: ${{ secrets.ALERT_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+          K_fintech: ${{ secrets.YT_REFRESH_MONEY }}
+          K_gtc: ${{ secrets.YT_REFRESH_GTC }}
+          K_wallet: ${{ secrets.YT_REFRESH_WALLET }}
+          K_vazhi: ${{ secrets.YT_REFRESH_VAZHI }}
+          K_nattu: ${{ secrets.YT_REFRESH_NATTU }}
+          K_kalam: ${{ secrets.YT_REFRESH_KALAM }}
+        run: |
+          git pull -q --rebase || true; python3 tools/post.py again $WHAT /tmp/stock
+          python3 tools/save.py "Made anew: $WHAT" state/work.json
       - name: To Telegram and into the stock
-        if: inputs.silent != 'yes' && inputs.check != 'yes'
+        if: inputs.silent != 'yes' && inputs.check != 'yes' && inputs.only != 'again'
         env:
           TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
           ALERT_BOT_TOKEN: ${{ secrets.ALERT_BOT_TOKEN }}
@@ -81,7 +98,7 @@ jobs:
           python3 tools/post.py made $WHAT /tmp/stock
           python3 tools/save.py "Video ready: $WHAT" state/work.json state/control.json state/film.json state/msg.json
       - name: Listen for his OK at once
-        if: success() && inputs.silent != 'yes' && inputs.check != 'yes'
+        if: success() && inputs.silent != 'yes' && inputs.check != 'yes' && inputs.only != 'again'
         env: {GH_TOKEN: "${{ github.token }}"}
         run: |
           gh workflow run post.yml --ref main -R "$GITHUB_REPOSITORY" || true
