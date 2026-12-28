@@ -1,11 +1,12 @@
 {
  "fintech": {
   "voice_running": [
-   2,
    3
   ],
   "voice_done": [],
-  "rendering": [],
+  "rendering": [
+   2
+  ],
   "ready": [],
   "posted": {
    "1": {
@@ -28,11 +29,11 @@
   "failed": []
  },
  "gtc": {
-  "voice_running": [
+  "voice_running": [],
+  "voice_done": [],
+  "rendering": [
    2
   ],
-  "voice_done": [],
-  "rendering": [],
   "ready": [],
   "posted": {
    "1": {
@@ -50,11 +51,11 @@
   "failed": []
  },
  "wallet": {
-  "voice_running": [
+  "voice_running": [],
+  "voice_done": [],
+  "rendering": [
    2
   ],
-  "voice_done": [],
-  "rendering": [],
   "ready": [],
   "posted": {
    "1": {
