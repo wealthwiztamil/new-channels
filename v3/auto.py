@@ -71,6 +71,8 @@ def breath(src,dst,least=.40):
         else:i+=1
     sf.write(dst,np.concatenate(o+[x[a:]]),q)
 pc_menu=lambda s:False
+# another kind of letters from video to video ('' = Anek)
+FONT=dict(fintech=['','mukta','baloo','hind','cata'],gtc=['cata','','baloo','mukta'],wallet=['','hind','cata','mukta'],vazhi=['serif','arima','cata',''],nattu=['baloo','','coiny','cata'],kalam=['cata','serif','arima','mukta'])
 COVER=dict(fintech=('SHARE MARKET & MONEY','1f4c8','#0b4f3c','#0f7d5f','#f2b632','#0f7d5f'),gtc=('AI & AUTOMATION','1f916','#1b2a86','#3a4fc4','#ffb52e','#2f49d1'),wallet=('MONEY TIPS USA','1f4b5','#123a63','#1f6fae','#f2b632','#1f5f9e'),vazhi=('தமிழ் இலக்கியம்','1fa94','#6b2a18','#a9552f','#f0c04a','#9a3f1e'),nattu=('HOW IT WORKS','2699-fe0f','#0f1c8a','#2036d8','#ffe14a','#b8500f'),kalam=('மர்மம் & உண்மை','1f30c','#0a1030','#2a2f6e','#ffcf4a','#4a2fa0'))
 def cover(ch,k,h):
     """the cover of every Short and Reel: same family as on Marketing Tips Tamil, in the colours of the channel, without a number"""
@@ -85,8 +87,10 @@ def cover(ch,k,h):
             if len(p)>=3 and p[0].split()==[ch,str(n)]:L=p[1:3];ic=p[3] if len(p)>3 else ''
     if not L:
         t=re.sub(r'#\w+','',h['title']).split('|')[0].strip();t=re.split(r'(?<=[!?:])\s',t)[0].rstrip(':');w=t.split()[:7];q=max(1,len(w)//2);L=[' '.join(w[:q]),' '.join(w[q:])];ic=''
+    q=[p.split('|')[1].strip(' ]') for p in re.findall(r'^\[.*\]',open(f'{R}scripts/{ch}/{n:03d}.txt',encoding='utf8').read(),re.M) if '|' in p] if os.path.exists(f'{R}scripts/{ch}/{n:03d}.txt') else []
+    pic=next((z for z in (scene(ch,p)[0] for p in q) if z),'');st=(n+list(COVER).index(ch))%4;st=2 if not pic and st==1 else st
     c=COVER[ch];i=ic or icon(' '.join(L));i=c[1] if i=='1f4a1' or not os.path.exists(f'ic/{i}.webp') else i
-    return dict(cat=c[0],i=i,a=c[2],b=c[3],p=c[4],hi=c[5],l=[x for x in L if x],ch=NAME[ch],logo=ch)
+    return dict(cat=c[0],i=i,a=c[2],b=c[3],p=c[4],hi=c[5],l=[x for x in L if x],ch=NAME[ch],logo=ch,st=st,pic=pic)
 def formulas(k):
     """plan/formula.txt: channel/number | the sum as written after calc: | the formula in words"""
     F={};f=R+'plan/formula.txt';k=re.sub(r'^cuts/([a-z]+)(\d{3}).*',r'\1/\2',k)
@@ -251,7 +255,7 @@ def build(k):
                 q['ppl']=[];q.pop('stick',None)
                 if q.get('w') and q['w'][0] not in('surf','tbl','end10','fullvid') and not cut:q['at']=[300,205,1320,790]
             if q.get('w') and q['w'][0]=='end10' and not cut:q['at']=[400,225,1120,790]
-    open(f'au/{key}.js','w').write(f'const S={json.dumps(S,ensure_ascii=False)};\nconst CH={json.dumps(CH,ensure_ascii=False)};\nbook(S,CH,{{rooms:1,'+("wall:'net'," if ch in('gtc','vazhi') else '')+f'keys:{json.dumps(keys,ensure_ascii=False)}'+(',tall:1,cover:'+json.dumps(cover(ch,k,h),ensure_ascii=False) if cut else '')+'});\n')
+    open(f'au/{key}.js','w').write(f'const S={json.dumps(S,ensure_ascii=False)};\nconst CH={json.dumps(CH,ensure_ascii=False)};\nbook(S,CH,{{rooms:1,'+("wall:'net'," if ch in('gtc','vazhi') else '')+f'keys:{json.dumps(keys,ensure_ascii=False)}'+(',font:'+json.dumps(FONT[ch][num0%len(FONT[ch])]) if FONT[ch][num0%len(FONT[ch])] else '')+(',tall:1,cover:'+json.dumps(cover(ch,k,h),ensure_ascii=False) if cut else '')+'});\n')
     json.dump(dict(lines=V,pause=PZ,title=h['title'],miss=miss),open(f'au/{key}.json','w'),ensure_ascii=False);return key,len(V),miss
 if __name__=='__main__':
     for k in sys.argv[1:]:

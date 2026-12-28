@@ -8,7 +8,7 @@ const K=w=>{if(typeof w=='number')return w<=1?w*LL:w;const mk=D.mk&&D.mk[ID];if(
 const P=(a,d=.4)=>cl((LT-a)/d),B=(a,d=.4)=>back(P(a,d));
 const rr=(x,y,w,h,r)=>{g.beginPath();g.roundRect(x,y,w,h,r)};
 const box=(x,y,w,h,r,c,sh=1)=>{if(sh){g.fillStyle='rgba(15,8,20,.28)';rr(x+0,y+10,w,h,r);g.fill()}g.fillStyle=c;rr(x,y,w,h,r);g.fill()};
-const font=(s,w=800)=>{g.font=`${w} ${s}px Anek`};
+let font=(s,w=800)=>{g.font=`${w} ${s}px Anek`};
 const tx=(s,x,y,z,c=INK,al='left',mw=0,w=800)=>{font(z,w);if(mw){const m=g.measureText(s).width;if(m>mw){z*=mw/m;font(z,w)}}g.fillStyle=c;g.textAlign=al;g.textBaseline='middle';g.fillText(s,x,y+z*.06);return z};
 const wrap=(s,z,mw,w=800)=>{font(z,w);const o=[];for(const para of s.split('\n')){let l='';for(const q of para.split(' ')){const n=l?l+' '+q:q;if(g.measureText(n).width>mw&&l){o.push(l);l=q}else l=n}o.push(l)}return o};
 const at=(x,y,s,f)=>{if(s<=0)return;g.save();g.translate(x,y);g.scale(s,s);f();g.restore()};
