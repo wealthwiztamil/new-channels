@@ -38,30 +38,27 @@ Titles for the next month:
 இந்த document-ல இருக்கிற title list-ஐ படி. (channel பேர்)-க்கு அடுத்த 30 titles கொடு. ஏற்கனவே இருக்கிற topic திரும்ப வரக்கூடாது.
 ```
 
-## Where things stand (27 Dec 2026, 21:45)
+## Where things stand (28 Dec 2026, 19:15)
 
 | Part | State |
 |---|---|
-| Keys | all in place and tested, see Secrets |
-| YouTube | seven upload keys work; private test uploads landed on the right channels |
-| Instagram | @galaxytechcorner, @vazhithondral, @nattubolt in this repository's Buffer; @moneymasterytamil and @marketingtipstamil in the older one |
-| Titles, scripts, stock | `docs/3-plan.md` (made anew twice a month) and `state/work.json` |
-| First videos | scripts and pictures ready; voices being recorded; a full video with voice, OK button, timed upload and Reel are not yet tested together |
-| Voices by themselves | `nightly.yml` works; a script starts only when its number is in `state/auto.json` |
-| Videos by themselves | `chain.yml` looks every hour and starts `make.yml` when all sentences exist |
-| Money Mastery Reel | not connected yet: must go out through a job on branch `new-channels-voice` |
-| Marketing Tips Tamil | runs by itself; from 12 Jan 2027 only 11:11 and 23:11 (`shorts/daily.py`, TWO_FROM) |
-| Owner's app | https://wealthwiztamil.github.io/new-channels/ (password); numbers, alerts, documents, prompts, openings |
-
-Nothing of the six new channels is public yet.
+| Public | videos 1 and 2 of Money Mastery, Galaxy, Wallet, Vazhithondral; video 1 of Nattu Boltu and Zero Light; Shorts and Reels with them |
+| This week | videos up to 006 of every channel are recorded, made and published by themselves until 2 Jan 2027; from 3 Jan his OK is needed again and the daily times apply |
+| Scripts | up to about 34 per channel; those shorter than 6 minutes must be lengthened first (PLAN.md, order of 28 Dec) |
+| Kinds of content | docs/5-topics.md, waits for his OK, then titles, then scripts |
+| Voices | nightly.yml, processor jobs on Kaggle plus at most ONE graphics job of ours |
+| Limits | app, More, Limits (tools/limits.py); warnings on Telegram at 85 % |
+| Money Mastery Reel | goes out through a job on branch `new-channels-voice` of the private store |
+| Marketing Tips Tamil | runs by itself; from 12 Jan 2027 only 11:11 and 23:11 |
+| Owner's app | https://wealthwiztamil.github.io/new-channels/ (password); the APK carries the whole project without keys under assets/project |
 
 ## Next jobs, in order
 
-1. First full video of every channel, checked by eye and ear, to him on Telegram. Shorts and Reels after that.
-2. Test: OK button, timed upload, thumbnail, one Reel. Then the Money Mastery Reel.
-3. Scripts 002 to 030 are in the fixed frame (`tools/ready.py`, once per script only). Numbers 2 to 6 of each channel (gtc: 2, 51, 3, 4) are in `state/auto.json`.
-4. Missing scripts, 30 per channel first: Money Mastery 18 of V-A, Galaxy 26, Zero Light 29. Then on towards one year (365 per channel), the titles first.
-5. Automatic Instagram reply to comments.
+1. His OK on docs/5-topics.md, then titles, then scripts of the right length.
+2. New look: the manner of his sample videos (PLAN.md, last part).
+3. Instagram: Zero Light into the older Buffer (its last free place); Wallet needs another way.
+4. Weekly question video 031 of Money Mastery into state/auto.json on 3 Jan.
+5. Automatic Instagram reply to comments; website; books.
 
 ## Channels
 

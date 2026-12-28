@@ -7,6 +7,7 @@ def post(u,d,h={}):return json.load(urllib.request.urlopen(urllib.request.Reques
 def english(i,what,why):
     """the same warning in English for the app: (what, why, what to do)"""
     k=i.split('-')[0];n=(re.search(r'\d+',what) or [''])[0]
+    if k=='limit':return (what.replace('முடிஞ்சது','used'),'The free allowance is nearly used up','See More, Limits')
     return {'key':('YouTube key is missing or stopped','The key is not in GitHub Secrets, or app access was removed','Make a new key in OAuth Playground and update the Secret'),'stock4':(f'Videos left for only {n} days','Voice or editing is slow, or stopped','Tell Claude: "stock is low"'),'stock7':(f'Videos left for only {n} days','Voice or editing is slow, or stopped','Tell Claude: "stock is low"'),
      'script':(f'New scripts left for only {n} days','The written scripts are running out','Ask Claude for the next scripts'),'fail':(re.sub(r'fail ஆயிடுச்சு','failed',what),re.sub(r'[\u0b80-\u0bff]+','',why).strip() or 'See the log','Send this message to Claude'),'buffer':('Buffer key is missing or stopped','The key ended, or a newer one was made','Make a new key in Buffer and update BUFFER_API_KEY'),
      'ig':('Instagram is not connected in Buffer','The connection was lost','Buffer > Channels > Reconnect'),'late':(re.sub(r'video வரல','video did not come',what),'Nothing finished was ready, or an earlier step stopped' if 'ரெடியான' in why else 'Voice or upload stopped on the way','Send this message to Claude')}.get(k,(f'A key ends in {n} days' if k.startswith('exp') else re.sub(r'[\u0b80-\u0bff]+','',what),'Its last day is near' if k.startswith('exp') else '','Replace the key before that day' if k.startswith('exp') else 'Send this to Claude'))
@@ -43,6 +44,12 @@ def problems():
         except urllib.error.HTTPError as e:
             if e.code in(401,403):add('buffer','Instagram',True,'Buffer key நின்னுடுச்சு','Key முடிஞ்சிருக்கு, இல்ல புதுசு எடுத்திருக்கீங்க','Buffer-ல புது key எடுத்து BUFFER_API_KEY-ஐ Update பண்ணுங்க','Reel போகாது')
         except Exception:pass
+    if S:   # free allowances: told once at 85 %, before anything stops
+        try:
+            import limits
+            for x in limits.build()['items']:
+                if x['id'] in('kaggle','github') and x['used'] is not None and x['used']>=.85*x['all']:add(f"limit-{x['id']}-{x['reset'][:10]}",x['name'],x['used']>=x['all'],f"{x['name']}: {x['used']:g} / {x['all']} முடிஞ்சது",'இலவச அளவு தீரப் போகுது','ஒண்ணும் பண்ண வேண்டாம், தானா திரும்ப வரும்' if x['id']=='kaggle' else 'Claude கிட்ட "GitHub minutes save பண்ணு" சொல்லுங்க',x['reset'][:10])
+        except Exception as e:print('limits:',type(e).__name__)
     for k,v in json.load(open(R+'/state/expiry.json')).items():
         if k!='_' and v:
             n=(D.date.fromisoformat(v)-NOW.date()).days

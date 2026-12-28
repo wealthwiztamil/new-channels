@@ -189,3 +189,17 @@ Mystery: 26 Tunguska 1908 | 27 the Voynich manuscript | 28 the Antikythera mecha
   - Marketing Tips Tamil (earning; 1,494 scripts, READ ONLY): no twins, no bought views or income promises. Risk: every video opens with the same sentence and one format; YouTube allows the same intro if the substance differs, but names template content (policy text of July 2026). Offer: change the openings, only after his OK.
   - YouTube does not pay for AI personas posing as experts on finance, health, law. Money Mastery and Wallet: always Jeeva's own name, sources, "education only"; never an invented expert.
 - 28 Dec 17:01 (owner): enough voices for Marketing Tips this week; the other channels go on. Old repo, shorts/daily.py: BUFFER 60 -> 40 (his stock of 58 falls to 40 about 3 Jan, then its voices start again by themselves; 60 again whenever he wants). Meanwhile nightly.py may use ONE graphics job for our voices (about 4 times as fast), at most state/auto.json "gpu" = 4 jobs (about 11 of the 30 weekly hours), Tamil only.
+
+## Owner's order, 28 Dec 2026, 18:48 and 18:54 (above every older rule that says otherwise)
+
+- Step order: kinds of content per channel (docs/5-topics.md, waiting for his OK), then titles, then scripts.
+- Length: every full video at least 6 minutes, share market at least 12 (`# day: market` in the script head), every Short and Reel at least 70 seconds. The scripts 005 (gtc), 003 to 034 (kalam), 006 to 033 (gtc), 002 to 034 (vazhi), 031 to 034 (all) are shorter: lengthen before they are recorded, after the weekly limit of 1 Jan, once he agreed to the kinds.
+- Money Mastery: a NISM day and a share-market day in turn; 1 full video, 2 Shorts and 2 Reels a day on that day's subject, one theory, one formula. No episode, part 1, part 2. Strategies: "a tool, never permanent". Prices shown must be older than 30 days or invented and labelled so (SEBI, from 1 July 2026). Never buy or sell tips.
+- Vazhithondral: part numbers allowed only in book series, one series template, story with two speakers. Velpari the novel is protected: only the Vel Pari of the Sangam poems.
+- Nattu Boltu: in some videos two people talk. Zero Light: official sources linked, also "thought a mystery, is none".
+- Marketing Tips: as it is while the stock lasts; afterwards 2 Shorts, 2 Reels a day and a full video every second day.
+- Affiliate links only of tools he gives, always named as such; no link of a broker beside share-market teaching before the rules are cleared.
+- Hands with pen, chalk, pencil are allowed; typing with a tick; charts drawn live; no human dolls.
+- NEVER the same thumbnail or template twice in a row. Wallet 1 wore the picture of Wallet 2 because make.yml fell back to one picture per channel: that fallback is removed. Covers of Shorts are set again 10 minutes after the upload, because YouTube puts a scene of its own over the first one.
+- His sample videos (Reels he likes): demo on the upper half with a badge STEP 1, STEP 2, BEFORE; word-by-word caption; small white line with a huge yellow line; a row of 10 icons that turn green one after another; a phone mock-up in the middle whose screen changes with the sentence; 3D figure with one object (gold chain, scale) for a money question; a news page shown as proof; "Comment DESIGN" as key caps (only when the automatic reply works). Take the manner, never their pictures, words or music.
+- Zero Light and Wallet get Instagram: he prepares the accounts. The older Buffer (free: 3) has Marketing Tips and Money Mastery, so only ONE place is left; how Wallet is joined is open.

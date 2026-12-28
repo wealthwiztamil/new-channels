@@ -27,7 +27,7 @@ if __name__=='__main__':
         for f in sorted(glob.glob(f'{os.path.dirname(os.path.dirname(os.path.abspath(__file__)))}/scripts/{c}/[0-9]*.txt')):
             h,B=parse(f);ls=[x for b in B for x in b['lines'] if x];g=sum(x is None for b in B for x in b['lines']);rate=dict(vazhi=5.2,wallet=4.3).get(c,6.0)
             m=(sum(syl(x['say']) for x in ls)/rate+len(ls)*(.65 if c=='vazhi' else .42)+g*.8+len(B)*.5)/60;tot+=1;e=[]
-            if not L[c][0]<=m<=L[c][1]:e.append('LENGTH')
+            if not (L[c][0] if int(os.path.basename(f)[:3])<=6 else 12 if c=='fintech' and '# day: market' in open(f).read() else 6)<=m<=(16 if c=='fintech' else L[c][1]):e.append('LENGTH')
             for k in('title','desc','short'):
                 if k not in h:e.append('no '+k)
             for x in ls:

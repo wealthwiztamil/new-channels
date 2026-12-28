@@ -50,6 +50,21 @@ jobs:
         run: |
           [ -n "$(ls /tmp/reel 2>/dev/null)" ] || exit 0
           curl -sS -o /dev/null -w 'asked: %{http_code}\n' -X POST -H "Authorization: Bearer $T" -H "Accept: application/vnd.github+json" https://api.github.com/repos/wealthwiztamil/tamil-shorts/actions/workflows/kaggle-job.yml/dispatches -d "{\"ref\":\"new-channels-voice\",\"inputs\":{\"job\":\"reel $GITHUB_RUN_ID\"}}"
+      - name: Covers of the Shorts once more
+        if: steps.n.outputs.what != '' && inputs.test == ''
+        continue-on-error: true
+        env:
+          YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+          YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+          K_fintech: ${{ secrets.YT_REFRESH_MONEY }}
+          K_gtc: ${{ secrets.YT_REFRESH_GTC }}
+          K_wallet: ${{ secrets.YT_REFRESH_WALLET }}
+          K_vazhi: ${{ secrets.YT_REFRESH_VAZHI }}
+          K_nattu: ${{ secrets.YT_REFRESH_NATTU }}
+          K_kalam: ${{ secrets.YT_REFRESH_KALAM }}
+        run: |   # YouTube accepts the first cover and then puts a scene of its own over it when its work on the Short is done
+          [ -f /tmp/covers.txt ] || exit 0; sleep 600
+          while read c n f y; do [ -f "$f" ] && python3 tools/thumb.py "$c" "$n" "$f" "$y" || true; done < /tmp/covers.txt
       - name: The next one, if another waits
         if: steps.n.outputs.what != '' && inputs.test == ''
         env: {GH_TOKEN: "${{ github.token }}"}

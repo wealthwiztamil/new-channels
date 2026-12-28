@@ -53,7 +53,7 @@ def start():
             f=f'auto-{c}{n:03d}{"abcdef"[i]}';json.dump(dict(name=f,lines=L),open(f'{R}/voice/{f}.json','w'),ensure_ascii=False,indent=0);Q.append(dict(f=f,tail=f'{c[0]}{n:03d}{"abcdef"[i]}',en=c=='wallet',tries=0))
         w.setdefault('voice_running',[]).append(n)
     # one graphics place while the older channel rests (owner, 28 Dec 17:01); A['gpu'] = how many such jobs are still allowed
-    if g and (q:=next((q for q in Q if not q['en']),None)):Q.remove(q);q.update(at=NOW.isoformat(timespec='minutes'),tries=0,gpu=1);go.append(q);A['gpu']-=1;free+=1
+    if g and (q:=next((q for q in Q if not q['en']),None)):Q.remove(q);q.update(at=NOW.isoformat(timespec='minutes'),tries=0,gpu=1);go.append(q);A['gpu']-=1;A.setdefault('gpulog',[]).append(dict(at=q['at'],h=round(due(q),1)));free+=1
     while Q and len(go)<free:q=Q.pop(0);q.update(at=NOW.isoformat(timespec='minutes'),tries=0);go.append(q)
     A['jobs']=[j for j in A['jobs'] if j['f'] not in [g['f'] for g in go]]+go;save();json.dump(go,open('/tmp/go.json','w'));print('to start:',[g['f'] for g in go] or 'nothing','| waiting:',[q['f'] for q in Q])
 def send():

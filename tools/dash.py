@@ -1,6 +1,7 @@
 """dash.py <out folder>: data for the owner's own app. Everything is encrypted with DASH_PASSWORD (PBKDF2-SHA256, AES-256-GCM); without it only noise can be read.
 Optional: YT_API_KEY (public numbers of every channel), OLD_REPO_READ_TOKEN (stages of the older channel)."""
 import base64,datetime as D,glob,json,os,re,shutil,sys,urllib.parse,urllib.request
+import limits
 from cryptography.hazmat.primitives.ciphers.aead import AESGCM
 from cryptography.hazmat.primitives.kdf.pbkdf2 import PBKDF2HMAC
 from cryptography.hazmat.primitives import hashes
@@ -101,7 +102,7 @@ def build():
 if __name__=='__main__':
     pw=g('DASH_PASSWORD')
     if len(pw)<8:sys.exit('DASH_PASSWORD is missing or shorter than 8 letters')
-    m,det=build();shutil.rmtree(O,ignore_errors=True);shutil.copytree(R+'/dash',O,ignore=shutil.ignore_patterns('problems.json'));salt=base64.b64decode(open(R+'/state/salt').read());N=600000;key=PBKDF2HMAC(hashes.SHA256(),32,salt,N).derive(pw.encode())
+    m,det=build();m['limits']=limits.build();json.dump(m['limits'],open('/tmp/limits.json','w'));shutil.rmtree(O,ignore_errors=True);shutil.copytree(R+'/dash',O,ignore=shutil.ignore_patterns('problems.json'));salt=base64.b64decode(open(R+'/state/salt').read());N=600000;key=PBKDF2HMAC(hashes.SHA256(),32,salt,N).derive(pw.encode())
     def enc(name,x):iv=os.urandom(12);open(f'{O}/{name}.enc','wb').write(iv+AESGCM(key).encrypt(iv,json.dumps(x,ensure_ascii=False).encode(),name.encode()))
     V=os.environ.get('INTROS','/tmp/intros');m['intros']=[]
     for c in m['ch']:
