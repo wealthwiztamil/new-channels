@@ -8,8 +8,8 @@ VS=os.environ.get('VOICES','/home/claude/voicestore')
 def cache():
     """sentence -> recorded file (the private store)"""
     f=VS+'/index.json';return {k:VS+'/'+v for k,v in json.load(open(f)).items()} if os.path.exists(f) else {}
-ICON=[(r'discount','1f3f7-fe0f'),(r'whatsapp|message|செய்தி','1f4ac'),(r'தூங்க|sleep|11 மணி|11 pm','1f634'),(r'email','1f4e7'),(r'phone|mobile','1f4f1'),(r'pass(?! mark)|jackpot|ஜெயி','1f3c6'),(r'fail|தப்பு|wrong','274c'),(r'licen|உரிமம்','1faaa'),(r'certificate|சான்றி','1f4dc'),(r'nism','1f393'),(r'sebi|regulator','1f3db-fe0f'),(r'doctor','1fa7a'),(r'tip','1f6ab'),(r'₹|rupee|பணம்|கட்டண|விலை|commission','1fa99'),(r'money|\$|dollar|bill|premium|saving|fee','1f4b0'),(r'form|kyc|policy|declaration','1f4dd'),(r'report|review','1f4ca'),(r'chart|market|share|trading','1f4c8'),(r'risk|warning|கவனி|எச்சரி','26a0-fe0f'),(r'trick|ஞாபக|remember','1f4a1'),(r'goal','1f3af'),(r'memory','1f4d2'),(r'comment','1f4ac'),(r'subscribe','1f514'),(r'link|description|site','1f517'),(r'english|வார்த்தை|word','1f524'),(r'பேச|பதில்','1f4ac'),(r'காசு','1f4b5'),(r'பால்','1f95b'),(r'\border','1f6d2'),(r'வழி','1f9ed'),(r'mileage|petrol','26fd'),(r'cycle','1f6b2'),(r'காவலர்','1f6e1-fe0f'),(r'பம்பரம்|சுத்து','1f504'),(r'வெடி','1f4a5'),(r'model|brain','1f9e0'),(r'use ஆகும்|tools','1f9f0'),(r'chatbot|agent','1f916'),(r'customer|people|மக்கள்|பேர்|யார்','1f91d'),(r'மார்க்|mark','1f4af'),(r'^(v-a|5a?|xv|15|viii|8|50|60)\b','1f4d8'),(r'derivat|f&o|லாபம்|வளர','1f4c8'),(r'வேலை','1f4bc'),(r'முயற்சி|try','1f4aa'),(r'விட்டு|வேண்டாம்','1f6d1'),(r'படிக்க|theory|கதை','1f4d6'),(r'arn|register','1f194'),(r'number|கணக்கு|calculat|math','1f9ee'),(r'நிமிஷ|மணி|time|நேரம்|second|hour|year|வருஷ|மாச|month|day|நாள்','23f1-fe0f'),(r'question|கேள்வி|\?','2753'),(r'exam|series|chapter|படி','1f4d8'),(r'office|broker|company','1f3e2'),
- (r'deer','1f98c'),(r'theft|hail','1f327-fe0f'),(r'crash|collision|hit','1f4a5'),(r'car|driver|parking','1f697'),(r'injur|hospital|medical','1f3e5'),(r'insur|coverage|liabil|deductible','1f6e1-fe0f'),(r'loan|lease|credit','1f4b3'),(r'phone|call','1f4de'),(r'quote|compare','2696-fe0f'),
+ICON=[(r'visiting card|business card','1faaa'),(r'instagram','1f4f7'),(r'\brecall\b|memory|remember|ஞாபக','1f9e0'),(r'\bphotos?\b|camera|போட்டோ','1f4f7'),(r'\bpan\b|\bid\b|identity|aadhaar','1faaa'),(r'address|home\b|வீடு','1f3e0'),(r'\bcity\b|ஊர்','1f3d9-fe0f'),(r'\bdate\b|calendar|தேதி','1f4c5'),(r'log ?in|password|enrol','1f511'),(r'activate|approve|safety belt|same\b','2705'),(r'centre|\bplace\b|location|இடம்','1f4cd'),(r'^study|learn|படி(ப்பு|க்க)','1f4dd'),(r'problem|risk','26a0-fe0f'),(r'they understand|you understand|குமார்|அருண்|கார்த்திக்|ரவி|மீனா|customer','1f464'),(r'discount','1f3f7-fe0f'),(r'whatsapp|message|செய்தி','1f4ac'),(r'தூங்க|sleep|11 மணி|11 pm','1f634'),(r'email','1f4e7'),(r'phone|mobile','1f4f1'),(r'pass(?! mark)|jackpot|ஜெயி','1f3c6'),(r'fail|தப்பு|wrong','274c'),(r'licen|உரிமம்','1faaa'),(r'certificate|சான்றி','1f4dc'),(r'nism','1f393'),(r'sebi|regulator','1f3db-fe0f'),(r'doctor','1fa7a'),(r'tip','1f6ab'),(r'₹|rupee|பணம்|கட்டண|விலை|commission','1fa99'),(r'money|\$|dollar|bill|premium|saving|fee','1f4b0'),(r'form|kyc|policy|declaration','1f4dd'),(r'report|review','1f4ca'),(r'chart|market|share|trading','1f4c8'),(r'risk|warning|கவனி|எச்சரி','26a0-fe0f'),(r'trick|ஞாபக|remember','1f4a1'),(r'goal','1f3af'),(r'memory','1f4d2'),(r'comment','1f4ac'),(r'subscribe','1f514'),(r'link|description|site','1f517'),(r'english|வார்த்தை|word','1f524'),(r'பேச|பதில்','1f4ac'),(r'காசு','1f4b5'),(r'பால்','1f95b'),(r'\border','1f6d2'),(r'வழி','1f9ed'),(r'mileage|petrol','26fd'),(r'cycle','1f6b2'),(r'காவலர்','1f6e1-fe0f'),(r'பம்பரம்|சுத்து','1f504'),(r'வெடி','1f4a5'),(r'model|brain','1f9e0'),(r'use ஆகும்|tools','1f9f0'),(r'chatbot|agent','1f916'),(r'customer|people|மக்கள்|பேர்|யார்','1f91d'),(r'மார்க்|mark','1f4af'),(r'^(v-a|5a?|xv|15|viii|8|50|60)\b','1f4d8'),(r'derivat|f&o|லாபம்|வளர','1f4c8'),(r'வேலை','1f4bc'),(r'முயற்சி|try','1f4aa'),(r'விட்டு|வேண்டாம்','1f6d1'),(r'படிக்க|theory|கதை','1f4d6'),(r'arn|register','1f194'),(r'number|கணக்கு|calculat|math','1f9ee'),(r'நிமிஷ|மணி|time|நேரம்|second|hour|year|வருஷ|மாச|month|day|நாள்','23f1-fe0f'),(r'question|கேள்வி|\?','2753'),(r'exam|series|chapter|படி','1f4d8'),(r'office|broker|company','1f3e2'),
+ (r'deer','1f98c'),(r'theft|hail','1f327-fe0f'),(r'crash|collision|hit','1f4a5'),(r'\bcar\b|driver|parking','1f697'),(r'injur|hospital|medical','1f3e5'),(r'insur|coverage|liabil|deductible','1f6e1-fe0f'),(r'loan|lease|credit','1f4b3'),(r'phone|\bcall\b','1f4de'),(r'quote|compare','2696-fe0f'),
  (r'டீ|tea|menu|coffee|காபி','2615'),(r'cake','1f382'),(r'goal|இலக்கு','1f3af'),(r'brain|model','1f9e0'),(r'tool','1f9f0'),(r'memory','1f4d2'),(r'chatbot|agent|\bai\b','1f916'),(r'sheet|list','1f4cb'),(r'password|otp|privacy','1f512'),(r'staff|மனுஷ','1f9d1-200d-1f4bc'),(r'coding|setup','1f4bb'),(r'கடை|shop|hotel|business','1f3ea'),(r'yes|okay|சரி|correct','2705')]
 def icon(t,vis=''):
     t=re.sub(r'(number|line|step|risk|myth) (\d|one|two|three|four)','',t.lower())
@@ -58,17 +58,31 @@ def quiz(s,ans):
     m=re.split(r'\s(?=[ABC] [^\s])',s)
     if len(m)<3:return None
     return ['quiz',dict(q=m[0],opts=[[.35+.18*i,x[2:].strip(' ,')] for i,x in enumerate(m[1:])],ans='ABC'.find(ans[:1]))]
-def breath(src,dst,most=.30,to=.24):
-    """every line of every channel: speech flows. No stop inside a sentence is longer than `most` (owner, 28 Dec 19:07: the stretched stops round numbers made it sound broken); nothing is ever stretched"""
+def breath(src,dst,text='',most=.34,to=.28,stop=.30):
+    """speech flows (owner, 28 Dec 19:07) but a full stop is heard (19:50): no stop inside a line longer than `most`, none is stretched except at a full stop, up to `stop`. A line spoken much faster than the others is slowed a little."""
     import numpy as np,soundfile as sf
-    x,q=sf.read(src);x=x if x.ndim==1 else x.mean(1);w=int(q*.01);n=len(x)//w;e=np.sqrt((x[:n*w].reshape(n,w)**2).mean(1)+1e-12);t=max(e.max()*.03,1e-4);o=[];a=0;i=0
+    x,q=sf.read(src);x=x if x.ndim==1 else x.mean(1);w=int(q*.01)
+    if text:
+        r=speak.syl(text)/max(.5,len(x)/q-.15)
+        if r>7.9 and len(x)/q>1:
+            sf.write('/tmp/_b.wav',x,q);subprocess.run(['ffmpeg','-v','error','-y','-i','/tmp/_b.wav','-af',f'atempo={max(.86,7.4/r):.3f}','-ar',str(q),'/tmp/_c.wav'],check=True);x,q=sf.read('/tmp/_c.wav')
+    n=len(x)//w;e=np.sqrt((x[:n*w].reshape(n,w)**2).mean(1)+1e-12);t=max(e.max()*.03,1e-4);G=[];i=0
     while i<n:
         if e[i]<t:
             j=i
             while j<n and e[j]<t:j+=1
-            if i>12 and j<n-12 and (j-i)*.01>most:h=int(to/2*q);o.append(x[a:i*w+h]);a=j*w-h
+            if i>12 and j<n-12 and j-i>=3:G.append([i,j,0])
             i=j
         else:i+=1
+    P=[p for p in re.split(r'(?<=[.!?])\s+',text) if p.strip()];tot=sum(map(speak.syl,P)) or 1;k=0
+    for p in P[:-1]:   # which stop belongs to this full stop: the longest one near the place
+        k+=speak.syl(p);at=k/tot*n;c=[g for g in G if abs((g[0]+g[1])/2-at)<max(25,n*.12) and not g[2]]
+        if c:max(c,key=lambda g:(g[1]-g[0])-abs((g[0]+g[1])/2-at)*.15)[2]=1
+    o=[];a=0
+    for i,j,s in G:
+        d=(j-i)*.01
+        if d>most:h=int(to/2*q);o.append(x[a:i*w+h]);a=j*w-h
+        elif s and d<stop:m=(i+j)//2*w;o+=[x[a:m],np.zeros(int((stop-d)*q))];a=m
     sf.write(dst,np.concatenate(o+[x[a:]]),q)
 pc_menu=lambda s:False
 # another kind of letters from video to video ('' = Anek)
@@ -128,7 +142,7 @@ def build(k):
                 w=f'{VS}/opening_{ch}.wav'
                 if os.path.exists(w):shutil.copy(w,dst)
                 else:miss.append(n);subprocess.run(['ffmpeg','-y','-v','error','-f','lavfi','-i','anullsrc=r=24000:cl=mono','-t','4.6',dst],check=True)
-            elif f:breath(f,dst) if ch!='vazhi' else shutil.copy(f,dst)
+            elif f:breath(f,dst,t if ch!='wallet' else '')
             else:
                 miss.append(n)
                 if os.path.exists(dst):os.remove(dst)
@@ -160,6 +174,9 @@ def build(k):
             URL=re.search(r'(?<![\w@])((?:[a-z0-9-]+\.)+(?:com|in|org|gov|net|dev|io)(?:/[a-z0-9/._-]*)?)(?![\w.])',sh,re.I)
             if (URL and 'ends with' not in sh.lower()) or v.startswith('web:'):   # an address: typed in a browser, laptop and phone in turn
                 wb+=1;S[i]=dict(h='',nh=True,ppl=[],w=['web',dict(u=v[4:].strip() if v.startswith('web:') else URL[1].lower(),m=(num0+wb)%2,en=ch=='wallet' or None)]);last=i;continue
+            PR=[[y.strip() for y in z.split('|')] for z in sh.split(' / ')] if v.startswith('tab') else [[y.strip() for y in z.split(': ',1)] for z in re.split(r', (?=[^,:]+: )',sh)] if re.search(r'^[^,:]+: [^:]+, [^,:]+: [^:]+$',sh) and (v in('compare','list','flow') or len(re.findall(': ',sh))>2) else [[y.strip() for y in z.split(' = ',1)] for z in re.split(r', (?=[^,=]+ = )',sh)] if len(re.findall(' = ',sh))>1 and not v.startswith(('calc','quiz')) and not re.search(r'\d+ = .* = ',sh) else None
+            if PR and all(len(z)==2 for z in PR):   # name and value in rows, each with its own name (owner, 28 Dec: "50, 15" and "60, 8" stood together)
+                S[i]=dict(h='',nh=True,ppl=[],w=['tab',dict(h=v[4:].strip() if v.startswith('tab:') else re.sub(r'^\d+ ','',b['name']) if ch not in('nattu','kalam','vazhi') else '',r=PR,s=num0+n)]);last=i;continue
             if v.startswith('chart:'):S[i]=dict(h='',nh=True,ppl=[],w=['chart',dict(k=v[6:].strip(),h=star(sh),s=num0+n,en=ch=='wallet' or None)]);last=i;continue
             if v.startswith('abbr:'):S[i]=dict(h='',w=['abbr',dict(s=sh,w=v[5:].split(';'))],nh=True,pic='home1',ppl=[]);last=i;continue
             if v.startswith('row:'):   # say || 5A | 100 | 50 || row:Exam;Marks;Pass
@@ -224,7 +241,7 @@ def build(k):
             elif '→' in sh:
                 P_=[q.strip() for q in sh.split('→')];o['w']=['flow',dict(items=[[round(.05+.8*a/len(P_),2),q,icon(q)] for a,q in enumerate(P_)])];o['h']=star(P_[0]+' → '+P_[-1] if len(P_)>2 else sh)
             elif v in('compare','list') or re.search(r' vs |≠| = ',sh):
-                P_=[q.strip() for q in re.split(r' vs |≠| = |(?<=\D), |: ',sh) if q.strip()]
+                P_=[q.strip() for q in re.split(r' vs |≠| = ' if re.search(r' vs |≠| = ',sh) else r'(?<=\D), |: ',sh) if q.strip()]
                 if len(P_)==2:o['w']=['vs',dict(l=dict(k=.05,i=icon(P_[0]),s=P_[0]),r=dict(k=.5,i=icon(P_[1]),s=P_[1],bg='#fde4df' if v=='warn' or '≠' in sh else '#dcf3e4'))];o['h']=star(sh)
                 elif 2<len(P_)<6:o['w']=['icons',dict(cols=min(3,len(P_)),items=[[round(.05+.75*a/len(P_),2),q,icon(q)] for a,q in enumerate(P_)])];o['h']=star(grp or sh)
             if 'w' not in o:
