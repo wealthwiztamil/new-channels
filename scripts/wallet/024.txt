@@ -1,7 +1,7 @@
 # title: His Ex-Wife Got Everything. One Forgotten Form
 # desc: Why beneficiary forms beat your will, what probate is, the four papers every adult needs, naming minors, per stirpes, digital accounts and a 20 minute checklist. Educational only, not legal advice.
 # short: 1-7,10-24
-# src: https://www.consumerfinance.gov/consumer-tools/managing-someone-elses-money/ ; https://www.usa.gov/inheritance
+# src: https://www.consumerfinance.gov/consumer-tools/managing-someone-elses-money/ ; https://www.usa.gov/death-loved-one
 # cuts: cuts/wallet024.txt
 [Hook | two envelopes on a table, one dusty, one new]
 A man divorces in two thousand nine. He remarries. He has two kids. || Divorced 2009, Remarried, 2 Kids || big

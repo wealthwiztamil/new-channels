@@ -1,5 +1,5 @@
 # title: Purananuru 185: தலைவருக்கு ஒரு மன்னர் சொன்ன பாடம் | கால்பார் கோத்து
-# src: https://ta.wikisource.org/wiki/திருக்குறள்_பரிமேலழகர்_உரை ; https://www.tamilvu.org/
+# src: https://www.projectmadurai.org/pmworks.html ; https://www.tamilvu.org/
 # desc: தொண்டைமான் இளந்திரையன் பாடிய புறநானூறு நூற்றெண்பத்தைந்தாம் பாடல் முழுமையாக, பொருளுடன். வீடு, வேலை, நாடு: வழிநடத்தும் கலை.
 # short: 1-4,13-23
 # poem: purananuru:185

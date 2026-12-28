@@ -2,7 +2,7 @@
 # desc: Coding தெரியாம, AI உதவியோட ஒரு நாள்ல business website: என்ன ready பண்ணணும், AI-க்கு என்ன சொல்லணும், publish பண்றதுக்கு முன்னாடி என்ன check பண்ணணும். Website வேணும்னா galaxytechcorner.com
 # src: https://developers.google.com/search/docs/fundamentals/seo-starter-guide
 # short: 1-5,31-38
-# src: method lesson, no outside figures; the times are a sample day plan
+# src: method lesson, no outside figures ; the times are a sample day plan
 # cuts: cuts/gtc002.txt
 [Hook | shop shutter half open, phone showing an empty search result]
 ஒரு website பண்ண அவ்வளவு செலவாகுமா? Coding தெரியணுமா? || A Website: Costly? Hard? || big

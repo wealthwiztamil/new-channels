@@ -1,7 +1,7 @@
 # title: Inside the Earth: பூமிக்குள்ள என்ன இருக்கு? தோண்டினது 12 km தான்! | Tamil
 # desc: உலகத்துலயே ஆழமான ஓட்டை 12 kilometres. பூமியோட நடு 6,371 kilometres. யாரும் போகாத இடத்துல என்ன இருக்குனு எப்படி தெரியும்? நில நடுக்கம் சொன்ன ரகசியம்.
 # short: 1-3,6-15
-# src: https://www.usgs.gov/faqs/what-are-different-layers-earth ; https://www.britannica.com/place/Earth
+# src: https://www.britannica.com/place/Earth
 # cuts: cuts/kalam033.txt
 [Hook | small rusty metal cap bolted on concrete in a ruined yard]
 துரு பிடிச்ச ஒரு சின்ன மூடி. ஒரு சாப்பாட்டு தட்டு அளவு. || ஒரு சின்ன மூடி || big

@@ -1,5 +1,5 @@
 # title: Kurunthogai 2: எனக்காகச் சொல்லாதே, உண்மையைச் சொல் | கொங்குதேர் வாழ்க்கை
-# src: https://ta.wikisource.org/wiki/திருக்குறள்_பரிமேலழகர்_உரை ; https://www.tamilvu.org/
+# src: https://www.projectmadurai.org/pmworks.html ; https://www.tamilvu.org/
 # desc: இறையனார் பாடிய குறுந்தொகை இரண்டாம் பாடல் முழுமையாக, பொருளுடன். தருமி, நக்கீரர் கதையும் உண்மையான கருத்தின் மதிப்பும்.
 # short: 1-4,20-30
 # poem: kuruntokai:2

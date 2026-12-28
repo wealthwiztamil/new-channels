@@ -1,6 +1,6 @@
 # title: How an AC Works: குளிர்ச்சியை உருவாக்கவே இல்ல! என்ன பண்ணுது? | Tamil
 # desc: AC எப்படி work ஆகுது, 1 ton னா என்ன, எவ்வளவு AC வேணும் calculation, inverter AC, current bill, 24 degree ஏன், தண்ணி ஏன் சொட்டுது, care, safety. Nattu Boltu.
-# src: https://www.energy.gov/energysaver/air-conditioning
+# src: https://www.energy.gov/energysaver/central-air-conditioning
 # short: 1-6,8-24
 # cuts: cuts/nattu024.txt
 [Hook | hot street outside, cool room inside, wall between them]

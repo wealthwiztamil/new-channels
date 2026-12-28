@@ -1,5 +1,5 @@
 # title: Purananuru 191: வயதாகியும் ஏன் நரை இல்லை? | பிசிராந்தையார்
-# src: https://ta.wikisource.org/wiki/திருக்குறள்_பரிமேலழகர்_உரை ; https://www.tamilvu.org/
+# src: https://www.projectmadurai.org/pmworks.html ; https://www.tamilvu.org/
 # desc: பிசிராந்தையார் பாடிய புறநானூறு நூற்றுத் தொண்ணூற்றொன்றாம் பாடல் முழுமையாக, பொருளுடன். கவலை இல்லாத வாழ்வின் ஐந்து தூண்கள்.
 # short: 1-4,14-24
 # poem: purananuru:191

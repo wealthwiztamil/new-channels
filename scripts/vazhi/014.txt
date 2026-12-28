@@ -1,5 +1,5 @@
 # title: Purananuru 195: நல்லது செய்ய முடியாவிட்டால்? | பல்சான்றீரே
-# src: https://ta.wikisource.org/wiki/திருக்குறள்_பரிமேலழகர்_உரை ; https://www.tamilvu.org/
+# src: https://www.projectmadurai.org/pmworks.html ; https://www.tamilvu.org/
 # desc: நரிவெரூஉத்தலையார் பாடிய புறநானூறு நூற்றுத் தொண்ணூற்றைந்தாம் பாடல் முழுமையாக, பொருளுடன். எல்லோராலும் முடியும் ஓர் அறம்.
 # short: 1-4,18-26
 # poem: purananuru:195

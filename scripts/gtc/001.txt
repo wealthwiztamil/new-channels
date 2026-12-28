@@ -3,7 +3,7 @@
 # src: https://www.anthropic.com/engineering/building-effective-agents
 # cuts: cuts/gtc001.txt
 # short: 1-4,21-28
-# src: concept lesson, no outside figures; the time sums are examples worked out in the video
+# src: concept lesson, no outside figures ; the time sums are examples worked out in the video
 [Hook | dark bedroom, phone lights up with a customer message, man asleep]
 நீங்க தூங்கும்போது கூட, உங்க கடைக்கு வர்ற message-க்கு, யாராவது பதில் சொன்னா எப்படி இருக்கும்? || ராத்திரி 11 மணி: யார் பதில் சொல்வாங்க? || big
 அப்படி ஒரு ஆள் இருக்கு. அது தான், AI Agent! வாங்க, எப்படினு பாக்கலாம். || AI Agent || big

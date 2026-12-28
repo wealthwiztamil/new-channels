@@ -1,7 +1,7 @@
 # title: Free Billing in Google Sheets: Bill, Quotation ஒரே Click-ல! | Tamil
 # desc: Google Sheet-ல free-ஆ bill மற்றும் quotation: price list, தானா total, GST calculation, PDF, bill number. உங்க business-க்கு முழு billing system வேணும்னா galaxytechcorner.com
 # short: 1-6,33-40
-# src: method lesson in Google Sheets; https://support.google.com/docs/answer/3093318 (VLOOKUP); prices and the 18% rate are examples
+# src: method lesson in Google Sheets ; https://support.google.com/docs/answer/3093318 (VLOOKUP) ; prices and the 18% rate are examples
 # cuts: cuts/gtc004.txt
 [Hook | bill book, calculator and a pen on a shop counter]
 ஒரு bill போட உங்களுக்கு எவ்வளவு நேரம் ஆகுது? || How Long for One Bill? || big

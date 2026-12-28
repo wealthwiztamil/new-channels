@@ -1,7 +1,7 @@
 # title: 3-2-1 Backup Rule: Laptop போச்சுனா Data-வும் போச்சா? | Tamil
 # desc: Laptop திருடு போனாலும், virus வந்தாலும், தண்ணி கொட்டினாலும் உங்க data பத்திரமா இருக்க 3-2-1 rule. எது backup இல்ல, என்ன செலவு, மாசம் ஒரு தடவை பண்ற test. உதவிக்கு galaxytechcorner.com
 # short: 1-3,5-15
-# src: https://www.cisa.gov/news-events/news/data-backup-options ; https://support.google.com/drive/answer/2375102
+# src: https://www.cisa.gov/stopransomware ; https://support.google.com/drive/answer/2375102
 # cuts: cuts/gtc018.txt
 [Hook | cup of coffee spilled over a laptop keyboard]
 ஒரு கப் coffee. Keyboard மேல. Laptop அணைஞ்சு போச்சு. || One Cup of Coffee || warn
