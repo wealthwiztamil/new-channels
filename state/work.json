@@ -151,7 +151,9 @@
   "failed": []
  },
  "vazhi": {
-  "voice_running": [],
+  "voice_running": [
+   4
+  ],
   "voice_done": [],
   "rendering": [
    3
