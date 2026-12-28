@@ -56,7 +56,7 @@ Titles for the next month:
 
 1. His OK on docs/5-topics.md, then titles, then scripts of the right length.
 2. New look: the manner of his sample videos (PLAN.md, last part).
-3. Instagram: Zero Light into the older Buffer (its last free place); Wallet needs another way.
+3. Instagram: Zero Light is joined (older Buffer). Wallet needs another way, both Buffers are full.
 4. Weekly question video 031 of Money Mastery into state/auto.json on 3 Jan.
 5. Automatic Instagram reply to comments; website; books.
 
@@ -69,7 +69,7 @@ Titles for the next month:
 | `wallet` | Wallet & Wall Street | `YT_REFRESH_WALLET` | not now |
 | `vazhi` | வழித்தோன்றல் | `YT_REFRESH_VAZHI` | @vazhithondral |
 | `nattu` | Nattu Boltu | `YT_REFRESH_NATTU` | @nattubolt |
-| `kalam` | Zero Light Tamil | `YT_REFRESH_KALAM` | none: long videos only |
+| `kalam` | Zero Light Tamil | `YT_REFRESH_KALAM` | @zerolighttamil, **older** Buffer account |
 
 Marketing Tips Tamil is a seventh, older channel. It runs by itself from the owner's private repository `tamil-shorts`. **Do not change its main branch, schedule, stock or running jobs.**
 

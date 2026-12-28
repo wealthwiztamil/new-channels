@@ -35,7 +35,7 @@ def build():
     add('cloudflare','Cloudflare pictures',None,130,'pictures a day',mid,'Draws the pictures','No new pictures until the reset; footage is used.','Nothing to do. It tries again by itself.','https://dash.cloudflare.com',True)
     W=J('/state/work.json',{});pt=now.astimezone(D.timezone(D.timedelta(hours=-8)));day=now.astimezone(IST).date().isoformat();P=[p for w in W.values() for p in w.get('posted',{}).values() if isinstance(p,dict)];td=sum(x.get('at','')[:10]==day for p in P for x in [p]+p.get('shorts',[]))
     add('youtube','YouTube uploads',td,100,'uploads a day in one Google project',(pt+D.timedelta(days=1)).replace(hour=0,minute=0,second=0,microsecond=0),'Uploads the full videos and Shorts','The upload is tried again the next day.','Nothing to do.','https://console.cloud.google.com/apis/api/youtube.googleapis.com/quotas',True)
-    add('buffer','Buffer (Instagram)',3,3,'channels in one free account',None,'Posts the Reels','No fourth Instagram account fits into the new Buffer. The older Buffer holds Marketing Tips and Money Mastery, so one place is left there.','Connect Zero Light in the older Buffer. Wallet needs one more place.','https://publish.buffer.com')
+    add('buffer','Buffer (Instagram), two accounts',6,6,'channels',None,'Posts the Reels','No fourth Instagram account fits into the new Buffer. No free place is left in either account.','Nothing to do. Wallet still needs a place.','https://publish.buffer.com')
     E={k:v for k,v in J('/state/expiry.json',{}).items() if k!='_'};K_=[]
     for k,v in E.items():
         n=(D.date.fromisoformat(v)-now.astimezone(IST).date()).days if v else None;K_.append(dict(k=k,till=v,left=n))

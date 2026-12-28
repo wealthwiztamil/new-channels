@@ -163,7 +163,7 @@
    "12:30",
    "ஒரு நாளைக்கு 1"
   ],
-  "ig": "இப்போதைக்கு இல்ல (விருப்பம்)",
+  "ig": "@zerolighttamil",
   "follow": "கடலடி, விண்வெளி, விடை தெரியாத மர்மங்கள். Research-ஐ வச்சு ஒரு கதை மாதிரி சொல்றோம்; எது நிரூபிக்கப்பட்டது, எது வெறும் கருத்துன்னு தெளிவா பிரிக்கிறோம்.",
   "open": "கதையோட உச்சக்கட்டம் → Welcome to Zero Light Tamil → கதை → research என்ன சொல்லுது → இன்னும் தெரியாதது",
   "cut": "YouTube-ல Shorts இல்ல. Instagram ஆரம்பிச்சா: கதையோட உச்சக்கட்டம் 45-60 நொடி, பதில் சொல்லாம நிறுத்தி YouTube-க்கு அனுப்புறோம்.",
@@ -174,8 +174,8 @@
   "yt": "UC6W6L_bppbCIYclG-Zcl4aw",
   "key": "YT_REFRESH_KALAM",
   "per_day": 1,
-  "shorts_per_day": 0,
-  "buffer": "",
+  "shorts_per_day": 1,
+  "buffer": "old",
   "ytname": "Zero Light Tamil"
  }
 ]

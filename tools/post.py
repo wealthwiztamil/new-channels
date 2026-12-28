@@ -82,7 +82,7 @@ if __name__=='__main__':
                 p=next((x for y,x in zip(meta.cuts(c,n),I[1:]) if x[0]['key']==m['key']),None);cut=next(y for y in meta.cuts(c,n) if meta.key(y)==m['key']);m=meta.short(c,n,cut,o.get('yt',''));w=q.pop(0) if q else t+D.timedelta(hours=3)
                 e=dict(at=w.isoformat(timespec='minutes'),key=m['key'],yt=upload(c,m,f,None if test else w));o['shorts'].append(e)
                 if not test:open('/tmp/covers.txt','a').write(f"{c} {n} {f[:-4]}.jpg {e['yt']}\n")   # set once more later (tools/thumb.py): YouTube puts a scene of its own over the first cover
-                if not test and c=='fintech':   # its Instagram sits in the older Buffer: a job of the private repository posts it
+                if not test and K.BY[c].get('buffer')=='old':   # its Instagram sits in the older Buffer: a job of the private repository posts it
                     import shutil
                     d='/tmp/reel';os.makedirs(d,exist_ok=True);i=len(o['shorts']);shutil.copy(f,f'{d}/{i}.mp4');json.dump(dict(ig=K.BY[c]['ig'],text=m['reel'],at=w.isoformat()),open(f'{d}/{i}.json','w'));e['reel']='older-buffer'
                 if not test and K.BY[c].get('buffer')=='new' and g('BUFFER_API_KEY'):

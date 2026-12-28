@@ -41,11 +41,11 @@ jobs:
         run: |
           python3 -m pip install -q --break-system-packages requests; ls /tmp/stock; r=0; python3 tools/post.py post $WHAT /tmp/stock $MODE || r=1
           python3 tools/save.py "Posted: $WHAT" state/work.json || r=1; exit $r
-      - name: The Reel of Money Mastery goes through the older Buffer
-        if: startsWith(steps.n.outputs.what, 'fintech') && inputs.test == ''
+      - name: The Reels of Money Mastery and Zero Light go through the older Buffer
+        if: (startsWith(steps.n.outputs.what, 'fintech') || startsWith(steps.n.outputs.what, 'kalam')) && inputs.test == ''
         uses: actions/upload-artifact@v4
         with: {name: reel, path: /tmp/reel, retention-days: 1, compression-level: 0, if-no-files-found: ignore}
-      - if: startsWith(steps.n.outputs.what, 'fintech') && inputs.test == ''
+      - if: (startsWith(steps.n.outputs.what, 'fintech') || startsWith(steps.n.outputs.what, 'kalam')) && inputs.test == ''
         env: {T: "${{ secrets.OLD_REPO_READ_TOKEN }}"}
         run: |
           [ -n "$(ls /tmp/reel 2>/dev/null)" ] || exit 0
