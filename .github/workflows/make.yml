@@ -49,7 +49,7 @@ jobs:
           set -- $WHAT; c=$1; n=$(printf %03d "$2"); case "$c" in fintech|gtc|wallet|vazhi|nattu|kalam) ;; *) echo "unknown channel"; exit 1;; esac
           mkdir -p /tmp/stock; bad=0
           L="$(ls scripts/cuts/$c$n*.txt 2>/dev/null | sed 's#scripts/##;s#.txt##')"; [ "$ONLY" = short ] || L="$c/$n $L"
-          for i in $L; do echo "== $i"; bash /home/claude/v3/cloud.sh "$i" /tmp/out.mp4 && mv /tmp/out.mp4 "/tmp/stock/$(cat /tmp/key).mp4" || bad=1; done
+          for i in $L; do echo "== $i"; bash /home/claude/v3/cloud.sh "$i" /tmp/out.mp4 && mv /tmp/out.mp4 "/tmp/stock/$(cat /tmp/key).mp4" || bad=1; case "$i" in cuts/*) ffmpeg -v error -y -ss 0.2 -i "/tmp/stock/$(cat /tmp/key).mp4" -frames:v 1 -q:v 2 "/tmp/stock/$(cat /tmp/key).jpg" || true;; esac; done
           T="/home/claude/v3/logo/thumb_${c}_$((10#$n)).jpg"; [ -f "$T" ] || T="/home/claude/v3/logo/thumb_$c.jpg"; [ -f "$T" ] && [ -f "/tmp/stock/${c}_$n.mp4" ] && cp "$T" "/tmp/stock/${c}_$n.jpg"
           ls -la /tmp/stock; echo "KEY=stock-$c-$n" >> "$GITHUB_ENV"; exit $bad
       - if: inputs.silent != 'yes' && inputs.send != 'yes'

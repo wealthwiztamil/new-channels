@@ -77,7 +77,7 @@ def upload(org: str, video: Path) -> str:
     raise RuntimeError(f"Buffer could not get the video ready ({status})")
 
 
-def post_reel(want: str, video: Path, caption: str, when=None, cover: bool = False) -> str:
+def post_reel(want: str, video: Path, caption: str, when=None, cover: bool = True) -> str:   # cover: the picture at 0.2 s, where our cover card stands
     """Reel now, or at `when` (Buffer posts it at that minute). Returns Buffer's post id."""
     from datetime import timezone
     org, ch = channel(want)

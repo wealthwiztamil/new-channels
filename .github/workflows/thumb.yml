@@ -2,7 +2,7 @@ name: Thumbnail again
 on:
   workflow_dispatch:
     inputs:
-      what: {description: "channel and number, for example: wallet 1", required: true}
+      what: {description: "channel and number, for example: wallet 1 (a Short: channel, number, YouTube id, cover file)", required: true}
 permissions: {contents: read}
 jobs:
   set:
@@ -22,4 +22,4 @@ jobs:
           K_vazhi: ${{ secrets.YT_REFRESH_VAZHI }}
           K_nattu: ${{ secrets.YT_REFRESH_NATTU }}
           K_kalam: ${{ secrets.YT_REFRESH_KALAM }}
-        run: set -- $WHAT; python3 -m pip install -q --break-system-packages requests; f="eng/v3/logo/thumb_$1_$2.jpg"; [ -f "$f" ] || f="eng/v3/logo/thumb_$1.jpg"; python3 tools/thumb.py "$1" "$2" "$f"
+        run: set -- $WHAT; python3 -m pip install -q --break-system-packages requests; f="eng/v3/logo/thumb_$1_$2.jpg"; [ -f "$f" ] || f="eng/v3/logo/thumb_$1.jpg"; if [ -n "$3" ]; then case "$3" in *[!A-Za-z0-9_-]*) exit 1;; esac; case "$4" in *[!a-z0-9_]*) exit 1;; esac; f="eng/v3/logo/$4.jpg"; fi; python3 tools/thumb.py "$1" "$2" "$f" $3

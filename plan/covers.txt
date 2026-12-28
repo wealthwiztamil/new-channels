@@ -1,0 +1,13 @@
+# script of the Short | first line | coloured line | icon (empty = chosen from the words)
+fintech001-calc | 67 எடுத்தும் | எப்படி FAIL? | 1f914
+fintech001-theory | 3 NISM Exams | எது உங்களுக்கு? | 1f393
+gtc001 | AI Agent-னா | என்ன? | 1f916
+nattu001 | Bike Engine | உள்ள என்ன? | 1f3cd-fe0f
+vazhi001 | யாதும் ஊரே | யாவரும் கேளிர் | 1f6f6
+wallet001 | Car Hit? | Who Pays? | 1f697
+gtc002 | ஒரே நாள்ல | ஒரு Website! | 1f310
+vazhi002 | கனி இருக்க | ஏன் காய்? | 1f96d
+nattu002 | 1 விதை | 100 தக்காளி! | 1f345
+kalam002 | கப்பல் இருக்கு | ஆட்கள் இல்ல! | 26f5
+kalam005 | கடலுக்கு அடியில | ஒரு நகரம்! | 1f3db-fe0f
+gtc051 | Password வேண்டாம் | ஒரு KEY போதும்! | 1f511

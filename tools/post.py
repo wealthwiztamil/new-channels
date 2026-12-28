@@ -26,8 +26,10 @@ def upload(c,m,f,when,public=False):
     r=urllib.request.Request('https://www.googleapis.com/upload/youtube/v3/videos?uploadType=resumable&part=snippet,status',json.dumps(b).encode(),{'Authorization':'Bearer '+t,'Content-Type':'application/json; charset=UTF-8','X-Upload-Content-Length':str(os.path.getsize(f)),'X-Upload-Content-Type':'video/mp4'})
     u=urllib.request.urlopen(r,timeout=60).headers['Location'];v=json.load(urllib.request.urlopen(urllib.request.Request(u,open(f,'rb').read(),{'Content-Type':'video/mp4','Authorization':'Bearer '+t},method='PUT'),timeout=1200))
     th=f[:-4]+'.jpg'
-    if os.path.exists(th) and m['kind']=='long':
-        try:urllib.request.urlopen(urllib.request.Request('https://www.googleapis.com/upload/youtube/v3/thumbnails/set?videoId='+v['id'],open(th,'rb').read(),{'Content-Type':'image/jpeg','Authorization':'Bearer '+t}),timeout=120).read()
+    for i in range(1 if m['kind']=='long' else 4) if os.path.exists(th) else []:   # YouTube takes the cover of a Short only after it has worked on the video
+        if i or m['kind']!='long':
+            import time;time.sleep(15)
+        try:urllib.request.urlopen(urllib.request.Request('https://www.googleapis.com/upload/youtube/v3/thumbnails/set?videoId='+v['id'],open(th,'rb').read(),{'Content-Type':'image/jpeg','Authorization':'Bearer '+t}),timeout=120).read();break
         except Exception as e:print('thumbnail not set:',type(e).__name__,getattr(e,'code',''))
     s=v['status'];print('uploaded',c,m['key'],v['id'],s['privacyStatus'],s.get('publishAt',''));return v['id']
 def why(e):
