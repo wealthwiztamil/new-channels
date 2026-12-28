@@ -1,12 +1,2 @@
-404 | https://consumer.ftc.gov/blog/2018/09/free-credit-freezes-are-here | scripts/wallet/019.txt
-gaierror | https://krishi.icar.gov.in/ohs-2.3.1/index.php/record/view/207995 | scripts/kalam/005.txt
-gaierror | https://nrcb.icar.gov.in/ | scripts/nattu/034.txt
-404 | https://wifi.nhm.ac.uk/discover/news/2023/april/deepest-ever-fish-filmed-depth-8336-metres.html | scripts/kalam/001.txt
-404 | https://www.cisa.gov/news-events/news/data-backup-options | scripts/gtc/018.txt
-404 | https://www.earthdate.org/node/482 | scripts/kalam/001.txt
-404 | https://www.energy.gov/energysaver/air-conditioning | scripts/nattu/024.txt
-404 | https://www.energy.gov/energysaver/fans-cooling | scripts/nattu/008.txt
-404 | https://www.energy.gov/energysaver/refrigerators | scripts/nattu/005.txt
-gaierror | https://www.falklandsmaritimeheritagetrust.org/ | scripts/kalam/032.txt
-404 | https://www.usa.gov/inheritance | scripts/wallet/024.txt
-404 | https://www.usgs.gov/faqs/what-are-different-layers-earth | scripts/kalam/033.txt
+404 | https://consumer.ftc.gov/articles/what-know-about-credit-freezes-fraud-alerts | scripts/wallet/019.txt
+404 | https://www.energy.gov/energysaver/central-air-conditioning | scripts/nattu/024.txt
