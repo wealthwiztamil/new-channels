@@ -47,7 +47,7 @@ Jar-க்கும் motor-க்கும் நடுவுல ஒரு pla
 மறுபடியும் மறுபடியும் நின்னா, mechanic கிட்ட காட்டுங்க. || Keeps Stopping? Mechanic || warn
 [Watt | two mixers with 500 and 750 labels]
 500 watts, 750 watts. எது வாங்கலாம்? || 500 W or 750 W? || big
-சட்னி, juice மட்டும்னா 500 போதும். மஞ்சள், மசாலா, இட்லி மாவுனா 750. || Chutney: 500. Masala, Batter: 750 || compare
+சட்னி, juice மட்டும்னா 500 போதும். மஞ்சள், மசாலா, இட்லி மாவுனா 750. || Chutney: 500, Masala & Batter: 750 || compare
 Current bill பயமா? 750 watts, ஒரு நாளைக்கு 10 minutes. 750 into 10 divided by 60, 125 watt hours. || 750 × 10 ÷ 60 = 125 Wh || calc:750*10/60=125
 மாசத்துக்கு 3.75 units. சுமார் 23 rupees தான்! || 3.75 Units = about ₹23 a Month || calc:0.125*30*6=22.5
 அதனால watts பாத்து பயப்படாதீங்க. நேரத்தை பாருங்க. || Time Matters, not just Watts || tick

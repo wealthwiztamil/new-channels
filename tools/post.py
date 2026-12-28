@@ -51,8 +51,8 @@ if __name__=='__main__':
         import check_video as V
         bad=V.fault(f,'long')
         if bad:sys.exit('not good enough: '+bad)
-        new=upload(c,m,f,None,True);P.setdefault('old',[]).append(P['yt']);P['yt']=new;save()
-        tell(f"🔁 <b>{name}</b> video {n}: திருத்தின video public ஆயிடுச்சு.\nபுதுசு: https://youtu.be/{new}\nபழசை Unlisted ஆக்குங்க: https://studio.youtube.com/video/{P['old'][-1]}/edit");sys.exit()
+        new=upload(c,m,f,None,False);P.setdefault('old',[]).append(P['yt']);P['yt']=new;save()
+        tell(f"🔁 <b>{name}</b> video {n}: திருத்தின video Private-ல இருக்கு. பாத்துட்டு சரியா இருந்தா Public ஆக்குங்க: https://studio.youtube.com/video/{new}/edit\nஅப்புறம் பழசை Unlisted ஆக்குங்க: https://studio.youtube.com/video/{P['old'][-1]}/edit");sys.exit()
     if a=='made':
         import sendvideo as S
         tok=g('TELEGRAM_BOT_TOKEN') or g('ALERT_BOT_TOKEN');k=0

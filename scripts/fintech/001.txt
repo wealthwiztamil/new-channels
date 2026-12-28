@@ -32,7 +32,7 @@ Number 2. NISM-ல நிறைய exams இருக்கு. அதுல ந
 First exam, Mutual Fund Distributor. Series 5A. || Series V-A: Mutual Fund Distributor || list:1
 உங்க பக்கத்து வீட்டுக்காரர் வந்து, மாசம் 2,000 rupees save பண்ணணும், எந்த fund-ல போடலாம்னு கேக்குறார். || மாசம் ₹2,000. எங்க போடலாம்? || 
 அவருக்கு mutual fund-ஐ அறிமுகம் பண்ணி, form, KYC, SIP எல்லாத்துக்கும் help பண்ற வேலை தான் Mutual Fund Distributor. || Form, KYC, SIP உதவி || 
-இதுல 100 questions, 2 hours. Pass mark 50. || 100 கேள்வி, 2 மணி நேரம், Pass 50 || 
+இதுல 100 questions, 2 hours. Pass mark 50. || Questions | 100 / Time | 2 Hours / Pass Mark | 50 || tab:Mutual Fund (V-A)
 இதுல negative mark இல்ல! அதனால தெரியாத கேள்விக்கும் பதில் போடலாம். || Negative Mark இல்ல || tick
 ஆக்சுவலா, pass ஆனதும் வேலை முடியல. AMFI கிட்ட ARN number வாங்கணும். அதுக்கு 3,540 rupees fees. || ARN கட்டணம்: ₹3,540 || 
 ARN வந்த பிறகு தான் fund-ஐ distribute பண்ண முடியும். || Exam → ARN → வேலை ஆரம்பம் || flow
@@ -41,7 +41,7 @@ ARN வந்த பிறகு தான் fund-ஐ distribute பண்ண �
 Second exam, Research Analyst. Series 15. || Series XV: Research Analyst || list:2
 ஒரு doctor, patient-ஐ check பண்ற மாதிரி, ஒரு company-ஐ check பண்றவங்க தான் Research Analyst. || Company-க்கு ஒரு Doctor || compare
 Sales increase ஆகுதா, decrease ஆகுதா, loan எவ்வளவு இருக்கு, இந்த மாதிரி எல்லாம் check பண்ணி, report எழுதுவாங்க. || Sales, லாபம், Loan → Report || flow
-Exam 100 marks, 2 hours. 80 questions தனித்தனியா வரும். || 80 கேள்வி = 80 மார்க் || 
+Exam 100 marks, 2 hours. 80 questions தனித்தனியா வரும். || Total Marks | 100 / Time | 2 Hours / Single Questions | 80 || tab:Research Analyst (XV)
 மீதி 20 marks-க்கு 5 case studies. ஒரு கதை மாதிரி கொடுத்து, அதுல இருந்து 4 questions கேப்பாங்க. || 5 Case Study × 4 = 20 மார்க் || calc:5*4=20
 Pass mark 60. || Pass 60 || big
 இங்க ஒரு shortcut சொல்றேன், note பண்ணிக்கோங்க. இந்த exam-ல 15 chapters இருக்கு. ஆனா 4 chapters-ல இருந்து மட்டும் 49 marks வருது! || 4 Chapters = 49 மார்க்! || big
@@ -52,14 +52,14 @@ Technical Analysis, 15 marks. Financial Analysis, 12 marks. Valuation, 12 marks.
 Third exam, Equity Derivatives. Series 8. || Series VIII: Equity Derivatives || list:3
 Futures and Options, F and O-னு கேள்விப்பட்டிருப்பீங்க. அது தான் derivatives. || F&O = Derivatives || 
 Broker office-ல இந்த பிரிவுல order போடுற, இல்ல sales பண்ற வேலைக்கு இந்த exam. || Broker Office: F&O வேலை || 
-100 questions, 2 hours. Pass mark 60. இதுலயும் negative mark இருக்கு. || 100 கேள்வி, Pass 60, Negative Mark உண்டு || 
+100 questions, 2 hours. Pass mark 60. இதுலயும் negative mark இருக்கு. || Questions | 100 / Time | 2 Hours / Pass Mark | 60 / Negative Mark | Yes || tab:Equity Derivatives (VIII)
 ஒரு எச்சரிக்கை. இந்த exam pass ஆனா F and O trading-ல லாபம் வரும்னு அர்த்தம் கிடையாது. || Certificate ≠ லாபம் || warn
 F and O-ல risk ரொம்ப அதிகம். நாம இதை படிக்கிறது புரிஞ்சுக்க மட்டும் தான். || Risk ரொம்ப அதிகம் || warn
 சோ, இந்த 3 exams-க்கும் fees ஒரே மாதிரி தான். 1,500 rupees. Payment charges தனி. Certificate 3 years valid. || கட்டணம் ₹1,500, 3 வருஷம் செல்லும் || 
 [Trick | three number blocks 5, 15, 8 on a table]
 இப்போ ஞாபகம் வச்சுக்க ஒரு trick. 5, 15, 8. இதை ஒரு கடை மாதிரி நினைச்சுக்கோங்க. || ஞாபக Trick: 5, 15, 8 || big
 5, fund-ஐ கொடுக்கிறவர். 15, company-ஐ ஆராயுறவர். 8, derivatives order போடுறவர். || 5 கொடுக்கிறவர், 15 ஆராயுறவர், 8 Order போடுறவர் || list
-Pass mark-க்கும் trick இருக்கு. 5-ல ஆரம்பிக்கிற exam-க்கு 50. மத்த 2 exams-க்கும் 60. || 5A → 50, 15 → 60, 8 → 60 || 
+Pass mark-க்கும் trick இருக்கு. 5-ல ஆரம்பிக்கிற exam-க்கு 50. மத்த 2 exams-க்கும் 60. || Mutual Fund | 50 / Research Analyst | 60 / Equity Derivatives | 60 || tab:Pass Mark
 [3 Negative marks | teacher points with a stick at each wrong answer, then a finger works the calculator]
 Number 3. முதல்ல கேட்ட கேள்விக்கு வருவோம். 67 questions correct-ஆ போட்டும், ரவி ஏன் fail ஆனார்? || 67 சரி போட்டும் Fail ஏன்? || big
 Research Analyst, Derivatives, இந்த 2 exams-லயும் ஒரு கேள்வி தப்பா போட்டா, 0.25 marks decrease ஆகும். || 1 தப்பு = −0.25 || 
@@ -149,7 +149,7 @@ Step 1, theory-ஐ கதையா புரிஞ்சுக்கிறது
 ஒவ்வொரு video-ம் முடியும்போது, exam மாதிரியே questions வரும். Video-ஐ நிறுத்தி, நீங்க முதல்ல பதில் சொல்லுங்க. || ஒவ்வொரு வீடியோலயும் கேள்விகள் || tick
 இதோட அடுத்த topic-ஐ, அடுத்த video-ல பாக்கலாம். || Next Topic: Next Video ||
 [Summary | desk with a notebook showing a summary]
-Summary. 5A, Mutual Fund, pass 50, negative இல்ல. 15, Research Analyst, pass 60. 8, Derivatives, pass 60. || 5A: 50, 15: 60, 8: 60 || list
+Summary. 5A, Mutual Fund, pass 50, negative இல்ல. 15, Research Analyst, pass 60. 8, Derivatives, pass 60. || Mutual Fund | 50 / Research Analyst | 60 / Equity Derivatives | 60 || tab:Pass Mark
 இந்த exams-ஓட official syllabus, register பண்ற link, எல்லாமே description-ல இருக்கு. Click பண்ணி check பண்ணிக்கோங்க. || Official Links: Description-ல || 
 நீங்க எந்த exam எழுதப் போறீங்க? 5, 15, 8, ஒரு number-ஐ மட்டும் comment பண்ணுங்க. || Comment: 5, 15 or 8 || big
 [End | the three men wave; like, share, comment, subscribe buttons pressed by a finger]

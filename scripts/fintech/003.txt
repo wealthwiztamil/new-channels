@@ -70,7 +70,7 @@ Return கணக்கு simple. கிடைச்ச லாபம் divided 
 10 plus 2, 12. 12 divided by 100, equal to 12%. || (10 + 2) ÷ 100 = 12% || calc:12/100=0.12
 Dividend-ஐ விட்டுட்டு 10%-னு போடுறது தான் common mistake. || Don't Forget the Dividend || warn
 இப்போ risk. 2 funds. ரெண்டும் average 10% return. || 2 Funds, Both 10% Average || big
-Fund A, 9%, 10%, 11%. Fund B, minus 10%, 10%, plus 30%. || A: 9, 10, 11. B: −10, 10, 30 || compare
+Fund A, 9%, 10%, 11%. Fund B, minus 10%, 10%, plus 30%. || A: 9 / 10 / 11, B: −10 / 10 / 30 || compare
 Check பண்ணலாம். Minus 10 plus 10 plus 30, equal to 30. Divided by 3, 10. Average ஒண்ணு தான். || (−10 + 10 + 30) ÷ 3 = 10% || calc:30/3=10
 ஆனா பயணம் ஒண்ணா? A, highway மாதிரி. B, மலை road மாதிரி. || A = Highway, B = Hill Road || compare
 இந்த ஏற்ற இறக்கத்தை அளக்கிற number பேரு standard deviation. அதிகமா இருந்தா, ஆட்டம் அதிகம். || Standard Deviation = How Much it Swings || big
@@ -109,7 +109,7 @@ Index-னா என்ன? ஒரு class-ஓட average mark மாதிர�
 ஒரு student 90 எடுத்தாலும், class average 60-னா, class சுமாரா தான் படிக்குதுனு அர்த்தம். || One Star, Average Class || 
 Nifty-ல 50 companies. Sensex-ல 30 companies. || Nifty: 50, Sensex: 30 || compare
 ஆனா இது simple average இல்ல. பெரிய company-க்கு அதிக weight. || Bigger Company, More Weight || tick
-Example, 2 companies. A-க்கு 80% weight, B-க்கு 20% weight. A plus 1%, B minus 2%. || A: 80%, +1%. B: 20%, −2% || compare
+Example, 2 companies. A-க்கு 80% weight, B-க்கு 20% weight. A plus 1%, B minus 2%. || A: 80% × +1%, B: 20% × −2% || compare
 A கொடுக்கிறது, 0.8 into 1, plus 0.8%. || 0.8 × 1 = +0.8% || calc:0.8*1=0.8
 B கொடுக்கிறது, 0.2 into minus 2, minus 0.4%. || 0.2 × (−2) = −0.4% || calc:0.2*2=0.4
 மொத்தம், plus 0.4%. B அதிகமா decrease ஆனாலும், index increase ஆகுது! || 0.8 − 0.4 = +0.4% || calc:0.8-0.4=0.4
