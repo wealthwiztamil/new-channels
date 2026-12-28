@@ -88,8 +88,10 @@ def cover(ch,k,h):
     if not L:
         t=re.sub(r'#\w+','',h['title']).split('|')[0].strip();t=re.split(r'(?<=[!?:])\s',t)[0].rstrip(':');w=t.split()[:7];q=max(1,len(w)//2);L=[' '.join(w[:q]),' '.join(w[q:])];ic=''
     q=[p.split('|')[1].strip(' ]') for p in re.findall(r'^\[.*\]',open(f'{R}scripts/{ch}/{n:03d}.txt',encoding='utf8').read(),re.M) if '|' in p] if os.path.exists(f'{R}scripts/{ch}/{n:03d}.txt') else []
-    pic=next((z for z in (scene(ch,p)[0] for p in q) if z),'');st=(n+list(COVER).index(ch))%4;st=2 if not pic and st==1 else st
-    c=COVER[ch];i=ic or icon(' '.join(L));i=c[1] if i=='1f4a1' or not os.path.exists(f'ic/{i}.webp') else i
+    pic=next((z for z in (scene(ch,p)[0] for p in q) if z),'');st=(n+list(COVER).index(ch)+(ch=='wallet'))%4;st=2 if not pic and st==1 else st
+    c=list(COVER[ch]);v=(n//4)%3   # three sets of colours in turn: a style comes back only in another colour (Vazhithondral keeps its own)
+    if v and ch!='vazhi':c[2:6]=[('#3b0f5c','#7b2cbf','#ffd166','#7b2cbf'),('#0f3d3e','#14807f','#ff9f1c','#0f6b6a')][v-1]
+    c=tuple(c);i=ic or icon(' '.join(L));i=c[1] if i=='1f4a1' or not os.path.exists(f'ic/{i}.webp') else i
     return dict(cat=c[0],i=i,a=c[2],b=c[3],p=c[4],hi=c[5],l=[x for x in L if x],ch=NAME[ch],logo=ch,st=st,pic=pic)
 def formulas(k):
     """plan/formula.txt: channel/number | the sum as written after calc: | the formula in words"""
