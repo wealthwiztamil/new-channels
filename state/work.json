@@ -215,9 +215,7 @@
   ],
   "voice_done": [],
   "rendering": [],
-  "ready": [
-   2
-  ],
+  "ready": [],
   "posted": {
    "1": {
     "at": "2026-12-28T05:06+05:30",
@@ -239,6 +237,19 @@
     "old": [
      "J94GWLqdXX8"
     ]
+   },
+   "2": {
+    "at": "2026-12-29T21:00+05:30",
+    "shorts": [
+     {
+      "at": "2026-12-30T12:30+05:30",
+      "key": "kalam_002s",
+      "yt": "y0Py-b-sK5Q",
+      "reel": "older-buffer"
+     }
+    ],
+    "yt": "Fwpp1XS3N4s",
+    "key": "kalam_002"
    }
   },
   "failed": []
