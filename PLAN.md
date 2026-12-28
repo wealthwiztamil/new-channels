@@ -166,3 +166,4 @@ Mystery: 26 Tunguska 1908 | 27 the Voynich manuscript | 28 the Antikythera mecha
   - Website and Galaxy app: Products, Services, Training each apart; login; blog fed by itself.
   - PDF link right below the video for now; the PDF holds exactly what the video says; later through a page of our own that earns (blog + ads, paid tests), free and permanent.
   - Everything for this week (002-006) to be finished before Friday 23:30, when the limits start again.
+- 28 Dec 13:43 (owner): Zero Light Tamil also gets soul, spiritual and dimension topics (1D to 11D): plan/titles-kalam.txt. Asked where notes pages could earn apart from Blogger: answer sent, his choice awaited.
