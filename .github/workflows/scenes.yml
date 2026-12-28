@@ -19,6 +19,6 @@ jobs:
           [ -n "$WHAT" ] || WHAT=$(python3 -c "
           import json,sys;sys.path.insert(0,'tools');import control as K
           A=json.load(open('state/auto.json'))['ok'];W=json.load(open('state/work.json'));L={c['id']:[n for n in K.order(c['id'],A.get(c['id'],[])) if str(n) not in W[c['id']]['posted'] and n not in W[c['id']]['ready']][:4] for c in K.CH}
-          print(' '.join(f'{c} {L[c][i]}' for i in range(4) for c in L if i<len(L[c]) and c!='fintech'))")
+          print(' '.join(f'{c} {L[c][i]}' for i in range(4) for c in L if i<len(L[c])))")
           echo "$WHAT"; python3 tools/scenes.py pictures /tmp/pics $WHAT
           cd /tmp/pics; git config user.name "github-actions[bot]"; git config user.email "41898282+github-actions[bot]@users.noreply.github.com"; git add -A; git diff --cached --quiet || { git commit -q -m "Scenes: $WHAT"; git push -q origin HEAD:pics; }; ls | wc -l

@@ -11,7 +11,7 @@ def clean(p):
     q=', '.join(x for x in q if x) or p;return re.sub(r'\b(street|sign ?board|shop) sign\b|\bsign board\b','blank sign board without writing',re.sub(r'old Tamil letters','an old weathered stone',q))
 hid=lambda c,p:'ft_'+hashlib.sha1((c+'|'+clean(p).lower()).encode()).hexdigest()[:12]
 def scenes(c,n):return [b['pic'] for b in lint.parse(f'{R}/scripts/{c}/{n:03d}.txt')[1] if b['pic'] and not re.match('end$|முடிவு',b['name'],re.I)]
-def longer(c,n):return [b['pic'] for b in lint.parse(f'{R}/scripts/{c}/{n:03d}.txt')[1] if  b['pic'] and not re.match('end$|முடிவு',b['name'],re.I) and sum(bool(x) for x in b['lines'])>2]
+def longer(c,n):return [b['pic'] for b in lint.parse(f'{R}/scripts/{c}/{n:03d}.txt')[1] if  b['pic'] and not re.match('end$|முடிவு',b['name'],re.I) and sum(bool(x) for x in b['lines'])>4]
 def flux(o,what,model='@cf/black-forest-labs/flux-2-klein-4b'):
     b=uuid.uuid4().hex;F=dict(prompt=what,width='1280',height='720');d=''.join(f'--{b}\r\nContent-Disposition: form-data; name="{k}"\r\n\r\n{v}\r\n' for k,v in F.items())+f'--{b}--\r\n'
     r=json.load(urllib.request.urlopen(urllib.request.Request(f"https://api.cloudflare.com/client/v4/accounts/{g('CF_ACCOUNT_ID')}/ai/run/{model}",d.encode(),{'Authorization':'Bearer '+g('CF_API_TOKEN'),'Content-Type':'multipart/form-data; boundary='+b}),timeout=180));open(o,'wb').write(base64.b64decode(r['result']['image']))
