@@ -177,6 +177,7 @@ def build(k):
             URL=re.search(r'(?<![\w@])((?:[a-z0-9-]+\.)+(?:com|in|org|gov|net|dev|io)(?:/[a-z0-9/._-]*)?)(?![\w.])',sh,re.I)
             if (URL and 'ends with' not in sh.lower()) or v.startswith('web:'):   # an address: typed in a browser, laptop and phone in turn
                 wb+=1;S[i]=dict(h='',nh=True,ppl=[],w=['web',dict(u=v[4:].strip() if v.startswith('web:') else URL[1].lower(),m=(num0+wb)%2,en=ch=='wallet' or None)]);last=i;continue
+            if len(re.findall(' = ',sh))>1:sh=re.sub(r' · (?=[^·=]+ = )',', ',sh)   # two meanings in one line: two rows
             PR=[[y.strip() for y in z.split('|')] for z in sh.split(' / ')] if v.startswith('tab') else [[y.strip() for y in z.split(': ',1)] for z in re.split(r', (?=[^,:]+: )',sh)] if re.search(r'^[^,:]+: [^:]+, [^,:]+: [^:]+$',sh) and (v in('compare','list','flow') or len(re.findall(': ',sh))>2) else [[y.strip() for y in z.split(' = ',1)] for z in re.split(r', (?=[^,=]+ = )',sh)] if len(re.findall(' = ',sh))>1 and not v.startswith(('calc','quiz')) and not re.search(r'\d+ = .* = ',sh) else None
             if PR and all(len(z)==2 for z in PR):   # name and value in rows, each with its own name (owner, 28 Dec: "50, 15" and "60, 8" stood together)
                 S[i]=dict(h='',nh=True,ppl=[],w=['tab',dict(h=v[4:].strip() if v.startswith('tab:') else re.sub(r'^\d+ ','',b['name']) if ch not in('nattu','kalam','vazhi') else '',r=PR,s=num0+n)]);last=i;continue
