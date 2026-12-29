@@ -78,16 +78,16 @@
    "en": false,
    "tries": 0,
    "at": "2026-12-29T05:39+00:00"
-  }
- ],
- "wait": [
+  },
   {
    "f": "auto-fintech005b",
    "tail": "f005b",
    "en": false,
-   "tries": 0
+   "tries": 0,
+   "at": "2026-12-29T10:33+00:00"
   }
  ],
+ "wait": [],
  "gpu": 0,
  "gpulog": [
   {
