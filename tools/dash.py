@@ -16,7 +16,7 @@ def old():
     try:
         def get(p):return json.load(urllib.request.urlopen(urllib.request.Request('https://api.github.com/repos/wealthwiztamil/tamil-shorts/'+p,headers={'Authorization':'Bearer '+t,'Accept':'application/vnd.github+json','User-Agent':'dash'}),timeout=60))
         T=get('git/trees/main?recursive=1')['tree'];n=sum(x['path'].startswith('data/year/scripts/') and x['path'].endswith('.json') for x in T);s=json.loads(base64.b64decode(get('git/blobs/'+next(x['sha'] for x in T if x['path']=='data/year/state.json'))['content']));P=s.get('posted',{}).values();v=(s.get('voice') or {}).get('episodes',[]);rd=s.get('ready',[]);td=sum(str(p.get('slot','')).startswith(NOW.date().isoformat()) for p in P)
-        OLDP=[dict(at=str(p.get('slot',''))[:16],yt=p.get('youtube') or '',ig=p.get('instagram_link') or ('x' if p.get('buffer_post') else ''),t=EN.name('old',p.get('episode',0),p.get('title',''))) for p in list(P)];OLDR=rd;return dict(posted=len(P),ready=len(rd),rendering=0,voice_done=0,voice_running=len(v),script=n-len(P)-len(rd)-len(v),today=td)
+        OLDP=[dict(at=str(p.get('slot',''))[:16],yt=p.get('youtube') or '',ig=p.get('instagram_link') or ('x' if p.get('buffer_post') else ''),t=EN.name('old',p.get('episode',0),p.get('title',''))) for p in list(P)];OLDR=rd;return dict(priv=0,posted=len(P),ready=len(rd),rendering=0,voice_done=0,voice_running=len(v),script=n-len(P)-len(rd)-len(v),today=td)
     except Exception as e:print('older channel not read:',type(e).__name__);return None
 OLDP=[];OLDR=[];J=lambda f,d:json.load(open(R+f)) if os.path.exists(R+f) else d
 def comments(c):
@@ -80,6 +80,7 @@ def build():
             h,B=lint.parse(F[n]) if n in F else ({},[]);s='posted' if n in P else next((x for x in reversed(ST) if n in w.get(x,[])),'script' if n in F else 'idea')
             L.append(dict(n=n,t=EN.name(k,n,h.get('title') or T.get(n,'')),s=s,at=P.get(n,{}).get('at','')[:16],yt=P.get(n,{}).get('yt',''),log=w.get('log',{}).get(str(n),[]),x=[[b['name'],[q['say'] for q in b['lines'] if q]] for b in B]))
         cnt={x:sum(v['s']==x for v in L) for x in('posted','ready','rendering','voice_done','voice_running','script','idea')};cnt['today']=sum(p['at'].startswith(NOW.date().isoformat()) for p in P.values())
+        SEEN={q['id'] for q in (numbers(c) or {}).get('videos',[])};cnt['priv']=sum(p.get('yt') not in SEEN and (bool(p.get('private')) or p['at'][:16]>NOW.strftime('%Y-%m-%dT%H:%M')) for p in P.values())   # on YouTube as Private: the owner calls this Ready
         cnt['failed']=len(w.get('failed',[]));sp=f'{R}/plan/shorts-{k}.txt';S2=open(sp).read().strip().split('\n') if os.path.exists(sp) else []
         for v in L:v['sh']=[x for x in S2[v['n']-1:v['n']] if not EN.ta(x)]
         out.append(dict(plan=plan(c,w,{v['n']:v['t'] for v in L}),logo=os.path.exists(f'{R}/dash/logos/{k}.jpg'),reels=IG.get(c['ig'].lstrip('@').lower()) if c['ig'].startswith('@') else None,id=k,name=c.get('en') or c['name'],color=c['color'],yt=c['yt'],ig=c['ig'] if c['ig'].startswith('@') else '',per=c['per_day'],times=[c['long'][0],c['short'][0]],stage=cnt,num=numbers(c)));det[k]=L

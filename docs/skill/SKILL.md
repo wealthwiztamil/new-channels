@@ -27,6 +27,7 @@ He writes in Tamil or Tanglish, often by voice typing on a phone, so words may b
 - `references/2-fix.md`: what to do when something stops, orders from Telegram, moving to another account, his own scripts and pictures.
 - `references/3-plan.md`: channels, times, all titles, next steps.
 - `references/4-report.md`: top videos and what to change.
+- `references/6-marketing-tips.md`: the older channel, how it runs and what must not be touched.
 
 ## Looking at the numbers
 
@@ -35,7 +36,7 @@ Read `state/history.json` and `docs/4-report.md`; keep YouTube and Instagram apa
 ## What must not go wrong
 
 - The older channel, Marketing Tips Tamil, runs by itself from the private repository `tamil-shorts`. Changing its main branch, schedule or jobs can stop daily posting, so leave it alone unless he clearly asks.
-- Nothing becomes public before he has approved that channel's first video; test uploads are private.
+- Finished videos go to YouTube as Private with their time and become public by themselves; only the full videos of Money Mastery wait for him.
 - Keys live only in GitHub Secrets. Do not ask for one in chat, print one, or revoke one. A new Buffer key silently stops the old one.
 - The voice sample stays private: anyone who has it can copy his voice.
 - Start a Kaggle job once and look once, about two hours later. Checking through GitHub every minute uses up the minutes the older channel needs.

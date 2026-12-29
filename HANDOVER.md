@@ -9,7 +9,7 @@
 - Jeeva speaks Tamil and Tanglish, often by voice typing, on his phone. Answer in simple Tamil or Tanglish: the answer first, short, no technical words.
 - When he has to do something: one step at a time, with the link, and every text to copy in its own box.
 - He finds one mistake and expects you to find all others of the same kind, in every channel, by yourself.
-- Do not send anything unchecked. Do not make anything public before he says OK.
+- Do not send anything unchecked. Publishing at the daily times is allowed for good (28 Dec 20:53), except the full videos of Money Mastery. Anything new in kind: show him first.
 - Never ask for a password or key in the chat.
 
 ## Prompts to copy
@@ -38,27 +38,27 @@ Titles for the next month:
 இந்த document-ல இருக்கிற title list-ஐ படி. (channel பேர்)-க்கு அடுத்த 30 titles கொடு. ஏற்கனவே இருக்கிற topic திரும்ப வரக்கூடாது.
 ```
 
-## Where things stand (28 Dec 2026, 19:15)
+## Where things stand (29 Dec 2026, 11:30)
 
 | Part | State |
 |---|---|
-| Public | videos 1 and 2 of Money Mastery, Galaxy, Wallet, Vazhithondral; video 1 of Nattu Boltu and Zero Light; Shorts and Reels with them |
-| Publishing | by itself at the daily times; only the full videos of Money Mastery are laid down as Private and he publishes them (PLAN.md, 28 Dec 20:53) |
-| Scripts | up to about 34 per channel; those shorter than 6 minutes must be lengthened first (PLAN.md, order of 28 Dec) |
-| Kinds of content | docs/5-topics.md, waits for his OK, then titles, then scripts |
-| Voices | nightly.yml, processor jobs on Kaggle plus at most ONE graphics job of ours |
-| Limits | app, More, Limits (tools/limits.py); warnings on Telegram at 85 % |
-| Money Mastery Reel | goes out through a job on branch `new-channels-voice` of the private store |
-| Marketing Tips Tamil | runs by itself; from 12 Jan 2027 only 11:11 and 23:11 |
-| Owner's app | https://wealthwiztamil.github.io/new-channels/ (password); the APK carries the whole project without keys under assets/project |
+| Newest numbers | always `state/work.json` (this table only explains) |
+| Publishing | by itself: every finished video goes to YouTube at once as **Private with its time** and becomes public at that time. Only the FULL videos of Money Mastery stay Private until he publishes them himself |
+| Week until 2 Jan | numbers 1 to 6 of every channel (Galaxy 1, 2, 51, 3, 4, 5); voices run by themselves, order in `state/auto.json` |
+| Look since 29 Dec | real sheet and bill side by side, arrows, living panels beside every board, 13 kinds of cuts, effects only where they fit, own upright covers for Shorts and Reels, thumbnails in six channel styles (PLAN.md, last part) |
+| Pictures | Cloudflare draws about 115 a day, new at 05:30 IST; Nattu, Vazhi and Zero Light videos wait for their own pictures (`tools/complete.py`) |
+| Marketing Tips Tamil | runs by itself, see `docs/6-marketing-tips.md`; its finished Shorts also go to YouTube as Private with time, 15 a day at 15:53 |
+| Limits | app, More, Limits; warnings on Telegram at 85 % |
+| Owner's app | https://wealthwiztamil.github.io/new-channels/ (password); the APK carries the whole project without keys |
+
+**His words for the state of a video (29 Dec), used in the app and on Telegram:** *Posted* = public. *Ready* = on YouTube as Private with its time. *Editing now*, *Editing pending* = voice finished, waits. *Voice running now*. *Voice pending* = only the script exists.
 
 ## Next jobs, in order
 
-1. His OK on docs/5-topics.md, then titles, then scripts of the right length.
-2. New look: the manner of his sample videos (PLAN.md, last part).
-3. Instagram: Zero Light is joined (older Buffer). Wallet needs another way, both Buffers are full.
-4. Weekly question video 031 of Money Mastery into state/auto.json on 3 Jan.
-5. Automatic Instagram reply to comments; website; books.
+1. Look at the first videos in the new style (4 of every channel) and their thumbnails; repair real mistakes only.
+2. Scripts for January, Money Mastery first: week plan in PLAN.md (Mon, Wed, Fri NISM; Tue, Thu, Sat share market; Sunday 100 questions); full videos at least 6 minutes, share market 12; his OK on `plan/titles-next.txt`.
+3. Every new batch brings at least one new live table, pair or panel.
+4. Instagram for Wallet (both Buffer accounts are full); automatic reply to comments; website; answer PDFs; books.
 
 ## Channels
 
@@ -73,7 +73,7 @@ Titles for the next month:
 
 Marketing Tips Tamil is a seventh, older channel. It runs by itself from the owner's private repository `tamil-shorts`. **Do not change its main branch, schedule, stock or running jobs.**
 
-Posting times (IST), long video / Short and Reel: Money Mastery 07:00 / 13:00 and 19:00; Vazhithondral 06:00 / 18:00; Wallet 18:30 / 05:30; Nattu Boltu 17:00 / 12:00; Galaxy 10:00 / 20:00; Zero Light 21:00, no Shorts.
+Posting times (IST), long video / Short and Reel: Money Mastery 07:00 / 13:00; Vazhithondral 06:00 / 18:00; Wallet 18:30 / 05:30; Nattu Boltu 17:00 / 12:00; Galaxy 10:00 / 20:00; Zero Light 21:00 / 12:30.
 
 **To add a channel:** one entry in `plan/channels.json` (id, name, `yt`, `key`, `per_day`, times …), a folder `scripts/<id>/`, optionally `plan/titles-<id>.txt`, an entry in `state/work.json`, and its key in Secrets. The app, the daily message and the alerts read that list. Also name the key in `dash.yml`, `test-upload.yml` and `tools/upload.py`.
 
@@ -164,8 +164,7 @@ Before a script is ready: read it aloud; look for every number with a Tamil word
 2. **Lines for the voice**: `python3 tools/voicejob.py fintech/001` writes `voice/fintech-001.json`. English words are turned into Tamil sounds by `tools/speak.py` and `tools/lexicon.txt`; it stops and names a word the list lacks. Commit and push the file.
 3. **Voice**: made on Kaggle by the model IndicF5 from the owner's own voice sample. The sample and the voice job stay in the private repository, on the branch `new-channels-voice` (workflow "Kaggle job"). Start it with the input `new fintech-001 a`; collect it with `fetch fintech-001:a`. The result lands on the branch `new-channels-out`.
 4. **Trim** the recorded lines into `work/fintech001/voice/<id>.wav`; listen for rushed or wrong words and record those **whole sentences** again. Never join parts of two recordings.
-5. **Edit** (first template, REJECTED by the owner on 27 Dec, kept only for its timing and sound parts): `python3 tools/render.py fintech/001 stills` draws one picture per line to check; `python3 tools/make.py fintech/001 2` makes the video in about 10 minutes and keeps finished pieces if it stops. After a change delete the `p*.mp4` pieces it affects.
-   The approved look is made by the newer video engine (dolls, realistic rooms with live charts, cut-open engine, stone and palm leaf). It is on the branch `engine` of this repository (https://github.com/wealthwiztamil/new-channels/tree/engine, read its README first), without the owner's voice.
+5. **Edit**: the engine is on the branch `engine`, folder `v3/` (https://github.com/wealthwiztamil/new-channels/tree/engine). `bash cloud.sh gtc/004 out.mp4` makes a full video, `cuts/gtc004` a Short: auto.py chooses the pictures and scenes from the script, k2 to k13.js draw, thumbx.py draws thumbnails, tallx.py upright covers. On GitHub all this is the workflow `make.yml`; `chain.yml` starts it every hour for each video whose voice is complete.
 6. **Pictures**: `art/<channel>/` with a depth map each, chosen by the words in `art/looks.json`. The 3D scenes come from Blender scripts in `art/src/`.
 7. **Post**: YouTube directly; Instagram through Buffer. Every upload is marked as altered content, because the voice is AI-made.
 

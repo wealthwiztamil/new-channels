@@ -4,7 +4,7 @@
 
 ## ஒரே பார்வையில
 
-Script எழுதுறோம் → Kaggle உங்க குரல்ல பேசுது → GitHub video உருவாக்குது → Telegram-ல நீங்க OK சொல்றீங்க → YouTube, Instagram-ல post ஆகுது → App-ல எண்கள் வருது.
+Script எழுதுறோம் → Kaggle உங்க குரல்ல பேசுது → GitHub video உருவாக்குது → YouTube-ல Private-ஆ நேரத்தோட போகுது → அந்த நேரத்துல தானா Public → YouTube, Instagram-ல post ஆகுது → App-ல எண்கள் வருது.
 
 எல்லாமே free account-கள்ல ஓடுது. Laptop on-ல இருக்க வேண்டாம்.
 
@@ -17,7 +17,7 @@ Script எழுதுறோம் → Kaggle உங்க குரல்ல �
 | Wallet & Wall Street | wallet | `YT_REFRESH_WALLET` | இல்ல |
 | வழித்தோன்றல் | vazhi | `YT_REFRESH_VAZHI` | @vazhithondral |
 | Nattu Boltu | nattu | `YT_REFRESH_NATTU` | @nattubolt |
-| Zero Light Tamil | kalam | `YT_REFRESH_KALAM` | இல்ல, long video மட்டும் |
+| Zero Light Tamil | kalam | `YT_REFRESH_KALAM` | @zerolighttamil (பழைய Buffer) |
 | Marketing Tips Tamil | தனி private repo | அங்கயே இருக்கு | @marketingtipstamil (பழைய Buffer) |
 | Ungal Nanban Tamilan | எண்கள் மட்டும் | `YT_REFRESH_NANBAN` | இல்ல |
 
@@ -69,7 +69,7 @@ Private repo-ல தனியா இருக்கிறது: `KAGGLE_API_TOK
 1. **Script:** `scripts/<folder>/001.txt`. ஒரு வரி = `பேசுறது || screen-ல வர்றது || படம்`.
 2. **Voice:** Kaggle, IndicF5 model, உங்க 10 நொடி sample. ஒவ்வொரு வரியும் தனி file.
 3. **Editing:** GitHub-ல engine (branch `engine`) படம் வரைஞ்சு, குரல், இசை, sound சேர்க்கும்.
-4. **OK:** Telegram-ல video, கீழ OK button.
+4. **Ready:** முடிஞ்ச video உடனே YouTube-ல Private-ஆ, நேரத்தோட இருக்கும். Money Mastery முழு video மட்டும் நீங்க Public பண்ணணும்.
 5. **Post:** YouTube-ல நேரம் குறிச்சு upload. Reel, Buffer வழியா.
 
 | எது | Format |
