@@ -16,5 +16,6 @@ jobs:
         run: |
           case "$NAME" in *[!a-z0-9_]*) echo "bad name"; exit 1;; esac
           mkdir -p art/thumb; if [ "$WHAT" = list ]; then python3 tools/picture.py list; else python3 tools/picture.py "art/thumb/$NAME.jpg" "$WHAT"; fi
+          python3 -m pip install -q --break-system-packages rembg onnxruntime pillow && python3 tools/cutout.py art/thumb || true
           git config user.name "github-actions[bot]"; git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add art/thumb; git diff --cached --quiet && exit 0; git commit -q -m "Picture $NAME"; for i in 1 2 3; do git pull -q --rebase && git push -q && exit 0; sleep 4; done; exit 1
