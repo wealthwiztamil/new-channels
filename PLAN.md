@@ -241,3 +241,4 @@ Mystery: 26 Tunguska 1908 | 27 the Voynich manuscript | 28 the Antikythera mecha
 - 29 Dec 11:47 (owner): Galaxy thumbnails: laughing man with laptop on orange = not good; good are thing -> arrow -> finished thing (tallx link: chat -> website, sheet -> bill).
 - 29 Dec 11:56 (owner): made his own thumbnails (engine logo/thumb_ fintech_4 gtc_5 wallet_4 vazhi_4 nattu_4 kalam_3): keep them, they are the model for all to come: one strong picture that tells the subject, 3-6 huge words, full colour, words clear of the length label at the bottom right. He gets the next titles in ONE copy block when he asks.
 - 29 Dec 12:07 (owner): his thumbnails are stored for numbers 5 and 6 of all channels and gtc 51 too; do not redraw them. Next ones needed from number 7.
+- 29 Dec 12:34: his thumbnails are stored for number 7 of fintech, wallet, vazhi, nattu and kalam 6; gtc 7 is still missing. Check history in pictures: Chola tiger, Pandya two fish, Chera bow.
