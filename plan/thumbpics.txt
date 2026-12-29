@@ -1,4 +1,5 @@
 # channel_number | what to draw for the thumbnail (one strong face or object). Drawn by picture.yml what=list, used by tools/autothumb.py
+fintech_3 | An overjoyed young Indian woman student with glasses and a yellow kurta, mouth wide open with surprise, holding up three certificates, green and gold rim light, dark background
 fintech_4 | A shocked middle aged Indian man holding a half burnt bundle of Indian banknotes, glowing burnt edges, smoke, red rim light, dark background
 fintech_5 | A confused young Indian man scratching his head in front of five glowing doors, a stack of cash in his hand, dark blue background
 fintech_6 | A masked thief hand pulling banknotes out of the back pocket wallet of an Indian man who looks back in shock, red light, dark background
