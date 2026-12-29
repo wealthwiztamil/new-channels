@@ -118,6 +118,24 @@ def formulas(k):
             p=[z.strip() for z in l.split('|')]
             if len(p)==3 and p[0]==k:F[p[1].replace(' ','')]=p[2]
     return F
+FXW=[('rain',r'மழை|\brain'),('fire',r'\bfire|\bheat|\bburn|\bhot\b|நெருப்பு|சூடு|எரி|\bdebt\b|danger|ஆபத்து'),('electric',r'electric|current|battery|மின்|lightning|\bspark|motor|voltage'),('bubbles',r'கடல்|\bocean|\bsea\b|underwater|trench|submarine|தண்ணி'),('money',r'profit|லாபம்|salary|சம்பளம்|rich|\bwin|பணக்கார|ஆசை|crore|கோடி|million'),('coins',r'₹|\$|பணம்|money|lakh|லட்சம்|\bprice|\bcost|premium|invest'),('code',r'\bAI\b|agent|automation|chatgpt|claude|gemini|\bcode|robot|software|algorithm|n8n'),('leaves',r'மரம்|இலை|விதை|\bplant|\bseed|\bleaf|\btree|\bsoil|மண்|farm'),('stars',r'space|galaxy|\bmoon|planet|விண்|நட்சத்திர|night|இரவு|dream'),('confetti',r'\bpass\b|success|congrat|வெற்றி|well done|certificate'),('smoke',r'mystery|மர்ம|fog|ghost|பயம்|dead|இறந்'),('petals',r'love|அன்பு|heart|நெஞ்ச|மனம்|friend|நட்பு')]
+FXD=dict(fintech=['coins','gold','stars','money'],gtc=['code','electric','stars','gold'],wallet=['money','gold','coins','stars'],vazhi=['petals','marigold','jasmine','leaves','gold'],nattu=['leaves','gold','electric','smoke'],kalam=['smoke','stars','snow','gold'])
+FXO=dict(vazhi={'rain','fire','petals','leaves','stars','bubbles'},kalam={'rain','fire','bubbles','stars','smoke','electric','leaves'},nattu={'rain','fire','electric','bubbles','leaves','confetti'},wallet={'fire','money','coins','confetti','stars'},fintech={'fire','money','coins','confetti','stars'},gtc={'fire','money','coins','code','electric','confetti'})
+def effects(ch,S,V,num,cut):
+    """what moves in the picture (engine k10.js): from the words of the scene, else the channel's own list in turn; never the same twice in a row; about one scene in four rests"""
+    T={i:(a+' '+b) for i,a,b in V};G={};pv='';booms=0
+    for i in S:G.setdefault(i[0],[]).append(i)
+    for z,(c,I) in enumerate((c,I) for c,I in G.items() if c!='l'):
+        P_=[i for i in I if S[i].get('pic') or S[i].get('film')];t=' '.join(T.get(i,'') for i in I)
+        hit=[(len(re.findall(r,t,re.I)),k) for k,r in FXW if k in FXO[ch] and k!=pv and re.search(r,t,re.I)];D=FXD[ch];k=max(hit)[1] if hit else D[(z+num)%len(D)]
+        if k==pv:k=D[(z+num+1)%len(D)]
+        if not hit and z and (z+num)%4==3:pv='';continue
+        for i in P_:S[i]['fxp']=k
+        if P_:pv=k
+        for i in I:   # a burst only where there is something to be glad about, or money; at most three in a video
+            if booms<(1 if cut else 3) and i!=I[0] and S[i].get('w',[''])[0] not in('poem','fullvid','end10','quiz','chart','web'):
+                b='confetti' if re.search(r'\bpass\b|success|வெற்றி|correct answer|சரியான பதில்',T.get(i,''),re.I) and 'confetti' in FXO[ch] else 'coins' if ch in('fintech','wallet') and re.search(r'profit|லாபம்|\bsave[sd]?\b|extra money|கிடைக்கும்',T.get(i,''),re.I) else ''
+                if b:S[i]['boom']=b;booms+=1;break
 def build(k):
     ch=k.split('/')[0];nm=k.split('/')[1];cut=ch=='cuts'
     if cut:ch=re.match('[a-z]+',nm)[0]
@@ -285,7 +303,8 @@ def build(k):
                 q['ppl']=[];q.pop('stick',None)
                 if q.get('w') and q['w'][0] not in('surf','tbl','end10','fullvid') and not cut:q['at']=[300,205,1320,790]
             if q.get('w') and q['w'][0]=='end10' and not cut:q['at']=[400,225,1120,790]
-    open(f'au/{key}.js','w').write(f'const S={json.dumps(S,ensure_ascii=False)};\nconst CH={json.dumps(CH,ensure_ascii=False)};\nbook(S,CH,{{rooms:1,'+("wall:'net'," if ch in('gtc','vazhi') else '')+f'keys:{json.dumps(keys,ensure_ascii=False)}'+(',font:'+json.dumps(FONT[ch][num0%len(FONT[ch])]) if FONT[ch][num0%len(FONT[ch])] else '')+(',tall:1,cover:'+json.dumps(cover(ch,k,h),ensure_ascii=False) if cut else '')+'});\n')
+    effects(ch,S,V,num0,bool(cut))
+    open(f'au/{key}.js','w').write(f'const S={json.dumps(S,ensure_ascii=False)};\nconst CH={json.dumps(CH,ensure_ascii=False)};\nbook(S,CH,{{rooms:1,'+("wall:'net'," if ch in('gtc','vazhi') else '')+f'keys:{json.dumps(keys,ensure_ascii=False)}'+(',font:'+json.dumps(FONT[ch][num0%len(FONT[ch])]) if FONT[ch][num0%len(FONT[ch])] else '')+(",cur:'$'" if ch=='wallet' else '')+(',tall:1,cover:'+json.dumps(cover(ch,k,h),ensure_ascii=False) if cut else '')+'});\n')
     json.dump(dict(lines=V,pause=PZ,title=h['title'],miss=miss),open(f'au/{key}.json','w'),ensure_ascii=False);return key,len(V),miss
 if __name__=='__main__':
     for k in sys.argv[1:]:
