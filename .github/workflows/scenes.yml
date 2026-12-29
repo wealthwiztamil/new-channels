@@ -1,7 +1,7 @@
 name: Pictures of the scenes
 # Branch "pics" keeps every drawn scene, so that nothing is drawn twice. The free part of Cloudflare begins anew at 05:30 IST.
 on:
-  schedule: [{cron: "10 0,12 * * *"}, {cron: "50 2,4,7 * * *"}]   # more tries: the free part can come back late
+  schedule: [{cron: "45 0,12 * * *"}, {cron: "50 2,4,7 * * *"}]   # more tries: the free part can come back late
   workflow_dispatch:
     inputs:
       what: {description: "for example: gtc 2 nattu 2 (empty: the next videos of every channel)", default: ""}
