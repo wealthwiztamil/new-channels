@@ -15,7 +15,7 @@ def send(token,f,cap):
     except Exception as e:print('no small picture',type(e).__name__)
     P=''.join(f'--{b}\r\nContent-Disposition: form-data; name="{k}"\r\n\r\n{v}\r\n' for k,v in dict(chat_id=g('TELEGRAM_CHAT_ID'),caption=cap[:1000],supports_streaming='true',**x).items())
     d=P.encode()+(f'--{b}\r\nContent-Disposition: form-data; name="thumbnail"; filename="t.jpg"\r\nContent-Type: image/jpeg\r\n\r\n'.encode()+th+b'\r\n' if th else b'')+f'--{b}\r\nContent-Disposition: form-data; name="video"; filename="video.mp4"\r\nContent-Type: video/mp4\r\n\r\n'.encode()+open(f,'rb').read()+f'\r\n--{b}--\r\n'.encode()
-    return json.loads(urllib.request.urlopen(urllib.request.Request(f'{API}/bot{token}/sendVideo',d,{'Content-Type':'multipart/form-data; boundary='+b}),timeout=600).read())['result']['message_id']
+    return json.loads(urllib.request.urlopen(urllib.request.Request(f'{API}/bot{token}/sendVideo',d,{'Content-Type':'multipart/form-data; boundary='+b}),timeout=240).read())['result']['message_id']
 def caption(token,mid,cap):
     urllib.request.urlopen(f'{API}/bot{token}/editMessageCaption',urllib.parse.urlencode(dict(chat_id=g('TELEGRAM_CHAT_ID'),message_id=mid,caption=cap[:1000])).encode(),timeout=60).read()
 if __name__=='__main__':

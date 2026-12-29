@@ -10,6 +10,12 @@ def tell(t,kb=None):
     q=dict(chat_id=g('TELEGRAM_CHAT_ID'),text=t[:4000],parse_mode='HTML',disable_web_page_preview='true')
     if kb:q['reply_markup']=json.dumps(dict(inline_keyboard=[[dict(text=a,callback_data=b) for a,b in kb]]))
     urllib.request.urlopen(f"https://api.telegram.org/bot{g('ALERT_BOT_TOKEN')}/sendMessage",urllib.parse.urlencode(q).encode(),timeout=60).read()
+def send(S,tok,f,cap):
+    """the copy on Telegram: three tries; when Telegram does not take it, the video still goes on to YouTube"""
+    import time
+    for i in range(3):
+        try:return S.send(tok,S.small(f),cap)
+        except Exception as e:print('Telegram did not take it:',type(e).__name__);time.sleep(20)
 def slots(c,n):
     """the next free time for the full video and the times of its Shorts after it"""
     l,s=K.times(c);busy={p.get('at','')[:16] for p in W[c]['posted'].values()};at=lambda d,h:D.datetime.combine(d,D.time(*map(int,h.split(':'))),IST);d=NOW.date()
@@ -71,7 +77,9 @@ if __name__=='__main__':
         tok=g('TELEGRAM_BOT_TOKEN') or g('ALERT_BOT_TOKEN');k=0
         for m,f in I:
             if os.path.exists(f):
-                cap=f"🎬 {name} · {'Full video' if m['kind']=='long' else 'Short + Reel' if K.BY[c]['ig'].startswith('@') else 'Short'}\n{m['title']}";mid=S.send(tok,S.small(f),cap);k+=1;q=R+'/state/msg.json';M=json.load(open(q)) if os.path.exists(q) else {};M[m['key']]=dict(id=mid,cap=cap);json.dump(M,open(q,'w'),ensure_ascii=False,indent=0)
+                cap=f"🎬 {name} · {'Full video' if m['kind']=='long' else 'Short + Reel' if K.BY[c]['ig'].startswith('@') else 'Short'}\n{m['title']}";mid=send(S,tok,f,cap);k+=1
+                if not mid:continue
+                q=R+'/state/msg.json';M=json.load(open(q)) if os.path.exists(q) else {};M[m['key']]=dict(id=mid,cap=cap);json.dump(M,open(q,'w'),ensure_ascii=False,indent=0)
         for q in('voice_running','voice_done','rendering'):W[c][q]=[x for x in W[c].get(q,[]) if x!=n]
         W[c]['ready']=sorted(set(W[c].get('ready',[]))|{n});W[c]['failed']=[x for x in W[c].get('failed',[]) if x.get('n')!=n];save()
         if K.auto() and not K.paused(c):
