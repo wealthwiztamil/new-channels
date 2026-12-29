@@ -172,9 +172,7 @@
   "voice_running": [],
   "voice_done": [],
   "rendering": [],
-  "ready": [
-   5
-  ],
+  "ready": [],
   "posted": {
    "1": {
     "at": "2026-12-27T22:58+05:30",
@@ -221,6 +219,18 @@
     ],
     "yt": "JfQms9XTCt8",
     "key": "wallet_004"
+   },
+   "5": {
+    "at": "2026-12-31T18:30+05:30",
+    "shorts": [
+     {
+      "at": "2027-01-01T05:30+05:30",
+      "key": "wallet_005s",
+      "yt": "ppKgdUlNOlQ"
+     }
+    ],
+    "yt": "DLpLRPckpY0",
+    "key": "wallet_005"
    }
   },
   "failed": []
