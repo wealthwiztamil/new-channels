@@ -9,4 +9,12 @@ def draw(out,what,model='@cf/black-forest-labs/flux-2-klein-9b'):
     try:r=json.load(urllib.request.urlopen(urllib.request.Request(f'https://api.cloudflare.com/client/v4/accounts/{a}/ai/run/{model}',d.encode(),{'Authorization':'Bearer '+t,'Content-Type':'multipart/form-data; boundary='+b}),timeout=180))
     except urllib.error.HTTPError as e:sys.exit(f'Cloudflare refused: {e.code} '+e.read().decode()[:300].replace(a,'...'))
     open(out,'wb').write(base64.b64decode(r['result']['image']));print('drawn',out,os.path.getsize(out))
-if __name__=='__main__':draw(sys.argv[1],sys.argv[2])
+if __name__=='__main__':
+    if sys.argv[1]!='list':draw(sys.argv[1],sys.argv[2]);sys.exit()
+    R=os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+    for l in open(R+'/plan/thumbpics.txt',encoding='utf8'):
+        if '|' not in l or l[0]=='#':continue
+        k,w=[x.strip() for x in l.split('|',1)];o=f'{R}/art/thumb/{k}.jpg'
+        if os.path.exists(o):continue
+        try:draw(o,w+'.')
+        except SystemExit as e:print(k,e)

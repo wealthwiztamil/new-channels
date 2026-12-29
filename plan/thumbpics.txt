@@ -1,0 +1,17 @@
+# channel_number | what to draw for the thumbnail (one strong face or object). Drawn by picture.yml what=list, used by tools/autothumb.py
+fintech_2 | A stressed young Indian man student in a blue shirt pointing at a big blank wall calendar beside him, wide open eyes, study books piled up, dramatic yellow and blue rim light
+fintech_3 | A happy surprised young Indian woman holding up three thick books in both hands, mouth open with joy, gold light sparks behind her, dark green background
+fintech_4 | A shocked middle aged Indian man holding a half burnt bundle of Indian banknotes, glowing burnt edges, smoke, red rim light, dark background
+fintech_5 | A confused young Indian man scratching his head in front of five glowing doors, a stack of cash in his hand, dark blue background
+fintech_6 | A masked thief hand pulling banknotes out of the back pocket wallet of an Indian man who looks back in shock, red light, dark background
+gtc_3 | An Indian shop owner sleeping peacefully on a pillow at night while a glowing smartphone floats beside him sending many green chat bubbles without words, blue neon light
+gtc_4 | An excited Indian shopkeeper holding a long paper bill flying out of a small printer, speed light trails, warm orange shop light
+gtc_5 | A surprised young Indian woman looking at a smartphone from which glowing pink and purple paper planes fly out, neon light, dark background
+gtc_6 | A confused young Indian man between three glowing robot heads in green, orange and blue, hand on his chin, dark background
+wallet_4 | A worried American father with a small daughter on his arm holding two different contracts, one glowing green and one glowing red, dark background
+wallet_5 | A shocked American woman holding a smartphone in one hand and a credit card on fire in the other, orange and blue rim light, dark background
+nattu_3 | Extreme close up of a hand in a glove pulling a motorcycle clutch lever, the round metal clutch plates glowing orange beside it, sparks, dark blue garage
+nattu_5 | A surprised young Indian man looking behind an open refrigerator where hot coils glow red, blue cold light in front, dark kitchen
+nattu_6 | One finger of a rider pulling a motorcycle brake lever, a huge glowing red hot disc brake with sparks beside it, dark blue background
+kalam_4 | A single scared ocean liner captain face lit by cold blue light, behind him a huge old steam ship tilting into a black icy sea at night
+kalam_5 | A diver with a torch discovering a giant sunken ancient stone temple city deep in blue water, light rays, mysterious

@@ -1,6 +1,6 @@
 # channel number | white line | yellow line      (the picture is the first scene of the video)
 fintech 2 | NISM Exam | 30 நாள் Plan
-fintech 3 | 5 Topics | 3 Exams PASS!
+fintech 3 | 1 முறை படிச்சா | 3 EXAMS-க்கு!
 fintech 4 | ₹1 லட்சம் | பாதி போச்சு!
 fintech 5 | எங்க போடலாம்? | 5 இடம் இருக்கு
 fintech 6 | 7 திருடர்கள் | உங்க பணத்துல!
@@ -13,7 +13,7 @@ nattu 2 | 1 விதை | 100 தக்காளி!
 nattu 3 | Clutch பிடிச்சா | உள்ள என்ன?
 nattu 4 | கண்ணு இல்ல | 24 மணி வேலை!
 nattu 5 | Fridge பின்னாடி | ஏன் சூடு?
-nattu 6 | 2 விரல் | 200 கிலோ BRAKE!
+nattu 6 | ஒரு விரல் | 150 KG BRAKE!
 kalam 2 | கப்பல் இருக்கு | ஆட்கள் இல்ல!
 kalam 5 | கடலுக்கு அடியில | ஒரு நகரம்!
 fintech 31 | 15 Questions | உங்க Score?
@@ -92,3 +92,10 @@ gtc 30 | 90 நாள் Plan | முழு Automation
 gtc 31 | பேசினா போதும் | எழுத்து ரெடி!
 gtc 32 | Customer Data | AI-க்கு கொடுக்கலாமா?
 gtc 33 | 2 மணி நேரம் | 5 நிமிஷம்!
+wallet 4 | $4,000 MORE | EVERY YEAR?
+wallet 5 | 3-6 MONTHS? | WRONG QUESTION
+wallet 6 | 15 OR 30? | $241,000
+wallet 7 | YOUR LANDLORD | WON'T PAY YOU
+vazhi 4 | உண்மையான அழகு | எது?
+vazhi 5 | முடிவு எடுக்கும் முன் | இதை எண்ணுங்கள்!
+vazhi 6 | எதை மறக்க வேண்டும்? | எதைக் கூடாது?
