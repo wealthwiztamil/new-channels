@@ -141,6 +141,7 @@ def move(E,name,f,D,kind,n=150,dust=False):
             q=cv2.resize(cv2.GaussianBlur(q,(0,0),1.6),(1920,1080));o=cv2.add(o,cv2.merge([q,q,q]))
         cv2.imwrite(f'{E}/film/{name}_{i:04d}.jpg',o,[cv2.IMWRITE_JPEG_QUALITY,90])
     return n
+OWN={l.split()[0] for l in open(R+'/plan/own-pics.txt',encoding='utf8') if l[:3]=='ft_'} if os.path.exists(R+'/plan/own-pics.txt') else set()   # the owner's own pictures: no film in their place
 def clips(E,c,n):
     S={};os.makedirs(E+'/film',exist_ok=True);L=scenes(c,n);far=set(longer(c,n))
     try:U=json.load(open(USED))
@@ -154,7 +155,7 @@ def clips(E,c,n):
         i=hid(c,p);
         if i in S:continue
         S[i]={}
-        if eye:
+        if eye and i not in OWN:
             for k,x in enumerate(choose(eye,c,p,used,old)):
                 try:
                     open('/tmp/clip.mp4','wb').write(get(x[1]));m=frames(E,i+['','r2'][k],'/tmp/clip.mp4')

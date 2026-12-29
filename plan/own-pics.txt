@@ -1,0 +1,14 @@
+# Pictures the owner gave for scenes (branch pics). These scenes take no filmed clip. hash | channel n scene | picture
+ft_153ca1afae0f | vazhi 9 9 | man choosing palm leaves
+ft_34beb560b256 | vazhi 10 7 | thinking man, school and field
+ft_c3086f0ca4ba | wallet 9 1 | two jars into a golden piggy
+ft_504b11913ec8 | wallet 10 0 | card with arrows, ball and chain
+ft_a2404e423602 | nattu 8 6 | fan motor cutaway
+ft_68db2a38625e | nattu 9 3 | battery cutaway
+ft_6fedac330dd5 | nattu 10 1 | lift cutaway
+ft_2bfafb9decdc | fintech 9 0 | jackfruit
+ft_619a1efefb41 | fintech 10 19 | wheel of four kinds
+ft_c1bd39af6ba1 | fintech 11 0 | wheel of 13, bull
+ft_269310f87433 | kalam 9 2 | ant on paper, cube
+ft_6f3ee1bb2ada | kalam 10 5 | radio dish and signal
+ft_489c32c2435b | gtc 10 1 | robot on the phone
