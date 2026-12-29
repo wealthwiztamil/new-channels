@@ -45,13 +45,6 @@
  },
  "jobs": [
   {
-   "f": "auto-wallet003a",
-   "tail": "w003a",
-   "en": true,
-   "tries": 1,
-   "at": "2026-12-28T14:39+00:00"
-  },
-  {
    "f": "auto-kalam003a",
    "tail": "k003a",
    "en": false,
@@ -76,7 +69,7 @@
    "f": "auto-gtc004a",
    "tail": "g004a",
    "en": false,
-   "tries": 0,
+   "tries": 1,
    "at": "2026-12-28T21:23+00:00",
    "gpu": 1
   },
