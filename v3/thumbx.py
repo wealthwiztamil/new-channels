@@ -1,0 +1,106 @@
+"""thumbx.py <spec.json> <key> <out.jpg>: thumbnails drawn as a page (owner, 29 Dec: colourful, content inside, each channel its own style, never one model for all).
+Styles: money (news of the market: brush, plates, candles, arrow, cut face), money2 (three cards, face in the middle), neon (phone with a chat), dollar (bright yellow, sticker, receipt), leaf (gold frame, arch, centre), lab (blueprint with question marks), case (whole picture, centre, file stamp).
+spec: {key:{style,l:[lines],pill,badge,cut,bg,...}}. Bottom right 190x80 stays free for the length."""
+import base64,html,json,math,os,random,sys
+H=os.path.dirname(os.path.abspath(__file__))
+def uri(f):
+    f=f if f.startswith('/') else f'{H}/{f}';m={'png':'image/png','jpg':'image/jpeg','webp':'image/webp','ttf':'font/ttf','woff2':'font/woff2'}[f.rsplit('.',1)[1]];return f'data:{m};base64,'+base64.b64encode(open(f,'rb').read()).decode()
+def anton():return next(p for p in(H+'/Anton-Regular.ttf','/usr/share/fonts/truetype/google-fonts/ofl/anton/Anton-Regular.ttf') if os.path.exists(p))
+def ic(n,x,y,s,r=0,o=1):return f'<img src="{uri(f"ic/{n}.webp")}" style="left:{x}px;top:{y}px;width:{s}px;transform:rotate({r}deg);opacity:{o};filter:drop-shadow(0 6px 8px #0009)">'
+def t(x,y,w,h,s,fill='#fff',st='#000',sw=14,rot=0,skew=0,al='left',ff='K',sh='0 8px 0 #0008',ls=0,cls=''):
+    """one line: as large as the box w x h allows; fill = colour or gradient"""
+    g=f'background:{fill};-webkit-background-clip:text;color:transparent' if 'gradient' in fill else f'color:{fill}';s=html.escape(s)
+    return f'<div class="b {cls}" style="left:{x}px;top:{y}px;width:{w}px;height:{h}px;transform:rotate({rot}deg) skewX({skew}deg);justify-content:{dict(left="flex-start",center="center",right="flex-end")[al]}"><span class="f" data-w="{w}" data-h="{h}" style="font-family:{ff};letter-spacing:{ls}px"><i style="-webkit-text-stroke:{sw}px {st};color:{st};text-shadow:{sh}">{s}</i><em style="{g}">{s}</em></span></div>'
+def box(x,y,w,h,bg,rot=0,r=14,ex=''):return f'<div style="left:{x}px;top:{y}px;width:{w}px;height:{h}px;background:{bg};transform:rotate({rot}deg);border-radius:{r}px;{ex}"></div>'
+def rough(x,y,w,h,c,rot=0,seed=1,j=11):
+    """a torn brush strip"""
+    R=random.Random(seed);P=[(i*w/18,R.uniform(0,j)) for i in range(19)]+[(w+R.uniform(-4,j*1.6),h*k/5) for k in range(1,5)]+[(w-i*w/18,h-R.uniform(0,j)) for i in range(19)]+[(R.uniform(-j*1.6,4),h-h*k/5) for k in range(1,5)]
+    return f'<svg style="left:{x}px;top:{y}px;transform:rotate({rot}deg);filter:drop-shadow(0 8px 6px #0009)" width="{w}" height="{h}" overflow="visible"><polygon points="{" ".join(f"{a:.0f},{b:.0f}" for a,b in P)}" fill="{c}"/></svg>'
+def cut(n,x,y,h,rim='#fff',glow='#0000',w=6,flip=False,br=1.06):
+    d=' '.join(f'drop-shadow({a}px {b}px 0 {rim})' for a,b in((w,0),(-w,0),(0,w),(0,-w))) if w else ''
+    n=n if n.startswith('/') else f'cut/{n}.png'
+    return f'<img src="{uri(n)}" style="left:{x}px;top:{y}px;height:{h}px;{"transform:scaleX(-1);" if flip else ""}filter:brightness({br}) contrast(1.1) saturate(1.2) {d} drop-shadow(0 0 26px {glow})">'
+def pic(f,ex='',fl=''):return f'<img src="{uri(f)}" style="left:0;top:0;width:1280px;height:720px;object-fit:cover;filter:{fl or "none"};{ex}">'
+def arrow(P,c,w=16,glow='#0000',dash=''):
+    (a,b),(x,y)=P[-2],P[-1];g=math.atan2(y-b,x-a);k=w*2.3;T=[(x+k*math.cos(g),y+k*math.sin(g)),(x+k*math.cos(g+2.3),y+k*math.sin(g+2.3)),(x+k*math.cos(g-2.3),y+k*math.sin(g-2.3))]
+    s=lambda c,w,q:f'<polyline points="{" ".join(f"{a},{b}" for a,b in P)}" fill="none" stroke="{c}" stroke-width="{w}" stroke-linejoin="miter" stroke-dasharray="{dash}"/><polygon points="{" ".join(f"{a:.0f},{b:.0f}" for a,b in T)}" fill="{c}" stroke="{c}" stroke-width="{q}"/>'
+    return f'<svg width="1280" height="720" style="left:0;top:0;filter:drop-shadow(0 0 14px {glow}) drop-shadow(0 6px 5px #000a)">{s("#fff",w+7,7)}{s(c,w,0)}</svg>'
+def candles(x,y,w,up,seed=3,n=16,o=.75,k=22):
+    R=random.Random(seed);v=y;o_='';s=w/n
+    for i in range(n):
+        g=R.random()<(.68 if up else .32);h=R.uniform(14,k*2.4);c='#19e07f' if g else '#ff3b3b';top=v-h if g else v;o_+=f'<rect x="{x+i*s+s*.45:.0f}" y="{top-14:.0f}" width="2.5" height="{h+28:.0f}" fill="{c}"/><rect x="{x+i*s+s*.18:.0f}" y="{top:.0f}" width="{s*.62:.0f}" height="{h:.0f}" fill="{c}"/>';v+=-h*.9 if g else h*.9
+    return f'<svg width="1280" height="720" style="left:0;top:0;opacity:{o};filter:drop-shadow(0 0 7px #fff3)">{o_}</svg>'
+def rays(cx,cy,a,b,n=28):return f'<div style="inset:0;background:repeating-conic-gradient(from 0deg at {cx}px {cy}px,{a} 0deg {180/n}deg,{b} {180/n}deg {360/n}deg)"></div>'
+def pill(x,y,w,h,s,bg,c,rot=0,ex=''):return box(x,y,w,h,bg,rot,h/2.6,ex or 'border:4px solid #fff;box-shadow:0 8px 14px #000a')+t(x+22,y+7,w-44,h-10,s,c,'#0000',0,rot,0,'center',sh='none')
+V='linear-gradient(0deg,#0009,#0000 45%)'
+def money(q):
+    L=q['l'];a,b=q.get('grad',['#0a1c4a','#02040c']);up=q.get('up',False);o=f'<div style="inset:0;background:radial-gradient(circle at 72% 40%,{a},{b})"></div>'
+    if q.get('bg'):o+=pic(q['bg'],'opacity:.5','saturate(1.3)')
+    o+=candles(560,250 if not up else 430,560,up,q.get('seed',3))+''.join(ic(*z) for z in q.get('icons',[]))+cut(q['cut'],q.get('cx',820),q.get('cy',110),q.get('ch',640),q.get('rim','#fff'),q.get('glow','#ff8a00'),flip=q.get('flip',False),br=q.get('br',1.1))
+    o+=t(36,18,700,150,L[0],'linear-gradient(180deg,#fff27a,#ffc400 60%,#ff9500)','#0b0b14',16,-2,-8)
+    o+=rough(16,176,690,186,'linear' and '#e0121b',-2,5)+t(44,188,630,160,L[1],'#fff','#5a0006',10,-2,-8)
+    o+=rough(24,376,730,190,'#ffd60a',-1,9,7)+t(50,388,680,166,L[2],'linear-gradient(180deg,#e0121b,#8d0007)','#fff',12,-1,-6,sh='none')
+    if q.get('arrow'):o+=arrow(q['arrow'],'#17d36b' if up else '#ff2323',16,'#17d36b' if up else '#ff2323')
+    if q.get('badge'):x,y,w,h,s1,s2=q['badge'];o+=box(x,y,w,h,'linear-gradient(180deg,#fff,#ffe27a)',4,16,'border:5px solid #ffb700;box-shadow:0 0 30px #ffb700')+box(x,y,w,h*.36,'#e0121b',4,12)+t(x+14,y+2,w-28,h*.33,s1,'#fff','#0000',0,4,0,'center',sh='none')+t(x+16,y+h*.4,w-32,h*.52,s2,'#b30009','#0000',0,4,0,'center',sh='none')
+    return o+pill(34,600,q.get('pw',640),84,q['pill'],'linear-gradient(90deg,#0d2d6b,#0a1431)','#fff',-1)
+def money2(q):
+    L=q['l'];o=rays(640,430,'#0b8f4d','#077a40')+'<div style="inset:0;background:radial-gradient(circle at 50% 60%,#eaff6b66,#0000 45%),radial-gradient(circle at 50% 50%,#0000 45%,#00331cdd)"></div>'
+    for x,r,c,z in zip((40,905),(-7,7),('#1455d9','#8b1fd1'),q['cards'][::2]):o+=box(x,262,330,250,f'linear-gradient(160deg,{c},#0a0a2a)',r,24,'border:8px solid #fff;box-shadow:0 14px 24px #0009')+t(x+30,282,270,78,'NISM','#ffd60a','#0000',0,r,0,'center',sh='none')+t(x+30,362,270,130,z,'#fff','#0000',0,r,0,'center',sh='none')
+    o+=cut(q['cut'],q.get('cx',360),q.get('cy',178),q.get('ch',545),'#fff','#eaff6b',7,br=1.15)
+    o+=box(478,560,324,150,'linear-gradient(160deg,#e0121b,#5a0006)',0,22,'border:7px solid #fff')+t(500,566,280,52,'NISM','#ffd60a','#0000',0,0,0,'center',sh='none')+t(500,616,280,86,q['cards'][1],'#fff','#0000',0,0,0,'center',sh='none')
+    o+=t(40,8,600,150,L[0],'#fff','#00230f',18,-2,-6)+rough(650,14,600,160,'#ffd60a',2,4,8)+t(676,22,548,142,L[1],'linear-gradient(180deg,#e0121b,#8d0007)','#fff',12,2,-6,'center',sh='none')
+    return o+pill(24,612,420,82,q['pill'],'#04240f','#ffd60a',0)
+def neon(q):
+    L=q['l'];o='<div style="inset:0;background:linear-gradient(120deg,#2a00a8,#6a00d9 45%,#ff1f8f)"></div><div style="inset:0;background-image:linear-gradient(#ffffff14 2px,#0000 2px),linear-gradient(90deg,#ffffff14 2px,#0000 2px);background-size:64px 64px"></div><div style="inset:0;background:radial-gradient(circle at 50% 62%,#00e5ff88,#0000 42%)"></div>'
+    B=q['chat'];ph='<div style="left:70px;top:212px;width:330px;height:560px;border-radius:44px;background:#0b0f1a;border:9px solid #dff9ff;box-shadow:0 0 46px #00e5ff;transform:rotate(-6deg);overflow:hidden"><div style="left:0;top:0;width:100%;height:70px;background:#0b7d5c"></div><div style="left:22px;top:18px;width:36px;height:36px;border-radius:50%;background:#fff"></div>'
+    ph+=t(76,14,180,42,B[0],'#fff','#0000',0,sh='none')
+    for i,s in enumerate(B[1:]):me=i%2;ph+=box(20 if not me else 74,98+i*112,238,90,'#fff' if not me else '#c9ffb0',0,20)+t((20 if not me else 74)+16,98+i*112+14,206,62,s,'#101418','#0000',0,sh='none',al='center')
+    o+=ph+'</div>'+cut(q['cut'],q.get('cx',470),q.get('cy',214),q.get('ch',520),'#fff','#00e5ff',7,br=1.2)
+    o+=t(30,10,q.get('w0',760),130,L[0],'#fff','#12004d',18,-2,-6)+box(560,120,690,150,'#0b0f1a',-2,26,'border:7px solid #00f0ff;box-shadow:0 0 40px #00f0ff,inset 0 0 30px #00f0ff66')+t(590,130,630,130,L[1],'linear-gradient(180deg,#f5ff5a,#5dff8a)','#0000',0,-2,-6,'center',sh='none')
+    o+=''.join(ic(*z) for z in q.get('icons',[]))
+    if q.get('side'):o+=rough(926,330,330,120,'#ff2d55',4,8)+t(948,342,286,96,q['side'],'#fff','#0000',0,4,0,'center',sh='none')
+    return o+pill(400,622,650,78,q['pill'],'#ffe600','#1a0050',0,'border:5px solid #1a0050;box-shadow:0 8px 14px #0008')
+def dollar(q):
+    L=q['l'];o=rays(860,380,'#ffd91a','#ffcc00',20)+'<div style="inset:0;background:radial-gradient(circle at 68% 55%,#fff9,#0000 40%)"></div>'
+    o+=cut(q['cut'],q.get('cx',690),q.get('cy',60),q.get('ch',670),'#fff','#0000',10,br=q.get('br',1.5))+t(40,26,640,130,L[0],'#111','#fff',14,sh='none')+box(30,170,690,220,'#0a7a3b',-2,18,'box-shadow:0 14px 0 #064a24')+t(60,184,630,190,L[1],'#fff','#0000',0,-2,0,'center',sh='0 6px 0 #0006')+t(44,404,560,120,L[2],'#d90416','#fff',14,sh='none')
+    G=q.get('gauge')
+    if G:
+        a=math.pi*(1-(G[0]-300)/550);cx,cy=1120,196;o+=box(970,46,300,226,'#fff',4,24,'border:7px solid #111;box-shadow:0 12px 0 #0004')+'<svg width="1280" height="720" style="left:0;top:0"><g transform="rotate(4 1120 155)">'+''.join(f'<path d="M{cx+105*math.cos(math.pi*(1-i/5)):.0f} {cy-105*math.sin(math.pi*(1-i/5)):.0f} A105 105 0 0 1 {cx+105*math.cos(math.pi*(1-(i+.93)/5)):.0f} {cy-105*math.sin(math.pi*(1-(i+.93)/5)):.0f}" stroke="{c}" stroke-width="30" fill="none"/>' for i,c in enumerate(('#e0121b','#ff7a00','#ffc400','#8bd100','#0aa64a')))+f'<line x1="{cx}" y1="{cy}" x2="{cx+82*math.cos(a):.0f}" y2="{cy-82*math.sin(a):.0f}" stroke="#111" stroke-width="11" stroke-linecap="round"/><circle cx="{cx}" cy="{cy}" r="15" fill="#111"/></g></svg>'+t(1010,222,220,36,G[1],'#111','#0000',0,4,0,'center',sh='none')
+    if q.get('arrow'):o+=arrow(q['arrow'],'#d90416',15)
+    return o+pill(36,590,600,92,q['pill'],'#111','#ffd91a',0,'box-shadow:0 8px 0 #0004')
+def leaf(q):
+    L=q['l'];o='<div style="inset:0;background:radial-gradient(circle at 50% 45%,#8d1a12,#3a0508)"></div>';K=''
+    for i in range(24):K+=f'<g transform="rotate({i*15} 640 350)"><path d="M640 60 Q690 150 640 230 Q590 150 640 60Z" fill="none" stroke="#ffcf5a" stroke-width="3"/><circle cx="640" cy="36" r="8" fill="#ffcf5a"/></g>'
+    o+=f'<svg width="1280" height="720" style="left:0;top:0;opacity:.34">{K}</svg>'
+    if q.get('side')=='full':o=pic(q['bg'],'','saturate(1.5) brightness(1.25)')+'<div style="inset:0;background:radial-gradient(circle at 50% 50%,#2a040633,#2a0406b8 90%)"></div>'
+    else:o+=f'<div style="left:{q.get("ax",440)}px;top:196px;width:400px;height:470px;border-radius:200px 200px 20px 20px;overflow:hidden;border:10px solid #ffcf5a;box-shadow:0 0 50px #ffb20088"><img src="{uri(q["bg"])}" style="left:0;top:0;width:100%;height:100%;object-fit:cover;object-position:{q.get("pos","70% 50%")};filter:saturate(1.35) brightness(1.1)"></div>'
+    fr=lambda i,w:f'<div style="inset:{i}px;border:{w}px solid #ffcf5a;border-radius:18px"></div>';o+=fr(14,7)+fr(30,2)
+    g='linear-gradient(180deg,#fff6c9,#ffd05a 50%,#f09a1a)'
+    if q.get('side')=='full':o+=t(120,150,1040,190,L[0],g,'#2a0406',16,0,0,'center','S')+t(120,350,1040,200,L[1],'#fff','#2a0406',16,0,0,'center','S')
+    else:o+=t(50,50,1180,140,L[0],g,'#2a0406',16,0,0,'center','S')+t(56,300,370,230,L[1],'#fff','#2a0406',14,0,0,'center','S')+t(856,300,370,230,L[2],'#ffe27a','#2a0406',14,0,0,'center','S')
+    y=q.get('py',604);return o+box(q.get('px',440),y,400,82,'linear-gradient(180deg,#ffe58a,#e8a21c)',0,12,'border:4px solid #3a0508;box-shadow:0 8px 16px #000a')+t(q.get('px',440)+20,y+8,360,62,q['pill'],'#4a0509','#0000',0,0,0,'center','S',sh='none')+'<div style="left:44px;top:40px;width:74px;height:74px"></div>'
+def lab(q):
+    L=q['l'];c=q.get('c',['#0b4fb3','#062a66']);o=f'<div style="inset:0;background:radial-gradient(circle at 50% 55%,{c[0]},{c[1]})"></div><div style="inset:0;background-image:linear-gradient(#ffffff22 1px,#0000 1px),linear-gradient(90deg,#ffffff22 1px,#0000 1px),linear-gradient(#ffffff33 2px,#0000 2px),linear-gradient(90deg,#ffffff33 2px,#0000 2px);background-size:32px 32px,32px 32px,160px 160px,160px 160px"></div>'
+    o+='<div style="left:0;top:0;width:1280px;height:150px;background:#ffd60a"></div><div style="left:0;top:150px;width:1280px;height:26px;background:repeating-linear-gradient(-45deg,#111 0 26px,#ffd60a 26px 52px)"></div>'+t(30,8,1220,132,L[0],'#111','#0000',0,0,0,'center','B',sh='none')
+    for z in q['cuts']:o+=cut(z[0],z[1],z[2],z[3],'#fff','#9fe8ff',7,br=z[4] if len(z)>4 else 1.15)
+    for x,y,a,b,s in q.get('marks',[]):o+=f'<svg width="1280" height="720" style="left:0;top:0"><line x1="{x}" y1="{y}" x2="{a}" y2="{b}" stroke="#ffd60a" stroke-width="7"/><circle cx="{a}" cy="{b}" r="15" fill="#ff2d2d" stroke="#fff" stroke-width="6"/></svg>'+box(x-120,y-42,240,84,'#fff',0,18,'border:6px solid #ffd60a;box-shadow:0 8px 14px #0008')+t(x-102,y-32,204,62,s,'#d0111b','#0000',0,0,0,'center','B',sh='none')
+    if q.get('eq'):o+=arrow(q['eq'],'#ff5a00',26)
+    return o+(rough(q.get('rx',30),q.get('ry',540),q.get('rw',760),150,'#ff5a00',-2,6,9)+t(q.get('rx',30)+28,q.get('ry',540)+10,q.get('rw',760)-56,128,L[1],'#fff','#5a1e00',12,-2,-5,'center','B'))
+def case(q):
+    L=q['l'];o=pic(q['bg'],q.get('ex',''),'saturate(.75) contrast(1.2) brightness(.95)')+'<div style="inset:0;background:radial-gradient(circle at 50% 48%,#0000 25%,#01060ce0 85%),linear-gradient(180deg,#00161fcc,#0000 40%,#000d)"></div>'
+    if q.get('ring'):x,y,r=q['ring'];o+=f'<svg width="1280" height="720" style="left:0;top:0;filter:drop-shadow(0 0 10px #f00)"><ellipse cx="{x}" cy="{y}" rx="{r}" ry="{r*.62}" fill="none" stroke="#ff1f1f" stroke-width="11" transform="rotate(-6 {x} {y})"/></svg>'
+    o+=t(60,24,1160,q.get('h0',190),L[0],'linear-gradient(180deg,#fff,#a9e7ff)','#00121a',14,0,0,'center','S',ls=2)+t(60,q.get('y1',420),1160,q.get('h1',210),L[1],'linear-gradient(180deg,#ff5a4a,#c4000d)','#fff',10,0,0,'center','S',sh='0 10px 24px #000')
+    if q.get('stamp'):o+=f'<div style="left:44px;top:250px;width:270px;height:120px;border:8px solid #ffe600;border-radius:12px;transform:rotate(-10deg);background:#000a"></div>'+t(62,258,234,100,q['stamp'],'#ffe600','#0000',0,-10,0,'center',sh='none')
+    return o+t(200,640,880,62,q['pill'],'#d8f6ff','#00121a',6,0,0,'center',sh='none',ls=5)
+CSS=lambda:"@font-face{font-family:AT;src:url("+uri('AnekTamil-Variable.ttf')+");font-weight:100 800;font-stretch:75% 125%}@font-face{font-family:AN;src:url("+uri(anton())+")}@font-face{font-family:ST;src:url("+uri('fonts/serif-tamil-800.woff2')+")}@font-face{font-family:SL;src:url("+uri('fonts/serif-latin-800.woff2')+")}@font-face{font-family:BT;src:url("+uri('fonts/baloo-tamil-800.woff2')+")}@font-face{font-family:BL;src:url("+uri('fonts/baloo-latin-800.woff2')+")}*{margin:0;box-sizing:border-box}body{width:1280px;height:720px;overflow:hidden;position:relative;background:#000}body div,body svg,body>img,div>img{position:absolute}.b{display:flex;align-items:center}.f{position:relative;white-space:nowrap;font-weight:800;line-height:1.08;font-size:20px}.f i,.f em{font-style:normal;display:block;paint-order:stroke;padding:.04em .06em}.f em{position:absolute;left:0;top:0}"
+JS="""for(const f of document.querySelectorAll('.f')){const m={K:'AN,AT',S:'SL,ST',B:'BL,BT'}[f.style.fontFamily.replace(/"/g,'')];f.style.fontFamily=m;}
+document.fonts.ready.then(async()=>{for(const x of['AT','AN','ST','SL','BT','BL'])await document.fonts.load('800 40px '+x,'அA');for(const f of document.querySelectorAll('.f')){f.style.fontSize='100px';const r=Math.min(f.dataset.w/f.offsetWidth,f.dataset.h/f.offsetHeight*1.12);f.style.fontSize=Math.floor(100*r*.985)+'px'}document.title='ok'})"""
+def page(q):return f'<!doctype html><meta charset=utf8><style>{CSS()}</style><body>{globals()[q["style"]](q)}<script>{JS}</script>'
+def draw(S,out):
+    """S: {key: spec}; out(key) -> file"""
+    from playwright.sync_api import sync_playwright
+    with sync_playwright() as p:
+        b=p.chromium.launch();g=b.new_page(viewport=dict(width=1280,height=720))
+        for k,q in S.items():g.set_content(page(q));g.wait_for_function("document.title=='ok'",timeout=60000);g.wait_for_timeout(150);g.screenshot(path=out(k),type='jpeg',quality=93);print('drawn',k)
+        b.close()
+if __name__=='__main__':S=json.load(open(sys.argv[1]));draw({sys.argv[2]:S[sys.argv[2]]},lambda k:sys.argv[3])
