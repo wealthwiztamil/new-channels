@@ -45,13 +45,6 @@
  },
  "jobs": [
   {
-   "f": "auto-fintech005a",
-   "tail": "f005a",
-   "en": false,
-   "tries": 1,
-   "at": "2026-12-29T05:39+00:00"
-  },
-  {
    "f": "auto-fintech005b",
    "tail": "f005b",
    "en": false,
