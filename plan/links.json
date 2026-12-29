@@ -1,5 +1,200 @@
 {
- "gtc_3": [["card","1f319","10:00 PM"],["chat","My Shop","Price?","Vanakkam! Open at 10 AM"]],
- "gtc_4": [["sheet",[["Item","Qty","Rate"],["Cake","2","650"],["Candle","4","50"],["GST","18%","270"],["Total","","1,770"]],"Bill Book"],["bill","My Cake Shop",[["Chocolate Cake x 2","1,300"],["Candle x 4","200"],["GST 18%","270"]],"₹1,770"]],
- "gtc_5": [["post","my_cake_shop","PRICE"],["chat","my_cake_shop","PRICE","Hi! Price list: link"]]
+ "gtc_3": [
+  [
+   "card",
+   "1f319",
+   "10:00 PM"
+  ],
+  [
+   "chat",
+   "My Shop",
+   "Price?",
+   "Vanakkam! Open at 10 AM"
+  ]
+ ],
+ "gtc_4": [
+  [
+   "sheet",
+   [
+    [
+     "Item",
+     "Qty",
+     "Rate"
+    ],
+    [
+     "Cake",
+     "2",
+     "650"
+    ],
+    [
+     "Candle",
+     "4",
+     "50"
+    ],
+    [
+     "GST",
+     "18%",
+     "270"
+    ],
+    [
+     "Total",
+     "",
+     "1,770"
+    ]
+   ],
+   "Bill Book"
+  ],
+  [
+   "bill",
+   "My Cake Shop",
+   [
+    [
+     "Chocolate Cake x 2",
+     "1,300"
+    ],
+    [
+     "Candle x 4",
+     "200"
+    ],
+    [
+     "GST 18%",
+     "270"
+    ]
+   ],
+   "₹1,770"
+  ]
+ ],
+ "gtc_5": [
+  [
+   "post",
+   "my_cake_shop",
+   "PRICE"
+  ],
+  [
+   "chat",
+   "my_cake_shop",
+   "PRICE",
+   "Hi! Price list: link"
+  ]
+ ],
+ "fintech_4": [
+  [
+   "card",
+   "1f4b0",
+   "₹1,00,000"
+  ],
+  [
+   "card",
+   "1f4b8",
+   "₹55,866"
+  ]
+ ],
+ "fintech_5": [
+  [
+   "card",
+   "1f4b0",
+   "உங்க பணம்"
+  ],
+  [
+   "card",
+   "2753",
+   "5 இடம்"
+  ]
+ ],
+ "fintech_6": [
+  [
+   "card",
+   "1f4b0",
+   "உங்க பணம்"
+  ],
+  [
+   "card",
+   "1f4b8",
+   "7 Risk"
+  ]
+ ],
+ "wallet_4": [
+  [
+   "card",
+   "1f4b5",
+   "$30 Term"
+  ],
+  [
+   "card",
+   "1f4b8",
+   "$360 Whole"
+  ]
+ ],
+ "wallet_5": [
+  [
+   "card",
+   "1f4b8",
+   "Job Lost"
+  ],
+  [
+   "card",
+   "1f4b0",
+   "How Long?"
+  ]
+ ],
+ "wallet_6": [
+  [
+   "card",
+   "1f3e0",
+   "15 Years"
+  ],
+  [
+   "card",
+   "1f4b8",
+   "30 Years"
+  ]
+ ],
+ "nattu_4": [
+  [
+   "card",
+   "1fab1",
+   "மண்புழு"
+  ],
+  [
+   "card",
+   "1f331",
+   "நல்ல மண்"
+  ]
+ ],
+ "nattu_5": [
+  [
+   "card",
+   "2744-fe0f",
+   "உள்ள குளிர்"
+  ],
+  [
+   "card",
+   "1f525",
+   "வெளிய சூடு"
+  ]
+ ],
+ "nattu_6": [
+  [
+   "card",
+   "1f446",
+   "1 விரல்"
+  ],
+  [
+   "card",
+   "1f3cd-fe0f",
+   "150 KG"
+  ]
+ ],
+ "kalam_4": [
+  [
+   "card",
+   "1f6a2",
+   "11:40 PM"
+  ],
+  [
+   "card",
+   "1f9ca",
+   "2:20 AM"
+  ]
+ ]
 }

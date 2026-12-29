@@ -6,6 +6,9 @@ E,c,n=sys.argv[1],sys.argv[2],int(sys.argv[3]);sys.path.insert(0,E);import thumb
 R=scenes.R;o=f'{E}/logo/thumb_{c}_{n}.jpg';k=f'{c}_{n}'
 if os.path.exists(o) and sys.argv[4:]!=['again']:sys.exit(print('has one'))
 full=lambda f:f if not f or f.startswith('/') else f'{R}/{f}' if os.path.exists(f'{R}/{f}') else f
+def pair(L):   # one thing, an arrow, the next thing (plan/links.json)
+    try:import tallx;return tallx.wide(c,n,L,R)
+    except ImportError:return None
 S=json.load(open(R+'/plan/thumbx.json',encoding='utf8')) if os.path.exists(R+'/plan/thumbx.json') else {}
 q=S.get(k)
 if q:
@@ -17,11 +20,10 @@ if q:
 if not q:
     P=[f'{E}/bgs/{scenes.hid(c,p)}.jpg' for p in scenes.scenes(c,n)];P=[p for p in P if os.path.exists(p)];art=f'{R}/art/thumb/{k}'
     shot=art+'.jpg' if os.path.exists(art+'.jpg') else P[0] if P else None
-    if not shot:sys.exit(print('no picture for it'))
     T={tuple(l.split('|')[0].split()):[x.strip() for x in l.split('|')[1:]] for l in open(R+'/plan/thumbs.txt',encoding='utf8') if '|' in l and l[0]!='#'}
     t=re.sub(r'\s+',' ',lint.parse(f'{R}/scripts/{c}/{n:03d}.txt')[0]['title'].split('|')[0]).strip();h=t.split(':')[0].strip();L=T.get((c,str(n)))
     if not L:w=(t.split(':',1)[1] if ':' in t else t).split()[:5];m=(len(w)+1)//2;L=[' '.join(w[:m]),' '.join(w[m:])]
-    try:import tallx;q=tallx.wide(c,n,L,R)   # one thing, an arrow, the next thing (plan/links.json)
-    except ImportError:q=None
+    q=pair(L) if c=='gtc' or not os.path.exists(art+'.jpg') and not os.path.exists(art+'.png') else None   # a face drawn for it comes first, except on Galaxy
+    if not q and not shot:sys.exit(print('no picture for it'))
     q=q or thumbx.auto(c,n,L,h[:34],shot,art+'.png' if os.path.exists(art+'.png') else None)
 thumbx.draw({k:q},lambda _:o);print('made',o)
