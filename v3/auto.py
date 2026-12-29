@@ -8,13 +8,16 @@ VS=os.environ.get('VOICES','/home/claude/voicestore')
 def cache():
     """sentence -> recorded file (the private store)"""
     f=VS+'/index.json';return {k:VS+'/'+v for k,v in json.load(open(f)).items()} if os.path.exists(f) else {}
-ICON=[(r'visiting card|business card','1faaa'),(r'instagram','1f4f7'),(r'\brecall\b|memory|remember|ஞாபக','1f9e0'),(r'\bphotos?\b|camera|போட்டோ','1f4f7'),(r'\bpan\b|\bid\b|identity|aadhaar','1faaa'),(r'address|home\b|வீடு','1f3e0'),(r'\bcity\b|ஊர்','1f3d9-fe0f'),(r'\bdate\b|calendar|தேதி','1f4c5'),(r'log ?in|password|enrol','1f511'),(r'activate|approve|safety belt|same\b','2705'),(r'centre|\bplace\b|location|இடம்','1f4cd'),(r'^study|learn|படி(ப்பு|க்க)','1f4dd'),(r'problem|risk','26a0-fe0f'),(r'they understand|you understand|குமார்|அருண்|கார்த்திக்|ரவி|மீனா|customer','1f464'),(r'discount','1f3f7-fe0f'),(r'whatsapp|message|செய்தி','1f4ac'),(r'தூங்க|sleep|11 மணி|11 pm','1f634'),(r'email','1f4e7'),(r'phone|mobile','1f4f1'),(r'pass(?! mark)|jackpot|ஜெயி','1f3c6'),(r'fail|தப்பு|wrong','274c'),(r'licen|உரிமம்','1faaa'),(r'certificate|சான்றி','1f4dc'),(r'nism','1f393'),(r'sebi|regulator','1f3db-fe0f'),(r'doctor','1fa7a'),(r'tip','1f6ab'),(r'₹|rupee|பணம்|கட்டண|விலை|commission','1fa99'),(r'money|\$|dollar|bill|premium|saving|fee','1f4b0'),(r'form|kyc|policy|declaration','1f4dd'),(r'report|review','1f4ca'),(r'chart|market|share|trading','1f4c8'),(r'risk|warning|கவனி|எச்சரி','26a0-fe0f'),(r'trick|ஞாபக|remember','1f4a1'),(r'goal','1f3af'),(r'memory','1f4d2'),(r'comment','1f4ac'),(r'subscribe','1f514'),(r'link|description|site','1f517'),(r'english|வார்த்தை|word','1f524'),(r'பேச|பதில்','1f4ac'),(r'காசு','1f4b5'),(r'பால்','1f95b'),(r'\border','1f6d2'),(r'வழி','1f9ed'),(r'mileage|petrol','26fd'),(r'cycle','1f6b2'),(r'காவலர்','1f6e1-fe0f'),(r'பம்பரம்|சுத்து','1f504'),(r'வெடி','1f4a5'),(r'model|brain','1f9e0'),(r'use ஆகும்|tools','1f9f0'),(r'chatbot|agent','1f916'),(r'customer|people|மக்கள்|பேர்|யார்','1f91d'),(r'மார்க்|mark','1f4af'),(r'^(v-a|5a?|xv|15|viii|8|50|60)\b','1f4d8'),(r'derivat|f&o|லாபம்|வளர','1f4c8'),(r'வேலை','1f4bc'),(r'முயற்சி|try','1f4aa'),(r'விட்டு|வேண்டாம்','1f6d1'),(r'படிக்க|theory|கதை','1f4d6'),(r'arn|register','1f194'),(r'number|கணக்கு|calculat|math','1f9ee'),(r'நிமிஷ|மணி|time|நேரம்|second|hour|year|வருஷ|மாச|month|day|நாள்','23f1-fe0f'),(r'question|கேள்வி|\?','2753'),(r'exam|series|chapter|படி','1f4d8'),(r'office|broker|company','1f3e2'),
+ICON=[(r'umbrella','2602-fe0f'),(r'\bhouse|\bhome loan|mortgage','1f3e0'),(r'\bschool|college|education','1f393'),(r'\btea\b','2615'),(r'thief|steal|theft of','1f977'),(r'\bwrong|\bloss|\blost','1f4c9'),(r'\binflation','1f388'),(r'compound','1f4c8'),(r'duplicate|rename','1f4d1'),(r'notebook','1f4d3'),(r'download','2b07-fe0f'),(r'history|version','1f552'),(r'\bpdf|bill|invoice','1f9fe'),(r'visiting card|business card','1faaa'),(r'instagram','1f4f7'),(r'\brecall\b|memory|remember|ஞாபக','1f9e0'),(r'\bphotos?\b|camera|போட்டோ','1f4f7'),(r'\bpan\b|\bid\b|identity|aadhaar','1faaa'),(r'address|home\b|வீடு','1f3e0'),(r'\bcity\b|ஊர்','1f3d9-fe0f'),(r'\bdate\b|calendar|தேதி','1f4c5'),(r'log ?in|password|enrol','1f511'),(r'activate|approve|safety belt|same\b','2705'),(r'centre|\bplace\b|location|இடம்','1f4cd'),(r'^study|learn|படி(ப்பு|க்க)','1f4dd'),(r'problem|risk','26a0-fe0f'),(r'they understand|you understand|குமார்|அருண்|கார்த்திக்|ரவி|மீனா|customer','1f464'),(r'discount','1f3f7-fe0f'),(r'whatsapp|message|செய்தி','1f4ac'),(r'தூங்க|sleep|11 மணி|11 pm','1f634'),(r'email','1f4e7'),(r'phone|mobile','1f4f1'),(r'pass(?! mark)|jackpot|ஜெயி','1f3c6'),(r'fail|தப்பு|wrong','274c'),(r'licen|உரிமம்','1faaa'),(r'certificate|சான்றி','1f4dc'),(r'nism','1f393'),(r'sebi|regulator','1f3db-fe0f'),(r'doctor','1fa7a'),(r'tip','1f6ab'),(r'₹|rupee|பணம்|கட்டண|விலை|commission','1fa99'),(r'money|\$|dollar|bill|premium|saving|fee','1f4b0'),(r'form|kyc|policy|declaration','1f4dd'),(r'report|review','1f4ca'),(r'chart|market|share|trading','1f4c8'),(r'risk|warning|கவனி|எச்சரி','26a0-fe0f'),(r'trick|ஞாபக|remember','1f4a1'),(r'goal','1f3af'),(r'memory','1f4d2'),(r'comment','1f4ac'),(r'subscribe','1f514'),(r'link|description|site','1f517'),(r'english|வார்த்தை|word','1f524'),(r'பேச|பதில்','1f4ac'),(r'காசு','1f4b5'),(r'பால்','1f95b'),(r'\border','1f6d2'),(r'வழி','1f9ed'),(r'mileage|petrol','26fd'),(r'cycle','1f6b2'),(r'காவலர்','1f6e1-fe0f'),(r'பம்பரம்|சுத்து','1f504'),(r'வெடி','1f4a5'),(r'model|brain','1f9e0'),(r'use ஆகும்|tools','1f9f0'),(r'chatbot|agent','1f916'),(r'customer|people|மக்கள்|பேர்|யார்','1f91d'),(r'மார்க்|mark','1f4af'),(r'^(v-a|5a?|xv|15|viii|8|50|60)\b','1f4d8'),(r'derivat|f&o|லாபம்|வளர','1f4c8'),(r'வேலை','1f4bc'),(r'முயற்சி|try','1f4aa'),(r'விட்டு|வேண்டாம்','1f6d1'),(r'படிக்க|theory|கதை','1f4d6'),(r'arn|register','1f194'),(r'number|கணக்கு|calculat|math','1f9ee'),(r'நிமிஷ|மணி|time|நேரம்|second|hour|year|வருஷ|மாச|month|day|நாள்','23f1-fe0f'),(r'question|கேள்வி|\?','2753'),(r'exam|series|chapter|படி','1f4d8'),(r'office|broker|company','1f3e2'),
  (r'deer','1f98c'),(r'theft|hail','1f327-fe0f'),(r'crash|collision|hit','1f4a5'),(r'\bcar\b|driver|parking','1f697'),(r'injur|hospital|medical','1f3e5'),(r'insur|coverage|liabil|deductible','1f6e1-fe0f'),(r'loan|lease|credit','1f4b3'),(r'phone|\bcall\b','1f4de'),(r'quote|compare','2696-fe0f'),
  (r'டீ|tea|menu|coffee|காபி','2615'),(r'cake','1f382'),(r'goal|இலக்கு','1f3af'),(r'brain|model','1f9e0'),(r'tool','1f9f0'),(r'memory','1f4d2'),(r'chatbot|agent|\bai\b','1f916'),(r'sheet|list','1f4cb'),(r'password|otp|privacy','1f512'),(r'staff|மனுஷ','1f9d1-200d-1f4bc'),(r'coding|setup','1f4bb'),(r'கடை|shop|hotel|business','1f3ea'),(r'yes|okay|சரி|correct','2705')]
 def icon(t,vis=''):
     t=re.sub(r'(number|line|step|risk|myth) (\d|one|two|three|four)','',t.lower())
     for r,i in ICON:
         if re.search(r,t) and os.path.exists(f'ic/{i}.webp'):return i
+    if vis not in('warn','tick'):
+        for r,i in IC2:
+            if re.search(r,t) and os.path.exists(f'ic/{i}.webp'):return i
     return {'warn':'26a0-fe0f','tick':'2705'}.get(vis,'1f4a1')
 # realistic pictures: words of the line or of the scene -> picture. Checked in order; the line counts first.
 PIC=dict(
@@ -46,7 +49,7 @@ def star(s):
     if m:return s[:m.end()]+'*'+s[m.end():]+'*'
     w=s.split(' ');k=max(1,(len(w)+1)//2);return ' '.join(w[:-k]+['*'+' '.join(w[-k:])+'*']) if len(w)>1 else f'*{s}*'
 def num(s):
-    m=re.findall(r'(?<![\w.])[₹$]?−?\d[\d,]*(?:\.\d+)?%?(?![\w])',s);m=[x.rstrip(',') for x in m if x];return m[-1] if len(m)==1 else ''
+    m=re.findall(r'(?<![\w.])[₹$]?−?\d[\d,]*(?:\.\d+)?%?(?:\s(?:Lakhs?|Crores?|Million|Billion|Trillion|AM|PM|km|kg|Years?|Months?|Days?|Weeks?|Hours?|Minutes?|Seconds?|லட்சம்|கோடி|வருஷம்|நாள்)(?!\w))?(?![\w])',s);m=[x.rstrip(',') for x in m if x];return m[-1] if len(m)==1 else ''
 def lakh(n):
     t=str(n);return t if len(t)<4 else ','.join(re.findall(r'\d{1,2}(?=(?:\d\d)*$)',t[:-3]))+','+t[-3:]
 def calc(v,s):
@@ -118,24 +121,55 @@ def formulas(k):
             p=[z.strip() for z in l.split('|')]
             if len(p)==3 and p[0]==k:F[p[1].replace(' ','')]=p[2]
     return F
-FXW=[('rain',r'மழை|\brain'),('fire',r'\bfire|\bheat|\bburn|\bhot\b|நெருப்பு|சூடு|எரி|\bdebt\b|danger|ஆபத்து'),('electric',r'electric|current|battery|மின்|lightning|\bspark|motor|voltage'),('bubbles',r'கடல்|\bocean|\bsea\b|underwater|trench|submarine|தண்ணி'),('money',r'profit|லாபம்|salary|சம்பளம்|rich|\bwin|பணக்கார|ஆசை|crore|கோடி|million'),('coins',r'₹|\$|பணம்|money|lakh|லட்சம்|\bprice|\bcost|premium|invest'),('code',r'\bAI\b|agent|automation|chatgpt|claude|gemini|\bcode|robot|software|algorithm|n8n'),('leaves',r'மரம்|இலை|விதை|\bplant|\bseed|\bleaf|\btree|\bsoil|மண்|farm'),('stars',r'space|galaxy|\bmoon|planet|விண்|நட்சத்திர|night|இரவு|dream'),('confetti',r'\bpass\b|success|congrat|வெற்றி|well done|certificate'),('smoke',r'mystery|மர்ம|fog|ghost|பயம்|dead|இறந்'),('petals',r'love|அன்பு|heart|நெஞ்ச|மனம்|friend|நட்பு')]
+FXW=[('rain',r'மழை|\brain'),('fire',r'\bfire|\bheat|\bburn|\bhot\b|நெருப்பு|சூடு|எரி|\bdebt\b|danger|ஆபத்து'),('electric',r'electric|current|battery|மின்|lightning|\bspark|motor|voltage'),('bubbles',r'underwater|trench|submarine|தண்ணிக்குள்ள|கடலுக்கு அடியில'),('money',r'profit|லாபம்|salary|சம்பளம்|rich|\bwin|பணக்கார|ஆசை|crore|கோடி|million'),('coins',r'₹|\$|பணம்|money|lakh|லட்சம்|\bprice|\bcost|premium|invest'),('code',r'\bAI\b|agent|automation|chatgpt|claude|gemini|\bcode|robot|software|algorithm|n8n'),('leaves',r'மரம்|இலை|விதை|\bplant|\bseed|\bleaf|\btree|\bsoil|மண்|farm'),('stars',r'space|galaxy|\bmoon|planet|விண்|நட்சத்திர|night|இரவு|dream'),('confetti',r'\bpass\b|success|congrat|வெற்றி|well done|certificate'),('smoke',r'mystery|மர்ம|fog|ghost|பயம்|dead|இறந்'),('petals',r'love|அன்பு|heart|நெஞ்ச|மனம்|friend|நட்பு')]
 FXD=dict(fintech=['coins','gold','stars','money'],gtc=['code','electric','stars','gold'],wallet=['money','gold','coins','stars'],vazhi=['petals','marigold','jasmine','leaves','gold'],nattu=['leaves','gold','electric','smoke'],kalam=['smoke','stars','snow','gold'])
 FXO=dict(vazhi={'rain','fire','petals','leaves','stars','bubbles'},kalam={'rain','fire','bubbles','stars','smoke','electric','leaves'},nattu={'rain','fire','electric','bubbles','leaves','confetti'},wallet={'fire','money','coins','confetti','stars'},fintech={'fire','money','coins','confetti','stars'},gtc={'fire','money','coins','code','electric','confetti'})
 def effects(ch,S,V,num,cut):
     """what moves in the picture (engine k10.js): from the words of the scene, else the channel's own list in turn; never the same twice in a row; about one scene in four rests"""
-    T={i:(a+' '+b) for i,a,b in V};G={};pv='';booms=0
+    T={i:(a+' '+b) for i,a,b in V};G={};pv='';booms=0;LZ=[-9]
     for i in S:G.setdefault(i[0],[]).append(i)
     for z,(c,I) in enumerate((c,I) for c,I in G.items() if c!='l'):
         P_=[i for i in I if S[i].get('pic') or S[i].get('film')];t=' '.join(T.get(i,'') for i in I)
-        hit=[(len(re.findall(r,t,re.I)),k) for k,r in FXW if k in FXO[ch] and k!=pv and re.search(r,t,re.I)];D=FXD[ch];k=max(hit)[1] if hit else D[(z+num)%len(D)]
+        hit=[(len(re.findall(r,t,re.I)),k) for k,r in FXW if k in FXO[ch] and k!=pv and re.search(r,t,re.I)];D=FXD[ch]
+        # owner, 29 Dec 08:50: not everywhere, only where it belongs, and never where words get hard to read
+        if hit and (max(hit)[0]>=2 or z==0 and ch not in("gtc","fintech")) and (z+num)%5!=4:k=max(hit)[1]
+        elif (z+num)%5==2:k=D[(z//5+num)%len(D)]
+        else:pv='';continue
         if k==pv:k=D[(z+num+1)%len(D)]
-        if not hit and z and (z+num)%4==3:pv='';continue
-        for i in P_:S[i]['fxp']=k
-        if P_:pv=k
+        P_=[i for i in P_ if (S[i].get('w') or [''])[0] in('cap','big','','obj','vs','icons','capl') and len(str((S[i].get('w') or ['',''])[1:]))<170]
+        if z-LZ[0]<3:P_=[]
+        for i in P_[:2]:S[i]['fxp']=k
+        if P_:pv=k;LZ[0]=z
         for i in I:   # a burst only where there is something to be glad about, or money; at most three in a video
-            if booms<(1 if cut else 3) and i!=I[0] and S[i].get('w',[''])[0] not in('poem','fullvid','end10','quiz','chart','web'):
+            if booms<(1 if cut else 3) and i!=I[0] and S[i].get('w',[''])[0] not in('poem','fullvid','end10','quiz','chart','web','live','duo'):
                 b='confetti' if re.search(r'\bpass\b|success|வெற்றி|correct answer|சரியான பதில்',T.get(i,''),re.I) and 'confetti' in FXO[ch] else 'coins' if ch in('fintech','wallet') and re.search(r'profit|லாபம்|\bsave[sd]?\b|extra money|கிடைக்கும்',T.get(i,''),re.I) else ''
                 if b:S[i]['boom']=b;booms+=1;break
+def LIVE():return json.load(open(R+'plan/live.json',encoding='utf8'))
+PK=[('ring',r'\bcalls?\b|\bring|கால்'),('pay',r'\bpay|\bupi\b|₹ ?\d|received|paid'),('chat',r'whatsapp|message|repl(?:y|ies)|\bchat|\bDM\b|பதில்|comment|token'),('sheet',r'sheet|excel|\brow|column|formula|price list|stock|\bitem'),('doc',r'pdf|invoice|\bbill|quotation|document|report|\bform\b|responses|receipt|policy'),('cal',r'calendar|booking|appointment|\bdate|\bdays?\b|schedule|morning'),('bot',r'\bAI\b|agent|\bbot|automat|n8n|robot|claude|chatgpt'),('notif',r'alert|order|reminder|notification|email|mail|otp'),('profile',r'profile|customer|\bshop|google map|business'),('site',r'website|\bpage|domain|google|link|settings|studio|browser|\bfile|\bdata|template|inbox|search')]
+def panel(x):return next((k for k,r in PK if re.search(r,x,re.I)),'card')
+TRL=dict(fintech=['whip','photo','slices','zoom','split','page','push','iris'],gtc=['glitch','whip','blocks','zoom','split','spin','push','photo'],wallet=['photo','whip','page','zoom','slices','split','iris'],vazhi=['leak','page','fade','iris','push'],nattu=['iris','slices','photo','spin','split','whip','zoom'],kalam=['leak','zoom','fade','glitch','iris','split'])
+PS=[('pay',r'\bpaid\b|received|\bupi\b|payment'),('chat',r'whatsapp|\bmessages?\b|\bchat|\bDM\b|\breply|replies'),('sheet',r'sheet|excel|\brows?\b|column|formula|price list|tab name|dropdown|vlookup|template'),('ring',r'\bcalls?\b|ringing'),('doc',r'\bpdf|invoice|\bbill\b|quotation|statement|\bform\b|receipt|policy|agreement|document|notice'),('cal',r'calendar|appointment|every month|\bdate\b|deadline|due date|\bdays?\b'),('chart',r'chart|market|shares?\b|stocks?\b|real return|\breturns\b|inflation|growth|nifty|sensex|\bsip\b|compound'),('bot',r'\bAI\b|agent|\bbot|automat|n8n|robot|claude|chatgpt|gemini'),('site',r'website|\bpage|domain|google|browser|\bopen a|settings|sign in|app password'),('notif',r'alert|reminder|notification|e-?mail')]
+IC2=[(r'copy|list','1f4cb'),(r'paste|pin','1f4cc'),(r'check|done|correct|right','2705'),(r'danger|limit|risk|mistake|careful|warn|trap','26a0-fe0f'),(r'loss|fall|drop|decreas|near zero','1f4c9'),(r'quantity|number|digit','1f522'),(r'price|tag|rate\b','1f3f7-fe0f'),(r'amount|total|gst|tax','1f9fe'),(r'\bitem|product|order|stock','1f4e6'),(r'save|saving|money|₹|\$|cost|cash|fund|income|salary','1f4b0'),(r'invest|grow|profit','1f4c8'),(r'when|day|month|year|time|term|week','1f4c5'),(r'seed|plant','1f331'),(r'rat\b','1f400'),(r'who|people|customer|family|name','1f465'),(r'link|url','1f517'),(r'key|password|otp','1f511'),(r'secret|private|safe|protect','1f512'),(r'design|colou?r','1f3a8'),(r'print','1f5a8-fe0f'),(r'write|type|tell|note','1f4dd'),(r'search|find|look|read','1f50d'),(r'stop|don.?t|never|avoid','1f6d1'),(r'calculat|sum|add|formula','1f9ee'),(r'data|file|folder','1f5c2-fe0f'),(r'start|launch|begin|fast|quick','1f680'),(r'what|why|how|\?','2753')]
+def beside(ch,S,V):
+    """beside a written board stands the thing itself (engine k13.js), another one for each line; a chapter without any keeps the whole width"""
+    G={};CN=[len(V)]
+    for i in S:
+        if (S[i].get('w') or [''])[0]=='surf':G.setdefault(i[0],[]).append(i)
+    for I in G.values():
+        R={}
+        for i in I:
+            x=S[i]['w'][1]['L'][-1].replace('*','');k=next((k for k,r in PS if re.search(r,x,re.I) and (ch=='gtc' or k in('doc','cal','chart'))),'');n=icon(x);n=n if n!='1f4a1' and not re.search(r'decreas|near zero',x,re.I) else next((q for r,q in IC2 if re.search(r,x,re.I) and os.path.exists(f'ic/{q}.webp')),'')
+            tail=x.split(':')[-1].strip(' "');m=re.search(r'[₹$][\d,]+(?: Lakh| Crore)?',x)
+            lab=dict(pay=m[0] if m else 'Paid',ring='Customer',chat=tail if len(tail)<46 else 'Hi! How can I help?',sheet=tail if len(tail)<20 else 'My Shop Sheet',doc=next((w for w in('Invoice','Bill','Quotation','Statement','Form','Receipt','Policy','Agreement','Notice') if w.lower() in x.lower()),'Document'),cal='Calendar',chart='down' if re.search(r'fall|loss|drop|inflation|crash|less|down',x,re.I) else 'up',bot='AI',site=tail if len(tail)<17 else 'My Page',notif=tail if len(tail)<18 else 'New Alert').get(k,'')
+            if n in('1f4b0','1fa99'):CN[0]+=1;n=['1f4b0','1fa99','1f4b5','1f3e6','1f4b3','1f437'][CN[0]%6]
+            if k:R[i]=[k,lab,n or '1f4f1' if k!='bot' else '1f916']
+            elif n:R[i]=['pic','',n]
+        if len(R)*2<len(I):continue
+        f=next(iter(R.values()));pv=None
+        for i in I:
+            q=R.get(i) or pv or f
+            if q==pv:S[i]['w'][1]['q0']=1
+            S[i]['w'][1]['q']=pv=q
 def build(k):
     ch=k.split('/')[0];nm=k.split('/')[1];cut=ch=='cuts'
     if cut:ch=re.match('[a-z]+',nm)[0]
@@ -199,6 +233,14 @@ def build(k):
             PR=[[y.strip() for y in z.split('|')] for z in sh.split(' / ')] if v.startswith('tab') else [[y.strip() for y in z.split(': ',1)] for z in re.split(r', (?=[^,:]+: )',sh)] if re.search(r'^[^,:]+: [^:]+, [^,:]+: [^:]+$',sh) and (v in('compare','list','flow') or len(re.findall(': ',sh))>2) else [[y.strip() for y in z.split(' = ',1)] for z in re.split(r', (?=[^,=]+ = )',sh)] if len(re.findall(' = ',sh))>1 and not v.startswith(('calc','quiz')) and not re.search(r'\d+ = .* = ',sh) else None
             if PR and all(len(z)==2 for z in PR):   # name and value in rows, each with its own name (owner, 28 Dec: "50, 15" and "60, 8" stood together)
                 S[i]=dict(h='',nh=True,ppl=[],w=['tab',dict(h=v[4:].strip() if v.startswith('tab:') else re.sub(r'^\d+ ','',b['name']) if ch not in('nattu','kalam','vazhi') else '',r=PR,s=num0+n)]);last=i;continue
+            FL=[y.strip() for y in sh.split('→')] if v=='flow' else []
+            if ch in('gtc','fintech','wallet') and len(FL)==2 and (n+num0)%3 and all(len(y)<26 for y in FL):   # two living things and an arrow
+                K_=[panel(FL[0]),panel(FL[1])];K_[0]={'ring':'profile','pay':'card','notif':'card'}.get(K_[0],K_[0])
+                S[i]=dict(h='',nh=True,ppl=[],w=['duo',dict(a=[K_[0],FL[0],icon(FL[0].lower(),'')],b=[K_[1],FL[1],icon(FL[1].lower(),'')],h=star(b['name'] and re.sub(r'^\d+ ','',b['name']) if b['name'] not in('Hook','End','Welcome') else ''),s=num0+n)]);last=i;continue
+            if ch in('gtc',) and v in('big','tick','') and re.search(r'\bcalls?\b|phone ring',sh+' '+say,re.I) and re.search(r'customer|google|profile|shop|கடை',say,re.I):
+                S[i]=dict(h='',nh=True,ppl=[],w=['duo',dict(a=['profile','My Shop','1f3ea'],b=['ring','Customer','1f9d1-200d-1f4bc'],h=star(sh),s=num0+n)]);last=i;continue
+            if v.startswith('live:'):   # plan/live.json: the sheet and its bill, the comment and its message; "live:cake 2" writes row 2
+                q,m=(v[5:].split()+['1'])[:2];S[i]=dict(h='',nh=True,ppl=[],w=['live',dict(LIVE()[q],n=int(m),h=star(sh))]);last=i;continue
             if v.startswith('chart:'):S[i]=dict(h='',nh=True,ppl=[],w=['chart',dict(k=v[6:].strip(),h=star(sh),s=num0+n,en=ch=='wallet' or None)]);last=i;continue
             if v.startswith('abbr:'):S[i]=dict(h='',w=['abbr',dict(s=sh,w=v[5:].split(';'))],nh=True,pic='home1',ppl=[]);last=i;continue
             if v.startswith('row:'):   # say || 5A | 100 | 50 || row:Exam;Marks;Pass
@@ -297,6 +339,7 @@ def build(k):
     os.makedirs('au',exist_ok=True)
     keys={i:s.pop('keys') for i,s in S.items() if 'keys' in s}
     for i in keys:S[i]['ppl']=[]
+    if not doc:beside(ch,S,V)
     if not doc:   # 28 Dec, owner: no human dolls at all; what they stood beside now takes the middle of the picture
         for i,q in S.items():
             if q.get('ppl'):
@@ -304,7 +347,7 @@ def build(k):
                 if q.get('w') and q['w'][0] not in('surf','tbl','end10','fullvid') and not cut:q['at']=[300,205,1320,790]
             if q.get('w') and q['w'][0]=='end10' and not cut:q['at']=[400,225,1120,790]
     effects(ch,S,V,num0,bool(cut))
-    open(f'au/{key}.js','w').write(f'const S={json.dumps(S,ensure_ascii=False)};\nconst CH={json.dumps(CH,ensure_ascii=False)};\nbook(S,CH,{{rooms:1,'+("wall:'net'," if ch in('gtc','vazhi') else '')+f'keys:{json.dumps(keys,ensure_ascii=False)}'+(',font:'+json.dumps(FONT[ch][num0%len(FONT[ch])]) if FONT[ch][num0%len(FONT[ch])] else '')+(",cur:'$'" if ch=='wallet' else '')+(',tall:1,cover:'+json.dumps(cover(ch,k,h),ensure_ascii=False) if cut else '')+'});\n')
+    open(f'au/{key}.js','w').write(f'const S={json.dumps(S,ensure_ascii=False)};\nconst CH={json.dumps(CH,ensure_ascii=False)};\nbook(S,CH,{{rooms:1,tr:'+json.dumps((lambda q,k:q[k%len(q):]+q[:k%len(q)])(TRL[ch],num0*2+(3 if cut else 0)))+','+("wall:'net'," if ch in('gtc','vazhi') else '')+f'keys:{json.dumps(keys,ensure_ascii=False)}'+(',font:'+json.dumps(FONT[ch][num0%len(FONT[ch])]) if FONT[ch][num0%len(FONT[ch])] else '')+(",cur:'$'" if ch=='wallet' else '')+(',tall:1,cover:'+json.dumps(cover(ch,k,h),ensure_ascii=False) if cut else '')+'});\n')
     json.dump(dict(lines=V,pause=PZ,title=h['title'],miss=miss),open(f'au/{key}.json','w'),ensure_ascii=False);return key,len(V),miss
 if __name__=='__main__':
     for k in sys.argv[1:]:

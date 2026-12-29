@@ -6,6 +6,7 @@ curl -s -o /dev/null localhost:8765/k2.html || { setsid python3 -m http.server 8
 L=$(python3 auto.py "$1"); echo "$L"; k=$(echo "$L" | tail -1 | cut -d' ' -f1); echo "$k" > /tmp/key
 if [ -z "$ALLOW_MISSING" ] && ! echo "$L" | tail -1 | grep -q "missing: 0"; then echo "VOICES MISSING, not made"; exit 3; fi
 rm -f ch/${k}_[0-9]*.mp4
+case "$1" in cuts/*) python3 tallx.py $k "$(python3 -c 'import auto;print(auto.R.rstrip("/"))')";; esac
 python3 b2.py fx $k; python3 mix3.py $k
 N=$(nproc); for w in $(seq 0 $((N-1))); do python3 chunk2.py $k $w $N > cq_$k$w.log 2>&1 & p="$p $!"; done; bad=0; for x in $p; do wait $x || bad=1; done; [ $bad = 0 ] || { echo "DRAWING STOPPED"; tail -n 6 cq_$k?.log; exit 4; }
 ls ch/${k}_[0-9][0-9][0-9].mp4 | sort | sed "s/^/file /" > l_$k.txt

@@ -27,5 +27,5 @@ draw=()=>{if(!OPT.tall)return draw5();const n=Math.max(0,D.ids.findLastIndex(i=>
  if(b.tover)b.tover();head5(b.h,T[i]);
  g.fillStyle='rgba(0,0,0,.3)';g.fillRect(0,1908,1080,12);g.fillStyle=YL;g.fillRect(0,1908,1080*t/D.dur,12);
  if(same&&lt<.12){g.fillStyle=`rgba(255,255,255,${.34*(1-lt/.12)})`;g.fillRect(0,0,1080,1920)}
- for(const[k,a]of CS.slice(1)){const q=(t-a+.34)/.68;if(q>0&&q<1){const y=lerp(-2600,2600,q);g.fillStyle=CHAP[k].ac;g.beginPath();g.moveTo(0,y-300);g.lineTo(1080,y-700);g.lineTo(1080,y+1700);g.lineTo(0,y+2100);g.fill();g.fillStyle=YL;g.beginPath();g.moveTo(0,y+2100);g.lineTo(1080,y+1700);g.lineTo(1080,y+1780);g.lineTo(0,y+2180);g.fill()}FX['whoosh@'+a.toFixed(2)]=['whoosh',+(a-.34).toFixed(3),.8]}
+ for(const[k,a]of (window.TRX?[]:CS.slice(1))){const q=(t-a+.34)/.68;if(q>0&&q<1){const y=lerp(-2600,2600,q);g.fillStyle=CHAP[k].ac;g.beginPath();g.moveTo(0,y-300);g.lineTo(1080,y-700);g.lineTo(1080,y+1700);g.lineTo(0,y+2100);g.fill();g.fillStyle=YL;g.beginPath();g.moveTo(0,y+2100);g.lineTo(1080,y+1700);g.lineTo(1080,y+1780);g.lineTo(0,y+2180);g.fill()}FX['whoosh@'+a.toFixed(2)]=['whoosh',+(a-.34).toFixed(3),.8]}
  const fo=cl((D.dur-t)/.5);if(fo<1){g.fillStyle=`rgba(0,0,0,${1-fo})`;g.fillRect(0,0,1080,1920)}};
