@@ -1,0 +1,355 @@
+{
+"name": "auto-wallet005a",
+"lines": [
+{
+"id": "wallet005_001",
+"text": "Your water heater dies on a Tuesday. The replacement is twelve hundred dollars.",
+"rate": 1
+},
+{
+"id": "wallet005_002",
+"text": "Neighbor A pays from savings. Total cost, twelve hundred.",
+"rate": 1
+},
+{
+"id": "wallet005_003",
+"text": "Neighbor B uses a credit card at twenty two percent, and pays fifty a month.",
+"rate": 1
+},
+{
+"id": "wallet005_004",
+"text": "Neighbor B needs about thirty two months, and pays roughly four hundred dollars extra.",
+"rate": 1
+},
+{
+"id": "wallet005_005",
+"text": "Same heater. Same Tuesday. One of them had a boring little account.",
+"rate": 1
+},
+{
+"id": "wallet005_007",
+"text": "You've heard the rule. Save three to six months of expenses.",
+"rate": 1
+},
+{
+"id": "wallet005_008",
+"text": "It's a fine goal. It's a terrible starting point.",
+"rate": 1
+},
+{
+"id": "wallet005_009",
+"text": "If you spend three thousand a month, six months is eighteen thousand dollars.",
+"rate": 1
+},
+{
+"id": "wallet005_010",
+"text": "If you save one hundred a month, that's one hundred eighty months. Fifteen years.",
+"rate": 1
+},
+{
+"id": "wallet005_011",
+"text": "No wonder people quit before they start.",
+"rate": 1
+},
+{
+"id": "wallet005_012",
+"text": "So let's use a ladder instead. Three rungs.",
+"rate": 1
+},
+{
+"id": "wallet005_013",
+"text": "Rung one. One surprise. Five hundred to a thousand dollars.",
+"rate": 1
+},
+{
+"id": "wallet005_014",
+"text": "A tire, a tooth, an urgent flight. Small emergencies are the most common ones.",
+"rate": 1
+},
+{
+"id": "wallet005_015",
+"text": "Rung two. One month of needs. Not one month of spending.",
+"rate": 1
+},
+{
+"id": "wallet005_016",
+"text": "Needs means rent, food, power, insurance, transport, minimum debt payments.",
+"rate": 1
+},
+{
+"id": "wallet005_017",
+"text": "Let's say you spend three thousand, but only twenty one hundred of it is needs.",
+"rate": 1
+},
+{
+"id": "wallet005_018",
+"text": "Your target just dropped by nine hundred a month.",
+"rate": 1
+},
+{
+"id": "wallet005_019",
+"text": "Six months is now twelve thousand six hundred. Not eighteen thousand.",
+"rate": 1
+},
+{
+"id": "wallet005_020",
+"text": "Rung three. Your personal number. And it isn't the same for everyone.",
+"rate": 1
+},
+{
+"id": "wallet005_021",
+"text": "Start at three months. Then add one month for every yes.",
+"rate": 1
+},
+{
+"id": "wallet005_022",
+"text": "Do you depend on one income? Add one.",
+"rate": 1
+},
+{
+"id": "wallet005_023",
+"text": "Does your pay change from month to month? Add one.",
+"rate": 1
+},
+{
+"id": "wallet005_024",
+"text": "Does anyone depend on you? Kids, parents. Add one.",
+"rate": 1
+},
+{
+"id": "wallet005_025",
+"text": "Would your job be hard to replace quickly? Add one.",
+"rate": 1
+},
+{
+"id": "wallet005_026",
+"text": "A two income couple with steady jobs might land on three.",
+"rate": 1
+},
+{
+"id": "wallet005_027",
+"text": "A freelancer with two kids might land on six or seven.",
+"rate": 1
+},
+{
+"id": "wallet005_028",
+"text": "It's a rough guide. But now the number has a reason behind it.",
+"rate": 1
+},
+{
+"id": "wallet005_029",
+"text": "How do you build it without feeling it? Four moves.",
+"rate": 1
+},
+{
+"id": "wallet005_030",
+"text": "Move one. Automate a small amount on payday. Twenty five dollars a week is thirteen hundred a year.",
+"rate": 1
+},
+{
+"id": "wallet005_031",
+"text": "That's rung one, finished in less than a year.",
+"rate": 1
+},
+{
+"id": "wallet005_032",
+"text": "Move two. Bank the money you didn't plan on. A refund, a bonus, cash gifts. Try half.",
+"rate": 1
+},
+{
+"id": "wallet005_033",
+"text": "Move three. When a bill ends, keep paying it, to yourself.",
+"rate": 1
+},
+{
+"id": "wallet005_034",
+"text": "Car paid off? If that was three hundred a month, that's thirty six hundred a year.",
+"rate": 1
+},
+{
+"id": "wallet005_035",
+"text": "Move four. Give the account a boring name. Do not touch works surprisingly well.",
+"rate": 1
+},
+{
+"id": "wallet005_036",
+"text": "Where should the money live? It has three jobs. Safe, reachable, and not too reachable.",
+"rate": 1
+},
+{
+"id": "wallet005_037",
+"text": "A high yield savings account usually fits. Check for F D I C insurance, or N C U A at a credit union.",
+"rate": 1
+},
+{
+"id": "wallet005_038",
+"text": "The standard coverage is two hundred fifty thousand dollars, per depositor, per bank, per ownership category.",
+"rate": 1
+},
+{
+"id": "wallet005_039",
+"text": "What about the interest? Ten thousand dollars at four percent earns about four hundred a year.",
+"rate": 1
+},
+{
+"id": "wallet005_040",
+"text": "At a tenth of a percent, it earns ten dollars.",
+"rate": 1
+},
+{
+"id": "wallet005_041",
+"text": "Same safety. Same money. Three hundred ninety dollars apart.",
+"rate": 1
+},
+{
+"id": "wallet005_042",
+"text": "Rates move, so compare before you open one.",
+"rate": 1
+},
+{
+"id": "wallet005_043",
+"text": "Why not stocks? Because layoffs and market drops like to arrive together.",
+"rate": 1
+},
+{
+"id": "wallet005_044",
+"text": "If your ten thousand becomes seven thousand the same month you lose your job, that isn't a safety net.",
+"rate": 1
+},
+{
+"id": "wallet005_045",
+"text": "Now the big argument. Save first, or pay off the card first?",
+"rate": 1
+},
+{
+"id": "wallet005_046",
+"text": "Do the math. Savings earn four. The card charges twenty two.",
+"rate": 1
+},
+{
+"id": "wallet005_047",
+"text": "On paper, the card wins by eighteen points.",
+"rate": 1
+},
+{
+"id": "wallet005_048",
+"text": "But with zero savings, the next flat tire goes right back on the card.",
+"rate": 1
+},
+{
+"id": "wallet005_049",
+"text": "So a common middle path is, rung one first. Then attack the expensive debt. Then climb the rest.",
+"rate": 1
+},
+{
+"id": "wallet005_050",
+"text": "And if your job matches retirement contributions, think twice before giving up that match.",
+"rate": 1
+},
+{
+"id": "wallet005_051",
+"text": "Let me show you how to find your needs number in five minutes.",
+"rate": 1
+},
+{
+"id": "wallet005_052",
+"text": "Open last month's statement. Mark each line with an N or a W. Need, or want.",
+"rate": 1
+},
+{
+"id": "wallet005_053",
+"text": "Rent, N. Groceries, N. Streaming, W. Eating out, W.",
+"rate": 1
+},
+{
+"id": "wallet005_054",
+"text": "Now add only the N's. That's one month.",
+"rate": 1
+},
+{
+"id": "wallet005_055",
+"text": "Then add the bills that hide. Car insurance twice a year, say six hundred dollars.",
+"rate": 1
+},
+{
+"id": "wallet005_056",
+"text": "Twelve hundred a year, divided by twelve, is one hundred a month.",
+"rate": 1
+},
+{
+"id": "wallet005_057",
+"text": "Leave that out, and your fund runs dry a month too early.",
+"rate": 1
+},
+{
+"id": "wallet005_058",
+"text": "Once you have a few months saved, you can split it.",
+"rate": 1
+},
+{
+"id": "wallet005_059",
+"text": "Keep about one month where you can reach it today.",
+"rate": 1
+},
+{
+"id": "wallet005_060",
+"text": "Put the rest where it takes a day or two, and earns more.",
+"rate": 1
+},
+{
+"id": "wallet005_061",
+"text": "That small delay is a feature. It stops a bad night from becoming a shopping cart.",
+"rate": 1
+},
+{
+"id": "wallet005_062",
+"text": "One more thing. What counts as an emergency? Use three questions.",
+"rate": 1
+},
+{
+"id": "wallet005_063",
+"text": "Is it unexpected? Is it necessary? Is it urgent?",
+"rate": 1
+},
+{
+"id": "wallet005_064",
+"text": "A dead car battery, three yeses.",
+"rate": 1
+},
+{
+"id": "wallet005_065",
+"text": "Holiday gifts? December comes every year. That's a plan, not an emergency.",
+"rate": 1
+},
+{
+"id": "wallet005_066",
+"text": "And if you use the fund, don't feel guilty. That's what it's for. Just start refilling it.",
+"rate": 1
+},
+{
+"id": "wallet005_067",
+"text": "So forget six months for today.",
+"rate": 1
+},
+{
+"id": "wallet005_068",
+"text": "Ask one thing. If something broke tonight, could I cover five hundred dollars without a card?",
+"rate": 1
+},
+{
+"id": "wallet005_069",
+"text": "If not, set up one small transfer before you go to bed. Even ten dollars.",
+"rate": 1
+},
+{
+"id": "wallet005_070",
+"text": "This is education, not personal financial advice.",
+"rate": 1
+},
+{
+"id": "wallet005_072",
+"text": "Which rung are you on? Zero, one, two, or three? No judgment.",
+"rate": 1
+}
+]
+}

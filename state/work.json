@@ -151,7 +151,9 @@
   "failed": []
  },
  "wallet": {
-  "voice_running": [],
+  "voice_running": [
+   5
+  ],
   "voice_done": [],
   "rendering": [],
   "ready": [],
