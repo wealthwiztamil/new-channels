@@ -1,11 +1,12 @@
 {
  "fintech": {
   "voice_running": [
-   4,
    5
   ],
   "voice_done": [],
-  "rendering": [],
+  "rendering": [
+   4
+  ],
   "ready": [],
   "posted": {
    "1": {
@@ -175,11 +176,11 @@
   "failed": []
  },
  "vazhi": {
-  "voice_running": [
+  "voice_running": [],
+  "voice_done": [],
+  "rendering": [
    4
   ],
-  "voice_done": [],
-  "rendering": [],
   "ready": [],
   "posted": {
    "1": {
@@ -275,11 +276,12 @@
  },
  "kalam": {
   "voice_running": [
-   3,
    4
   ],
   "voice_done": [],
-  "rendering": [],
+  "rendering": [
+   3
+  ],
   "ready": [],
   "posted": {
    "1": {
