@@ -1,0 +1,65 @@
+{
+ "cake": {
+  "k": "bill",
+  "s": "Meena's Cake Shop",
+  "f": "Bill Book",
+  "r": [
+   [
+    "Chocolate Cake",
+    "2",
+    "650",
+    "1,300",
+    "=B2*C2"
+   ],
+   [
+    "Candle",
+    "4",
+    "50",
+    "200",
+    "=B3*C3"
+   ],
+   [
+    "",
+    "",
+    "Total",
+    "1,500",
+    "=D2+D3"
+   ],
+   [
+    "",
+    "",
+    "GST 18%",
+    "270",
+    "=D4*18%"
+   ],
+   [
+    "",
+    "",
+    "Grand Total",
+    "1,770",
+    "=D4+D5"
+   ]
+  ]
+ },
+ "price": {
+  "k": "dm",
+  "u": "my_cake_shop",
+  "r": [
+   [
+    "arun_k",
+    "PRICE",
+    "Hi Arun! Price list: link"
+   ],
+   [
+    "kanishni",
+    "LINK",
+    "Hi! Here is your link"
+   ],
+   [
+    "karthik",
+    "MENU",
+    "Today's menu: link"
+   ]
+  ]
+ }
+}

@@ -1,0 +1,5 @@
+{
+ "gtc_3": [["card","1f319","10:00 PM"],["chat","My Shop","Price?","Vanakkam! Open at 10 AM"]],
+ "gtc_4": [["sheet",[["Item","Qty","Rate"],["Cake","2","650"],["Candle","4","50"],["GST","18%","270"],["Total","","1,770"]],"Bill Book"],["bill","My Cake Shop",[["Chocolate Cake x 2","1,300"],["Candle x 4","200"],["GST 18%","270"]],"₹1,770"]],
+ "gtc_5": [["post","my_cake_shop","PRICE"],["chat","my_cake_shop","PRICE","Hi! Price list: link"]]
+}

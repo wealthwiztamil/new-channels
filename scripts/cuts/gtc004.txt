@@ -9,11 +9,11 @@
 வர்ற formula-வை copy பண்ணி paste பண்ணுங்க. ஒரு item-ஐ select பண்ணி check பண்ணுங்க. || Copy → Paste → Check || flow
 [4 Total | calculator and a notepad on a wooden table]
 Step 4. Total. Quantity into price, amount. || Quantity × Price = Amount || big
-2 chocolate cakes. 650 into 2, 1,300 rupees. || 650 × 2 = ₹1,300 || calc:650*2=1300
-4 candles. 50 into 4, 200 rupees. || 50 × 4 = ₹200 || calc:50*4=200
-Total, 1,500 rupees. || 1,300 + 200 = ₹1,500 || calc:1300+200=1500
-GST இருந்தா? Example-க்கு 18%-னு வச்சுப்போம். 1,500 into 0.18, 270 rupees. || ₹1,500 × 18% = ₹270 || calc:1500*0.18=270
-மொத்தம் 1,770 rupees. இதெல்லாம் sheet தானா போடும்! || ₹1,500 + ₹270 = ₹1,770 || calc:1500+270=1770
+2 chocolate cakes. 650 into 2, 1,300 rupees. || 650 × 2 = ₹1,300 || live:cake 1
+4 candles. 50 into 4, 200 rupees. || 50 × 4 = ₹200 || live:cake 2
+Total, 1,500 rupees. || 1,300 + 200 = ₹1,500 || live:cake 3
+GST இருந்தா? Example-க்கு 18%-னு வச்சுப்போம். 1,500 into 0.18, 270 rupees. || ₹1,500 × 18% = ₹270 || live:cake 4
+மொத்தம் 1,770 rupees. இதெல்லாம் sheet தானா போடும்! || ₹1,500 + ₹270 = ₹1,770 || live:cake 5
 உங்க product-க்கு எவ்வளவு GST, bill-ல என்னென்ன இருக்கணும்னு, உங்க accountant கிட்ட ஒரு தடவை கேட்டுக்கோங்க. || Ask Your Accountant || warn
 GST registration இல்லனா, bill-ல GST போடக்கூடாது. || No GST Registration? No GST on Bill || warn
 [5 Send | phone and a printed page side by side]
