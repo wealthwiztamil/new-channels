@@ -344,6 +344,9 @@ def build(k):
     keys={i:s.pop('keys') for i,s in S.items() if 'keys' in s}
     for i in keys:S[i]['ppl']=[]
     if not doc:beside(ch,S,V)
+    if doc:   # a phone or a bulb pasted on an earthworm says nothing: only tick and warning stay
+        for q in S.values():
+            if q.get('stick') and not re.search('2705|26a0|274c',json.dumps(q['stick'])):q.pop('stick')
     if not doc:   # 28 Dec, owner: no human dolls at all; what they stood beside now takes the middle of the picture
         for i,q in S.items():
             if q.get('ppl'):
