@@ -4,6 +4,8 @@ import json,os,re,sys
 import lint,scenes
 E,c,n=sys.argv[1],sys.argv[2],int(sys.argv[3]);sys.path.insert(0,E);import thumbx
 R=scenes.R;o=f'{E}/logo/thumb_{c}_{n}.jpg';k=f'{c}_{n}'
+import ownthumb
+if ownthumb.take(R,c,n,o):sys.exit(0)
 if os.path.exists(o) and sys.argv[4:]!=['again']:sys.exit(print('has one'))
 full=lambda f:f if not f or f.startswith('/') else f'{R}/{f}' if os.path.exists(f'{R}/{f}') else f
 def pair(L):   # one thing, an arrow, the next thing (plan/links.json)
