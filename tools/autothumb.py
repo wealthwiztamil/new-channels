@@ -23,7 +23,7 @@ if not q:
     T={tuple(l.split('|')[0].split()):[x.strip() for x in l.split('|')[1:]] for l in open(R+'/plan/thumbs.txt',encoding='utf8') if '|' in l and l[0]!='#'}
     t=re.sub(r'\s+',' ',lint.parse(f'{R}/scripts/{c}/{n:03d}.txt')[0]['title'].split('|')[0]).strip();h=t.split(':')[0].strip();L=T.get((c,str(n)))
     if not L:w=(t.split(':',1)[1] if ':' in t else t).split()[:5];m=(len(w)+1)//2;L=[' '.join(w[:m]),' '.join(w[m:])]
-    q=pair(L) if c=='gtc' or not os.path.exists(art+'.jpg') and not os.path.exists(art+'.png') else None   # a face drawn for it comes first, except on Galaxy
+    q=pair(L) if c=='gtc' or not shot else None   # a picture of its own comes first, except on Galaxy
     if not q and not shot:sys.exit(print('no picture for it'))
     q=q or thumbx.auto(c,n,L,h[:34],shot,art+'.png' if os.path.exists(art+'.png') else None)
 thumbx.draw({k:q},lambda _:o);print('made',o)

@@ -233,5 +233,5 @@ Mystery: 26 Tunguska 1908 | 27 the Voynich manuscript | 28 the Antikythera mecha
 - Cuts between chapters: 13 kinds (engine k12.js), another order for every video and every channel (TRL in auto.py). The old slanted band is gone.
 - Falling effects only where the words ask for them, first two lines of a scene, at least three scenes apart; never behind dense words.
 - Shorts and Reels have their own upright covers (tallx.py, 6 designs, logo/tall_<key>.jpg). Wide thumbnail "link" (thing -> arrow -> thing): plan/links.json, key <channel>_<number>. Add a pair there when a new subject has a clear before and after.
-- A video whose thumbnail picture is not drawn yet gets the arrow thumbnail from plan/links.json (09:15, fintech 4, wallet 4, nattu 4 had none); a drawn face comes first on all channels but Galaxy.
+- A video whose thumbnail picture is not drawn yet gets the arrow thumbnail from plan/links.json (09:15, fintech 4, wallet 4, nattu 4 had none); its own picture comes first on all channels but Galaxy. Nattu, Vazhi and Zero Light videos wait in complete.py until their own scene pictures are drawn. Arrow scenes also on Nattu and Zero Light (09:31, owner: same on all channels).
 - Every new batch of scripts: add at least one new live table, pair or panel, so that each video brings something new.
