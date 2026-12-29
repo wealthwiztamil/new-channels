@@ -45,34 +45,6 @@
  },
  "jobs": [
   {
-   "f": "auto-kalam003a",
-   "tail": "k003a",
-   "en": false,
-   "tries": 1,
-   "at": "2026-12-28T19:32+00:00"
-  },
-  {
-   "f": "auto-fintech004a",
-   "tail": "f004a",
-   "en": false,
-   "tries": 1,
-   "at": "2026-12-28T19:32+00:00"
-  },
-  {
-   "f": "auto-fintech004b",
-   "tail": "f004b",
-   "en": false,
-   "tries": 1,
-   "at": "2026-12-28T19:32+00:00"
-  },
-  {
-   "f": "auto-vazhi004a",
-   "tail": "v004a",
-   "en": false,
-   "tries": 1,
-   "at": "2026-12-28T22:24+00:00"
-  },
-  {
    "f": "auto-wallet004a",
    "tail": "w004a",
    "en": true,
