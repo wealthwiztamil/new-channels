@@ -30,6 +30,12 @@ def ring(x,y,w,who,r=0):
     z=w*.09;return phone(x,y,w,s(0,z*2,z,'#cbd5e1','Incoming call',600,'width:100%;text-align:center;')+f'<img src="{uri("ic/1f9d1-200d-1f4bc.webp")}" style="left:{w*.25}px;top:{w*.42}px;width:{w*.4}px">'+s(0,w*.95,z*1.2,'#fff',who,800,'width:100%;text-align:center;')+''.join(f'<div style="left:{w*a}px;top:{w*1.25}px;width:{w*.22}px;height:{w*.22}px;border-radius:50%;background:{c}"></div><img src="{uri("ic/1f4de.webp")}" style="left:{w*(a+.045)}px;top:{w*1.295}px;width:{w*.13}px;transform:rotate({q}deg)">' for a,c,q in((.12,'#e11d48',135),(.56,'#16a34a',0))),r,'linear-gradient(180deg,#1e2a55,#0b1024)')
 def post(x,y,w,user,cm,r=0):
     z=w*.07;return B(x,y,w,w*1.05,'#fff',r,22,'',f'<div style="left:{z}px;top:{z*.7}px;width:{z*1.8}px;height:{z*1.8}px;border-radius:50%;background:linear-gradient(45deg,#f9a825,#e1306c,#833ab4)"></div>'+s(z*3.3,z*1.05,z,'#111',user,800)+f'<div style="left:0;top:{z*3.2}px;width:{w}px;height:{w*.45}px;background:linear-gradient(135deg,#ffb3c7,#ff7a59)"></div><img src="{uri("ic/1f382.webp")}" style="left:{w*.34}px;top:{z*3.2+w*.06}px;width:{w*.32}px">'+f'<div style="left:{z*.8}px;top:{w*.75}px;width:{w-z*1.6}px;height:{z*2.6}px;border-radius:{z*1.3}px;background:#eef1f5;border:5px solid #e1306c"></div>'+s(z*1.8,w*.75+z*.75,z*1.15,'#111',cm,800))
+def site(x,y,w,name,i,r=0):
+    """a finished shop website in a browser"""
+    z=w*.05;h=w*.72;o=f'<div style="left:0;top:0;width:{w}px;height:{z*1.7}px;background:#e3e8f0"></div>'+''.join(f'<div style="left:{z*(.6+k*.9)}px;top:{z*.55}px;width:{z*.6}px;height:{z*.6}px;border-radius:50%;background:{c}"></div>' for k,c in enumerate(('#ff5f57','#febc2e','#28c840')))+f'<div style="left:{w*.2}px;top:{z*.3}px;width:{w*.72}px;height:{z*1.1}px;border-radius:{z}px;background:#fff"></div>'+s(w*.24,z*.42,z*.72,'#475569','My Shop Website',600)
+    o+=f'<div style="left:0;top:{z*1.7}px;width:{w}px;height:{h*.54}px;background:linear-gradient(120deg,#ff2d75,#ff8a3d)"></div>'+s(w*.06,h*.2,w*.092,'#fff',name,800)+s(w*.06,h*.36,w*.048,'#fff','Fresh Cakes Every Day',600)+f'<div style="left:{w*.06}px;top:{h*.48}px;width:{w*.3}px;height:{h*.12}px;border-radius:{h*.06}px;background:#fff"></div>'+s(w*.092,h*.497,w*.047,'#ff2d75','Order Now',800)+f'<img src="{uri(f"ic/{i}.webp")}" style="left:{w*.62}px;top:{h*.16}px;width:{w*.33}px">'
+    for k,(a,b) in enumerate((('1f370','₹80'),('1f9c1','₹50'),('1f369','₹40'))):o+=f'<div style="left:{w*(.05+k*.31)}px;top:{h*.71}px;width:{w*.28}px;height:{h*.25}px;border-radius:12px;background:#f1f5f9"></div><img src="{uri(f"ic/{a}.webp")}" style="left:{w*(.065+k*.31)}px;top:{h*.735}px;width:{w*.13}px">'+s(w*(.21+k*.31),h*.79,w*.045,'#0f172a',b,800)
+    return B(x,y,w,h,'#fff',r,18,'',o)
 def card(x,y,w,i,lab,r=0,c='#fff'):
     z=w*.13;return B(x,y,w,w*.95,c,r,30,'',f'<img src="{uri(f"ic/{i}.webp")}" style="left:{w*.22}px;top:{w*.08}px;width:{w*.56}px">'+s(0,w*.7,min(z,w*1.5/max(6,len(lab))),'#111827',lab,800,'width:100%;text-align:center;'))
 def arr(x0,y0,x1,y1,c='#ffe600',w=34,bend=60):
@@ -43,17 +49,18 @@ def thing(q,x,y,w,r):
     if k=='bill':return bill(x,y,w,q[1],q[2],q[3],r)
     if k=='chat':return chat(x,y,w,q[1],q[2],q[3],r)
     if k=='ring':return ring(x,y,w,q[1],r)
+    if k=='site':return site(x,y,w,q[1],q[2],r)
     if k=='post':return post(x,y,w,q[1],q[2],r)
     return card(x,y,w,q[1],q[2],r)
-SZ=dict(sheet=(560,.80),bill=(430,1.05),chat=(330,1.75),ring=(330,1.75),post=(430,1.05),card=(350,.95))
+SZ=dict(sheet=(560,.80),bill=(430,1.05),chat=(330,1.75),ring=(330,1.75),post=(430,1.05),card=(350,.95),site=(560,.72))
 def back(q,W,Hh):
     a,b,c=q['g'];d=T.decor(dict(v=q['v']),'#fff',.22).replace('left:0;top:0;',f'left:0;top:0;transform-origin:0 0;transform:scale({max(W/1280,Hh/720):.2f});')
     return f'<div style="left:0;top:0;width:{W}px;height:{Hh}px;background:linear-gradient({[160,200,20][q["v"]%3]}deg,{a},{b} 55%,{c})"></div>{d}'
 Y,K='linear-gradient(180deg,#fffbd0,#ffe600 55%,#ffb300)','#0b0b14'
 def link(q):
     """wide: words above, thing -> thing below"""
-    L=q['l'];A,Z=q['pair'];wa,wz=SZ[A[0]],SZ[Z[0]];o=back(q,1280,720)+t(40,14,1200,120,L[0],'#fff',K,14,0,0,'center')+t(40,124,1200,170,L[-1],Y,'#7a0016',16,0,-3,'center')
-    f=lambda z:min(z[0],400/z[1]);a,b=f(wa),f(wz);a=min(a,470);return o+thing(A,70,308,a,-3)+thing(Z,1280-b-(210 if Z[0] in('chat','ring') else 70 if Z[0]=='bill' else 200),308,b,3)+arr(70+a+20,500,1280-b-(210 if Z[0] in('chat','ring') else 70 if Z[0]=='bill' else 200)-90,500,w=30,bend=-50)
+    L=q['l'];A,Z=q['pair'];wa,wz=SZ[A[0]],SZ[Z[0]];o=back(q,1280,720)+t(40,2,1200,120,L[0],'#fff',K,14,0,0,'center')+t(40,134,1200,158,L[-1],Y,'#7a0016',16,0,-3,'center')
+    f=lambda z:min(z[0],400/z[1]);a,b=f(wa),f(wz);a=min(a,470);return o+thing(A,70,308,a,-3)+thing(Z,1280-b-(210 if Z[0] in('chat','ring') else 70 if Z[0] in('bill','site') else 200),308,b,3)+arr(70+a+20,500,1280-b-(210 if Z[0] in('chat','ring') else 70 if Z[0] in('bill','site') else 200)-90,500,w=30,bend=-50)
 T.link=link;T.FSET['link']=['AN,AT','BL,BT','AN,mukta','AN,cata']
 def chpill(q,y):return f'<div style="left:0;top:{y}px;width:1080px;display:flex;justify-content:center"><span style="background:{q["p"]};color:#10101c;font:800 50px/1 Anek,AT;padding:22px 44px;border-radius:60px;box-shadow:0 8px 18px #0008">{Q(q["cat"])}</span></div>'
 BOT=[0]
