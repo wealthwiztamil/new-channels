@@ -1,0 +1,42 @@
+# channel | words in the title or description (regex) | what people search for. Used by tools/meta.py; the title's own words come first.
+fintech | SIP | sip tamil, sip investment tamil, best sip explained tamil
+fintech | Share|Stock|Candle|Chart|Support|Market | share market tamil, stock market for beginners tamil, technical analysis tamil
+fintech | Risk|Asset|Gold|FD|Saving|Investment|Compounding | investment tamil, financial planning tamil, saving vs investment tamil
+fintech | Tax|KYC|Nominee | income tax tamil, kyc tamil
+fintech | V-A|Mutual Fund | nism series v-a tamil, mutual fund distributor exam, mutual fund tamil, amfi arn tamil
+fintech | XV|Research Analyst | nism research analyst tamil, research analyst exam, nism series xv
+fintech | VIII|Derivative|Option|Futures | nism series viii tamil, options trading tamil, equity derivatives tamil
+fintech | NISM | nism exam tamil, nism exam preparation tamil, nism certification, nism syllabus tamil
+gtc | WhatsApp | whatsapp automation tamil, whatsapp business tamil, whatsapp auto reply tamil
+gtc | Instagram | instagram automation tamil, instagram comment to dm, instagram auto dm tamil
+gtc | Agent|Chatbot | ai agent tamil, chatbot tamil, ai agent explained tamil
+gtc | ChatGPT|Claude|Gemini | chatgpt tamil, claude ai tamil, gemini ai tamil, best ai tool tamil
+gtc | Sheet|Bill|Invoice|Attendance|CRM | google sheets tamil, free billing software tamil, crm tamil
+gtc | Website|App | website create tamil, ai website builder tamil, free website tamil
+gtc | n8n|Automation | n8n tamil, automation tamil, business automation tamil
+gtc | YouTube|Shorts | youtube automation tamil, youtube shorts automation
+wallet | Credit | credit score explained, how to improve credit score, fico score, credit utilization
+wallet | Mortgage|House|Home | mortgage explained, 15 vs 30 year mortgage, first time home buyer
+wallet | Life|Term | life insurance explained, term vs whole life insurance, term life insurance
+wallet | Car|Coverage|Collision | car insurance explained, full coverage car insurance, auto insurance
+wallet | Renters|Landlord | renters insurance explained, do i need renters insurance
+wallet | Insurance|Deductible | insurance explained
+wallet | Emergency|Saving|Budget | emergency fund, how to save money, budgeting for beginners
+wallet | Tax|IRA|401 | roth ira explained, 401k for beginners, us taxes explained
+vazhi | குறள்|Thirukkural | thirukkural tamil, thirukkural meaning in tamil, திருக்குறள் விளக்கம், திருக்குறள் பொருள்
+vazhi | Naladiyar|நாலடியார் | naladiyar tamil, நாலடியார் விளக்கம், நாலடியார் பாடல்
+vazhi | Kurunthogai|குறுந்தொகை | kurunthogai tamil, குறுந்தொகை பாடல் விளக்கம், sangam literature tamil, சங்க இலக்கியம்
+vazhi | Purananuru|புறநானூறு | purananuru tamil, புறநானூறு பாடல் விளக்கம், sangam literature tamil, சங்க இலக்கியம்
+nattu | Engine|Clutch|Brake|Gear|Bike|Tyre | how engine works tamil, bike tamil, clutch working tamil, automobile tamil
+nattu | Seed|Tomato|Plant|Tree|Coconut|Earthworm|Leaf|விதை|மரம் | plant science tamil, gardening tamil, farming tamil, terrace garden tamil
+nattu | Fridge|Fan|Motor|AC |Induction|Battery | how it works tamil, home appliances tamil, electrical tamil
+nattu | Arduino|Robot|ESP32|Sensor|LED | arduino tamil, robotics tamil, iot projects tamil
+nattu | . | how it works tamil, science tamil, engineering tamil
+kalam | Mariana|Ocean|Sea|Bloop|Ship|Titanic|Bermuda|கடல்|கப்பல் | ocean mystery tamil, deep sea tamil, unsolved mystery tamil
+kalam | Poompuhar|Kumari|Keeladi | tamil history, ancient tamil civilization, kumari kandam tamil
+kalam | Space|Moon|Mars|Voyager|Apollo|Mangalyaan|ISRO | space facts tamil, isro tamil, space documentary tamil
+kalam | . | mystery tamil, unknown facts tamil, documentary tamil, true story tamil
+gtc | . | ai tools tamil, tech tamil, small business tamil
+wallet | . | personal finance, money tips, financial literacy
+vazhi | . | தமிழ் இலக்கியம், tamil literature
+fintech | . | money mastery, personal finance tamil
