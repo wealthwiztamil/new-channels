@@ -14,6 +14,8 @@ jobs:
       - uses: actions/checkout@v5
       - env: {T: "${{ secrets.OLD_REPO_READ_TOKEN }}", GH_TOKEN: "${{ github.token }}"}
         run: |
+          git config user.name "github-actions[bot]"; git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          python3 tools/again.py > /tmp/re || true; if [ -s /tmp/re ]; then echo "made again:"; cat /tmp/re; python3 tools/save.py "Made again: $(tr '\n' ',' < /tmp/re)" state/work.json; while read c n; do gh workflow run make.yml --ref main -R "$GITHUB_REPOSITORY" -f what="$c $n"; done < /tmp/re; fi
           [ -n "$T" ] || { echo "OLD_REPO_READ_TOKEN is not in Secrets"; exit 1; }
           curl -fsS -H "Authorization: Bearer $T" -H "Accept: application/vnd.github.raw" "https://api.github.com/repos/wealthwiztamil/tamil-shorts/contents/index.json?ref=new-channels-voices" -o /tmp/index.json || { echo "the voice store cannot be read with this key"; exit 1; }
           echo "store: $(python3 -c "import json;print(len(json.load(open('/tmp/index.json'))))") sentences"
