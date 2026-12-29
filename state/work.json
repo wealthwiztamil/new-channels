@@ -1,6 +1,8 @@
 {
  "fintech": {
-  "voice_running": [],
+  "voice_running": [
+   6
+  ],
   "voice_done": [],
   "rendering": [
    5
@@ -84,7 +86,9 @@
   }
  },
  "gtc": {
-  "voice_running": [],
+  "voice_running": [
+   51
+  ],
   "voice_done": [],
   "rendering": [],
   "ready": [],

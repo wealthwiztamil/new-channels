@@ -78,6 +78,27 @@
    "en": false,
    "tries": 0,
    "at": "2026-12-29T20:28+00:00"
+  },
+  {
+   "f": "auto-fintech006a",
+   "tail": "f006a",
+   "en": false,
+   "tries": 0,
+   "at": "2026-12-29T22:18+00:00"
+  },
+  {
+   "f": "auto-fintech006b",
+   "tail": "f006b",
+   "en": false,
+   "tries": 0,
+   "at": "2026-12-29T22:18+00:00"
+  },
+  {
+   "f": "auto-gtc051a",
+   "tail": "g051a",
+   "en": false,
+   "tries": 0,
+   "at": "2026-12-29T22:18+00:00"
   }
  ],
  "wait": [],
