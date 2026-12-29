@@ -119,11 +119,12 @@
  },
  "wallet": {
   "voice_running": [
-   3,
    4
   ],
   "voice_done": [],
-  "rendering": [],
+  "rendering": [
+   3
+  ],
   "ready": [],
   "posted": {
    "1": {
