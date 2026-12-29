@@ -87,15 +87,26 @@ class Eye:
             with s.t.no_grad():F=s.norm(s.m.get_image_features(**s.p(images=[x for _,x in P],return_tensors='pt')))
             for (u,_),f in zip(P,F):s.seen[u]=f
         return [s.seen[u] for u in U]
-BAD=['a woman or a girl','a cartoon or an animation with text','a bird or a pet animal','an empty blurred background']
+BAD=['a woman or a girl','a cartoon or an animation with text','a bird or a pet animal','an empty blurred background','a sheet of music with notes or a musical instrument','a page of printed text in a foreign language','a prayer, a church or a religious book','a party, a wedding or a stage']
+PAPER=re.compile(r'\b(books?|workbooks?|textbooks?|notebooks?|pages?|papers?|documents?|forms?|certificates?|newspapers?|letters?|exam|syllabus|calculator|passbook|statements?|bills?|contracts?|screen|website|app)\b',re.I)
+WRONG='music piano guitar violin song score concert bible quran church mosque temple prayer wedding party christmas halloween casino poker cigarette alcohol beer wine gun soldier protest'.split()
+ADJ=set('a an the of and or with old big huge small tiny little young new blue green red white black brown gold golden deep dark bright warm cold soft calm rough fast slow empty blank neat plain fresh dry wet two three four five six ten many some one single first last low high long short wide open closed close up view aerial top side near far inside outside seen from above very real same half full'.split())
+def shows(p,tags):
+    """the thing the scene is about must stand in the clip's own words: a dung beetle came for a clay piggy bank, a sewing machine for folded silk (29 Dec 16:35)"""
+    h=re.split(r',|\b(?:with|beside|over|on|in|at|under|near|holding|showing|and|against|before|inside|behind|taking|flying|ready|burning|turned)\b',re.sub(r'\b(aerial view|close up|view) of\b','',p.lower()))
+    h=next((x for x in h if [w for w in re.findall(r'[a-z]+',x) if w not in ADJ]),p.lower());H=[w for w in re.findall(r'[a-z]+',h) if w not in ADJ and len(w)>2];T=set(re.findall(r'[a-z]+',tags))
+    n=sum(bool({w,w.rstrip('s'),w+'s',w+'es'}&T) for w in H);return bool(H) and n>=min(2,len(H))
 def choose(eye,c,p,used,old):
     """the two best clips of a scene that really show it"""
+    if PAPER.search(p):return []   # a filmed page can be anything: a music book stood in an exam video (owner, 29 Dec 16:35); our own drawn picture is used
     C={}
     for q in asks(c,p):
         for x in finds(c,q):C.setdefault(x[0],x)
         if len(C)>60:break
     if not C:return []
     if c in('kalam','vazhi'):C={k:x for k,x in C.items() if not any(w in x[3] and w not in p.lower() for w in 'cruise yacht skyscraper traffic smartphone laptop submarine buoy container'.split())}   # nothing modern in old stories
+    C={k:x for k,x in C.items() if not any(w in x[3] and w not in p.lower() for w in WRONG)}
+    C={k:x for k,x in C.items() if shows(p,x[3])}
     if not C:return []
     X=list(C.values())[:80];W=eye.words(['a video of '+clean(p)[:200],'a video of '+clean(p).split(',')[0]]+[b for b in BAD if not (b.startswith('a bird') and re.search('bird|crow|hen|chick|animal|dog|cat|cow|fish',p))]);F=eye.pics([x[2] for x in X]);o=[]
     for x,f in zip(X,F):
