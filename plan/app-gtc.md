@@ -12,3 +12,14 @@
 # Galaxy Tech Corner: what we do and what could be added (study of 28 Dec, sent to the owner; he chooses)
 - Now: websites, apps, CRM/ERP/billing, AI + WhatsApp + Instagram automation, resale of software (Zoho etc.), leads (interior design; land survey), trainings (IoT, robotics, embedded; webinars), college projects.
 - Proposed, in this order: 1 WhatsApp order + bill + follow-up package per trade; 2 GST / e-invoice set-up and yearly care; 3 AI phone answering in Tamil; 4 AI training for the staff of small companies; 5 yearly care (AMC): backup, security, updates; 6 owner dashboard; 7 IoT monitoring (cold room, water tank, power, machine); 8 college projects; 9 a lead business of our own per trade; 10 own courses.
+
+## Partner login (owner, 29 Dec 13:30; noted, not built)
+For partners who get our leads (field survey, interior design and others). Everything inside the one Galaxy Tech Corner app.
+- Each partner company has its own space; no company ever sees another one's data.
+- Two kinds of leads in one list: "from Galaxy" (assigned by us) and "own" (typed in by them). Follow-up, status, notes, overall tracking for both.
+- Persons: company head sees all of the company; each worker has an own login and sees and writes only his own; every row keeps who made it. We see our assigned leads and their status; their own leads only if they allow it.
+- Google Sheet: one sheet for each company, one tab for each login (rows go to the tab of the one who made them). Written in the sheet -> in the app within about a minute, and the other way round. The database is the true place, the sheet is a second door, so a deleted sheet loses nothing.
+- Export at any time: Excel, PDF. Daily backup. Leaving the service: take everything, then deletion.
+- Safety: rules in the database for company and person, not only hidden buttons; log of who changed what; consent of the customers whose data is stored (Indian data protection law, DPDP).
+- Money: free to begin (our leads only), monthly price per company or login for own leads, sheet and reports; to be decided.
+- Order: 1 login, leads, export; 2 heads and workers; 3 sheet both ways; 4 payment.
