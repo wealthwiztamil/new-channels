@@ -1,0 +1,320 @@
+{
+"name": "auto-wallet004a",
+"lines": [
+{
+"id": "wallet004_001",
+"text": "Two people, same age, same health, both buy five hundred thousand dollars of life insurance.",
+"rate": 1
+},
+{
+"id": "wallet004_002",
+"text": "One pays thirty dollars a month. The other pays about three hundred sixty.",
+"rate": 1
+},
+{
+"id": "wallet004_003",
+"text": "Did the second person get ripped off? Not automatically. They bought a completely different machine.",
+"rate": 1
+},
+{
+"id": "wallet004_004",
+"text": "Let's open both machines and see what's inside.",
+"rate": 1
+},
+{
+"id": "wallet004_005",
+"text": "These prices are examples. Yours depend on age, health, and the company.",
+"rate": 1
+},
+{
+"id": "wallet004_007",
+"text": "Start with term life. You pick a period. Ten, twenty, thirty years.",
+"rate": 1
+},
+{
+"id": "wallet004_008",
+"text": "If you die during that period, your family gets the money. Usually free of income tax.",
+"rate": 1
+},
+{
+"id": "wallet004_009",
+"text": "If you outlive it, the policy ends. You get nothing back.",
+"rate": 1
+},
+{
+"id": "wallet004_010",
+"text": "People call that wasted money. But think about an umbrella.",
+"rate": 1
+},
+{
+"id": "wallet004_011",
+"text": "If it never rains, you didn't waste the umbrella. You were covered.",
+"rate": 1
+},
+{
+"id": "wallet004_012",
+"text": "Thirty dollars times twelve is three hundred sixty a year.",
+"rate": 1
+},
+{
+"id": "wallet004_013",
+"text": "Over twenty years, seventy two hundred dollars.",
+"rate": 1
+},
+{
+"id": "wallet004_014",
+"text": "Now whole life. It's built to last your entire life, as long as you keep paying.",
+"rate": 1
+},
+{
+"id": "wallet004_015",
+"text": "And there are two things inside. A death benefit, and a savings part called cash value.",
+"rate": 1
+},
+{
+"id": "wallet004_016",
+"text": "Part of your premium pays for insurance. Part pays the company's costs. The rest builds cash value.",
+"rate": 1
+},
+{
+"id": "wallet004_017",
+"text": "You can borrow against that cash value. But an unpaid loan, plus interest, shrinks what your family receives.",
+"rate": 1
+},
+{
+"id": "wallet004_018",
+"text": "And here's what many buyers find out late. With most policies, when you die, the family gets the death benefit, not both.",
+"rate": 1
+},
+{
+"id": "wallet004_019",
+"text": "Cash value also starts slowly. In the first years, it can be close to zero.",
+"rate": 1
+},
+{
+"id": "wallet004_020",
+"text": "If you cancel early, there may be a surrender charge. You could walk away with less than you paid in.",
+"rate": 1
+},
+{
+"id": "wallet004_021",
+"text": "Let's do the famous comparison. Buy term, and invest the difference.",
+"rate": 1
+},
+{
+"id": "wallet004_022",
+"text": "Whole life, three hundred sixty a month. Term, thirty. The difference is three hundred thirty.",
+"rate": 1
+},
+{
+"id": "wallet004_023",
+"text": "Times twelve, that's three thousand nine hundred sixty dollars a year.",
+"rate": 1
+},
+{
+"id": "wallet004_024",
+"text": "Suppose you invest that every month for twenty years, and average six percent.",
+"rate": 1
+},
+{
+"id": "wallet004_025",
+"text": "You'd have about one hundred fifty two thousand dollars.",
+"rate": 1
+},
+{
+"id": "wallet004_026",
+"text": "You put in seventy nine thousand of that yourself. The rest is growth.",
+"rate": 1
+},
+{
+"id": "wallet004_027",
+"text": "Sounds like an easy win for term. But there's a catch, and it's you.",
+"rate": 1
+},
+{
+"id": "wallet004_028",
+"text": "The math only works if you really invest that three thirty. Every month. For twenty years.",
+"rate": 1
+},
+{
+"id": "wallet004_029",
+"text": "If it quietly turns into takeout and gadgets, term gave you protection, and nothing else.",
+"rate": 1
+},
+{
+"id": "wallet004_030",
+"text": "Also, six percent isn't guaranteed. Markets fall. Whole life grows slower, but parts of it are guaranteed by the insurer.",
+"rate": 1
+},
+{
+"id": "wallet004_031",
+"text": "So who fits which?",
+"rate": 1
+},
+{
+"id": "wallet004_032",
+"text": "Term often fits a need with an end date. Kids at home. Twenty years left on the mortgage.",
+"rate": 1
+},
+{
+"id": "wallet004_033",
+"text": "Permanent coverage can fit a need that never ends. A child with lifelong disabilities. Certain estate plans. A business agreement.",
+"rate": 1
+},
+{
+"id": "wallet004_034",
+"text": "Ask one question. When will nobody depend on my income anymore?",
+"rate": 1
+},
+{
+"id": "wallet004_035",
+"text": "If you can name a year, look at term first. If the honest answer is never, look at permanent options.",
+"rate": 1
+},
+{
+"id": "wallet004_036",
+"text": "Next question. How much coverage? Use one word. DIME.",
+"rate": 1
+},
+{
+"id": "wallet004_037",
+"text": "D, debt. Car loans, cards, student loans. Say, thirty thousand.",
+"rate": 1
+},
+{
+"id": "wallet004_038",
+"text": "I, income. Your salary, times the years your family needs it. Sixty thousand, times ten.",
+"rate": 1
+},
+{
+"id": "wallet004_039",
+"text": "M, mortgage. What's left. Say, two hundred thousand.",
+"rate": 1
+},
+{
+"id": "wallet004_040",
+"text": "E, education. Say, one hundred thousand.",
+"rate": 1
+},
+{
+"id": "wallet004_041",
+"text": "Add it up. Nine hundred thirty thousand.",
+"rate": 1
+},
+{
+"id": "wallet004_042",
+"text": "Now subtract what you already have. Savings of fifty thousand, and work coverage of one hundred twenty.",
+"rate": 1
+},
+{
+"id": "wallet004_043",
+"text": "That leaves seven hundred sixty thousand.",
+"rate": 1
+},
+{
+"id": "wallet004_044",
+"text": "It's an estimate, not a rule. But it beats picking a round number because it sounds nice.",
+"rate": 1
+},
+{
+"id": "wallet004_045",
+"text": "What about the free coverage from your job? Nice to have. Risky to rely on.",
+"rate": 1
+},
+{
+"id": "wallet004_046",
+"text": "It's often only one or two times your salary. And it usually ends when the job ends.",
+"rate": 1
+},
+{
+"id": "wallet004_047",
+"text": "How long should the term be? Match it to the last bill, not to a round number.",
+"rate": 1
+},
+{
+"id": "wallet004_048",
+"text": "Your youngest is three. You want coverage until they turn twenty three. That's twenty years.",
+"rate": 1
+},
+{
+"id": "wallet004_049",
+"text": "But the mortgage has twenty six years left. So twenty years leaves a six year hole.",
+"rate": 1
+},
+{
+"id": "wallet004_050",
+"text": "You could buy thirty years. Or stack two policies.",
+"rate": 1
+},
+{
+"id": "wallet004_051",
+"text": "Stacking means, say, five hundred thousand for twenty years, plus two hundred fifty thousand for thirty.",
+"rate": 1
+},
+{
+"id": "wallet004_052",
+"text": "You're covered most when your family needs you most, and you stop paying for what you no longer need.",
+"rate": 1
+},
+{
+"id": "wallet004_053",
+"text": "And buying younger is usually cheaper, because the price is based on your age and health on day one.",
+"rate": 1
+},
+{
+"id": "wallet004_054",
+"text": "One feature to look for. Convertible term.",
+"rate": 1
+},
+{
+"id": "wallet004_055",
+"text": "It lets you switch some or all of your term policy to permanent coverage later, with no new medical exam.",
+"rate": 1
+},
+{
+"id": "wallet004_056",
+"text": "If your health changes, that option can be worth a lot. Check the deadline for using it.",
+"rate": 1
+},
+{
+"id": "wallet004_057",
+"text": "Three traps before you sign.",
+"rate": 1
+},
+{
+"id": "wallet004_058",
+"text": "One. Hiding a health condition to get a lower price. In the first two years, the insurer can review the application and may deny the claim.",
+"rate": 1
+},
+{
+"id": "wallet004_059",
+"text": "Two. Canceling the old policy before the new one is active. That gap is when life happens.",
+"rate": 1
+},
+{
+"id": "wallet004_060",
+"text": "Three. Not asking about commission. Permanent policies often pay the seller much more. That doesn't make them bad. It makes the question fair.",
+"rate": 1
+},
+{
+"id": "wallet004_061",
+"text": "Most states also give you a free look period, often ten days or more, to return a new policy for a refund.",
+"rate": 1
+},
+{
+"id": "wallet004_062",
+"text": "So, term is an umbrella. Whole life is an umbrella attached to a safe.",
+"rate": 1
+},
+{
+"id": "wallet004_063",
+"text": "The safe isn't free. Just know what you're paying for it, and why.",
+"rate": 1
+},
+{
+"id": "wallet004_065",
+"text": "Which one do you have? Term, whole, or not sure? One word in the comments.",
+"rate": 1
+}
+]
+}
