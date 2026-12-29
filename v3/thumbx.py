@@ -18,7 +18,7 @@ def rough(x,y,w,h,c,rot=0,seed=1,j=11):
     return f'<svg style="left:{x}px;top:{y}px;transform:rotate({rot}deg);filter:drop-shadow(0 8px 6px #0009)" width="{w}" height="{h}" overflow="visible"><polygon points="{" ".join(f"{a:.0f},{b:.0f}" for a,b in P)}" fill="{c}"/></svg>'
 def cut(n,x,y,h,rim='#fff',glow='#0000',w=6,flip=False,br=1.06):
     d=' '.join(f'drop-shadow({a}px {b}px 0 {rim})' for a,b in((w,0),(-w,0),(0,w),(0,-w))) if w else ''
-    n=n if n.startswith('/') else f'cut/{n}.png'
+    n=n if n.startswith('/') or n.endswith('.png') else f'cut/{n}.png'
     return f'<img src="{uri(n)}" style="left:{x}px;top:{y}px;height:{h}px;{"transform:scaleX(-1);" if flip else ""}filter:brightness({br}) contrast(1.1) saturate(1.2) {d} drop-shadow(0 0 26px {glow})">'
 def pic(f,ex='',fl=''):return f'<img src="{uri(f)}" style="left:0;top:0;width:1280px;height:720px;object-fit:cover;filter:{fl or "none"};{ex}">'
 def arrow(P,c,w=16,glow='#0000',dash=''):
@@ -35,8 +35,8 @@ def pill(x,y,w,h,s,bg,c,rot=0,ex=''):return box(x,y,w,h,bg,rot,h/2.6,ex or 'bord
 V='linear-gradient(0deg,#0009,#0000 45%)'
 def money(q):
     L=q['l'];a,b=q.get('grad',['#0a1c4a','#02040c']);up=q.get('up',False);o=f'<div style="inset:0;background:radial-gradient(circle at 72% 40%,{a},{b})"></div>'
-    if q.get('bg'):o+=pic(q['bg'],'opacity:.5','saturate(1.3)')
-    o+=candles(560,250 if not up else 430,560,up,q.get('seed',3))+''.join(ic(*z) for z in q.get('icons',[]))+cut(q['cut'],q.get('cx',820),q.get('cy',110),q.get('ch',640),q.get('rim','#fff'),q.get('glow','#ff8a00'),flip=q.get('flip',False),br=q.get('br',1.1))
+    if q.get('shot'):o+=f'<div style="left:640px;top:0;width:640px;height:720px;overflow:hidden;clip-path:polygon(18% 0,100% 0,100% 100%,0 100%)"><img src="{uri(q["shot"])}" style="left:0;top:0;width:100%;height:100%;object-fit:cover;object-position:{q.get("pos","60% 50%")};filter:saturate(1.45) contrast(1.1) brightness(1.1)"></div>'
+    o+=candles(560,250 if not up else 430,560,up,q.get('seed',3))+''.join(ic(*z) for z in q.get('icons',[]))+('' if not q.get('cut') else cut(q['cut'],q.get('cx',820),q.get('cy',110),q.get('ch',640),q.get('rim','#fff'),q.get('glow','#ff8a00'),flip=q.get('flip',False),br=q.get('br',1.1)))
     o+=t(36,18,700,150,L[0],'linear-gradient(180deg,#fff27a,#ffc400 60%,#ff9500)','#0b0b14',16,-2,-8)
     o+=rough(16,176,690,186,'linear' and '#e0121b',-2,5)+t(44,188,630,160,L[1],'#fff','#5a0006',10,-2,-8)
     o+=rough(24,376,730,190,'#ffd60a',-1,9,7)+t(50,388,680,166,L[2],'linear-gradient(180deg,#e0121b,#8d0007)','#fff',12,-1,-6,sh='none')
@@ -51,18 +51,20 @@ def money2(q):
     o+=t(40,8,600,150,L[0],'#fff','#00230f',18,-2,-6)+rough(650,14,600,160,'#ffd60a',2,4,8)+t(676,22,548,142,L[1],'linear-gradient(180deg,#e0121b,#8d0007)','#fff',12,2,-6,'center',sh='none')
     return o+pill(24,612,420,82,q['pill'],'#04240f','#ffd60a',0)
 def neon(q):
-    L=q['l'];o='<div style="inset:0;background:linear-gradient(120deg,#2a00a8,#6a00d9 45%,#ff1f8f)"></div><div style="inset:0;background-image:linear-gradient(#ffffff14 2px,#0000 2px),linear-gradient(90deg,#ffffff14 2px,#0000 2px);background-size:64px 64px"></div><div style="inset:0;background:radial-gradient(circle at 50% 62%,#00e5ff88,#0000 42%)"></div>'
-    B=q['chat'];ph='<div style="left:70px;top:212px;width:330px;height:560px;border-radius:44px;background:#0b0f1a;border:9px solid #dff9ff;box-shadow:0 0 46px #00e5ff;transform:rotate(-6deg);overflow:hidden"><div style="left:0;top:0;width:100%;height:70px;background:#0b7d5c"></div><div style="left:22px;top:18px;width:36px;height:36px;border-radius:50%;background:#fff"></div>'
+    L=q['l'];o='<div style="inset:0;background:'+q.get('grad','linear-gradient(120deg,#2a00a8,#6a00d9 45%,#ff1f8f)')+'"></div><div style="inset:0;background-image:linear-gradient(#ffffff14 2px,#0000 2px),linear-gradient(90deg,#ffffff14 2px,#0000 2px);background-size:64px 64px"></div><div style="inset:0;background:radial-gradient(circle at 50% 62%,#00e5ff88,#0000 42%)"></div>'
+    B=q.get('chat') or ['',''];ph='<div style="left:70px;top:212px;width:330px;height:560px;border-radius:44px;background:#0b0f1a;border:9px solid #dff9ff;box-shadow:0 0 46px #00e5ff;transform:rotate(-6deg);overflow:hidden"><div style="left:0;top:0;width:100%;height:70px;background:#0b7d5c"></div><div style="left:22px;top:18px;width:36px;height:36px;border-radius:50%;background:#fff"></div>'
     ph+=t(76,14,180,42,B[0],'#fff','#0000',0,sh='none')
     for i,s in enumerate(B[1:]):me=i%2;ph+=box(20 if not me else 74,98+i*112,238,90,'#fff' if not me else '#c9ffb0',0,20)+t((20 if not me else 74)+16,98+i*112+14,206,62,s,'#101418','#0000',0,sh='none',al='center')
-    o+=ph+'</div>'+cut(q['cut'],q.get('cx',470),q.get('cy',214),q.get('ch',520),'#fff','#00e5ff',7,br=1.2)
+    if q.get('shot'):ph=f'<div style="left:44px;top:300px;width:{q.get("sw",640)}px;height:300px;border-radius:34px;overflow:hidden;border:9px solid #00f0ff;box-shadow:0 0 46px #00e5ff;transform:rotate(-3deg)"><img src="{uri(q["shot"])}" style="left:0;top:0;width:100%;height:100%;object-fit:cover;filter:saturate(1.4) brightness(1.15)">'
+    o+=ph+'</div>'+('' if not q.get('cut') else cut(q['cut'],q.get('cx',470),q.get('cy',214),q.get('ch',520),'#fff','#00e5ff',7,br=1.2))
     o+=t(30,10,q.get('w0',760),130,L[0],'#fff','#12004d',18,-2,-6)+box(560,120,690,150,'#0b0f1a',-2,26,'border:7px solid #00f0ff;box-shadow:0 0 40px #00f0ff,inset 0 0 30px #00f0ff66')+t(590,130,630,130,L[1],'linear-gradient(180deg,#f5ff5a,#5dff8a)','#0000',0,-2,-6,'center',sh='none')
     o+=''.join(ic(*z) for z in q.get('icons',[]))
     if q.get('side'):o+=rough(926,330,330,120,'#ff2d55',4,8)+t(948,342,286,96,q['side'],'#fff','#0000',0,4,0,'center',sh='none')
     return o+pill(400,622,650,78,q['pill'],'#ffe600','#1a0050',0,'border:5px solid #1a0050;box-shadow:0 8px 14px #0008')
 def dollar(q):
-    L=q['l'];o=rays(860,380,'#ffd91a','#ffcc00',20)+'<div style="inset:0;background:radial-gradient(circle at 68% 55%,#fff9,#0000 40%)"></div>'
-    o+=cut(q['cut'],q.get('cx',690),q.get('cy',60),q.get('ch',670),'#fff','#0000',10,br=q.get('br',1.5))+t(40,26,640,130,L[0],'#111','#fff',14,sh='none')+box(30,170,690,220,'#0a7a3b',-2,18,'box-shadow:0 14px 0 #064a24')+t(60,184,630,190,L[1],'#fff','#0000',0,-2,0,'center',sh='0 6px 0 #0006')+t(44,404,560,120,L[2],'#d90416','#fff',14,sh='none')
+    L=q['l'];o=rays(860,380,*q.get('rays',['#ffd91a','#ffcc00']),20)+'<div style="inset:0;background:radial-gradient(circle at 68% 55%,#fff9,#0000 40%)"></div>'
+    if q.get('shot'):o+=f'<div style="left:640px;top:250px;width:600px;height:400px;border-radius:24px;overflow:hidden;border:12px solid #fff;box-shadow:0 14px 0 #0003;transform:rotate(3deg)"><img src="{uri(q["shot"])}" style="left:0;top:0;width:100%;height:100%;object-fit:cover;filter:saturate(1.3) brightness(1.15)"></div>'
+    o+=('' if not q.get('cut') else cut(q['cut'],q.get('cx',690),q.get('cy',60),q.get('ch',670),'#fff','#0000',10,br=q.get('br',1.5)))+t(40,26,640,130,L[0],'#111','#fff',14,sh='none')+box(30,170,690,220,'#0a7a3b',-2,18,'box-shadow:0 14px 0 #064a24')+t(60,184,630,190,L[1],'#fff','#0000',0,-2,0,'center',sh='0 6px 0 #0006')+t(44,404,560,120,L[2],'#d90416','#fff',14,sh='none')
     G=q.get('gauge')
     if G:
         a=math.pi*(1-(G[0]-300)/550);cx,cy=1120,196;o+=box(970,46,300,226,'#fff',4,24,'border:7px solid #111;box-shadow:0 12px 0 #0004')+'<svg width="1280" height="720" style="left:0;top:0"><g transform="rotate(4 1120 155)">'+''.join(f'<path d="M{cx+105*math.cos(math.pi*(1-i/5)):.0f} {cy-105*math.sin(math.pi*(1-i/5)):.0f} A105 105 0 0 1 {cx+105*math.cos(math.pi*(1-(i+.93)/5)):.0f} {cy-105*math.sin(math.pi*(1-(i+.93)/5)):.0f}" stroke="{c}" stroke-width="30" fill="none"/>' for i,c in enumerate(('#e0121b','#ff7a00','#ffc400','#8bd100','#0aa64a')))+f'<line x1="{cx}" y1="{cy}" x2="{cx+82*math.cos(a):.0f}" y2="{cy-82*math.sin(a):.0f}" stroke="#111" stroke-width="11" stroke-linecap="round"/><circle cx="{cx}" cy="{cy}" r="15" fill="#111"/></g></svg>'+t(1010,222,220,36,G[1],'#111','#0000',0,4,0,'center',sh='none')
@@ -82,7 +84,8 @@ def leaf(q):
 def lab(q):
     L=q['l'];c=q.get('c',['#0b4fb3','#062a66']);o=f'<div style="inset:0;background:radial-gradient(circle at 50% 55%,{c[0]},{c[1]})"></div><div style="inset:0;background-image:linear-gradient(#ffffff22 1px,#0000 1px),linear-gradient(90deg,#ffffff22 1px,#0000 1px),linear-gradient(#ffffff33 2px,#0000 2px),linear-gradient(90deg,#ffffff33 2px,#0000 2px);background-size:32px 32px,32px 32px,160px 160px,160px 160px"></div>'
     o+='<div style="left:0;top:0;width:1280px;height:150px;background:#ffd60a"></div><div style="left:0;top:150px;width:1280px;height:26px;background:repeating-linear-gradient(-45deg,#111 0 26px,#ffd60a 26px 52px)"></div>'+t(30,8,1220,132,L[0],'#111','#0000',0,0,0,'center','B',sh='none')
-    for z in q['cuts']:o+=cut(z[0],z[1],z[2],z[3],'#fff','#9fe8ff',7,br=z[4] if len(z)>4 else 1.15)
+    if q.get('shot'):o+=f'<div style="left:330px;top:206px;width:900px;height:480px;border-radius:26px;overflow:hidden;border:10px solid #fff;box-shadow:0 0 40px #9fe8ff;transform:rotate(2deg)"><img src="{uri(q["shot"])}" style="left:0;top:0;width:100%;height:100%;object-fit:cover;filter:saturate(1.4) brightness(1.12)"></div>'
+    for z in q.get('cuts',[]):o+=cut(z[0],z[1],z[2],z[3],'#fff','#9fe8ff',7,br=z[4] if len(z)>4 else 1.15)
     for x,y,a,b,s in q.get('marks',[]):o+=f'<svg width="1280" height="720" style="left:0;top:0"><line x1="{x}" y1="{y}" x2="{a}" y2="{b}" stroke="#ffd60a" stroke-width="7"/><circle cx="{a}" cy="{b}" r="15" fill="#ff2d2d" stroke="#fff" stroke-width="6"/></svg>'+box(x-120,y-42,240,84,'#fff',0,18,'border:6px solid #ffd60a;box-shadow:0 8px 14px #0008')+t(x-102,y-32,204,62,s,'#d0111b','#0000',0,0,0,'center','B',sh='none')
     if q.get('eq'):o+=arrow(q['eq'],'#ff5a00',26)
     return o+(rough(q.get('rx',30),q.get('ry',540),q.get('rw',760),150,'#ff5a00',-2,6,9)+t(q.get('rx',30)+28,q.get('ry',540)+10,q.get('rw',760)-56,128,L[1],'#fff','#5a1e00',12,-2,-5,'center','B'))
@@ -103,4 +106,15 @@ def draw(S,out):
         b=p.chromium.launch();g=b.new_page(viewport=dict(width=1280,height=720))
         for k,q in S.items():g.set_content(page(q));g.wait_for_function("document.title=='ok'",timeout=60000);g.wait_for_timeout(150);g.screenshot(path=out(k),type='jpeg',quality=93);print('drawn',k)
         b.close()
+def auto(c,n,L,pill,shot,cutout=None):
+    """a design for a number without a spec of its own: the channel's style, colours and arrangement change with the number"""
+    L=[x for x in L if x];k=n%3;w=lambda x:[' '.join(x.split()[:max(1,len(x.split())//2)]),' '.join(x.split()[max(1,len(x.split())//2):])]
+    pc=dict(cut=cutout) if cutout else dict(shot=shot)
+    if c=='fintech':
+        return dict(style='money',l=[pill,L[0],L[-1]],pill='தமிழ்ல முழு விளக்கம்',grad=[['#0a1c4a','#02040c'],['#4a0a2e','#0a0208'],['#06402a','#010a06']][k],up=k!=1,cx=690,cy=120,ch=600,seed=n,**pc)
+    if c=='gtc':return dict(style='neon',l=[L[0],L[-1]],pill=pill,grad=['linear-gradient(120deg,#2a00a8,#6a00d9 45%,#ff1f8f)','linear-gradient(120deg,#003b8f,#0073ff 50%,#00d9a6)','linear-gradient(120deg,#5a0060,#d6008f 50%,#ff8a00)'][k],cx=700,cy=270,ch=440,shot=shot,**(dict(cut=cutout) if cutout else dict(sw=1180)))
+    if c=='wallet':a=L if len(L)>2 else [L[0],L[-1],pill];return dict(style='dollar',l=a[:3],pill='WATCH BEFORE YOU SIGN' if len(L)<3 else pill,rays=[['#ffd91a','#ffcc00'],['#7de8c3','#5fd9b0'],['#ffb09c','#ff9a82']][k],cx=640,cy=70,ch=650,br=1.2,**pc)
+    if c=='vazhi':return dict(style='leaf',side='full',l=[L[0],L[-1]],pill=pill,bg=shot,py=580)
+    if c=='nattu':return dict(style='lab',l=[L[0],L[-1]],c=[['#0b4fb3','#062a66'],['#0f8f4a','#04401f'],['#7a1fb8','#33065a']][k],rx=30,ry=550,rw=700,**(dict(cuts=[[cutout,430,200,480]]) if cutout else dict(shot=shot)))
+    return dict(style='case',l=[L[0],L[-1]],pill=pill,bg=shot,ex='transform:scaleX(-1)' if k==1 else '')
 if __name__=='__main__':S=json.load(open(sys.argv[1]));draw({sys.argv[2]:S[sys.argv[2]]},lambda k:sys.argv[3])
