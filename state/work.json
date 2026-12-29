@@ -70,9 +70,12 @@
       "reel": "older-buffer"
      }
     ],
-    "yt": "Z8f2gZoHcr4",
+    "yt": "VnQVdxEgb0M",
     "key": "fintech_004",
-    "private": true
+    "private": true,
+    "old": [
+     "Z8f2gZoHcr4"
+    ]
    }
   },
   "failed": []
