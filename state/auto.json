@@ -82,14 +82,14 @@
    "f": "auto-fintech007a",
    "tail": "f007a",
    "en": false,
-   "tries": 0,
+   "tries": 1,
    "at": "2026-12-30T07:52+00:00"
   },
   {
    "f": "auto-fintech007b",
    "tail": "f007b",
    "en": false,
-   "tries": 0,
+   "tries": 1,
    "at": "2026-12-30T07:52+00:00"
   },
   {
