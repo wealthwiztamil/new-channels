@@ -205,7 +205,8 @@
  },
  "wallet": {
   "voice_running": [
-   6
+   6,
+   7
   ],
   "voice_done": [],
   "rendering": [],
@@ -274,7 +275,8 @@
  },
  "vazhi": {
   "voice_running": [
-   6
+   6,
+   7
   ],
   "voice_done": [],
   "rendering": [],

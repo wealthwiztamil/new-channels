@@ -1,0 +1,320 @@
+{
+"name": "auto-wallet007a",
+"lines": [
+{
+"id": "wallet007_001",
+"text": "There's a kitchen fire in your building. Nobody is hurt. The landlord has insurance.",
+"rate": 1
+},
+{
+"id": "wallet007_002",
+"text": "The walls get rebuilt. The roof gets rebuilt.",
+"rate": 1
+},
+{
+"id": "wallet007_003",
+"text": "Your laptop, your bed, your clothes? That bill is yours.",
+"rate": 1
+},
+{
+"id": "wallet007_004",
+"text": "The landlord's policy covers the building. Not the life inside it.",
+"rate": 1
+},
+{
+"id": "wallet007_005",
+"text": "And the fix often costs less than a couple of pizzas a month.",
+"rate": 1
+},
+{
+"id": "wallet007_007",
+"text": "People say, I don't own anything worth insuring. Let's test that.",
+"rate": 1
+},
+{
+"id": "wallet007_008",
+"text": "Walk through one apartment with me. Phone and laptop, two thousand.",
+"rate": 1
+},
+{
+"id": "wallet007_009",
+"text": "Bed and sofa, two thousand.",
+"rate": 1
+},
+{
+"id": "wallet007_010",
+"text": "Clothes and shoes, three thousand. Yes, all of them.",
+"rate": 1
+},
+{
+"id": "wallet007_011",
+"text": "Television, kitchen stuff, a bike. Another two thousand.",
+"rate": 1
+},
+{
+"id": "wallet007_012",
+"text": "That's nine thousand dollars. And we haven't opened a closet.",
+"rate": 1
+},
+{
+"id": "wallet007_013",
+"text": "Could you replace all of it next week, in cash?",
+"rate": 1
+},
+{
+"id": "wallet007_014",
+"text": "So what do you get? Three main protections.",
+"rate": 1
+},
+{
+"id": "wallet007_015",
+"text": "Number one, personal property. Your things, after fire, theft, smoke, and certain kinds of water damage.",
+"rate": 1
+},
+{
+"id": "wallet007_016",
+"text": "It usually follows you. A bag stolen from a coffee shop can count too.",
+"rate": 1
+},
+{
+"id": "wallet007_017",
+"text": "Number two, liability. This is the quiet hero.",
+"rate": 1
+},
+{
+"id": "wallet007_018",
+"text": "Your bathtub overflows and ruins the apartment below. Or a guest trips and breaks a wrist.",
+"rate": 1
+},
+{
+"id": "wallet007_019",
+"text": "Liability can help with their costs, and your legal defense. Many policies start at one hundred thousand dollars.",
+"rate": 1
+},
+{
+"id": "wallet007_020",
+"text": "Number three, loss of use. If your place can't be lived in, it helps with a hotel and extra food costs.",
+"rate": 1
+},
+{
+"id": "wallet007_021",
+"text": "Three weeks at one hundred twenty a night is twenty five hundred twenty dollars.",
+"rate": 1
+},
+{
+"id": "wallet007_022",
+"text": "Now the price. As an example, say fifteen dollars a month.",
+"rate": 1
+},
+{
+"id": "wallet007_023",
+"text": "That's one hundred eighty a year.",
+"rate": 1
+},
+{
+"id": "wallet007_024",
+"text": "Our nine thousand dollars of stuff, divided by one eighty, is fifty.",
+"rate": 1
+},
+{
+"id": "wallet007_025",
+"text": "You could pay for fifty years before it cost you what one bad night can.",
+"rate": 1
+},
+{
+"id": "wallet007_026",
+"text": "But there's one phrase on the policy that decides whether you'll be happy.",
+"rate": 1
+},
+{
+"id": "wallet007_027",
+"text": "Actual cash value, or replacement cost.",
+"rate": 1
+},
+{
+"id": "wallet007_028",
+"text": "Your television cost eight hundred, five years ago.",
+"rate": 1
+},
+{
+"id": "wallet007_029",
+"text": "With actual cash value, they subtract age and wear. You might get two hundred.",
+"rate": 1
+},
+{
+"id": "wallet007_030",
+"text": "With replacement cost, you can get what a similar new one costs today.",
+"rate": 1
+},
+{
+"id": "wallet007_031",
+"text": "Across an apartment, that's the difference between starting over, and starting over with a folding chair.",
+"rate": 1
+},
+{
+"id": "wallet007_032",
+"text": "Replacement cost adds a little to the premium. Always ask for both prices.",
+"rate": 1
+},
+{
+"id": "wallet007_033",
+"text": "Now, the limits people miss.",
+"rate": 1
+},
+{
+"id": "wallet007_034",
+"text": "One. Valuables. Jewelry often has a low theft limit, sometimes around fifteen hundred dollars.",
+"rate": 1
+},
+{
+"id": "wallet007_035",
+"text": "If your ring is worth five thousand, ask about scheduling it separately.",
+"rate": 1
+},
+{
+"id": "wallet007_036",
+"text": "Two. Floods. A standard policy usually excludes them. Same with earthquakes.",
+"rate": 1
+},
+{
+"id": "wallet007_037",
+"text": "If you live low, near water, or in a basement, ask about separate flood coverage.",
+"rate": 1
+},
+{
+"id": "wallet007_038",
+"text": "Three. Roommates. Your policy doesn't automatically cover them.",
+"rate": 1
+},
+{
+"id": "wallet007_039",
+"text": "And the deductible works the same way as on your car.",
+"rate": 1
+},
+{
+"id": "wallet007_040",
+"text": "A nine hundred dollar theft, with a five hundred deductible, pays four hundred.",
+"rate": 1
+},
+{
+"id": "wallet007_041",
+"text": "With a one thousand deductible, it pays nothing.",
+"rate": 1
+},
+{
+"id": "wallet007_042",
+"text": "Because the premium is already small, a huge deductible may not save you much. Compare the two prices.",
+"rate": 1
+},
+{
+"id": "wallet007_043",
+"text": "Now the free part. The ten minute home inventory.",
+"rate": 1
+},
+{
+"id": "wallet007_044",
+"text": "After a fire, you'll be asked to list everything you owned. From memory. On your worst day.",
+"rate": 1
+},
+{
+"id": "wallet007_045",
+"text": "So do it today, the easy way.",
+"rate": 1
+},
+{
+"id": "wallet007_046",
+"text": "Step one. Open your phone camera, and record a slow walk through every room.",
+"rate": 1
+},
+{
+"id": "wallet007_047",
+"text": "Step two. Open the drawers and closets. Say the brands out loud.",
+"rate": 1
+},
+{
+"id": "wallet007_048",
+"text": "Step three. Film the serial numbers on your electronics.",
+"rate": 1
+},
+{
+"id": "wallet007_049",
+"text": "Step four. Save it somewhere that isn't inside your apartment. Cloud storage, or email it to yourself.",
+"rate": 1
+},
+{
+"id": "wallet007_050",
+"text": "A video on a laptop that burned is not a backup.",
+"rate": 1
+},
+{
+"id": "wallet007_051",
+"text": "And if the bad night does come, the order matters.",
+"rate": 1
+},
+{
+"id": "wallet007_052",
+"text": "First, safety. Then call the police for a theft, or the fire department for a fire. You'll want that report number.",
+"rate": 1
+},
+{
+"id": "wallet007_053",
+"text": "Second, take photos before you clean up.",
+"rate": 1
+},
+{
+"id": "wallet007_054",
+"text": "Third, stop the damage from growing. Move things away from water. Keep receipts for anything you buy.",
+"rate": 1
+},
+{
+"id": "wallet007_055",
+"text": "Fourth, call the insurer quickly, and write down who you spoke to, and when.",
+"rate": 1
+},
+{
+"id": "wallet007_056",
+"text": "Don't throw damaged things away until they've been seen, or you've been told it's fine.",
+"rate": 1
+},
+{
+"id": "wallet007_057",
+"text": "And for a small loss, do the math first. A claim that pays one hundred dollars may not be worth having on your record.",
+"rate": 1
+},
+{
+"id": "wallet007_058",
+"text": "One last money move. If you have car insurance, ask what happens when you add renters to the same company.",
+"rate": 1
+},
+{
+"id": "wallet007_059",
+"text": "Suppose your car policy is eighteen hundred, and the bundle discount is five percent.",
+"rate": 1
+},
+{
+"id": "wallet007_060",
+"text": "Ninety back, on a policy that costs one eighty. Now it's ninety a year.",
+"rate": 1
+},
+{
+"id": "wallet007_061",
+"text": "Discounts differ, so get the number in writing.",
+"rate": 1
+},
+{
+"id": "wallet007_062",
+"text": "Let's lock it in. The landlord insures the walls. You insure the life inside.",
+"rate": 1
+},
+{
+"id": "wallet007_063",
+"text": "Ask for replacement cost. Check the limits. Film your home.",
+"rate": 1
+},
+{
+"id": "wallet007_066",
+"text": "Do you rent, and do you have a policy? Yes or no, in the comments.",
+"rate": 1
+}
+]
+}
