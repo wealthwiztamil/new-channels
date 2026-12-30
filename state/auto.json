@@ -116,14 +116,6 @@
    "at": "2026-12-30T11:26+00:00"
   },
   {
-   "f": "auto-nattu007a",
-   "tail": "n007a",
-   "en": false,
-   "tries": 1,
-   "at": "2026-12-30T12:25+00:00",
-   "gpu": 1
-  },
-  {
    "f": "auto-nattu007b",
    "tail": "n007b",
    "en": false,
