@@ -52,6 +52,13 @@ def num(s):
     m=re.findall(r'(?<![\w.])[₹$]?−?\d[\d,]*(?:\.\d+)?%?(?:\s(?:Lakhs?|Crores?|Million|Billion|Trillion|AM|PM|km|kg|Years?|Months?|Days?|Weeks?|Hours?|Minutes?|Seconds?|லட்சம்|கோடி|வருஷம்|நாள்)(?!\w))?(?![\w])',s);m=[x.rstrip(',') for x in m if x];return m[-1] if len(m)==1 else ''
 def lakh(n):
     t=str(n);return t if len(t)<4 else ','.join(re.findall(r'\d{1,2}(?=(?:\d\d)*$)',t[:-3]))+','+t[-3:]
+def chain(e):
+    """can a simple calculator do it key by key? No brackets, no powers, and the row from left to right gives the right answer (100+5*2 does not)"""
+    l=e.replace(' ','').split('=')[0]
+    if not re.fullmatch(r'\d*\.?\d+(?:[-+*/]\d*\.?\d+)*',l):return False
+    x=None
+    for o,n in re.findall(r'(^|[-+*/])(\d*\.?\d+)',l):x=float(n) if x is None else eval(f'{x!r}{o}{n}')
+    return abs(x-eval(l))<1e-6*max(1,abs(x))
 def calc(v,s):
     e=v[5:].replace(' ','');e=e.replace('**','^').replace('*','×').replace('/','÷').replace('-','−')
     if '=' not in e:return None
@@ -221,6 +228,7 @@ def build(k):
                 last=i;continue
             if v.startswith('calc:') and (q:=calc(v,sh)):
                 nc+=1;fo=FO.get(v[5:].replace(' ',''));cs=[5,1,5,3,2][(num0+nc)%5] if fo else [0,3,5,1,2,4][(num0+nc)%6]
+                if cs==0 and not chain(v[5:]):cs=[3,1,2,4][(num0+nc)%4]   # the calculator with keys only for a plain row of keys
                 if fo:q['w'][1]['f']=fo
                 S[i]=dict(nh=cs==5,h='' if cs==5 else star(sh if '=' not in sh else ("Let's do the math" if ch=='wallet' else sh.split('=')[0].strip())),**{'w':q['w'],'keys':q['keys'],'cs':cs});last=i;continue
             lm=re.match(r'list:(\d+)',v);ln=int(lm[1]) if lm else 0
