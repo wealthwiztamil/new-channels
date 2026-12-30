@@ -86,14 +86,6 @@
    "at": "2026-12-30T01:47+00:00"
   },
   {
-   "f": "auto-vazhi006a",
-   "tail": "v006a",
-   "en": false,
-   "tries": 3,
-   "at": "2026-12-30T03:29+00:00",
-   "gpu": 1
-  },
-  {
    "f": "auto-nattu006a",
    "tail": "n006a",
    "en": false,
@@ -106,14 +98,6 @@
    "en": false,
    "tries": 0,
    "at": "2026-12-30T04:39+00:00"
-  },
-  {
-   "f": "auto-kalam006a",
-   "tail": "k006a",
-   "en": false,
-   "tries": 1,
-   "at": "2026-12-30T06:37+00:00",
-   "gpu": 1
   },
   {
    "f": "auto-fintech007a",
@@ -138,7 +122,17 @@
    "gpu": 1
   }
  ],
- "wait": [],
+ "wait": [
+  {
+   "f": "auto-vazhi006a",
+   "tail": "v006a",
+   "en": false,
+   "tries": 4,
+   "at": "2026-12-30T03:29+00:00",
+   "gpu": 0,
+   "again": 1
+  }
+ ],
  "gpulog": [
   {
    "at": "2026-12-28T11:36+00:00",
