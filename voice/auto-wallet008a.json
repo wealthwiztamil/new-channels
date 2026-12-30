@@ -1,0 +1,345 @@
+{
+"name": "auto-wallet008a",
+"lines": [
+{
+"id": "wallet008_001",
+"text": "Walk past a bank window. The savings poster says four percent, A P Y.",
+"rate": 1
+},
+{
+"id": "wallet008_002",
+"text": "The credit card poster says twenty two percent, A P R.",
+"rate": 1
+},
+{
+"id": "wallet008_003",
+"text": "Why two different labels? Because the bank wants one number to look big, and the other to look small.",
+"rate": 1
+},
+{
+"id": "wallet008_004",
+"text": "In that card's own language, your real yearly cost isn't twenty two.",
+"rate": 1
+},
+{
+"id": "wallet008_005",
+"text": "It's about twenty four point six.",
+"rate": 1
+},
+{
+"id": "wallet008_006",
+"text": "Same card, same math. Just an honest label.",
+"rate": 1
+},
+{
+"id": "wallet008_008",
+"text": "Let's decode the letters.",
+"rate": 1
+},
+{
+"id": "wallet008_009",
+"text": "A P R. Annual percentage rate. Think R, for rate. The simple yearly rate.",
+"rate": 1
+},
+{
+"id": "wallet008_010",
+"text": "A P Y. Annual percentage yield. Think Y, for what you'd really see at year end.",
+"rate": 1
+},
+{
+"id": "wallet008_011",
+"text": "The difference is one thing. Compounding.",
+"rate": 1
+},
+{
+"id": "wallet008_012",
+"text": "Interest, earning interest. Or interest, being charged on interest.",
+"rate": 1
+},
+{
+"id": "wallet008_013",
+"text": "Let's build it slowly. One hundred dollars, twelve percent a year.",
+"rate": 1
+},
+{
+"id": "wallet008_014",
+"text": "If interest is added once a year, you get one hundred twelve.",
+"rate": 1
+},
+{
+"id": "wallet008_015",
+"text": "Now add it every month. Twelve percent, divided by twelve, is one percent a month.",
+"rate": 1
+},
+{
+"id": "wallet008_016",
+"text": "Month one, one hundred one. Month two, one hundred two dollars and one cent.",
+"rate": 1
+},
+{
+"id": "wallet008_017",
+"text": "See that extra cent? That's interest on your interest.",
+"rate": 1
+},
+{
+"id": "wallet008_018",
+"text": "After twelve months, one hundred twelve dollars and sixty eight cents.",
+"rate": 1
+},
+{
+"id": "wallet008_019",
+"text": "So twelve percent A P R, compounded monthly, is twelve point six eight percent A P Y.",
+"rate": 1
+},
+{
+"id": "wallet008_020",
+"text": "Now the card. Twenty two percent, divided by three sixty five, added every day.",
+"rate": 1
+},
+{
+"id": "wallet008_021",
+"text": "After a year, that grows to about twenty four point six percent.",
+"rate": 1
+},
+{
+"id": "wallet008_022",
+"text": "On a five thousand dollar balance, that gap is about one hundred thirty dollars a year.",
+"rate": 1
+},
+{
+"id": "wallet008_023",
+"text": "That assumes you make no payments at all, so your own number will differ. But the direction never changes.",
+"rate": 1
+},
+{
+"id": "wallet008_024",
+"text": "Here's the rule to remember.",
+"rate": 1
+},
+{
+"id": "wallet008_025",
+"text": "When you save, compare A P Y. Bigger is better.",
+"rate": 1
+},
+{
+"id": "wallet008_026",
+"text": "When you borrow, compare A P R. Smaller is better.",
+"rate": 1
+},
+{
+"id": "wallet008_027",
+"text": "And never compare an A P Y from one bank with an A P R from another.",
+"rate": 1
+},
+{
+"id": "wallet008_028",
+"text": "It's like comparing miles with kilometers. The bigger number isn't always farther.",
+"rate": 1
+},
+{
+"id": "wallet008_029",
+"text": "Let's use it. Bank A offers three point nine five percent A P R, compounded daily.",
+"rate": 1
+},
+{
+"id": "wallet008_030",
+"text": "Bank B offers four percent A P Y.",
+"rate": 1
+},
+{
+"id": "wallet008_031",
+"text": "Which one pays more?",
+"rate": 1
+},
+{
+"id": "wallet008_032",
+"text": "Convert Bank A. It works out to about four point zero three percent A P Y.",
+"rate": 1
+},
+{
+"id": "wallet008_033",
+"text": "Bank A wins, by a hair. On ten thousand dollars, that's three dollars a year.",
+"rate": 1
+},
+{
+"id": "wallet008_034",
+"text": "So don't lose sleep over tiny gaps. A big gap, like four percent against a tenth of a percent, is worth a switch.",
+"rate": 1
+},
+{
+"id": "wallet008_035",
+"text": "Now, a twist. On a mortgage, A P R means something extra.",
+"rate": 1
+},
+{
+"id": "wallet008_036",
+"text": "It includes the interest rate, plus certain fees, spread over the loan.",
+"rate": 1
+},
+{
+"id": "wallet008_037",
+"text": "Lender one. Six point five percent, with very low fees.",
+"rate": 1
+},
+{
+"id": "wallet008_038",
+"text": "Lender two. Six point two five percent, with six thousand dollars in fees.",
+"rate": 1
+},
+{
+"id": "wallet008_039",
+"text": "Lender two's rate looks better. But you have to earn back that six thousand first.",
+"rate": 1
+},
+{
+"id": "wallet008_040",
+"text": "On three hundred thousand over thirty years, the payment drops by about forty nine dollars.",
+"rate": 1
+},
+{
+"id": "wallet008_041",
+"text": "Six thousand, divided by forty nine, is about one hundred twenty two months. Ten years.",
+"rate": 1
+},
+{
+"id": "wallet008_042",
+"text": "Moving in seven years? Lender one was the better deal.",
+"rate": 1
+},
+{
+"id": "wallet008_043",
+"text": "Next, the teaser trap. Zero percent for fifteen months.",
+"rate": 1
+},
+{
+"id": "wallet008_044",
+"text": "That can be a genuinely good tool, if you know the last day.",
+"rate": 1
+},
+{
+"id": "wallet008_045",
+"text": "Three thousand dollars, divided by fifteen, is two hundred a month.",
+"rate": 1
+},
+{
+"id": "wallet008_046",
+"text": "Pay that, and you're done with no interest.",
+"rate": 1
+},
+{
+"id": "wallet008_047",
+"text": "But watch for two words on store cards. Deferred interest.",
+"rate": 1
+},
+{
+"id": "wallet008_048",
+"text": "With those, if even one dollar is left on the last day, you may be charged all the interest from day one.",
+"rate": 1
+},
+{
+"id": "wallet008_049",
+"text": "On three thousand at twenty eight percent for fifteen months, that can reach about a thousand dollars.",
+"rate": 1
+},
+{
+"id": "wallet008_050",
+"text": "So plan to finish a month early. Fourteen payments of about two hundred fifteen.",
+"rate": 1
+},
+{
+"id": "wallet008_051",
+"text": "And here's why A P R exists in the first place.",
+"rate": 1
+},
+{
+"id": "wallet008_052",
+"text": "A short term lender says, fifteen dollars per hundred, for two weeks. Sounds small.",
+"rate": 1
+},
+{
+"id": "wallet008_053",
+"text": "Fifteen percent, times twenty six two week periods in a year.",
+"rate": 1
+},
+{
+"id": "wallet008_054",
+"text": "Three hundred ninety percent. That's the number the friendly sign didn't mention.",
+"rate": 1
+},
+{
+"id": "wallet008_055",
+"text": "If a loan won't show you an A P R, that silence is an answer.",
+"rate": 1
+},
+{
+"id": "wallet008_056",
+"text": "Car dealers play the same game with a different number. The monthly payment.",
+"rate": 1
+},
+{
+"id": "wallet008_057",
+"text": "Twenty five thousand at seven percent. Over forty eight months, about five ninety nine a month.",
+"rate": 1
+},
+{
+"id": "wallet008_058",
+"text": "Over seventy two months, about four twenty six. Feels cheaper.",
+"rate": 1
+},
+{
+"id": "wallet008_059",
+"text": "Five ninety nine, times forty eight, is about twenty eight thousand seven hundred.",
+"rate": 1
+},
+{
+"id": "wallet008_060",
+"text": "Four twenty six, times seventy two, is about thirty thousand seven hundred.",
+"rate": 1
+},
+{
+"id": "wallet008_061",
+"text": "The easier payment costs almost two thousand dollars more.",
+"rate": 1
+},
+{
+"id": "wallet008_062",
+"text": "So ask three things, in this order. The price, the A P R, and the number of months. The payment comes last.",
+"rate": 1
+},
+{
+"id": "wallet008_063",
+"text": "One shortcut before you go. The Rule of seventy two, on the yearly number.",
+"rate": 1
+},
+{
+"id": "wallet008_064",
+"text": "At four percent, savings double in about eighteen years.",
+"rate": 1
+},
+{
+"id": "wallet008_065",
+"text": "At twenty four point six percent, an untouched card balance doubles in about three.",
+"rate": 1
+},
+{
+"id": "wallet008_066",
+"text": "Eighteen years for you. Three years for the bank.",
+"rate": 1
+},
+{
+"id": "wallet008_067",
+"text": "So. R for rate. Y for year end.",
+"rate": 1
+},
+{
+"id": "wallet008_068",
+"text": "Saving, look at A P Y. Borrowing, look at A P R, and ask about fees.",
+"rate": 1
+},
+{
+"id": "wallet008_071",
+"text": "Go check one account tonight, and tell me which label it shows. A P R, or A P Y?",
+"rate": 1
+}
+]
+}

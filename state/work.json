@@ -231,7 +231,8 @@
  },
  "wallet": {
   "voice_running": [
-   7
+   7,
+   8
   ],
   "voice_done": [],
   "rendering": [],
