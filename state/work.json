@@ -121,7 +121,9 @@
   "again": {}
  },
  "gtc": {
-  "voice_running": [],
+  "voice_running": [
+   7
+  ],
   "voice_done": [],
   "rendering": [],
   "ready": [],
