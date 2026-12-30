@@ -1,7 +1,8 @@
 {
  "fintech": {
   "voice_running": [
-   6
+   6,
+   7
   ],
   "voice_done": [],
   "rendering": [],
