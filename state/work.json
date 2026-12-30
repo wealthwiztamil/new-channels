@@ -205,11 +205,12 @@
  },
  "wallet": {
   "voice_running": [
-   6,
    7
   ],
   "voice_done": [],
-  "rendering": [],
+  "rendering": [
+   6
+  ],
   "ready": [],
   "posted": {
    "1": {
