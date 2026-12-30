@@ -28,10 +28,31 @@ def lines(c,n):
 for w_ in W.values():   # what is posted or ready is not being made any more
     for k_ in('voice_running','voice_done','rendering'):w_[k_]=[n for n in w_.get(k_,[]) if str(n) not in w_.get('posted',{}) and n not in w_.get('ready',[])]
 def save():json.dump(A,open(F,'w'),ensure_ascii=False,indent=1);json.dump(W,open(R+'/state/work.json','w'),ensure_ascii=False,indent=1)
+def spare():
+    """graphics hours of this Kaggle week (30, new on Saturday 05:30 IST) that our voices may still use: all of them, less 2 hours for every night in which the older channel may still record. Nothing is left over at the end (owner, 30 Dec 09:11)."""
+    try:
+        import limits
+        used,reset=limits.gpu(NOW);t=NOW.replace(hour=21,minute=30,second=0,microsecond=0);t+=D.timedelta(days=t<NOW);k=0
+        while t<reset:k+=t.date().isoformat()>=A.get('oldfrom','');t+=D.timedelta(days=1)   # oldfrom: before this day the older channel has enough voices
+        h=min(30-used-2*k,(reset-NOW).total_seconds()/3600-.3);print(f'graphics: {used:.1f} h used, {2*k} h kept for the older channel, {h:.1f} h for us');return h
+    except Exception as e:print('graphics hours not known:',type(e).__name__,str(e)[:100]);return 0
+def fit(Q,h):
+    """the waiting part that fills the hours best; when none is short enough, one is cut so that its first piece fits"""
+    G=[q for q in Q if not q['en']];ok=[q for q in G if due(dict(q,gpu=1))<=h]
+    if ok:q=ok[0];Q.remove(q);return q
+    n=int((h-.6)*3600/1.7)-60   # letters that still fit
+    if not G or n<500:return None
+    q=G[0];p=f"{R}/voice/{q['f']}.json";d=json.load(open(p));P=[];L=d['lines']
+    while L and sum(len(x['text']) for x in P)+len(L[0]['text'])<=n:P.append(L.pop(0))
+    if not P or not L:return None
+    b=q['f'][:-1];z=next((z for z in 'ghijkmnp' if not os.path.exists(f'{R}/voice/{b}{z}.json')),None)
+    if not z:return None
+    json.dump(dict(name=b+z,lines=P),open(f'{R}/voice/{b}{z}.json','w'),ensure_ascii=False,indent=0);json.dump(d,open(p,'w'),ensure_ascii=False,indent=0)
+    return dict(f=b+z,tail=q['tail'][:-1]+z,en=False,tries=0)
 def start():
     """fills every free place: first parts that wait, then the next video of the channel that has the fewest. A job that must be finished by now holds no place any more."""
     go=[];Q=A.setdefault('wait',[]);age=lambda j:(NOW-D.datetime.fromisoformat(j['at'])).total_seconds()/3600
-    run=[j for j in A['jobs'] if age(j)<due(j)];g=int(A.get('gpu',0)>0 and not any(j.get('gpu') for j in run));free=ROOM-sum(not j.get('gpu') for j in run);busy={re.match('auto-([a-z]+)',j['f'])[1] for j in run+Q}
+    run=[j for j in A['jobs'] if age(j)<due(j)];H=spare();g=int(H>=.9 and not any(j.get('gpu') for j in run));free=ROOM-sum(not j.get('gpu') for j in run);two=[re.match('auto-([a-z]+)',f)[1] for f in {j['f'][:-1] for j in run+Q}];busy={c for c in two if two.count(c)>1}   # at most two videos of a channel at once
     I=json.load(open(sys.argv[2])) if len(sys.argv)>2 else {}
     for c in sorted(K.CH,key=lambda c:(sum(len(W[c['id']].get(k,[])) for k in('posted','ready','rendering','voice_done','voice_running')))):
         if len(Q)>=free+g and (not g or any(not q['en'] for q in Q)):break
@@ -52,8 +73,8 @@ def start():
         for i,L in enumerate(P):
             f=f'auto-{c}{n:03d}{"abcdef"[i]}';json.dump(dict(name=f,lines=L),open(f'{R}/voice/{f}.json','w'),ensure_ascii=False,indent=0);Q.append(dict(f=f,tail=f'{c[0]}{n:03d}{"abcdef"[i]}',en=c=='wallet',tries=0))
         w.setdefault('voice_running',[]).append(n)
-    # one graphics place while the older channel rests (owner, 28 Dec 17:01); A['gpu'] = how many such jobs are still allowed
-    if g and (q:=next((q for q in Q if not q['en']),None)):Q.remove(q);q.update(at=NOW.isoformat(timespec='minutes'),tries=0,gpu=1);go.append(q);A['gpu']-=1;A.setdefault('gpulog',[]).append(dict(at=q['at'],h=round(due(q),1)));free+=1
+    # one graphics place, never two; spare() says for how long
+    if g and (q:=fit(Q,H)):q.update(at=NOW.isoformat(timespec='minutes'),tries=0,gpu=1);go.append(q);A.setdefault('gpulog',[]).append(dict(at=q['at'],h=round(due(q),1)));free+=1
     while Q and len(go)<free:q=Q.pop(0);q.update(at=NOW.isoformat(timespec='minutes'),tries=0);go.append(q)
     A['jobs']=[j for j in A['jobs'] if j['f'] not in [g['f'] for g in go]]+go;save();json.dump(go,open('/tmp/go.json','w'));print('to start:',[g['f'] for g in go] or 'nothing','| waiting:',[q['f'] for q in Q])
 def send():
