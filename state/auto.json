@@ -122,9 +122,30 @@
    "tries": 0,
    "at": "2026-12-30T14:36+00:00",
    "gpu": 1
+  },
+  {
+   "f": "auto-kalam007a",
+   "tail": "k007a",
+   "en": false,
+   "tries": 0,
+   "at": "2026-12-30T16:29+00:00"
+  },
+  {
+   "f": "auto-fintech008a",
+   "tail": "f008a",
+   "en": false,
+   "tries": 0,
+   "at": "2026-12-30T16:29+00:00"
   }
  ],
- "wait": [],
+ "wait": [
+  {
+   "f": "auto-fintech008b",
+   "tail": "f008b",
+   "en": false,
+   "tries": 0
+  }
+ ],
  "gpulog": [
   {
    "at": "2026-12-28T11:36+00:00",
