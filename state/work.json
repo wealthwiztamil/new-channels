@@ -111,9 +111,7 @@
   "voice_running": [],
   "voice_done": [],
   "rendering": [],
-  "ready": [
-   6
-  ],
+  "ready": [],
   "posted": {
    "1": {
     "at": "2026-12-28T05:03+05:30",
@@ -199,6 +197,19 @@
     ],
     "yt": "OQIPsnZbHfo",
     "key": "gtc_051"
+   },
+   "6": {
+    "at": "2027-01-02T10:00+05:30",
+    "shorts": [
+     {
+      "at": "2027-01-02T20:00+05:30",
+      "key": "gtc_006s",
+      "yt": "SqBUY4hrA8Q",
+      "reel": "6b3508f06fcef7f14cfb83ad"
+     }
+    ],
+    "yt": "LDrie7QpTW0",
+    "key": "gtc_006"
    }
   },
   "failed": []
