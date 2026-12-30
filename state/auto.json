@@ -128,9 +128,23 @@
    "tries": 0,
    "at": "2026-12-30T20:28+00:00",
    "gpu": 1
+  },
+  {
+   "f": "auto-nattu008a",
+   "tail": "n008a",
+   "en": false,
+   "tries": 0,
+   "at": "2026-12-30T21:23+00:00"
   }
  ],
- "wait": [],
+ "wait": [
+  {
+   "f": "auto-nattu008b",
+   "tail": "n008b",
+   "en": false,
+   "tries": 0
+  }
+ ],
  "gpulog": [
   {
    "at": "2026-12-28T11:36+00:00",
