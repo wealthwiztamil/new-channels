@@ -169,7 +169,9 @@
   "failed": []
  },
  "wallet": {
-  "voice_running": [],
+  "voice_running": [
+   6
+  ],
   "voice_done": [],
   "rendering": [],
   "ready": [],

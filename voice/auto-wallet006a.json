@@ -1,0 +1,320 @@
+{
+"name": "auto-wallet006a",
+"lines": [
+{
+"id": "wallet006_001",
+"text": "Same house. Same three hundred thousand dollar loan. Two different clocks.",
+"rate": 1
+},
+{
+"id": "wallet006_002",
+"text": "On one clock, you pay about one hundred forty one thousand in interest.",
+"rate": 1
+},
+{
+"id": "wallet006_003",
+"text": "On the other, about three hundred eighty three thousand.",
+"rate": 1
+},
+{
+"id": "wallet006_004",
+"text": "So the short one wins, right? Case closed?",
+"rate": 1
+},
+{
+"id": "wallet006_005",
+"text": "Not so fast. The cheaper loan can be the riskier one. Let me show you why.",
+"rate": 1
+},
+{
+"id": "wallet006_007",
+"text": "Let's set example rates. Five and a half percent for fifteen years. Six and a half for thirty.",
+"rate": 1
+},
+{
+"id": "wallet006_008",
+"text": "Shorter loans usually come with a lower rate, because the bank's money is at risk for less time.",
+"rate": 1
+},
+{
+"id": "wallet006_009",
+"text": "The fifteen year payment is about two thousand four hundred fifty one a month.",
+"rate": 1
+},
+{
+"id": "wallet006_010",
+"text": "The thirty year payment is about eighteen hundred ninety six.",
+"rate": 1
+},
+{
+"id": "wallet006_011",
+"text": "The gap is five hundred fifty five dollars, every month.",
+"rate": 1
+},
+{
+"id": "wallet006_012",
+"text": "That's before property tax and insurance, which are the same on both.",
+"rate": 1
+},
+{
+"id": "wallet006_013",
+"text": "Now the totals. Twenty four fifty one, times one hundred eighty payments.",
+"rate": 1
+},
+{
+"id": "wallet006_014",
+"text": "Eighteen ninety six, times three hundred sixty.",
+"rate": 1
+},
+{
+"id": "wallet006_015",
+"text": "That's a difference of about two hundred forty one thousand dollars.",
+"rate": 1
+},
+{
+"id": "wallet006_016",
+"text": "So why would anyone choose thirty? One word. Flexibility.",
+"rate": 1
+},
+{
+"id": "wallet006_017",
+"text": "The fifteen year loan asks for twenty four fifty one every month. When you're healthy, and when you're not.",
+"rate": 1
+},
+{
+"id": "wallet006_018",
+"text": "If a job disappears, the bank doesn't care that you were being smart.",
+"rate": 1
+},
+{
+"id": "wallet006_019",
+"text": "The thirty year loan asks for less. And you're usually free to pay more.",
+"rate": 1
+},
+{
+"id": "wallet006_020",
+"text": "Which leads to the third option. Take the thirty, and pay it like a fifteen.",
+"rate": 1
+},
+{
+"id": "wallet006_021",
+"text": "Add that five hundred fifty five dollars every month, marked for principal.",
+"rate": 1
+},
+{
+"id": "wallet006_022",
+"text": "The loan ends in about seventeen years instead of thirty.",
+"rate": 1
+},
+{
+"id": "wallet006_023",
+"text": "Total interest falls to roughly one hundred ninety three thousand.",
+"rate": 1
+},
+{
+"id": "wallet006_024",
+"text": "Compared with the plain thirty, you save about one hundred ninety thousand.",
+"rate": 1
+},
+{
+"id": "wallet006_025",
+"text": "Compared with the real fifteen, you pay about fifty two thousand more, because your rate is higher.",
+"rate": 1
+},
+{
+"id": "wallet006_026",
+"text": "Think of that fifty two thousand as the price of an exit door. In a bad month, you drop back to eighteen ninety six.",
+"rate": 1
+},
+{
+"id": "wallet006_027",
+"text": "But be honest with yourself. If you won't really send the extra, you'll pay the full thirty year price.",
+"rate": 1
+},
+{
+"id": "wallet006_028",
+"text": "Here's something that surprises first time owners. Look at the very first payment.",
+"rate": 1
+},
+{
+"id": "wallet006_029",
+"text": "Three hundred thousand, times six and a half percent, divided by twelve.",
+"rate": 1
+},
+{
+"id": "wallet006_030",
+"text": "Sixteen twenty five is interest. Out of eighteen ninety six, only two seventy one touches your loan.",
+"rate": 1
+},
+{
+"id": "wallet006_031",
+"text": "That's fourteen cents of every dollar.",
+"rate": 1
+},
+{
+"id": "wallet006_032",
+"text": "On the fifteen year loan, thirteen seventy five is interest, and one thousand seventy six touches the loan.",
+"rate": 1
+},
+{
+"id": "wallet006_033",
+"text": "Four times more progress, from month one.",
+"rate": 1
+},
+{
+"id": "wallet006_034",
+"text": "It also explains why early extra payments are so powerful. Each one skips years of interest.",
+"rate": 1
+},
+{
+"id": "wallet006_035",
+"text": "Even small extras count. One extra payment a year, split across twelve months.",
+"rate": 1
+},
+{
+"id": "wallet006_036",
+"text": "Eighteen ninety six, divided by twelve, is one hundred fifty eight dollars a month.",
+"rate": 1
+},
+{
+"id": "wallet006_037",
+"text": "On our example, that cuts about six years off the loan.",
+"rate": 1
+},
+{
+"id": "wallet006_038",
+"text": "Two checks first. Ask if there's a prepayment penalty. And tell the lender it's for principal.",
+"rate": 1
+},
+{
+"id": "wallet006_039",
+"text": "Now the other side. What if you invest that five fifty five instead?",
+"rate": 1
+},
+{
+"id": "wallet006_040",
+"text": "Paying the loan early earns you a guaranteed six and a half percent, in interest you'll never pay.",
+"rate": 1
+},
+{
+"id": "wallet006_041",
+"text": "Investing might earn more, or less. Nobody can promise it.",
+"rate": 1
+},
+{
+"id": "wallet006_042",
+"text": "But an employer match on retirement savings is hard to beat. A fifty percent match is fifty percent on day one.",
+"rate": 1
+},
+{
+"id": "wallet006_043",
+"text": "And money inside a house is hard to reach. You can't pay for groceries with a kitchen wall.",
+"rate": 1
+},
+{
+"id": "wallet006_044",
+"text": "So here's a four question test.",
+"rate": 1
+},
+{
+"id": "wallet006_045",
+"text": "One. Is the fifteen year payment comfortably affordable, with one income gone?",
+"rate": 1
+},
+{
+"id": "wallet006_046",
+"text": "Two. Do you have at least three months of needs saved?",
+"rate": 1
+},
+{
+"id": "wallet006_047",
+"text": "Three. Is your card debt gone?",
+"rate": 1
+},
+{
+"id": "wallet006_048",
+"text": "Four. Are you getting your full employer match?",
+"rate": 1
+},
+{
+"id": "wallet006_049",
+"text": "Four yeses, and the fifteen deserves a serious look.",
+"rate": 1
+},
+{
+"id": "wallet006_050",
+"text": "One no, and the thirty with extra payments may be the calmer path.",
+"rate": 1
+},
+{
+"id": "wallet006_051",
+"text": "What if you already have a thirty year loan? You have three moves.",
+"rate": 1
+},
+{
+"id": "wallet006_052",
+"text": "Move one. Just pay extra. No paperwork, no fees.",
+"rate": 1
+},
+{
+"id": "wallet006_053",
+"text": "Move two. Refinance to a shorter loan. That can lower your rate, but it comes with closing costs.",
+"rate": 1
+},
+{
+"id": "wallet006_054",
+"text": "Say closing costs are six thousand, and you save two hundred a month.",
+"rate": 1
+},
+{
+"id": "wallet006_055",
+"text": "Six thousand divided by two hundred is thirty months. Leave before that, and you lose.",
+"rate": 1
+},
+{
+"id": "wallet006_056",
+"text": "Move three. Ask about a recast. You make one large payment, and the lender recalculates a lower monthly bill.",
+"rate": 1
+},
+{
+"id": "wallet006_057",
+"text": "Not every loan allows it. But the fee is usually small, and your rate doesn't change.",
+"rate": 1
+},
+{
+"id": "wallet006_058",
+"text": "Either way, get at least three Loan Estimates. It's a standard three page form, so you can compare line by line.",
+"rate": 1
+},
+{
+"id": "wallet006_059",
+"text": "Compare the rate, the A P R, and the lender fees. Not just the monthly payment.",
+"rate": 1
+},
+{
+"id": "wallet006_060",
+"text": "A half percent on this loan is about one hundred dollars a month.",
+"rate": 1
+},
+{
+"id": "wallet006_061",
+"text": "Over thirty years, that's more than thirty five thousand dollars for a few phone calls.",
+"rate": 1
+},
+{
+"id": "wallet006_062",
+"text": "So, fifteen saves the most. Thirty bends the most. Thirty with extra payments sits in the middle.",
+"rate": 1
+},
+{
+"id": "wallet006_063",
+"text": "The best mortgage isn't the one with the lowest interest. It's the one you can keep paying in your worst year.",
+"rate": 1
+},
+{
+"id": "wallet006_066",
+"text": "Fifteen, thirty, or thirty with extra? Tell me which one fits you.",
+"rate": 1
+}
+]
+}
