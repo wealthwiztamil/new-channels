@@ -82,7 +82,7 @@
    "f": "auto-kalam007a",
    "tail": "k007a",
    "en": false,
-   "tries": 0,
+   "tries": 1,
    "at": "2026-12-30T16:29+00:00"
   },
   {
@@ -91,14 +91,6 @@
    "en": false,
    "tries": 0,
    "at": "2026-12-30T16:29+00:00"
-  },
-  {
-   "f": "auto-fintech008b",
-   "tail": "f008b",
-   "en": false,
-   "tries": 3,
-   "at": "2026-12-30T17:28+00:00",
-   "gpu": 1
   },
   {
    "f": "auto-gtc007a",
@@ -118,7 +110,7 @@
    "f": "auto-vazhi008a",
    "tail": "v008a",
    "en": false,
-   "tries": 0,
+   "tries": 1,
    "at": "2026-12-30T20:28+00:00",
    "gpu": 1
   },
@@ -131,6 +123,15 @@
   }
  ],
  "wait": [
+  {
+   "f": "auto-fintech008b",
+   "tail": "f008b",
+   "en": false,
+   "tries": 4,
+   "at": "2026-12-30T17:28+00:00",
+   "gpu": 0,
+   "again": 1
+  },
   {
    "f": "auto-nattu008b",
    "tail": "n008b",
