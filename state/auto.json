@@ -82,7 +82,7 @@
    "f": "auto-vazhi006a",
    "tail": "v006a",
    "en": false,
-   "tries": 0,
+   "tries": 1,
    "at": "2026-12-30T11:26+00:00",
    "gpu": 0,
    "again": 1
@@ -92,13 +92,6 @@
    "tail": "w007a",
    "en": true,
    "tries": 0,
-   "at": "2026-12-30T11:26+00:00"
-  },
-  {
-   "f": "auto-vazhi007a",
-   "tail": "v007a",
-   "en": false,
-   "tries": 1,
    "at": "2026-12-30T11:26+00:00"
   },
   {
