@@ -257,3 +257,12 @@ Mystery: 26 Tunguska 1908 | 27 the Voynich manuscript | 28 the Antikythera mecha
 - 30 Dec: Money 5 stopped three times: the calculator picture got brackets and a power. auto.py chain(): that picture only for sums a calculator can do key by key; else another calculation style.
 - 30 Dec 09:09 (owner): EVERYTHING goes public by itself at its daily time, Money Mastery full videos too (control.json "private" is empty now; replaces the older exception). Kaggle: as much as possible, shared equally between all channels (nightly.py takes the channel with the fewest first). He did not ask for Codex.
 - 30 Dec 09:11 (owner): the 30 Kaggle graphics hours of every week must be used up, nothing left over; a small rest takes a short piece. Built: nightly.py spare() counts the week (new on Sat 05:30 IST), keeps 2 h for each coming night of the older channel (none before "oldfrom" in state/auto.json: 2 Jan 2027), gives all the rest to our voices, one graphics job at a time; fit() cuts a part to the hours that are left. Two videos of a channel may be recorded at once.
+- 30 Dec 14:07 (owner): nine videos as samples, "just update": NOTED ONLY, nothing built; talk after Fri 1 Jan 23:30. Only looked at still pictures of them, sound not heard. Learn the way of telling, never copy pictures, figures, texts or voices.
+  1 thozhilpechu (Reels): 3D Tamil street, one small shop owner with a name, one problem, one WhatsApp message solves it; big short words, number bubbles. Fits Marketing Tips and Galaxy.
+  2 mannumvaasam: cartoon farmer explains half an acre, one word on a name board. Fits Vazhi/Nattu style of explaining.
+  3 Farm_Facts_Daily (Short): three seeds in one pit; one place, camera stays, the thing grows step by step, inside view in between. Fits Nattu, Zero Light.
+  4 tommyea "சிவப்பு பச்சை" part 5: cartoon story of a boy learning trading in 100 days, part number in the opening, chart scene in between. Fits Money Mastery share market series (education only, no promise of profit).
+  5 ecom_babu, sanjay.ai.tamil, aisanthosh: purple stage, giant number, 3 ways, step labels, comparison bars. Fits Galaxy.
+  6 bridge video (4:09, 16:9): Step 1/7 ... 7/7 label top left, short words below, recap at the end. Fits Nattu full videos.
+  7 paid kits seen (KahaniReel 499, superprofile 399/799, pinnaadipaaru): no need to buy, our own system can draw such scenes.
+  OPEN QUESTION for him: these use cartoon people; his older rule is "no human dolls". Which channels may have cartoon figures?
