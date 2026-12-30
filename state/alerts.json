@@ -1,7 +1,7 @@
 {
 "stock4-fintech": {
 "told": "2026-12-29T02:09+05:30",
-"text": "⚠️ <b>Money Mastery Tamil</b>: 2 நாளைக்கு தான் video இருக்கு\nகாரணம்: Voice அல்லது editing மெதுவா போகுது, இல்ல நின்னிருக்கு\nசெய்ய வேண்டியது: Claude கிட்ட \"stock குறையுது\" சொல்லுங்க\nஎப்போ: 01 Jan-ல நின்னுடும்"
+"text": "⚠️ <b>Money Mastery Tamil</b>: 3 நாளைக்கு தான் video இருக்கு\nகாரணம்: Voice அல்லது editing மெதுவா போகுது, இல்ல நின்னிருக்கு\nசெய்ய வேண்டியது: Claude கிட்ட \"stock குறையுது\" சொல்லுங்க\nஎப்போ: 02 Jan-ல நின்னுடும்"
 },
 "stock4-gtc": {
 "told": "2026-12-28T21:58+05:30",
@@ -23,8 +23,12 @@
 "told": "2026-12-29T12:48+05:30",
 "text": "⚠️ <b>Zero Light Tamil</b>: 1 நாளைக்கு தான் video இருக்கு\nகாரணம்: Voice அல்லது editing மெதுவா போகுது, இல்ல நின்னிருக்கு\nசெய்ய வேண்டியது: Claude கிட்ட \"stock குறையுது\" சொல்லுங்க\nஎப்போ: 31 Dec-ல நின்னுடும்"
 },
+"limit-kaggle-2027-01-02": {
+"told": "2026-12-30T23:02+05:30",
+"text": "⚠️ <b>Kaggle graphics (GPU)</b>: Kaggle graphics (GPU): 26.5 / 30 முடிஞ்சது\nகாரணம்: இலவச அளவு தீரப் போகுது\nசெய்ய வேண்டியது: ஒண்ணும் பண்ண வேண்டாம், தானா திரும்ப வரும்\nஎப்போ: 2027-01-02"
+},
 "limit-github-2027-01-01": {
 "told": "2026-12-30T11:03+05:30",
-"text": "⚠️ <b>GitHub minutes, private store</b>: GitHub minutes, private store: 1745 / 2000 முடிஞ்சது\nகாரணம்: இலவச அளவு தீரப் போகுது\nசெய்ய வேண்டியது: Claude கிட்ட \"GitHub minutes save பண்ணு\" சொல்லுங்க\nஎப்போ: 2027-01-01"
+"text": "⚠️ <b>GitHub minutes, private store</b>: GitHub minutes, private store: 1751 / 2000 முடிஞ்சது\nகாரணம்: இலவச அளவு தீரப் போகுது\nசெய்ய வேண்டியது: Claude கிட்ட \"GitHub minutes save பண்ணு\" சொல்லுங்க\nஎப்போ: 2027-01-01"
 }
 }
