@@ -82,7 +82,7 @@
    "f": "auto-wallet007a",
    "tail": "w007a",
    "en": true,
-   "tries": 0,
+   "tries": 1,
    "at": "2026-12-30T11:26+00:00"
   },
   {
@@ -103,7 +103,7 @@
    "f": "auto-fintech008b",
    "tail": "f008b",
    "en": false,
-   "tries": 1,
+   "tries": 2,
    "at": "2026-12-30T17:28+00:00",
    "gpu": 1
   },
