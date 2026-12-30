@@ -79,27 +79,6 @@
  },
  "jobs": [
   {
-   "f": "auto-wallet006a",
-   "tail": "w006a",
-   "en": true,
-   "tries": 1,
-   "at": "2026-12-30T01:47+00:00"
-  },
-  {
-   "f": "auto-nattu006a",
-   "tail": "n006a",
-   "en": false,
-   "tries": 1,
-   "at": "2026-12-30T04:39+00:00"
-  },
-  {
-   "f": "auto-nattu006b",
-   "tail": "n006b",
-   "en": false,
-   "tries": 1,
-   "at": "2026-12-30T04:39+00:00"
-  },
-  {
    "f": "auto-fintech007a",
    "tail": "f007a",
    "en": false,
@@ -117,7 +96,7 @@
    "f": "auto-gtc006a",
    "tail": "g006a",
    "en": false,
-   "tries": 0,
+   "tries": 1,
    "at": "2026-12-30T09:34+00:00",
    "gpu": 1
   },
