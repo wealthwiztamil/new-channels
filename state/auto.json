@@ -79,13 +79,6 @@
  },
  "jobs": [
   {
-   "f": "auto-wallet009a",
-   "tail": "w009a",
-   "en": true,
-   "tries": 1,
-   "at": "2026-12-31T06:40+00:00"
-  },
-  {
    "f": "auto-nattu009b",
    "tail": "n009b",
    "en": false,
