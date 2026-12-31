@@ -1,0 +1,295 @@
+{
+"name": "auto-wallet010a",
+"lines": [
+{
+"id": "wallet010_001",
+"text": "You owe five thousand dollars at twenty two percent. A new card says, move it here, zero percent.",
+"rate": 1
+},
+{
+"id": "wallet010_002",
+"text": "It sounds like a trick. Sometimes it's a gift. Sometimes it's a trap with a bow on it.",
+"rate": 1
+},
+{
+"id": "wallet010_003",
+"text": "The difference is about four minutes of math.",
+"rate": 1
+},
+{
+"id": "wallet010_005",
+"text": "Education only. Terms here are examples, so read your own offer.",
+"rate": 1
+},
+{
+"id": "wallet010_006",
+"text": "Here's the idea. You move old debt to a new card with a zero percent period.",
+"rate": 1
+},
+{
+"id": "wallet010_007",
+"text": "During that window, every dollar you pay goes to the debt. Not to interest.",
+"rate": 1
+},
+{
+"id": "wallet010_008",
+"text": "Think of a leaking bucket. You can keep pouring faster, or you can fix the leak first.",
+"rate": 1
+},
+{
+"id": "wallet010_009",
+"text": "Old card first. Five thousand, at twenty two percent, paying three hundred fifty a month.",
+"rate": 1
+},
+{
+"id": "wallet010_010",
+"text": "It takes about seventeen months, and costs around eight hundred fifty in interest.",
+"rate": 1
+},
+{
+"id": "wallet010_011",
+"text": "Now the transfer. A three percent fee on five thousand is one hundred fifty.",
+"rate": 1
+},
+{
+"id": "wallet010_012",
+"text": "Your new balance is fifty one fifty.",
+"rate": 1
+},
+{
+"id": "wallet010_013",
+"text": "At zero percent, with the same three fifty a month, it's gone in fifteen months.",
+"rate": 1
+},
+{
+"id": "wallet010_014",
+"text": "Eight fifty, minus one fifty. You keep about seven hundred dollars.",
+"rate": 1
+},
+{
+"id": "wallet010_015",
+"text": "Same monthly payment. You just stopped paying rent on old purchases.",
+"rate": 1
+},
+{
+"id": "wallet010_016",
+"text": "And if you were only paying two hundred fifty on the old card, the interest would be about thirteen hundred. The saving is even bigger.",
+"rate": 1
+},
+{
+"id": "wallet010_017",
+"text": "When is it not worth it? Compare the fee with the interest you'd pay anyway.",
+"rate": 1
+},
+{
+"id": "wallet010_018",
+"text": "Say you owe eight hundred, and you'd clear it in three months.",
+"rate": 1
+},
+{
+"id": "wallet010_019",
+"text": "Your interest would be about thirty dollars. The three percent fee is twenty four.",
+"rate": 1
+},
+{
+"id": "wallet010_020",
+"text": "You'd save six dollars, and open a new account. Not worth the trouble.",
+"rate": 1
+},
+{
+"id": "wallet010_021",
+"text": "Shortcut. If you can clear the debt in about two months, the fee eats the benefit.",
+"rate": 1
+},
+{
+"id": "wallet010_022",
+"text": "If it is worth it, here's the plan that makes it work.",
+"rate": 1
+},
+{
+"id": "wallet010_023",
+"text": "Take the full balance, with the fee. Divide by the zero percent months, minus one.",
+"rate": 1
+},
+{
+"id": "wallet010_024",
+"text": "With an eighteen month offer, that's fifty one fifty, divided by seventeen.",
+"rate": 1
+},
+{
+"id": "wallet010_025",
+"text": "Three hundred three a month. Set it on autopay the day the transfer lands.",
+"rate": 1
+},
+{
+"id": "wallet010_026",
+"text": "That spare month is your cushion, for the month life happens.",
+"rate": 1
+},
+{
+"id": "wallet010_027",
+"text": "Five ways it goes wrong.",
+"rate": 1
+},
+{
+"id": "wallet010_028",
+"text": "One. Late payment. Some cards end the zero percent offer, or add a penalty rate.",
+"rate": 1
+},
+{
+"id": "wallet010_029",
+"text": "Two. New shopping on the new card. Purchases may not be at zero, and can start charging interest right away.",
+"rate": 1
+},
+{
+"id": "wallet010_030",
+"text": "Three. Missing the transfer window. The offer often covers transfers made in the first sixty to one hundred twenty days.",
+"rate": 1
+},
+{
+"id": "wallet010_031",
+"text": "Four. Stopping payments on the old card too soon. Transfers can take a couple of weeks.",
+"rate": 1
+},
+{
+"id": "wallet010_032",
+"text": "Wait until the old balance shows zero. Then check again next month, for leftover interest.",
+"rate": 1
+},
+{
+"id": "wallet010_033",
+"text": "Five. Running the old card back up. This is the big one.",
+"rate": 1
+},
+{
+"id": "wallet010_034",
+"text": "Now you have two debts, and one of them has a countdown.",
+"rate": 1
+},
+{
+"id": "wallet010_035",
+"text": "Let me walk you through a clean transfer, week by week.",
+"rate": 1
+},
+{
+"id": "wallet010_036",
+"text": "Week one. You're approved. You request the transfer, and you keep paying the old card.",
+"rate": 1
+},
+{
+"id": "wallet010_037",
+"text": "Week three. The old card shows the transfer. A few dollars of interest are left. You pay them.",
+"rate": 1
+},
+{
+"id": "wallet010_038",
+"text": "Week four. First payment on the new card, on autopay. You write the last zero percent date on your calendar.",
+"rate": 1
+},
+{
+"id": "wallet010_039",
+"text": "Month ten. You check. You should owe less than half. If not, raise the payment now, not in month seventeen.",
+"rate": 1
+},
+{
+"id": "wallet010_040",
+"text": "After ten payments of three hundred three, fifty one fifty becomes twenty one twenty.",
+"rate": 1
+},
+{
+"id": "wallet010_041",
+"text": "On track. Boring. Perfect.",
+"rate": 1
+},
+{
+"id": "wallet010_042",
+"text": "Two surprises to expect. You usually can't transfer between cards from the same bank.",
+"rate": 1
+},
+{
+"id": "wallet010_043",
+"text": "And you may not get a high enough limit. If you owe five thousand, and get three, move the part with the highest rate.",
+"rate": 1
+},
+{
+"id": "wallet010_044",
+"text": "Applying is a hard inquiry, so your score may dip a little at first.",
+"rate": 1
+},
+{
+"id": "wallet010_045",
+"text": "But a new limit can lower your overall usage, which may help over time.",
+"rate": 1
+},
+{
+"id": "wallet010_046",
+"text": "No good offer? You have other doors.",
+"rate": 1
+},
+{
+"id": "wallet010_047",
+"text": "A personal loan, at say twelve percent, with a fixed end date.",
+"rate": 1
+},
+{
+"id": "wallet010_048",
+"text": "Five thousand at twelve percent over eighteen months costs about four hundred ninety in interest.",
+"rate": 1
+},
+{
+"id": "wallet010_049",
+"text": "Call your current card, and ask for a lower rate or a hardship plan.",
+"rate": 1
+},
+{
+"id": "wallet010_050",
+"text": "A nonprofit credit counselor, if the numbers don't work anywhere.",
+"rate": 1
+},
+{
+"id": "wallet010_051",
+"text": "Be careful with companies that tell you to stop paying and send them money instead.",
+"rate": 1
+},
+{
+"id": "wallet010_052",
+"text": "One honest question before you sign. What created this balance?",
+"rate": 1
+},
+{
+"id": "wallet010_053",
+"text": "If it was one hospital bill, or one bad month, a transfer can finish the story.",
+"rate": 1
+},
+{
+"id": "wallet010_054",
+"text": "If it's spending more than you earn every month, a transfer just moves the furniture.",
+"rate": 1
+},
+{
+"id": "wallet010_055",
+"text": "Say you're short one hundred a month. In fifteen months, that's fifteen hundred in new debt.",
+"rate": 1
+},
+{
+"id": "wallet010_056",
+"text": "Twice what the transfer saved you.",
+"rate": 1
+},
+{
+"id": "wallet010_057",
+"text": "So, three numbers decide it. The fee, the interest you'd pay anyway, and the monthly amount that finishes on time.",
+"rate": 1
+},
+{
+"id": "wallet010_058",
+"text": "If all three make sense, it's a gift. If not, leave the bow on.",
+"rate": 1
+},
+{
+"id": "wallet010_060",
+"text": "Would you do it? Tell me yes, no, or, I need my calculator.",
+"rate": 1
+}
+]
+}
