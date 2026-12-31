@@ -114,16 +114,23 @@
    "en": false,
    "tries": 0,
    "at": "2026-12-31T04:40+00:00"
-  }
- ],
- "wait": [
+  },
   {
    "f": "auto-fintech009b",
    "tail": "f009b",
    "en": false,
-   "tries": 0
+   "tries": 0,
+   "at": "2026-12-31T05:38+00:00"
+  },
+  {
+   "f": "auto-gtc008a",
+   "tail": "g008a",
+   "en": false,
+   "tries": 0,
+   "at": "2026-12-31T05:38+00:00"
   }
  ],
+ "wait": [],
  "gpulog": [
   {
    "at": "2026-12-28T11:36+00:00",
