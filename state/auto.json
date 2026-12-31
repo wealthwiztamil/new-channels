@@ -79,25 +79,11 @@
  },
  "jobs": [
   {
-   "f": "auto-fintech009b",
-   "tail": "f009b",
-   "en": false,
-   "tries": 1,
-   "at": "2026-12-31T05:38+00:00"
-  },
-  {
    "f": "auto-wallet009a",
    "tail": "w009a",
    "en": true,
    "tries": 0,
    "at": "2026-12-31T06:40+00:00"
-  },
-  {
-   "f": "auto-nattu009a",
-   "tail": "n009a",
-   "en": false,
-   "tries": 1,
-   "at": "2026-12-31T07:55+00:00"
   },
   {
    "f": "auto-nattu009b",
