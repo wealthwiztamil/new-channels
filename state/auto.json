@@ -79,13 +79,6 @@
  },
  "jobs": [
   {
-   "f": "auto-kalam007a",
-   "tail": "k007a",
-   "en": false,
-   "tries": 1,
-   "at": "2026-12-30T16:29+00:00"
-  },
-  {
    "f": "auto-fintech008a",
    "tail": "f008a",
    "en": false,
@@ -96,7 +89,7 @@
    "f": "auto-gtc007a",
    "tail": "g007a",
    "en": false,
-   "tries": 0,
+   "tries": 1,
    "at": "2026-12-30T18:22+00:00"
   },
   {
@@ -107,27 +100,11 @@
    "at": "2026-12-30T19:36+00:00"
   },
   {
-   "f": "auto-vazhi008a",
-   "tail": "v008a",
-   "en": false,
-   "tries": 1,
-   "at": "2026-12-30T20:28+00:00",
-   "gpu": 1
-  },
-  {
    "f": "auto-nattu008a",
    "tail": "n008a",
    "en": false,
    "tries": 0,
    "at": "2026-12-30T21:23+00:00"
-  },
-  {
-   "f": "auto-fintech008g",
-   "tail": "f008g",
-   "en": false,
-   "tries": 0,
-   "at": "2026-12-30T23:19+00:00",
-   "gpu": 1
   },
   {
    "f": "auto-fintech008b",
