@@ -82,21 +82,14 @@
    "f": "auto-wallet008a",
    "tail": "w008a",
    "en": true,
-   "tries": 0,
-   "at": "2026-12-30T19:36+00:00"
-  },
-  {
-   "f": "auto-nattu008a",
-   "tail": "n008a",
-   "en": false,
    "tries": 1,
-   "at": "2026-12-30T21:23+00:00"
+   "at": "2026-12-30T19:36+00:00"
   },
   {
    "f": "auto-fintech008b",
    "tail": "f008b",
    "en": false,
-   "tries": 0,
+   "tries": 1,
    "at": "2026-12-30T23:19+00:00",
    "gpu": 0,
    "again": 1
