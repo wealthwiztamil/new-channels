@@ -112,6 +112,27 @@
    "en": false,
    "tries": 0,
    "at": "2026-12-31T18:24+00:00"
+  },
+  {
+   "f": "auto-fintech011a",
+   "tail": "f011a",
+   "en": false,
+   "tries": 0,
+   "at": "2026-12-31T23:19+00:00"
+  },
+  {
+   "f": "auto-fintech011b",
+   "tail": "f011b",
+   "en": false,
+   "tries": 0,
+   "at": "2026-12-31T23:19+00:00"
+  },
+  {
+   "f": "auto-wallet011a",
+   "tail": "w011a",
+   "en": true,
+   "tries": 0,
+   "at": "2026-12-31T23:19+00:00"
   }
  ],
  "wait": [],

@@ -2,7 +2,8 @@
  "fintech": {
   "voice_running": [
    8,
-   10
+   10,
+   11
   ],
   "voice_done": [],
   "rendering": [],
@@ -269,7 +270,8 @@
  },
  "wallet": {
   "voice_running": [
-   10
+   10,
+   11
   ],
   "voice_done": [],
   "rendering": [],

@@ -1,0 +1,290 @@
+{
+"name": "auto-wallet011a",
+"lines": [
+{
+"id": "wallet011_001",
+"text": "A storm takes your roof. You open your policy. It says, insured for three hundred thousand.",
+"rate": 1
+},
+{
+"id": "wallet011_002",
+"text": "You feel safe. Then the builder's number arrives. Three hundred ninety thousand to rebuild.",
+"rate": 1
+},
+{
+"id": "wallet011_003",
+"text": "That's a ninety thousand dollar hole. And you paid every bill on time.",
+"rate": 1
+},
+{
+"id": "wallet011_004",
+"text": "How does a fully insured house end up underinsured? Quietly. One year at a time.",
+"rate": 1
+},
+{
+"id": "wallet011_005",
+"text": "Let's find the hole before the storm does.",
+"rate": 1
+},
+{
+"id": "wallet011_007",
+"text": "Your house has three different prices. People mix them up all the time.",
+"rate": 1
+},
+{
+"id": "wallet011_008",
+"text": "Number one, market value. What a buyer would pay, including the land.",
+"rate": 1
+},
+{
+"id": "wallet011_009",
+"text": "Number two, replacement cost. What it costs to build it again, with today's labor and materials.",
+"rate": 1
+},
+{
+"id": "wallet011_010",
+"text": "Number three, actual cash value. Replacement cost, minus age and wear.",
+"rate": 1
+},
+{
+"id": "wallet011_011",
+"text": "Insurance should follow number two. Fire doesn't burn the land.",
+"rate": 1
+},
+{
+"id": "wallet011_012",
+"text": "So a house in a famous neighborhood may sell for eight hundred thousand, and cost four hundred to rebuild.",
+"rate": 1
+},
+{
+"id": "wallet011_013",
+"text": "And in a quiet town, it can be the other way around. Cheap to buy, expensive to rebuild.",
+"rate": 1
+},
+{
+"id": "wallet011_014",
+"text": "Now the roof. This one word changes everything.",
+"rate": 1
+},
+{
+"id": "wallet011_015",
+"text": "A new roof costs twenty thousand. Yours is fifteen years into a twenty year life.",
+"rate": 1
+},
+{
+"id": "wallet011_016",
+"text": "With replacement cost, minus a two thousand deductible, you'd get eighteen thousand.",
+"rate": 1
+},
+{
+"id": "wallet011_017",
+"text": "With actual cash value, three quarters of its life is used up. It's worth five thousand.",
+"rate": 1
+},
+{
+"id": "wallet011_018",
+"text": "Take off the deductible, and you get three.",
+"rate": 1
+},
+{
+"id": "wallet011_019",
+"text": "Eighteen thousand, or three thousand. Same storm. Same roof.",
+"rate": 1
+},
+{
+"id": "wallet011_020",
+"text": "Some insurers now cover older roofs only at cash value. So read the roof line, not just the house line.",
+"rate": 1
+},
+{
+"id": "wallet011_021",
+"text": "Next, the rule almost nobody knows. The eighty percent rule.",
+"rate": 1
+},
+{
+"id": "wallet011_022",
+"text": "Many policies expect you to insure at least eighty percent of the rebuild cost.",
+"rate": 1
+},
+{
+"id": "wallet011_023",
+"text": "If you don't, even a small claim can be cut.",
+"rate": 1
+},
+{
+"id": "wallet011_024",
+"text": "Rebuild cost, four hundred thousand. Eighty percent is three twenty.",
+"rate": 1
+},
+{
+"id": "wallet011_025",
+"text": "You only carry two forty. That's seventy five percent of what's required.",
+"rate": 1
+},
+{
+"id": "wallet011_026",
+"text": "A kitchen fire costs forty thousand. They may pay seventy five percent. Thirty thousand, before the deductible.",
+"rate": 1
+},
+{
+"id": "wallet011_027",
+"text": "The house wasn't even close to destroyed. And you're still out ten thousand.",
+"rate": 1
+},
+{
+"id": "wallet011_028",
+"text": "Now look for a percent sign. Wind, hail and hurricane deductibles are often a percentage.",
+"rate": 1
+},
+{
+"id": "wallet011_029",
+"text": "Two percent sounds tiny. On a four hundred thousand dollar house, it's eight thousand.",
+"rate": 1
+},
+{
+"id": "wallet011_030",
+"text": "It's two percent of the insured value. Not two percent of the damage.",
+"rate": 1
+},
+{
+"id": "wallet011_031",
+"text": "Here's what a standard policy usually doesn't cover.",
+"rate": 1
+},
+{
+"id": "wallet011_032",
+"text": "Floods. Water that rises from outside needs a separate policy, often with a thirty day wait.",
+"rate": 1
+},
+{
+"id": "wallet011_033",
+"text": "Earthquakes. Also separate.",
+"rate": 1
+},
+{
+"id": "wallet011_034",
+"text": "Sewer backup. Often a small add on, for a very big mess.",
+"rate": 1
+},
+{
+"id": "wallet011_035",
+"text": "Wear and neglect. A pipe that bursts is one thing. A pipe that dripped for a year is another.",
+"rate": 1
+},
+{
+"id": "wallet011_036",
+"text": "Think sudden against slow. Insurance likes sudden.",
+"rate": 1
+},
+{
+"id": "wallet011_037",
+"text": "One quiet add on. Ordinance or law coverage.",
+"rate": 1
+},
+{
+"id": "wallet011_038",
+"text": "If your house is forty years old, today's building rules may demand new wiring, or a different foundation.",
+"rate": 1
+},
+{
+"id": "wallet011_039",
+"text": "That extra cost can be ten percent or more, and a basic policy may only cover part of it.",
+"rate": 1
+},
+{
+"id": "wallet011_040",
+"text": "So let's fix the hole. A twenty minute plan.",
+"rate": 1
+},
+{
+"id": "wallet011_041",
+"text": "Step one. Find dwelling coverage on your policy. It's often called Coverage A.",
+"rate": 1
+},
+{
+"id": "wallet011_042",
+"text": "Step two. Divide it by your square feet.",
+"rate": 1
+},
+{
+"id": "wallet011_043",
+"text": "Three hundred thousand, over two thousand square feet, is one hundred fifty a foot.",
+"rate": 1
+},
+{
+"id": "wallet011_044",
+"text": "Step three. Call a local builder or your agent. Ask, what does a home like mine cost to rebuild, per foot?",
+"rate": 1
+},
+{
+"id": "wallet011_045",
+"text": "If they say one ninety five, you've found the ninety thousand dollar hole.",
+"rate": 1
+},
+{
+"id": "wallet011_046",
+"text": "Step four. Tell them about upgrades. A new kitchen that isn't on the policy doesn't exist.",
+"rate": 1
+},
+{
+"id": "wallet011_047",
+"text": "Step five. Ask the price of extended replacement cost. It can add twenty five percent on top, if costs jump after a disaster.",
+"rate": 1
+},
+{
+"id": "wallet011_048",
+"text": "On three hundred thousand, that's seventy five thousand more room.",
+"rate": 1
+},
+{
+"id": "wallet011_049",
+"text": "Don't forget what's inside the walls. Personal property is often set as a percentage of the house.",
+"rate": 1
+},
+{
+"id": "wallet011_050",
+"text": "On three hundred thousand, fifty percent is one hundred fifty thousand.",
+"rate": 1
+},
+{
+"id": "wallet011_051",
+"text": "That sounds like plenty. But check whether it's paid at replacement cost, or cash value.",
+"rate": 1
+},
+{
+"id": "wallet011_052",
+"text": "And check loss of use. If rebuilding takes fourteen months, who pays the rent?",
+"rate": 1
+},
+{
+"id": "wallet011_053",
+"text": "At twenty five hundred a month, that's thirty five thousand dollars.",
+"rate": 1
+},
+{
+"id": "wallet011_054",
+"text": "Need to save money on the bill? Raise the deductible before you lower the coverage.",
+"rate": 1
+},
+{
+"id": "wallet011_055",
+"text": "Losing two thousand hurts. Losing ninety thousand changes your life.",
+"rate": 1
+},
+{
+"id": "wallet011_056",
+"text": "Ask about a new roof discount, alarms, and bundling. And think twice before small claims.",
+"rate": 1
+},
+{
+"id": "wallet011_057",
+"text": "Remember the three prices. Insure the rebuild. Read the roof line. And look for the percent sign.",
+"rate": 1
+},
+{
+"id": "wallet011_060",
+"text": "When did you last check your Coverage A? This year, last year, or, what's Coverage A?",
+"rate": 1
+}
+]
+}
