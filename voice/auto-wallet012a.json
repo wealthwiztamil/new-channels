@@ -1,0 +1,295 @@
+{
+"name": "auto-wallet012a",
+"lines": [
+{
+"id": "wallet012_001",
+"text": "A broken leg. The hospital bill says, forty thousand dollars.",
+"rate": 1
+},
+{
+"id": "wallet012_002",
+"text": "One person pays six thousand. Another, with the same leg, pays two thousand.",
+"rate": 1
+},
+{
+"id": "wallet012_003",
+"text": "The difference is five words on a card they never read.",
+"rate": 1
+},
+{
+"id": "wallet012_004",
+"text": "Learn them once, and no health plan can confuse you again.",
+"rate": 1
+},
+{
+"id": "wallet012_006",
+"text": "Education only, not medical or insurance advice. Plans differ, so check yours.",
+"rate": 1
+},
+{
+"id": "wallet012_007",
+"text": "Let's use one picture. A theme park.",
+"rate": 1
+},
+{
+"id": "wallet012_008",
+"text": "Word one, premium. The entry ticket. You pay it every month, even if you never ride anything.",
+"rate": 1
+},
+{
+"id": "wallet012_009",
+"text": "Word two, deductible. The amount you pay for rides yourself, before the park starts helping.",
+"rate": 1
+},
+{
+"id": "wallet012_010",
+"text": "Word three, copay. A small fixed price at certain booths. Thirty dollars for a doctor visit, say.",
+"rate": 1
+},
+{
+"id": "wallet012_011",
+"text": "Word four, coinsurance. After the deductible, you split the price. You pay twenty percent, the plan pays eighty.",
+"rate": 1
+},
+{
+"id": "wallet012_012",
+"text": "Word five, out of pocket maximum. The most you can spend on covered rides in a year. After that, they're free.",
+"rate": 1
+},
+{
+"id": "wallet012_013",
+"text": "Ticket, first, fixed, split, ceiling.",
+"rate": 1
+},
+{
+"id": "wallet012_014",
+"text": "Now let's shrink that forty thousand dollar bill. Real order, step by step.",
+"rate": 1
+},
+{
+"id": "wallet012_015",
+"text": "Step one. The plan has a negotiated price. Forty thousand becomes twenty five thousand. That's called the allowed amount.",
+"rate": 1
+},
+{
+"id": "wallet012_016",
+"text": "Step two. Your deductible is two thousand. You pay that.",
+"rate": 1
+},
+{
+"id": "wallet012_017",
+"text": "Twenty three thousand is left.",
+"rate": 1
+},
+{
+"id": "wallet012_018",
+"text": "Step three. Coinsurance. Twenty percent of twenty three thousand is forty six hundred.",
+"rate": 1
+},
+{
+"id": "wallet012_019",
+"text": "So you'd owe two thousand, plus forty six hundred. Sixty six hundred.",
+"rate": 1
+},
+{
+"id": "wallet012_020",
+"text": "Step four. The ceiling. Your plan's maximum is six thousand. So you stop at six.",
+"rate": 1
+},
+{
+"id": "wallet012_021",
+"text": "And for the rest of that year, covered in network care costs you nothing more.",
+"rate": 1
+},
+{
+"id": "wallet012_022",
+"text": "How high can that ceiling be? There's a federal limit, and it just moved.",
+"rate": 1
+},
+{
+"id": "wallet012_023",
+"text": "For 2026, it was ten thousand six hundred for one person.",
+"rate": 1
+},
+{
+"id": "wallet012_024",
+"text": "For 2027, it's twelve thousand. For a family, twenty four thousand.",
+"rate": 1
+},
+{
+"id": "wallet012_025",
+"text": "That's a fourteen hundred dollar jump in one year.",
+"rate": 1
+},
+{
+"id": "wallet012_026",
+"text": "Your plan can be lower. And for 2027, some bronze and catastrophic plans are allowed to go higher. So read the number.",
+"rate": 1
+},
+{
+"id": "wallet012_027",
+"text": "Three things never count toward it. Your premium, care that isn't covered, and most out of network bills.",
+"rate": 1
+},
+{
+"id": "wallet012_028",
+"text": "So which plan is cheaper? Don't compare premiums. Compare years.",
+"rate": 1
+},
+{
+"id": "wallet012_029",
+"text": "Plan A. Two hundred fifty a month, and an eight thousand dollar maximum.",
+"rate": 1
+},
+{
+"id": "wallet012_030",
+"text": "Plan B. Four hundred fifty a month, and a three thousand dollar maximum.",
+"rate": 1
+},
+{
+"id": "wallet012_031",
+"text": "In a healthy year, A costs three thousand. B costs fifty four hundred.",
+"rate": 1
+},
+{
+"id": "wallet012_032",
+"text": "In a terrible year, A costs three thousand plus eight. Eleven thousand.",
+"rate": 1
+},
+{
+"id": "wallet012_033",
+"text": "B costs fifty four hundred plus three. Eighty four hundred.",
+"rate": 1
+},
+{
+"id": "wallet012_034",
+"text": "So A wins the good year by twenty four hundred. B wins the bad year by twenty six hundred.",
+"rate": 1
+},
+{
+"id": "wallet012_035",
+"text": "That's the whole game. How likely is a bad year, and could you survive it?",
+"rate": 1
+},
+{
+"id": "wallet012_036",
+"text": "If you have a surgery planned, a baby coming, or expensive medicine, run the bad year first.",
+"rate": 1
+},
+{
+"id": "wallet012_037",
+"text": "Some high deductible plans unlock a health savings account. An H S A.",
+"rate": 1
+},
+{
+"id": "wallet012_038",
+"text": "Money goes in before tax, grows without tax, and comes out without tax for medical costs.",
+"rate": 1
+},
+{
+"id": "wallet012_039",
+"text": "For 2027, the limit is forty five hundred for one person, and nine thousand for a family.",
+"rate": 1
+},
+{
+"id": "wallet012_040",
+"text": "Put in four thousand, in the twenty two percent bracket, and you save eight hundred eighty in federal income tax.",
+"rate": 1
+},
+{
+"id": "wallet012_041",
+"text": "Here's a strange trick of timing. Deductibles usually reset every January.",
+"rate": 1
+},
+{
+"id": "wallet012_042",
+"text": "Say you've already hit your ceiling in October. A knee scan you need costs you nothing in November.",
+"rate": 1
+},
+{
+"id": "wallet012_043",
+"text": "Wait until January, and the same scan could cost you two thousand.",
+"rate": 1
+},
+{
+"id": "wallet012_044",
+"text": "So once you've met your deductible, ask your doctor what makes sense to do this year.",
+"rate": 1
+},
+{
+"id": "wallet012_045",
+"text": "What about emergencies? You can't check a network from an ambulance stretcher.",
+"rate": 1
+},
+{
+"id": "wallet012_046",
+"text": "Federal rules protect you from most surprise out of network bills for emergency care.",
+"rate": 1
+},
+{
+"id": "wallet012_047",
+"text": "Ground ambulances are a common gap. So if you get one of those bills, ask questions before you pay.",
+"rate": 1
+},
+{
+"id": "wallet012_048",
+"text": "Never delay a real emergency over a bill. Get care first.",
+"rate": 1
+},
+{
+"id": "wallet012_049",
+"text": "One more, for families. There are often two ceilings. One for each person, and one for everyone.",
+"rate": 1
+},
+{
+"id": "wallet012_050",
+"text": "So one very sick child doesn't have to use up the whole family limit before the plan pays in full.",
+"rate": 1
+},
+{
+"id": "wallet012_051",
+"text": "Three expensive mistakes.",
+"rate": 1
+},
+{
+"id": "wallet012_052",
+"text": "One. Asking, do you take my insurance? The better question is, are you in network for my exact plan?",
+"rate": 1
+},
+{
+"id": "wallet012_053",
+"text": "Two. Skipping free care. Most plans cover many preventive visits and screenings at no cost, in network.",
+"rate": 1
+},
+{
+"id": "wallet012_054",
+"text": "Three. Paying the first bill you see. Wait for the explanation of benefits, and match the two.",
+"rate": 1
+},
+{
+"id": "wallet012_055",
+"text": "If they don't match, call. Ask for an itemized bill. Mistakes happen.",
+"rate": 1
+},
+{
+"id": "wallet012_056",
+"text": "And if you can't pay, ask the hospital about financial assistance before it goes to collections.",
+"rate": 1
+},
+{
+"id": "wallet012_057",
+"text": "Ticket, first, fixed, split, ceiling. Five words.",
+"rate": 1
+},
+{
+"id": "wallet012_058",
+"text": "Take out your card, and find your ceiling tonight.",
+"rate": 1
+},
+{
+"id": "wallet012_060",
+"text": "Which word confused you most, before today?",
+"rate": 1
+}
+]
+}
