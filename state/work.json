@@ -415,9 +415,7 @@
   ],
   "voice_done": [],
   "rendering": [],
-  "ready": [
-   6
-  ],
+  "ready": [],
   "posted": {
    "1": {
     "at": "2026-12-28T04:59+05:30",
@@ -497,6 +495,19 @@
     ],
     "yt": "CpxSzyQLTG0",
     "key": "vazhi_007"
+   },
+   "6": {
+    "at": "2027-01-03T06:00+05:30",
+    "shorts": [
+     {
+      "at": "2027-01-03T18:00+05:30",
+      "key": "vazhi_006s",
+      "yt": "-2BbhsDxEfQ",
+      "reel": "6b374aa385d68a419c0e916e"
+     }
+    ],
+    "yt": "W3mZRSZm1yU",
+    "key": "vazhi_006"
    }
   },
   "failed": []
