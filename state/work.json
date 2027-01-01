@@ -520,11 +520,10 @@
    11
   ],
   "voice_done": [],
-  "rendering": [
-   7
-  ],
+  "rendering": [],
   "ready": [
-   6
+   6,
+   7
   ],
   "posted": {
    "1": {
