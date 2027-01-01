@@ -1,0 +1,320 @@
+{
+"name": "auto-wallet013a",
+"lines": [
+{
+"id": "wallet013_001",
+"text": "You look down at your phone for two seconds. The light turns red.",
+"rate": 1
+},
+{
+"id": "wallet013_002",
+"text": "Three people are hurt. Their medical bills and lost wages come to nine hundred thousand dollars.",
+"rate": 1
+},
+{
+"id": "wallet013_003",
+"text": "Your car insurance covers three hundred thousand. And stops.",
+"rate": 1
+},
+{
+"id": "wallet013_004",
+"text": "So who pays the other six hundred thousand?",
+"rate": 1
+},
+{
+"id": "wallet013_005",
+"text": "Your savings. Possibly your house. Maybe part of your future paychecks.",
+"rate": 1
+},
+{
+"id": "wallet013_006",
+"text": "Unless you own a boring little policy called an umbrella.",
+"rate": 1
+},
+{
+"id": "wallet013_008",
+"text": "Here's how it works. Your car and home policies are the small umbrella.",
+"rate": 1
+},
+{
+"id": "wallet013_009",
+"text": "When a covered claim soaks through them, the big one opens.",
+"rate": 1
+},
+{
+"id": "wallet013_010",
+"text": "It doesn't pay for your car, or your kitchen. It pays other people, when you're legally responsible.",
+"rate": 1
+},
+{
+"id": "wallet013_011",
+"text": "It can also help with lawyers, and sometimes with things basic policies skip, like certain libel claims.",
+"rate": 1
+},
+{
+"id": "wallet013_012",
+"text": "Let's replay that crash with a one million dollar umbrella.",
+"rate": 1
+},
+{
+"id": "wallet013_013",
+"text": "Damages, nine hundred thousand. Your auto policy pays the first three hundred.",
+"rate": 1
+},
+{
+"id": "wallet013_014",
+"text": "The umbrella pays the next six hundred.",
+"rate": 1
+},
+{
+"id": "wallet013_015",
+"text": "You keep your savings. You keep the house. And four hundred thousand of the umbrella is still unused.",
+"rate": 1
+},
+{
+"id": "wallet013_016",
+"text": "Same crash. Completely different life afterwards.",
+"rate": 1
+},
+{
+"id": "wallet013_017",
+"text": "What does that cost? As an example, say two hundred forty dollars a year.",
+"rate": 1
+},
+{
+"id": "wallet013_018",
+"text": "That's twenty a month.",
+"rate": 1
+},
+{
+"id": "wallet013_019",
+"text": "For one million dollars of cover. That is about twenty four cents for every thousand dollars.",
+"rate": 1
+},
+{
+"id": "wallet013_020",
+"text": "Each extra million is often cheaper than the first.",
+"rate": 1
+},
+{
+"id": "wallet013_021",
+"text": "Why so cheap? Because it rarely has to pay. It's built for the rare, enormous day.",
+"rate": 1
+},
+{
+"id": "wallet013_022",
+"text": "Now the catch. You can't just buy the big umbrella. You need a strong small one first.",
+"rate": 1
+},
+{
+"id": "wallet013_023",
+"text": "Insurers usually require higher limits on your car and home. For example, two hundred fifty thousand per person, five hundred per accident.",
+"rate": 1
+},
+{
+"id": "wallet013_024",
+"text": "If you carry fifty, one hundred, you'd have to raise that. Say it costs one hundred eighty more a year.",
+"rate": 1
+},
+{
+"id": "wallet013_025",
+"text": "So the real price is two forty plus one eighty. Four hundred twenty a year.",
+"rate": 1
+},
+{
+"id": "wallet013_026",
+"text": "Thirty five dollars a month, for all of it. That's the number to judge.",
+"rate": 1
+},
+{
+"id": "wallet013_027",
+"text": "And if you let the lower policy lapse, there can be a gap that you pay yourself.",
+"rate": 1
+},
+{
+"id": "wallet013_028",
+"text": "Who should at least get a quote?",
+"rate": 1
+},
+{
+"id": "wallet013_029",
+"text": "A teen driver in the house.",
+"rate": 1
+},
+{
+"id": "wallet013_030",
+"text": "A pool, a trampoline, or a treehouse.",
+"rate": 1
+},
+{
+"id": "wallet013_031",
+"text": "A dog. Even a sweet one.",
+"rate": 1
+},
+{
+"id": "wallet013_032",
+"text": "A rental property, or guests who pay to stay.",
+"rate": 1
+},
+{
+"id": "wallet013_033",
+"text": "Someone who coaches, volunteers, or posts opinions online for a big audience.",
+"rate": 1
+},
+{
+"id": "wallet013_034",
+"text": "And a simple math test. Add your savings, investments, and home equity.",
+"rate": 1
+},
+{
+"id": "wallet013_035",
+"text": "Say fifty, plus one hundred fifty, plus two hundred thousand. Four hundred thousand.",
+"rate": 1
+},
+{
+"id": "wallet013_036",
+"text": "If your liability limit is lower than that number, you have something to protect.",
+"rate": 1
+},
+{
+"id": "wallet013_037",
+"text": "I don't own much, so nobody would sue me. Careful.",
+"rate": 1
+},
+{
+"id": "wallet013_038",
+"text": "In many states, a judgment can reach part of your future wages, sometimes for years.",
+"rate": 1
+},
+{
+"id": "wallet013_039",
+"text": "A young nurse with ten thousand dollars saved, and forty years of income ahead, has more at risk than it looks.",
+"rate": 1
+},
+{
+"id": "wallet013_040",
+"text": "And who may not need one today?",
+"rate": 1
+},
+{
+"id": "wallet013_041",
+"text": "No car, no property, no big exposure. Strong renters liability may be enough for now.",
+"rate": 1
+},
+{
+"id": "wallet013_042",
+"text": "If you're skipping health insurance, or have no emergency fund, fix those first.",
+"rate": 1
+},
+{
+"id": "wallet013_043",
+"text": "What it won't do.",
+"rate": 1
+},
+{
+"id": "wallet013_044",
+"text": "It won't cover your own injuries.",
+"rate": 1
+},
+{
+"id": "wallet013_045",
+"text": "It won't cover business activities. That needs its own policy.",
+"rate": 1
+},
+{
+"id": "wallet013_046",
+"text": "It won't cover harm done on purpose.",
+"rate": 1
+},
+{
+"id": "wallet013_047",
+"text": "And it may not cover certain vehicles, or some dog breeds. Read the exclusions page.",
+"rate": 1
+},
+{
+"id": "wallet013_048",
+"text": "If the bad day comes, four rules.",
+"rate": 1
+},
+{
+"id": "wallet013_049",
+"text": "Help people first, and call emergency services.",
+"rate": 1
+},
+{
+"id": "wallet013_050",
+"text": "Take photos, names, and witness numbers.",
+"rate": 1
+},
+{
+"id": "wallet013_051",
+"text": "Be polite, and stick to the facts. Don't argue about fault at the roadside.",
+"rate": 1
+},
+{
+"id": "wallet013_052",
+"text": "Tell your insurers quickly. Both of them. Car first, and umbrella too.",
+"rate": 1
+},
+{
+"id": "wallet013_053",
+"text": "How much should you buy? A common starting point is your net worth, rounded up to the next million.",
+"rate": 1
+},
+{
+"id": "wallet013_054",
+"text": "House equity, savings, and investments add up to seven hundred thousand? Look at one million.",
+"rate": 1
+},
+{
+"id": "wallet013_055",
+"text": "Two myths.",
+"rate": 1
+},
+{
+"id": "wallet013_056",
+"text": "Myth one. Umbrellas are for millionaires. No. They're for people who can't afford a million dollar mistake.",
+"rate": 1
+},
+{
+"id": "wallet013_057",
+"text": "Myth two. Full coverage includes this. No. As we saw, full coverage is only a nickname.",
+"rate": 1
+},
+{
+"id": "wallet013_058",
+"text": "One phone call. Three questions.",
+"rate": 1
+},
+{
+"id": "wallet013_059",
+"text": "One. What are my liability limits today, on car and home?",
+"rate": 1
+},
+{
+"id": "wallet013_060",
+"text": "Two. What would it cost to raise them, plus add one million on top?",
+"rate": 1
+},
+{
+"id": "wallet013_061",
+"text": "Three. Does it include uninsured motorist cover, for when the other driver has nothing?",
+"rate": 1
+},
+{
+"id": "wallet013_062",
+"text": "Write the total down. Then decide with a number, not a feeling.",
+"rate": 1
+},
+{
+"id": "wallet013_063",
+"text": "You don't buy an umbrella because it's raining. You buy it because one day, it might pour.",
+"rate": 1
+},
+{
+"id": "wallet013_066",
+"text": "Do you know your liability limit without looking? Yes, or no.",
+"rate": 1
+}
+]
+}
