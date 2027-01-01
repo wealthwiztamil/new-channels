@@ -1,17 +1,17 @@
 # 3. இதுவரைக்கும் என்ன, அடுத்து என்ன
 
-தானா உருவானது: 29 Dec 2026, 11:18 AM
+தானா உருவானது: 01 Jan 2027, 09:00 AM
 
 ## எண்ணிக்கை
 
 | சேனல் | தலைப்பு | Script | Voice ஓடுது | Ready (Private) | Posted (Public) | நாளைக்கு எத்தனை |
 | --- | --- | --- | --- | --- | --- | --- |
-| Money Mastery Tamil | 135 | 34 | 2 | 3 | 0 | 1 full, 2 Short/Reel |
-| Galaxy Tech Corner | 67 | 34 | 0 | 1 | 3 | 1 full, 1 Short/Reel |
-| Wallet & Wall Street | 50 | 34 | 1 | 1 | 2 | 1 full, 1 Short/Reel |
-| வழித்தோன்றல் | 50 | 34 | 1 | 0 | 3 | 1 full, 1 Short/Reel |
-| Nattu Boltu | 50 | 34 | 1 | 2 | 1 | 1 full, 1 Short/Reel |
-| Zero Light Tamil | 65 | 34 | 2 | 1 | 1 | 1 full, 1 Short/Reel |
+| Money Mastery Tamil | 135 | 34 | 2 | 7 | 2 | 1 full, 2 Short/Reel |
+| Galaxy Tech Corner | 67 | 34 | 0 | 4 | 5 | 1 full, 1 Short/Reel |
+| Wallet & Wall Street | 50 | 34 | 1 | 5 | 5 | 1 full, 1 Short/Reel |
+| வழித்தோன்றல் | 50 | 34 | 3 | 0 | 5 | 1 full, 1 Short/Reel |
+| Nattu Boltu | 50 | 34 | 6 | 1 | 4 | 1 full, 1 Short/Reel |
+| Zero Light Tamil | 65 | 34 | 4 | 0 | 4 | 1 full, 1 Short/Reel |
 
 மொத்த தலைப்பு: **417**. ஒரு வருஷத்துக்கு வேணும்: 2,190.
 
