@@ -82,7 +82,7 @@
    "f": "auto-fintech012a",
    "tail": "f012a",
    "en": false,
-   "tries": 0,
+   "tries": 1,
    "at": "2027-01-01T07:56+00:00"
   },
   {
@@ -97,13 +97,6 @@
    "tail": "w012a",
    "en": true,
    "tries": 0,
-   "at": "2027-01-01T09:36+00:00"
-  },
-  {
-   "f": "auto-nattu012a",
-   "tail": "n012a",
-   "en": false,
-   "tries": 1,
    "at": "2027-01-01T09:36+00:00"
   },
   {
