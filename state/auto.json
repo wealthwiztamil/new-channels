@@ -79,13 +79,6 @@
  },
  "jobs": [
   {
-   "f": "auto-nattu010b",
-   "tail": "n010b",
-   "en": false,
-   "tries": 1,
-   "at": "2026-12-31T18:24+00:00"
-  },
-  {
    "f": "auto-fintech011a",
    "tail": "f011a",
    "en": false,
