@@ -119,9 +119,23 @@
    "en": true,
    "tries": 0,
    "at": "2026-12-31T23:19+00:00"
+  },
+  {
+   "f": "auto-nattu011a",
+   "tail": "n011a",
+   "en": false,
+   "tries": 0,
+   "at": "2027-01-01T00:18+00:00"
   }
  ],
- "wait": [],
+ "wait": [
+  {
+   "f": "auto-nattu011b",
+   "tail": "n011b",
+   "en": false,
+   "tries": 0
+  }
+ ],
  "gpulog": [
   {
    "at": "2026-12-28T11:36+00:00",
