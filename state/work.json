@@ -2,11 +2,12 @@
  "fintech": {
   "voice_running": [
    8,
-   12,
    13
   ],
   "voice_done": [],
-  "rendering": [],
+  "rendering": [
+   12
+  ],
   "ready": [],
   "posted": {
    "1": {
