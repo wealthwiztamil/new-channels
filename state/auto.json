@@ -112,9 +112,23 @@
    "en": false,
    "tries": 0,
    "at": "2027-01-01T01:52+00:00"
+  },
+  {
+   "f": "auto-fintech012a",
+   "tail": "f012a",
+   "en": false,
+   "tries": 0,
+   "at": "2027-01-01T07:56+00:00"
   }
  ],
- "wait": [],
+ "wait": [
+  {
+   "f": "auto-fintech012b",
+   "tail": "f012b",
+   "en": false,
+   "tries": 0
+  }
+ ],
  "gpulog": [
   {
    "at": "2026-12-28T11:36+00:00",
