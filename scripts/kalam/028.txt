@@ -1,11 +1,11 @@
 # title: Antikythera Mechanism: 2,000 வருஷத்துக்கு முன்னாடி ஒரு Computer? | Tamil
-# desc: கடலுக்கு அடியில கிடைச்ச ஒரு பச்சை நிற கட்டி. X-ray எடுத்து பாத்தா உள்ள பல் சக்கரம்! கிரகணத்தை முன்னாடியே சொல்ற கருவியை யார் பண்ணாங்க?
+# desc: கடலுக்கு அடியில கிடைச்ச ஒரு பச்சை நிற கட்டி. X-ray எடுத்து பாத்தா உள்ள gears! கிரகணத்தை முன்னாடியே சொல்ற கருவியை யார் பண்ணாங்க?
 # short: 1-3,6-15
 # src: https://www.nature.com/articles/s41598-021-84310-w ; https://www.britannica.com/topic/Antikythera-mechanism
 # cuts: cuts/kalam028.txt
 [Hook | green corroded bronze lump with a gear outline, black background]
 இது ஒரு பச்சை நிற கட்டி. கடலுக்கு அடியில 2,000 years கிடந்துச்சு. || 2,000 years கடலுக்குள்ள || big
-ஒரு நாள் அது உடைஞ்சுது. உள்ள பாத்தவர் நம்பவே இல்ல. பல் சக்கரம்! || உள்ள... பல் சக்கரம்! || warn
+ஒரு நாள் அது உடைஞ்சுது. உள்ள பாத்தவர் நம்பவே இல்ல. gears! || உள்ள... Gears! || warn
 இந்த மாதிரி கருவி திரும்ப வர, உலகத்துக்கு இன்னும் ஆயிரம் வருஷத்துக்கு மேல ஆச்சு. இதை யார் பண்ணாங்க? || இதை யார் பண்ணாங்க? || big
 வாங்க, எப்படினு பாக்கலாம். || வாங்க, பாக்கலாம் || 
 Welcome to Zero Light Tamil! || Welcome to Zero Light Tamil || logo

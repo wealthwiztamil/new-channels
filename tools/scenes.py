@@ -112,7 +112,8 @@ def choose(eye,c,p,used,old):
     for x,f in zip(X,F):
         if f is None:continue
         v=[float(f@w) for w in W];sc=(v[0]+v[1])/2-(.03 if x[0] in old else 0)
-        if x[0] not in used and max(v[2:])<sc+.012:o.append((sc,x))
+        if x[0] not in used and x[0] not in old and max(v[2:])<sc+.012:   # a film that was in another video never comes back (owner, 2 Jan)
+            o.append((sc,x))
     o.sort(key=lambda q:-q[0]);o=[q for q in o if q[0]>=LIMIT][:2];print(f"{'%.3f'%o[0][0] if o else 'none '} {len(X)} seen | {p[:70]} | {', '.join(q[1][4]+' '+re.sub('https://[^ ]*video/','',q[1][3])[:50] for q in o)}");return [q[1] for q in o]
 LIMIT=.298
 def frames(E,name,src,sec=8):

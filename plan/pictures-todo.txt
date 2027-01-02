@@ -1,0 +1,507 @@
+SCENE PICTURES TO MAKE (16:9, 1280x720 or larger, JPG). File name = the name at the start of the line + .jpg
+For every line: draw what the line says, in the style of its channel (first word of the name). NO text, letters, numbers, logos or watermarks. No maps, flags or state emblems. No real or famous persons. The whole picture is filled, no frame. Every picture different in angle, distance and light: some very near, some far, some from above, some from below.
+
+STYLE NATTU: bright cutaway picture of a machine or plant, as in a premium science book. Clean light background (pale yellow, mint or sky blue), one big object, inside parts visible in strong different colours, sharp studio light.
+STYLE ZERO: dark cinematic film still. Black and deep teal, one single warm light in the picture, fog, huge scale, tiny human or none, lonely and mysterious.
+STYLE VAZHI: hand painted picture of old Tamil Nadu, oil painting look, sunset gold, maroon and leaf green. Nothing modern. People modestly dressed, adults.
+STYLE GALAXY: modern 3D picture, dark violet room with neon green and blue light, a small Tamil shop or a laptop, clean and glowing.
+1. gtc_9_01 | three glowing boxes connected by a line of light on a dark board
+2. gtc_9_02 | factory line with small robotic arms passing one box
+3. gtc_9_03 | laptop on a table with a soft blue screen
+4. gtc_9_04 | single glowing box with a lightning mark
+5. gtc_9_05 | second glowing box shaped like a grid
+6. gtc_9_06 | third glowing box with a paper plane shape
+7. gtc_9_07 | green tick glowing over three connected boxes
+8. gtc_9_08 | branching glowing lines spreading like a tree
+9. gtc_9_09 | three small red lamps blinking on a board
+10. gtc_9_10 | three boxes glowing on a calm desk
+11. vazhi_9_01 | endless library corridor, one small lamp
+12. vazhi_9_03 | white bird bending over a bowl of milk
+13. vazhi_9_05 | phone screen glow beside an open book
+14. vazhi_9_06 | village reading room, old man and a young student
+15. vazhi_9_07 | bowl of milk with a drop of ink falling
+16. vazhi_9_08 | hourglass beside a stack of books
+17. vazhi_9_09 | palm leaf manuscript close up, warm light
+18. vazhi_9_10 | study table with one book, others stacked away
+19. vazhi_9_11 | white bird flying over still water at dawn
+20. gtc_10_01 | ringing telephone glowing on an empty reception desk at night
+21. gtc_10_02 | sound waves entering a glowing ear shape made of light
+22. gtc_10_03 | small calendar, bell and price tag on a desk
+23. gtc_10_04 | sealed envelope with a red wax stamp
+24. gtc_10_05 | cracked glass sound wave
+25. gtc_10_06 | coins stacked beside a telephone
+26. gtc_10_07 | row of small shops at night with lights off
+27. gtc_10_08 | paper with ten question marks on a reception desk
+28. gtc_10_09 | calm reception desk in morning light
+29. vazhi_10_01 | shelf full of books, dusty running shoes below
+30. vazhi_10_03 | potter centring clay on a wheel
+31. vazhi_10_04 | three stones placed as steps across a stream
+32. vazhi_10_05 | father and son at a roadside, a wallet on the ground
+33. vazhi_10_06 | long bridge with a missing plank
+34. vazhi_10_07 | glass of muddy water slowly settling
+35. vazhi_10_08 | craftsman teaching an apprentice
+36. vazhi_10_09 | small calendar with a few marks, a pencil
+37. vazhi_10_10 | running shoes now muddy, placed by the door
+38. gtc_11_01 | glowing map pin floating above a dark street map
+39. gtc_11_02 | small shop front at dusk with a bright sign
+40. gtc_11_03 | phone on a counter showing a simple form shape
+41. gtc_11_04 | three glowing stones balanced on each other
+42. gtc_11_05 | five small glowing stars on dark wood
+43. gtc_11_06 | camera beside clean tools on a bench
+44. gtc_11_07 | small shop shutter half open with morning light
+45. gtc_11_08 | glowing map pin over a small lit shop
+46. kalam_9_01 | one glowing point of light in complete darkness
+47. kalam_9_02 | single thin glowing line stretching through the dark
+48. kalam_9_03 | large sheet of white paper floating flat in dark space
+49. kalam_9_04 | glowing wire cube turning slowly in the dark
+50. kalam_9_05 | glowing cube inside a larger glowing cube, corners joined
+51. kalam_9_06 | old clock floating above a glowing grid in space
+52. kalam_9_07 | many thin glowing strings curled up in the dark
+53. kalam_9_08 | point, line, square and cube glowing in a row
+54. vazhi_11_01 | wide land, tall sky and deep sea in one view
+55. vazhi_11_03 | blue kurinji flowers covering a hill slope
+56. vazhi_11_04 | tiny flower close up with a bee, hill blurred behind
+57. vazhi_11_05 | hills covered in blue, misty morning
+58. vazhi_11_07 | elderly couple at a tea table, two steel tumblers
+59. vazhi_11_08 | woman standing at a doorway looking at the hills
+60. vazhi_11_09 | wooden ruler, a clock and a scale on a table
+61. vazhi_11_10 | hand writing a small note on paper
+62. vazhi_11_11 | full moon over the hills, honeycomb silhouette
+63. gtc_12_01 | empty plot of land at dawn with a small name board
+64. gtc_12_02 | small house on green land, path leading to the gate
+65. gtc_12_03 | many small name boards on a wall, one glowing
+66. gtc_12_04 | price tag with a hidden second tag behind it
+67. gtc_12_05 | brass key on official looking blank papers
+68. gtc_12_06 | small and large server boxes glowing in a dark room
+69. gtc_12_07 | brass letter box glowing on a gate
+70. gtc_12_08 | open safe with a key and folded papers
+71. gtc_12_09 | finished small house with lights on, name board at the gate
+72. kalam_10_01 | printed sheet of numbers with a red circle drawn on it, desk lamp
+73. kalam_10_02 | huge flat radio telescope in a grassy field at night, stars above
+74. kalam_10_03 | long strip of printer paper with columns of numbers
+75. kalam_10_04 | beam of light sweeping slowly across a starry sky
+76. kalam_10_05 | faint pink hydrogen cloud glowing between stars
+77. kalam_10_06 | empty night sky over a quiet field, telescope silhouette
+78. kalam_10_07 | bright flash from a small star lighting up a dark cloud
+79. kalam_10_08 | milky way above a dark horizon, one tiny red circle in the sky
+80. vazhi_12_01 | child's small footprints beside five larger footprints
+81. vazhi_12_03 | mother holding a child at a doorway, blacksmith's forge glowing far behind
+82. vazhi_12_04 | five stones forming an arch, one at the top
+83. vazhi_12_05 | old spear on a wall beside a modern toolbox
+84. vazhi_12_06 | street light over a girl studying on a step
+85. vazhi_12_08 | father washing dishes while the child watches
+86. vazhi_12_09 | neighbour teaching a child to ride a bicycle
+87. vazhi_12_10 | five hands raising a lamp together
+88. gtc_13_01 | empty shop with the door wide open and lights on
+89. gtc_13_02 | funnel of glass with sand falling through
+90. gtc_13_03 | confusing signboard with too many arrows
+91. gtc_13_04 | tiny button lost in a huge grey wall
+92. gtc_13_05 | snail crawling on a dark road
+93. gtc_13_06 | long paper form rolling down a staircase
+94. gtc_13_07 | blank picture frames on a wall
+95. gtc_13_08 | phone lying on a table beside a stopwatch
+96. gtc_13_09 | small workshop with glowing phone on the bench
+97. gtc_13_10 | wrench and small bulb on a clean bench
+98. gtc_13_11 | open door with warm light and a clear sign
+99. nattu_13_01 | oil stained shirt spinning in clear water
+100. nattu_13_02 | giant soap molecule with a round head and a long tail
+101. nattu_13_03 | hands being washed, tiny dirt balls leaving
+102. nattu_13_04 | cutaway of a top load washing machine
+103. nattu_13_05 | clothes rubbing against each other in swirling water
+104. nattu_13_06 | cloudy water draining, clear water coming in
+105. nattu_13_07 | meter, water tap and a shirt
+106. nattu_13_08 | two machines side by side
+107. nattu_13_09 | wet cloth pressed on the drum wall, water flying out
+108. nattu_13_10 | speed dial with 1000 RPM and a calculator
+109. nattu_13_11 | machine walking on a tiled floor
+110. nattu_13_12 | two spoons of powder, one tiny one huge
+111. nattu_13_13 | kettle with white scale next to a tap
+112. nattu_13_14 | three stained cloth pieces: blood, ink, turmeric
+113. nattu_13_15 | shirt drying in shade, another in harsh sun
+114. nattu_13_16 | two cleaning bottles with a cross between
+115. nattu_13_17 | shirt tag with small symbols
+116. nattu_13_18 | piles of white, dark and heavy clothes
+117. nattu_13_19 | open machine door, clean rubber ring
+118. nattu_13_20 | clean white shirt on a line in the sun
+119. kalam_11_01 | small spacecraft with a white dish drifting in endless black space
+120. kalam_11_02 | glowing distance counter over the dark solar system
+121. kalam_11_03 | beam of light leaving the earth and passing the moon
+122. kalam_11_04 | giant striped planet with a tiny spacecraft passing
+123. kalam_11_05 | one tiny pale dot inside a thin beam of light, black space
+124. kalam_11_06 | small warm glowing block inside a dark machine
+125. kalam_11_07 | quiet control room with many dark screens, one blinking green light
+126. kalam_11_08 | golden disc shining in darkness
+127. kalam_11_09 | tiny spacecraft among countless stars, very far away
+128. vazhi_13_01 | two neighbours' houses with a low wall between
+129. vazhi_13_03 | hand placing a basket of fruit on a doorstep
+130. vazhi_13_04 | two stones on a scale, one replaced by a flower
+131. vazhi_13_05 | old woman handing a covered dish over a wall
+132. vazhi_13_06 | closed gate with a small lamp
+133. vazhi_13_08 | two people pulling a rope over a deep pit
+134. vazhi_13_09 | office desk, a cup of tea placed beside another person's keyboard
+135. vazhi_13_10 | two children sharing a toy after a quarrel
+136. vazhi_13_12 | two clean doorsteps with matching kolam patterns
+137. gtc_14_01 | row of paper boats drifting away on dark water
+138. gtc_14_02 | stopwatch beside a glowing phone
+139. gtc_14_03 | five stepping stones across a small stream
+140. gtc_14_04 | two baskets, one metal and one woven
+141. gtc_14_05 | red stop lamp glowing on a road
+142. gtc_14_06 | glass jar slowly filling with coins
+143. gtc_14_07 | three small folders in different colours on a desk
+144. gtc_14_08 | paper boats returning to the shore at sunrise
+145. nattu_14_01 | turmeric root falling into a mixer jar
+146. nattu_14_02 | calculator with a spinning blade
+147. nattu_14_03 | swirling liquid in a jar, cutaway
+148. nattu_14_04 | cutaway of a universal motor with brushes
+149. nattu_14_05 | plastic star shaped coupler close up
+150. nattu_14_06 | red reset button under the mixer
+151. nattu_14_07 | two mixers with 500 and 750 labels
+152. nattu_14_08 | warm masala powder, steam rising
+153. nattu_14_09 | sound waves from a mixer, cloth pad under it
+154. nattu_14_10 | stone wet grinder beside a mixer with two idlis
+155. nattu_14_11 | layers of ingredients in a cut jar
+156. nattu_14_12 | hands checking a mixer jar step by step
+157. nattu_14_13 | mixer dial with one two three and pulse marks
+158. nattu_14_14 | old stone grinder fading into a modern mixer
+159. nattu_14_15 | jar lid flying with hot sambar crossed out
+160. nattu_14_16 | hands drying a jar base, brush beside it
+161. nattu_14_17 | yellow turmeric powder in a bowl, still mixer
+162. kalam_12_01 | old brass weighing scale in a dim room, one candle
+163. kalam_12_02 | old hospital corridor in 1900s style, empty, gas lamps
+164. kalam_12_03 | empty iron bed standing on a large industrial scale platform
+165. kalam_12_04 | six old paper record cards on a table, several crossed out
+166. kalam_12_05 | cold breath mist rising in dark air
+167. kalam_12_06 | many small oil lamps glowing beside a dark river
+168. kalam_12_07 | brass scale perfectly balanced, soft morning light
+169. vazhi_14_01 | village square, elders seated under a banyan tree
+170. vazhi_14_03 | grey haired elders listening, one hand on a walking stick
+171. vazhi_14_04 | two doors, one wide open and low, one high
+172. vazhi_14_06 | grandfather repairing a toy with a child
+173. vazhi_14_07 | busy market lane, a vegetable cart with a weighing scale
+174. vazhi_14_08 | poet standing before a throne hall doorway
+175. vazhi_14_09 | list on paper with five simple lines
+176. vazhi_14_10 | banyan tree at sunset, one elder smiling
+177. gtc_15_01 | wall calendar with two red marks on the same square
+178. gtc_15_02 | cinema seat map glowing in the dark
+179. gtc_15_03 | laptop with a clean calendar grid
+180. gtc_15_04 | hourglass on a reception desk
+181. gtc_15_05 | empty chair in a waiting room
+182. gtc_15_06 | small fence across a wide field
+183. gtc_15_07 | dentist chair, barber chair and a study table in a row
+184. gtc_15_08 | tidy calendar page with one green mark
+185. nattu_15_01 | motorbike at speed, close on the tyre touching the road
+186. nattu_15_02 | cutaway of a tyre with air particles hitting the walls
+187. nattu_15_03 | palm print next to a tyre print on wet floor
+188. nattu_15_04 | tyre cut open showing rubber, steel and thread layers
+189. nattu_15_05 | white rubber sap and black powder mixing
+190. nattu_15_06 | tyre rolling through water, water shooting out
+191. nattu_15_07 | close up of the tyre side wall numbers
+192. nattu_15_08 | four digits inside an oval on a tyre, torch light
+193. nattu_15_09 | rubber tree with white sap dripping into a cup
+194. nattu_15_10 | two wheel cutaways, one with tube, one without
+195. nattu_15_11 | green valve cap beside a normal one
+196. nattu_15_12 | hand holding a gauge on a bike tyre in the morning
+197. nattu_15_13 | tyre stopping on dry road, wet road, sand
+198. nattu_15_14 | puncture shop, strips and patch on a table
+199. nattu_15_15 | odometer, two tyres swapped front to back
+200. nattu_15_16 | three tyre treads worn in different places
+201. nattu_15_17 | hand checking tread, small mirror
+202. nattu_15_18 | bike parked at sunset, clean tyre in front
+203. kalam_13_01 | huge red sun filling the sky above dry cracked land
+204. kalam_13_02 | glowing sun surface with moving loops of fire
+205. kalam_13_03 | long glowing timeline stretched across space, marker in the middle
+206. kalam_13_04 | dry ocean bed with white salt, hot hazy sky
+207. kalam_13_05 | enormous red star swallowing a tiny planet
+208. kalam_13_06 | small brilliant white star inside a glowing ring of gas
+209. kalam_13_07 | glowing nebula with new small stars forming inside
+210. vazhi_15_01 | empty well with a person still digging at dawn
+211. vazhi_15_03 | rough hands holding a clay pot
+212. vazhi_15_04 | wage coins on one side, a finished house on other
+213. vazhi_15_06 | young woman at an exam results board, then teaching in a small room
+214. vazhi_15_07 | old bookshelf with palm leaf bundles
+215. vazhi_15_08 | two students at desks, one smiling, one tired
+216. vazhi_15_09 | person pushing a wall while a door stands beside
+217. vazhi_15_10 | notebook page titled with three blank lines
+218. vazhi_15_11 | water finally rising in the well at sunrise
+219. gtc_16_01 | phone showing a big green tick on a shop counter, lamp flicker
+220. gtc_16_02 | sturdy toll gate glowing at night
+221. gtc_16_03 | plain paper square beside a glowing gate
+222. gtc_16_04 | coins being sliced thin by a glowing line
+223. gtc_16_05 | neat folder with papers and a pen
+224. gtc_16_06 | toy coins on a desk beside a laptop
+225. gtc_16_07 | locked steel box with a soft blue glow
+226. gtc_16_08 | coin rolling back along a glowing track
+227. gtc_16_09 | glowing gate with a green light above
+228. nattu_16_01 | straw going from the ground deep into the dark earth
+229. nattu_16_02 | glass with a straw, arrows of air pushing down
+230. nattu_16_03 | long thin pump lowered into a borewell, cutaway
+231. nattu_16_04 | motor sealed in a steel tube under water
+232. nattu_16_05 | stack of spinning wheels passing water upwards
+233. nattu_16_06 | one way flap inside a pipe
+234. nattu_16_07 | electricity meter beside a full tank
+235. nattu_16_08 | strong horse pulling a rope over a pulley
+236. nattu_16_09 | layered earth with cracks full of water
+237. nattu_16_10 | rooftop with a pipe going into a gravel pit
+238. nattu_16_11 | glass of borewell water, test kit beside it
+239. nattu_16_12 | solar panels beside a green field, pump outlet running
+240. nattu_16_13 | pump shop shelf with labels
+241. nattu_16_14 | dry tap sputtering air and water
+242. nattu_16_15 | open borewell mouth covered with a steel cap
+243. nattu_16_16 | control box with a small meter
+244. nattu_16_17 | clear water flowing into a field at sunrise
+245. kalam_14_01 | orange hazy rocky land under thick yellow clouds, dim light
+246. kalam_14_02 | one very bright star above a dark palm skyline after sunset
+247. kalam_14_03 | glowing hot rocks and shimmering air, dull red light
+248. kalam_14_04 | deep dark ocean floor with heavy rocks
+249. kalam_14_05 | round metal lander on flat broken rocks, orange light
+250. kalam_14_06 | blue ocean on a young planet, thin clouds, young sun
+251. kalam_14_07 | huge slow turning planet, long shadow line
+252. kalam_14_08 | blue earth and yellow venus side by side in space
+253. vazhi_16_01 | honey bee hovering before long dark hair with flowers
+254. vazhi_16_03 | hill flowers with a bee moving from one to another
+255. vazhi_16_04 | bee expert portrait, thousands of flowers behind
+256. vazhi_16_05 | temple town street with a poor poet holding a palm leaf
+257. vazhi_16_07 | two friends talking honestly at a tea stall
+258. vazhi_16_08 | hands offering a cup with both palms
+259. vazhi_16_09 | student handing a notebook to a teacher
+260. vazhi_16_10 | person before a mirror with an oil lamp
+261. vazhi_16_11 | bee flying away into evening light
+262. gtc_17_01 | old attendance register with smudged ink on a table
+263. gtc_17_02 | phone with three big buttons on a workshop table
+264. gtc_17_03 | printed square code pasted beside a door
+265. gtc_17_04 | glowing grid with a highlighted cell
+266. gtc_17_05 | pay envelope and coins on a desk
+267. gtc_17_06 | two masks lying beside a phone
+268. gtc_17_07 | small potted plant beside a note on a workbench
+269. gtc_17_08 | small shed beside a large factory
+270. gtc_17_09 | paper calendar with three small leaf shapes
+271. gtc_17_10 | register closed, phone glowing on top
+272. nattu_17_01 | knife cutting an onion, one tear falling
+273. nattu_17_02 | cutaway of onion cells with two separate liquids
+274. nattu_17_03 | cutaway of an eye with a drop forming
+275. nattu_17_04 | five small pictures around a cutting board
+276. nattu_17_05 | match stick in mouth with a question mark
+277. nattu_17_06 | cutaway of an onion growing half under soil
+278. nattu_17_07 | rows of onion plants in a dry field
+279. nattu_17_08 | market scale and a price board going up and down
+280. nattu_17_09 | pan with onions turning golden
+281. nattu_17_10 | hands under tap water with lemon
+282. nattu_17_11 | onions in a hanging basket, potatoes far away
+283. nattu_17_12 | red, white, small onions and garlic in bowls
+284. nattu_17_13 | farmer checking leaves, drip lines, sticky trap
+285. nattu_17_14 | old ship deck with baskets of onions
+286. nattu_17_15 | dog beside a kitchen counter, onion out of reach
+287. nattu_17_16 | onion root end in a small pot, green shoots
+288. nattu_17_17 | peeled onion halves in soft light
+289. kalam_15_01 | long dark reddish rock tumbling past distant stars
+290. kalam_15_02 | white telescope dome on a dark volcanic mountain under stars
+291. kalam_15_03 | thin long rock turning, brightness flashing on and off
+292. kalam_15_04 | dark rock moving with faint invisible glow behind it
+293. kalam_15_05 | block of ice glowing faintly blue in starlight
+294. kalam_15_06 | comet with blue tail and another small comet far away
+295. kalam_15_07 | tiny rock leaving toward deep stars, sun small behind
+296. vazhi_17_01 | calendar with many days crossed, one empty chair
+297. vazhi_17_03 | person walking, a long evening shadow behind
+298. vazhi_17_04 | hourglass beside a blooming flower
+299. vazhi_17_06 | old wall phone ringing in a quiet house
+300. vazhi_17_07 | pile of unopened letters on a table
+301. vazhi_17_08 | hand putting down a heavy sack at a roadside
+302. vazhi_17_09 | phone showing a contact, finger about to call
+303. vazhi_17_11 | morning light entering through an open window
+304. gtc_18_01 | cup of coffee spilled over a laptop keyboard
+305. gtc_18_02 | single thin rope holding a heavy box
+306. gtc_18_03 | three glowing boxes, two shapes, one far away on a hill
+307. gtc_18_04 | external drive beside a laptop, cloud shape glowing above
+308. gtc_18_05 | small box with papers, photo frame and a key
+309. gtc_18_06 | few coins beside a small drive
+310. gtc_18_07 | open box with light coming out
+311. gtc_18_08 | phone with cracked glass lying on a road
+312. gtc_18_09 | old photo album beside a glowing drive
+313. gtc_18_10 | three boxes glowing calmly
+314. nattu_18_01 | red cylinder in a kitchen, x-ray view showing liquid
+315. nattu_18_02 | big balloon being pressed into a small bottle
+316. nattu_18_03 | cutaway of cylinder: liquid below, gas above, bubbles
+317. nattu_18_04 | wet cloth line on a cylinder showing dry and wet parts
+318. nattu_18_05 | cutaway of a regulator with a spring and flap
+319. nattu_18_06 | nose and a small drop falling into a tank
+320. nattu_18_07 | gas flowing along the floor like water
+321. nattu_18_08 | hand opening a door, phone outside, switch crossed out
+322. nattu_18_09 | close up of letters stamped on the cylinder ring
+323. nattu_18_10 | delivery man, cylinder, soap foam on valve
+324. nattu_18_11 | two burners, one blue flame one yellow
+325. nattu_18_12 | steel cylinder beside a see through one
+326. nattu_18_13 | two houses, one with cylinder, one with pipeline
+327. nattu_18_14 | wet cloth over a pan, lid beside it
+328. nattu_18_15 | pressure cooker, lid on a pan, flame inside base
+329. nattu_18_16 | orange hose with a date, hand turning regulator off
+330. nattu_18_17 | blue flame under a pot, calm kitchen
+331. kalam_16_01 | countless tiny glowing threads vibrating in black space
+332. kalam_16_02 | huge galaxy on one side, tiny atom glow on the other
+333. kalam_16_03 | single glowing loop of thread vibrating in slow motion
+334. kalam_16_04 | garden hose seen from far as a line, near as a tube
+335. kalam_16_05 | long underground tunnel with a blue pipe curving away
+336. kalam_16_06 | chalkboard full of blurred shapes in a dark hall
+337. kalam_16_07 | dark phone screen with glowing spirals
+338. kalam_16_08 | one glowing string slowly forming a galaxy shape
+339. vazhi_18_01 | farmer's spade cutting into brown earth
+340. vazhi_18_03 | well digger standing deep inside the earth
+341. vazhi_18_04 | deep well with clear water at the bottom
+342. vazhi_18_06 | small shop counter, an angry customer
+343. vazhi_18_07 | fence line drawn neatly across a field
+344. vazhi_18_08 | ancient well steps worn by many feet
+345. vazhi_18_09 | clock with a small shaded slice
+346. vazhi_18_10 | person breathing calmly on a crowded bus
+347. vazhi_18_12 | sprouting plant growing from the dug earth
+348. gtc_19_01 | two roads splitting in fog, one with a sign glowing
+349. gtc_19_02 | phone home screen with only plain coloured squares
+350. gtc_19_03 | wide open shop door on a busy street
+351. gtc_19_04 | membership card and a small locker
+352. gtc_19_05 | bridge between two cliffs, glowing
+353. gtc_19_06 | five blank cards in a row on a desk
+354. gtc_19_07 | iceberg under dark water
+355. gtc_19_08 | cloth bag of vegetables and a small gym weight
+356. gtc_19_09 | long rolled paper opening on a table
+357. gtc_19_10 | signpost with three glowing arms
+358. nattu_19_01 | street goes dark, one house stays lit
+359. nattu_19_02 | one way river beside waves on a beach
+360. nattu_19_03 | four switches opening and closing in pairs
+361. nattu_19_04 | small coil and big coil on an iron core
+362. nattu_19_05 | inverter box with sound waves
+363. nattu_19_06 | battery with 150 Ah label and a clock
+364. nattu_19_07 | label showing 900 VA beside a watt meter
+365. nattu_19_08 | relay flipping inside the box as street light goes out
+366. nattu_19_09 | small light battery beside a big heavy one
+367. nattu_19_10 | iron box, geyser, AC with a cross
+368. nattu_19_11 | smooth wave beside a square block wave
+369. nattu_19_12 | cutaway of a lead acid battery with plates
+370. nattu_19_13 | open window beside a battery, candle crossed out
+371. nattu_19_14 | electricity bill with a small part marked
+372. nattu_19_15 | solar panel wire joining an inverter box
+373. nattu_19_16 | gloves, water bottle and terminal brush
+374. nattu_19_17 | family playing under a lit bulb during a power cut
+375. kalam_17_01 | silver spacecraft venting a cloud of gas in black space, earth tiny far away
+376. kalam_17_02 | giant rocket rising with bright fire at noon
+377. kalam_17_03 | small spidery lander attached to a dark silent ship
+378. kalam_17_04 | grey cratered moon surface passing close below
+379. kalam_17_05 | frost and water drops on dark control panels
+380. kalam_17_06 | square metal box, plastic hose, grey tape and a sock on a table
+381. kalam_17_07 | three orange parachutes above a blue ocean
+382. kalam_17_08 | recovery ship on a calm sea at noon
+383. vazhi_19_01 | elephant at the edge of a green paddy field
+384. vazhi_19_03 | cut paddy bundles offered to an elephant
+385. vazhi_19_04 | footprints of an elephant over broken paddy stalks
+386. vazhi_19_06 | small workshop with workers at benches
+387. vazhi_19_07 | two friends in different towns, one lamp each
+388. vazhi_19_08 | honey collector on a tree leaving half the comb
+389. vazhi_19_09 | notebook with one question written on top
+390. vazhi_19_10 | full green field, elephant standing peacefully outside
+391. gtc_20_01 | speech bubble made of glass with a crack through it
+392. gtc_20_02 | puppet strings hanging loose in the dark
+393. gtc_20_03 | three glass tubes glowing in a rack
+394. gtc_20_04 | tangled string and a straight line
+395. gtc_20_05 | red bell and a hand lamp on a desk
+396. gtc_20_06 | paper with columns and a red pen
+397. gtc_20_07 | fence with a small gate and a lamp
+398. gtc_20_08 | weekly planner with small ticks
+399. gtc_20_09 | recipe card with one line crossed and rewritten
+400. gtc_20_10 | repaired glass bubble glowing green
+401. nattu_20_01 | golden honey falling slowly from a spoon
+402. nattu_20_02 | world map with a flight path around it
+403. nattu_20_03 | cutaway of a hive with queen, workers and drones
+404. nattu_20_04 | one bee shown at five different jobs
+405. nattu_20_05 | cutaway of a bee with a honey stomach
+406. nattu_20_06 | bee walking in a figure eight on a comb
+407. nattu_20_07 | larva floating in white jelly
+408. nattu_20_08 | bees fanning at the hive entrance with water drops
+409. nattu_20_09 | four Indian bee nests: rock, tree, box, tiny
+410. nattu_20_10 | circles, squares and hexagons side by side
+411. nattu_20_11 | calendar with flowers in different months
+412. nattu_20_12 | ancient sealed clay pot with honey
+413. nattu_20_13 | baby bottle with a red cross over a honey jar
+414. nattu_20_14 | glass of water, honey and a match
+415. nattu_20_15 | fruit and vegetable basket, half of it fading
+416. nattu_20_16 | bee sting on skin, card scraping sideways
+417. nattu_20_17 | person running indoors, bees behind
+418. nattu_20_18 | small water plate with pebbles beside flowers
+419. nattu_20_19 | bee on a flower in slow motion, golden light
+420. kalam_18_01 | cracked white and brown icy moon with giant striped planet behind
+421. kalam_18_02 | smooth ice plain with long dark cracks
+422. kalam_18_03 | invisible magnetic lines glowing around an icy moon
+423. kalam_18_04 | giant planet pulling a small moon, glowing inside
+424. kalam_18_05 | glowing vents on a dark sea floor
+425. kalam_18_06 | spacecraft with very long solar panels in space
+426. kalam_18_07 | tiny light under thick ice, dark water around
+427. vazhi_20_01 | water dripping from a ceiling into a bucket
+428. vazhi_20_03 | old physician examining a patient's wrist
+429. vazhi_20_04 | four stepping stones across a stream
+430. vazhi_20_06 | classroom, a boy asleep on his desk
+431. vazhi_20_07 | five steps going down to a root
+432. vazhi_20_08 | thermometer beside a thinking face
+433. vazhi_20_09 | couple at a table talking calmly
+434. vazhi_20_10 | pointing finger turning into an open hand
+435. vazhi_20_11 | paper divided into four boxes, pencil
+436. vazhi_20_13 | repaired roof, bucket turned upside down
+437. gtc_21_01 | plain grey letter beside a glowing golden letter
+438. gtc_21_02 | measuring tape and cloth on a tailor's table
+439. gtc_21_03 | five coloured glass blocks in a line
+440. gtc_21_04 | dull stone and polished stone side by side
+441. gtc_21_05 | ping pong ball mid air over a table
+442. gtc_21_06 | broken compass on a map
+443. gtc_21_07 | three small cards pinned in a row
+444. gtc_21_08 | five glass blocks glowing together
+445. nattu_21_01 | helicopter hovering over a green field, grass flattening
+446. nattu_21_02 | hand out of a moving car window tilting up
+447. nattu_21_03 | calculator over a spinning rotor from above
+448. nattu_21_04 | helicopter body spinning like a top
+449. nattu_21_05 | pilot's two hands and two feet on four controls
+450. nattu_21_06 | rotor disc tilting forward, helicopter moving
+451. nattu_21_07 | close up of blade changing its angle
+452. nattu_21_08 | helicopter gliding down, rotor turning by the wind
+453. nattu_21_09 | race between plane and helicopter
+454. nattu_21_10 | sound rings spreading from rotor
+455. nattu_21_11 | rescue basket lowered from a helicopter over water
+456. nattu_21_12 | small drone beside a big helicopter
+457. nattu_21_13 | old sketch of a spiral air screw, then a modern helicopter
+458. nattu_21_14 | paper strip helicopter falling from a chair
+459. nattu_21_15 | helicopter struggling near a snowy mountain
+460. nattu_21_16 | fuel pump beside a helicopter with a calculator
+461. nattu_21_17 | mechanic checking a blade with a torch, safety line on ground
+462. nattu_21_18 | helicopter silhouette at sunset
+463. kalam_19_01 | soft white light at the end of a dark long corridor, empty
+464. kalam_19_02 | several small lights joining into one path of light
+465. kalam_19_03 | quiet hospital corridor at night with green light
+466. kalam_19_04 | glowing web of light lines slowly pulsing in the dark
+467. kalam_19_05 | high empty shelf near a ceiling with a hidden picture frame
+468. kalam_19_06 | branching river of light with several streams
+469. kalam_19_07 | sunrise over a quiet green field with dew
+470. kalam_19_08 | single oil lamp glowing steadily in the dark
+471. vazhi_21_01 | elderly man with dark hair smiling under a neem tree
+472. vazhi_21_03 | village home with family, neighbours and a tree
+473. vazhi_21_04 | five pillars holding a thatched roof
+474. vazhi_21_06 | retired man alone on a bench, then with morning walkers
+475. vazhi_21_07 | row of houses with one open door
+476. vazhi_21_08 | two hands sharing the weight of one basket
+477. vazhi_21_09 | paper with five circles and names
+478. vazhi_21_10 | evening gathering under the neem tree
+479. gtc_22_01 | empty shelf gap between full rows of boxes
+480. gtc_22_02 | water tank with a red line painted near the bottom
+481. gtc_22_03 | glowing grid with one red row
+482. gtc_22_04 | phone glowing with a small bell on a counter
+483. gtc_22_05 | stack of coins locked inside a dusty box
+484. gtc_22_06 | hand tally marks on cardboard next to a grid
+485. gtc_22_07 | full neat shelf in morning light
+486. nattu_22_01 | handful of sand turning into a blue solar panel
+487. nattu_22_02 | sand, molten silicon, thin round wafers
+488. nattu_22_03 | tiny balls of light knocking electrons loose
+489. nattu_22_04 | thermometer beside a panel in the sun
+490. nattu_22_05 | cloudy sky over panels, meter at a lower mark
+491. nattu_22_06 | calculator, three panels in a row, a small meter
+492. nattu_22_07 | rupee notes and a calendar turning years
+493. nattu_22_08 | form being filled on a laptop
+494. nattu_22_09 | three houses: wires to grid, battery box, both
+495. nattu_22_10 | compass over a roof, panel tilted
+496. nattu_22_11 | soft mop and water on a panel at sunrise
+497. nattu_22_12 | moonlit roof with a small meter running backwards
+498. nattu_22_13 | label on the back of a panel with a torch
+499. nattu_22_14 | solar water pump, street light, school bag lamp, satellite
+500. nattu_22_15 | two quotation papers, one with a red circle

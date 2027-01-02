@@ -277,3 +277,4 @@ Mystery: 26 Tunguska 1908 | 27 the Voynich manuscript | 28 the Antikythera mecha
   6 Design, cuts, transitions, effects better; textures, sizes, ups and downs.
   7 Zero Light and Nattu look the same, Vazhi nearly too: each its own look. The same film/picture comes back at once; only after a long time.
   8 Confirm the daily times; restart the series ideas; Money Mastery has no Chapter/Part yet.
+- 2 Jan 06:30: done: gears (Zero Light 28); a film used in another video never again (scenes.py); plan/pictures-todo.txt = 500 scene pictures for ChatGPT, each channel its own style; tools/pictodo.py take <zip> puts them in. Open: 3, 4, 5, 6, 7 (looks) and Money chapter numbers.
