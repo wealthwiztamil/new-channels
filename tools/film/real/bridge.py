@@ -32,7 +32,7 @@ def build(w=720,h=1280,samples=20):
             for j in range(int((y0-9)//PY),int((y1-9)//PY)+1):
                 cx,cy=i*PX,9+j*PY+PY/2
                 if skip(cx,cy):continue
-                near=abs(cx)<75 and -60<cy<75
+                near=-170<cx<430 and -112<cy<75
                 if not near:G[key].append(obj('p',fm,None,(cx,cy,0)));continue
                 for a in range(6):
                     for c in range(4):
@@ -107,7 +107,17 @@ def build(w=720,h=1280,samples=20):
     sl=me(*(lambda b:(b.v,b.f))(bm));G['badm']=[]
     rm=B();[rm.loft([[(x,q*.75-.05,.52),(x,q*.75+.05,.52),(x,q*.75+.05,.7),(x,q*.75-.05,.7)] for x in[j*.8 for j in range(-52,53)]]) for q in(-1,1)];bl=B();bl.loft([[(x,-2.3,0),(x,-1.5,.38),(x,1.5,.38),(x,2.3,0)] for x in[j*.8 for j in range(-52,53)]])
     for mm,mt_ in((sl,mat('slp','#5b4636',.9)),(rm.mesh(),steel),(bl.mesh(),bal)):o=obj('bad',mm,mt_,par=G['bad']);G['badm'].append((o,[tuple(v.co) for v in mm.vertices]))
-    mud=mat('mud','#3a281a',.25,var=.3,scale=1.5,bump=1,bs=2.5,haze=0);b=B();[b.ball(R(-19,17),R(-2.8,4.5),R(-.5,-.1),R(.6,1.6),R(.5,1.2),R(.3,.75),12) for k in range(110)];G['mud']=obj('mud',b.mesh(True),mud)
+    from mathutils import noise
+    mud=mat('mud','#3a281a',.62,var=.3,scale=.9,bump=.5,bs=5,haze=0);NX,NY=190,46;v=[];f=[]
+    for i in range(NX+1):
+        for j in range(NY+1):
+            x=-27+i*.28;y=CUT-.03+j*.2;n=noise.fractal(V((x*.33,y*.5,1.7)),1,2,3);end=max(0,1-((x+2)/24)**6);z=(.55*math.exp(-((abs(y)-2.25)/.75)**2)+.25*math.exp(-(y/5)**2))*end*(1+.7*n)+.06*n*end;v.append((x,y,max(-.02,z) if abs(y)>1.5 else z-.25))
+    for i in range(NX):
+        for j in range(NY):a=i*(NY+1)+j;f.append((a,a+NY+1,a+NY+2,a+1))
+    k=len(v)
+    for i in range(NX+1):q=v[i*(NY+1)];v.append((q[0],q[1],-1.2+.25*noise.noise(V((q[0]*.7,0,3)))))
+    for i in range(NX):f.append((i*(NY+1),k+i,k+i+1,(i+1)*(NY+1)))
+    G['mud']=obj('mud',me(v,f,True),mud)
     # ------ drilling machine
     rig=empty((0,3.4,0));G['rig']=rig;b=B();[b.box(0,e*1.55,.55,6.2,.75,1.1) for e in(-1,1)];bevel(obj('trk',b.mesh(),rub,par=rig),.25,3);b=B().box(-.6,0,1.9,5.4,3,1.5).box(-2.4,0,3,1.8,3,.9);bevel(obj('bod',b.mesh(),yel,par=rig),.12);b=B().box(1.3,1.0,3.1,1.7,1.3,1.5);bevel(obj('cab',b.mesh(),glass,par=rig),.1)
     b=B();[b.rod((x,-6.0+y,2.0),(x,-6.0+y,23),.09) for x in(-.5,.5) for y in(-.5,.5)]

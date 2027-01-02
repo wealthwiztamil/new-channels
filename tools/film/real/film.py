@@ -26,8 +26,8 @@ def state(G,t):
             m=o.data;c=[]
             for X,Y,Z in v0:c+=[X,Y,Z-3.5*s*math.exp(-(X/11)**4)+.0]
             m.vertices.foreach_set('co',c);m.update()
-        if s>.03:A(G['mud']);G['mud'].scale=(1,1,.3+1.7*s)
-        cam(lerp((24,-40,11),(12,-27,8.5),ease(k*1.15)),lerp((-4,0,-2),(1,0,-.4),e),35)
+        if s>.03:A(G['mud']);G['mud'].scale=(1,1,.05+1.15*s)
+        cam(lerp((26,-40,11),(17,-28,8.5),ease(k*1.15)),lerp((-2,0,-2),(4.5,0,-.4),e),35)
     elif b==2:
         A(G['back'],G['soil'],G['firm']);on-=road;q=ease((k-.1)/.62);cam((mix(9,3,q),-62,mix(8,-34,q)),(0,0,mix(0,-38,q)),35);gl.default_value=.2*ease((k-.62)/.12)*(.65+.35*math.sin(x*7))
     elif b==3:
