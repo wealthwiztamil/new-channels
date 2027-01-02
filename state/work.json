@@ -714,10 +714,9 @@
  "kalam": {
   "voice_running": [],
   "voice_done": [],
-  "rendering": [
-   6
-  ],
+  "rendering": [],
   "ready": [
+   6,
    8
   ],
   "posted": {
