@@ -1,0 +1,26 @@
+<!doctype html><meta charset=utf-8><style>
+@font-face{font-family:M;font-weight:700;src:url(/v3/fonts/mukta-tamil-700.woff2);unicode-range:U+0B80-0BFF}@font-face{font-family:M;font-weight:700;src:url(/v3/fonts/mukta-latin-700.woff2);unicode-range:U+0-7F,U+20B9}
+*{box-sizing:border-box}body{margin:0;width:1120px;height:630px;overflow:hidden;font-family:M,sans-serif;color:#1c2330;background:linear-gradient(#bfe3f7,#eaf6fd 62%,#d8c7a6 62%,#c9b48d)}
+.ph{position:absolute;top:150px;width:236px;height:464px;background:#10131a;border-radius:34px;padding:9px;box-shadow:0 20px 40px #0005}.sc{width:100%;height:100%;border-radius:26px;background:#fff;overflow:hidden;position:relative}
+.tp{padding:16px 14px 8px;color:#fff;font-size:18px}.lb{position:absolute;background:#10131a;color:#fff;border-radius:10px;padding:2px 12px;font-size:16px}
+.fd{margin:10px 13px 0;font-size:14px;color:#667}.bx{border:2px solid #cfd6e2;border-radius:11px;height:42px;font-size:20px;padding:4px 12px;color:#111}.bx.f{border-color:#7c4dff;box-shadow:0 0 0 4px #7c4dff33}
+#sv{margin:18px 13px;background:#7c4dff;color:#fff;border-radius:13px;text-align:center;font-size:21px;padding:8px}#sv.h{transform:scale(.93);background:#4b2bc0}#ok{margin:0 13px;text-align:center;color:#178a4a;font-size:17px;opacity:0}
+#sh{position:absolute;left:322px;top:168px;width:476px;height:428px;background:#fff;border-radius:12px;box-shadow:0 16px 36px #0004;overflow:hidden}#sh h3{margin:0;background:#137a43;color:#fff;font-size:18px;padding:6px 14px}
+table{border-collapse:collapse;width:100%;font-size:18px}td,th{border:1px solid #d5dae2;height:33px;padding:0 10px;text-align:right}td:nth-child(2),th:nth-child(2){text-align:left}th{background:#e3f3e9}td:first-child,th:first-child{width:34px;background:#f1f3f6;color:#789;text-align:center;font-size:14px;padding:0}.n{background:#fff3b0}.t td{background:#d9f2e2;font-size:20px}
+#fl{position:absolute;inset:0}#srv{position:absolute;left:490px;top:16px;width:140px;height:96px;background:#22304a;border-radius:14px;color:#fff;text-align:center;font-size:16px;padding-top:62px;box-shadow:0 10px 22px #0004}#srv i{position:absolute;left:14px;right:14px;height:17px;background:#3b4f74;border-radius:5px}#srv b{position:absolute;right:8px;top:5px;width:7px;height:7px;border-radius:50%;background:#5dff9b}#srv.on{box-shadow:0 0 30px 8px #5dff9b}
+#big{font-size:38px;line-height:44px;color:#b3261e;text-align:center}.ro{display:flex;justify-content:space-between;margin:0 14px;border-bottom:1px solid #e4e7ee;font-size:16px;padding:5px 0}.ro.n{background:#fff3b0}
+</style>
+<svg id=fl viewBox="0 0 1120 630"><g fill=none stroke="#22304a" stroke-width=5 stroke-dasharray="2 11" stroke-linecap=round><path id=w1 d="M150,118 C170,58 320,62 486,64"/><path id=w2 d="M560,114 L560,166"/><path id=w3 d="M634,64 C800,62 950,58 972,118"/></g><circle id=dt r=11 fill="#ff6d00" opacity=0 /><circle id=d2 r=11 fill="#ff6d00" opacity=0 /></svg>
+<div id=srv><i style="top:12px"><b></b></i><i style="top:36px"><b></b></i>Server</div>
+<div class=lb style="left:66px;top:118px">கடை phone</div><div class=lb style="left:880px;top:118px">அக்கா phone, வெளிய</div>
+<div class=ph style="left:32px"><div class=sc><div class=tp style="background:#7c4dff">New Bill</div><div class=fd>Item<div class=bx id=it></div></div><div class=fd>Quantity<div class=bx id=qt></div></div><div id=sv>Save</div><div id=ok>Saved</div></div></div>
+<div id=sh><h3>Live Sheet (மாதிரி)</h3><table id=tb></table></div>
+<div class=ph style="left:852px"><div class=sc><div class=tp style="background:#b3261e">Kavitha Shop</div><div class=fd style="text-align:center">Today Sales</div><div id=big></div><div id=ls style="margin-top:8px"></div></div></div>
+<script>const $=i=>document.getElementById(i),f=n=>'₹'+n.toLocaleString('en-IN');let D;
+window.get=async()=>{D=await(await fetch('/all')).json();return D.total};
+window.sheet=n=>{const R=D.rows;let h='<tr><th></th><th>A</th><th>B</th><th>C</th></tr><tr><td>1</td><td><b>Item</b></td><td>Qty</td><td>Amount</td></tr>';R.forEach((r,i)=>h+=`<tr class="${n&&i==R.length-1?'n':''}"><td>${i+2}</td><td>${r[1]}</td><td>${r[2]}</td><td>${f(r[3])}</td></tr>`);for(let i=R.length;i<7;i++)h+=`<tr><td>${i+2}</td><td></td><td></td><td></td></tr>`;h+=`<tr class=t><td></td><td>Total</td><td></td><td>${f(D.total)}</td></tr>`;$('tb').innerHTML=h};
+window.akka=(n,v)=>{$('big').textContent=f(v??D.total);$('ls').innerHTML=D.rows.slice(-6).reverse().map((r,i)=>`<div class="ro ${n&&!i?'n':''}"><span>${r[1]} × ${r[2]}</span><span>${f(r[3])}</span></div>`).join('')};
+window.dot=(a,t)=>{const s=[['w1','dt'],['w2','dt'],['w3','d2']][a],p=$(s[0]),q=p.getPointAtLength(p.getTotalLength()*t),c=$(s[1]);c.setAttribute('cx',q.x);c.setAttribute('cy',q.y);c.setAttribute('opacity',t>=1?0:1)};
+window.set=(i,v,c)=>{for(const k of['it','qt'])$(k).className='bx';if(i){$(i).className='bx f';$(i).textContent=v+(c?'|':'')}};
+window.save=async()=>{await fetch('/add',{method:'POST',body:JSON.stringify({item:$('it').textContent,qty:+$('qt').textContent})})};
+</script>
