@@ -1,0 +1,517 @@
+500 PICTURES (JPG, 16:9 landscape, 1280x720 or larger). File name = the name after the number + .jpg, for example kalam_mv_01_a.jpg
+
+RULES FOR ALL
+- NO text, letters, numbers, logos or watermarks anywhere, also not on papers, screens, coins, notes, clocks or boards. No maps, flags or state emblems. No real or famous persons, no real company or space agency marks. The whole picture is filled, no frame. One picture per file: never a collage or a split picture.
+- Lines 1-52 are single pictures.
+- Lines 53-500 are MOVING SCENES, four pictures each: a, b, c, d. They will be joined into one short moving clip. So make a first. Then make b by EDITING picture a, c by editing b, d by editing c. Camera, angle, size, background, colours, light, people and clothes stay exactly the same (unless the line itself changes the light). Only the action goes one step further.
+- Every scene looks different from the other scenes: some very near, some far, some from above, some from below.
+
+STYLES (first word of the file name)
+kalam = STYLE ZERO: dark cinematic film still. Black and deep teal, one single warm light in the picture, fog, huge scale, tiny human or none, lonely and mysterious. The main thing must still be clearly visible on a phone.
+nattu = STYLE NATTU: bright cutaway picture of a machine or plant, as in a premium science book. Clean light background (pale yellow, mint or sky blue), one big object, inside parts visible in strong different colours, sharp studio light.
+vazhi = STYLE VAZHI: hand painted picture of old Tamil Nadu, oil painting look. Nothing modern. People modestly dressed. IMPORTANT: NOT every picture at sunset. Use the light that the line names (grey rain, white noon, blue dawn, moonlight, green forest shade). Only a few people, one clear main thing, other background each time.
+fintech = STYLE MONEY: premium, professional finance picture. Realistic glossy 3D, soft studio light, deep navy, emerald, white and a little gold; another main colour in every picture. Indian people, normal faces, neatly dressed. Never anyone who looks like a presenter, doctor or expert speaking to the camera.
+gtc = STYLE GALAXY: modern 3D picture, dark violet room with neon green and blue light, a small Tamil shop or a laptop, clean and glowing.
+wallet = STYLE WALLET: bright clean modern picture, photo like, white and pale pastel rooms or streets, one strong blue accent, soft daylight. People of many countries.
+
+LIST
+1. kalam_space_03 | huge rocket standing in fog at night, seen from very far below, one warm lamp at its foot
+2. kalam_space_04 | small stray dog sitting alone on a snowy street, steam from its breath, distant street lamp
+3. kalam_space_05 | small round window seen from inside a dark capsule, blue earth light falling on empty straps
+4. kalam_space_06 | glowing ring of light around the dark earth, seen from far away
+5. kalam_space_07 | farm field at dawn with an orange parachute coming down, two farmers standing still
+6. kalam_space_08 | empty white space helmet on a wooden chair, dust in a single ray of light
+7. kalam_space_09 | woman's silhouette with a parachute bag walking on a wide empty field at sunset
+8. kalam_space_10 | single astronaut floating on a thin line above the curved blue earth
+9. kalam_space_11 | inflated glove gripping a round hatch edge, very near, sun behind
+10. kalam_space_12 | three empty chairs in a dark room with one lamp above them
+11. kalam_space_13 | burnt metal door lying open in a dark hall, thin smoke, no people
+12. kalam_space_14 | tangled parachute lines falling through clouds at dusk
+13. kalam_space_15 | small group of men with hats off standing silent in a steppe at night
+14. kalam_space_16 | grey dusty plain of the moon with long shadows and a black sky, no machine
+15. kalam_space_17 | single boot print in grey moon dust, low side light
+16. kalam_space_18 | family around an old television at night, blue light on their faces
+17. kalam_space_19 | damaged silver cylinder drifting in the dark with a cloud of frost
+18. kalam_space_20 | three hands on a cold metal wall, breath visible, one small lamp
+19. kalam_space_21 | capsule under three big parachutes over a calm ocean at sunrise
+20. kalam_space_22 | closed hatch covered with frost, silence, one small red light
+21. kalam_space_23 | long empty corridor with three candles on the floor
+22. kalam_space_24 | burning yellow sky over cracked glowing rocks, thick clouds, heavy air
+23. kalam_space_25 | metal sphere glowing red while it falls through thick yellow clouds
+24. kalam_space_26 | bullock cart on a country road carrying a large wrapped round object, morning fog
+25. kalam_space_27 | church near a palm beach at dusk, a thin white smoke trail rising behind it
+26. kalam_space_28 | tiny lonely probe shape far away with a small faint sun behind it
+27. kalam_space_29 | golden disc floating in black space reflecting a distant star
+28. kalam_space_30 | night sky seen from a desert with one faint straight signal line to the ground
+29. kalam_space_31 | engineer alone in an empty control room, head in hands, all screens dark
+30. kalam_space_32 | the same kind of control room full of people with raised arms, warm light
+31. kalam_space_33 | young pilot looking up at the sky from a village well, evening
+32. kalam_space_34 | white smoke cloud splitting into two trails in a clear blue sky, crowd looking up seen from behind
+33. kalam_space_35 | classroom of children looking at an empty teacher's chair, morning light
+34. kalam_space_36 | blurred stars on one half and sharp stars on the other half of one sky
+35. kalam_space_37 | giant mirror in a dark hall with one tiny worker in front of it
+36. kalam_space_38 | house floating above the clouds, built from simple metal rooms, sunrise
+37. kalam_space_39 | six hands from different sides joining one metal ring in space
+38. kalam_space_40 | streak of fire crossing a dark blue morning sky over a small town
+39. kalam_space_41 | empty runway at dawn with waiting people far away, seen from behind
+40. kalam_space_42 | dark moon crater with a thin glint of blue ice at its bottom
+41. kalam_space_43 | small red planet seen through the round window of a dark room
+42. kalam_space_44 | mother in a silk saree watching a wall of light with folded hands, seen from behind
+43. kalam_space_45 | broken silver pieces on a grey crater floor, long silence
+44. kalam_space_46 | soft dust cloud rising from a grey plain, first sunlight on it
+45. kalam_space_47 | honeycomb of golden mirrors unfolding in deep black space
+46. kalam_space_48 | huge calm sun filling half the sky, one tiny dark dot in front of it
+47. kalam_space_49 | phone in a hand on a lost forest road at night, thin light lines coming down from the sky
+48. kalam_space_50 | countless tiny metal pieces shining around the dark earth like a swarm
+49. nattu_ard_01 | small blue circuit board without any print on a clean yellow table, a child's hand beside it
+50. nattu_ard_02 | street lamp cut open to show the sensor, circuit and light inside
+51. gtc_data_24 | two identical shop fronts side by side, one lit green, one lit blue, people choosing
+52. gtc_data_25 | phone outside in a bus at night showing coloured bars, small lit shop far away in the window
+53. kalam_mv_01_a | tiny glowing point in endless black space: point only, size of a grain
+54. kalam_mv_01_b | SAME picture as kalam_mv_01_a, same camera, only now: point bursting into a small white fire ball
+55. kalam_mv_01_c | SAME picture as kalam_mv_01_b, same camera, only now: fire ball filling half the picture with sparks flying out
+56. kalam_mv_01_d | SAME picture as kalam_mv_01_c, same camera, only now: thin cloud of cooling sparks filling the whole picture
+57. kalam_mv_02_a | dark space with a wide thin gas cloud: cloud spread flat and dim
+58. kalam_mv_02_b | SAME picture as kalam_mv_02_a, same camera, only now: cloud drawing together in the middle
+59. kalam_mv_02_c | SAME picture as kalam_mv_02_b, same camera, only now: small red glowing core in a turning disc
+60. kalam_mv_02_d | SAME picture as kalam_mv_02_c, same camera, only now: bright young star shining out of the cloud
+61. kalam_mv_03_a | flat disc of dust around a young sun: fine dust only
+62. kalam_mv_03_b | SAME picture as kalam_mv_03_a, same camera, only now: small stones clumping
+63. kalam_mv_03_c | SAME picture as kalam_mv_03_b, same camera, only now: ten rocky balls on clear paths
+64. kalam_mv_03_d | SAME picture as kalam_mv_03_c, same camera, only now: a few round planets on clean rings
+65. kalam_mv_04_a | young earth of glowing lava and a smaller planet: smaller planet far away
+66. kalam_mv_04_b | SAME picture as kalam_mv_04_a, same camera, only now: both nearly touching
+67. kalam_mv_04_c | SAME picture as kalam_mv_04_b, same camera, only now: huge bright crash with flying pieces
+68. kalam_mv_04_d | SAME picture as kalam_mv_04_c, same camera, only now: ring of pieces around the earth, a small moon forming
+69. kalam_mv_05_a | bare dark rock under heavy clouds: dry rock
+70. kalam_mv_05_b | SAME picture as kalam_mv_05_a, same camera, only now: first raindrops and steam
+71. kalam_mv_05_c | SAME picture as kalam_mv_05_b, same camera, only now: water standing in the hollows
+72. kalam_mv_05_d | SAME picture as kalam_mv_05_c, same camera, only now: wide ocean with one rock left
+73. kalam_mv_06_a | spiral galaxy seen from above at a slant: arms pointing to the left
+74. kalam_mv_06_b | SAME picture as kalam_mv_06_a, same camera, only now: galaxy turned a little
+75. kalam_mv_06_c | SAME picture as kalam_mv_06_b, same camera, only now: turned more
+76. kalam_mv_06_d | SAME picture as kalam_mv_06_c, same camera, only now: turned half round
+77. kalam_mv_07_a | black hole with a glowing ring and one orange star near it: star round and whole
+78. kalam_mv_07_b | SAME picture as kalam_mv_07_a, same camera, only now: star pulled long like an egg
+79. kalam_mv_07_c | SAME picture as kalam_mv_07_b, same camera, only now: stream of gas flowing into the ring
+80. kalam_mv_07_d | SAME picture as kalam_mv_07_c, same camera, only now: star nearly gone, ring very bright
+81. kalam_mv_08_a | rocket on a night launch pad in fog: rocket dark and still
+82. kalam_mv_08_b | SAME picture as kalam_mv_08_a, same camera, only now: first fire under the engines
+83. kalam_mv_08_c | SAME picture as kalam_mv_08_b, same camera, only now: rocket just above the pad on a pillar of fire
+84. kalam_mv_08_d | SAME picture as kalam_mv_08_c, same camera, only now: rocket high, lit smoke filling the ground
+85. kalam_mv_09_a | rocket flying high above the curved earth: both stages joined
+86. kalam_mv_09_b | SAME picture as kalam_mv_09_a, same camera, only now: small gap between the stages
+87. kalam_mv_09_c | SAME picture as kalam_mv_09_b, same camera, only now: lower stage falling back
+88. kalam_mv_09_d | SAME picture as kalam_mv_09_c, same camera, only now: upper stage engine lit alone
+89. kalam_mv_10_a | closed grey satellite above the night side of the earth: both solar wings folded
+90. kalam_mv_10_b | SAME picture as kalam_mv_10_a, same camera, only now: wings half open
+91. kalam_mv_10_c | SAME picture as kalam_mv_10_b, same camera, only now: wings fully open
+92. kalam_mv_10_d | SAME picture as kalam_mv_10_c, same camera, only now: wings open and dish turned to the earth
+93. kalam_mv_11_a | spider shaped lander above a grey moon plain, long shadows: lander high with a small flame
+94. kalam_mv_11_b | SAME picture as kalam_mv_11_a, same camera, only now: lower, dust starting to move
+95. kalam_mv_11_c | SAME picture as kalam_mv_11_b, same camera, only now: just above the ground in a dust cloud
+96. kalam_mv_11_d | SAME picture as kalam_mv_11_c, same camera, only now: standing still, dust settled
+97. kalam_mv_12_a | six wheeled rover beside a lander ramp on red sand: rover on the top of the ramp
+98. kalam_mv_12_b | SAME picture as kalam_mv_12_a, same camera, only now: rover in the middle of the ramp
+99. kalam_mv_12_c | SAME picture as kalam_mv_12_b, same camera, only now: front wheels on the sand
+100. kalam_mv_12_d | SAME picture as kalam_mv_12_c, same camera, only now: rover away from the ramp, tracks behind it
+101. kalam_mv_13_a | astronaut boot above grey moon dust, very near: boot in the air
+102. kalam_mv_13_b | SAME picture as kalam_mv_13_a, same camera, only now: boot touching the dust
+103. kalam_mv_13_c | SAME picture as kalam_mv_13_b, same camera, only now: boot pressed in
+104. kalam_mv_13_d | SAME picture as kalam_mv_13_c, same camera, only now: boot lifted, clear print left
+105. kalam_mv_14_a | moon passing before the sun, dark sky: full sun
+106. kalam_mv_14_b | SAME picture as kalam_mv_14_a, same camera, only now: one third covered
+107. kalam_mv_14_c | SAME picture as kalam_mv_14_b, same camera, only now: thin bright crescent
+108. kalam_mv_14_d | SAME picture as kalam_mv_14_c, same camera, only now: black disc with a white glowing crown
+109. kalam_mv_15_a | full moon above a dark palm skyline: full bright moon
+110. kalam_mv_15_b | SAME picture as kalam_mv_15_a, same camera, only now: shadow covering a third
+111. kalam_mv_15_c | SAME picture as kalam_mv_15_b, same camera, only now: shadow covering two thirds
+112. kalam_mv_15_d | SAME picture as kalam_mv_15_c, same camera, only now: whole moon copper red
+113. kalam_mv_16_a | long icy comet far from a small sun: dark ice ball without tail
+114. kalam_mv_16_b | SAME picture as kalam_mv_16_a, same camera, only now: faint short tail
+115. kalam_mv_16_c | SAME picture as kalam_mv_16_b, same camera, only now: long tail
+116. kalam_mv_16_d | SAME picture as kalam_mv_16_c, same camera, only now: huge bright double tail
+117. kalam_mv_17_a | night sky over a lonely hut on a hill: many still stars
+118. kalam_mv_17_b | SAME picture as kalam_mv_17_a, same camera, only now: one shooting star on the left
+119. kalam_mv_17_c | SAME picture as kalam_mv_17_b, same camera, only now: shooting star in the middle with a long trail
+120. kalam_mv_17_d | SAME picture as kalam_mv_17_c, same camera, only now: trail fading, hut lit for a moment
+121. kalam_mv_18_a | huge stone doorway closed with a slab in a desert valley: slab closed
+122. kalam_mv_18_b | SAME picture as kalam_mv_18_a, same camera, only now: thin line of light at the edge
+123. kalam_mv_18_c | SAME picture as kalam_mv_18_b, same camera, only now: slab half aside
+124. kalam_mv_18_d | SAME picture as kalam_mv_18_c, same camera, only now: open, one lamp lit stair going down
+125. kalam_mv_19_a | city street of an old Roman town below a mountain, evening: quiet street, thin smoke on the mountain
+126. kalam_mv_19_b | SAME picture as kalam_mv_19_a, same camera, only now: tall dark cloud above the mountain
+127. kalam_mv_19_c | SAME picture as kalam_mv_19_b, same camera, only now: ash falling on the roofs, lamps lit
+128. kalam_mv_19_d | SAME picture as kalam_mv_19_c, same camera, only now: street half buried in grey ash
+129. kalam_mv_20_a | old wooden ship on a dark sea: calm water, ship upright
+130. kalam_mv_20_b | SAME picture as kalam_mv_20_a, same camera, only now: high waves, ship leaning
+131. kalam_mv_20_c | SAME picture as kalam_mv_20_b, same camera, only now: fog covering half the ship
+132. kalam_mv_20_d | SAME picture as kalam_mv_20_c, same camera, only now: fog only, one lamp glowing
+133. kalam_mv_21_a | deep sea submarine with one lamp: lamp lighting empty water
+134. kalam_mv_21_b | SAME picture as kalam_mv_21_a, same camera, only now: faint shape below
+135. kalam_mv_21_c | SAME picture as kalam_mv_21_b, same camera, only now: part of a sunken wreck in the light
+136. kalam_mv_21_d | SAME picture as kalam_mv_21_c, same camera, only now: whole wreck bow lit, submarine tiny
+137. kalam_mv_22_a | sand dune over a buried temple front: only sand and one stone tip
+138. kalam_mv_22_b | SAME picture as kalam_mv_22_a, same camera, only now: sand blown away from the top
+139. kalam_mv_22_c | SAME picture as kalam_mv_22_b, same camera, only now: half of the pillars free
+140. kalam_mv_22_d | SAME picture as kalam_mv_22_c, same camera, only now: whole front free, tiny man with a lamp
+141. kalam_mv_23_a | frozen lake between snow mountains: white snow cover
+142. kalam_mv_23_b | SAME picture as kalam_mv_23_a, same camera, only now: dark ice showing
+143. kalam_mv_23_c | SAME picture as kalam_mv_23_b, same camera, only now: thin cracks across the ice
+144. kalam_mv_23_d | SAME picture as kalam_mv_23_c, same camera, only now: open blue black water at the edge
+145. kalam_mv_24_a | radio dish in a desert at night: dish pointing at the horizon
+146. kalam_mv_24_b | SAME picture as kalam_mv_24_a, same camera, only now: dish half raised
+147. kalam_mv_24_c | SAME picture as kalam_mv_24_b, same camera, only now: dish pointing up
+148. kalam_mv_24_d | SAME picture as kalam_mv_24_c, same camera, only now: dish pointing up, one star brighter than all
+149. nattu_mv_01_a | cutaway of one engine cylinder with valves, piston and crank: inlet valve open, piston going down, blue mist entering
+150. nattu_mv_01_b | SAME picture as nattu_mv_01_a, same camera, only now: both valves closed, piston at the top, mist pressed
+151. nattu_mv_01_c | SAME picture as nattu_mv_01_b, same camera, only now: bright spark fire above the piston, piston pushed down
+152. nattu_mv_01_d | SAME picture as nattu_mv_01_c, same camera, only now: outlet valve open, piston rising, grey smoke leaving
+153. nattu_mv_02_a | cutaway of a four blade turbine and generator in a dam: gate closed, turbine still
+154. nattu_mv_02_b | SAME picture as nattu_mv_02_a, same camera, only now: gate opening, first water
+155. nattu_mv_02_c | SAME picture as nattu_mv_02_b, same camera, only now: turbine turning in full water
+156. nattu_mv_02_d | SAME picture as nattu_mv_02_c, same camera, only now: generator coil glowing, lamp beside it lit
+157. nattu_mv_03_a | cutaway of a bridge pier being built in a river: steel ring wall standing in the water
+158. nattu_mv_03_b | SAME picture as nattu_mv_03_a, same camera, only now: water pumped out of the ring
+159. nattu_mv_03_c | SAME picture as nattu_mv_03_b, same camera, only now: steel bars and concrete rising inside
+160. nattu_mv_03_d | SAME picture as nattu_mv_03_c, same camera, only now: ring removed, finished pier in the river
+161. nattu_mv_04_a | side view of a tower crane and a building: two floors
+162. nattu_mv_04_b | SAME picture as nattu_mv_04_a, same camera, only now: five floors
+163. nattu_mv_04_c | SAME picture as nattu_mv_04_b, same camera, only now: nine floors, crane higher
+164. nattu_mv_04_d | SAME picture as nattu_mv_04_c, same camera, only now: twelve floors with glass, crane taken away
+165. nattu_mv_05_a | cutaway of the ground with a drilling machine for a bore well: drill above the soil
+166. nattu_mv_05_b | SAME picture as nattu_mv_05_a, same camera, only now: drill in brown soil
+167. nattu_mv_05_c | SAME picture as nattu_mv_05_b, same camera, only now: drill in grey rock
+168. nattu_mv_05_d | SAME picture as nattu_mv_05_c, same camera, only now: drill reaching blue water, water rising in the pipe
+169. nattu_mv_06_a | cutaway of a tunnel boring machine in rock: machine at the rock face
+170. nattu_mv_06_b | SAME picture as nattu_mv_06_a, same camera, only now: wheel cutting, stones on the belt
+171. nattu_mv_06_c | SAME picture as nattu_mv_06_b, same camera, only now: ring of concrete pieces being set behind it
+172. nattu_mv_06_d | SAME picture as nattu_mv_06_c, same camera, only now: long finished round tunnel behind it
+173. nattu_mv_07_a | plastic bottle mould cut open: warm short plastic tube hanging in the mould
+174. nattu_mv_07_b | SAME picture as nattu_mv_07_a, same camera, only now: mould closed around it
+175. nattu_mv_07_c | SAME picture as nattu_mv_07_b, same camera, only now: air blowing the tube wider
+176. nattu_mv_07_d | SAME picture as nattu_mv_07_c, same camera, only now: mould open, finished clear bottle
+177. nattu_mv_08_a | glass blower's pipe with hot glass: small orange drop
+178. nattu_mv_08_b | SAME picture as nattu_mv_08_a, same camera, only now: round bubble
+179. nattu_mv_08_c | SAME picture as nattu_mv_08_b, same camera, only now: long bubble in a mould
+180. nattu_mv_08_d | SAME picture as nattu_mv_08_c, same camera, only now: clear finished jar
+181. nattu_mv_09_a | pencil shown in cut layers on a clean table: grooved wood plate
+182. nattu_mv_09_b | SAME picture as nattu_mv_09_a, same camera, only now: black lead sticks laid in the grooves
+183. nattu_mv_09_c | SAME picture as nattu_mv_09_b, same camera, only now: second wood plate glued on top
+184. nattu_mv_09_d | SAME picture as nattu_mv_09_c, same camera, only now: six finished pencils cut free
+185. nattu_mv_10_a | red pen ball point, extreme near cut: ball dry and still on paper
+186. nattu_mv_10_b | SAME picture as nattu_mv_10_a, same camera, only now: ball turning, ink coming down
+187. nattu_mv_10_c | SAME picture as nattu_mv_10_b, same camera, only now: thin blue line starting
+188. nattu_mv_10_d | SAME picture as nattu_mv_10_c, same camera, only now: long blue line behind the pen
+189. nattu_mv_11_a | lock cylinder cut open with five pins: no key, pins at different heights
+190. nattu_mv_11_b | SAME picture as nattu_mv_11_a, same camera, only now: key halfway in
+191. nattu_mv_11_c | SAME picture as nattu_mv_11_b, same camera, only now: key fully in, pins in one line
+192. nattu_mv_11_d | SAME picture as nattu_mv_11_c, same camera, only now: cylinder turned with the key
+193. nattu_mv_12_a | zip fastener very near: open teeth
+194. nattu_mv_12_b | SAME picture as nattu_mv_12_a, same camera, only now: slider at the bottom, few teeth joined
+195. nattu_mv_12_c | SAME picture as nattu_mv_12_b, same camera, only now: half closed
+196. nattu_mv_12_d | SAME picture as nattu_mv_12_c, same camera, only now: fully closed
+197. nattu_mv_13_a | pressure cooker cut open with rice and water: cold water, still
+198. nattu_mv_13_b | SAME picture as nattu_mv_13_a, same camera, only now: small bubbles
+199. nattu_mv_13_c | SAME picture as nattu_mv_13_b, same camera, only now: strong boiling, steam pressing up
+200. nattu_mv_13_d | SAME picture as nattu_mv_13_c, same camera, only now: whistle lifted, steam jet
+201. nattu_mv_14_a | refrigerator cut open from the side with pipes: all pipes grey
+202. nattu_mv_14_b | SAME picture as nattu_mv_14_a, same camera, only now: blue cold gas in the inner pipes
+203. nattu_mv_14_c | SAME picture as nattu_mv_14_b, same camera, only now: red warm gas in the back pipes
+204. nattu_mv_14_d | SAME picture as nattu_mv_14_c, same camera, only now: whole loop coloured, frost inside
+205. nattu_mv_15_a | microwave oven cut open with a bowl of soup: dark, cold soup
+206. nattu_mv_15_b | SAME picture as nattu_mv_15_a, same camera, only now: waves entering the oven
+207. nattu_mv_15_c | SAME picture as nattu_mv_15_b, same camera, only now: soup steaming, waves everywhere
+208. nattu_mv_15_d | SAME picture as nattu_mv_15_c, same camera, only now: bowl hot, steam thick
+209. nattu_mv_16_a | fan motor opened with copper coils: blades still
+210. nattu_mv_16_b | SAME picture as nattu_mv_16_a, same camera, only now: blades starting, slight blur
+211. nattu_mv_16_c | SAME picture as nattu_mv_16_b, same camera, only now: fast blur
+212. nattu_mv_16_d | SAME picture as nattu_mv_16_c, same camera, only now: full round blur, air lines going forward
+213. nattu_mv_17_a | aeroplane wing cut from the side in an air stream: level wing, smooth lines
+214. nattu_mv_17_b | SAME picture as nattu_mv_17_a, same camera, only now: wing tilted a little, lines bent
+215. nattu_mv_17_c | SAME picture as nattu_mv_17_b, same camera, only now: wing lifted higher
+216. nattu_mv_17_d | SAME picture as nattu_mv_17_c, same camera, only now: wing high, strong lines below
+217. nattu_mv_18_a | aeroplane wheel under the body: wheel folded inside, doors closed
+218. nattu_mv_18_b | SAME picture as nattu_mv_18_a, same camera, only now: doors open
+219. nattu_mv_18_c | SAME picture as nattu_mv_18_b, same camera, only now: leg half down
+220. nattu_mv_18_d | SAME picture as nattu_mv_18_c, same camera, only now: leg fully down and locked
+221. nattu_mv_19_a | ship lock with two gates and a boat: boat low, both gates closed
+222. nattu_mv_19_b | SAME picture as nattu_mv_19_a, same camera, only now: water rising half
+223. nattu_mv_19_c | SAME picture as nattu_mv_19_b, same camera, only now: water full, boat high
+224. nattu_mv_19_d | SAME picture as nattu_mv_19_c, same camera, only now: front gate open, boat leaving
+225. nattu_mv_20_a | small blue circuit board with a red lamp on a clean table: parts lying apart
+226. nattu_mv_20_b | SAME picture as nattu_mv_20_a, same camera, only now: lamp in the white wiring board
+227. nattu_mv_20_c | SAME picture as nattu_mv_20_b, same camera, only now: red and black wires joined
+228. nattu_mv_20_d | SAME picture as nattu_mv_20_c, same camera, only now: lamp shining
+229. nattu_mv_21_a | robot arm above a table with one yellow cube: arm up, gripper open
+230. nattu_mv_21_b | SAME picture as nattu_mv_21_a, same camera, only now: arm down beside the cube
+231. nattu_mv_21_c | SAME picture as nattu_mv_21_b, same camera, only now: gripper holding the cube
+232. nattu_mv_21_d | SAME picture as nattu_mv_21_c, same camera, only now: arm up with the cube on the other side
+233. nattu_mv_22_a | small two wheel robot before a wall with a sensor: robot far from the wall
+234. nattu_mv_22_b | SAME picture as nattu_mv_22_a, same camera, only now: robot near, waves touching the wall
+235. nattu_mv_22_c | SAME picture as nattu_mv_22_b, same camera, only now: robot turning left
+236. nattu_mv_22_d | SAME picture as nattu_mv_22_c, same camera, only now: robot driving away
+237. nattu_mv_23_a | 3D printer with a small house model: empty plate
+238. nattu_mv_23_b | SAME picture as nattu_mv_23_a, same camera, only now: first thin layers
+239. nattu_mv_23_c | SAME picture as nattu_mv_23_b, same camera, only now: walls half high
+240. nattu_mv_23_d | SAME picture as nattu_mv_23_c, same camera, only now: finished house with roof
+241. nattu_mv_24_a | green circuit board in a clean workshop: bare board
+242. nattu_mv_24_b | SAME picture as nattu_mv_24_a, same camera, only now: tiny chips placed
+243. nattu_mv_24_c | SAME picture as nattu_mv_24_b, same camera, only now: board in an orange oven glow
+244. nattu_mv_24_d | SAME picture as nattu_mv_24_c, same camera, only now: finished board with a green light
+245. nattu_mv_25_a | plant pot with a moisture sensor and a small pump: dry cracked soil, leaves down
+246. nattu_mv_25_b | SAME picture as nattu_mv_25_a, same camera, only now: sensor lamp red, pump starting
+247. nattu_mv_25_c | SAME picture as nattu_mv_25_b, same camera, only now: water flowing on the soil
+248. nattu_mv_25_d | SAME picture as nattu_mv_25_c, same camera, only now: wet soil, leaves up
+249. nattu_mv_26_a | garage door with a small motor: closed
+250. nattu_mv_26_b | SAME picture as nattu_mv_26_a, same camera, only now: open a quarter
+251. nattu_mv_26_c | SAME picture as nattu_mv_26_b, same camera, only now: open half
+252. nattu_mv_26_d | SAME picture as nattu_mv_26_c, same camera, only now: fully open, car inside
+253. nattu_mv_27_a | solar panel on a small roof with a battery and lamp: dawn, battery empty
+254. nattu_mv_27_b | SAME picture as nattu_mv_27_a, same camera, only now: morning sun, battery a quarter full
+255. nattu_mv_27_c | SAME picture as nattu_mv_27_b, same camera, only now: noon, battery full
+256. nattu_mv_27_d | SAME picture as nattu_mv_27_c, same camera, only now: night, lamp lit from the battery
+257. nattu_mv_28_a | paddy thresher cut open: bundle of paddy at the mouth
+258. nattu_mv_28_b | SAME picture as nattu_mv_28_a, same camera, only now: drum turning, grains loosening
+259. nattu_mv_28_c | SAME picture as nattu_mv_28_b, same camera, only now: grains falling down, straw going out
+260. nattu_mv_28_d | SAME picture as nattu_mv_28_c, same camera, only now: full sack of clean grain
+261. vazhi_mv_01_a | palm leaf and iron writing needle in a hand, near, white noon light: empty leaf
+262. vazhi_mv_01_b | SAME picture as vazhi_mv_01_a, same camera, only now: hand pressing the first scratch
+263. vazhi_mv_01_c | SAME picture as vazhi_mv_01_b, same camera, only now: half the leaf scratched with plain lines
+264. vazhi_mv_01_d | SAME picture as vazhi_mv_01_c, same camera, only now: lamp black rubbed in, lines dark
+265. vazhi_mv_02_a | seed in brown forest soil, side view, green shade: seed resting
+266. vazhi_mv_02_b | SAME picture as vazhi_mv_02_a, same camera, only now: small root down
+267. vazhi_mv_02_c | SAME picture as vazhi_mv_02_b, same camera, only now: two leaves above the soil
+268. vazhi_mv_02_d | SAME picture as vazhi_mv_02_c, same camera, only now: young plant a hand high
+269. vazhi_mv_03_a | stone wall and an old sculptor, blue dawn: rough stone
+270. vazhi_mv_03_b | SAME picture as vazhi_mv_03_a, same camera, only now: outline of an elephant scratched
+271. vazhi_mv_03_c | SAME picture as vazhi_mv_03_b, same camera, only now: elephant half carved
+272. vazhi_mv_03_d | SAME picture as vazhi_mv_03_c, same camera, only now: finished stone elephant
+273. vazhi_mv_04_a | clay on a potter's wheel, soft morning light: round lump
+274. vazhi_mv_04_b | SAME picture as vazhi_mv_04_a, same camera, only now: hands opening the lump
+275. vazhi_mv_04_c | SAME picture as vazhi_mv_04_b, same camera, only now: tall wet pot
+276. vazhi_mv_04_d | SAME picture as vazhi_mv_04_c, same camera, only now: finished pot with a wide mouth
+277. vazhi_mv_05_a | harbour of old Puhar with a wooden sailing ship, white noon: ship far at sea
+278. vazhi_mv_05_b | SAME picture as vazhi_mv_05_a, same camera, only now: ship near with full sails
+279. vazhi_mv_05_c | SAME picture as vazhi_mv_05_b, same camera, only now: ship at the quay, sails down
+280. vazhi_mv_05_d | SAME picture as vazhi_mv_05_c, same camera, only now: men carrying sacks and horses down
+281. vazhi_mv_06_a | river in grey rain with a stone dam of a Chola king: river wild and brown
+282. vazhi_mv_06_b | SAME picture as vazhi_mv_06_a, same camera, only now: men laying big stones
+283. vazhi_mv_06_c | SAME picture as vazhi_mv_06_b, same camera, only now: dam half across the river
+284. vazhi_mv_06_d | SAME picture as vazhi_mv_06_c, same camera, only now: calm water led into green fields
+285. vazhi_mv_07_a | old village lamp at night, near: dark wick, hand with a small flame
+286. vazhi_mv_07_b | SAME picture as vazhi_mv_07_a, same camera, only now: wick just lit
+287. vazhi_mv_07_c | SAME picture as vazhi_mv_07_b, same camera, only now: flame tall, wall lit
+288. vazhi_mv_07_d | SAME picture as vazhi_mv_07_c, same camera, only now: many lamps lit behind it
+289. vazhi_mv_08_a | woman of old times drawing rice flour pattern on wet ground, blue dawn: clean ground
+290. vazhi_mv_08_b | SAME picture as vazhi_mv_08_a, same camera, only now: dots only
+291. vazhi_mv_08_c | SAME picture as vazhi_mv_08_b, same camera, only now: half of the lines drawn
+292. vazhi_mv_08_d | SAME picture as vazhi_mv_08_c, same camera, only now: full flower pattern
+293. vazhi_mv_09_a | bronze casting in a small workshop: wax figure of a deer
+294. vazhi_mv_09_b | SAME picture as vazhi_mv_09_a, same camera, only now: clay mould around it
+295. vazhi_mv_09_c | SAME picture as vazhi_mv_09_b, same camera, only now: glowing metal poured in
+296. vazhi_mv_09_d | SAME picture as vazhi_mv_09_c, same camera, only now: shining bronze deer, broken clay around it
+297. vazhi_mv_10_a | king on a horse before a palace gate, morning mist: gate closed
+298. vazhi_mv_10_b | SAME picture as vazhi_mv_10_a, same camera, only now: gate half open
+299. vazhi_mv_10_c | SAME picture as vazhi_mv_10_b, same camera, only now: horse in the gate
+300. vazhi_mv_10_d | SAME picture as vazhi_mv_10_c, same camera, only now: horse outside, people bowing with joined hands
+301. vazhi_mv_11_a | poor poet before a king's hall, grey rain: poet alone outside at the door
+302. vazhi_mv_11_b | SAME picture as vazhi_mv_11_a, same camera, only now: king standing up from his seat
+303. vazhi_mv_11_c | SAME picture as vazhi_mv_11_b, same camera, only now: king walking to him
+304. vazhi_mv_11_d | SAME picture as vazhi_mv_11_c, same camera, only now: king offering him his own seat
+305. vazhi_mv_12_a | chariot and a jasmine creeper without support in a forest: creeper lying on the ground, chariot far
+306. vazhi_mv_12_b | SAME picture as vazhi_mv_12_a, same camera, only now: chariot stopped beside it
+307. vazhi_mv_12_c | SAME picture as vazhi_mv_12_b, same camera, only now: chieftain lifting the creeper
+308. vazhi_mv_12_d | SAME picture as vazhi_mv_12_c, same camera, only now: creeper growing over the empty chariot
+309. vazhi_mv_13_a | hill chieftain and a shivering peacock in cold mist: peacock shivering on a rock
+310. vazhi_mv_13_b | SAME picture as vazhi_mv_13_a, same camera, only now: chieftain stopping
+311. vazhi_mv_13_c | SAME picture as vazhi_mv_13_b, same camera, only now: chieftain taking off his shawl
+312. vazhi_mv_13_d | SAME picture as vazhi_mv_13_c, same camera, only now: shawl around the peacock
+313. vazhi_mv_14_a | mother and small boy under a neem tree, noon shade: boy crying with a broken toy cart
+314. vazhi_mv_14_b | SAME picture as vazhi_mv_14_a, same camera, only now: mother kneeling beside him
+315. vazhi_mv_14_c | SAME picture as vazhi_mv_14_b, same camera, only now: both mending the wheel
+316. vazhi_mv_14_d | SAME picture as vazhi_mv_14_c, same camera, only now: boy pulling the cart, laughing
+317. vazhi_mv_15_a | farmer with two bulls in a muddy field, grey morning: untouched wet field
+318. vazhi_mv_15_b | SAME picture as vazhi_mv_15_a, same camera, only now: first furrow
+319. vazhi_mv_15_c | SAME picture as vazhi_mv_15_b, same camera, only now: half the field ploughed
+320. vazhi_mv_15_d | SAME picture as vazhi_mv_15_c, same camera, only now: whole field in even furrows
+321. vazhi_mv_16_a | women planting paddy in a row, white noon: empty water field
+322. vazhi_mv_16_b | SAME picture as vazhi_mv_16_a, same camera, only now: first row planted
+323. vazhi_mv_16_c | SAME picture as vazhi_mv_16_b, same camera, only now: half the field planted
+324. vazhi_mv_16_d | SAME picture as vazhi_mv_16_c, same camera, only now: whole field green
+325. vazhi_mv_17_a | old well with a leather bucket and two bulls: bucket above the well
+326. vazhi_mv_17_b | SAME picture as vazhi_mv_17_a, same camera, only now: bucket deep in the well
+327. vazhi_mv_17_c | SAME picture as vazhi_mv_17_b, same camera, only now: full bucket rising
+328. vazhi_mv_17_d | SAME picture as vazhi_mv_17_c, same camera, only now: water pouring into the channel
+329. vazhi_mv_18_a | temple tank in moonlight: still water, moon reflected
+330. vazhi_mv_18_b | SAME picture as vazhi_mv_18_a, same camera, only now: one leaf falling
+331. vazhi_mv_18_c | SAME picture as vazhi_mv_18_b, same camera, only now: rings spreading on the water
+332. vazhi_mv_18_d | SAME picture as vazhi_mv_18_c, same camera, only now: water still again, leaf floating
+333. vazhi_mv_19_a | loom with a weaver's hands, soft window light: bare threads
+334. vazhi_mv_19_b | SAME picture as vazhi_mv_19_a, same camera, only now: a hand wide of cloth
+335. vazhi_mv_19_c | SAME picture as vazhi_mv_19_b, same camera, only now: half a sari with a red border
+336. vazhi_mv_19_d | SAME picture as vazhi_mv_19_c, same camera, only now: finished sari folded
+337. vazhi_mv_20_a | seven old hill tribe drummers around a fire, moonlight: small fire, drums on the ground
+338. vazhi_mv_20_b | SAME picture as vazhi_mv_20_a, same camera, only now: fire higher, drums lifted
+339. vazhi_mv_20_c | SAME picture as vazhi_mv_20_b, same camera, only now: hands in the air
+340. vazhi_mv_20_d | SAME picture as vazhi_mv_20_c, same camera, only now: big fire, people dancing in a ring
+341. fintech_mv_01_a | small tea shop on a street corner: one tea glass, one customer
+342. fintech_mv_01_b | SAME picture as fintech_mv_01_a, same camera, only now: five customers
+343. fintech_mv_01_c | SAME picture as fintech_mv_01_b, same camera, only now: a queue
+344. fintech_mv_01_d | SAME picture as fintech_mv_01_c, same camera, only now: second shop open beside it
+345. fintech_mv_02_a | clear glass jar on a wooden desk: one coin
+346. fintech_mv_02_b | SAME picture as fintech_mv_02_a, same camera, only now: a quarter full
+347. fintech_mv_02_c | SAME picture as fintech_mv_02_b, same camera, only now: half full
+348. fintech_mv_02_d | SAME picture as fintech_mv_02_c, same camera, only now: full, small green plant growing out of the coins
+349. fintech_mv_03_a | round cake on a marble table seen from a slant: whole cake
+350. fintech_mv_03_b | SAME picture as fintech_mv_03_a, same camera, only now: cut into ten equal slices
+351. fintech_mv_03_c | SAME picture as fintech_mv_03_b, same camera, only now: one slice lifted
+352. fintech_mv_03_d | SAME picture as fintech_mv_03_c, same camera, only now: one slice on a plate before a smiling woman
+353. fintech_mv_04_a | balance scale with a gold coin and a stone: coin side up
+354. fintech_mv_04_b | SAME picture as fintech_mv_04_a, same camera, only now: moving down
+355. fintech_mv_04_c | SAME picture as fintech_mv_04_b, same camera, only now: level
+356. fintech_mv_04_d | SAME picture as fintech_mv_04_c, same camera, only now: coin side down
+357. fintech_mv_05_a | seed in a pot beside a window: bare soil
+358. fintech_mv_05_b | SAME picture as fintech_mv_05_a, same camera, only now: small plant
+359. fintech_mv_05_c | SAME picture as fintech_mv_05_b, same camera, only now: bush
+360. fintech_mv_05_d | SAME picture as fintech_mv_05_c, same camera, only now: small tree with gold leaves
+361. fintech_mv_06_a | three baskets and a heap of eggs: all eggs in one basket
+362. fintech_mv_06_b | SAME picture as fintech_mv_06_a, same camera, only now: a few in the second basket
+363. fintech_mv_06_c | SAME picture as fintech_mv_06_b, same camera, only now: eggs in two baskets
+364. fintech_mv_06_d | SAME picture as fintech_mv_06_c, same camera, only now: eggs equally in three baskets
+365. fintech_mv_07_a | candle shaped glass bar of green light on a dark table: short bar
+366. fintech_mv_07_b | SAME picture as fintech_mv_07_a, same camera, only now: bar growing up
+367. fintech_mv_07_c | SAME picture as fintech_mv_07_b, same camera, only now: tall bar
+368. fintech_mv_07_d | SAME picture as fintech_mv_07_c, same camera, only now: tall bar with a thin light line above and below it
+369. fintech_mv_08_a | row of five glass bars on a dark table: all low
+370. fintech_mv_08_b | SAME picture as fintech_mv_08_a, same camera, only now: first two rising
+371. fintech_mv_08_c | SAME picture as fintech_mv_08_b, same camera, only now: four rising like a stair
+372. fintech_mv_08_d | SAME picture as fintech_mv_08_c, same camera, only now: last one falling and red
+373. fintech_mv_09_a | ball between a glass floor and a glass ceiling: ball on the floor
+374. fintech_mv_09_b | SAME picture as fintech_mv_09_a, same camera, only now: ball in the middle going up
+375. fintech_mv_09_c | SAME picture as fintech_mv_09_b, same camera, only now: ball touching the ceiling
+376. fintech_mv_09_d | SAME picture as fintech_mv_09_c, same camera, only now: ball breaking through the ceiling with splinters
+377. fintech_mv_10_a | river of coins with a small gate: gate closed, coins waiting
+378. fintech_mv_10_b | SAME picture as fintech_mv_10_a, same camera, only now: gate a little open
+379. fintech_mv_10_c | SAME picture as fintech_mv_10_b, same camera, only now: coins flowing in one stream
+380. fintech_mv_10_d | SAME picture as fintech_mv_10_c, same camera, only now: stream divided into three bowls
+381. fintech_mv_11_a | small boat with a family on a calm lake: blue sky
+382. fintech_mv_11_b | SAME picture as fintech_mv_11_a, same camera, only now: dark clouds
+383. fintech_mv_11_c | SAME picture as fintech_mv_11_b, same camera, only now: high waves, family holding the life belts
+384. fintech_mv_11_d | SAME picture as fintech_mv_11_c, same camera, only now: sun again, all safe
+385. fintech_mv_12_a | umbrella and a stack of coins in the rain: dry stack, umbrella closed
+386. fintech_mv_12_b | SAME picture as fintech_mv_12_a, same camera, only now: first drops, umbrella opening
+387. fintech_mv_12_c | SAME picture as fintech_mv_12_b, same camera, only now: heavy rain, stack dry under it
+388. fintech_mv_12_d | SAME picture as fintech_mv_12_c, same camera, only now: rain over, stack shining
+389. fintech_mv_13_a | two runners on a hill path, one slow and steady: fast one far ahead
+390. fintech_mv_13_b | SAME picture as fintech_mv_13_a, same camera, only now: fast one sitting tired
+391. fintech_mv_13_c | SAME picture as fintech_mv_13_b, same camera, only now: slow one passing
+392. fintech_mv_13_d | SAME picture as fintech_mv_13_c, same camera, only now: slow one at the top with a flag without print
+393. fintech_mv_14_a | locker with a round door: closed
+394. fintech_mv_14_b | SAME picture as fintech_mv_14_a, same camera, only now: wheel turned
+395. fintech_mv_14_c | SAME picture as fintech_mv_14_b, same camera, only now: half open, warm light
+396. fintech_mv_14_d | SAME picture as fintech_mv_14_c, same camera, only now: open, papers without print and a small gold bar
+397. fintech_mv_15_a | snow ball rolling down a hill of white coins: tiny ball at the top
+398. fintech_mv_15_b | SAME picture as fintech_mv_15_a, same camera, only now: fist size
+399. fintech_mv_15_c | SAME picture as fintech_mv_15_b, same camera, only now: as high as a child
+400. fintech_mv_15_d | SAME picture as fintech_mv_15_c, same camera, only now: as high as a house at the bottom
+401. fintech_mv_16_a | old wall clock without numbers and a coin stack: one coin, morning light
+402. fintech_mv_16_b | SAME picture as fintech_mv_16_a, same camera, only now: ten coins, noon light
+403. fintech_mv_16_c | SAME picture as fintech_mv_16_b, same camera, only now: forty coins, evening light
+404. fintech_mv_16_d | SAME picture as fintech_mv_16_c, same camera, only now: hundred coins, night lamp
+405. fintech_mv_17_a | house built of clear blocks by a young couple: empty ground
+406. fintech_mv_17_b | SAME picture as fintech_mv_17_a, same camera, only now: floor and two walls
+407. fintech_mv_17_c | SAME picture as fintech_mv_17_b, same camera, only now: roof set
+408. fintech_mv_17_d | SAME picture as fintech_mv_17_c, same camera, only now: lit house with a garden
+409. fintech_mv_18_a | leaking bucket under a tap: full bucket with one small hole
+410. fintech_mv_18_b | SAME picture as fintech_mv_18_a, same camera, only now: water half gone
+411. fintech_mv_18_c | SAME picture as fintech_mv_18_b, same camera, only now: hand closing the hole with a cork
+412. fintech_mv_18_d | SAME picture as fintech_mv_18_c, same camera, only now: bucket full again
+413. gtc_mv_01_a | small shop with a laptop on the counter at night: paper bills in a messy heap
+414. gtc_mv_01_b | SAME picture as gtc_mv_01_a, same camera, only now: bills lifting into the air
+415. gtc_mv_01_c | SAME picture as gtc_mv_01_b, same camera, only now: bills turning into glowing cards
+416. gtc_mv_01_d | SAME picture as gtc_mv_01_c, same camera, only now: clean counter, glowing grid above the laptop
+417. gtc_mv_02_a | phone with a small bell of light: dark phone
+418. gtc_mv_02_b | SAME picture as gtc_mv_02_a, same camera, only now: bell appearing small
+419. gtc_mv_02_c | SAME picture as gtc_mv_02_b, same camera, only now: bell big and glowing
+420. gtc_mv_02_d | SAME picture as gtc_mv_02_c, same camera, only now: bell with three small hearts of light flying out
+421. gtc_mv_03_a | letter of light going from a phone to a tower: letter at the phone
+422. gtc_mv_03_b | SAME picture as gtc_mv_03_a, same camera, only now: letter in the air
+423. gtc_mv_03_c | SAME picture as gtc_mv_03_b, same camera, only now: letter at the tower
+424. gtc_mv_03_d | SAME picture as gtc_mv_03_c, same camera, only now: answer letter of green light coming back
+425. gtc_mv_04_a | small friendly robot with a heap of boxes: heap on the floor
+426. gtc_mv_04_b | SAME picture as gtc_mv_04_a, same camera, only now: robot lifting the first box
+427. gtc_mv_04_c | SAME picture as gtc_mv_04_b, same camera, only now: half the boxes on shelves
+428. gtc_mv_04_d | SAME picture as gtc_mv_04_c, same camera, only now: all boxes in order, robot waving
+429. gtc_mv_05_a | glowing lock on a dark door: open lock
+430. gtc_mv_05_b | SAME picture as gtc_mv_05_a, same camera, only now: lock closing
+431. gtc_mv_05_c | SAME picture as gtc_mv_05_b, same camera, only now: lock closed, green ring around it
+432. gtc_mv_05_d | SAME picture as gtc_mv_05_c, same camera, only now: door covered by a glass shield
+433. gtc_mv_06_a | empty glass server cupboard: empty
+434. gtc_mv_06_b | SAME picture as gtc_mv_06_a, same camera, only now: one glowing tray inside
+435. gtc_mv_06_c | SAME picture as gtc_mv_06_b, same camera, only now: half full
+436. gtc_mv_06_d | SAME picture as gtc_mv_06_c, same camera, only now: full, all lights green
+437. gtc_mv_07_a | chain of five glowing steps on a wall: first step lit
+438. gtc_mv_07_b | SAME picture as gtc_mv_07_a, same camera, only now: three lit
+439. gtc_mv_07_c | SAME picture as gtc_mv_07_b, same camera, only now: all lit
+440. gtc_mv_07_d | SAME picture as gtc_mv_07_c, same camera, only now: all lit with a light ball running back to the start
+441. gtc_mv_08_a | old computer on a dusty shelf: dusty and dark
+442. gtc_mv_08_b | SAME picture as gtc_mv_08_a, same camera, only now: being cleaned by two hands
+443. gtc_mv_08_c | SAME picture as gtc_mv_08_b, same camera, only now: open with a new glowing part
+444. gtc_mv_08_d | SAME picture as gtc_mv_08_c, same camera, only now: running as a small server with green lights
+445. gtc_mv_09_a | chat bubbles without words above a shop counter: one grey bubble
+446. gtc_mv_09_b | SAME picture as gtc_mv_09_a, same camera, only now: grey and green bubble
+447. gtc_mv_09_c | SAME picture as gtc_mv_09_b, same camera, only now: four bubbles
+448. gtc_mv_09_d | SAME picture as gtc_mv_09_c, same camera, only now: bubbles melting into one glowing tick
+449. gtc_mv_10_a | blank glowing screen in the air and a pair of hands: empty frame
+450. gtc_mv_10_b | SAME picture as gtc_mv_10_a, same camera, only now: three boxes placed
+451. gtc_mv_10_c | SAME picture as gtc_mv_10_b, same camera, only now: boxes joined by lines
+452. gtc_mv_10_d | SAME picture as gtc_mv_10_c, same camera, only now: finished app screen without words, buttons glowing
+453. gtc_mv_11_a | cloud of light above a small town at night: cloud alone
+454. gtc_mv_11_b | SAME picture as gtc_mv_11_a, same camera, only now: threads going down to ten houses
+455. gtc_mv_11_c | SAME picture as gtc_mv_11_b, same camera, only now: small cubes rising on the threads
+456. gtc_mv_11_d | SAME picture as gtc_mv_11_c, same camera, only now: cloud full of cubes, houses lit
+457. gtc_mv_12_a | fishing hook before a laptop: hook with a glowing letter
+458. gtc_mv_12_b | SAME picture as gtc_mv_12_a, same camera, only now: hand reaching for it
+459. gtc_mv_12_c | SAME picture as gtc_mv_12_b, same camera, only now: shield closing between hand and hook
+460. gtc_mv_12_d | SAME picture as gtc_mv_12_c, same camera, only now: hook broken, letter fading
+461. wallet_mv_01_a | kitchen table with a paper shopping bag: bag full, purse thick
+462. wallet_mv_01_b | SAME picture as wallet_mv_01_a, same camera, only now: bag emptier, purse thinner
+463. wallet_mv_01_c | SAME picture as wallet_mv_01_b, same camera, only now: bag half, purse thin
+464. wallet_mv_01_d | SAME picture as wallet_mv_01_c, same camera, only now: both purse and plan notebook in order, small plant beside
+465. wallet_mv_02_a | woman at a bright window with a coffee cup: closed laptop
+466. wallet_mv_02_b | SAME picture as wallet_mv_02_a, same camera, only now: laptop open, thinking
+467. wallet_mv_02_c | SAME picture as wallet_mv_02_b, same camera, only now: writing in a notebook
+468. wallet_mv_02_d | SAME picture as wallet_mv_02_c, same camera, only now: smiling, notebook closed
+469. wallet_mv_03_a | white piggy bank on a pale blue table: empty table beside it
+470. wallet_mv_03_b | SAME picture as wallet_mv_03_a, same camera, only now: hand dropping a coin
+471. wallet_mv_03_c | SAME picture as wallet_mv_03_b, same camera, only now: coins around it
+472. wallet_mv_03_d | SAME picture as wallet_mv_03_c, same camera, only now: bigger piggy bank next to it
+473. wallet_mv_04_a | credit card without print and a pair of scissors: card whole
+474. wallet_mv_04_b | SAME picture as wallet_mv_04_a, same camera, only now: scissors open at the card
+475. wallet_mv_04_c | SAME picture as wallet_mv_04_b, same camera, only now: cut half through
+476. wallet_mv_04_d | SAME picture as wallet_mv_04_c, same camera, only now: two pieces, clean table
+477. wallet_mv_05_a | house key on a white table and a small model house: key far from the house
+478. wallet_mv_05_b | SAME picture as wallet_mv_05_a, same camera, only now: key near
+479. wallet_mv_05_c | SAME picture as wallet_mv_05_b, same camera, only now: key in the door
+480. wallet_mv_05_d | SAME picture as wallet_mv_05_c, same camera, only now: door open, warm light
+481. wallet_mv_06_a | row of small blank delivery boxes at a door: one box
+482. wallet_mv_06_b | SAME picture as wallet_mv_06_a, same camera, only now: four boxes
+483. wallet_mv_06_c | SAME picture as wallet_mv_06_b, same camera, only now: nine boxes blocking the door
+484. wallet_mv_06_d | SAME picture as wallet_mv_06_c, same camera, only now: door free again, one box
+485. wallet_mv_07_a | stairs made of pale blue blocks with a young man: on the first step
+486. wallet_mv_07_b | SAME picture as wallet_mv_07_a, same camera, only now: on the third
+487. wallet_mv_07_c | SAME picture as wallet_mv_07_b, same camera, only now: on the sixth
+488. wallet_mv_07_d | SAME picture as wallet_mv_07_c, same camera, only now: on the top in the sun
+489. wallet_mv_08_a | shopping trolley in a bright aisle: empty
+490. wallet_mv_08_b | SAME picture as wallet_mv_08_a, same camera, only now: a few fruits
+491. wallet_mv_08_c | SAME picture as wallet_mv_08_b, same camera, only now: overfull with boxes
+492. wallet_mv_08_d | SAME picture as wallet_mv_08_c, same camera, only now: sensible, half full, list in the hand
+493. wallet_mv_09_a | two glass jars, one for today and one for later: all coins in the left jar
+494. wallet_mv_09_b | SAME picture as wallet_mv_09_a, same camera, only now: a few in the right
+495. wallet_mv_09_c | SAME picture as wallet_mv_09_b, same camera, only now: equal
+496. wallet_mv_09_d | SAME picture as wallet_mv_09_c, same camera, only now: right jar full
+497. wallet_mv_10_a | small paper boat on a wide pale blue sea with a graph shaped wave: calm
+498. wallet_mv_10_b | SAME picture as wallet_mv_10_a, same camera, only now: wave rising
+499. wallet_mv_10_c | SAME picture as wallet_mv_10_b, same camera, only now: boat on the high wave
+500. wallet_mv_10_d | SAME picture as wallet_mv_10_c, same camera, only now: boat calm again, further ahead
