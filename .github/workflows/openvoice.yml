@@ -1,0 +1,52 @@
+name: Ready-made voices
+# Open text-to-speech models (not the owner's voice) speak voice/<file>.json; the sound goes to the branch "openvoice" (always replaced).
+on:
+  workflow_dispatch:
+    inputs:
+      file: {description: "file in voice/", required: true}
+      kinds: {description: "which models", default: '["maya","svara"]'}
+      voices: {description: "voices (empty: all of the file)", default: ""}
+      minutes: {description: "time for speaking", default: "90"}
+permissions: {contents: read}
+jobs:
+  speak:
+    runs-on: ubuntu-latest
+    timeout-minutes: 340
+    strategy: {fail-fast: false, matrix: {kind: "${{ fromJSON(inputs.kinds) }}"}}
+    steps:
+      - uses: actions/checkout@v5
+        with: {persist-credentials: false}
+      - uses: actions/setup-python@v6
+        with: {python-version: "3.11"}
+      - env: {K: "${{ matrix.kind }}", F: "${{ inputs.file }}", VO: "${{ inputs.voices }}", LIMIT: "${{ inputs.minutes }}"}
+        run: |
+          free -g | head -2; nproc; pip install -q soundfile numpy
+          if [ "$K" = maya ]; then
+            pip install -q torch --index-url https://download.pytorch.org/whl/cpu
+            git clone -q --depth 1 https://github.com/MayaResearch/maya2-native /tmp/m; cd /tmp/m; git log --oneline -1; grep -rn "cuda" --include=*.py . | cut -c1-170 | head -70
+            python3 - <<'P'
+          import re,glob
+          for f in glob.glob('/tmp/m/**/*.py',recursive=True):
+              s=o=open(f).read();s=re.sub(r'(["\'])cuda(:0)?\1','"cpu"',s);s=re.sub(r'\.cuda\(\)','.cpu()',s);s=re.sub(r'^(\s*)torch\.cuda\.(\w+)\((.*)\)\s*$',r'\1pass',s,flags=re.M)
+              if s!=o:open(f,'w').write(s)
+          P
+            pip install -q . 2>&1 | tail -3; cd -
+            python tools/openvoice.py maya voice/$F.json /tmp/o $VO
+          else
+            pip install -q torch torchaudio --index-url https://download.pytorch.org/whl/cpu; pip install -q "optimum-intel[openvino]" transformers snac 2>&1 | tail -3
+            python tools/openvoice.py svara voice/$F.json /tmp/o ${VO:-"ta_male" "ta_female"} 
+          fi; ls /tmp/o
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with: {name: "o-${{ matrix.kind }}", path: /tmp/o, retention-days: 2}
+  keep:
+    needs: speak
+    if: always()
+    runs-on: ubuntu-latest
+    permissions: {contents: write}
+    steps:
+      - uses: actions/download-artifact@v5
+        with: {path: /tmp/o, merge-multiple: true}
+      - run: |
+          cd /tmp/o; git init -q -b openvoice; git config user.name bot; git config user.email bot@users.noreply.github.com; git add .; git commit -q -m "Ready-made voices"
+          git push -qf "https://x-access-token:${{ github.token }}@github.com/$GITHUB_REPOSITORY" openvoice
