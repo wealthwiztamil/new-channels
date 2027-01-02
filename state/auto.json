@@ -78,7 +78,7 @@
    "f": "auto-fintech014b",
    "tail": "f014b",
    "en": false,
-   "tries": 0,
+   "tries": 1,
    "at": "2027-01-02T00:17+00:00"
   },
   {
@@ -92,7 +92,7 @@
    "f": "auto-fintech014a",
    "tail": "f014a",
    "en": false,
-   "tries": 0,
+   "tries": 1,
    "at": "2027-01-02T06:01+00:00",
    "gpu": 1,
    "again": 1
