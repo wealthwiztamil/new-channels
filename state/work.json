@@ -618,7 +618,6 @@
   "voice_done": [],
   "rendering": [],
   "ready": [
-   8,
    9,
    10,
    11
@@ -715,6 +714,19 @@
     ],
     "yt": "aef8keHSQUA",
     "key": "nattu_007"
+   },
+   "8": {
+    "at": "2027-01-04T17:00+05:30",
+    "shorts": [
+     {
+      "at": "2027-01-05T12:00+05:30",
+      "key": "nattu_008s",
+      "yt": "rxKjHIOyzqE",
+      "reel": "6b38ae5f392b2fb2d3267a53"
+     }
+    ],
+    "yt": "XSUfYGcEnmg",
+    "key": "nattu_008"
    }
   },
   "failed": [],
