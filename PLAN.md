@@ -297,3 +297,4 @@ Mystery: 26 Tunguska 1908 | 27 the Voynich manuscript | 28 the Antikythera mecha
   POSTERS seen: LinkCloudly hotel software, FirstMatrix exam software: name + laptop screen + module grid with icons + price + WhatsApp. Form for Galaxy Tech Corner's own software; only modules that really exist. Never their names, figures or design.
 - 2 Jan 10:30: ChatGPT pictures 1-50 taken (gtc 9-11, vazhi 9-10, kalam 9): all 50 good, in branch pics. Next ZIP: 51-100.
 - 2 Jan 10:50 (owner): Excel Live OK: lessons 51-53 added to Data Analytics in the doc (Google Sheets live, Excel + OneDrive on mobile, Excel + SQL Server with Refresh). Sample excel-live made with a real small server (tools/film/live). Next: voiced samples Kural Day 1, Arduino Lesson 1, Sputnik Part 1.
+- 2 Jan 11:35: ChatGPT pictures 51-100 taken (49; kalam_10_04 shows a comet instead of a sweeping beam: asked again). Next ZIP 101-150.
