@@ -715,11 +715,11 @@
   "voice_running": [],
   "voice_done": [],
   "rendering": [
-   6,
-   8
+   6
   ],
   "ready": [
-   7
+   7,
+   8
   ],
   "posted": {
    "1": {
