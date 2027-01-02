@@ -1,0 +1,3 @@
+import {CPU,AVRTimer,timer0Config,timer1Config,AVRIOPort,portBConfig,portDConfig,AVRUSART,usart0Config,AVRADC,adcConfig,avrInstruction,AVRClock,clockConfig} from 'avr8js';
+import '@wokwi/elements';
+window.sim=(bytes)=>{const p=new Uint16Array(0x8000);const u=new Uint8Array(p.buffer);u.fill(255);u.set(bytes);const c=new CPU(p);new AVRTimer(c,timer0Config);new AVRTimer(c,timer1Config);const B=new AVRIOPort(c,portBConfig);const us=new AVRUSART(c,usart0Config,16e6);const adc=new AVRADC(c,adcConfig);const s={c,B,adc,out:'',run(ms){const e=c.cycles+ms*16000;while(c.cycles<e){avrInstruction(c);c.tick()}},d9:()=>B.pinState(1)===1,tx:0};us.onByteTransmit=b=>{s.out+=String.fromCharCode(b);s.tx=3};return s};

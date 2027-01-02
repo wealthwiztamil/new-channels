@@ -1,0 +1,33 @@
+<!doctype html><meta charset=utf-8><style>
+@font-face{font-family:M;font-weight:700;src:url(/v3/fonts/mukta-tamil-700.woff2);unicode-range:U+0B80-0BFF}@font-face{font-family:M;font-weight:700;src:url(/v3/fonts/mukta-latin-700.woff2);unicode-range:U+0-7F,U+20B9}
+*{box-sizing:border-box}body{margin:0;width:1120px;height:630px;overflow:hidden;font-family:M,sans-serif;background:#111;display:flex}
+#ide{width:470px;background:#1b2226;color:#dfe6e9;display:flex;flex-direction:column;border-right:2px solid #0b0e10}
+#bar{height:46px;background:#00878f;display:flex;align-items:center;gap:10px;padding:0 12px;font:700 15px M}.bt{width:30px;height:30px;border-radius:50%;background:#005c61;display:grid;place-items:center;font-size:16px}.bt.on{background:#ffd54f;color:#111;box-shadow:0 0 16px #ffd54f}
+#tab{background:#27343a;font:700 13px M;padding:7px 14px;color:#9fe3e6}
+#ed{flex:1;padding:8px 0;font:15.5px/21.2px 'DejaVu Sans Mono',monospace;white-space:pre;overflow:hidden}.ln{display:inline-block;width:38px;text-align:right;color:#56676e;margin-right:12px}
+.k{color:#4fc3f7}.f{color:#ffb74d}.n{color:#b9e28c}.c{color:#ce93d8}#cur{display:inline-block;width:2px;height:18px;background:#fff;vertical-align:-3px}
+#out{height:118px;background:#0d1214;border-top:2px solid #00878f;font:13.5px/19px 'DejaVu Sans Mono',monospace;padding:0;overflow:hidden}#oh{background:#16262a;font:700 13px M;padding:3px 12px;color:#9fe3e6}#ot{padding:5px 12px;white-space:pre;color:#cfd8dc}
+#st{flex:1;position:relative;overflow:hidden}#sky{position:absolute;inset:0;background:linear-gradient(#7ec8f2,#dff3ff 60%,#9ccc65 60%,#6a9a3a)}#nt{position:absolute;inset:0;background:radial-gradient(circle at 80% 12%,#24365e,#0a1024 55%);opacity:0}
+#sun{position:absolute;width:74px;height:74px;border-radius:50%;background:#ffe066;box-shadow:0 0 50px #ffd000;left:80px;top:24px}#moon{position:absolute;width:54px;height:54px;border-radius:50%;box-shadow:16px 8px 0 0 #f4f1d8;left:60px;top:18px;opacity:0}
+svg{position:absolute;inset:0}.el{position:absolute;transform-origin:0 0}.lb{position:absolute;background:#000b;color:#fff;font:700 15px/24px M;padding:0 10px;border-radius:8px}
+#m{position:absolute;right:16px;top:14px;background:#000c;color:#fff;border-radius:14px;padding:6px 16px;font:700 17px/26px M;text-align:center}#m b{font-size:34px;line-height:36px;color:#ffd54f;display:block}
+</style>
+<div id=ide><div id=bar><span class=bt id=vf>✓</span><span class=bt id=up>➜</span><span>Arduino Uno</span></div><div id=tab>lamp.ino</div><div id=ed></div><div id=out><div id=oh>Output</div><div id=ot></div></div></div>
+<div id=st><div id=sky></div><div id=nt></div><div id=sun></div><div id=moon></div>
+<svg id=sc viewBox="0 0 650 630"></svg>
+<wokwi-arduino-uno class=el id=uno></wokwi-arduino-uno><wokwi-photoresistor-sensor class=el id=ldr></wokwi-photoresistor-sensor><wokwi-resistor class=el id=rs value=220></wokwi-resistor><wokwi-led class=el id=led color=yellow></wokwi-led>
+<svg id=wr viewBox="0 0 650 630"></svg><div class=lb style="left:26px;top:250px">Light Sensor</div><div id=m>Sensor<b id=mv>–</b></div></div>
+<script src=sim.bundle.js></script><script>
+const $=i=>document.getElementById(i),P={uno:[250,385,1.15],ldr:[24,180,1.05],rs:[392,300,1.1],led:[480,196,1.9]};
+for(const k in P){const[x,y,s]=P[k];$(k).style.cssText=`left:${x}px;top:${y}px;transform:scale(${s})`}
+const pin=(e,n,i=0)=>{const a=$(e).pinInfo.filter(p=>p.name===n)[i],[x,y,s]=P[e];return[x+a.x*s,y+a.y*s]};
+let N=0;window.wires=(k)=>{const W=[['ldr','VCC','uno','5V','#e53935'],['ldr','GND','uno','GND.2','#212121'],['ldr','AO','uno','A0','#43a047'],['uno','9','rs','1','#1e88e5'],['rs','2','led','A','#1e88e5'],['led','C','uno','GND.1','#212121']];
+ $('wr').innerHTML=W.slice(0,Math.ceil(k)).map(([a,b,c,d,col],i)=>{const p=pin(a,b),q=pin(c,d),f=Math.min(1,k-i);let pth;if(i<3){const mx=196-i*-14,by=612-i*9;pth=`M${p}L${mx},${p[1]}L${mx},${by}L${q[0]},${by}L${q}`}else if(i==3)pth=`M${p}L${p[0]},352L${q[0]-10},352L${q[0]-10},${q[1]}L${q}`;else if(i==4)pth=`M${p}L${q[0]},${p[1]}L${q}`;else pth=`M${p}L${p[0]},366L${q[0]},366L${q}`;
+ return `<path d="${pth}" fill=none stroke=#0006 stroke-width=8 stroke-linejoin=round pathLength=1 stroke-dasharray="${f} 1"/><path d="${pth}" fill=none stroke=${col} stroke-width=5 stroke-linejoin=round pathLength=1 stroke-dasharray="${f} 1"/>`}).join('')};
+window.code=(t,c=1)=>{const h=s=>s.replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/\b(int|void|if|else)\b|\b(pinMode|digitalWrite|analogRead|println|begin|delay|setup|loop|Serial)\b|\b(OUTPUT|HIGH|LOW|A0)\b|\b(\d+)\b/g,(m,a,b,c,d)=>a?`<span class=k>${m}</span>`:b?`<span class=f>${m}</span>`:c?`<span class=c>${m}</span>`:`<span class=n>${m}</span>`);
+ const L=t.split('\n');$('ed').innerHTML=L.map((l,i)=>`<span class=ln>${i+1}</span>${h(l)}${c&&i==L.length-1?'<span id=cur></span>':''}`).join('\n')};
+window.scene=(d)=>{$('nt').style.opacity=d;$('sun').style.top=24+d*260+'px';$('sun').style.opacity=1-d;$('moon').style.opacity=Math.max(0,d*2-1);const on=window.S?S.d9():false;
+ $('sc').innerHTML=`<g transform="translate(596,110)"><rect x=-5 y=0 width=10 height=268 fill="#37474f"/><path d="M0,4 C0,-34 -62,-34 -62,4" fill=none stroke="#37474f" stroke-width=9 /><path d="M-82,4h40l-8,16h-24z" fill="#263238"/>${on?'<path d="M-74,20L-150,268H30L-50,20z" fill="#ffe082" opacity=.38 /><ellipse cx=-62 cy=26 rx=17 ry=8 fill="#fff8d0"/><circle cx=-62 cy=28 r=44 fill="#ffe082" opacity=.35 />':''}</g>`;$('led').value=on;$('led').brightness=1};
+window.start=async()=>{window.S=sim(new Uint8Array(await(await fetch('b/s.bin')).arrayBuffer()));S.run(50)};
+window.step=(ms,d)=>{const v=.9+d*3.3;S.adc.channelValues[0]=v;S.run(ms);scene(d);S.tx&&S.tx--;$('uno').led13=false;$('uno').ledPower=true;$('uno').ledTX=S.tx>0;$('ldr').ledPower=true;const L=S.out.split('\r\n').slice(-5,-1);if(L.length){$('ot').textContent=L.slice(-4).join('\n');$('mv').textContent=L.at(-1)}};
+</script>
