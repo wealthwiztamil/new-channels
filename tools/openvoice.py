@@ -5,6 +5,21 @@ kind,src,out=sys.argv[1:4];J=json.load(open(src));V=sys.argv[4:] or J['voices'];
 def save(v,l,w,sr,t):
     w=np.asarray(w,np.float32).squeeze();sf.write(f"{out}/{kind}_{v.replace(' ','').replace('(','-').replace(')','')}_{l['id']}.wav",w,sr);print(kind,v,l['id'],round(len(w)/sr,2),'s in',round(time.time()-t,1),flush=True)
 if kind=='maya':
+    import torch,types,contextlib
+    class Ev:
+        def __init__(s,*a,**k):pass
+        def record(s,*a,**k):pass
+        def wait(s,*a,**k):pass
+        def synchronize(s):pass
+        def query(s):return True
+        def elapsed_time(s,o):return 0.
+        def wait_stream(s,o):pass
+        def record_event(s,e=None):return Ev()
+        def wait_event(s,e):pass
+    torch.Tensor.pin_memory=lambda s,*a,**k:s;C=torch.cuda;C.Event=C.Stream=Ev;C.stream=lambda s:contextlib.nullcontext()
+    for f in('synchronize','empty_cache','set_device','reset_peak_memory_stats','ipc_collect','manual_seed','manual_seed_all'):setattr(C,f,lambda *a,**k:None)
+    for f in('memory_allocated','max_memory_allocated','memory_reserved','max_memory_reserved','current_device'):setattr(C,f,lambda *a,**k:0)
+    C.current_stream=C.default_stream=lambda *a,**k:Ev();C.mem_get_info=lambda *a,**k:(12<<30,14<<30);C.is_bf16_supported=lambda *a,**k:True
     from maya3 import Maya3TTS
     import inspect;print(inspect.signature(Maya3TTS.from_pretrained))
     try:t=Maya3TTS.from_pretrained('maya-research/maya2-native',max_seats=1,device='cpu')

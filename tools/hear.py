@@ -1,0 +1,6 @@
+"""hear.py <folder> <lines.json>: a speech reader (whisper) writes down what it hears in every wav, so that wrong words are found without ears -> heard.txt"""
+import sys,glob,json,re,difflib,wave
+from faster_whisper import WhisperModel
+L={l['id']:l['text'] for l in json.load(open(sys.argv[2]))['lines']};m=WhisperModel('large-v3-turbo',device='cpu',compute_type='int8');o=open(sys.argv[1]+'/heard.txt','w');c=lambda s:re.sub(r'[^\u0b80-\u0bffa-z0-9]','',s.lower())
+for f in sorted(glob.glob(sys.argv[1]+'/*.wav')):
+    i=f.rsplit('_',1)[1][:-4];S,_=m.transcribe(f,language='ta',beam_size=3);S=list(S);t=' '.join(s.text.strip() for s in S);w=wave.open(f);d=w.getnframes()/w.getframerate();r=difflib.SequenceMatcher(None,c(L.get(i,'')),c(t)).ratio();x=f"{f.split('/')[-1]} {d:.1f}s {r:.2f} | {t}";print(x,flush=True);o.write(x+'\n')

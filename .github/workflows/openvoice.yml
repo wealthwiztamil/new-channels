@@ -21,13 +21,14 @@ jobs:
       - env: {K: "${{ matrix.kind }}", F: "${{ inputs.file }}", VO: "${{ inputs.voices }}", LIMIT: "${{ inputs.minutes }}"}
         run: |
           free -g | head -2; nproc; pip install -q soundfile numpy
-          if [ "$K" = maya ]; then
+          if [ "$K" = hear ]; then git clone -q --depth 1 -b openvoice https://github.com/$GITHUB_REPOSITORY /tmp/h; mkdir -p /tmp/o; cp /tmp/h/*.wav /tmp/o
+          elif [ "$K" = maya ]; then
             pip install -q torch --index-url https://download.pytorch.org/whl/cpu
             git clone -q --depth 1 https://github.com/MayaResearch/maya2-native /tmp/m; cd /tmp/m; git log --oneline -1; grep -rn "cuda" --include=*.py . | cut -c1-170 | head -70
             python3 - <<'P'
           import re,glob
           for f in glob.glob('/tmp/m/**/*.py',recursive=True):
-              s=o=open(f).read();s=re.sub(r'(["\'])cuda(:0)?\1','"cpu"',s);s=re.sub(r'\.cuda\(\)','.cpu()',s);s=re.sub(r'^(\s*)torch\.cuda\.(\w+)\((.*)\)\s*$',r'\1pass',s,flags=re.M)
+              s=o=open(f).read();s=re.sub(r'(["\'])cuda(:0)?\1','"cpu"',s);s=re.sub(r'\.cuda\(\)','.cpu()',s);s=s.replace('.pin_memory()','');s=re.sub(r'^(\s*)torch\.cuda\.(\w+)\((.*)\)\s*$',r'\1pass',s,flags=re.M)
               if s!=o:open(f,'w').write(s)
           P
             pip install -q . 2>&1 | tail -3; cd -
@@ -35,7 +36,7 @@ jobs:
           else
             pip install -q torch torchaudio --index-url https://download.pytorch.org/whl/cpu; pip install -q "optimum-intel[openvino]" transformers snac 2>&1 | tail -3
             python tools/openvoice.py svara voice/$F.json /tmp/o ${VO:-"ta_male" "ta_female"} 
-          fi; ls /tmp/o
+          fi; ls /tmp/o; [ -z "$(ls /tmp/o)" ] || { pip install -q faster-whisper; python tools/hear.py /tmp/o voice/$F.json; mv /tmp/o/heard.txt /tmp/o/heard-$K.txt; }
       - uses: actions/upload-artifact@v4
         if: always()
         with: {name: "o-${{ matrix.kind }}", path: /tmp/o, retention-days: 2}
