@@ -1,9 +1,9 @@
 """film.py <out folder> <first frame> <last frame> [step] [width] [samples]: draws the bridge film; durations of the 14 lines from dur.json"""
 import sys,os,json,math;sys.path.insert(0,os.path.dirname(os.path.abspath(__file__)))
-from b3 import *;import b3,bridge,jest
+from b3 import *;import b3,bridge
 HERE=os.path.dirname(os.path.abspath(__file__));D=json.load(open(HERE+'/dur.json'));ST=[sum(D[:i]) for i in range(len(D)+1)];FPS=24
 def setup(G):
-    G['J']=jest.Jester(HERE+'/jester.json.gz');G['all']=[G['J'].root,*G['back'],*G['front'],G['soil'],G['firm'],G['bad'],G['mud'],G['rig'],G['kelly'],G['auger'],G['hole'],G['dirt'],G['cage'],G['conc'],G['hose'],G['form'],*G['drop'],G['cv'],G['lm'],G['hang'],*G['yard'],*G['wgt'],*G['cars'],G['train'],G['tr2'],*[o for o,_,_ in G['farm']]]
+    G['all']=[*G['back'],*G['front'],G['soil'],G['firm'],G['bad'],G['mud'],G['rig'],G['kelly'],G['auger'],G['hole'],G['dirt'],G['cage'],G['conc'],G['hose'],G['form'],*G['drop'],G['cv'],G['lm'],G['hang'],*G['yard'],*G['wgt'],*G['cars'],G['train'],G['tr2'],*[o for o,_,_ in G['farm']]]
     for d in('pier','span','para','cap'):G['all']+=G[d].values()
     for d in('top','piles'):[G['all'].extend(x) for x in G[d].values()]
 def lerp(a,b,k):return tuple(mix(x,y,k) for x,y in zip(a,b))
@@ -15,15 +15,18 @@ def state(G,t):
     for o in G['train'],:o.location=(-900,2.3*-1,ZD+.35)
     road=set(G['road']);pr=set(G['pr']);gl=G['gl'].inputs[1]
     for i in G['pier']:G['pier'][i].location[2]=0;G['pier'][i].scale[2]=1
-    if b==0:
-        A(G['back'],G['front'],G['J'].root);G['J'].at('open',round(x*FPS),(.25,-38.9,.37));cam(lerp((1.2,-45.2,1.9),(.8,-43.9,1.8),e),(.25,-38.6,1.55),35)
+    if b==0:   # the answer first: the train above the rice; then the same field before anything was built
+        A(G['back'],G['front'],[o for o,_,_ in G['farm']])
+        if k<.36:
+            q=k/.36;A(G['train']);pi(-14,40);br(-14,39,True);on-=pr;G['train'].location=(mix(-62,70,q),-2.3,ZD+.35);cam(lerp((17,-30,2.6),(13,-27,3.4),q),lerp((-6,0,11),(0,0,11.5),q),26)
+        else:q=ease((k-.36)/.64);cam(lerp((-3,-37,2.3),(3,-58,21),q),lerp((0,-14,1.2),(0,20,0),q),30)
     elif b==1:
-        A(G['back'],G['soil'],G['bad'],G['tr2']);on-=road;go=ease(x/(d*.38));s=ease((k-.45)/.35)*1.0;G['tr2'].location=(mix(-48,0,go),0,.66-2.5*s);G['tr2'].rotation_euler=(.17*s,.05*s,0)
+        A(G['back'],G['soil'],G['bad'],G['tr2']);on-=road;go=ease(x/(d*.38));s=ease((k-.45)/.35)*1.0;G['tr2'].location=(mix(-48,0,go),0,.66-3.5*s);G['tr2'].rotation_euler=(.2*s,.06*s,0)
         for o,v0 in G['badm']:
             m=o.data;c=[]
-            for X,Y,Z in v0:c+=[X,Y,Z-2.5*s*math.exp(-(X/11)**4)+.0]
+            for X,Y,Z in v0:c+=[X,Y,Z-3.5*s*math.exp(-(X/11)**4)+.0]
             m.vertices.foreach_set('co',c);m.update()
-        if s>.03:A(G['mud']);G['mud'].scale=(1,1,.25+.9*s)
+        if s>.03:A(G['mud']);G['mud'].scale=(1,1,.3+1.7*s)
         cam(lerp((24,-40,11),(12,-27,8.5),ease(k*1.15)),lerp((-4,0,-2),(1,0,-.4),e),35)
     elif b==2:
         A(G['back'],G['soil'],G['firm']);on-=road;q=ease((k-.1)/.62);cam((mix(9,3,q),-62,mix(8,-34,q)),(0,0,mix(0,-38,q)),35);gl.default_value=.2*ease((k-.62)/.12)*(.65+.35*math.sin(x*7))
@@ -68,14 +71,14 @@ def state(G,t):
         q=ease(k/.34);n=0 if k<.36 else min(11,1+int((k-.36)/.64*11));fr=0 if k<.36 else ((k-.36)/.64*11)%1;X=q*P if k<.36 else (1+n)*P if fr>.3 or n==0 else (n+ease(fr/.3))*P
         A(G['back'],G['front'],G['lm']);pi(-14,38);br(-14,1+n);on-=pr;G['lm'].location=(min(X,12*P)-.2,0,ZD)
         for i,(t_,c) in enumerate(G['trol']):t_.location[0]=(-28,-2)[i];c.scale[2]=1.5
-        f=ease((k-.3)/.6);cam(lerp((44,-52,ZD+9),(X-95,-120,62),f),lerp((14,0,ZD+1),(X-34,0,ZD-4),f),33)
+        f=ease((k-.3)/.4);Xs=q*P if k<.36 else P*(1+(k-.36)/.64*11);cam((Xs+mix(36,-62,f),mix(-50,-105,f),ZD+mix(9,40,f)),(Xs+mix(4,-16,f),0,ZD+mix(2,0,f)),33)
     elif b==11:
         A(G['back'],G['front']);pi(-14,40);br(-14,39,True);on-=pr;cam((mix(-120,150,k),mix(-120,-105,e),mix(70,52,e)),(mix(60,420,k),20,0),32)
     elif b==12:
         A(G['back'],G['front'],G['train'],[o for o,_,_ in G['farm']]);pi(-14,40);br(-14,39,True);on-=pr;G['train'].location=(mix(-25,215,k),-2.3,ZD+.35)
         cam(lerp((-4,-52,2.2),(5,-46,4.2),e),lerp((0,0,9),(4,0,7),e),30)
-    else:
-        A(G['back'],G['front'],G['train'],G['J'].root);G['J'].at('end',round(x*FPS),(-.15,-38.9,.37));pi(-14,40);br(-14,39,True);on-=pr;G['train'].location=(mix(10,190,k),-2.3,ZD+.35);cam(lerp((1.0,-44.4,1.8),(1.5,-47.8,2.1),e),lerp((.3,-38.6,1.65),(.3,-38.6,2.5),e),33)
+    else:   # from the farmers up to the train and the long line
+        A(G['back'],G['front'],G['train'],[o for o,_,_ in G['farm']]);pi(-14,40);br(-14,39,True);on-=pr;G['train'].location=(mix(-20,330,k),-2.3,ZD+.35);q=ease((k-.12)/.8);cam((mix(-4,-46,q),mix(-36,-34,q),mix(1.9,31,q)),(mix(1,95,q),mix(-10,2,q),mix(2.2,7,q)),30)
     for o,u,ph in G['farm']:u.rotation_euler[0]=-.85+.3*math.sin(t*2+ph)
     for o in G['all']:
         v=o not in on
