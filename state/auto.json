@@ -75,17 +75,10 @@
  },
  "jobs": [
   {
-   "f": "auto-fintech013a",
-   "tail": "f013a",
-   "en": false,
-   "tries": 1,
-   "at": "2027-01-01T15:34+00:00"
-  },
-  {
    "f": "auto-fintech013b",
    "tail": "f013b",
    "en": false,
-   "tries": 0,
+   "tries": 1,
    "at": "2027-01-01T16:30+00:00"
   },
   {
@@ -96,17 +89,10 @@
    "at": "2027-01-01T17:25+00:00"
   },
   {
-   "f": "auto-nattu013a",
-   "tail": "n013a",
-   "en": false,
-   "tries": 1,
-   "at": "2027-01-01T18:17+00:00"
-  },
-  {
    "f": "auto-nattu013b",
    "tail": "n013b",
    "en": false,
-   "tries": 0,
+   "tries": 1,
    "at": "2027-01-01T19:29+00:00"
   },
   {
