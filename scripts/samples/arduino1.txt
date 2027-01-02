@@ -1,0 +1,13 @@
+இருட்டானதும், இந்த light தானா எரியுது. யாரும் switch press பண்ணல. எப்படி?
+வாங்க, எப்படினு பாக்கலாம்.
+Welcome to Nattu Boltu! இது Arduino Series, Lesson 1.
+இது தான் Arduino board. ஒரு சின்ன computer. நீங்க சொல்றதை அப்படியே கேக்கும்.
+முதல்ல sensor-ஐ connect பண்ணுங்க. Red wire-ஐ, 5 volt pin-ல connect பண்ணுங்க.
+Black wire-ஐ ground pin-ல. Green wire-ஐ A 0 pin-ல connect பண்ணுங்க.
+அடுத்து LED. Pin 9-ல இருந்து resistor, அப்புறம் LED, அப்புறம் ground.
+இப்போ code. இதை உங்க system-ல type பண்ணுங்க. கஷ்டமா இருந்தா, link கீழ description-ல இருக்கு. Copy பண்ணி, paste பண்ணுங்க.
+Sensor-ல இருந்து வர்ற number-ஐ இது படிக்குது. 600-க்கு மேல போனா, இருட்டுனு அர்த்தம். உடனே LED on!
+இப்போ Upload button-ஐ press பண்ணுங்க.
+பகல்ல light off. இப்போ இருட்டாகுது, பாருங்க. Light on!
+Output வரலன்னா, wire-ஐ check பண்ணிட்டு, மறுபடியும் ஒரு தடவை try பண்ணுங்க.
+Lesson 1 முடிச்சிட்டீங்க. அடுத்து Lesson 2. Subscribe பண்ணி வச்சுக்கோங்க, அப்போதான் வந்ததும் notification வரும்.
