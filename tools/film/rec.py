@@ -8,7 +8,7 @@ class Rec:
         p=f'shot/{s.name}/{len(s.L):05d}.jpg';open(p,'wb').write(img)
         if snd:s.ev.append((s.t/F,snd))
         s.L.append((p,n,s.foc,s.cap));s.t+=n
-    def press(s,*keys,say='அழுத்துங்க',n=54):
+    def press(s,*keys,say='press பண்ணுங்க',n=54):
         """the same screen stays, big keys in the middle: come in, go down, come up"""
         p=s.L[-1][0];k=(keys,say);s.ev.append((s.t/F+n*.5/F,'press'));s.L.append((p,n,s.foc,s.cap,k));s.t+=n
     def card(s,html,n=90):p=s.L[-1][0];s.L.append((p,n,s.foc,s.cap,(None,html)));s.ev.append((s.t/F,'pop'));s.t+=n
