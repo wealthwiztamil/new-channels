@@ -268,3 +268,12 @@ Mystery: 26 Tunguska 1908 | 27 the Voynich manuscript | 28 the Antikythera mecha
   OPEN QUESTION for him: these use cartoon people; his older rule is "no human dolls". Which channels may have cartoon figures?
 - 2 Jan 05:55: Nattu 8-12, Zero Light 6-8, Vazhi 8 waited with finished voices because Money/Wallet took the free pictures. scenes.yml now draws kalam, nattu, vazhi first.
 - 2 Jan: Cloudflare pictures come back about 11:10 IST, not 05:30 (1 Jan: 194 drawn at 11:12). Money 8: the single word "Debt." could not be recorded, now "Answer, debt."; same for other very short answers from 15 on.
+- 2 Jan 06:04 (owner), corrections. FIRST these, before new scripts; record only what is running now, release nothing more until the corrections are in:
+  1 "பல் சக்கரம்" → "gears" (everyday English word instead of book Tamil); look for more such words in all scripts.
+  2 Few footages: he makes about 500 pictures without words in ChatGPT (ZIP) from our list; use them, and films.
+  3 Kural and Sangam verses on screen in their true lines (kural 4 words above, 3 below; Natrinai, Kurunthogai, Akananuru, Purananuru, Kalithogai each in its own line form), whole screen like a stone inscription, perfectly.
+  4 Words: not always from the line at the bottom left; change between there, centre, bottom centre. Numbered points 1,2,3: one template, the next coming into the same one.
+  5 Speaking not fluent yet: "channel" sounded "ஷானல்"; English words as in English; many such words.
+  6 Design, cuts, transitions, effects better; textures, sizes, ups and downs.
+  7 Zero Light and Nattu look the same, Vazhi nearly too: each its own look. The same film/picture comes back at once; only after a long time.
+  8 Confirm the daily times; restart the series ideas; Money Mastery has no Chapter/Part yet.
