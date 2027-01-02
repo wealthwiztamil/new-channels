@@ -18,7 +18,7 @@ jobs:
         with: {persist-credentials: false}
       - uses: actions/setup-python@v6
         with: {python-version: "3.11"}
-      - env: {K: "${{ matrix.kind }}", F: "${{ inputs.file }}", VO: "${{ inputs.voices }}", LIMIT: "${{ inputs.minutes }}"}
+      - env: {TORCHDYNAMO_DISABLE: "1", TORCH_COMPILE_DISABLE: "1", K: "${{ matrix.kind }}", F: "${{ inputs.file }}", VO: "${{ inputs.voices }}", LIMIT: "${{ inputs.minutes }}"}
         run: |
           free -g | head -2; nproc; pip install -q soundfile numpy
           if [ "$K" = hear ]; then git clone -q --depth 1 -b openvoice https://github.com/$GITHUB_REPOSITORY /tmp/h; mkdir -p /tmp/o; cp /tmp/h/*.wav /tmp/o
