@@ -334,10 +334,10 @@
  "wallet": {
   "voice_running": [],
   "voice_done": [],
-  "rendering": [
+  "rendering": [],
+  "ready": [
    14
   ],
-  "ready": [],
   "posted": {
    "1": {
     "at": "2026-12-27T22:58+05:30",
