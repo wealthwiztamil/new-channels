@@ -1,7 +1,7 @@
 """seriespics.py: the owner's second picture list (200 scenes of the new series) -> plan/pictures-200.txt and plan/pictures-map.json. A series script that uses one of these lines as its scene gets that picture."""
 import json,os,sys;sys.path.insert(0,os.path.dirname(__file__))
 import scenes,pictodo;R=scenes.R
-L={
+L1={
 'fintech':('sm','''small tea shop on a street corner at sunrise, steam rising from a brass boiler, one proud owner
 the same kind of tea shop cut like a cake into many equal glowing slices
 hundred hands from all sides each placing one coin on a round table
@@ -203,6 +203,209 @@ dice of glass rolling on a dark table with sparks
 two identical shop fronts side by side, one lit green, one lit blue, people choosing
 phone outside in a bus at night showing coloured bars, small lit shop far away in the window'''),
 }
+L2={
+'fintech':('tr','''fisherman reading the waves from a rock before pushing his boat out
+candle factory with long and short wax candles hanging in rows, some green, some red
+three stone steps going up a hill, one person resting on the middle step
+rubber ball bouncing between a glass floor and a glass ceiling
+two roads crossing high above a valley, one wide and slow, one narrow and fast
+car dashboard with two plain dials lit in green and red, night road ahead
+pendulum of polished brass swinging over a dark marble table
+man climbing a rope with safety belt tied to a strong ring
+trapdoor open in front of a shining gold coin on the floor
+early morning vegetable market lit by lamps, first buyers running in
+quiet market at noon, sellers sleeping beside full baskets
+evening market closing, shutters half down, last buyers hurrying
+balloon rising fast beside a boy holding the thread tightly
+mountain path with a broken bridge and a warning rope across it
+bull made of polished bronze on a green marble floor
+bear made of dark steel on a red marble floor
+flat calm lake between two hills, a paper boat standing still
+double peak mountain seen from far at dawn
+bowl shaped valley filled with morning mist
+kite pulled tight by the wind with a strong string
+chess board in the middle of a game, one hand lifting a knight
+fire bucket and sand hanging on a wall beside a small flame
+gambler's table with scattered plain cards, empty chair, one cold lamp
+farmer checking the sky, one hand on an empty sack
+notebook with pencil, tea glass and glasses on a clean desk at dawn
+person staring tired at a bright screen in a dark room at night
+small boat tied to a big ship with a thin rope in a storm
+crowd running in one direction, one calm person walking the other way
+stopwatch without numbers lying on a pile of coins
+traffic circle from above with cars going in and out
+tightrope walker with a long pole over a city street
+fishing net with big holes, small fish escaping
+water tank with one small leak, coins falling out with the drops
+ladder leaning on the wrong wall, garden behind it
+toll gate where each car leaves one coin
+empty wallet lying open on a wooden floor in window light
+three closed boxes in a row, one of them slightly open with light
+old man teaching a boy to fly a kite on a terrace
+rain coat, umbrella and boots standing ready beside a door
+weighing one apple against one apple, perfectly equal
+train leaving a platform while a man decides not to run
+shop owner counting only the profit tray, another tray full of bills beside it
+long straight rail track with small green plants growing between
+magnet pulling coins from two sides of a table
+calm person closing a laptop and watering a plant'''),
+'wallet':('wl','''coffee cup, a house key and one coin in a row on a white table
+young woman opening an empty fridge in a small city flat at night
+paper plane flying out of a pile of envelopes
+glass jar with coins on a kitchen shelf in morning light
+subway platform with one person walking against the crowd
+credit card shaped plain blue slab cut by big scissors
+snowball rolling down a white hill and growing
+two apartment windows at night, one busy, one calm
+skyscraper street seen from the ground with a glass sky
+farmer's market with pumpkins and a blue scooter
+old wooden lemonade stand with a proud child
+three piggy banks of different size on a pastel shelf
+umbrella over a small model house in light rain
+grocery cart seen from above with few items
+moving boxes in an empty bright room, one plant
+couple at a kitchen table with a calculator without numbers and papers
+hand planting a coin in a flower pot
+long escalator going up into bright light
+phone lying face down beside a sleeping person at dawn
+toolbox open on a garage floor, every tool in its place
+ice cube melting on a warm coin
+domino row falling, one hand stopping it
+two roads in autumn forest, one paved, one wild
+old couple dancing in a small garden at golden hour
+airport window with a small suitcase and a red passport sized plain booklet'''),
+'vazhi':('vk2','''first drop of rain falling on cracked red earth, seen very near, grey morning
+heavy blue monsoon clouds over green paddy, farmers looking up with joy
+dry river bed at white noon, one thin cow
+full lake with lotus at pale dawn, mist over the water
+deep blue sea under rain clouds drinking up the water
+plough standing unused on dry land at noon
+village pond filling in strong rain, children dancing under palm leaves
+offering plates standing empty before a closed stone shrine in hot white light
+single blade of green grass with one rain drop, dark green background
+woman sharing water from a clay pot with a traveller in hard noon light
+wise old man sitting alone on a rock at blue night, stars above
+man laying down a heavy sack at the edge of a forest in green shade
+five horses held by one calm charioteer, dust and morning light
+elephant led by a small goad through a teak forest
+hand letting go of a handful of sand in the wind
+small boat crossing a wide dark river by moonlight
+monk in simple cloth giving his shade umbrella to a child
+fire in a forest clearing at night, one man calm beside it
+old tree with deep roots on a stormy hill, grey sky
+clean mountain spring over smooth stones in cool green light
+boy helping an ant cross a puddle with a leaf, very near
+woman lighting a lamp in a dark house at blue dusk
+two neighbours repairing one fence together on a cloudy day
+straight palm tree beside a bent one, clear blue sky
+farmer returning a lost bag to a merchant on a busy noon road
+well in a courtyard from above, blue sky mirrored in the water
+mother teaching a girl to measure rice honestly at a shop
+garden with jasmine in full moonlight
+king in simple dress walking at night through his sleeping town
+ruler listening to an old woman in a wide stone hall with cool light from the side
+poet in torn cloth walking a hot white road with a small harp
+poet and king eating from one leaf in a cool pillared hall
+war drum hanging silent in a grey morning camp
+mother looking over a wide battlefield in mist, seen from behind, no wounds
+young warrior leaving home at blue dawn, his mother tying his cloth
+hill chief giving his own shawl to a shivering peacock in rain
+hill chief giving his chariot to a climbing jasmine plant in a green forest
+chief with a rare green fruit in his palm, giving it to an old poetess
+harbour with great wooden ships at bright noon, spice sacks and foreign traders
+night street of an old port town with hundreds of small oil lamps
+stone anicut across a wide river, white water, blue sky
+potter's wheel turning, hands wet with clay, cool window light
+iron smith beating a blade, sparks in the dark
+pearl diver under clear green water
+salt makers on white salt pans under a pale sky
+shepherd playing a flute on a green hill after rain
+honey gatherer on a cliff with a rope, morning mist
+woman weaving a flower chain very near, white and green
+palm leaf book open on a wooden stand in a dark room with one sunbeam
+wide paddy land from high above like a green and gold carpet'''),
+'nattu':('esp','''small black wifi chip board beside a grain of rice on a yellow table
+house cut open with soft blue radio rings passing through its walls
+phone, router and lamp joined by three soft blue rings
+two small chip boards talking across a green field with radio rings
+tiny satellite above, a car below with a small box under its seat, soft beam between them
+four satellites around a round globe of plain blue water and clouds, four beams meeting in one point
+bicycle cut open to show a tracker box inside the frame tube
+luggage bag cut open with a small round tag glowing inside
+school bag with a hidden small tag, soft green ring around it
+dog with a light collar box in a sunny park, soft ring around it
+key ring tag cut open to show battery and chip
+small computer board in a clear case beside a screen and a keyboard without letters
+home server box cut open with two disks and a small fan
+farm with soil sensor, small mast and water pump joined by soft dotted light
+long range radio mast on a hill over many small huts
+bluetooth speaker cut open to show cone, magnet and battery
+smart watch in layers floating apart, one above the other
+fingerprint lock cut open to show the sensor and bolt
+washing room with a small sensor ring clipped on the tap pipe
+water tank cut open with a level sensor and a small lamp
+fish tank with a small feeding machine above
+3D printer building a small red box, seen from the front
+bare circuit board with copper lines being etched in a tray
+soldering iron tip touching a silver joint, very near, smoke
+circuit board in five layers floating apart
+small plastic case in two halves with board and battery between
+table of thirty small parts laid out in perfect order, from above
+humanoid robot hand cut open to show cords and motors
+robot dog standing on a mint floor, legs cut open to show motors
+balancing robot on two wheels, inside visible
+robot vacuum from below with brushes and wheels in bright colours
+drone with four rotors in parts floating around its frame
+camera eye sorting red and green tomatoes on a belt
+robot arm placing small boxes in a tray
+conveyor belt with a gate that pushes one box aside
+joystick cut open to show two small turning parts
+sound wave entering a microphone and becoming a line of light
+battery pack of four cells cut open in red, green and grey
+solar panel, charging board, battery and lamp in one row joined by wires
+motor driver board between a battery and two wheels
+electronics street market with trays full of parts, seen from above
+big cargo ship cut open full of coloured boxes
+parcel opened on a table with small boards in foam
+young man and woman packing small finished gadgets into plain boxes
+small workshop room with bench, lamp and parts drawers on the wall
+tiny shop window with five home made gadgets on stands
+customer testing a small gadget at a stall at a fair
+magnifier over a tiny burnt part on a green board
+multimeter without numbers with two probes touching a battery
+rain falling on a sealed clear box with a dry circuit inside'''),
+'gtc':('ai','''friendly small robot sorting glowing books in a dark library
+two snakes of light forming one friendly loop
+glowing cable going from a shop counter to a tall server tower
+row of empty glowing chairs in an invisible queue before a counter
+chef robot following a glowing recipe ribbon
+box with an in slot and an out slot, cubes entering grey and leaving green
+shelf of glass boxes, each with one glowing object inside
+train of glowing wagons, each carrying one cube
+fork in a glowing path with a small gate that decides
+carousel with the same glowing horse passing again and again
+lock with a glowing keyhole in front of a dark tower
+mask lying on a desk beside a phone, cold light
+fishing hook with a glowing envelope hanging in front of a phone
+shield of glass over a family sitting with their phones
+parcel delivered by a small drone to a shop door at night
+open window of light above a laptop, a second laptop far away showing the same colour
+hands drawing glowing boxes in the air for an app screen
+phone standing like a shop with a tiny door open
+bridge made of light between a phone and a small shop
+small bell glowing above a phone in a dark bedroom
+barista and robot making tea side by side in a violet tea stall
+girl teaching a small robot with coloured blocks
+stacked glass floors of a building with data cubes moving in a lift
+long glowing thread joining ten small shops in a dark street from above
+broken glowing chain with one link being repaired
+toolbox open with glowing tools floating out
+old paper ledger turning into a glowing tablet
+telescope on a shop roof looking at a glowing graph shaped mountain
+woman choosing one of three glowing doors in a dark hall
+sunrise over a laptop on a terrace, violet sky, green plants'''),
+}
+NO=int(sys.argv[1]) if len(sys.argv)>1 else 2;L=L1 if NO==1 else L2;OUT='/plan/pictures-'+('200' if NO==1 else '400')+'.txt'
 M=json.load(open(R+'/plan/pictures-map.json'));O=[];seen=set(M.values())
 for c,(s,t) in L.items():
     for i,p in enumerate(t.strip().split('\n'),1):
@@ -210,5 +413,6 @@ for c,(s,t) in L.items():
 assert len(O)==200,len(O)
 json.dump(M,open(R+'/plan/pictures-map.json','w'),indent=0)
 S=dict(pictodo.STYLE);S['kalam']=S['kalam']+' The main thing must still be clearly visible on a phone.';S['fintech']='STYLE MONEY: premium, professional finance picture. Realistic glossy 3D, soft studio light, deep navy, emerald, white and a little gold; another main colour in every picture. Indian people, normal faces, neatly dressed. Never anyone who looks like a presenter, doctor or expert speaking to the camera.'
+S['wallet']='STYLE WALLET: bright clean modern picture, photo like, white and pale pastel rooms or streets, one strong blue accent, soft daylight. People of many countries.';S['vazhi']=S['vazhi'].replace(', sunset gold, maroon and leaf green','').replace(', adults','')+' IMPORTANT: NOT every picture at sunset. Use the light that the line names (grey rain, white noon, blue dawn, moonlight, green forest shade). Only a few people, one clear main thing, other background each time.'
 H=['200 SCENE PICTURES FOR THE NEW SERIES (16:9, 1280x720 or larger, JPG). File name = the name at the start of the line + .jpg','For every line: draw what the line says, in the style of its channel (first word of the name). NO text, letters, numbers, logos or watermarks anywhere, also not on papers, screens, coins, notes, clocks or boards. No maps, flags or state emblems. No real or famous persons, no real company or space agency marks. The whole picture is filled, no frame. Every picture different in angle, distance, light and colour: some very near, some far, some from above, some from below. Do not put a temple tower into every picture. A person who is named twice in neighbouring lines ("the same") looks the same.','']+[S[c] for c in L]+['']
-open(R+'/plan/pictures-200.txt','w').write('\n'.join(H)+'\n'.join(f'{i}. {k} | {p}' for i,(c,k,p) in enumerate(O,1))+'\n');print(len(O),O[0],O[-1])
+open(R+OUT,'w').write('\n'.join(H)+'\n'.join(f'{i}. {k} | {p}' for i,(c,k,p) in enumerate(O,1 if NO==1 else 201))+'\n');print(len(O),O[0],O[-1])

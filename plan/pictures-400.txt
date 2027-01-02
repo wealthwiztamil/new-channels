@@ -1,0 +1,208 @@
+200 SCENE PICTURES FOR THE NEW SERIES (16:9, 1280x720 or larger, JPG). File name = the name at the start of the line + .jpg
+For every line: draw what the line says, in the style of its channel (first word of the name). NO text, letters, numbers, logos or watermarks anywhere, also not on papers, screens, coins, notes, clocks or boards. No maps, flags or state emblems. No real or famous persons, no real company or space agency marks. The whole picture is filled, no frame. Every picture different in angle, distance, light and colour: some very near, some far, some from above, some from below. Do not put a temple tower into every picture. A person who is named twice in neighbouring lines ("the same") looks the same.
+
+STYLE MONEY: premium, professional finance picture. Realistic glossy 3D, soft studio light, deep navy, emerald, white and a little gold; another main colour in every picture. Indian people, normal faces, neatly dressed. Never anyone who looks like a presenter, doctor or expert speaking to the camera.
+STYLE WALLET: bright clean modern picture, photo like, white and pale pastel rooms or streets, one strong blue accent, soft daylight. People of many countries.
+STYLE VAZHI: hand painted picture of old Tamil Nadu, oil painting look. Nothing modern. People modestly dressed. IMPORTANT: NOT every picture at sunset. Use the light that the line names (grey rain, white noon, blue dawn, moonlight, green forest shade). Only a few people, one clear main thing, other background each time.
+STYLE NATTU: bright cutaway picture of a machine or plant, as in a premium science book. Clean light background (pale yellow, mint or sky blue), one big object, inside parts visible in strong different colours, sharp studio light.
+STYLE GALAXY: modern 3D picture, dark violet room with neon green and blue light, a small Tamil shop or a laptop, clean and glowing.
+201. fintech_tr_01 | fisherman reading the waves from a rock before pushing his boat out
+202. fintech_tr_02 | candle factory with long and short wax candles hanging in rows, some green, some red
+203. fintech_tr_03 | three stone steps going up a hill, one person resting on the middle step
+204. fintech_tr_04 | rubber ball bouncing between a glass floor and a glass ceiling
+205. fintech_tr_05 | two roads crossing high above a valley, one wide and slow, one narrow and fast
+206. fintech_tr_06 | car dashboard with two plain dials lit in green and red, night road ahead
+207. fintech_tr_07 | pendulum of polished brass swinging over a dark marble table
+208. fintech_tr_08 | man climbing a rope with safety belt tied to a strong ring
+209. fintech_tr_09 | trapdoor open in front of a shining gold coin on the floor
+210. fintech_tr_10 | early morning vegetable market lit by lamps, first buyers running in
+211. fintech_tr_11 | quiet market at noon, sellers sleeping beside full baskets
+212. fintech_tr_12 | evening market closing, shutters half down, last buyers hurrying
+213. fintech_tr_13 | balloon rising fast beside a boy holding the thread tightly
+214. fintech_tr_14 | mountain path with a broken bridge and a warning rope across it
+215. fintech_tr_15 | bull made of polished bronze on a green marble floor
+216. fintech_tr_16 | bear made of dark steel on a red marble floor
+217. fintech_tr_17 | flat calm lake between two hills, a paper boat standing still
+218. fintech_tr_18 | double peak mountain seen from far at dawn
+219. fintech_tr_19 | bowl shaped valley filled with morning mist
+220. fintech_tr_20 | kite pulled tight by the wind with a strong string
+221. fintech_tr_21 | chess board in the middle of a game, one hand lifting a knight
+222. fintech_tr_22 | fire bucket and sand hanging on a wall beside a small flame
+223. fintech_tr_23 | gambler's table with scattered plain cards, empty chair, one cold lamp
+224. fintech_tr_24 | farmer checking the sky, one hand on an empty sack
+225. fintech_tr_25 | notebook with pencil, tea glass and glasses on a clean desk at dawn
+226. fintech_tr_26 | person staring tired at a bright screen in a dark room at night
+227. fintech_tr_27 | small boat tied to a big ship with a thin rope in a storm
+228. fintech_tr_28 | crowd running in one direction, one calm person walking the other way
+229. fintech_tr_29 | stopwatch without numbers lying on a pile of coins
+230. fintech_tr_30 | traffic circle from above with cars going in and out
+231. fintech_tr_31 | tightrope walker with a long pole over a city street
+232. fintech_tr_32 | fishing net with big holes, small fish escaping
+233. fintech_tr_33 | water tank with one small leak, coins falling out with the drops
+234. fintech_tr_34 | ladder leaning on the wrong wall, garden behind it
+235. fintech_tr_35 | toll gate where each car leaves one coin
+236. fintech_tr_36 | empty wallet lying open on a wooden floor in window light
+237. fintech_tr_37 | three closed boxes in a row, one of them slightly open with light
+238. fintech_tr_38 | old man teaching a boy to fly a kite on a terrace
+239. fintech_tr_39 | rain coat, umbrella and boots standing ready beside a door
+240. fintech_tr_40 | weighing one apple against one apple, perfectly equal
+241. fintech_tr_41 | train leaving a platform while a man decides not to run
+242. fintech_tr_42 | shop owner counting only the profit tray, another tray full of bills beside it
+243. fintech_tr_43 | long straight rail track with small green plants growing between
+244. fintech_tr_44 | magnet pulling coins from two sides of a table
+245. fintech_tr_45 | calm person closing a laptop and watering a plant
+246. wallet_wl_01 | coffee cup, a house key and one coin in a row on a white table
+247. wallet_wl_02 | young woman opening an empty fridge in a small city flat at night
+248. wallet_wl_03 | paper plane flying out of a pile of envelopes
+249. wallet_wl_04 | glass jar with coins on a kitchen shelf in morning light
+250. wallet_wl_05 | subway platform with one person walking against the crowd
+251. wallet_wl_06 | credit card shaped plain blue slab cut by big scissors
+252. wallet_wl_07 | snowball rolling down a white hill and growing
+253. wallet_wl_08 | two apartment windows at night, one busy, one calm
+254. wallet_wl_09 | skyscraper street seen from the ground with a glass sky
+255. wallet_wl_10 | farmer's market with pumpkins and a blue scooter
+256. wallet_wl_11 | old wooden lemonade stand with a proud child
+257. wallet_wl_12 | three piggy banks of different size on a pastel shelf
+258. wallet_wl_13 | umbrella over a small model house in light rain
+259. wallet_wl_14 | grocery cart seen from above with few items
+260. wallet_wl_15 | moving boxes in an empty bright room, one plant
+261. wallet_wl_16 | couple at a kitchen table with a calculator without numbers and papers
+262. wallet_wl_17 | hand planting a coin in a flower pot
+263. wallet_wl_18 | long escalator going up into bright light
+264. wallet_wl_19 | phone lying face down beside a sleeping person at dawn
+265. wallet_wl_20 | toolbox open on a garage floor, every tool in its place
+266. wallet_wl_21 | ice cube melting on a warm coin
+267. wallet_wl_22 | domino row falling, one hand stopping it
+268. wallet_wl_23 | two roads in autumn forest, one paved, one wild
+269. wallet_wl_24 | old couple dancing in a small garden at golden hour
+270. wallet_wl_25 | airport window with a small suitcase and a red passport sized plain booklet
+271. vazhi_vk2_01 | first drop of rain falling on cracked red earth, seen very near, grey morning
+272. vazhi_vk2_02 | heavy blue monsoon clouds over green paddy, farmers looking up with joy
+273. vazhi_vk2_03 | dry river bed at white noon, one thin cow
+274. vazhi_vk2_04 | full lake with lotus at pale dawn, mist over the water
+275. vazhi_vk2_05 | deep blue sea under rain clouds drinking up the water
+276. vazhi_vk2_06 | plough standing unused on dry land at noon
+277. vazhi_vk2_07 | village pond filling in strong rain, children dancing under palm leaves
+278. vazhi_vk2_08 | offering plates standing empty before a closed stone shrine in hot white light
+279. vazhi_vk2_09 | single blade of green grass with one rain drop, dark green background
+280. vazhi_vk2_10 | woman sharing water from a clay pot with a traveller in hard noon light
+281. vazhi_vk2_11 | wise old man sitting alone on a rock at blue night, stars above
+282. vazhi_vk2_12 | man laying down a heavy sack at the edge of a forest in green shade
+283. vazhi_vk2_13 | five horses held by one calm charioteer, dust and morning light
+284. vazhi_vk2_14 | elephant led by a small goad through a teak forest
+285. vazhi_vk2_15 | hand letting go of a handful of sand in the wind
+286. vazhi_vk2_16 | small boat crossing a wide dark river by moonlight
+287. vazhi_vk2_17 | monk in simple cloth giving his shade umbrella to a child
+288. vazhi_vk2_18 | fire in a forest clearing at night, one man calm beside it
+289. vazhi_vk2_19 | old tree with deep roots on a stormy hill, grey sky
+290. vazhi_vk2_20 | clean mountain spring over smooth stones in cool green light
+291. vazhi_vk2_21 | boy helping an ant cross a puddle with a leaf, very near
+292. vazhi_vk2_22 | woman lighting a lamp in a dark house at blue dusk
+293. vazhi_vk2_23 | two neighbours repairing one fence together on a cloudy day
+294. vazhi_vk2_24 | straight palm tree beside a bent one, clear blue sky
+295. vazhi_vk2_25 | farmer returning a lost bag to a merchant on a busy noon road
+296. vazhi_vk2_26 | well in a courtyard from above, blue sky mirrored in the water
+297. vazhi_vk2_27 | mother teaching a girl to measure rice honestly at a shop
+298. vazhi_vk2_28 | garden with jasmine in full moonlight
+299. vazhi_vk2_29 | king in simple dress walking at night through his sleeping town
+300. vazhi_vk2_30 | ruler listening to an old woman in a wide stone hall with cool light from the side
+301. vazhi_vk2_31 | poet in torn cloth walking a hot white road with a small harp
+302. vazhi_vk2_32 | poet and king eating from one leaf in a cool pillared hall
+303. vazhi_vk2_33 | war drum hanging silent in a grey morning camp
+304. vazhi_vk2_34 | mother looking over a wide battlefield in mist, seen from behind, no wounds
+305. vazhi_vk2_35 | young warrior leaving home at blue dawn, his mother tying his cloth
+306. vazhi_vk2_36 | hill chief giving his own shawl to a shivering peacock in rain
+307. vazhi_vk2_37 | hill chief giving his chariot to a climbing jasmine plant in a green forest
+308. vazhi_vk2_38 | chief with a rare green fruit in his palm, giving it to an old poetess
+309. vazhi_vk2_39 | harbour with great wooden ships at bright noon, spice sacks and foreign traders
+310. vazhi_vk2_40 | night street of an old port town with hundreds of small oil lamps
+311. vazhi_vk2_41 | stone anicut across a wide river, white water, blue sky
+312. vazhi_vk2_42 | potter's wheel turning, hands wet with clay, cool window light
+313. vazhi_vk2_43 | iron smith beating a blade, sparks in the dark
+314. vazhi_vk2_44 | pearl diver under clear green water
+315. vazhi_vk2_45 | salt makers on white salt pans under a pale sky
+316. vazhi_vk2_46 | shepherd playing a flute on a green hill after rain
+317. vazhi_vk2_47 | honey gatherer on a cliff with a rope, morning mist
+318. vazhi_vk2_48 | woman weaving a flower chain very near, white and green
+319. vazhi_vk2_49 | palm leaf book open on a wooden stand in a dark room with one sunbeam
+320. vazhi_vk2_50 | wide paddy land from high above like a green and gold carpet
+321. nattu_esp_01 | small black wifi chip board beside a grain of rice on a yellow table
+322. nattu_esp_02 | house cut open with soft blue radio rings passing through its walls
+323. nattu_esp_03 | phone, router and lamp joined by three soft blue rings
+324. nattu_esp_04 | two small chip boards talking across a green field with radio rings
+325. nattu_esp_05 | tiny satellite above, a car below with a small box under its seat, soft beam between them
+326. nattu_esp_06 | four satellites around a round globe of plain blue water and clouds, four beams meeting in one point
+327. nattu_esp_07 | bicycle cut open to show a tracker box inside the frame tube
+328. nattu_esp_08 | luggage bag cut open with a small round tag glowing inside
+329. nattu_esp_09 | school bag with a hidden small tag, soft green ring around it
+330. nattu_esp_10 | dog with a light collar box in a sunny park, soft ring around it
+331. nattu_esp_11 | key ring tag cut open to show battery and chip
+332. nattu_esp_12 | small computer board in a clear case beside a screen and a keyboard without letters
+333. nattu_esp_13 | home server box cut open with two disks and a small fan
+334. nattu_esp_14 | farm with soil sensor, small mast and water pump joined by soft dotted light
+335. nattu_esp_15 | long range radio mast on a hill over many small huts
+336. nattu_esp_16 | bluetooth speaker cut open to show cone, magnet and battery
+337. nattu_esp_17 | smart watch in layers floating apart, one above the other
+338. nattu_esp_18 | fingerprint lock cut open to show the sensor and bolt
+339. nattu_esp_19 | washing room with a small sensor ring clipped on the tap pipe
+340. nattu_esp_20 | water tank cut open with a level sensor and a small lamp
+341. nattu_esp_21 | fish tank with a small feeding machine above
+342. nattu_esp_22 | 3D printer building a small red box, seen from the front
+343. nattu_esp_23 | bare circuit board with copper lines being etched in a tray
+344. nattu_esp_24 | soldering iron tip touching a silver joint, very near, smoke
+345. nattu_esp_25 | circuit board in five layers floating apart
+346. nattu_esp_26 | small plastic case in two halves with board and battery between
+347. nattu_esp_27 | table of thirty small parts laid out in perfect order, from above
+348. nattu_esp_28 | humanoid robot hand cut open to show cords and motors
+349. nattu_esp_29 | robot dog standing on a mint floor, legs cut open to show motors
+350. nattu_esp_30 | balancing robot on two wheels, inside visible
+351. nattu_esp_31 | robot vacuum from below with brushes and wheels in bright colours
+352. nattu_esp_32 | drone with four rotors in parts floating around its frame
+353. nattu_esp_33 | camera eye sorting red and green tomatoes on a belt
+354. nattu_esp_34 | robot arm placing small boxes in a tray
+355. nattu_esp_35 | conveyor belt with a gate that pushes one box aside
+356. nattu_esp_36 | joystick cut open to show two small turning parts
+357. nattu_esp_37 | sound wave entering a microphone and becoming a line of light
+358. nattu_esp_38 | battery pack of four cells cut open in red, green and grey
+359. nattu_esp_39 | solar panel, charging board, battery and lamp in one row joined by wires
+360. nattu_esp_40 | motor driver board between a battery and two wheels
+361. nattu_esp_41 | electronics street market with trays full of parts, seen from above
+362. nattu_esp_42 | big cargo ship cut open full of coloured boxes
+363. nattu_esp_43 | parcel opened on a table with small boards in foam
+364. nattu_esp_44 | young man and woman packing small finished gadgets into plain boxes
+365. nattu_esp_45 | small workshop room with bench, lamp and parts drawers on the wall
+366. nattu_esp_46 | tiny shop window with five home made gadgets on stands
+367. nattu_esp_47 | customer testing a small gadget at a stall at a fair
+368. nattu_esp_48 | magnifier over a tiny burnt part on a green board
+369. nattu_esp_49 | multimeter without numbers with two probes touching a battery
+370. nattu_esp_50 | rain falling on a sealed clear box with a dry circuit inside
+371. gtc_ai_01 | friendly small robot sorting glowing books in a dark library
+372. gtc_ai_02 | two snakes of light forming one friendly loop
+373. gtc_ai_03 | glowing cable going from a shop counter to a tall server tower
+374. gtc_ai_04 | row of empty glowing chairs in an invisible queue before a counter
+375. gtc_ai_05 | chef robot following a glowing recipe ribbon
+376. gtc_ai_06 | box with an in slot and an out slot, cubes entering grey and leaving green
+377. gtc_ai_07 | shelf of glass boxes, each with one glowing object inside
+378. gtc_ai_08 | train of glowing wagons, each carrying one cube
+379. gtc_ai_09 | fork in a glowing path with a small gate that decides
+380. gtc_ai_10 | carousel with the same glowing horse passing again and again
+381. gtc_ai_11 | lock with a glowing keyhole in front of a dark tower
+382. gtc_ai_12 | mask lying on a desk beside a phone, cold light
+383. gtc_ai_13 | fishing hook with a glowing envelope hanging in front of a phone
+384. gtc_ai_14 | shield of glass over a family sitting with their phones
+385. gtc_ai_15 | parcel delivered by a small drone to a shop door at night
+386. gtc_ai_16 | open window of light above a laptop, a second laptop far away showing the same colour
+387. gtc_ai_17 | hands drawing glowing boxes in the air for an app screen
+388. gtc_ai_18 | phone standing like a shop with a tiny door open
+389. gtc_ai_19 | bridge made of light between a phone and a small shop
+390. gtc_ai_20 | small bell glowing above a phone in a dark bedroom
+391. gtc_ai_21 | barista and robot making tea side by side in a violet tea stall
+392. gtc_ai_22 | girl teaching a small robot with coloured blocks
+393. gtc_ai_23 | stacked glass floors of a building with data cubes moving in a lift
+394. gtc_ai_24 | long glowing thread joining ten small shops in a dark street from above
+395. gtc_ai_25 | broken glowing chain with one link being repaired
+396. gtc_ai_26 | toolbox open with glowing tools floating out
+397. gtc_ai_27 | old paper ledger turning into a glowing tablet
+398. gtc_ai_28 | telescope on a shop roof looking at a glowing graph shaped mountain
+399. gtc_ai_29 | woman choosing one of three glowing doors in a dark hall
+400. gtc_ai_30 | sunrise over a laptop on a terrace, violet sky, green plants
