@@ -1,0 +1,208 @@
+200 SCENE PICTURES FOR THE NEW SERIES (16:9, 1280x720 or larger, JPG). File name = the name at the start of the line + .jpg
+For every line: draw what the line says, in the style of its channel (first word of the name). NO text, letters, numbers, logos or watermarks anywhere, also not on papers, screens, coins, notes, clocks or boards. No maps, flags or state emblems. No real or famous persons, no real company or space agency marks. The whole picture is filled, no frame. Every picture different in angle, distance, light and colour: some very near, some far, some from above, some from below. Do not put a temple tower into every picture. A person who is named twice in neighbouring lines ("the same") looks the same.
+
+STYLE MONEY: premium, professional finance picture. Realistic glossy 3D, soft studio light, deep navy, emerald, white and a little gold; another main colour in every picture. Indian people, normal faces, neatly dressed. Never anyone who looks like a presenter, doctor or expert speaking to the camera.
+STYLE VAZHI: hand painted picture of old Tamil Nadu, oil painting look, sunset gold, maroon and leaf green. Nothing modern. People modestly dressed, adults.
+STYLE ZERO: dark cinematic film still. Black and deep teal, one single warm light in the picture, fog, huge scale, tiny human or none, lonely and mysterious. The main thing must still be clearly visible on a phone.
+STYLE NATTU: bright cutaway picture of a machine or plant, as in a premium science book. Clean light background (pale yellow, mint or sky blue), one big object, inside parts visible in strong different colours, sharp studio light.
+STYLE GALAXY: modern 3D picture, dark violet room with neon green and blue light, a small Tamil shop or a laptop, clean and glowing.
+1. fintech_sm_01 | small tea shop on a street corner at sunrise, steam rising from a brass boiler, one proud owner
+2. fintech_sm_02 | the same kind of tea shop cut like a cake into many equal glowing slices
+3. fintech_sm_03 | hundred hands from all sides each placing one coin on a round table
+4. fintech_sm_04 | farmer, shop owner, teacher and driver standing in one row, each holding one coin
+5. fintech_sm_05 | strong glass bridge between a piggy bank on one side and a factory on the other
+6. fintech_sm_06 | river of gold coins splitting into five small canals that water five green fields
+7. fintech_sm_07 | referee with a whistle standing between two market stalls, calm and fair
+8. fintech_sm_08 | huge magnifying glass over a quiet market street seen from above
+9. fintech_sm_09 | two friends at a table, one receives a slice of cake, the other receives a folded paper with a red seal
+10. fintech_sm_10 | bakery with two doors, one golden and one silver, both open
+11. fintech_sm_11 | old house with a small price tag and a treasure chest glowing under its floor
+12. fintech_sm_12 | antique lamp on a balance scale against a pile of coins
+13. fintech_sm_13 | doctor's stethoscope resting on a small model of a factory
+14. fintech_sm_14 | footprints on wet sand leading over small hills and valleys, seen from the side
+15. fintech_sm_15 | mango tree with five years of harvest baskets in a row, each basket a little smaller
+16. fintech_sm_16 | two identical houses side by side, one with a big price tag, one with a small price tag
+17. fintech_sm_17 | basket of apples with one apple cut open to show the seeds inside
+18. fintech_sm_18 | roller coaster made of wood climbing over green hills at golden hour
+19. fintech_sm_19 | calm boat on a still lake beside another boat on high waves
+20. fintech_sm_20 | banyan tree with one thick trunk and many hanging roots, coins shining among the roots
+21. fintech_sm_21 | lender handing a small bundle of notes to a shop owner, both smiling, sealed paper on the table
+22. fintech_sm_22 | safe box with ten small drawers, one drawer open with warm light
+23. fintech_sm_23 | hourglass in which the sand turns into coins while it falls
+24. fintech_sm_24 | seed, sapling, small tree and big tree in one row on rich soil
+25. fintech_sm_25 | see-saw in a playground, a coin stack on one end and a round clock on the other, perfectly level
+26. fintech_sm_26 | butterfly coming out of a cocoon made of banknotes without any print
+27. fintech_sm_27 | egg basket on a bicycle carrier beside three smaller baskets on three bicycles
+28. fintech_sm_28 | thali plate with rice, vegetables, curd and sweet in separate bowls, seen from above
+29. fintech_sm_29 | new shop on opening day with a red ribbon and a crowd waiting outside
+30. fintech_sm_30 | long queue of people in front of one small counter with a green light
+31. fintech_sm_31 | old shop and new shop facing each other across the same road
+32. fintech_sm_32 | auction hall with raised hands and a wooden hammer in the air
+33. fintech_sm_33 | thick closed book with a brass lock lying on a wooden desk, key beside it
+34. fintech_sm_34 | lottery drum made of glass full of plain coloured balls, one ball falling out
+35. fintech_sm_35 | empty stage with curtain opening and bright light coming from behind
+36. fintech_sm_36 | big brass bell with a rope in a marble hall, hand about to ring it
+37. fintech_sm_37 | family at a dining table, each getting one extra sweet from the father
+38. fintech_sm_38 | closed door meeting room seen through frosted glass, five silhouettes around a table
+39. fintech_sm_39 | busy fish market in the early morning, buyers and sellers bargaining
+40. fintech_sm_40 | two keys crossing each other above a small steel locker
+41. fintech_sm_41 | three connected rooms, a bank counter, a locker room and a market counter, seen from above without walls
+42. fintech_sm_42 | taxi driver waiting at a red signal, empty road ahead, patient face
+43. fintech_sm_43 | fruit seller weighing tomatoes exactly on an old iron scale
+44. fintech_sm_44 | long restaurant bill curling down from a table, a tiny plate of food beside it, paper blank
+45. fintech_sm_45 | parcel moving on a conveyor belt from one pair of hands to another
+46. fintech_sm_46 | umbrella over a stack of coins while heavy rain falls around it
+47. fintech_sm_47 | heavy iron gate closing slowly in front of a rushing crowd of arrows
+48. fintech_sm_48 | weather vane on a roof turning fast before a storm
+49. fintech_sm_49 | farmer and trader shaking hands in a green paddy field months before the harvest
+50. fintech_sm_50 | locked box with two people holding one key each, sunset behind them
+51. vazhi_kural_01 | girl of ten with two plaits writing with one finger in river sand, old sculptor beside her
+52. vazhi_kural_02 | old sculptor with white beard carving a tall granite wall, stone dust in golden light
+53. vazhi_kural_03 | seed splitting open under the soil with the first tiny root, warm light from above
+54. vazhi_kural_04 | mother holding her small daughter on a hilltop at sunrise, seen from behind
+55. vazhi_kural_05 | young man asleep over a pile of palm leaf books, lamp burning low
+56. vazhi_kural_06 | the same young man helping an old woman cross a flooded village path
+57. vazhi_kural_07 | teacher under a neem tree with five children sitting on the ground around him
+58. vazhi_kural_08 | broken pot and a new pot on a potter's shelf, morning light
+59. vazhi_kural_09 | husband and wife sitting back to back on a house step, both silent, evening
+60. vazhi_kural_10 | ripe mango and a green mango held out on two open palms
+61. vazhi_kural_11 | small boy placing jasmine flowers quietly beside his angry father
+62. vazhi_kural_12 | whole family laughing together around a banana leaf meal
+63. vazhi_kural_13 | village crowd whispering from ear to ear in a long curved line
+64. vazhi_kural_14 | old woman holding a lamp close to a stranger's face at night, calm and curious
+65. vazhi_kural_15 | farmer testing a grain of rice between his fingers before buying the sack
+66. vazhi_kural_16 | two roads at a banyan tree, one bright, one in fog, traveller thinking
+67. vazhi_kural_17 | father standing alone behind a pillar wiping his eyes at his daughter's wedding
+68. vazhi_kural_18 | big rough hand of a farmer holding the tiny hand of a baby
+69. vazhi_kural_19 | locked wooden door with warm light and water leaking from under it
+70. vazhi_kural_20 | father carrying his grown son on his back through knee deep rain water
+71. vazhi_kural_21 | stranger with a lantern knocking at a hut door in heavy midnight rain
+72. vazhi_kural_22 | bullock cart stuck in mud, one man pushing from behind in the dark
+73. vazhi_kural_23 | man giving his only blanket to an old traveller beside a dying fire
+74. vazhi_kural_24 | single oil lamp against an endless dark field
+75. vazhi_kural_25 | burn mark on a man's forearm healing, while he stares at the sea
+76. vazhi_kural_26 | two brothers standing on two ends of a long empty bridge
+77. vazhi_kural_27 | broken mirror on the floor showing two faces, old wooden house
+78. vazhi_kural_28 | old man planting a small tree beside a dry cracked pond
+79. vazhi_kural_29 | small cloth shop with closed shutters and dust, owner sitting on the step
+80. vazhi_kural_30 | the same owner carrying a bundle of cloth on his head from village to village at dawn
+81. vazhi_kural_31 | blistered hands weaving red cloth on a handloom, very near
+82. vazhi_kural_32 | cloth shop full of people and lamps at a festival night
+83. vazhi_kural_33 | man slipping on a rocky hill path, a friend's hand catching his wrist
+84. vazhi_kural_34 | two old friends sharing one cup of buttermilk under a palm tree
+85. vazhi_kural_35 | boat with two rowers fighting a strong river together
+86. vazhi_kural_36 | fallen cloth in a crowd, a hand reaching down in the same moment to lift it
+87. vazhi_kural_37 | village postman running through a paddy field with a letter, smiling
+88. vazhi_kural_38 | old mother at the window hearing good news, hands together, tears of joy
+89. vazhi_kural_39 | school on a hill with children lifting a young man on their shoulders
+90. vazhi_kural_40 | empty cradle of long ago beside a grown son's sandals at the same door
+91. vazhi_kural_41 | arrow already flown from the bow, archer with regret on his face
+92. vazhi_kural_42 | closed mouth of a stone statue covered with soft moss, rain drops
+93. vazhi_kural_43 | young woman turning away from an argument and looking at the calm sea
+94. vazhi_kural_44 | pot of boiling milk just before it spills, hand taking away the firewood
+95. vazhi_kural_45 | merchant with a palm leaf contract and stylus, hesitating before writing
+96. vazhi_kural_46 | chess like board game drawn on a temple floor, old king thinking over one piece
+97. vazhi_kural_47 | bridge builder measuring a gorge with a long rope before the first stone
+98. vazhi_kural_48 | sunrise over a finished stone bridge with people walking across
+99. kalam_space_01 | quiet village at night, a tiny bright point crossing the stars, people looking up
+100. kalam_space_02 | old radio set on a wooden table in a dark room, one warm dial light, a man listening closely
+101. kalam_space_03 | huge rocket standing in fog at night, seen from very far below, one warm lamp at its foot
+102. kalam_space_04 | small stray dog sitting alone on a snowy street, steam from its breath, distant street lamp
+103. kalam_space_05 | small round window seen from inside a dark capsule, blue earth light falling on empty straps
+104. kalam_space_06 | glowing ring of light around the dark earth, seen from far away
+105. kalam_space_07 | farm field at dawn with an orange parachute coming down, two farmers standing still
+106. kalam_space_08 | empty white space helmet on a wooden chair, dust in a single ray of light
+107. kalam_space_09 | woman's silhouette with a parachute bag walking on a wide empty field at sunset
+108. kalam_space_10 | single astronaut floating on a thin line above the curved blue earth
+109. kalam_space_11 | inflated glove gripping a round hatch edge, very near, sun behind
+110. kalam_space_12 | three empty chairs in a dark room with one lamp above them
+111. kalam_space_13 | burnt metal door lying open in a dark hall, thin smoke, no people
+112. kalam_space_14 | tangled parachute lines falling through clouds at dusk
+113. kalam_space_15 | small group of men with hats off standing silent in a steppe at night
+114. kalam_space_16 | grey dusty plain of the moon with long shadows and a black sky, no machine
+115. kalam_space_17 | single boot print in grey moon dust, low side light
+116. kalam_space_18 | family around an old television at night, blue light on their faces
+117. kalam_space_19 | damaged silver cylinder drifting in the dark with a cloud of frost
+118. kalam_space_20 | three hands on a cold metal wall, breath visible, one small lamp
+119. kalam_space_21 | capsule under three big parachutes over a calm ocean at sunrise
+120. kalam_space_22 | closed hatch covered with frost, silence, one small red light
+121. kalam_space_23 | long empty corridor with three candles on the floor
+122. kalam_space_24 | burning yellow sky over cracked glowing rocks, thick clouds, heavy air
+123. kalam_space_25 | metal sphere glowing red while it falls through thick yellow clouds
+124. kalam_space_26 | bullock cart on a country road carrying a large wrapped round object, morning fog
+125. kalam_space_27 | church near a palm beach at dusk, a thin white smoke trail rising behind it
+126. kalam_space_28 | tiny lonely probe shape far away with a small faint sun behind it
+127. kalam_space_29 | golden disc floating in black space reflecting a distant star
+128. kalam_space_30 | night sky seen from a desert with one faint straight signal line to the ground
+129. kalam_space_31 | engineer alone in an empty control room, head in hands, all screens dark
+130. kalam_space_32 | the same kind of control room full of people with raised arms, warm light
+131. kalam_space_33 | young pilot looking up at the sky from a village well, evening
+132. kalam_space_34 | white smoke cloud splitting into two trails in a clear blue sky, crowd looking up seen from behind
+133. kalam_space_35 | classroom of children looking at an empty teacher's chair, morning light
+134. kalam_space_36 | blurred stars on one half and sharp stars on the other half of one sky
+135. kalam_space_37 | giant mirror in a dark hall with one tiny worker in front of it
+136. kalam_space_38 | house floating above the clouds, built from simple metal rooms, sunrise
+137. kalam_space_39 | six hands from different sides joining one metal ring in space
+138. kalam_space_40 | streak of fire crossing a dark blue morning sky over a small town
+139. kalam_space_41 | empty runway at dawn with waiting people far away, seen from behind
+140. kalam_space_42 | dark moon crater with a thin glint of blue ice at its bottom
+141. kalam_space_43 | small red planet seen through the round window of a dark room
+142. kalam_space_44 | mother in a silk saree watching a wall of light with folded hands, seen from behind
+143. kalam_space_45 | broken silver pieces on a grey crater floor, long silence
+144. kalam_space_46 | soft dust cloud rising from a grey plain, first sunlight on it
+145. kalam_space_47 | honeycomb of golden mirrors unfolding in deep black space
+146. kalam_space_48 | huge calm sun filling half the sky, one tiny dark dot in front of it
+147. kalam_space_49 | phone in a hand on a lost forest road at night, thin light lines coming down from the sky
+148. kalam_space_50 | countless tiny metal pieces shining around the dark earth like a swarm
+149. nattu_ard_01 | small blue circuit board without any print on a clean yellow table, a child's hand beside it
+150. nattu_ard_02 | street lamp cut open to show the sensor, circuit and light inside
+151. nattu_ard_03 | human brain on one side and a small green circuit board on the other, connected by coloured wires
+152. nattu_ard_04 | row of blue, red and green LED lamps glowing on a white board, very near
+153. nattu_ard_05 | burnt out LED with a tiny wisp of smoke beside a healthy glowing one
+154. nattu_ard_06 | water pipe with a narrow part in the middle, water flowing slower after it, cutaway
+155. nattu_ard_07 | three transparent boxes with lids, holding a ball, a key and a leaf
+156. nattu_ard_08 | finger pressing a big red push button, spring visible inside, cutaway
+157. nattu_ard_09 | railway track switch sending a small train to one of two tracks
+158. nattu_ard_10 | small traffic signal model at a toy crossing with three lit lamps and toy cars
+159. nattu_ard_11 | eye of an owl beside a round light sensor, both very near
+160. nattu_ard_12 | room with glowing warm and cold air streams in red and blue, a thermometer shape without print
+161. nattu_ard_13 | bat flying in a dark blue cave, sound rings coming back from the wall
+162. nattu_ard_14 | parked car seen from the side with soft wave rings between its back and a wall
+163. nattu_ard_15 | burglar shadow at a garden gate at night, small lamp switching on above the gate
+164. nattu_ard_16 | dry cracked soil with a drooping plant beside wet dark soil with a healthy plant, cut into the ground
+165. nattu_ard_17 | small motor cut open to show gears, magnet and copper coil in strong colours
+166. nattu_ard_18 | robot arm made of simple parts turning to exact angles over a mint table
+167. nattu_ard_19 | dustbin with the lid opening by itself in front of a waving hand
+168. nattu_ard_20 | phone sending soft blue rings to a small lamp on a table
+169. nattu_ard_21 | small three wheel robot following a black curved line on a white floor, seen from above
+170. nattu_ard_22 | greenhouse with drip pipes, sensor sticks in the soil and a small fan, cutaway
+171. nattu_ard_23 | door slightly open with a tiny magnet sensor glowing on its frame
+172. nattu_ard_24 | home made from paper with every room lit in a different colour, tiny wires visible
+173. nattu_ard_25 | weather station on a roof with turning cups and a small solar panel, bright sky
+174. nattu_ard_26 | snake of coloured blocks repeating the same pattern around a table
+175. nattu_ard_27 | raspberry red circuit board beside a small camera lens looking at a toy car
+176. gtc_data_01 | small Tamil grocery shop at night with a glowing open notebook on the counter
+177. gtc_data_02 | messy pile of paper slips turning into a neat glowing grid of blocks
+178. gtc_data_03 | detective magnifying glass over glowing coloured cubes on a dark floor
+179. gtc_data_04 | three glass jars with round, square and star shaped glowing tokens
+180. gtc_data_05 | dirty cubes going into a washing tunnel of light and coming out clean
+181. gtc_data_06 | tall tower of glowing blocks with a smaller tower and a medium tower beside it
+182. gtc_data_07 | two gates of light, green and red, glowing balls choosing one gate
+183. gtc_data_08 | hand picking the one right key from a wall of hundred glowing keys
+184. gtc_data_09 | huge heap of grains flowing into twelve neat glowing bowls
+185. gtc_data_10 | four glowing shapes on a table, bars, a ring, a rising line and dots, no print
+186. gtc_data_11 | laptop in a dark shop showing only coloured bars and rings, shop owner smiling
+187. gtc_data_12 | library of glowing drawers, one drawer sliding out by itself
+188. gtc_data_13 | robot librarian handing exactly one glowing book to a shop owner
+189. gtc_data_14 | ten glowing stones lined up from the largest to the smallest
+190. gtc_data_15 | marbles of many colours rolling into bowls of the same colour
+191. gtc_data_16 | two puzzle pieces of light joining above a counter
+192. gtc_data_17 | box inside a box inside a box, each one open and glowing
+193. gtc_data_18 | ladder of light with a small figure on every step
+194. gtc_data_19 | empty chair at a busy tea shop counter with a soft spotlight on it
+195. gtc_data_20 | five people of very different height standing in one row with one level line of light above them
+196. gtc_data_21 | calm pond beside a pond with high waves, both glowing at night
+197. gtc_data_22 | dark umbrella market stall in rain, many umbrellas being sold
+198. gtc_data_23 | dice of glass rolling on a dark table with sparks
+199. gtc_data_24 | two identical shop fronts side by side, one lit green, one lit blue, people choosing
+200. gtc_data_25 | phone outside in a bus at night showing coloured bars, small lit shop far away in the window
