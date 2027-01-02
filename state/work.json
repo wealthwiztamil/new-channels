@@ -497,11 +497,11 @@
   "failed": []
  },
  "vazhi": {
-  "voice_running": [
+  "voice_running": [],
+  "voice_done": [],
+  "rendering": [
    8
   ],
-  "voice_done": [],
-  "rendering": [],
   "ready": [],
   "posted": {
    "1": {
@@ -601,15 +601,16 @@
  },
  "nattu": {
   "voice_running": [
-   8,
-   9,
-   10,
-   11,
    12,
    13
   ],
   "voice_done": [],
-  "rendering": [],
+  "rendering": [
+   8,
+   9,
+   10,
+   11
+  ],
   "ready": [],
   "posted": {
    "1": {
@@ -711,13 +712,13 @@
   }
  },
  "kalam": {
-  "voice_running": [
+  "voice_running": [],
+  "voice_done": [],
+  "rendering": [
    6,
    7,
    8
   ],
-  "voice_done": [],
-  "rendering": [],
   "ready": [],
   "posted": {
    "1": {
