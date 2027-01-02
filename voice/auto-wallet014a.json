@@ -1,0 +1,320 @@
+{
+"name": "auto-wallet014a",
+"lines": [
+{
+"id": "wallet014_001",
+"text": "Your car is totaled. You're fine. The insurer pays what it's worth. Nineteen thousand dollars.",
+"rate": 1
+},
+{
+"id": "wallet014_002",
+"text": "But you still owe twenty four thousand six hundred.",
+"rate": 1
+},
+{
+"id": "wallet014_003",
+"text": "You have no car. And fifty six hundred dollars of debt for a car that no longer exists.",
+"rate": 1
+},
+{
+"id": "wallet014_004",
+"text": "That's called being upside down. And it often starts with one friendly question at the dealer.",
+"rate": 1
+},
+{
+"id": "wallet014_005",
+"text": "What monthly payment are you looking for?",
+"rate": 1
+},
+{
+"id": "wallet014_007",
+"text": "Every car loan is a race between two lines.",
+"rate": 1
+},
+{
+"id": "wallet014_008",
+"text": "Line one, what the car is worth. It falls fast at the start. A new car can lose around twenty percent in the first year.",
+"rate": 1
+},
+{
+"id": "wallet014_009",
+"text": "Line two, what you owe. It falls slowly at the start, because interest takes the first bite.",
+"rate": 1
+},
+{
+"id": "wallet014_010",
+"text": "When the loan line sits above the value line, you're upside down.",
+"rate": 1
+},
+{
+"id": "wallet014_011",
+"text": "The longer the loan, the longer you stay there.",
+"rate": 1
+},
+{
+"id": "wallet014_012",
+"text": "Let's race them. A thirty thousand dollar car, nothing down, seven percent.",
+"rate": 1
+},
+{
+"id": "wallet014_013",
+"text": "Forty eight months. The payment is seven hundred eighteen.",
+"rate": 1
+},
+{
+"id": "wallet014_014",
+"text": "Seventy two months. Five hundred eleven.",
+"rate": 1
+},
+{
+"id": "wallet014_015",
+"text": "Two hundred seven dollars a month feels like freedom.",
+"rate": 1
+},
+{
+"id": "wallet014_016",
+"text": "Total paid on the forty eight. Thirty four thousand four hundred sixty four.",
+"rate": 1
+},
+{
+"id": "wallet014_017",
+"text": "Total paid on the seventy two. Thirty six thousand seven hundred ninety two.",
+"rate": 1
+},
+{
+"id": "wallet014_018",
+"text": "So the smaller payment costs about twenty three hundred dollars more.",
+"rate": 1
+},
+{
+"id": "wallet014_019",
+"text": "Now look at month eighteen. Say the car is worth twenty two thousand.",
+"rate": 1
+},
+{
+"id": "wallet014_020",
+"text": "On the forty eight, you owe about nineteen thousand seven hundred. You're above water.",
+"rate": 1
+},
+{
+"id": "wallet014_021",
+"text": "On the seventy two, you owe about twenty three thousand six hundred. You're sixteen hundred under.",
+"rate": 1
+},
+{
+"id": "wallet014_022",
+"text": "Same car. Same day. One of you can sell it. The other has to pay to get rid of it.",
+"rate": 1
+},
+{
+"id": "wallet014_023",
+"text": "Here's how it gets worse. You trade it in anyway.",
+"rate": 1
+},
+{
+"id": "wallet014_024",
+"text": "The dealer says, don't worry, we'll roll it in. The sixteen hundred joins your next loan.",
+"rate": 1
+},
+{
+"id": "wallet014_025",
+"text": "Now you owe thirty one thousand six hundred on a thirty thousand dollar car. Before you've left the lot.",
+"rate": 1
+},
+{
+"id": "wallet014_026",
+"text": "Do that twice, and you're paying for three cars, and driving one.",
+"rate": 1
+},
+{
+"id": "wallet014_027",
+"text": "A simple guide some people use. Twenty, four, ten.",
+"rate": 1
+},
+{
+"id": "wallet014_028",
+"text": "Twenty percent down.",
+"rate": 1
+},
+{
+"id": "wallet014_029",
+"text": "Four years or less.",
+"rate": 1
+},
+{
+"id": "wallet014_030",
+"text": "Ten percent of your income, for all car costs together.",
+"rate": 1
+},
+{
+"id": "wallet014_031",
+"text": "On five thousand a month, that's five hundred. Loan, insurance, and gas.",
+"rate": 1
+},
+{
+"id": "wallet014_032",
+"text": "It's strict, and prices make it hard. So treat it as a direction, not a law.",
+"rate": 1
+},
+{
+"id": "wallet014_033",
+"text": "Can't do four years? Then a bigger down payment, or a two year old car, can keep you above water.",
+"rate": 1
+},
+{
+"id": "wallet014_034",
+"text": "Let's price that. A three year old version of the same car, for twenty thousand.",
+"rate": 1
+},
+{
+"id": "wallet014_035",
+"text": "Four thousand down. Sixteen thousand, at eight percent, for forty eight months.",
+"rate": 1
+},
+{
+"id": "wallet014_036",
+"text": "Three hundred ninety one a month. Less than the seventy two month payment. And two years sooner.",
+"rate": 1
+},
+{
+"id": "wallet014_037",
+"text": "Now the dealer's office. Three moves to protect yourself.",
+"rate": 1
+},
+{
+"id": "wallet014_038",
+"text": "One. Walk in with a loan offer from your bank or credit union. Let them try to beat it.",
+"rate": 1
+},
+{
+"id": "wallet014_039",
+"text": "Two. Agree on the price of the car first. Then the trade in. Then the loan. Never all three at once.",
+"rate": 1
+},
+{
+"id": "wallet014_040",
+"text": "Three. Ask, what is the out the door price? Tax, title, and every fee included.",
+"rate": 1
+},
+{
+"id": "wallet014_041",
+"text": "And read the add ons. A two thousand dollar extended warranty, inside a seventy two month loan, costs you interest too.",
+"rate": 1
+},
+{
+"id": "wallet014_042",
+"text": "At seven percent, that two thousand becomes about twenty four hundred fifty.",
+"rate": 1
+},
+{
+"id": "wallet014_043",
+"text": "Why does a down payment matter so much? Watch.",
+"rate": 1
+},
+{
+"id": "wallet014_044",
+"text": "Six thousand down on that thirty thousand dollar car. You borrow twenty four.",
+"rate": 1
+},
+{
+"id": "wallet014_045",
+"text": "On day one, the car can drop below thirty, and you're still fine. You bought yourself a cushion.",
+"rate": 1
+},
+{
+"id": "wallet014_046",
+"text": "At seven percent for forty eight months, the payment is about five seventy five.",
+"rate": 1
+},
+{
+"id": "wallet014_047",
+"text": "And you save roughly nine hundred dollars in interest.",
+"rate": 1
+},
+{
+"id": "wallet014_048",
+"text": "One more classic. Zero percent, or two thousand dollars cash back?",
+"rate": 1
+},
+{
+"id": "wallet014_049",
+"text": "Thirty thousand at zero, for forty eight months, is six twenty five a month.",
+"rate": 1
+},
+{
+"id": "wallet014_050",
+"text": "Twenty eight thousand at five percent is about six forty five.",
+"rate": 1
+},
+{
+"id": "wallet014_051",
+"text": "Here, zero wins by about twenty dollars a month. With a bigger rebate, it can flip. So run both.",
+"rate": 1
+},
+{
+"id": "wallet014_052",
+"text": "If you do end up under, know about gap coverage.",
+"rate": 1
+},
+{
+"id": "wallet014_053",
+"text": "It can pay the difference between the car's value and your loan, if the car is totaled or stolen.",
+"rate": 1
+},
+{
+"id": "wallet014_054",
+"text": "Your own insurer may offer it for much less than the dealer does.",
+"rate": 1
+},
+{
+"id": "wallet014_055",
+"text": "Drop it once you owe less than the car is worth.",
+"rate": 1
+},
+{
+"id": "wallet014_056",
+"text": "Already upside down? Four ways up.",
+"rate": 1
+},
+{
+"id": "wallet014_057",
+"text": "Keep the car longer than you planned. Time fixes this.",
+"rate": 1
+},
+{
+"id": "wallet014_058",
+"text": "Add a little to principal every month. Even fifty dollars.",
+"rate": 1
+},
+{
+"id": "wallet014_059",
+"text": "On our seventy two month loan, that ends it about seven months early.",
+"rate": 1
+},
+{
+"id": "wallet014_060",
+"text": "Refinance, if your credit has improved. But don't stretch the term again.",
+"rate": 1
+},
+{
+"id": "wallet014_061",
+"text": "If you must sell, sell it privately, and get more than one quote.",
+"rate": 1
+},
+{
+"id": "wallet014_062",
+"text": "So when someone asks what payment you're looking for, smile.",
+"rate": 1
+},
+{
+"id": "wallet014_063",
+"text": "Say, I'm looking for a price, a rate, and the fewest months I can afford.",
+"rate": 1
+},
+{
+"id": "wallet014_066",
+"text": "How long is your loan, or how long was it? Drop the number.",
+"rate": 1
+}
+]
+}
