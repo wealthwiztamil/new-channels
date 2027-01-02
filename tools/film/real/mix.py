@@ -39,6 +39,6 @@ for j,k in enumerate((12,16,19,21,19,16,14,12)):
 if vo!='-':
     for i in range(len(D)):
         w=wave.open(f'{vo}/{pre}b{i+1:02d}.wav');x=np.frombuffer(w.readframes(w.getnframes()),np.int16)/32768;sr=w.getframerate();x=resample_poly(x,R//300,sr//300);x=x/np.sqrt(np.mean(x[np.abs(x)>.02]**2))*.12;put(voc,ST[i]+.12,x)
-env=np.convolve(np.abs(voc),np.ones(9000)/9000,'same');k=np.minimum(1,env*16);o=voc+mix*.42*(1-.5*k)+mus*(1-.45*k);o=np.tanh(o*1.2)*.93
+env=np.convolve(np.abs(voc),np.ones(9000)/9000,'same');k=np.minimum(1,env*16);o=voc+mix*.42*(1-.68*k)+mus*(1-.6*k);o=np.tanh(o*1.2)*.93
 w=wave.open('/tmp/mix.wav','wb');w.setnchannels(1);w.setsampwidth(2);w.setframerate(R);w.writeframes((o*32767).astype(np.int16).tobytes());w.close()
 subprocess.run(['ffmpeg','-y','-v','error','-i',film,'-i','/tmp/mix.wav','-c:v','libx264','-crf','22','-preset','fast','-pix_fmt','yuv420p','-af','loudnorm=I=-14:TP=-1.5','-ar','44100','-c:a','aac','-b:a','160k','-shortest','-movflags','+faststart',out],check=True);print(out,round(ST[-1],1),os.path.getsize(out)//1000000,'MB')
