@@ -266,3 +266,4 @@ Mystery: 26 Tunguska 1908 | 27 the Voynich manuscript | 28 the Antikythera mecha
   6 bridge video (4:09, 16:9): Step 1/7 ... 7/7 label top left, short words below, recap at the end. Fits Nattu full videos.
   7 paid kits seen (KahaniReel 499, superprofile 399/799, pinnaadipaaru): no need to buy, our own system can draw such scenes.
   OPEN QUESTION for him: these use cartoon people; his older rule is "no human dolls". Which channels may have cartoon figures?
+- 2 Jan 05:55: Nattu 8-12, Zero Light 6-8, Vazhi 8 waited with finished voices because Money/Wallet took the free pictures. scenes.yml now draws kalam, nattu, vazhi first.
