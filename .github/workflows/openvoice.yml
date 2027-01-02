@@ -24,13 +24,8 @@ jobs:
           if [ "$K" = hear ]; then git clone -q --depth 1 -b openvoice https://github.com/$GITHUB_REPOSITORY /tmp/h; mkdir -p /tmp/o; cp /tmp/h/*.wav /tmp/o
           elif [ "$K" = maya ]; then
             pip install -q torch --index-url https://download.pytorch.org/whl/cpu
-            git clone -q --depth 1 https://github.com/MayaResearch/maya2-native /tmp/m; cd /tmp/m; git log --oneline -1; grep -rn "cuda" --include=*.py . | cut -c1-170 | head -70
-            python3 - <<'P'
-          import re,glob
-          for f in glob.glob('/tmp/m/**/*.py',recursive=True):
-              s=o=open(f).read();s=re.sub(r'(["\'])cuda(:0)?\1','"cpu"',s);s=re.sub(r'\.cuda\(\)','.cpu()',s);s=s.replace('.pin_memory()','');s=re.sub(r'^(\s*)torch\.cuda\.(\w+)\((.*)\)\s*$',r'\1pass',s,flags=re.M)
-              if s!=o:open(f,'w').write(s)
-          P
+            git clone -q --depth 1 https://github.com/MayaResearch/maya2-native /tmp/m; cd /tmp/m; git log --oneline -1; true
+            python3 "$GITHUB_WORKSPACE/tools/maya_cpu.py" /tmp/m
             pip install -q . 2>&1 | tail -3; cd -
             python tools/openvoice.py maya voice/$F.json /tmp/o $VO
           else
