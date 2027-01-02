@@ -72,7 +72,7 @@ def state(G,t):
     elif b==11:
         A(G['back'],G['front']);pi(-14,40);br(-14,39,True);on-=pr;cam((mix(-120,150,k),mix(-120,-105,e),mix(70,52,e)),(mix(60,420,k),20,0),32)
     elif b==12:
-        A(G['back'],G['front'],G['train'],[o for o,_,_ in G['farm']]);pi(-14,40);br(-14,39,True);on-=pr;G['train'].location=(mix(-25,300,k),-2.3,ZD+.35)
+        A(G['back'],G['front'],G['train'],[o for o,_,_ in G['farm']]);pi(-14,40);br(-14,39,True);on-=pr;G['train'].location=(mix(-25,215,k),-2.3,ZD+.35)
         cam(lerp((-4,-52,2.2),(5,-46,4.2),e),lerp((0,0,9),(4,0,7),e),30)
     else:
         A(G['back'],G['front'],G['train'],G['J'].root);G['J'].at('end',round(x*FPS),(-.15,-38.9,.37));pi(-14,40);br(-14,39,True);on-=pr;G['train'].location=(mix(10,190,k),-2.3,ZD+.35);cam(lerp((1.0,-44.4,1.8),(1.5,-47.8,2.1),e),lerp((.3,-38.6,1.65),(.3,-38.6,2.5),e),33)
@@ -84,7 +84,7 @@ def state(G,t):
 if __name__=='__main__':
     out,a,z=sys.argv[1],int(sys.argv[2]),int(sys.argv[3]);st=int(sys.argv[4]) if len(sys.argv)>4 else 1;w=int(sys.argv[5]) if len(sys.argv)>5 else 720;sm=int(sys.argv[6]) if len(sys.argv)>6 else 20
     G=bridge.build(w,w*16//9,sm);setup(G);os.makedirs(out,exist_ok=True);import time
-    F=[int(float(f)*FPS) for f in os.environ['AT'].split()] if os.environ.get('AT') else range(a,z,st)
+    F=[int(float(f)*FPS) for f in os.environ['AT'].split()] if os.environ.get('AT') else ([f for i in map(int,os.environ['BEATS'].split(',')) for f in range(round(ST[i]*FPS),round(ST[i+1]*FPS))][a:z:st] if os.environ.get('BEATS') else range(a,z,st))
     for f in F:
         p=f'{out}/{f:05d}.jpg'
         if os.path.exists(p):continue
