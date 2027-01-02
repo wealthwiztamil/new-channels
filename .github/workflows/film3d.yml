@@ -7,8 +7,11 @@ on:
       frames: {description: "number of pictures", required: true}
       width: {description: "width of a picture", default: "720"}
       samples: {description: "light samples", default: "18"}
+      size: {description: "size of the film", default: "1080:1920"}
+      keep: {description: "pictures: also keep the single pictures (yes/no)", default: "no"}
+      name: {description: "name of the branch", default: "film3d"}
 permissions: {contents: write}
-concurrency: {group: film3d, cancel-in-progress: true}
+concurrency: {group: "${{ inputs.name }}", cancel-in-progress: true}
 jobs:
   draw:
     runs-on: ubuntu-latest
@@ -34,7 +37,8 @@ jobs:
         with: {path: /tmp/f, merge-multiple: true}
       - run: |
           sudo apt-get update -qq; sudo apt-get install -y -qq ffmpeg >/dev/null; ls /tmp/f | wc -l
-          ffmpeg -v error -y -framerate 24 -pattern_type glob -i '/tmp/f/*.jpg' -vf "scale=1080:1920:flags=lanczos,unsharp=5:5:.35" -c:v libx264 -crf 17 -preset medium -pix_fmt yuv420p /tmp/film.mp4
+          ffmpeg -v error -y -framerate 24 -pattern_type glob -i '/tmp/f/*.jpg' -vf "scale=${{ inputs.size }}:flags=lanczos,unsharp=5:5:.35" -c:v libx264 -crf 17 -preset medium -pix_fmt yuv420p /tmp/film.mp4
           mkdir /tmp/c; openssl cms -encrypt -binary -stream -aes256 -in /tmp/film.mp4 -outform DER -out /tmp/c/film.enc tools/check.pem; ls -la /tmp/c; split -b 90M /tmp/c/film.enc /tmp/c/film.enc.; rm /tmp/c/film.enc
-          cd /tmp/c; git init -q -b film3d; git config user.name bot; git config user.email bot@users.noreply.github.com; git add .; git commit -q -m "Film"
-          git push -qf "https://x-access-token:${{ github.token }}@github.com/$GITHUB_REPOSITORY" film3d
+          if [ "${{ inputs.keep }}" = yes ]; then (cd /tmp/f && ls > names.txt && tar cf /tmp/f.tar .); openssl cms -encrypt -binary -stream -aes256 -in /tmp/f.tar -outform DER -out /tmp/f.enc tools/check.pem; split -b 90M /tmp/f.enc /tmp/c/pics.enc.; fi
+          cd /tmp/c; git init -q -b ${{ inputs.name }}; git config user.name bot; git config user.email bot@users.noreply.github.com; git add .; git commit -q -m "Film"
+          git push -qf "https://x-access-token:${{ github.token }}@github.com/$GITHUB_REPOSITORY" ${{ inputs.name }}
