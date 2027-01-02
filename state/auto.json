@@ -75,14 +75,6 @@
  },
  "jobs": [
   {
-   "f": "auto-fintech014a",
-   "tail": "f014a",
-   "en": false,
-   "tries": 3,
-   "at": "2027-01-02T00:17+00:00",
-   "gpu": 1
-  },
-  {
    "f": "auto-fintech014b",
    "tail": "f014b",
    "en": false,
@@ -98,6 +90,15 @@
   }
  ],
  "wait": [
+  {
+   "f": "auto-fintech014a",
+   "tail": "f014a",
+   "en": false,
+   "tries": 4,
+   "at": "2027-01-02T00:17+00:00",
+   "gpu": 0,
+   "again": 1
+  },
   {
    "f": "auto-sample001a",
    "tail": "s001a",
