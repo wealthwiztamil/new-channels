@@ -774,7 +774,6 @@
   "voice_done": [],
   "rendering": [],
   "ready": [
-   6,
    8
   ],
   "posted": {
@@ -866,6 +865,19 @@
     ],
     "yt": "4lrCmSiSfYo",
     "key": "kalam_007"
+   },
+   "6": {
+    "at": "2027-01-03T21:00+05:30",
+    "shorts": [
+     {
+      "at": "2027-01-04T12:30+05:30",
+      "key": "kalam_006s",
+      "yt": "jT7xUOmHxmE",
+      "reel": "older-buffer"
+     }
+    ],
+    "yt": "YMRrKo4y7FU",
+    "key": "kalam_006"
    }
   },
   "failed": []
