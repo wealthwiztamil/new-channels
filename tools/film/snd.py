@@ -20,7 +20,7 @@ def music(T,root):
     return o[:int(T*SR)]
 for name,root in zip(sys.argv[1::2],map(float,sys.argv[2::2])):
     v=f'out/{name}.mp4';T=float(subprocess.check_output(['ffprobe','-v','error','-show_entries','format=duration','-of','csv=p=0',v]))
-    a=music(T,root)*.75;E=dict(key=key,wire=pop,pop=pop,run=lambda:tone([520,780],.1,.5),done=done)
+    a=music(T,root)*.75;E=dict(press=lambda:np.concatenate([key()*1.9,key()*1.2]),key=key,wire=pop,pop=pop,run=lambda:tone([520,780],.1,.5),done=done)
     for t,k in json.load(open(v+'.json')):
         x=E[k]();p=int(t*SR);x=x[:max(0,len(a)-p)];a[p:p+len(x)]+=x*.55
     f=int(.8*SR);a[-f:]*=np.linspace(1,0,f);a=np.tanh(a*1.2);a=a/abs(a).max()*.8
