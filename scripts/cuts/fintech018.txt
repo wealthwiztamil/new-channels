@@ -12,7 +12,7 @@ SID. மாப்பிள்ளை விவரம். || SID: the Groom || tic
 Question 2. ஒரு fund house-ல 30 schemes. எத்தனை SAI? || Q2. 30 Schemes: How Many SAIs? || quiz:1
 1. குடும்பம் ஒண்ணு தான். || 1: One Family || tick
 Question 3. Application form கூட வர வேண்டிய சுருக்கமான document? || Q3. Comes with the Form? || quiz:KIM
-KIM. || KIM: the Biodata || tick
+Answer, KIM. || KIM: the Biodata || tick
 Question 4. September half year முடிஞ்சது. SID எப்போதுக்குள்ள update ஆகணும்? October 31, November 30, December 31. || Q4. SID After September: By When? || quiz:31 October
 October 31. 1 month-க்குள்ள. || 31 October || tick
 Question 5. Fund house மேல இருக்குற வழக்கு, அபராதம் எங்க பாக்கலாம்? || Q5. Penalties and Cases: Where? || quiz:SAI

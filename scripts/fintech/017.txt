@@ -172,7 +172,7 @@ Number 5. Exam questions. Pause பண்ணி பதில் சொல்ல�
 (gap)
 Question 1. NFO அதிகபட்சம் எத்தனை days? 10, 15, 30. || Q1. NFO Open: Max? || quiz:15 Days
 (gap)
-15 days. || 15 Days || tick
+Answer, 15 days. || 15 Days || tick
 (gap)
 Question 2. எது fundamental attribute இல்ல? Objective, fund manager, type of scheme. || Q2. NOT a Fundamental Attribute? || quiz:Fund Manager
 (gap)
@@ -184,7 +184,7 @@ Question 3. 25,000 rupees. NAV 50. எத்தனை units? || Q3. ₹25,000 at
 (gap)
 Question 4. Risk-o-meter-ல எத்தனை levels? || Q4. Riskometer Levels? || quiz:6
 (gap)
-6. || 6 Levels || tick
+Answer, 6. || 6 Levels || tick
 (gap)
 Question 5. 80 crore scheme. ஒருத்தர் 22 crore வச்சிருக்கார். Rule மீறலா? || Q5. ₹80 Cr Scheme, One Holds ₹22 Cr? || quiz:Yes
 (gap)

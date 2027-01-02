@@ -35,7 +35,7 @@ Question 4. Gold fund of funds, 3 years. லாபம் 64,000. || Q4. Gold FoF
 (gap)
 Question 5. Arbitrage fund எந்த பெட்டி? || Q5. Arbitrage: Which Tax Box? || quiz:Equity
 (gap)
-Equity. || Equity || tick
+Answer, Equity. || Equity || tick
 (gap)
 Question 6. Short term நஷ்டத்தை, long term லாபத்துல கழிக்கலாமா? || Q6. Short Loss vs Long Gain? || quiz:Yes
 (gap)
@@ -47,11 +47,11 @@ Question 7. Switch-க்கு tax உண்டா? || Q7. Is a Switch Taxed? |
 (gap)
 Question 8. ELSS lock in? || Q8. ELSS Lock-in? || quiz:3 Years
 (gap)
-3 years. || 3 Years || tick
+Answer, 3 years. || 3 Years || tick
 (gap)
 Question 9. IDCW-க்கு எந்த rate? || Q9. IDCW Tax Rate? || quiz:Slab
 (gap)
-உங்க slab. || Your Slab || tick
+Answer, உங்க slab. || Your Slab || tick
 (gap)
 Question 10. Equity fund விக்கும்போது STT? || Q10. STT on Selling Equity Fund? || quiz:0.001%
 (gap)
@@ -61,7 +61,7 @@ Round 2. Units 1 to 4. வேகமா! || Round 2: Units 1 to 4, Fast! || big
 (gap)
 Question 11. Goal, நேரம், risk. முதல்ல எது? || Q11. First: Goal or Fund? || quiz:Goal
 (gap)
-Goal. || Goal || tick
+Answer, Goal. || Goal || tick
 (gap)
 Question 12. Small cap fund-ல குறைஞ்சது எத்தனை percent small cap shares? || Q12. Small Cap Fund: Minimum? || quiz:65%
 (gap)
@@ -69,11 +69,11 @@ Question 12. Small cap fund-ல குறைஞ்சது எத்தனை p
 (gap)
 Question 13. Focused fund-ல அதிகபட்சம் எத்தனை shares? || Q13. Focused Fund: Max Stocks? || quiz:30
 (gap)
-30. || 30 || tick
+Answer, 30. || 30 || tick
 (gap)
 Question 14. Mutual fund சட்டப்படி என்ன? Company, trust, bank. || Q14. Legally, a Mutual Fund is a? || quiz:Trust
 (gap)
-Trust. || Trust || tick
+Answer, Trust. || Trust || tick
 (gap)
 Question 15. Shares-ஐ பத்திரமா வச்சிருக்கிறது யார்? || Q15. Who Holds the Shares? || quiz:Custodian
 (gap)
@@ -106,15 +106,15 @@ Round 3. Units 5 to 7. கடைசி 10! || Round 3: Units 5 to 7, Last 10! ||
 (gap)
 Question 21. Application form கூட வர வேண்டியது? || Q21. Goes with the Form? || quiz:KIM
 (gap)
-KIM. || KIM || tick
+Answer, KIM. || KIM || tick
 (gap)
 Question 22. NFO அதிகபட்சம் எத்தனை days? || Q22. NFO: Max Days? || quiz:15
 (gap)
-15. || 15 Days || tick
+Answer, 15. || 15 Days || tick
 (gap)
 Question 23. ARN எத்தனை years? || Q23. ARN Valid? || quiz:3 Years
 (gap)
-3 years. || 3 Years || tick
+Answer, 3 years. || 3 Years || tick
 (gap)
 Question 24. AUM 1 crore, trail 0.6%. மாசம் எவ்வளவு? || Q24. ₹1 Crore, 0.6%: a Month? || quiz:₹5,000
 (gap)

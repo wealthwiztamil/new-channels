@@ -171,7 +171,7 @@ Number 5. Exam questions. Pause பண்ணி பதில் சொல்ல�
 (gap)
 Question 1. ஒரு scheme, ஒரு company share-ல அதிகபட்சம்? 5%, 10%, 15%. || Q1. One Company's Equity: Max? || quiz:10%
 (gap)
-10%. || 10% of NAV || tick
+Answer, 10%. || 10% of NAV || tick
 (gap)
 Question 2. 700 crore debt fund, double A company bond-ல எவ்வளவு? || Q2. ₹700 Cr Fund, AA Bond? || quiz:56 Crore
 (gap)
@@ -179,7 +179,7 @@ Question 2. 700 crore debt fund, double A company bond-ல எவ்வளவு
 (gap)
 Question 3. Fund கடன் வாங்குற காலம் அதிகபட்சம்? 3 months, 6 months, 1 year. || Q3. Longest Borrowing? || quiz:6 Months
 (gap)
-6 months. || 6 Months || tick
+Answer, 6 months. || 6 Months || tick
 (gap)
 Question 4. ஒரு share fund-ல 8%. அது 25% decrease ஆனா, NAV எவ்வளவு விழும்? || Q4. 8% Weight, 25% Fall? || quiz:2%
 (gap)

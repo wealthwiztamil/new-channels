@@ -61,7 +61,7 @@ Exam நேரம். 5 questions. || 5 Questions || big
 (gap)
 Question 1. KYC record-ஐ வைக்கிறவங்க யாரு? || Q1. Who Keeps KYC Records? || quiz:KRA
 (gap)
-KRA. || KRA || tick
+Answer, KRA. || KRA || tick
 (gap)
 Question 2. புதுசா documents இல்லாம எங்கயும் முதலீடு பண்ண, எந்த status? || Q2. Which Status Works Everywhere? || quiz:Validated
 (gap)
@@ -73,7 +73,7 @@ Third party payment. || Third Party Payment || tick
 (gap)
 Question 4. Nominee தான் owner. சரியா, தப்பா? || Q4. Nominee is the Owner? || quiz:False
 (gap)
-தப்பு. || False || tick
+Answer, தப்பு. || False || tick
 (gap)
 Question 5. KYC எந்த சட்டத்தோட தேவை? || Q5. KYC Comes from Which Law? || quiz:PMLA
 (gap)

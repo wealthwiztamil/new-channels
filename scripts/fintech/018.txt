@@ -29,7 +29,7 @@ Question 2. ஒரு fund house-ல 30 schemes. எத்தனை SAI? || Q2. 
 (gap)
 Question 3. Application form கூட வர வேண்டிய சுருக்கமான document? || Q3. Comes with the Form? || quiz:KIM
 (gap)
-KIM. || KIM: the Biodata || tick
+Answer, KIM. || KIM: the Biodata || tick
 (gap)
 Question 4. September half year முடிஞ்சது. SID எப்போதுக்குள்ள update ஆகணும்? October 31, November 30, December 31. || Q4. SID After September: By When? || quiz:31 October
 (gap)
@@ -84,7 +84,7 @@ Investment objective. T, O, T ஞாபகம் இருக்கா? Type, Ob
 (gap)
 Question 12. அந்த exit வாய்ப்பு எத்தனை days? || Q12. How Many Days to Exit? || quiz:30
 (gap)
-30 days. || 30 Days || tick
+Answer, 30 days. || 30 Days || tick
 (gap)
 Question 13. Risk-o-meter-ல high-க்கு அடுத்த level? || Q13. After "High"? || quiz:Very High
 (gap)
@@ -92,11 +92,11 @@ Very high. அது தான் கடைசி, 6th level. || Very High: Leve
 (gap)
 Question 14. Risk-o-meter எவ்வளவு அடிக்கடி பாக்கப்படும்? Daily, monthly, yearly. || Q14. Riskometer Reviewed? || quiz:Monthly
 (gap)
-Monthly. || Every Month || tick
+Answer, Monthly. || Every Month || tick
 (gap)
 Question 15. Overnight fund, liquid fund, small cap fund. எது அதிக risk? || Q15. Highest Risk? || quiz:Small Cap
 (gap)
-Small cap. || Small Cap || tick
+Answer, Small cap. || Small Cap || tick
 [Trick 2 | highlighted words NOT and EXCEPT on a page]
 இன்னொரு trick. Question-ல 3 words-ஐ தேடுங்க. || Hunt for 3 Words || big
 NOT. EXCEPT. ALWAYS. || NOT, EXCEPT, ALWAYS || list
@@ -132,7 +132,7 @@ Question 20. கடைசி question. ஒரு share fund-ல 7%. அது 20
 Agent ஒரு புது thematic NFO-ஐ காட்டுறார். NAV 10, இப்போ விட்டா கிடைக்காது-னு சொல்றார். || Agent: "Thematic NFO at ₹10. Hurry!" || warn
 இதுல எத்தனை தப்பு இருக்கு? Pause பண்ணி எண்ணுங்க. || How Many Mistakes? || quiz:4
 (gap)
-4 தப்பு! || 4 Mistakes! || big
+Answer, 4 தப்பு! || 4 Mistakes! || big
 (gap)
 First, NAV 10-ங்கிறது cheap இல்ல. || ₹10 isn't Cheap || list:1
 (gap)
@@ -184,7 +184,7 @@ Doubt 3. Hindi, English தான் இருக்கு. தமிழ்ல? 
 (gap)
 திறப்பு விழா? || Opening Ceremony? || quiz:NFO
 (gap)
-Sticker? || The Sticker? || quiz:Addendum
+Answer, Sticker? || The Sticker? || quiz:Addendum
 (gap)
 மாசாந்திர report card? || Monthly Report Card? || quiz:Factsheet
 (gap)

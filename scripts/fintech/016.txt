@@ -184,7 +184,7 @@ SAI. குடும்ப விவரம். || SAI || tick
 (gap)
 Question 2. Application form கூட கண்டிப்பா இருக்க வேண்டியது? || Q2. Must Go with the Form? || quiz:KIM
 (gap)
-KIM. || KIM || tick
+Answer, KIM. || KIM || tick
 (gap)
 Question 3. SAI எப்போ update ஆகணும்? || Q3. SAI Update? || quiz:3 Months
 (gap)

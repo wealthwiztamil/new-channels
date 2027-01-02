@@ -164,11 +164,11 @@ Number 5. Exam questions. Pause பண்ணி பதில் சொல்ல�
 (gap)
 Question 1. Exit load பணம் யாருக்கு? AMC, distributor, scheme. || Q1. Exit Load Goes to? || quiz:Scheme
 (gap)
-Scheme-க்கே. || The Scheme || tick
+Answer, Scheme-க்கே. || The Scheme || tick
 (gap)
 Question 2. அதிகபட்ச exit load, 2026 rules படி? || Q2. Max Exit Load Now? || quiz:3%
 (gap)
-3%. || 3% || tick
+Answer, 3%. || 3% || tick
 (gap)
 Question 3. 800 units இருக்குறவருக்கு, side pocket-ல எத்தனை units? || Q3. 800 Units: Side Pocket Units? || quiz:800
 (gap)

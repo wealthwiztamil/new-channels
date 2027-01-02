@@ -193,7 +193,7 @@ Number 5. Exam questions. Pause பண்ணி பதில் சொல்ல�
 (gap)
 Question 1. Code of conduct-ஐ போட்டது யார்? AMFI, RBI, NISM. || Q1. Who Prescribes the Code? || quiz:AMFI
 (gap)
-AMFI. || AMFI || tick
+Answer, AMFI. || AMFI || tick
 (gap)
 Question 2. பொருந்தாத fund வித்தார். ஆனா plus 20% வந்துச்சு. இது mis-selling-ஆ? || Q2. Unsuitable, but +20%. Mis-selling? || quiz:Yes
 (gap)
@@ -205,7 +205,7 @@ Question 3. NAV 25% decrease ஆனா, பழைய நிலைக்கு �
 (gap)
 Question 4. Commission பத்தி customer-க்கு சொல்லணுமா? || Q4. Must You Disclose Commission? || quiz:Yes
 (gap)
-கண்டிப்பா. || Yes, Always || tick
+Answer, கண்டிப்பா. || Yes, Always || tick
 (gap)
 Question 5. Customer phone-ல சொன்னார்-னு, form இல்லாம units விக்கலாமா? || Q5. Sell Units without Proper Authorisation? || quiz:No
 (gap)

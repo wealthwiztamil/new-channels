@@ -55,7 +55,7 @@ Exam நேரம். 5 questions. பதில் வரதுக்கு ம�
 (gap)
 Question 1. Equity fund வாங்க cut-off என்ன? || Q1. Equity Purchase Cut-off? || quiz:3 PM
 (gap)
-3 PM. || 3:00 PM || tick
+Answer, 3 PM. || 3:00 PM || tick
 (gap)
 Question 2. Liquid fund வாங்க? || Q2. Liquid Purchase Cut-off? || quiz:1:30 PM
 (gap)
@@ -63,7 +63,7 @@ Question 2. Liquid fund வாங்க? || Q2. Liquid Purchase Cut-off? || quiz
 (gap)
 Question 3. Friday 4 PM-க்கு equity redemption. Monday business day. எந்த NAV? || Q3. Friday 4 PM Redemption? || quiz:Monday
 (gap)
-Monday. || Monday NAV || tick
+Answer, Monday. || Monday NAV || tick
 (gap)
 Question 4. Application இன்னைக்கு, பணம் நாளைக்கு. எந்த NAV? || Q4. Money Arrives Tomorrow? || quiz:Tomorrow
 (gap)

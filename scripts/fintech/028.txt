@@ -39,13 +39,13 @@ Box C. மத்த எல்லாம். Gold, வெளிநாடு, ந�
 அடுத்த முறை ஒரு fund பாத்தா, முதல்ல இதை கேளுங்க. A-வா, B-யா, C-யா? || First Ask: A, B or C? || tick
 Quick test. Small cap fund? || Small Cap Fund? || quiz:A
 (gap)
-A. || Box A || tick
+Answer, A. || Box A || tick
 Liquid fund? || Liquid Fund? || quiz:B
 (gap)
-B. || Box B || tick
+Answer, B. || Box B || tick
 Gold fund? || Gold Fund? || quiz:C
 (gap)
-C. || Box C || tick
+Answer, C. || Box C || tick
 அமெரிக்க shares வாங்குற fund? 100% shares தான். A-வா? || A Fund of US Shares: Box A? || quiz:C
 (gap)
 இல்ல, C! 65% இந்திய shares-ஆ இருக்கணும். || C! Must be INDIAN Shares || warn

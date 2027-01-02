@@ -23,7 +23,7 @@ NISM Series 5A. || NISM V-A || tick
 (gap)
 Question 2. ARN எத்தனை years-க்கு செல்லும்? 1, 3, 5. || Q2. ARN Valid For? || quiz:3 Years
 (gap)
-3 years. || 3 Years || tick
+Answer, 3 years. || 3 Years || tick
 (gap)
 Question 3. 12 staff இருக்குற company-க்கு எத்தனை ARN, எத்தனை EUIN? || Q3. 12 Sales Staff: ARN + EUIN? || quiz:1 + 12
 (gap)
@@ -35,7 +35,7 @@ Question 4. ARN வாங்கிட்டா, எல்லா fund-ஐயு�
 (gap)
 Question 5. Direct plan-ல distributor commission எவ்வளவு? || Q5. Commission in a Direct Plan? || quiz:Zero
 (gap)
-Zero. || Zero || tick
+Answer, Zero. || Zero || tick
 [Customer 1 | young woman with a first salary slip]
 முதல் customer. Gayathri, 24 years. முதல் சம்பளம் 30,000. || Customer 1: Gayathri, 24, ₹30,000 || big
 (gap)

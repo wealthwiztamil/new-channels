@@ -129,7 +129,7 @@ Question 3. Return 11%, inflation 6%. Real return சுமார்? || Return 
 (gap)
 Question 4. Regular income வேணும், risk கம்மியா வேணும். Equity-ஆ, debt-ஆ? || Regular Income, Low Risk? || quiz:Debt
 (gap)
-Debt. || Debt || tick
+Answer, Debt. || Debt || tick
 (gap)
 Question 5. Rate decrease ஆனா, bond price? || Rate Down. Bond Price? || quiz:Up
 (gap)

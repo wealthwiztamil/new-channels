@@ -173,11 +173,11 @@ Number 5. Exam questions. Pause பண்ணி பதில் சொல்ல�
 (gap)
 Question 1. ARN யார் கொடுக்கிறாங்க? SEBI, AMFI, NISM. || Q1. Who Issues the ARN? || quiz:AMFI
 (gap)
-AMFI. || AMFI || tick
+Answer, AMFI. || AMFI || tick
 (gap)
 Question 2. எந்த commission தடை பண்ணப்பட்டது? || Q2. Which Commission is Banned? || quiz:Upfront
 (gap)
-Upfront. || Upfront || tick
+Answer, Upfront. || Upfront || tick
 (gap)
 Question 3. ஒரு staff-ஐ அடையாளம் காட்டுற number? || Q3. Identifies the Employee? || quiz:EUIN
 (gap)
@@ -189,7 +189,7 @@ Question 4. AUM 2 crore, trail 0.6%. ஒரு வருஷத்துக்க
 (gap)
 Question 5. Customer கேட்டார்னு, commission-ல பாதி திருப்பி கொடுக்கலாமா? || Q5. Can You Rebate Half? || quiz:No
 (gap)
-கூடாது. || Not Allowed || tick
+Answer, கூடாது. || Not Allowed || tick
 [Close | grown coconut trees at sunset, one person watering a sapling]
 Summary. ARN bus. EUIN badge. Trail தென்னை மரம். || Bus, Badge, Coconut Tree || list
 1 crore, 0.8%. மாசம் சுமார் 6,667. || ₹1 Crore ≈ ₹6,667 a Month || big
