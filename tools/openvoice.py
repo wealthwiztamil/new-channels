@@ -22,9 +22,9 @@ if kind=='maya':
     C.current_stream=C.default_stream=lambda *a,**k:Ev();C.mem_get_info=lambda *a,**k:(12<<30,14<<30);C.is_bf16_supported=lambda *a,**k:True
     from maya3 import Maya3TTS
     import inspect;print(inspect.signature(Maya3TTS.from_pretrained))
-    try:t=Maya3TTS.from_pretrained('maya-research/maya2-native',max_seats=1,device='cpu')
-    except TypeError:t=Maya3TTS.from_pretrained('maya-research/maya2-native',max_seats=1)
-    say=lambda v,x:(t.generate(x,lang=J.get('lang','ta'),voice=v,normalize=True),24000)
+    try:E=Maya3TTS.from_pretrained('maya-research/maya2-native',max_seats=1,device='cpu')
+    except TypeError:E=Maya3TTS.from_pretrained('maya-research/maya2-native',max_seats=1)
+    say=lambda v,x:(E.generate(x,lang=J.get('lang','ta'),voice=v,normalize=True),24000)
 else:
     import torch
     from optimum.intel import OVModelForCausalLM
