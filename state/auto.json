@@ -75,27 +75,20 @@
  },
  "jobs": [
   {
-   "f": "auto-sample001a",
-   "tail": "s001a",
-   "en": false,
-   "tries": 1,
-   "at": "2027-01-02T06:01+00:00"
-  },
-  {
-   "f": "auto-sample002a",
-   "tail": "s002a",
-   "en": false,
-   "tries": 1,
-   "at": "2027-01-02T07:31+00:00"
-  },
-  {
-   "f": "auto-fintech014b",
-   "tail": "f014b",
+   "f": "auto-fintech014a",
+   "tail": "f014d",
    "en": false,
    "tries": 0,
-   "at": "2027-01-02T12:17+00:00",
-   "again": 1,
-   "gpu": 1
+   "at": "2027-01-02T12:55+00:00",
+   "again": 1
+  },
+  {
+   "f": "auto-fintech014c",
+   "tail": "f014e",
+   "en": false,
+   "tries": 0,
+   "at": "2027-01-02T12:55+00:00",
+   "again": 1
   }
  ],
  "wait": [],
