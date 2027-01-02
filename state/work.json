@@ -333,11 +333,12 @@
  },
  "wallet": {
   "voice_running": [
-   13,
    14
   ],
   "voice_done": [],
-  "rendering": [],
+  "rendering": [
+   13
+  ],
   "ready": [],
   "posted": {
    "1": {
