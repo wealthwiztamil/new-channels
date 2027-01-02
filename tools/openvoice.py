@@ -2,6 +2,11 @@
 import sys,json,os,time,subprocess,re,traceback
 import numpy as np,soundfile as sf
 kind,src,out=sys.argv[1:4];J=json.load(open(src));V=sys.argv[4:] or J['voices'];os.makedirs(out,exist_ok=True);T0=time.time();LIMIT=float(os.environ.get('LIMIT','300'))*60
+PART=os.environ.get('PART','')   # voice:part:parts:seed
+SEED=None
+if PART:
+    a,b_,c_,d_=PART.split(':');V=[a];J['lines']=J['lines'][int(b_)::int(c_)];SEED=int(d_)
+    for l in J['lines']:l['id']+=f't{SEED}'
 def save(v,l,w,sr,t):
     w=np.asarray(w,np.float32).squeeze();sf.write(f"{out}/{kind}_{v.replace(' ','').replace('(','-').replace(')','')}_{l['id']}.wav",w,sr);print(kind,v,l['id'],round(len(w)/sr,2),'s in',round(time.time()-t,1),flush=True)
 if kind=='maya':
@@ -24,7 +29,7 @@ if kind=='maya':
     import inspect;print(inspect.signature(Maya3TTS.from_pretrained))
     try:E=Maya3TTS.from_pretrained('maya-research/maya2-native',max_seats=1,device='cpu')
     except TypeError:E=Maya3TTS.from_pretrained('maya-research/maya2-native',max_seats=1)
-    say=lambda v,x:(E.generate(x,lang=J.get('lang','ta'),voice=v,normalize=True),24000)
+    say=lambda v,x:(E.generate(x,lang=J.get('lang','ta'),voice=v,normalize=True,**({'seed':SEED} if SEED else {})),24000)
 else:
     import torch
     from optimum.intel import OVModelForCausalLM

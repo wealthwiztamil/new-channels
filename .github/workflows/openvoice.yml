@@ -6,20 +6,22 @@ on:
       file: {description: "file in voice/", required: true}
       kinds: {description: "which models", default: '["maya","svara"]'}
       voices: {description: "voices (empty: all of the file)", default: ""}
+      parts: {description: "shared out: a list of voice:part:parts:seed", default: '["::1:0"]'}
       minutes: {description: "time for speaking", default: "90"}
 permissions: {contents: read}
 jobs:
   speak:
     runs-on: ubuntu-latest
     timeout-minutes: 340
-    strategy: {fail-fast: false, matrix: {kind: "${{ fromJSON(inputs.kinds) }}"}}
+    strategy: {fail-fast: false, matrix: {kind: "${{ fromJSON(inputs.kinds) }}", part: "${{ fromJSON(inputs.parts) }}"}}
     steps:
       - uses: actions/checkout@v5
         with: {persist-credentials: false}
       - uses: actions/setup-python@v6
         with: {python-version: "3.11"}
-      - env: {TORCHDYNAMO_DISABLE: "1", TORCH_COMPILE_DISABLE: "1", K: "${{ matrix.kind }}", F: "${{ inputs.file }}", VO: "${{ inputs.voices }}", LIMIT: "${{ inputs.minutes }}"}
+      - env: {PART0: "${{ matrix.part }}", J: "${{ strategy.job-index }}", TORCHDYNAMO_DISABLE: "1", TORCH_COMPILE_DISABLE: "1", K: "${{ matrix.kind }}", F: "${{ inputs.file }}", VO: "${{ inputs.voices }}", LIMIT: "${{ inputs.minutes }}"}
         run: |
+          [ "$PART0" = "::1:0" ] || export PART="$PART0"
           free -g | head -2; nproc; pip install -q soundfile numpy
           if [ "$K" = hear ]; then git clone -q --depth 1 -b openvoice https://github.com/$GITHUB_REPOSITORY /tmp/h; mkdir -p /tmp/o; cp /tmp/h/*.wav /tmp/o
           elif [ "$K" = maya ]; then
@@ -31,10 +33,10 @@ jobs:
           else
             pip install -q torch torchaudio --index-url https://download.pytorch.org/whl/cpu; pip install -q "optimum-intel[openvino]" transformers snac 2>&1 | tail -3
             python tools/openvoice.py svara voice/$F.json /tmp/o ${VO:-"ta_male" "ta_female"} 
-          fi; ls /tmp/o; [ -z "$(ls /tmp/o)" ] || { pip install -q faster-whisper; python tools/hear.py /tmp/o voice/$F.json; mv /tmp/o/heard.txt /tmp/o/heard-$K.txt; }
+          fi; ls /tmp/o; [ -z "$(ls /tmp/o)" ] || { pip install -q faster-whisper; python tools/hear.py /tmp/o voice/$F.json; mv /tmp/o/heard.txt /tmp/o/heard-$K-$J.txt; }
       - uses: actions/upload-artifact@v4
         if: always()
-        with: {name: "o-${{ matrix.kind }}", path: /tmp/o, retention-days: 2}
+        with: {name: "o-${{ matrix.kind }}-${{ strategy.job-index }}", path: /tmp/o, retention-days: 2}
   keep:
     needs: speak
     if: always()
